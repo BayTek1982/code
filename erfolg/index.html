@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kompass Erfolg</title>
+<meta name="theme-color" content="#0b0f14">
+<style>
+:root{
+  --bg:#0b0f14;--card:#121821;--card2:#18202b;--line:#243041;--text:#e8eef6;--muted:#8a99ad;
+  --blue:#4ea1ff;--green:#3ddc97;--gold:#f5c542;--red:#ff5a5f;--orange:#ff9f43;--purple:#b388ff;
+  --shadow:0 1px 0 rgba(255,255,255,.04) inset;
+}
+html[data-theme="light"]{
+  --bg:#f3f5f8;--card:#ffffff;--card2:#eef1f5;--line:#d6dde6;--text:#14202e;--muted:#5b6b7f;
+  --blue:#1f6fd1;--green:#139a63;--gold:#b98900;--red:#d63a40;--orange:#d97316;--purple:#7b4fd6;
+  --shadow:0 1px 3px rgba(0,0,0,.06);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+.mono{font-family:ui-monospace,"JetBrains Mono","SF Mono",Menlo,Consolas,monospace}
+button{font:inherit;color:inherit;cursor:pointer}
+header{position:sticky;top:0;z-index:10;display:flex;align-items:center;gap:10px;padding:10px 14px;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.logo{font-weight:700;letter-spacing:.04em;font-size:15px;flex:1}
+.logo b{color:var(--red)}
+.theme{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.theme button{background:none;border:0;padding:6px 9px;font-size:13px;color:var(--muted)}
+.theme button.on{background:var(--card2);color:var(--text)}
+.back{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 10px;font-size:14px}
+.wrap{display:flex;max-width:1180px;margin:0 auto}
+aside{display:none}
+main{flex:1;min-width:0;padding:16px 14px 60px}
+h1{font-size:24px;margin:6px 0 4px;letter-spacing:-.01em}
+h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:22px 0 10px;font-weight:600}
+.sub{color:var(--muted);margin:0 0 14px}
+.bento{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.tile{position:relative;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 14px 14px;box-shadow:var(--shadow);min-height:150px;display:flex;flex-direction:column;gap:6px;overflow:hidden}
+.tile.big{grid-column:span 2}
+.tile .ico{font-size:30px;line-height:1}
+.tile .t{font-weight:700;font-size:17px}
+.tile .d{color:var(--muted);font-size:13px;flex:1}
+.tile::after{content:"";position:absolute;right:-30px;top:-30px;width:110px;height:110px;border-radius:50%;background:var(--acc);opacity:.13}
+.bar{height:6px;background:var(--card2);border-radius:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--acc);border-radius:4px}
+.cnt{font-size:12px;color:var(--muted)}
+.list{display:grid;gap:10px}
+.lcard{display:flex;align-items:center;gap:12px;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;box-shadow:var(--shadow)}
+.lcard .n{font-size:11px;letter-spacing:.1em;color:var(--acc)}
+.lcard .lt{font-weight:600}
+.lcard .ok{margin-left:auto;color:var(--green);font-weight:700}
+.lcard[disabled]{opacity:.45;cursor:default}
+.soon{margin-left:auto;font-size:11px;color:var(--muted);border:1px solid var(--line);border-radius:8px;padding:2px 7px}
+.player{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+canvas{display:block;width:100%;height:auto;background:var(--card2)}
+.ctrl{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 12px;border-top:1px solid var(--line)}
+.ctrl button{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:6px 10px;font-size:14px;min-width:38px}
+.ctrl button.on{border-color:var(--acc);color:var(--acc)}
+.ctrl input[type=range]{flex:1 1 100%;accent-color:var(--acc);order:-1}
+.steps{display:flex;gap:6px}
+.spd{margin-left:auto;display:flex;gap:4px}
+.stepbox{padding:14px;border-top:1px solid var(--line)}
+.stepbox .k{font-size:12px;letter-spacing:.12em;color:var(--acc)}
+.stepbox p{margin:6px 0 0}
+.photo{margin:0;border-bottom:1px solid var(--line)}
+.photo img{display:block;width:100%;max-height:320px;object-fit:cover}
+.photo figcaption{font-size:11px;color:var(--muted);padding:6px 12px}
+.boxes{display:grid;gap:10px;margin-top:14px}
+.box{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--c);border-radius:12px;padding:12px 14px}
+.box b{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--c);margin-bottom:4px}
+.merk{margin-top:14px;padding:14px;border-radius:14px;background:color-mix(in srgb,var(--acc) 14%,var(--card));border:1px solid color-mix(in srgb,var(--acc) 40%,var(--line));font-weight:600}
+.nav{display:flex;gap:10px;margin-top:16px}
+.nav button{flex:1;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+.nav button[disabled]{opacity:.4;cursor:default}
+.q{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opts button{text-align:left;background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:12px}
+.opts button.r{border-color:var(--green);background:color-mix(in srgb,var(--green) 18%,var(--card2))}
+.opts button.f{border-color:var(--red);background:color-mix(in srgb,var(--red) 18%,var(--card2))}
+.fb{margin-top:12px;padding:12px;border-radius:12px;background:var(--card2)}
+.primary{background:var(--acc);color:#0b0f14;border:0;border-radius:12px;padding:12px 16px;font-weight:700}
+.link{background:none;border:0;color:var(--acc);padding:0;text-decoration:underline}
+.search{width:100%;padding:9px 11px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit}
+@media (min-width:900px){
+  aside{display:block;width:270px;flex:none;padding:16px 12px;border-right:1px solid var(--line);position:sticky;top:53px;height:calc(100vh - 53px);overflow:auto}
+  aside .ar{font-size:11px;letter-spacing:.12em;color:var(--muted);margin:14px 4px 4px}
+  aside button{display:block;width:100%;text-align:left;background:none;border:0;border-radius:8px;padding:6px 8px;font-size:14px}
+  aside button:hover{background:var(--card)}
+  aside button[disabled]{opacity:.4}
+  main{padding:20px 28px 60px}
+  .bento{grid-template-columns:repeat(3,1fr)}
+  .tile.big{grid-column:span 1}
+  .boxes{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+<header>
+  <button class="back" id="back" hidden>← Zurück</button>
+  <div class="logo mono">KOMPASS <b>ERFOLG</b></div>
+  <div class="theme mono" id="theme">
+    <button data-t="dark" title="Dunkel">☾</button><button data-t="light" title="Hell">☀</button><button data-t="auto" title="Auto">◐</button>
+  </div>
+</header>
+<div class="wrap">
+  <aside id="side"></aside>
+  <main id="main"></main>
+</div>
+<script>
+/* =========================================================
+   DATEN – einzige Quelle für App, Shorts und Stimme
+   ========================================================= */
+const AREAS = [
+  {id:'A', title:'Michael Schumacher', ico:'🏎️', acc:'--red',    desc:'Vom Kart in Kerpen zum Rekord-Weltmeister.'},
+  {id:'B', title:'Sport-Legenden',     ico:'🏅', acc:'--orange', desc:'Ali, Serena, Bolt, Nowitzki, Messi.'},
+  {id:'C', title:'Erfinder & Forscher',ico:'🔬', acc:'--blue',   desc:'Curie, Einstein, Bertha Benz und mehr.'},
+  {id:'D', title:'Unternehmer',        ico:'💼', acc:'--gold',   desc:'Ford, Chanel, Jobs, Winfrey.'},
+  {id:'E', title:'Mut & Wandel',       ico:'🕊️', acc:'--green',  desc:'Mandela, Malala, Gandhi, King.'},
+  {id:'F', title:'Erfolgsmuster',      ico:'🧭', acc:'--purple', desc:'Was erfolgreiche Menschen gemeinsam haben.'}
+];
+
+// Geplante Lektionen (Titel). Fertige Lektionen stehen zusätzlich in LESSONS.
+const PLAN = {
+  A:['Kart fahren in Kerpen','Debüt in Spa 1991','Weltmeister mit Benetton','Neuaufbau bei Ferrari','Die Rekordjahre 2000–2004','Was wir von ihm lernen'],
+  B:['Muhammad Ali','Serena Williams','Usain Bolt','Dirk Nowitzki','Lionel Messi'],
+  C:['Marie Curie','Albert Einstein','Bertha Benz','Thomas Edison','Katalin Karikó'],
+  D:['Henry Ford','Coco Chanel','Steve Jobs','Oprah Winfrey'],
+  E:['Nelson Mandela','Malala Yousafzai','Mahatma Gandhi','Martin Luther King'],
+  F:['Bewusst üben','Aus Rückschlägen lernen','Ziele in Etappen','Das Team dahinter','Gewohnheiten','Lernen wie Zinseszins']
+};
+
+/* Zeichnungsart „zeitstrahl“: events = Punkte auf dem Strahl, je Schritt kommt einer dazu.
+   bild (optional): {src, credit} – freies Foto, z. B. von Wikimedia Commons, mit Bildzeile. */
+const LESSONS = {
+  A1:{
+    area:'A', nr:1, title:'Kart fahren in Kerpen', type:'zeitstrahl', bild:null,
+    events:[
+      {year:'1969', label:'Kerpen',     icon:'haus'},
+      {year:'1973', label:'4 Jahre',    icon:'kart'},
+      {year:'1981', label:'Lizenz',     icon:'reifen'},
+      {year:'1987', label:'Meister',    icon:'pokal'},
+      {year:'1990', label:'Formel 3',   icon:'auto'}
+    ],
+    steps:[
+      {k:'Kindheit an der Kartbahn', text:'Michael Schumacher kommt am 3. Januar 1969 in Hürth zur Welt und wächst im Nachbarort Kerpen auf. Sein Vater Rolf ist Maurer und kümmert sich nebenbei um die örtliche Kartbahn, die Mutter Elisabeth arbeitet dort in der Kantine.'},
+      {k:'Das erste Kart', text:'Mit vier Jahren baut ihm der Vater einen kleinen Motor in sein Tretkart. Michael dreht auf der Bahn Runde um Runde – Tag für Tag, jahrelang.'},
+      {k:'Wenig Geld, viel Wille', text:'Mit 12 Jahren holt er sich seine erste Kart-Lizenz in Luxemburg, denn in Deutschland gab es sie erst mit 14. Geld für Material fehlt: Oft fährt er gebrauchte Reifen, die andere weggeworfen haben. Geschäftsleute aus der Gegend unterstützen ihn.'},
+      {k:'Die ersten Titel', text:'1984 wird er Deutscher Junioren-Meister im Kart. 1987 gewinnt er die Deutsche Meisterschaft und die Europameisterschaft.'},
+      {k:'Aufstieg ins Rennauto', text:'Er steigt in Rennautos um und wird 1990 Deutscher Formel-3-Meister. Mercedes nimmt ihn in sein Nachwuchsprogramm auf – der nächste Schritt heißt Formel 1.'}
+    ],
+    boxes:{
+      was:'Die Kinder- und Jugendjahre von Michael Schumacher: vom Tretkart mit Motor bis zum Titel in der Formel 3.',
+      wie:'Fast täglich fahren, mit wenig Material auskommen, Unterstützer aus dem Ort gewinnen und Schritt für Schritt in die nächste Klasse aufsteigen.',
+      bed:'Talent allein reicht nicht. Tausende Runden auf derselben Bahn schulen das Gefühl für die Grenze. Mit abgefahrenen Reifen rutscht ein Kart früher – so lernt man, es trotzdem zu beherrschen.',
+      tipp:'Fang mit dem an, was du hast. Schumacher hatte keine teure Ausrüstung, aber eine Bahn vor der Tür und viel Zeit zum Üben.'
+    },
+    merksatz:'Wer früh und oft übt, lernt seine Grenzen kennen – auch mit wenig Geld.'
+  }
+};
+
+const QUIZ = [
+  {l:'A1', q:'In welchem Ort wuchs Michael Schumacher auf?', o:['Kerpen','Hockenheim','Stuttgart','Maranello'], a:0, e:'Er wurde 1969 in Hürth geboren und wuchs im Nachbarort Kerpen auf, wo sein Vater die Kartbahn betreute.'},
+  {l:'A1', q:'Wie alt war Schumacher, als er sein erstes Kart mit Motor bekam?', o:['4 Jahre','8 Jahre','12 Jahre','16 Jahre'], a:0, e:'Mit vier Jahren baute ihm sein Vater einen kleinen Motor in sein Tretkart.'},
+  {l:'A1', q:'Rechenaufgabe: Geboren 1969, Formel-3-Meister 1990. Wie alt war er beim Titel?', o:['19','20','21','23'], a:2, e:'1990 − 1969 = 21. Er war 21 Jahre alt.'},
+  {l:'A1', q:'Warum fuhr er als Jugendlicher oft gebrauchte Reifen?', o:['Sie waren schneller','Die Familie hatte wenig Geld','Neue Reifen waren verboten','Sein Team wollte es so'], a:1, e:'Die Familie hatte wenig Geld. Er fuhr oft mit Reifen, die andere weggeworfen hatten.'},
+  {l:'A1', q:'Was ist hier zu sehen?', pic:'kart', o:['Ein Kart','Ein Formel-1-Auto','Ein Fahrrad','Ein Pokal'], a:0, e:'Ein Kart: kleines Fahrzeug ohne Karosserie, mit dem Schumacher seine Laufbahn begann.'},
+  {l:'A1', q:'In welcher Klasse wurde er 1990 Deutscher Meister?', o:['Formel 1','Formel 3','Rallye','Tourenwagen'], a:1, e:'1990 wurde er Deutscher Formel-3-Meister. Danach kam er ins Nachwuchsprogramm von Mercedes.'}
+];
+
+/* =========================================================
+   SPEICHER (localStorage, abgesichert)
+   ========================================================= */
+const store = {
+  get(k,d){try{const v=localStorage.getItem('kerf_'+k);return v===null?d:JSON.parse(v)}catch(e){return d}},
+  set(k,v){try{localStorage.setItem('kerf_'+k,JSON.stringify(v))}catch(e){}}
+};
+let seen = store.get('seen',{});
+
+/* =========================================================
+   HELL / DUNKEL
+   ========================================================= */
+const mq = matchMedia('(prefers-color-scheme: light)');
+function applyTheme(){
+  const t = store.get('theme','dark');
+  const real = t==='auto' ? (mq.matches?'light':'dark') : t;
+  document.documentElement.dataset.theme = real;
+  document.querySelectorAll('#theme button').forEach(b=>b.classList.toggle('on',b.dataset.t===t));
+  if(player) player.draw();
+}
+document.querySelectorAll('#theme button').forEach(b=>b.onclick=()=>{store.set('theme',b.dataset.t);applyTheme()});
+mq.addEventListener('change',applyTheme);
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+
+/* =========================================================
+   ZEICHNEN
+   ========================================================= */
+function pill(ctx,x,y,txt,bg,fg,size=12){
+  ctx.font=`600 ${size}px ui-monospace,Menlo,Consolas,monospace`;
+  const w=ctx.measureText(txt).width+16,h=size+10;
+  ctx.fillStyle=bg;ctx.beginPath();ctx.roundRect(x-w/2,y-h/2,w,h,h/2);ctx.fill();
+  ctx.fillStyle=fg;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(txt,x,y+1);
+}
+// Symbole, Mittelpunkt (0,0), Größe ca. 100×70, s = Fortschritt 0..1
+const ICONS = {
+  haus(ctx,c){ctx.beginPath();ctx.moveTo(-40,0);ctx.lineTo(0,-32);ctx.lineTo(40,0);ctx.moveTo(-30,-8);ctx.lineTo(-30,30);ctx.lineTo(30,30);ctx.lineTo(30,-8);ctx.stroke();
+    ctx.strokeRect(-8,8,16,22);ctx.beginPath();ctx.moveTo(55,30);ctx.lineTo(55,-25);ctx.stroke();
+    for(let i=0;i<3;i++)for(let j=0;j<2;j++){ctx.fillStyle=(i+j)%2?c:'transparent';ctx.fillRect(55+i*8,-25+j*8,8,8)} ctx.strokeRect(55,-25,24,16)},
+  kart(ctx){ctx.beginPath();ctx.moveTo(-45,12);ctx.lineTo(45,12);ctx.lineTo(38,0);ctx.lineTo(-30,0);ctx.closePath();ctx.stroke();
+    ctx.beginPath();ctx.moveTo(-8,0);ctx.lineTo(-14,-22);ctx.lineTo(4,-22);ctx.stroke();
+    ctx.beginPath();ctx.arc(10,-12,4,0,7);ctx.stroke(); // Lenkrad
+    ctx.beginPath();ctx.arc(-22,-30,9,0,7);ctx.stroke(); // Kopf mit Helm
+    [[-32,20],[32,20]].forEach(([x,y])=>{ctx.beginPath();ctx.arc(x,y,11,0,7);ctx.stroke()})},
+  reifen(ctx){for(let i=0;i<3;i++){ctx.beginPath();ctx.ellipse(-20,22-i*18,26,9,0,0,7);ctx.stroke()}
+    ctx.beginPath();ctx.arc(34,8,22,0,7);ctx.stroke();ctx.beginPath();ctx.arc(34,8,9,0,7);ctx.stroke();
+    ctx.setLineDash([4,4]);ctx.beginPath();ctx.arc(34,8,16,0,7);ctx.stroke();ctx.setLineDash([])},
+  pokal(ctx){ctx.beginPath();ctx.moveTo(-22,-30);ctx.lineTo(22,-30);ctx.quadraticCurveTo(22,8,0,10);ctx.quadraticCurveTo(-22,8,-22,-30);ctx.stroke();
+    ctx.beginPath();ctx.arc(-26,-18,9,Math.PI*.5,Math.PI*1.5);ctx.stroke();ctx.beginPath();ctx.arc(26,-18,9,-Math.PI*.5,Math.PI*.5);ctx.stroke();
+    ctx.beginPath();ctx.moveTo(0,10);ctx.lineTo(0,22);ctx.moveTo(-16,30);ctx.lineTo(16,30);ctx.lineTo(12,22);ctx.lineTo(-12,22);ctx.closePath();ctx.stroke();
+    ctx.font='bold 16px ui-monospace,monospace';ctx.textAlign='center';ctx.fillText('1',0,-12)},
+  auto(ctx){ // flacher Formelwagen: Nase vorn rechts, Heckflügel links, offenes Cockpit
+    ctx.beginPath();ctx.moveTo(-46,6);ctx.lineTo(-46,-6);ctx.lineTo(-14,-8);ctx.lineTo(-6,-16);ctx.lineTo(10,-16);ctx.lineTo(16,-6);ctx.lineTo(58,2);ctx.lineTo(58,8);ctx.closePath();ctx.stroke();
+    ctx.beginPath();ctx.arc(2,-20,7,Math.PI,0);ctx.stroke(); // Helm
+    ctx.beginPath();ctx.moveTo(-58,-24);ctx.lineTo(-40,-24);ctx.moveTo(-50,-24);ctx.lineTo(-46,-6);ctx.stroke(); // Heckflügel
+    ctx.beginPath();ctx.moveTo(52,14);ctx.lineTo(66,14);ctx.stroke(); // Frontflügel
+    [[-34,10,13],[38,12,10]].forEach(([x,y,r])=>{ctx.beginPath();ctx.arc(x,y,r,0,7);ctx.stroke()})}
+};
+function drawIcon(ctx,name,x,y,scale,color,alpha=1){
+  ctx.save();ctx.translate(x,y);ctx.scale(scale,scale);ctx.globalAlpha=alpha;
+  ctx.strokeStyle=color;ctx.fillStyle=color;ctx.lineWidth=3/scale*1.2;ctx.lineJoin='round';ctx.lineCap='round';
+  ICONS[name](ctx,color);ctx.restore();
+}
+const DRAW = {
+  // step = aktueller Schritt (0-basiert), t = Fortschritt im Schritt 0..1
+  zeitstrahl(ctx,W,H,L,step,t,acc){
+    const muted=css('--muted'),text=css('--text'),line=css('--line'),card=css('--card');
+    const ev=L.events,n=ev.length,x0=30,x1=W-30,y=H-62;
+    const ease=x=>1-Math.pow(1-Math.min(1,x),3);
+    // Strahl wächst bis zum aktuellen Punkt
+    const px=i=>x0+(x1-x0)*(n===1?.5:i/(n-1));
+    ctx.lineWidth=3;ctx.strokeStyle=line;ctx.beginPath();ctx.moveTo(x0,y);ctx.lineTo(x1,y);ctx.stroke();
+    const end = step===0? x0 : px(step-1)+(px(step)-px(step-1))*ease(t*1.6);
+    ctx.strokeStyle=acc;ctx.beginPath();ctx.moveTo(x0,y);ctx.lineTo(Math.max(x0,step===0?x0+(px(0)-x0)*ease(t):end),y);ctx.stroke();
+    for(let i=0;i<=step&&i<n;i++){
+      const cur=i===step, a=cur?ease((t-.2)*2.5):1, r=cur?7+3*Math.sin(Math.min(1,t)*Math.PI):6;
+      if(a<=0)continue;
+      ctx.globalAlpha=a;
+      ctx.fillStyle=cur?acc:muted;ctx.beginPath();ctx.arc(px(i),y,r,0,7);ctx.fill();
+      ctx.fillStyle=card;ctx.beginPath();ctx.arc(px(i),y,2.5,0,7);ctx.fill();
+      pill(ctx,px(i),y-24,ev[i].year,cur?acc:line,cur?'#0b0f14':text,11);
+      ctx.fillStyle=cur?text:muted;ctx.font=`${cur?600:400} 12px system-ui,sans-serif`;ctx.textAlign='center';ctx.textBaseline='top';
+      ctx.fillText(ev[i].label,px(i),y+14);
+      ctx.globalAlpha=1;
+    }
+    // großes Symbol oben in der Mitte
+    const e=ev[Math.min(step,n-1)],a=ease(t*2.2);
+    drawIcon(ctx,e.icon,W/2,72,.85+.15*a,acc,a);
+    ctx.globalAlpha=a;pill(ctx,W/2,128,L.steps[step].k,color2(acc),text,12);ctx.globalAlpha=1;
+  }
+};
+function color2(c){const h=c.replace('#','');if(h.length!==6)return c;return `rgba(${parseInt(h.slice(0,2),16)},${parseInt(h.slice(2,4),16)},${parseInt(h.slice(4,6),16)},.22)`}
+
+/* =========================================================
+   LEKTIONS-PLAYER
+   ========================================================= */
+let player=null;
+const STEP_SEC=6;
+function makePlayer(L,canvas,onStep){
+  const ctx=canvas.getContext('2d');
+  const W=360,H=240,dpr=Math.max(1,devicePixelRatio||1);
+  canvas.width=W*dpr;canvas.height=H*dpr;ctx.scale(dpr,dpr);
+  const n=L.steps.length,total=n*STEP_SEC;
+  const p={T:0,playing:false,speed:1,last:0,step:-1,
+    draw(){
+      const s=Math.min(n-1,Math.floor(p.T/STEP_SEC)),t=(p.T-s*STEP_SEC)/STEP_SEC;
+      ctx.clearRect(0,0,W,H);
+      const acc=css(AREA_OF(L).acc);
+      DRAW[L.type](ctx,W,H,L,s,Math.min(1,t*1.4),acc);
+      if(s!==p.step){p.step=s;onStep(s)}
+      onStep.tick&&onStep.tick(p.T/total);
+    },
+    loop(ts){
+      if(!p.playing)return;
+      const dt=p.last?(ts-p.last)/1000:0;p.last=ts;
+      p.T=Math.min(total,p.T+dt*p.speed);
+      p.draw();
+      if(p.T>=total){p.playing=false;onStep.state&&onStep.state(false);return}
+      requestAnimationFrame(p.loop);
+    },
+    play(){if(p.T>=total)p.T=0;p.playing=true;p.last=0;onStep.state&&onStep.state(true);requestAnimationFrame(p.loop)},
+    pause(){p.playing=false;onStep.state&&onStep.state(false)},
+    seek(T){p.T=Math.max(0,Math.min(total-.001,T));p.draw()},
+    stop(){p.playing=false},
+    total,n
+  };
+  return p;
+}
+const AREA_OF = L => AREAS.find(a=>a.id===L.area);
+
+/* =========================================================
+   SEITEN
+   ========================================================= */
+const $main=document.getElementById('main'),$back=document.getElementById('back');
+let backTo=null;
+$back.onclick=()=>backTo&&backTo();
+function setAcc(a){document.body.style.setProperty('--acc',`var(${a?a.acc:'--blue'})`)}
+function lessonsOf(aid){return PLAN[aid].map((t,i)=>({id:aid+(i+1),title:t,ready:!!LESSONS[aid+(i+1)]}))}
+function areaCount(aid){const ls=lessonsOf(aid);return [ls.filter(l=>seen[l.id]).length,ls.length]}
+function stopPlayer(){if(player){player.stop();player=null}}
+
+function home(){
+  stopPlayer();setAcc(null);$back.hidden=true;backTo=null;
+  const best=store.get('best',null);
+  $main.innerHTML=`<h1>Schumacher & erfolgreiche Menschen</h1>
+  <p class="sub">Wie wurden sie so gut? Kurze Lektionen mit Zeitstrahl, Merksatz und Quiz.</p>
+  <div class="bento">${AREAS.map((a,i)=>{const [s,t]=areaCount(a.id);return `
+    <button class="tile ${i===0?'big':''}" style="--acc:var(${a.acc})" data-a="${a.id}">
+      <span class="ico">${a.ico}</span><span class="t">${a.title}</span><span class="d">${a.desc}</span>
+      <span class="bar"><i style="width:${s/t*100}%"></i></span><span class="cnt mono">${s}/${t}</span>
+    </button>`}).join('')}
+    <button class="tile" style="--acc:var(--gold)" id="qt"><span class="ico">🏆</span><span class="t">Quiz</span>
+      <span class="d">10 Fragen, gemischt</span><span class="cnt mono">Bestwert: ${best===null?'–':best+' Punkte'}</span></button>
+  </div>`;
+  $main.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>area(b.dataset.a));
+  document.getElementById('qt').onclick=quiz;
+  side();scrollTo(0,0);
+}
+
+function area(aid){
+  stopPlayer();const a=AREAS.find(x=>x.id===aid);setAcc(a);$back.hidden=false;backTo=home;
+  $main.innerHTML=`<h1>${a.ico} ${a.title}</h1><p class="sub">${a.desc}</p>
+  <div class="list">${lessonsOf(aid).map((l,i)=>`
+    <button class="lcard" data-l="${l.id}" ${l.ready?'':'disabled'}>
+      <div><div class="n mono">LEKTION ${i+1}</div><div class="lt">${l.title}</div></div>
+      ${l.ready?(seen[l.id]?'<span class="ok">✓</span>':''):'<span class="soon mono">BALD</span>'}
+    </button>`).join('')}</div>`;
+  $main.querySelectorAll('[data-l]:not([disabled])').forEach(b=>b.onclick=()=>lesson(b.dataset.l));
+  scrollTo(0,0);
+}
+
+function lesson(id){
+  stopPlayer();
+  const L=LESSONS[id],a=AREA_OF(L);setAcc(a);$back.hidden=false;backTo=()=>area(L.area);
+  seen[id]=true;store.set('seen',seen);
+  const ready=Object.keys(LESSONS);const idx=ready.indexOf(id);
+  $main.innerHTML=`<div class="n mono" style="color:var(--acc);font-size:12px;letter-spacing:.12em">${a.title.toUpperCase()} · LEKTION ${L.nr}</div>
+  <h1>${L.title}</h1>
+  <div class="player">
+    ${L.bild?`<figure class="photo"><img src="${L.bild.src}" alt="${L.title}"><figcaption>${L.bild.credit}</figcaption></figure>`:''}
+    <canvas id="cv" aria-label="Animation zur Lektion"></canvas>
+    <div class="ctrl">
+      <input type="range" id="sl" min="0" max="1000" value="0" aria-label="Spulen">
+      <button id="pp" aria-label="Abspielen">▶</button><button id="rs" aria-label="Neustart">↺</button>
+      <div class="steps">${L.steps.map((_,i)=>`<button data-s="${i}" class="mono">${i+1}</button>`).join('')}</div>
+      <div class="spd mono">${[.5,1,2].map(v=>`<button data-v="${v}" class="${v===1?'on':''}">${v===.5?'½':v}×</button>`).join('')}</div>
+    </div>
+    <div class="stepbox"><div class="k mono" id="sk"></div><p id="st"></p></div>
+  </div>
+  <div class="boxes">
+    <div class="box" style="--c:var(--blue)"><b>Was ist das?</b>${L.boxes.was}</div>
+    <div class="box" style="--c:var(--green)"><b>So ging’s</b>${L.boxes.wie}</div>
+    <div class="box" style="--c:var(--gold)"><b>Was bedeutet es?</b>${L.boxes.bed}</div>
+    <div class="box" style="--c:var(--red)"><b>Tipp</b>${L.boxes.tipp}</div>
+  </div>
+  <div class="merk">💡 ${L.merksatz}</div>
+  <div class="nav"><button id="pv" ${idx>0?'':'disabled'}>← Vorherige</button><button id="nx" ${idx<ready.length-1?'':'disabled'}>Nächste →</button></div>`;
+  const sk=document.getElementById('sk'),st=document.getElementById('st'),sl=document.getElementById('sl'),pp=document.getElementById('pp');
+  const onStep=s=>{sk.textContent=`SCHRITT ${s+1} / ${L.steps.length} · ${L.steps[s].k.toUpperCase()}`;st.textContent=L.steps[s].text;
+    $main.querySelectorAll('[data-s]').forEach(b=>b.classList.toggle('on',+b.dataset.s===s))};
+  onStep.tick=f=>{sl.value=Math.round(f*1000)};
+  onStep.state=on=>{pp.textContent=on?'❚❚':'▶';pp.setAttribute('aria-label',on?'Pause':'Abspielen')};
+  player=makePlayer(L,document.getElementById('cv'),onStep);
+  player.seek(0);
+  pp.onclick=()=>player.playing?player.pause():player.play();
+  document.getElementById('rs').onclick=()=>{player.seek(0);player.play()};
+  sl.oninput=()=>player.seek(sl.value/1000*player.total);
+  $main.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{player.seek(+b.dataset.s*STEP_SEC);if(!player.playing)player.play()});
+  $main.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{player.speed=+b.dataset.v;$main.querySelectorAll('[data-v]').forEach(x=>x.classList.toggle('on',x===b))});
+  if(idx>0)document.getElementById('pv').onclick=()=>lesson(ready[idx-1]);
+  if(idx<ready.length-1)document.getElementById('nx').onclick=()=>lesson(ready[idx+1]);
+  side();scrollTo(0,0);
+}
+
+/* ---------- Quiz ---------- */
+function quiz(){
+  stopPlayer();setAcc({acc:'--gold'});$back.hidden=false;backTo=home;
+  const qs=[...QUIZ].sort(()=>Math.random()-.5).slice(0,10);
+  let i=0,pts=0;const wrong=new Set();
+  const show=()=>{
+    if(i>=qs.length)return done();
+    const q=qs[i];
+    const order=q.o.map((t,k)=>({t,k})).sort(()=>Math.random()-.5);
+    $main.innerHTML=`<h1>Quiz</h1><p class="sub mono">FRAGE ${i+1} / ${qs.length} · ${pts} PUNKTE</p>
+      <div class="q">${q.pic?'<canvas id="qc" style="border-radius:12px;margin-bottom:10px"></canvas>':''}<b>${q.q}</b>
+      <div class="opts">${order.map(o=>`<button data-k="${o.k}">${o.t}</button>`).join('')}</div><div id="fb"></div></div>`;
+    if(q.pic){const c=document.getElementById('qc'),x=c.getContext('2d'),d=Math.max(1,devicePixelRatio||1);c.width=360*d;c.height=150*d;x.scale(d,d);drawIcon(x,q.pic,180,75,1.3,css('--gold'))}
+    $main.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{
+      const ok=+b.dataset.k===q.a;if(ok)pts++;else wrong.add(q.l);
+      $main.querySelectorAll('[data-k]').forEach(x=>{x.disabled=true;if(+x.dataset.k===q.a)x.classList.add('r');else if(x===b)x.classList.add('f')});
+      document.getElementById('fb').innerHTML=`<div class="fb"><b>${ok?'✓ Richtig':'✗ Leider falsch'}</b><br>${q.e}
+        <br><button class="link" id="gl">Zur Lektion: ${LESSONS[q.l].title}</button></div>
+        <div style="margin-top:12px"><button class="primary" id="nq">${i<qs.length-1?'Nächste Frage →':'Ergebnis'}</button></div>`;
+      document.getElementById('gl').onclick=()=>lesson(q.l);
+      document.getElementById('nq').onclick=()=>{i++;show()};
+    });
+  };
+  const done=()=>{
+    const best=Math.max(pts,store.get('best',0));store.set('best',best);
+    $main.innerHTML=`<h1>Ergebnis</h1><div class="q"><div class="mono" style="font-size:40px;font-weight:700;color:var(--acc)">${pts} / ${qs.length}</div>
+      <p>Bestwert: ${best} Punkte</p>
+      ${wrong.size?`<p><b>Zum Wiederholen:</b></p><div class="list">${[...wrong].map(l=>`<button class="lcard" data-l="${l}"><div class="lt">${LESSONS[l].title}</div></button>`).join('')}</div>`:'<p>Alles richtig – stark!</p>'}
+      <div class="nav"><button id="again">Noch einmal</button><button id="hm">Startseite</button></div></div>`;
+    $main.querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>lesson(b.dataset.l));
+    document.getElementById('again').onclick=quiz;document.getElementById('hm').onclick=home;
+  };
+  show();scrollTo(0,0);
+}
+
+/* ---------- Seitenleiste (PC) mit Suche ---------- */
+function side(){
+  const $s=document.getElementById('side');
+  if(!$s.dataset.init){
+    $s.dataset.init=1;
+    $s.innerHTML=`<input class="search" id="q" placeholder="Suchen …" aria-label="Lektionen suchen"><div id="sl2"></div>`;
+    document.getElementById('q').oninput=renderSide;
+  }
+  renderSide();
+}
+function renderSide(){
+  const f=(document.getElementById('q').value||'').toLowerCase();
+  document.getElementById('sl2').innerHTML=AREAS.map(a=>{
+    const ls=lessonsOf(a.id).filter(l=>!f||l.title.toLowerCase().includes(f)||a.title.toLowerCase().includes(f));
+    if(!ls.length)return '';
+    return `<div class="ar mono">${a.title.toUpperCase()}</div>`+ls.map(l=>`<button data-sl="${l.id}" ${l.ready?'':'disabled'}>${seen[l.id]?'✓ ':''}${l.title}</button>`).join('');
+  }).join('');
+  document.querySelectorAll('[data-sl]:not([disabled])').forEach(b=>b.onclick=()=>lesson(b.dataset.sl));
+}
+
+applyTheme();home();
+</script>
+</body>
+</html>
