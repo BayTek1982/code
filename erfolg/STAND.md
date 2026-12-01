@@ -9,6 +9,7 @@ Zuletzt bearbeitet: 01.12.2026
 - Bereich B komplett: B1–B5 (Ali, Serena Williams, Bolt, Nowitzki, Messi), 15 weitere Quizfragen (jetzt 34), 24 Symbole
 - Bereich C komplett: C1–C5 (Curie, Einstein, Bertha Benz, Edison, Karikó), 15 weitere Quizfragen (jetzt 49), 33 Symbole
 - Bereich D komplett: D1–D4 (Ford, Chanel, Jobs, Winfrey), 12 weitere Quizfragen (jetzt 61), 41 Symbole; Schattenseiten (Ford, Chanel, Jobs) kurz und sachlich erwähnt
+- Bereich E komplett: E1–E4 (Mandela, Malala, Gandhi, King), 12 weitere Quizfragen (jetzt 73), nur bestehende Symbole genutzt
 - Fehler behoben: Lektion startet jetzt beim Öffnen automatisch ab Schritt 1 (vorher stand das Video still und das erste Bild war leer)
 - Test Handy 390 px Dunkel + Hell, PC mit Suche, Quiz-Durchlauf, Weiter-Knöpfe A1→A6: ohne Fehler
 ## Entschieden (mit Grund)
@@ -17,13 +18,15 @@ Zuletzt bearbeitet: 01.12.2026
 - Weitere Lebensläufe nutzen dieselbe Zeichnungsart „zeitstrahl“ (nur Daten schreiben)
 - Schumachers Unfall 2013 nur kurz und respektvoll erwähnen, keine Spekulation zum Gesundheitszustand
 ## Offen / als Nächstes
-1. Bereich E Mut & Wandel (4 Lektionen: Mandela, Malala, Gandhi, King; Muster „zeitstrahl“, Sonnet mittel)
-2. Bereich F Erfolgsmuster (6 Lektionen)
-3. Danach, Test, Artefakt, kompassapps.de
+1. Bereich F Erfolgsmuster (6 Lektionen, Muster „zeitstrahl“)
+2. Test (Handy Dunkel/Hell, PC), dann Artefakt veröffentlichen
+3. Veröffentlichen auf kompassapps.de (Repo + DNS durch Tekin nötig)
+4. Fotos einsetzen, sobald Zugriff auf Wikimedia da ist
+5. Shorts und Vorlese-Stimme: nur auf Tekins PC möglich, Test, Artefakt, kompassapps.de
 4. Fotos einsetzen, sobald Zugriff auf Wikimedia da ist (oder Tekin Bilder liefert)
 4. Shorts: offen – Cloud-Sitzung, Video-Werkstatt nur auf Tekins PC
 ## Warten auf Tekin
-- Rückmeldung zu Bereich D
+- Rückmeldung zu Bereich E
 - PC wird erst für Shorts und Stimme gebraucht (Tekin war am 01.12. unterwegs)
 ## Verbrauch bisher
 - 01.12.2026 · Plan · Opus, hoch · klein (geschätzt, keine Messung in der Cloud möglich)
@@ -32,6 +35,7 @@ Zuletzt bearbeitet: 01.12.2026
 - 01.12.2026 · Bereich B + Test · Opus, hoch · ca. 10–15 % (geschätzt)
 - 01.12.2026 · Bereich C + Autostart-Fehler + Test · Opus, hoch · ca. 10–15 % (geschätzt)
 - 01.12.2026 · Bereich D + Test · Opus, hoch · ca. 10 % (geschätzt). Summe heute geschätzt 45–65 % des 5-Stunden-Fensters
+- 01.12.2026 · Bereich E + Test · Sonnet, mittel · ca. 5–10 % (geschätzt, Modell von Tekin umgestellt)
 ## Wo liegt was
 - App-Ordner: erfolg/ im Repo BayTek1982/code, Zweig ccr-c4199692-pffp1y
 ## Lektionsliste
