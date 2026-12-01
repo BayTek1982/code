@@ -2,6 +2,7 @@
 Zuletzt bearbeitet: 01.12.2026
 
 ## Fertig
+- Veröffentlichungs-Dateien bereit: manifest.json, sw.js (Service Worker, lädt Töne nicht vorab), icons/ (192/512/180 px, Pokal-Symbol), CNAME = erfolg.kompassapps.de
 - Plan bestätigt: 6 Bereiche, 30 Lektionen (siehe unten)
 - App-Gerüst (index.html): Startseite mit Kacheln, Bereichsseiten, Lektions-Player, Quiz, Hell/Dunkel/Auto, Fortschritt, PC-Seitenleiste mit Suche
 - Lektion A1 „Kart fahren in Kerpen“ fertig = Muster für Zeichnungsart „zeitstrahl“ (5 Schritte, 4 Infoboxen, Merksatz, 6 Quizfragen)
@@ -20,13 +21,14 @@ Zuletzt bearbeitet: 01.12.2026
 - Weitere Lebensläufe nutzen dieselbe Zeichnungsart „zeitstrahl“ (nur Daten schreiben)
 - Schumachers Unfall 2013 nur kurz und respektvoll erwähnen, keine Spekulation zum Gesundheitszustand
 ## Offen / als Nächstes
-1. Veröffentlichen auf kompassapps.de (Repo + DNS durch Tekin nötig, siehe unten)
-2. Fotos einsetzen, sobald Zugriff auf Wikimedia da ist
-3. Shorts und Vorlese-Stimme: nur auf Tekins PC möglich, Test, Artefakt, kompassapps.de
+1. Tekin legt leeres GitHub-Repo „erfolg“ und DNS-Eintrag an (Anleitung im Chat), meldet „erledigt“
+2. Danach: Push auf GitHub, GitHub Pages aktivieren, Anleitung für HTTPS/Pages-Einstellung geben
+3. Fotos einsetzen, sobald Zugriff auf Wikimedia da ist
+4. Shorts und Vorlese-Stimme: nur auf Tekins PC möglich, Test, Artefakt, kompassapps.de
 4. Fotos einsetzen, sobald Zugriff auf Wikimedia da ist (oder Tekin Bilder liefert)
 4. Shorts: offen – Cloud-Sitzung, Video-Werkstatt nur auf Tekins PC
 ## Warten auf Tekin
-- Tekin muss Repo + DNS für erfolg.kompassapps.de anlegen (Anleitung im Chat)
+- Tekin muss Repo „erfolg“ (GitHub, BayTek1982) + DNS-Eintrag (INWX) anlegen, dann „erledigt“ melden
 - PC wird erst für Shorts und Stimme gebraucht (Tekin war am 01.12. unterwegs)
 ## Verbrauch bisher
 - 01.12.2026 · Plan · Opus, hoch · klein (geschätzt, keine Messung in der Cloud möglich)
@@ -37,6 +39,7 @@ Zuletzt bearbeitet: 01.12.2026
 - 01.12.2026 · Bereich D + Test · Opus, hoch · ca. 10 % (geschätzt). Summe heute geschätzt 45–65 % des 5-Stunden-Fensters
 - 01.12.2026 · Bereich E + Test · Sonnet, mittel · ca. 5–10 % (geschätzt, Modell von Tekin umgestellt)
 - 01.12.2026 · Bereich F + Gesamttest · Sonnet, mittel · ca. 10 % (geschätzt)
+- 01.12.2026 · Veröffentlichungs-Dateien erstellt · Sonnet, mittel · ca. 5 % (geschätzt)
 ## Wo liegt was
 - App-Ordner: erfolg/ im Repo BayTek1982/code, Zweig ccr-c4199692-pffp1y
 ## Lektionsliste
