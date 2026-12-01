@@ -5,23 +5,26 @@ Zuletzt bearbeitet: 01.12.2026
 - Plan bestätigt: 6 Bereiche, 30 Lektionen (siehe unten)
 - App-Gerüst (index.html): Startseite mit Kacheln, Bereichsseiten, Lektions-Player, Quiz, Hell/Dunkel/Auto, Fortschritt, PC-Seitenleiste mit Suche
 - Lektion A1 „Kart fahren in Kerpen“ fertig = Muster für Zeichnungsart „zeitstrahl“ (5 Schritte, 4 Infoboxen, Merksatz, 6 Quizfragen)
-- Test Handy 390 px Dunkel + Hell, Quiz: ohne Fehler
+- Bereich A komplett: A1–A6 (Kerpen, Spa 1991, Benetton, Ferrari-Aufbau, Rekordjahre, Was wir lernen), 19 Quizfragen, 17 Symbole
+- Test Handy 390 px Dunkel + Hell, PC mit Suche, Quiz-Durchlauf, Weiter-Knöpfe A1→A6: ohne Fehler
 ## Entschieden (mit Grund)
 - Kurzname „erfolg“ → später erfolg.kompassapps.de (Vorschlag, noch nicht bestätigt)
 - Fotos: Tekin möchte Bilder. Nur frei lizenzierte Fotos (Wikimedia Commons) mit Bildzeile, weil die App später öffentlich wird. Platz dafür ist eingebaut (Feld „bild“ je Lektion). Zugriff auf Wikimedia hat Tekin für diese Cloud-Sitzung abgelehnt → Fotos noch offen
 - Weitere Lebensläufe nutzen dieselbe Zeichnungsart „zeitstrahl“ (nur Daten schreiben)
 - Schumachers Unfall 2013 nur kurz und respektvoll erwähnen, keine Spekulation zum Gesundheitszustand
 ## Offen / als Nächstes
-1. Tekins Ja zu Lektion A1 abwarten (Haltepunkt 2)
-2. Bereich A fertig (A2–A6, mit Sonnet), dann Haltepunkt 3
-3. Bereiche B–F, Test, Artefakt, kompassapps.de
+1. Tekins Ja zu Bereich A abwarten (Haltepunkt 3)
+2. Bereich B Sport-Legenden (5 Lektionen, Muster „zeitstrahl“, Sonnet mittel)
+3. Bereiche C–F, Test, Artefakt, kompassapps.de
 4. Fotos einsetzen, sobald Zugriff auf Wikimedia da ist (oder Tekin Bilder liefert)
 4. Shorts: offen – Cloud-Sitzung, Video-Werkstatt nur auf Tekins PC
 ## Warten auf Tekin
-- Rückmeldung zu Lektion A1 (Aussehen, Textlänge)
+- Rückmeldung zu Bereich A (Inhalt, Aussehen)
+- PC wird erst für Shorts und Stimme gebraucht (Tekin war am 01.12. unterwegs)
 ## Verbrauch bisher
 - 01.12.2026 · Plan · Opus, hoch · klein (geschätzt, keine Messung in der Cloud möglich)
 - 01.12.2026 · App-Gerüst + Lektion A1 + Test · Opus, hoch · ca. 5–10 % (geschätzt)
+- 01.12.2026 · Lektionen A2–A6 + Test · Opus, hoch (Tekin hat nicht umgestellt) · ca. 10–15 % (geschätzt)
 ## Wo liegt was
 - App-Ordner: erfolg/ im Repo BayTek1982/code, Zweig ccr-c4199692-pffp1y
 ## Lektionsliste
