@@ -2,9 +2,11 @@
 Zuletzt bearbeitet: 03.12.2026
 
 ## Fertig
-- Veröffentlicht: https://erfolg.kompassapps.de ist live (GitHub Pages, Repo BayTek1982/erfolg)
-- Fehler behoben: Canvas-Zeichnungen waren auf breiten Bildschirmen (PC, große Handys) verschwommen, weil die Leinwand immer mit fester 360×240-Auflösung gezeichnet und per CSS hochgezogen wurde. Jetzt misst die Leinwand ihre echte Anzeigegröße und zeichnet scharf, auch bei Fenstergröße-Änderung. Betrifft Lektions-Player und Quiz-Bilder.
-- Zweiter Fehler dabei entdeckt und behoben: Die Höhe wurde kurz über clientHeight gemessen, bevor die echte Größe gesetzt war – dabei griff kurz das Browser-Standardverhältnis (2:1 statt 3:2), was die Zeitleiste senkrecht staucht. Jetzt wird die Höhe immer direkt aus der Breite berechnet (festes Verhältnis 360:240). Getestet auf schmalem Handy, breitem PC und nach Fenstergröße-Änderung – passt überall.
+- Veröffentlicht: https://erfolg.kompassapps.de ist live (GitHub Pages, Repo BayTek1982/erfolg) – von Tekin bestätigt
+- Canvas-Schärfe-Fehler, drei Anläufe, jetzt endgültig gelöst und von Tekin bestätigt:
+  1. Ursache: feste 360×240-Auflösung wurde per CSS auf die volle Breite hochgezogen → unscharf auf breiten Bildschirmen.
+  2. Zwischenlösung (echte Anzeigegröße messen) brachte einen neuen Fehler: Höhe kurz über clientHeight gemessen, bevor die echte Größe gesetzt war → Zeitleiste senkrecht gestaucht.
+  3. Endgültig: Canvas misst GAR NICHTS mehr, sondern zeichnet immer fest mit Faktor 8 (2880×1920 bzw. 2880×1200 beim Quiz-Bild) und lässt den Browser per CSS herunterskalieren. Herunterskalieren bleibt immer scharf, unabhängig von Anzeigegröße, Gerät oder einer skalierenden Vorschau. Getestet inkl. künstlichem 1,8-fachem Zoom. Betrifft Lektions-Player und Quiz-Bild.
 - Veröffentlichungs-Dateien bereit: manifest.json, sw.js (Service Worker, lädt Töne nicht vorab), icons/ (192/512/180 px, Pokal-Symbol), CNAME = erfolg.kompassapps.de
 - Plan bestätigt: 6 Bereiche, 30 Lektionen (siehe unten)
 - App-Gerüst (index.html): Startseite mit Kacheln, Bereichsseiten, Lektions-Player, Quiz, Hell/Dunkel/Auto, Fortschritt, PC-Seitenleiste mit Suche
@@ -19,8 +21,8 @@ Zuletzt bearbeitet: 03.12.2026
 - Fehler behoben: Lektion startet jetzt beim Öffnen automatisch ab Schritt 1 (vorher stand das Video still und das erste Bild war leer)
 - Test Handy 390 px Dunkel + Hell, PC mit Suche, Quiz-Durchlauf, Weiter-Knöpfe A1→A6: ohne Fehler
 ## Entschieden (mit Grund)
-- Kurzname „erfolg“ → später erfolg.kompassapps.de (Vorschlag, noch nicht bestätigt)
-- Fotos: Tekin möchte Bilder. Nur frei lizenzierte Fotos (Wikimedia Commons) mit Bildzeile, weil die App später öffentlich wird. Platz dafür ist eingebaut (Feld „bild“ je Lektion). Zugriff auf Wikimedia hat Tekin für diese Cloud-Sitzung abgelehnt → Fotos noch offen
+- Kurzname „erfolg“ → erfolg.kompassapps.de (veröffentlicht, läuft)
+- Fotos: Tekin möchte Bilder. Nur frei lizenzierte Fotos (Wikimedia Commons) mit Bildzeile, weil die App öffentlich ist. Platz dafür ist eingebaut (Feld „bild“ je Lektion). Zugriff auf Wikimedia hat Tekin für die Cloud-Sitzung bisher abgelehnt → Fotos noch offen
 - Weitere Lebensläufe nutzen dieselbe Zeichnungsart „zeitstrahl“ (nur Daten schreiben)
 - Schumachers Unfall 2013 nur kurz und respektvoll erwähnen, keine Spekulation zum Gesundheitszustand
 ## Offen / als Nächstes
@@ -40,6 +42,7 @@ Zuletzt bearbeitet: 03.12.2026
 - 01.12.2026 · Bereich E + Test · Sonnet, mittel · ca. 5–10 % (geschätzt, Modell von Tekin umgestellt)
 - 01.12.2026 · Bereich F + Gesamttest · Sonnet, mittel · ca. 10 % (geschätzt)
 - 01.12.2026 · Veröffentlichungs-Dateien erstellt · Sonnet, mittel · ca. 5 % (geschätzt)
+- 03.12.2026 · Veröffentlichen (Repo, Pages) + 3 Anläufe Canvas-Schärfe-Fehler + Tests · Sonnet, mittel · ca. 15–20 % (geschätzt)
 ## Wo liegt was
 - Entwicklungs-Ordner: erfolg/ im Repo BayTek1982/code, Zweig ccr-c4199692-pffp1y
 - Veröffentlicht: Repo BayTek1982/erfolg (Branch main), live unter https://erfolg.kompassapps.de (GitHub Pages)
