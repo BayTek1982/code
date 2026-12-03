@@ -4,6 +4,7 @@ Zuletzt bearbeitet: 03.12.2026
 ## Fertig
 - Veröffentlicht: https://erfolg.kompassapps.de ist live (GitHub Pages, Repo BayTek1982/erfolg)
 - Fehler behoben: Canvas-Zeichnungen waren auf breiten Bildschirmen (PC, große Handys) verschwommen, weil die Leinwand immer mit fester 360×240-Auflösung gezeichnet und per CSS hochgezogen wurde. Jetzt misst die Leinwand ihre echte Anzeigegröße und zeichnet scharf, auch bei Fenstergröße-Änderung. Betrifft Lektions-Player und Quiz-Bilder.
+- Zweiter Fehler dabei entdeckt und behoben: Die Höhe wurde kurz über clientHeight gemessen, bevor die echte Größe gesetzt war – dabei griff kurz das Browser-Standardverhältnis (2:1 statt 3:2), was die Zeitleiste senkrecht staucht. Jetzt wird die Höhe immer direkt aus der Breite berechnet (festes Verhältnis 360:240). Getestet auf schmalem Handy, breitem PC und nach Fenstergröße-Änderung – passt überall.
 - Veröffentlichungs-Dateien bereit: manifest.json, sw.js (Service Worker, lädt Töne nicht vorab), icons/ (192/512/180 px, Pokal-Symbol), CNAME = erfolg.kompassapps.de
 - Plan bestätigt: 6 Bereiche, 30 Lektionen (siehe unten)
 - App-Gerüst (index.html): Startseite mit Kacheln, Bereichsseiten, Lektions-Player, Quiz, Hell/Dunkel/Auto, Fortschritt, PC-Seitenleiste mit Suche
