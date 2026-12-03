@@ -1,7 +1,9 @@
 # Stand: Kompass Erfolg – Schumacher und erfolgreiche Menschen der Welt
-Zuletzt bearbeitet: 01.12.2026
+Zuletzt bearbeitet: 03.12.2026
 
 ## Fertig
+- Veröffentlicht: https://erfolg.kompassapps.de ist live (GitHub Pages, Repo BayTek1982/erfolg)
+- Fehler behoben: Canvas-Zeichnungen waren auf breiten Bildschirmen (PC, große Handys) verschwommen, weil die Leinwand immer mit fester 360×240-Auflösung gezeichnet und per CSS hochgezogen wurde. Jetzt misst die Leinwand ihre echte Anzeigegröße und zeichnet scharf, auch bei Fenstergröße-Änderung. Betrifft Lektions-Player und Quiz-Bilder.
 - Veröffentlichungs-Dateien bereit: manifest.json, sw.js (Service Worker, lädt Töne nicht vorab), icons/ (192/512/180 px, Pokal-Symbol), CNAME = erfolg.kompassapps.de
 - Plan bestätigt: 6 Bereiche, 30 Lektionen (siehe unten)
 - App-Gerüst (index.html): Startseite mit Kacheln, Bereichsseiten, Lektions-Player, Quiz, Hell/Dunkel/Auto, Fortschritt, PC-Seitenleiste mit Suche
@@ -21,15 +23,12 @@ Zuletzt bearbeitet: 01.12.2026
 - Weitere Lebensläufe nutzen dieselbe Zeichnungsart „zeitstrahl“ (nur Daten schreiben)
 - Schumachers Unfall 2013 nur kurz und respektvoll erwähnen, keine Spekulation zum Gesundheitszustand
 ## Offen / als Nächstes
-1. Tekin legt leeres GitHub-Repo „erfolg“ und DNS-Eintrag an (Anleitung im Chat), meldet „erledigt“
-2. Danach: Push auf GitHub, GitHub Pages aktivieren, Anleitung für HTTPS/Pages-Einstellung geben
-3. Fotos einsetzen, sobald Zugriff auf Wikimedia da ist
-4. Shorts und Vorlese-Stimme: nur auf Tekins PC möglich, Test, Artefakt, kompassapps.de
-4. Fotos einsetzen, sobald Zugriff auf Wikimedia da ist (oder Tekin Bilder liefert)
-4. Shorts: offen – Cloud-Sitzung, Video-Werkstatt nur auf Tekins PC
+1. Fotos einsetzen, sobald Zugriff auf Wikimedia da ist (oder Tekin liefert eigene Bilder)
+2. Shorts (YouTube) und Reels (Instagram) aus den Lektionen bauen – braucht Tekins PC
+3. Vorlese-Stimme in der App – optional, auf Wunsch, braucht Tekins PC
 ## Warten auf Tekin
-- Tekin muss Repo „erfolg“ (GitHub, BayTek1982) + DNS-Eintrag (INWX) anlegen, dann „erledigt“ melden
-- PC wird erst für Shorts und Stimme gebraucht (Tekin war am 01.12. unterwegs)
+- Keine offene Frage im Moment
+- PC wird erst für Shorts und Stimme gebraucht
 ## Verbrauch bisher
 - 01.12.2026 · Plan · Opus, hoch · klein (geschätzt, keine Messung in der Cloud möglich)
 - 01.12.2026 · App-Gerüst + Lektion A1 + Test · Opus, hoch · ca. 5–10 % (geschätzt)
@@ -41,7 +40,8 @@ Zuletzt bearbeitet: 01.12.2026
 - 01.12.2026 · Bereich F + Gesamttest · Sonnet, mittel · ca. 10 % (geschätzt)
 - 01.12.2026 · Veröffentlichungs-Dateien erstellt · Sonnet, mittel · ca. 5 % (geschätzt)
 ## Wo liegt was
-- App-Ordner: erfolg/ im Repo BayTek1982/code, Zweig ccr-c4199692-pffp1y
+- Entwicklungs-Ordner: erfolg/ im Repo BayTek1982/code, Zweig ccr-c4199692-pffp1y
+- Veröffentlicht: Repo BayTek1982/erfolg (Branch main), live unter https://erfolg.kompassapps.de (GitHub Pages)
 ## Lektionsliste
 A Michael Schumacher: Kart in Kerpen · Debüt Spa 1991 · Titel mit Benetton 1994/95 · Ferrari-Neuaufbau 1996–99 · Rekordjahre 2000–04 · Was wir von ihm lernen
 B Sport-Legenden: Muhammad Ali · Serena Williams · Usain Bolt · Dirk Nowitzki · Lionel Messi

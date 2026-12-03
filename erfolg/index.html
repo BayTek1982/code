@@ -1125,8 +1125,17 @@ let player=null;
 const STEP_SEC=6;
 function makePlayer(L,canvas,onStep){
   const ctx=canvas.getContext('2d');
-  const W=360,H=240,dpr=Math.max(1,devicePixelRatio||1);
-  canvas.width=W*dpr;canvas.height=H*dpr;ctx.scale(dpr,dpr);
+  const W=360,H=240;
+  // Leinwand in ihrer WIRKLICHEN Anzeigegröße zeichnen (sonst wird sie auf
+  // breiten Bildschirmen hochskaliert und verschwommen). Bei Größenänderung
+  // (Fenster, Handydrehung) neu einrichten.
+  function fit(){
+    const dpr=Math.max(1,devicePixelRatio||1);
+    const cw=canvas.clientWidth||W, ch=canvas.clientHeight||(cw*H/W);
+    canvas.width=Math.round(cw*dpr);canvas.height=Math.round(ch*dpr);
+    ctx.setTransform(cw/W*dpr,0,0,cw/W*dpr,0,0);
+    p.draw();
+  }
   const n=L.steps.length,total=n*STEP_SEC;
   const p={T:0,playing:false,speed:1,last:0,step:-1,
     draw(){
@@ -1148,9 +1157,11 @@ function makePlayer(L,canvas,onStep){
     play(){if(p.T>=total)p.T=0;p.playing=true;p.last=0;onStep.state&&onStep.state(true);requestAnimationFrame(p.loop)},
     pause(){p.playing=false;onStep.state&&onStep.state(false)},
     seek(T){p.T=Math.max(0,Math.min(total-.001,T));p.draw()},
-    stop(){p.playing=false},
+    stop(){p.playing=false;window.removeEventListener('resize',fit)},
     total,n
   };
+  fit();
+  window.addEventListener('resize',fit);
   return p;
 }
 const AREA_OF = L => AREAS.find(a=>a.id===L.area);
@@ -1251,7 +1262,7 @@ function quiz(){
     $main.innerHTML=`<h1>Quiz</h1><p class="sub mono">FRAGE ${i+1} / ${qs.length} · ${pts} PUNKTE</p>
       <div class="q">${q.pic?'<canvas id="qc" style="border-radius:12px;margin-bottom:10px"></canvas>':''}<b>${q.q}</b>
       <div class="opts">${order.map(o=>`<button data-k="${o.k}">${o.t}</button>`).join('')}</div><div id="fb"></div></div>`;
-    if(q.pic){const c=document.getElementById('qc'),x=c.getContext('2d'),d=Math.max(1,devicePixelRatio||1);c.width=360*d;c.height=150*d;x.scale(d,d);drawIcon(x,q.pic,180,75,1.3,css('--gold'))}
+    if(q.pic){const c=document.getElementById('qc'),x=c.getContext('2d'),d=Math.max(1,devicePixelRatio||1),cw=c.clientWidth||360,ch=cw*150/360;c.width=Math.round(cw*d);c.height=Math.round(ch*d);x.setTransform(cw/360*d,0,0,cw/360*d,0,0);drawIcon(x,q.pic,180,75,1.3,css('--gold'))}
     $main.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{
       const ok=+b.dataset.k===q.a;if(ok)pts++;else wrong.add(q.l);
       $main.querySelectorAll('[data-k]').forEach(x=>{x.disabled=true;if(+x.dataset.k===q.a)x.classList.add('r');else if(x===b)x.classList.add('f')});
