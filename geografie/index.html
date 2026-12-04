@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kompass Geografie</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: ruhig, klar, für Schüler – Kompass Dark (Terminal-/Fintech-Look)
+   IDEA: ein Kompass-Instrument; jede Lektion ist ein kleines Video
+   PICTURE: Canvas-Animation pro Lektion, groß oben
+   COLOUR+TYPE: tiefes Blau-Schwarz, eine Akzentfarbe pro Bereich; JetBrains Mono Überschriften, Inter Text
+   LAYOUT: Handy zuerst, Bento-Kacheln; ab 900px Seitenleiste mit Suche */
+:root{--bg:#0a0e16;--bg2:#0f1520;--card:#131a27;--card2:#1a2334;--line:#26324a;--ink:#e8eef8;--mut:#8b98ae;
+--blue:#4da3ff;--orange:#ff8a3d;--teal:#2dd4bf;--green:#4ade80;--gold:#f5c542;--red:#ff5d6c;--mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;color-scheme:dark}
+:root[data-theme=light]{--bg:#f3f5f9;--bg2:#e9edf4;--card:#ffffff;--card2:#eef2f8;--line:#d3dbe8;--ink:#0f1726;--mut:#5a6880;
+--blue:#1f6fd1;--orange:#d9621a;--teal:#0f9488;--green:#16a34a;--gold:#b7860b;--red:#dc2f45;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+h1,h2,h3,.mono{font-family:var(--mono);letter-spacing:-.01em}
+header{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:10px;padding:10px max(4vw,14px);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.logo{font-family:var(--mono);font-weight:700;font-size:15px;display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);margin-right:auto}
+.logo b{color:var(--blue)}.logo span{white-space:nowrap}
+@media(max-width:430px){.tw{display:none}.seg button{padding:6px 11px;font-size:15px}.logo{font-size:14px}}
+.seg{display:flex;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:3px}
+.seg button{border:0;background:none;border-radius:9px;padding:6px 9px;font-size:13px;min-height:36px;white-space:nowrap}
+.seg button.on{background:var(--card2);color:var(--blue);font-weight:600}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr);max-width:1240px;margin:0 auto}
+aside{display:none}
+main{padding:18px max(4vw,14px) 60px}
+@media(min-width:900px){.wrap{grid-template-columns:270px minmax(0,1fr)}
+aside{display:block;position:sticky;top:58px;height:calc(100vh - 58px);overflow:auto;padding:18px 14px;border-right:1px solid var(--line)}}
+aside input{width:100%;font-size:16px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+aside h4{font:700 12px var(--mono);color:var(--mut);margin:18px 0 6px}
+aside a{display:block;padding:6px 8px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+aside a:hover{background:var(--card)}aside a.todo{color:var(--mut)}
+h1{font-size:clamp(26px,5vw,38px);line-height:1.08;margin:6px 0 6px;text-wrap:balance}
+.sub{color:var(--mut);margin:0 0 18px;max-width:62ch}
+.bento{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.tile{position:relative;text-align:left;border:1px solid var(--line);background:linear-gradient(160deg,color-mix(in srgb,var(--ac) 16%,var(--card)),var(--card) 60%);border-radius:20px;padding:18px;min-height:170px;display:flex;flex-direction:column;gap:6px;overflow:hidden}
+.tile:hover{border-color:var(--ac)}
+.tile .ic{font-size:40px;line-height:1}
+.tile h3{margin:6px 0 0;font-size:18px}
+.tile p{margin:0;color:var(--mut);font-size:14px}
+.bar{margin-top:auto;display:flex;align-items:center;gap:10px;font:600 12px var(--mono);color:var(--mut)}
+.bar i{flex:1;height:6px;border-radius:4px;background:var(--card2);overflow:hidden}
+.bar i b{display:block;height:100%;background:var(--ac);border-radius:4px}
+.back{border:1px solid var(--line);background:var(--card);border-radius:10px;padding:8px 12px;min-height:40px;font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:12px;margin-top:16px}
+.lc{text-align:left;border:1px solid var(--line);background:var(--card);border-radius:16px;padding:14px 16px;min-height:96px;display:flex;flex-direction:column;gap:4px}
+.lc small{font:700 11px var(--mono);color:var(--ac)}
+.lc span{font-weight:600}
+.lc em{font-style:normal;color:var(--mut);font-size:13px}
+.lc.done small::after{content:"  ✓";color:var(--green)}
+.lc[disabled]{opacity:.55;cursor:default}
+.kicker{font:700 12px var(--mono);color:var(--ac)}
+.player{max-width:820px;background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;margin-top:12px}
+.stage{position:relative;aspect-ratio:4/3;max-height:62vh;margin:0 auto;background:radial-gradient(circle at 50% 45%,var(--card2),var(--bg2))}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%}
+.ctrl{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 12px;border-top:1px solid var(--line)}
+.ctrl button{border:1px solid var(--line);background:var(--card2);border-radius:10px;min-width:44px;min-height:44px;padding:0 10px}
+.ctrl input[type=range]{flex:1 1 140px;accent-color:var(--ac);height:44px}
+.steps{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 12px}
+.steps button{border:1px solid var(--line);background:var(--card2);border-radius:999px;min-width:40px;min-height:40px;font:600 13px var(--mono)}
+.steps button.on{background:var(--ac);color:#06101c;border-color:var(--ac)}
+.steptext{padding:14px 16px;border-top:1px solid var(--line)}
+.steptext small{font:700 12px var(--mono);color:var(--ac)}
+.steptext p{margin:4px 0 0;font-size:17px;max-width:68ch}
+.merk{margin:14px 0;border:1px dashed var(--ac);border-radius:14px;padding:12px 14px;font-weight:600}
+.merk small{display:block;font:700 11px var(--mono);color:var(--ac)}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:12px}
+.ib{border-radius:14px;padding:14px;border:1px solid color-mix(in srgb,var(--c) 45%,var(--line));background:color-mix(in srgb,var(--c) 9%,var(--card))}
+.ib h3{margin:0 0 4px;font-size:14px;color:var(--c)}
+.ib p{margin:0;font-size:15px}
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:18px}
+.nav button{flex:1;border:1px solid var(--line);background:var(--card);border-radius:12px;min-height:48px;padding:8px 12px}
+.nav button[disabled]{opacity:.4;cursor:default}
+.q{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;margin-top:12px}
+.q canvas{display:block;width:min(100%,260px);aspect-ratio:1;margin:0 auto 10px;background:var(--card2);border-radius:16px}
+.q h2{font-size:19px;margin:6px 0 14px;font-family:Inter,system-ui,sans-serif}
+.opts{display:grid;gap:8px}
+.opts button{text-align:left;border:1px solid var(--line);background:var(--card2);border-radius:12px;min-height:48px;padding:10px 14px}
+.opts button.ok{border-color:var(--green);background:color-mix(in srgb,var(--green) 18%,var(--card2))}
+.opts button.no{border-color:var(--red);background:color-mix(in srgb,var(--red) 18%,var(--card2))}
+.fb{margin-top:12px;padding:12px 14px;border-radius:12px;background:var(--card2)}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.btn{border:1px solid var(--ac,var(--blue));background:var(--ac,var(--blue));color:#06101c;font-weight:600;border-radius:12px;min-height:46px;padding:8px 16px}
+.btn.ghost{background:transparent;color:var(--ink)}
+.big{font:700 clamp(40px,10vw,64px) var(--mono);color:var(--ac)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="#"><span>🧭</span><span>KOMPASS <b>GEOGRAFIE</b></span></a>
+  <div class="seg" id="theme" role="group" aria-label="Farbschema">
+    <button data-m="dark" aria-label="Dunkel">☾<span class="tw"> Dunkel</span></button><button data-m="light" aria-label="Hell">☀<span class="tw"> Hell</span></button><button data-m="auto" aria-label="Auto">◐<span class="tw"> Auto</span></button>
+  </div>
+</header>
+<div class="wrap">
+  <aside id="side"><input id="search" type="search" placeholder="Lektion suchen …" aria-label="Lektion suchen"><div id="sidelist"></div></aside>
+  <main id="main"></main>
+</div>
+<script>
+{
+/* ---------- Bereiche ---------- */
+const AREAS=[
+ {id:'karten',name:'Karten & Orientierung',icon:'🧭',c:'blue',desc:'Himmelsrichtungen, Gradnetz, Maßstab, Höhenlinien und Zeitzonen.'},
+ {id:'erde',name:'Planet Erde',icon:'🌋',c:'orange',desc:'Schalenbau, Plattentektonik, Vulkane, Erdbeben und Gebirge.'},
+ {id:'klima',name:'Klima & Wetter',icon:'⛅',c:'teal',desc:'Jahreszeiten, Klimazonen, Klimadiagramme und Wasserkreislauf.'},
+ {id:'land',name:'Landschaften & Gewässer',icon:'🏞️',c:'green',desc:'Flüsse, Gletscher, Ebbe und Flut, Wüsten und Regenwald.'},
+ {id:'mensch',name:'Mensch & Raum',icon:'🏙️',c:'gold',desc:'Bevölkerung, Städte, Landwirtschaft und Klimawandel.'}
+];
+
+/* ---------- Zeichen-Hilfen (Canvas, 400 × 300) ---------- */
+const W=400,H=300;
+const ease=x=>x<=0?0:x>=1?1:1-(1-x)**3;
+const seg=(p,a,b)=>ease((p-a)/(b-a));
+function rr(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
+function pill(c,x,y,txt,col,C,al=1,size=12){if(al<=0)return;c.save();c.globalAlpha*=al;c.font=`700 ${size}px ${C.mono}`;
+ const w=c.measureText(txt).width+16,h=size+11;x=Math.max(w/2+4,Math.min(W-w/2-4,x));
+ rr(c,x-w/2,y-h/2,w,h,h/2);c.fillStyle=C.card;c.fill();c.lineWidth=1.5;c.strokeStyle=col;c.stroke();
+ c.fillStyle=col;c.textAlign='center';c.textBaseline='middle';c.fillText(txt,x,y+1);c.restore()}
+function arrow(c,x1,y1,x2,y2,col,w=3,head=10){const a=Math.atan2(y2-y1,x2-x1),l=Math.hypot(x2-x1,y2-y1);if(l<1)return;
+ c.save();c.strokeStyle=col;c.fillStyle=col;c.lineWidth=w;c.lineCap='round';c.beginPath();c.moveTo(x1,y1);
+ c.lineTo(x2-Math.cos(a)*head*.6,y2-Math.sin(a)*head*.6);c.stroke();c.beginPath();c.moveTo(x2,y2);
+ c.lineTo(x2-head*Math.cos(a-.45),y2-head*Math.sin(a-.45));c.lineTo(x2-head*Math.cos(a+.45),y2-head*Math.sin(a+.45));c.closePath();c.fill();c.restore()}
+function circle(c,x,y,r,fill,stroke,lw=2){c.beginPath();c.arc(x,y,r,0,Math.PI*2);if(fill){c.fillStyle=fill;c.fill()}if(stroke){c.lineWidth=lw;c.strokeStyle=stroke;c.stroke()}}
+function sun(c,x,y,r,C,al=1){c.save();c.globalAlpha*=al;c.strokeStyle=C.gold;c.lineWidth=2;
+ for(let i=0;i<8;i++){const a=i*Math.PI/4;c.beginPath();c.moveTo(x+Math.cos(a)*(r+3),y+Math.sin(a)*(r+3));c.lineTo(x+Math.cos(a)*(r+8),y+Math.sin(a)*(r+8));c.stroke()}
+ circle(c,x,y,r,C.gold);c.restore()}
+/* Windrose: Haupt- und Nebenrichtungen; sh = Anteil sichtbar je Teil */
+function needle(c,x,y,len,ang,C){c.save();c.translate(x,y);c.rotate(ang);
+ c.beginPath();c.moveTo(0,-len);c.lineTo(len*.16,0);c.lineTo(-len*.16,0);c.closePath();c.fillStyle=C.red;c.fill();
+ c.beginPath();c.moveTo(0,len);c.lineTo(len*.16,0);c.lineTo(-len*.16,0);c.closePath();c.fillStyle=C.mut;c.fill();
+ circle(c,0,0,len*.09,C.ink);c.restore()}
+
+/* ---------- Lektionen (einzige Quelle für App, Shorts und Stimme) ---------- */
+const LESSONS=[
+{id:'himmelsrichtungen',area:'karten',title:'Himmelsrichtungen und Kompass',short:'Norden, Osten, Süden, Westen – und wie du sie findest.',
+ steps:[
+  {t:'Auf fast jeder Karte ist Norden oben und Süden unten. Norden und Süden liegen sich genau gegenüber.',d:7000},
+  {t:'Osten liegt rechts, Westen links. Im Uhrzeigersinn heißt die Reihenfolge N – O – S – W. Merksatz: „Nie Ohne Seife Waschen“.',d:8500},
+  {t:'Zwischen den vier Haupthimmelsrichtungen liegen die Nebenhimmelsrichtungen: Nordosten (NO), Südosten (SO), Südwesten (SW) und Nordwesten (NW).',d:8500},
+  {t:'Die Sonne hilft dir beim Orientieren: Sie geht im Osten auf, steht mittags im Süden und geht im Westen unter. So ist es bei uns auf der Nordhalbkugel.',d:9500},
+  {t:'Ein Kompass zeigt dir Norden. Seine Nadel ist ein kleiner Magnet und richtet sich nach dem Magnetfeld der Erde aus. Die rote Spitze zeigt nach Norden.',d:9000},
+  {t:'Karte einnorden: Lege den Kompass auf die Karte und drehe die Karte, bis ihr Nordpfeil in dieselbe Richtung zeigt wie die Nadel. Jetzt passt die Karte zur Landschaft.',d:9500}
+ ],
+ merk:'Nie Ohne Seife Waschen – Norden, Osten, Süden, Westen im Uhrzeigersinn.',
+ info:{was:'Himmelsrichtungen sagen dir, in welche Richtung etwas liegt. Es gibt vier Haupt- und vier Nebenhimmelsrichtungen.',
+  wie:'Auf Karten ist Norden oben. Draußen helfen dir ein Kompass, der Stand der Sonne oder die Kompass-App im Handy.',
+  bed:'Mit Himmelsrichtungen kannst du Wege beschreiben, Karten lesen und dich in fremder Umgebung zurechtfinden.',
+  tipp:'Auf der Südhalbkugel steht die Sonne mittags im Norden. Und: Der magnetische Nordpol liegt nicht genau am geografischen Nordpol – der Kompass weicht deshalb etwas ab.'},
+ draw(c,S,C,step){
+  const cx=200,cy=140;
+  if(step<=3){
+   const k=1-.42*seg(S(3),0,.25);          // Windrose schrumpft für die Sonnenbahn
+   const neb=seg(S(2),0,.4)*(1-seg(S(3),0,.2));
+   c.save();c.translate(cx,cy);c.scale(k,k);
+   const ring=seg(S(0),0,.25);
+   c.globalAlpha=ring;circle(c,0,0,90,null,C.line,2);circle(c,0,0,4,C.ink);c.globalAlpha=1;
+   if(neb>0){c.save();c.globalAlpha=neb;[['NO',1,-1],['SO',1,1],['SW',-1,1],['NW',-1,-1]].forEach(([t,sx,sy])=>{
+     arrow(c,0,0,sx*48,sy*48,C.mut,2,8)});c.restore()}
+   const n=seg(S(0),.1,.45),s=seg(S(0),.35,.7),o=seg(S(1),0,.3),w=seg(S(1),.2,.5);
+   arrow(c,0,0,0,-90*n,C.red,4);arrow(c,0,0,0,90*s,C.ink,4);arrow(c,0,0,90*o,0,C.ink,4);arrow(c,0,0,-90*w,0,C.ink,4);
+   c.restore();
+   if(neb>0)[['NO',1,-1],['SO',1,1],['SW',-1,1],['NW',-1,-1]].forEach(([t,sx,sy])=>pill(c,cx+sx*62*k,cy+sy*62*k,t,C.mut,C,neb,11));
+   const big=k>.8, lab=(a,b)=>big?a:b;
+   pill(c,cx,cy-108*k,lab('N · Norden','N'),C.red,C,n,big?13:12);
+   pill(c,cx,cy+108*k,lab('S · Süden','S'),C.ink,C,s,big?13:12);
+   pill(c,cx+112*k+(big?18:0),cy,lab('O · Osten','O'),C.ink,C,o,big?13:12);
+   pill(c,cx-112*k-(big?18:0),cy,lab('W · Westen','W'),C.ink,C,w,big?13:12);
+   const ms=seg(S(1),.45,.7)*(1-seg(S(3),0,.15));
+   pill(c,200,286,'Nie · Ohne · Seife · Waschen',C.ac,C,ms,12);
+   if(step===3){const p=S(3),R=115;
+    const arcA=seg(p,.15,.3);c.save();c.globalAlpha=arcA;c.setLineDash([4,6]);c.strokeStyle=C.gold;c.lineWidth=2;
+    c.beginPath();c.arc(cx,cy,R,0,Math.PI);c.stroke();c.restore();
+    const m=seg(p,.25,.75),a=m*Math.PI;           // Osten (0) → Süden → Westen (π)
+    sun(c,cx+Math.cos(a)*R,cy+Math.sin(a)*R,10,C,arcA);
+    pill(c,332,98,'Aufgang · Osten',C.gold,C,seg(p,.2,.3));
+    pill(c,200,286,'Mittag · Süden',C.gold,C,seg(p,.45,.55));
+    pill(c,68,98,'Untergang · Westen',C.gold,C,seg(p,.7,.8))}
+  } else {
+   const f=seg(S(4),0,.15), p5=S(5);
+   const kc=1-.45*seg(p5,0,.2), r=95*kc, ccy=cy+8;
+   if(step===5){                                    // Karte unter dem Kompass
+    const rot=-.6*(1-seg(p5,.25,.65)), ma=seg(p5,.05,.25);
+    c.save();c.globalAlpha=ma;c.translate(cx,ccy);c.rotate(rot);
+    rr(c,-130,-90,260,180,10);c.fillStyle=C.card2;c.fill();c.strokeStyle=C.line;c.lineWidth=2;c.stroke();
+    c.strokeStyle=C.line;c.lineWidth=1;for(let x=-130;x<=130;x+=52){c.beginPath();c.moveTo(x,-90);c.lineTo(x,90);c.stroke()}
+    for(let y=-90;y<=90;y+=45){c.beginPath();c.moveTo(-130,y);c.lineTo(130,y);c.stroke()}
+    c.strokeStyle=C.blue;c.lineWidth=4;c.beginPath();c.moveTo(-130,40);c.bezierCurveTo(-60,10,-20,80,40,50);c.bezierCurveTo(80,30,100,-30,130,-50);c.stroke();
+    c.fillStyle=C.green;c.globalAlpha*=.5;circle(c,-20,-52,20,C.green);c.globalAlpha=ma;
+    arrow(c,-108,-40,-108,-80,C.red,3,9);c.fillStyle=C.red;c.font=`700 13px ${C.mono}`;c.textAlign='center';c.fillText('N',-108,-26);
+    c.restore();
+    pill(c,200,24,seg(p5,.65,.75)>0?'Karte eingenordet ✓':'Karte drehen …',seg(p5,.65,.75)>0?C.green:C.mut,C,ma);
+   }
+   c.save();c.globalAlpha=f;
+   circle(c,cx,ccy,r+6,C.line);circle(c,cx,ccy,r,C.card,C.mut,2);
+   for(let i=0;i<36;i++){const a=i*Math.PI/18,l=i%9===0?12:5;c.strokeStyle=i%9===0?C.ink:C.mut;c.lineWidth=i%9===0?2:1;
+    c.beginPath();c.moveTo(cx+Math.sin(a)*(r-2),ccy-Math.cos(a)*(r-2));c.lineTo(cx+Math.sin(a)*(r-2-l*kc),ccy-Math.cos(a)*(r-2-l*kc));c.stroke()}
+   c.fillStyle=C.mut;c.font=`700 ${Math.round(15*kc)+2}px ${C.mono}`;c.textAlign='center';c.textBaseline='middle';
+   [['N',0],['O',90],['S',180],['W',270]].forEach(([t,d])=>{const a=d*Math.PI/180;c.fillStyle=t==='N'?C.red:C.mut;c.fillText(t,cx+Math.sin(a)*(r-28*kc),ccy-Math.cos(a)*(r-28*kc))});
+   const q=S(4),wob=step===4?1.3*Math.exp(-4.5*q)*Math.cos(14*q):0;
+   needle(c,cx,ccy,r*.62,wob,C);c.restore();
+   if(step===4){pill(c,200,26,'Rote Spitze → Norden',C.red,C,seg(q,.45,.55));
+    pill(c,200,276,'Die Erde wirkt wie ein großer Magnet',C.blue,C,seg(q,.6,.7),11)}
+  }
+ },
+ quiz:[
+  {q:'Wo geht die Sonne auf?',a:'Im Osten',o:['Im Westen','Im Süden','Im Norden'],e:'Die Sonne geht im Osten auf und im Westen unter.'},
+  {q:'Wo steht die Sonne bei uns mittags?',a:'Im Süden',o:['Im Norden','Im Osten','Im Westen'],e:'Auf der Nordhalbkugel steht die Sonne mittags im Süden.'},
+  {q:'Welche Himmelsrichtung liegt zwischen Süden und Westen?',a:'Südwesten',o:['Nordwesten','Südosten','Nordosten'],e:'Zwischen Süden und Westen liegt Südwesten (SW).'},
+  {q:'Wohin zeigt die rote Spitze der Kompassnadel?',a:'Nach Norden',o:['Nach Süden','Nach Osten','Dorthin, wo du hinschaust'],e:'Die Nadel ist ein Magnet; ihre rote Spitze zeigt nach Norden.'},
+  {q:'Was bedeutet „eine Karte einnorden“?',a:'Die Karte so drehen, dass ihr Norden mit dem echten Norden übereinstimmt',o:['Die Karte nach oben halten','Den Nordpol auf der Karte suchen','Die Karte zusammenfalten'],e:'Beim Einnorden drehst du die Karte, bis ihr Nordpfeil in dieselbe Richtung zeigt wie die Kompassnadel.'},
+  {q:'Du gehst nach Norden und drehst dich nach rechts. Wohin gehst du jetzt?',a:'Nach Osten',o:['Nach Westen','Nach Süden','Nach Nordwesten'],e:'Im Uhrzeigersinn folgt auf Norden der Osten – rechts von Norden liegt Osten.'},
+  {q:'Du schaust nach Osten. Was liegt hinter dir?',a:'Westen',o:['Süden','Norden','Nordosten'],e:'Osten und Westen liegen sich genau gegenüber.'},
+  {q:'Auf der Südhalbkugel steht die Sonne mittags im …',a:'Norden',o:['Süden','Osten','Westen'],e:'Südlich des Äquators steht die Mittagssonne im Norden.'}
+ ],
+ gen:'richtung'
+},
+/* Geplant – folgen nach dem Muster von Lektion 1 */
+...[['gradnetz','karten','Das Gradnetz: Breiten- und Längengrade'],['koordinaten','karten','Koordinaten ablesen – wo liegt Berlin?'],['massstab','karten','Der Maßstab: Strecken berechnen'],['hoehenlinien','karten','Höhenlinien lesen'],['zeitzonen','karten','Zeitzonen: Warum es in New York früher ist'],
+ ['schalenbau','erde','Der Schalenbau der Erde'],['platten','erde','Plattentektonik: Die Erde in Bewegung'],['vulkan','erde','Wie ein Vulkan entsteht'],['erdbeben','erde','Erdbeben und Tsunami'],['gebirge','erde','Wie Gebirge entstehen'],
+ ['jahreszeiten','klima','Warum es Jahreszeiten gibt'],['klimazonen','klima','Die Klimazonen der Erde'],['klimadiagramm','klima','Ein Klimadiagramm lesen'],['wasserkreislauf','klima','Der Wasserkreislauf'],['foehn','klima','Steigungsregen und Föhn'],
+ ['fluss','land','Ein Fluss: vom Oberlauf zur Mündung'],['gletscher','land','Gletscher und Eiszeit'],['gezeiten','land','Ebbe und Flut'],['wueste','land','Wüsten: Wie sie entstehen'],['regenwald','land','Der tropische Regenwald: Stockwerkbau'],
+ ['pyramide','mensch','Die Bevölkerungspyramide'],['stadt','mensch','Verstädterung: Städte wachsen'],['landwirtschaft','mensch','Landwirtschaft in verschiedenen Klimazonen'],['treibhaus','mensch','Der Treibhauseffekt'],['fussabdruck','mensch','Nachhaltigkeit: Der ökologische Fußabdruck']]
+ .map(([id,area,title])=>({id,area,title,todo:true}))
+];
+const ready=LESSONS.filter(l=>!l.todo);
+
+/* ---------- Speicher ---------- */
+const store={get(k,d){try{const v=localStorage.getItem('geo.'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},
+ set(k,v){try{localStorage.setItem('geo.'+k,JSON.stringify(v))}catch(e){}}};
+let seen=store.get('seen',{});
+
+/* ---------- Farbschema ---------- */
+const mq=matchMedia('(prefers-color-scheme: dark)');
+let mode=store.get('theme','auto');
+function applyTheme(){document.documentElement.dataset.theme=mode==='auto'?(mq.matches?'dark':'light'):mode;
+ document.querySelectorAll('#theme button').forEach(b=>b.classList.toggle('on',b.dataset.m===mode));if(P)P.dirty=true;if(Q)drawQuizPic()}
+document.getElementById('theme').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;mode=b.dataset.m;store.set('theme',mode);applyTheme()});
+mq.addEventListener('change',()=>{if(mode==='auto')applyTheme()});
+function colors(acName){const s=getComputedStyle(document.documentElement),g=n=>s.getPropertyValue('--'+n).trim();
+ return{ink:g('ink'),mut:g('mut'),line:g('line'),card:g('card'),card2:g('card2'),blue:g('blue'),red:g('red'),gold:g('gold'),green:g('green'),orange:g('orange'),teal:g('teal'),ac:g(acName||'blue'),mono:g('mono')}}
+
+/* ---------- Hilfen ---------- */
+const $m=document.getElementById('main');
+const esc=s=>String(s).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const area=id=>AREAS.find(a=>a.id===id);
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const go=h=>{location.hash=h};
+
+/* ---------- Seitenleiste ---------- */
+function side(){const f=document.getElementById('search').value.trim().toLowerCase();
+ document.getElementById('sidelist').innerHTML=AREAS.map(a=>{const ls=LESSONS.filter(l=>l.area===a.id&&l.title.toLowerCase().includes(f));
+  if(!ls.length)return'';return`<h4>${a.icon} ${esc(a.name)}</h4>`+ls.map(l=>l.todo?`<a class="todo">${esc(l.title)} · bald</a>`:`<a href="#l-${l.id}">${seen[l.id]?'✓ ':''}${esc(l.title)}</a>`).join('')}).join('')+(f?'':`<h4>🎯 Quiz</h4><a href="#quiz">Quiz starten</a>`)}
+document.getElementById('search').addEventListener('input',side);
+
+/* ---------- Startseite ---------- */
+function home(){
+ const best=store.get('best',null);
+ $m.innerHTML=`<h1>Geografie verstehen – Schritt für Schritt</h1><p class="sub">Kleine Lern-Videos mit Erklärtext zu Karten, Erde, Klima, Landschaften und Menschen. Tippe auf einen Bereich.</p>
+ <div class="bento">${AREAS.map(a=>{const ls=LESSONS.filter(l=>l.area===a.id),d=ls.filter(l=>seen[l.id]).length;
+  return`<button class="tile" style="--ac:var(--${a.c})" data-go="b-${a.id}"><span class="ic">${a.icon}</span><h3>${esc(a.name)}</h3><p>${esc(a.desc)}</p>
+  <span class="bar"><i><b style="width:${d/ls.length*100}%"></b></i>${d}/${ls.length}</span></button>`}).join('')}
+  <button class="tile" style="--ac:var(--red)" data-go="quiz"><span class="ic">🎯</span><h3>Quiz</h3><p>10 zufällige Fragen aus allen fertigen Lektionen – mit Bilderfragen.</p>
+  <span class="bar">${best==null?'Noch kein Bestwert':'Bestwert: '+best+' / 10'}</span></button></div>`}
+
+/* ---------- Bereich ---------- */
+function areaPage(id){const a=area(id);if(!a)return home();const ls=LESSONS.filter(l=>l.area===id);
+ $m.style.setProperty('--ac',`var(--${a.c})`);
+ $m.innerHTML=`<button class="back" data-go="">← Startseite</button><p class="kicker" style="margin-top:16px">${a.icon} BEREICH</p><h1>${esc(a.name)}</h1><p class="sub">${esc(a.desc)}</p>
+ <div class="cards">${ls.map((l,i)=>`<button class="lc${seen[l.id]?' done':''}" ${l.todo?'disabled':`data-go="l-${l.id}"`}><small>LEKTION ${i+1}</small><span>${esc(l.title)}</span><em>${l.todo?'In Arbeit – kommt bald':esc(l.short)}</em></button>`).join('')}</div>`}
+
+/* ---------- Lektion mit Video-Player ---------- */
+let P=null;
+function lessonPage(id){const l=LESSONS.find(x=>x.id===id&&!x.todo);if(!l)return home();const a=area(l.area);
+ const nr=LESSONS.filter(x=>x.area===l.area).indexOf(l)+1, ri=ready.indexOf(l);
+ $m.style.setProperty('--ac',`var(--${a.c})`);
+ $m.innerHTML=`<button class="back" data-go="b-${a.id}">← ${esc(a.name)}</button>
+ <p class="kicker" style="margin-top:16px">${a.icon} LEKTION ${nr}</p><h1>${esc(l.title)}</h1>
+ <div class="player"><div class="stage"><canvas id="cv" aria-label="Animation zur Lektion"></canvas></div>
+  <div class="ctrl"><button id="pp" aria-label="Abspielen">▶</button><button id="rs" aria-label="Neustart">↺</button>
+  <input id="sc" type="range" min="0" max="1000" value="0" aria-label="Spulen"><div class="seg" id="sp"><button data-s=".5">½×</button><button data-s="1">1×</button><button data-s="2">2×</button></div></div>
+  <div class="steps" id="st">${l.steps.map((s,i)=>`<button data-i="${i}" aria-label="Schritt ${i+1}">${i+1}</button>`).join('')}</div>
+  <div class="steptext"><small id="sn"></small><p id="sx"></p></div></div>
+ <div class="merk"><small>MERKSATZ</small>${esc(l.merk)}</div>
+ <div class="info">
+  <div class="ib" style="--c:var(--blue)"><h3>Was ist das?</h3><p>${esc(l.info.was)}</p></div>
+  <div class="ib" style="--c:var(--green)"><h3>So erkennst du es</h3><p>${esc(l.info.wie)}</p></div>
+  <div class="ib" style="--c:var(--gold)"><h3>Was bedeutet es?</h3><p>${esc(l.info.bed)}</p></div>
+  <div class="ib" style="--c:var(--red)"><h3>Tipp</h3><p>${esc(l.info.tipp)}</p></div></div>
+ <div class="nav"><button ${ri>0?`data-go="l-${ready[ri-1].id}"`:'disabled'}>← Vorige Lektion</button><button ${ri<ready.length-1?`data-go="l-${ready[ri+1].id}"`:'disabled'}>Nächste Lektion →</button></div>`;
+ const starts=[];let acc=0;l.steps.forEach(s=>{starts.push(acc);acc+=s.d});
+ P={l,t:0,total:acc,starts,playing:true,speed:store.get('speed',1),last:0,step:-1,dirty:true,C:colors(a.c),acn:a.c};
+ const cv=document.getElementById('cv'),ctx=cv.getContext('2d');P.cv=cv;P.ctx=ctx;
+ const ro=new ResizeObserver(()=>{const r=cv.getBoundingClientRect(),d=devicePixelRatio||1;cv.width=Math.round(r.width*d);cv.height=Math.round(r.height*d);P.dirty=true});
+ ro.observe(cv);P.ro=ro;
+ document.getElementById('pp').onclick=()=>{if(P.t>=P.total)P.t=0;P.playing=!P.playing;P.dirty=true};
+ document.getElementById('rs').onclick=()=>{P.t=0;P.playing=true;P.dirty=true};
+ document.getElementById('sc').oninput=e=>{P.t=e.target.value/1000*P.total;P.dirty=true};
+ document.getElementById('st').onclick=e=>{const b=e.target.closest('button');if(!b)return;P.t=P.starts[+b.dataset.i];P.playing=true;P.dirty=true};
+ document.getElementById('sp').onclick=e=>{const b=e.target.closest('button');if(!b)return;P.speed=+b.dataset.s;store.set('speed',P.speed);P.dirty=true};
+ P.raf=requestAnimationFrame(loop)}
+function stepAt(t){let i=P.starts.length-1;while(i>0&&t<P.starts[i])i--;return{i,p:Math.min(1,(t-P.starts[i])/P.l.steps[i].d)}}
+function loop(ts){if(!P)return;const dt=P.last?Math.min(100,ts-P.last):0;P.last=ts;
+ if(P.playing){P.t=Math.min(P.total,P.t+dt*P.speed);if(P.t>=P.total)P.playing=false;P.dirty=true}
+ if(P.dirty){P.dirty=false;frame()}P.raf=requestAnimationFrame(loop)}
+function frame(){const{i,p}=stepAt(P.t),l=P.l;P.C=colors(P.acn);
+ if(i!==P.step){P.step=i;document.getElementById('sn').textContent=`SCHRITT ${i+1} / ${l.steps.length}`;document.getElementById('sx').textContent=l.steps[i].t;
+  document.querySelectorAll('#st button').forEach((b,k)=>b.classList.toggle('on',k===i));
+  if(i===l.steps.length-1&&!seen[l.id]){seen[l.id]=1;store.set('seen',seen);side()}}
+ document.getElementById('pp').textContent=P.playing?'❚❚':(P.t>=P.total?'↻':'▶');
+ document.getElementById('pp').setAttribute('aria-label',P.playing?'Pause':'Abspielen');
+ document.getElementById('sc').value=Math.round(P.t/P.total*1000);
+ document.querySelectorAll('#sp button').forEach(b=>b.classList.toggle('on',+b.dataset.s===P.speed));
+ const c=P.ctx,cv=P.cv;c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,cv.width,cv.height);
+ const sc=Math.min(cv.width/W,cv.height/H);c.setTransform(sc,0,0,sc,(cv.width-W*sc)/2,(cv.height-H*sc)/2);
+ const S=k=>k<i?1:k>i?0:p;l.draw(c,S,P.C,i)}
+
+/* ---------- Quiz ---------- */
+const DIRS=[['Norden',0],['Nordosten',45],['Osten',90],['Südosten',135],['Süden',180],['Südwesten',225],['Westen',270],['Nordwesten',315]];
+const GEN={richtung(l){const[d,deg]=DIRS[Math.random()*8|0];return{q:'In welche Himmelsrichtung zeigt der Pfeil?',a:d,o:shuffle(DIRS.filter(x=>x[0]!==d)).slice(0,3).map(x=>x[0]),
+ e:`Der Pfeil zeigt nach ${d}. Norden ist oben – von dort aus im Uhrzeigersinn: N, NO, O, SO, S, SW, W, NW.`,pic:deg,lid:l.id}}};
+function picDraw(c,deg,C){const s=c.canvas.width/200;c.setTransform(s,0,0,s,0,0);c.clearRect(0,0,200,200);
+ circle(c,100,100,70,null,C.line,2);for(let i=0;i<8;i++){const a=i*Math.PI/4;c.strokeStyle=C.mut;c.lineWidth=1.5;c.beginPath();c.moveTo(100+Math.sin(a)*62,100-Math.cos(a)*62);c.lineTo(100+Math.sin(a)*70,100-Math.cos(a)*70);c.stroke()}
+ c.fillStyle=C.red;c.font=`700 18px ${C.mono}`;c.textAlign='center';c.textBaseline='middle';c.fillText('N',100,16);
+ const a=deg*Math.PI/180;arrow(c,100,100,100+Math.sin(a)*58,100-Math.cos(a)*58,C.blue,5,14);circle(c,100,100,5,C.ink)}
+let Q=null;
+function quizStart(){let pool=[];ready.forEach(l=>(l.quiz||[]).forEach(q=>pool.push({...q,lid:l.id})));pool=shuffle(pool).slice(0,10);
+ const gens=ready.filter(l=>l.gen);while(pool.length<10&&gens.length)pool.push(GEN[gens[0].gen](gens[Math.random()*gens.length|0]));
+ Q={list:shuffle(pool).map(q=>({...q,opts:shuffle([q.a,...q.o])})),i:0,score:0,wrong:new Set()};quizQ()}
+function drawQuizPic(){const cv=document.getElementById('qp');if(!cv||Q.list[Q.i]?.pic==null)return;const d=devicePixelRatio||1;cv.width=cv.height=Math.round(cv.clientWidth*d)||260;picDraw(cv.getContext('2d'),Q.list[Q.i].pic,colors('red'))}
+function quizQ(){const q=Q.list[Q.i];$m.style.setProperty('--ac','var(--red)');
+ $m.innerHTML=`<button class="back" data-go="">← Startseite</button><p class="kicker" style="margin-top:16px">🎯 FRAGE ${Q.i+1} / ${Q.list.length} · ${Q.score} richtig</p>
+ <div class="q">${q.pic!=null?'<canvas id="qp" aria-label="Bild zur Frage"></canvas>':''}<h2>${esc(q.q)}</h2><div class="opts" id="op">${q.opts.map((o,k)=>`<button data-k="${k}">${esc(o)}</button>`).join('')}</div><div id="fbx"></div></div>`;
+ drawQuizPic();
+ document.getElementById('op').onclick=e=>{const b=e.target.closest('button');if(!b||Q.answered)return;Q.answered=true;const ok=q.opts[+b.dataset.k]===q.a;
+  if(ok)Q.score++;else Q.wrong.add(q.lid);
+  document.querySelectorAll('#op button').forEach((x,k)=>{if(q.opts[k]===q.a)x.classList.add('ok');else if(x===b)x.classList.add('no')});
+  const l=LESSONS.find(x=>x.id===q.lid);
+  document.getElementById('fbx').innerHTML=`<div class="fb"><b style="color:var(--${ok?'green':'red'})">${ok?'✓ Richtig!':'✗ Leider falsch.'}</b> ${esc(q.e)}</div>
+  <div class="row"><button class="btn" id="nx">${Q.i<Q.list.length-1?'Nächste Frage →':'Ergebnis ansehen'}</button><button class="btn ghost" data-go="l-${l.id}">Zur Lektion: ${esc(l.title)}</button></div>`;
+  document.getElementById('nx').onclick=()=>{Q.answered=false;Q.i++;Q.i<Q.list.length?quizQ():quizEnd()}}}
+function quizEnd(){const best=Math.max(store.get('best',0),Q.score);store.set('best',best);
+ const rep=[...Q.wrong].map(id=>LESSONS.find(l=>l.id===id));
+ $m.innerHTML=`<button class="back" data-go="">← Startseite</button><p class="kicker" style="margin-top:16px">🎯 ERGEBNIS</p>
+ <div class="q"><div class="big">${Q.score} / ${Q.list.length}</div><p>Bestwert: <b>${best} / 10</b></p>
+ ${rep.length?`<p><b>Das solltest du wiederholen:</b></p><div class="row">${rep.map(l=>`<button class="btn ghost" data-go="l-${l.id}">${esc(l.title)}</button>`).join('')}</div>`:'<p>Alles richtig – stark! 🎉</p>'}
+ <div class="row"><button class="btn" id="again">Neuer Durchgang</button></div></div>`;
+ document.getElementById('again').onclick=quizStart;Q=null}
+
+/* ---------- Navigation ---------- */
+document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){e.preventDefault();go(b.dataset.go)}});
+function route(){if(P){cancelAnimationFrame(P.raf);P.ro.disconnect();P=null}Q=null;$m.style.removeProperty('--ac');
+ const h=location.hash.slice(1);
+ if(h.startsWith('b-'))areaPage(h.slice(2));else if(h.startsWith('l-'))lessonPage(h.slice(2));else if(h==='quiz')quizStart();else home();
+ side();scrollTo(0,0)}
+addEventListener('hashchange',route);
+applyTheme();route();
+}
+</script>
+</body>
+</html>
