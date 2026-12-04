@@ -311,11 +311,13 @@ function lessonPage(id){const l=LESSONS.find(x=>x.id===id&&!x.todo);if(!l)return
  document.getElementById('sc').oninput=e=>{P.t=e.target.value/1000*P.total;P.dirty=true};
  document.getElementById('st').onclick=e=>{const b=e.target.closest('button');if(!b)return;P.t=P.starts[+b.dataset.i];P.playing=true;P.dirty=true};
  document.getElementById('sp').onclick=e=>{const b=e.target.closest('button');if(!b)return;P.speed=+b.dataset.s;store.set('speed',P.speed);P.dirty=true};
- P.raf=requestAnimationFrame(loop)}
+ P.raf=requestAnimationFrame(loop);P.iv=setInterval(tick,40);tick()}
 function stepAt(t){let i=P.starts.length-1;while(i>0&&t<P.starts[i])i--;return{i,p:Math.min(1,(t-P.starts[i])/P.l.steps[i].d)}}
-function loop(ts){if(!P)return;const dt=P.last?Math.min(100,ts-P.last):0;P.last=ts;
+/* Zeit läuft nach echter Uhr: auch wenn das Handy Bildwechsel drosselt, läuft das Video weiter */
+function loop(){if(!P)return;tick();P.raf=requestAnimationFrame(loop)}
+function tick(){if(!P)return;const now=performance.now(),dt=P.last?Math.min(1000,now-P.last):0;P.last=now;
  if(P.playing){P.t=Math.min(P.total,P.t+dt*P.speed);if(P.t>=P.total)P.playing=false;P.dirty=true}
- if(P.dirty){P.dirty=false;frame()}P.raf=requestAnimationFrame(loop)}
+ if(P.dirty){P.dirty=false;frame()}}
 function frame(){const{i,p}=stepAt(P.t),l=P.l;P.C=colors(P.acn);
  if(i!==P.step){P.step=i;document.getElementById('sn').textContent=`SCHRITT ${i+1} / ${l.steps.length}`;document.getElementById('sx').textContent=l.steps[i].t;
   document.querySelectorAll('#st button').forEach((b,k)=>b.classList.toggle('on',k===i));
@@ -362,7 +364,7 @@ function quizEnd(){const best=Math.max(store.get('best',0),Q.score);store.set('b
 
 /* ---------- Navigation ---------- */
 document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){e.preventDefault();go(b.dataset.go)}});
-function route(){if(P){cancelAnimationFrame(P.raf);P.ro.disconnect();P=null}Q=null;$m.style.removeProperty('--ac');
+function route(){if(P){cancelAnimationFrame(P.raf);clearInterval(P.iv);P.ro.disconnect();P=null}Q=null;$m.style.removeProperty('--ac');
  const h=location.hash.slice(1);
  if(h.startsWith('b-'))areaPage(h.slice(2));else if(h.startsWith('l-'))lessonPage(h.slice(2));else if(h==='quiz')quizStart();else home();
  side();scrollTo(0,0)}
