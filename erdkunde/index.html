@@ -103,6 +103,17 @@ input[type=range]{flex:1;min-width:120px;accent-color:var(--akz);height:28px}
 .chip[aria-pressed="true"]{background:var(--akz);border-color:var(--akz);color:var(--bg);font-weight:700}
 .tempo{display:flex;align-items:center;gap:6px;margin-left:auto}
 .erkl{margin-top:14px;background:var(--flaeche);border:1px solid var(--linie);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px;min-height:150px}
+.opts{display:grid;gap:10px;margin-top:14px}
+@media(min-width:700px){.opts{grid-template-columns:1fr 1fr}}
+.opt{text-align:left;background:var(--flaeche);border:1px solid var(--linie);border-radius:12px;padding:14px 16px;min-height:52px;font-size:15px}
+.opt:hover:not(:disabled){border-color:var(--gold)}
+.opt:disabled{cursor:default;opacity:.75}
+.opt.richtig{border-color:var(--gruen);background:color-mix(in srgb,var(--gruen) 16%,var(--flaeche));opacity:1}
+.opt.falsch{border-color:var(--rot);background:color-mix(in srgb,var(--rot) 16%,var(--flaeche));opacity:1}
+.zurLektion{font-family:var(--mono);font-size:13px;color:var(--text);text-decoration:none;padding:6px 0}
+.zurLektion:hover{color:var(--gold)}
+.gross{margin-top:14px;width:100%;min-height:52px;border:0;border-radius:12px;background:var(--gold);color:var(--bg);font-weight:700;font-size:16px}
+#qcv{display:block;width:100%}
 .erkl .klein{color:var(--akz)}
 .erkl h2{font-size:18px}
 .erkl p{max-width:65ch}
@@ -264,9 +275,9 @@ function startseite() {
     <h1>Die Erde verstehen, Schritt für Schritt</h1>
     <p>Jede Lektion zeichnet sich wie ein kleines Video auf. Tippe auf einen Bereich und fang an.</p></div>
     <div class="bento">${kacheln}
-      <div class="kachel breit aus" style="--akz:var(--gold)">
+      <a class="kachel breit" href="#quiz" style="--akz:var(--gold)">
         <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="24" cy="24" r="18"/><path d="M18 19a6 6 0 1 1 8 5.6c-1.4.6-2 1.6-2 3.4M24 34v.5"/></svg>
-        <h2>Quiz</h2><p>10 zufällige Fragen aus allen Lektionen. Kommt, sobald der erste Bereich fertig ist.</p></div>
+        <h2>Quiz</h2><p>10 zufällige Fragen aus allen Lektionen: Wissen, Bilder erkennen und Rechnen.${lies('erdk-best', null) !== null ? ' Dein Bestwert: ' + lies('erdk-best', 0) + ' von 10.' : ''}</p></a>
     </div>`;
 }
 
@@ -1255,6 +1266,1140 @@ erweitere([
   }
 });
 
+/* ---------- Bereich 3: Wetter & Klima ---------- */
+function sonne(c, x, y, r, F, al = 1) {
+  c.save(); c.globalAlpha = al;
+  const g = c.createRadialGradient(x, y, r * .3, x, y, r * 2.2); g.addColorStop(0, 'rgba(255,200,60,.5)'); g.addColorStop(1, 'rgba(255,200,60,0)');
+  c.fillStyle = g; c.beginPath(); c.arc(x, y, r * 2.2, 0, 7); c.fill();
+  c.fillStyle = '#FFC83C'; c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); c.restore();
+}
+function wolke(c, x, y, s, farbe, al = 1) {
+  c.save(); c.globalAlpha = al; c.fillStyle = farbe;
+  [[0, 0, 16], [-18, 6, 12], [18, 6, 13], [-6, 10, 13], [10, -6, 12]].forEach(([a, b, r]) => { c.beginPath(); c.arc(x + a * s, y + b * s, r * s, 0, 7); c.fill(); });
+  c.restore();
+}
+erweitere([
+  {id:'jahreszeiten', schritte:[
+    {titel:'Tag und Nacht', dauer:6, text:'Die Erde dreht sich in 24 Stunden einmal um ihre eigene Achse. Die Seite, die gerade zur Sonne zeigt, hat Tag, die abgewandte Seite hat Nacht. Darum geht die Sonne morgens auf und abends unter.'},
+    {titel:'Ein Jahr um die Sonne', dauer:8, text:'Gleichzeitig wandert die Erde auf einer fast kreisrunden Bahn um die Sonne. Für eine Runde braucht sie ein Jahr, also etwa 365 Tage. Weil es genau 365 Tage und knapp 6 Stunden sind, gibt es alle vier Jahre ein Schaltjahr mit einem 29. Februar.'},
+    {titel:'Die schiefe Achse', dauer:7, text:'Die Erdachse steht nicht senkrecht, sondern ist um etwa 23,5° geneigt. Und sie zeigt das ganze Jahr in dieselbe Richtung, zum Polarstern. Deshalb ist mal die Nordhalbkugel, mal die Südhalbkugel stärker zur Sonne geneigt.'},
+    {titel:'Sommer im Norden', dauer:7, text:'Um den 21. Juni ist die Nordhalbkugel zur Sonne geneigt. Die Sonne steht mittags hoch, ihre Strahlen treffen steil auf und wärmen stark. Die Tage sind lang, die Nächte kurz: Bei uns ist Sommer.'},
+    {titel:'Winter im Norden', dauer:8, text:'Um den 21. Dezember ist die Nordhalbkugel von der Sonne weggeneigt. Die Sonne steht tief, die Strahlen treffen flach auf, die Tage sind kurz: Bei uns ist Winter, in Australien dagegen Sommer. Übrigens ist die Erde im Januar der Sonne sogar am nächsten. Der Abstand macht die Jahreszeiten also nicht.'}],
+   merksatz:'Tag und Nacht: Drehung um die eigene Achse (24 Stunden). Jahreszeiten: Umlauf um die Sonne (1 Jahr) mit schiefer Achse (23,5°).',
+   boxen:{was:'Jahreszeiten sind die Abschnitte des Jahres mit unterschiedlichem Wetter: Frühling, Sommer, Herbst und Winter.',
+     erkennen:'Im Sommer steht die Sonne mittags hoch und die Tage sind lang, im Winter steht sie tief und die Tage sind kurz. Um den 21. März und den 23. September sind Tag und Nacht überall etwa gleich lang.',
+     bedeutung:'Die Jahreszeiten bestimmen, wann gesät und geerntet wird, wann Zugvögel ziehen und wann wir heizen müssen. In den Tropen gibt es stattdessen Regenzeiten und Trockenzeiten.',
+     tipp:'Halte eine Taschenlampe erst senkrecht, dann schräg auf ein Blatt: Schräg verteilt sich das Licht auf eine größere Fläche und wird schwächer. Genau so wirkt die tiefe Wintersonne.'}},
+  {id:'klimazonen', schritte:[
+    {titel:'Steil oder flach', dauer:7, text:'Am Äquator treffen die Sonnenstrahlen fast senkrecht auf die Erde. Ihre Energie bündelt sich auf eine kleine Fläche, es wird heiß. Zu den Polen hin treffen sie immer flacher auf und verteilen sich auf eine größere Fläche. Darum wird es zu den Polen hin kälter.'},
+    {titel:'Die Tropen', dauer:7, text:'Zwischen den beiden Wendekreisen bei 23,5° Nord und Süd liegen die Tropen. Hier ist es das ganze Jahr heiß, und Tag und Nacht sind immer etwa gleich lang. Statt Winter gibt es Regenzeiten und Trockenzeiten. Hier wachsen Regenwälder und Savannen.'},
+    {titel:'Die Subtropen', dauer:6, text:'An die Tropen schließen die Subtropen an, etwa bis 40° Breite. Die Sommer sind heiß und trocken, die Winter mild. Hier liegen große Wüsten wie die Sahara und die Länder rund ums Mittelmeer.'},
+    {titel:'Die gemäßigte Zone', dauer:6, text:'Zwischen etwa 40° und dem Polarkreis bei 66,5° liegt die gemäßigte Zone. Hier gibt es vier deutliche Jahreszeiten mit warmen Sommern und kühlen bis kalten Wintern. Deutschland liegt mitten in dieser Zone.'},
+    {titel:'Die kalte Zone', dauer:7, text:'Jenseits der Polarkreise liegt die kalte Zone. Die Winter sind lang und eisig, die Sommer kurz und kühl. Im Sommer geht die Sonne dort zeitweise gar nicht unter, das ist der Polartag. Im Winter bleibt sie wochenlang weg, das ist die Polarnacht.'}],
+   merksatz:'Vom Äquator zu den Polen: Tropen – Subtropen – gemäßigte Zone – kalte Zone. Je flacher die Sonne einstrahlt, desto kälter.',
+   boxen:{was:'Klimazonen sind breite Gürtel rund um die Erde, in denen ein ähnliches Klima herrscht. Sie entstehen vor allem durch den unterschiedlichen Einfallswinkel der Sonnenstrahlen.',
+     erkennen:'Auf Klimakarten verlaufen die Zonen wie Streifen parallel zum Äquator, auf Nord- und Südhalbkugel spiegelbildlich.',
+     bedeutung:'Die Klimazone bestimmt, welche Pflanzen wachsen, welche Tiere leben und was Menschen anbauen können: Bananen in den Tropen, Oliven in den Subtropen, Weizen in der gemäßigten Zone.',
+     tipp:'Zwei Zahlen merken: Wendekreise bei 23,5°, Polarkreise bei 66,5°. Zusammen ergeben sie genau 90°.'}},
+  {id:'wasser', schritte:[
+    {titel:'Verdunstung', dauer:6, text:'Die Sonne erwärmt das Wasser der Meere, Seen und Flüsse. Ein Teil verdunstet und steigt als unsichtbarer Wasserdampf in die Luft. Auch Pflanzen geben über ihre Blätter Wasser ab.'},
+    {titel:'Wolken entstehen', dauer:6, text:'In der Höhe ist die Luft kälter. Der Wasserdampf kühlt ab und kondensiert: Er wird wieder zu winzigen Wassertröpfchen. Milliarden dieser Tröpfchen sehen wir als Wolke.'},
+    {titel:'Der Wind trägt die Wolken', dauer:6, text:'Der Wind treibt die Wolken vom Meer über das Land. Treffen sie auf ein Gebirge, müssen sie aufsteigen und kühlen dabei weiter ab.'},
+    {titel:'Niederschlag', dauer:7, text:'In der Wolke wachsen die Tröpfchen zusammen, bis sie zu schwer werden und herabfallen: als Regen oder bei Kälte als Schnee. Weil die Wolken am Gebirge aufsteigen müssen, regnet es auf der Seite, die dem Wind zugewandt ist, besonders viel.'},
+    {titel:'Zurück ins Meer', dauer:7, text:'Ein Teil des Wassers versickert im Boden und wird zu Grundwasser. Der Rest sammelt sich in Bächen und Flüssen und fließt zurück ins Meer. Dort beginnt der Kreislauf von vorn. Das Wasser der Erde wird nicht weniger, es ist immer unterwegs.'}],
+   merksatz:'Verdunsten – Kondensieren – Transport – Niederschlag – Abfluss: Das Wasser ist immer im Kreislauf.',
+   boxen:{was:'Der Wasserkreislauf beschreibt den ständigen Weg des Wassers zwischen Meer, Luft und Land.',
+     erkennen:'Nebel über einem See am Morgen, Wolken am Berg, Regen und Pfützen, die in der Sonne verschwinden: Das alles sind Teile des Kreislaufs.',
+     bedeutung:'Ohne den Wasserkreislauf gäbe es an Land kein Süßwasser. Er liefert Trinkwasser, bewässert Felder und füllt Flüsse und Grundwasser.',
+     tipp:'Halte einen kalten Deckel über einen Topf mit heißem Wasser: Der Dampf kondensiert und tropft herab. Das ist der Wasserkreislauf im Kleinen.'}},
+  {id:'wind', schritte:[
+    {titel:'Warme Luft steigt auf', dauer:7, text:'Luft hat ein Gewicht und drückt auf den Boden, das ist der Luftdruck. Erwärmt die Sonne den Boden, wird auch die Luft darüber warm. Sie dehnt sich aus, wird leichter und steigt auf. Am Boden entsteht ein Tiefdruckgebiet, kurz Tief (T).'},
+    {titel:'Kalte Luft sinkt ab', dauer:6, text:'Wo die Luft kühler ist, ist sie dichter und schwerer. Sie sinkt ab und drückt stärker auf den Boden. Dort entsteht ein Hochdruckgebiet, kurz Hoch (H).'},
+    {titel:'Wind gleicht aus', dauer:6, text:'Die Luft strömt vom Hoch zum Tief, um den Unterschied auszugleichen. Diese Luftbewegung spüren wir als Wind. Je größer der Unterschied im Luftdruck, desto stärker weht der Wind.'},
+    {titel:'Seewind am Tag', dauer:7, text:'An der Küste kann man das jeden Tag erleben: Tagsüber wird das Land schneller warm als das Meer. Über dem Land steigt Luft auf, vom kühleren Meer strömt Luft nach. Dieser Wind vom Meer heißt Seewind.'},
+    {titel:'Landwind in der Nacht', dauer:8, text:'Nachts kühlt das Land schneller ab als das Meer. Jetzt liegt das Hoch über dem Land und das Tief über dem Wasser. Der Wind dreht und weht vom Land aufs Meer, das ist der Landwind. Übrigens: Ein Hoch bringt meist sonniges Wetter, ein Tief Wolken und Regen.'}],
+   merksatz:'Warme Luft steigt auf (Tief), kalte Luft sinkt ab (Hoch). Wind weht immer vom Hoch zum Tief.',
+   boxen:{was:'Wind ist bewegte Luft. Er entsteht, weil der Luftdruck an verschiedenen Orten unterschiedlich hoch ist.',
+     erkennen:'Auf Wetterkarten sind Hochs mit H und Tiefs mit T markiert. Linien gleichen Luftdrucks heißen Isobaren: Liegen sie eng beieinander, ist es stürmisch.',
+     bedeutung:'Wind bringt Wetter von einem Ort zum anderen, treibt Windräder und Segelboote an und verteilt Wärme und Feuchtigkeit über die ganze Erde.',
+     tipp:'Hoch heißt meist heiter: Absinkende Luft löst Wolken auf. Im Tief steigt Luft auf, kühlt ab, und es bilden sich Wolken und Regen.'}},
+  {id:'klimadiagramm', schritte:[
+    {titel:'Der Aufbau', dauer:7, text:'Ein Klimadiagramm zeigt das typische Wetter eines Ortes über das ganze Jahr. Unten stehen die zwölf Monate. Links liest du die Temperatur in Grad Celsius ab, rechts den Niederschlag in Millimetern. Dabei entsprechen 10 °C immer 20 mm.'},
+    {titel:'Die Temperaturkurve', dauer:7, text:'Die rote Linie zeigt die mittlere Temperatur jedes Monats. In Berlin ist der Januar mit etwa 1 °C am kältesten, der Juli mit etwa 20 °C am wärmsten. Das ist der typische Verlauf in der gemäßigten Zone.'},
+    {titel:'Die Niederschlagsbalken', dauer:7, text:'Die blauen Balken zeigen, wie viel Regen und Schnee im Monat fallen. 1 mm Niederschlag bedeutet 1 Liter Wasser auf einem Quadratmeter. In Berlin fällt im Sommer etwas mehr als im Winter, aber in jedem Monat fällt etwas.'},
+    {titel:'Die Jahreswerte', dauer:6, text:'Oben stehen die Jahreswerte: Berlin hat im Jahresmittel etwa 10 °C und rund 550 mm Niederschlag. Damit kannst du Orte schnell vergleichen. Die Werte hier sind gerundete langjährige Durchschnittswerte.'},
+    {titel:'Feucht oder trocken?', dauer:8, text:'Liegen die Niederschlagsbalken über der Temperaturkurve, ist der Monat humid, also feucht: Es fällt mehr Wasser, als verdunsten kann. Liegen sie darunter, ist er arid, also trocken. In Berlin sind alle Monate humid. In Kairo dagegen ist das ganze Jahr arid.'}],
+   merksatz:'Rote Linie = Temperatur, blaue Balken = Niederschlag. Balken über der Linie = humid (feucht), darunter = arid (trocken).',
+   boxen:{was:'Ein Klimadiagramm fasst die durchschnittlichen Temperaturen und Niederschläge eines Ortes über viele Jahre zusammen.',
+     erkennen:'Zwei Achsen: links die Temperatur, rechts der Niederschlag, unten die Monate. Oben stehen Ort, Höhe über dem Meer und die Jahreswerte.',
+     bedeutung:'Mit Klimadiagrammen erkennst du die Klimazone eines Ortes, die beste Reisezeit und was dort angebaut werden kann.',
+     tipp:'Lies ein Klimadiagramm in drei Schritten: Wie warm ist es? Wie viel regnet es? Wann ist es feucht und wann trocken?'}},
+  {id:'treibhaus', schritte:[
+    {titel:'Sonnenlicht kommt an', dauer:6, text:'Das Licht der Sonne durchdringt die Lufthülle der Erde, die Atmosphäre, fast ungehindert. Es trifft auf den Boden und die Meere und erwärmt sie.'},
+    {titel:'Die Erde strahlt Wärme ab', dauer:6, text:'Der erwärmte Boden gibt die Energie als unsichtbare Wärmestrahlung wieder ab, nach oben in Richtung Weltall. Du kennst das: Ein Stein, der in der Sonne lag, strahlt abends noch Wärme ab.'},
+    {titel:'Treibhausgase halten Wärme fest', dauer:8, text:'Bestimmte Gase in der Atmosphäre, vor allem Wasserdampf, Kohlenstoffdioxid (CO₂) und Methan, halten einen Teil dieser Wärme zurück und strahlen sie wieder zur Erde. Das ist der natürliche Treibhauseffekt. Ohne ihn läge die Durchschnittstemperatur bei etwa −18 °C statt bei rund +15 °C.'},
+    {titel:'Der Mensch verstärkt den Effekt', dauer:8, text:'Seit der Industrialisierung verbrennen Menschen Kohle, Erdöl und Erdgas, roden Wälder und halten viele Rinder. Dadurch gelangen immer mehr Treibhausgase in die Luft. Der CO₂-Gehalt ist von etwa 280 auf über 420 Teile pro Million gestiegen, und es wird mehr Wärme zurückgehalten.'},
+    {titel:'Die Folgen', dauer:8, text:'Die Erde hat sich seit etwa 1850 im Mittel um mehr als 1 °C erwärmt. Gletscher und Polareis schmelzen, der Meeresspiegel steigt, Hitzewellen, Dürren und Starkregen werden häufiger. Weniger Treibhausgase auszustoßen ist deshalb eine der großen Aufgaben unserer Zeit.'}],
+   merksatz:'Licht kommt herein, Wärme will hinaus, Treibhausgase halten sie fest. Mehr Treibhausgase bedeuten mehr Wärme.',
+   boxen:{was:'Der Treibhauseffekt ist die Erwärmung der Erde, weil Gase in der Atmosphäre Wärmestrahlung zurückhalten, ähnlich wie das Glas eines Gewächshauses.',
+     erkennen:'Messungen zeigen steigende CO₂-Werte und steigende Temperaturen. Die wärmsten Jahre seit Beginn der Messungen liegen fast alle in den letzten zehn Jahren.',
+     bedeutung:'Der natürliche Treibhauseffekt macht Leben erst möglich. Der vom Menschen verstärkte Effekt verändert das Klima aber schneller, als sich Natur und Menschen anpassen können.',
+     tipp:'Ein Auto in der Sonne zeigt den Effekt: Licht kommt durch die Scheiben, die Wärme kann schlecht hinaus, und innen wird es sehr heiß.'}}
+], {
+  jahreszeiten(c, k, t, F, sek) {
+    const A = i => sicht(i, k, t), cx = 180, cy = 140, rx = 140, ry = 55, D = F.dunkel, rad = Math.PI / 180;
+    c.save(); c.setLineDash([4, 5]); c.strokeStyle = F.grau; c.lineWidth = 1.2; c.globalAlpha = k >= 1 ? A(1) : .25; c.beginPath(); c.ellipse(cx, cy, rx, ry, 0, 0, 7); c.stroke(); c.restore();
+    const erde = (x, y, r, achse, al) => {
+      if (al <= 0) return;
+      const w = Math.atan2(cy - y, cx - x);
+      c.save(); c.globalAlpha = al;
+      c.beginPath(); c.arc(x, y, r, 0, 7); c.fillStyle = D ? '#2F79C4' : '#4E9BE6'; c.fill();
+      c.beginPath(); c.arc(x, y, r, w + Math.PI / 2, w + Math.PI * 1.5); c.closePath(); c.fillStyle = 'rgba(0,8,30,.55)'; c.fill();
+      if (achse) {
+        const a = 23.5 * rad, l = r + 9;
+        c.strokeStyle = F.text; c.lineWidth = 1.6; c.beginPath(); c.moveTo(x - l * Math.sin(a), y + l * Math.cos(a)); c.lineTo(x + l * Math.sin(a), y - l * Math.cos(a)); c.stroke();
+        c.strokeStyle = 'rgba(255,255,255,.6)'; c.lineWidth = 1; c.beginPath(); c.moveTo(x - r * Math.cos(a), y - r * Math.sin(a)); c.lineTo(x + r * Math.cos(a), y + r * Math.sin(a)); c.stroke();
+      }
+      c.restore();
+    };
+    const sonnePos = (u) => [cx - rx * Math.cos(u * 2 * Math.PI), cy + ry * Math.sin(u * 2 * Math.PI)];
+    // Erde hinter der Sonne zuerst
+    let u = 0;
+    if (k === 1) u = (sek * .14) % 1;
+    const vier = k >= 2;
+    const hinten = [];
+    if (!vier) { const [x, y] = sonnePos(u); (y < cy ? hinten : []).push(1); if (y < cy) erde(x, y, 16, false, 1); }
+    else erde(cx, cy - ry, 13, true, .8);
+    sonne(c, cx, cy, 22, F);
+    if (!vier) { const [x, y] = sonnePos(u); if (y >= cy) erde(x, y, 16, false, 1); }
+    else {
+      erde(cx, cy + ry, 13, true, .8);
+      erde(cx - rx, cy, k === 3 ? 13 + 7 * A(3) : 13, true, 1);
+      erde(cx + rx, cy, k === 4 ? 13 + 7 * A(4) : 13, true, 1);
+    }
+    if (k === 0) {
+      const [x, y] = sonnePos(0);
+      c.save(); c.strokeStyle = F.text; c.lineWidth = 1.8; c.beginPath(); c.arc(x, y, 24, -Math.PI * .85, -Math.PI * .25); c.stroke(); c.restore();
+      pfeil(c, x + 24 * Math.cos(-Math.PI * .3), y + 24 * Math.sin(-Math.PI * .3), x + 24 * Math.cos(-Math.PI * .2), y + 24 * Math.sin(-Math.PI * .2), F.text, 1);
+      txt(c, 'Tag', x + 4, y + 30, F.gold, 10, 'left', A(0));
+      txt(c, 'Nacht', x - 4, y + 30, F.grau, 10, 'right', A(0));
+      pille(c, 124, 236, 112, '24 Stunden', 'eine Drehung', F.akz, F, A(0));
+    }
+    if (k === 1) pille(c, 124, 236, 112, '365 Tage', 'eine Runde', F.akz, F, A(1));
+    if (k >= 2) {
+      pille(c, 124, 236, 112, 'Achse 23,5°', 'immer gleich', F.akz, F, A(2));
+      txt(c, 'Polarstern ↗', 344, 228, F.grau, 9, 'right', A(2), 600);
+    }
+    if (k >= 3) {
+      const al = A(3);
+      for (let i = -1; i <= 1; i++) pfeil(c, cx - 26, cy + i * 8, cx - rx + 24, cy + i * 8, F.gold, al * .9, 1.6);
+      pille(c, 6, 10, 112, '21. Juni', 'Sommer im Norden', F.gold, F, al);
+      linie(c, cx - rx, cy - 22, 60, 42, F.text, al * .8);
+    }
+    if (k >= 4) {
+      const al = A(4);
+      for (let i = -1; i <= 1; i++) pfeil(c, cx + 26, cy + i * 8, cx + rx - 24, cy + i * 8, F.gold, al * .9, 1.6);
+      pille(c, 242, 10, 112, '21. Dezember', 'Winter im Norden', F.blau, F, al);
+      linie(c, cx + rx, cy - 22, 298, 42, F.text, al * .8);
+    }
+  },
+
+  klimazonen(c, k, t, F, sek) {
+    const A = i => sicht(i, k, t), cx = 135, cy = 140, R = 112, rad = Math.PI / 180, D = F.dunkel;
+    const y = la => cy - R * Math.sin(la * rad);
+    c.beginPath(); c.arc(cx, cy, R, 0, 7); c.fillStyle = D ? '#24425F' : '#B7C6D6'; c.fill();
+    const band = (a, b, farbe, al) => { if (al <= 0) return; c.save(); c.beginPath(); c.arc(cx, cy, R, 0, 7); c.clip(); c.globalAlpha = al; c.fillStyle = farbe;
+      c.fillRect(0, y(b), 360, y(a) - y(b)); c.fillRect(0, y(-a), 360, y(-b) - y(-a)); c.restore(); };
+    band(0, 23.5, D ? '#C2452E' : '#E8654A', A(1));
+    band(23.5, 40, D ? '#C98B2A' : '#F2B544', A(2));
+    band(40, 66.5, D ? '#3E8F57' : '#6CBF7E', A(3));
+    band(66.5, 90, D ? '#A8C8E8' : '#E4F1FB', A(4));
+    c.strokeStyle = F.linie; c.lineWidth = 1.5; c.beginPath(); c.arc(cx, cy, R, 0, 7); c.stroke();
+    // Linien
+    c.save(); c.strokeStyle = F.text; c.lineWidth = 1; c.setLineDash([4, 3]);
+    [[0, 1], [23.5, A(1)], [-23.5, A(1)], [66.5, A(4)], [-66.5, A(4)]].forEach(([la, al]) => { if (al <= 0) return; c.globalAlpha = al * .8; const w = R * Math.cos(la * rad); c.beginPath(); c.moveTo(cx - w, y(la)); c.lineTo(cx + w, y(la)); c.stroke(); });
+    c.restore();
+    txt(c, 'Äquator', cx, y(0) - 7, F.text, 9, 'center', 1, 600);
+    if (k >= 1) { txt(c, 'Wendekreis 23,5°', cx, y(23.5) - 7, F.text, 9, 'center', A(1), 600); }
+    if (k >= 4) { txt(c, 'Polarkreis 66,5°', cx, y(66.5) + 8, '#10141C', 9, 'center', A(4), 600); }
+    // Sonnenstrahlen
+    const st = k === 0 ? 1 : .35;
+    [[0, F.gold], [60, F.gold]].forEach(([la, farbe]) => {
+      const sx = cx - R * Math.cos(la * rad), sy = y(la), f = k === 0 ? ph(sek, .3, 2.5) : 1;
+      for (let d = -6; d <= 6; d += 6) pfeil(c, 0, sy + d, (sx - 4 + Math.abs(d) * Math.tan(la * rad) * (la ? 1 : 0)) * f, sy + d, farbe, st * f, 1.6);
+      if (k === 0 && f > .9) {
+        const halb = 7 / Math.cos(la * rad);
+        c.save(); c.globalAlpha = ph(sek, 2.5, 3.2); c.strokeStyle = F.rot; c.lineWidth = 5;
+        const w1 = Math.asin(Math.min(1, (cy - sy + 7) / R)), w2 = Math.asin(Math.max(-1, (cy - sy - 7) / R));
+        c.beginPath(); c.arc(cx, cy, R + 2, Math.PI + w2 + (la ? -.06 : 0), Math.PI + w1 + (la ? .06 : 0)); c.stroke(); c.restore();
+      }
+    });
+    if (k === 0) { pille(c, 246, 120, 108, 'Äquator', 'steil, heiß', F.rot, F, A(0)); pille(c, 246, 30, 108, 'Pol-Nähe', 'flach, kalt', F.blau, F, A(0)); }
+    const p = (n, sub, py, la, farbe, i) => { const al = A(i); if (al <= 0) return; const w = R * Math.cos(la * rad); linie(c, cx + w - 6, y(la), 246, py + 16, F.text, al * .8); pille(c, 246, py, 108, n, sub, farbe, F, al); };
+    p('Kalte Zone', 'Polartag/-nacht', 10, 75, F.blau, 4);
+    p('Gemäßigt', '4 Jahreszeiten', 56, 52, F.gruen, 3);
+    p('Subtropen', 'heiß, trocken', 102, 32, F.gold, 2);
+    p('Tropen', 'immer heiß', 148, 12, F.rot, 1);
+  },
+
+  wasser(c, k, t, F, sek) {
+    const A = i => sicht(i, k, t), D = F.dunkel;
+    sonne(c, 30, 30, 14, F);
+    c.fillStyle = D ? '#1F5A8A' : '#7FB4E6'; c.fillRect(0, 205, 150, 75);
+    c.fillStyle = D ? '#3F6E45' : '#7DBB7F';
+    c.beginPath(); c.moveTo(140, 280); c.lineTo(140, 212); c.quadraticCurveTo(200, 200, 230, 150); c.lineTo(270, 108); c.lineTo(310, 150); c.quadraticCurveTo(330, 175, 360, 185); c.lineTo(360, 280); c.closePath(); c.fill();
+    c.fillStyle = '#fff'; c.beginPath(); c.moveTo(258, 120); c.lineTo(270, 108); c.lineTo(283, 122); c.lineTo(276, 126); c.lineTo(268, 120); c.lineTo(262, 125); c.closePath(); c.globalAlpha = k >= 3 ? A(3) : .5; c.fill(); c.globalAlpha = 1;
+    for (let i = 0; i < 5; i++) { const x = 175 + i * 14; c.fillStyle = D ? '#2C5A34' : '#4E9A55'; c.beginPath(); c.arc(x, 200 - i * 6, 6, 0, 7); c.fill(); }
+    // Verdunstung
+    const vf = k === 0 ? A(0) : .55;
+    for (let i = 0; i < 5; i++) {
+      const x = 30 + i * 22;
+      c.save(); c.globalAlpha = vf; c.strokeStyle = D ? '#BFE3FF' : '#2E6DB0'; c.lineWidth = 1.8; c.setLineDash([5, 5]); c.lineDashOffset = sek * 18;
+      c.beginPath(); for (let yy = 198; yy > 110; yy -= 4) { const xx = x + Math.sin(yy / 10 + i) * 4; yy === 198 ? c.moveTo(xx, yy) : c.lineTo(xx, yy); } c.stroke(); c.restore();
+      pfeil(c, x + Math.sin(110 / 10 + i) * 4, 114, x + Math.sin(106 / 10 + i) * 4, 106, D ? '#BFE3FF' : '#2E6DB0', vf, 1.6);
+    }
+    pille(c, 6, 140, 108, 'Verdunstung', 'Wasserdampf', F.akz, F, k === 0 ? A(0) : 0);
+    // Wolke
+    let wx = 90;
+    if (k >= 2) wx = 90 + 170 * (k === 2 ? ph(sek, .5, 4) : 1);
+    if (k >= 1) {
+      const al = A(1), gr = k === 1 ? .4 + .6 * ph(sek, 0, 3) : 1;
+      wolke(c, wx, 64, gr, D ? '#C9D2DE' : '#9AA6B6', al);
+      pille(c, 140, 6, 104, 'Kondensation', 'Wolke entsteht', F.akz, F, k === 1 ? al : 0);
+    }
+    if (k >= 2) { const al = k === 2 ? A(2) : .5; pfeil(c, 120, 100, 200, 100, F.text, al); txt(c, 'Wind', 160, 90, F.text, 10, 'center', al); }
+    if (k >= 3) {
+      const al = A(3);
+      c.save(); c.beginPath(); c.rect(0, 80, 360, 200); c.clip(); c.globalAlpha = al; c.strokeStyle = D ? '#8EC8FF' : '#2E6DB0'; c.lineWidth = 1.6;
+      for (let i = 0; i < 14; i++) { const x = wx - 34 + (i * 37) % 70, yy = 86 + ((sek * 70 + i * 23) % 60); c.beginPath(); c.moveTo(x, yy); c.lineTo(x - 3, yy + 8); c.stroke(); }
+      c.restore();
+      pille(c, 252, 236, 104, 'Niederschlag', 'Regen, Schnee', F.akz, F, al);
+    }
+    if (k >= 4) {
+      const al = A(4);
+      c.save(); c.globalAlpha = al; c.strokeStyle = D ? '#4DA3FF' : '#1C6BD0'; c.lineWidth = 4; c.lineCap = 'round';
+      c.beginPath(); c.moveTo(262, 140); c.quadraticCurveTo(230, 190, 190, 200); c.quadraticCurveTo(160, 206, 142, 212); c.stroke();
+      c.strokeStyle = 'rgba(255,255,255,.7)'; c.lineWidth = 1.5; c.setLineDash([4, 8]); c.lineDashOffset = -sek * 20; c.stroke(); c.restore();
+      [290, 310, 330].forEach(x => pfeil(c, x, 196, x, 222, D ? '#8EC8FF' : '#2E6DB0', al * .8, 1.5));
+      txt(c, 'versickern', 310, 230, F.text, 9, 'center', al * (k === 4 ? 1 : 0), 600);
+      pille(c, 146, 244, 100, 'Fluss', 'zurück ins Meer', F.akz, F, al);
+    }
+  },
+
+  wind(c, k, t, F, sek) {
+    const A = i => sicht(i, k, t), D = F.dunkel;
+    const nacht = k === 4 ? ease(t) : 0;
+    c.save(); c.globalAlpha = nacht * .5; c.fillStyle = '#000814'; c.fillRect(0, 0, 360, 210); c.restore();
+    if (nacht < 1) sonne(c, 320, 34, 13, F, 1 - nacht);
+    if (nacht > 0) { c.save(); c.globalAlpha = nacht; c.fillStyle = '#E8EEF5'; c.beginPath(); c.arc(320, 34, 11, 0, 7); c.fill(); c.fillStyle = F.bg; c.beginPath(); c.arc(326, 30, 9, 0, 7); c.fill(); c.restore(); }
+    c.fillStyle = D ? '#1F5A8A' : '#7FB4E6'; c.fillRect(0, 210, 175, 70);
+    c.fillStyle = D ? '#6B5A48' : '#C9A77E'; c.fillRect(175, 205, 185, 75);
+    c.fillStyle = D ? '#3F6E45' : '#7DBB7F'; c.fillRect(175, 205, 185, 5);
+    txt(c, 'Meer', 88, 250, '#fff', 11, 'center', .9);
+    txt(c, 'Land', 268, 250, '#fff', 11, 'center', .9);
+    const umk = nacht > .5;
+    const warmX = umk ? 88 : 268, kaltX = umk ? 268 : 88;
+    const kreis = (x, y, b, farbe, al) => { if (al <= 0) return; c.save(); c.globalAlpha = al; c.beginPath(); c.arc(x, y, 13, 0, 7); c.fillStyle = farbe; c.fill(); c.restore(); txt(c, b, x, y + .5, '#fff', 14, 'center', al); };
+    // aufsteigen
+    const a0 = A(0), a1 = A(1), dash = sek * 20;
+    const strom = (pts, farbe, al, rueck) => { if (al <= 0) return; c.save(); c.globalAlpha = al; c.strokeStyle = farbe; c.lineWidth = 3; c.setLineDash([10, 6]); c.lineDashOffset = -dash;
+      c.beginPath(); pts.forEach(([x, y], i) => i ? c.lineTo(x, y) : c.moveTo(x, y)); c.stroke(); c.restore();
+      const n = pts.length, [x1, y1] = pts[n - 2], [x2, y2] = pts[n - 1]; pfeil(c, x1 + (x2 - x1) * .7, y1 + (y2 - y1) * .7, x2, y2, farbe, al, 3); };
+    const rot = F.rot, blau = F.blau;
+    if (!umk) {
+      for (let i = 0; i < 3; i++) { c.save(); c.globalAlpha = a0 * .7; c.strokeStyle = rot; c.lineWidth = 1.5; c.beginPath(); for (let yy = 200; yy > 176; yy -= 3) { const xx = 236 + i * 32 + Math.sin(yy / 4 + sek * 4) * 3; yy === 200 ? c.moveTo(xx, yy) : c.lineTo(xx, yy); } c.stroke(); c.restore(); }
+    }
+    strom([[warmX, 170], [warmX, 70]], rot, umk ? nacht : a0);
+    kreis(warmX, 192, 'T', rot, umk ? nacht : a0);
+    strom([[kaltX, 70], [kaltX, 170]], blau, umk ? nacht : (k >= 1 ? a1 : 0));
+    kreis(kaltX, 192, 'H', blau, umk ? nacht : (k >= 1 ? a1 : 0));
+    if (k >= 2) {
+      const al = umk ? nacht : A(2), d = umk ? -1 : 1;
+      strom([[kaltX + 18 * d, 186], [warmX - 18 * d, 186]], F.text, al);
+      strom([[warmX - 10 * d, 58], [kaltX + 10 * d, 58]], F.grau, al * .7);
+      pille(c, 124, 120, 112, umk ? 'Landwind' : (k >= 3 ? 'Seewind' : 'Wind'), umk ? 'in der Nacht' : (k >= 3 ? 'am Tag' : 'von H nach T'), F.akz, F, umk ? nacht : (k === 2 ? A(2) : 1) * (1 - nacht));
+    }
+    if (!umk) {
+      pille(c, 6, 10, 104, 'Kalte Luft', 'sinkt ab', F.blau, F, k >= 1 && k <= 3 ? a1 : (k === 4 ? 1 - nacht : 0));
+      pille(c, 200, 70, 104, '', null, F.bg, F, 0);
+      pille(c, 182, 10, 104, 'Warme Luft', 'steigt auf', F.rot, F, k <= 3 ? a0 : 1 - nacht);
+    } else {
+      pille(c, 6, 10, 104, 'Warmes Meer', 'Luft steigt', F.rot, F, nacht);
+      pille(c, 182, 10, 104, 'Kaltes Land', 'Luft sinkt', F.blau, F, nacht);
+    }
+  },
+
+  klimadiagramm(c, k, t, F, sek) {
+    const A = i => sicht(i, k, t);
+    const T = [1.0, 1.8, 5.0, 10.1, 14.5, 17.8, 20.0, 19.6, 15.3, 10.1, 5.3, 2.0];
+    const N = [42, 34, 39, 30, 52, 59, 63, 59, 45, 41, 41, 43];
+    const x0 = 44, x1 = 316, yb = 240, yt = 50, h = yb - yt;
+    const xm = i => x0 + (i + .5) * (x1 - x0) / 12;
+    const yT = v => yb - v / 35 * h, yN = v => yb - v / 70 * h;
+    // Achsen
+    c.strokeStyle = F.linie; c.lineWidth = 1;
+    for (let v = 0; v <= 30; v += 10) { c.beginPath(); c.moveTo(x0, yT(v)); c.lineTo(x1, yT(v)); c.stroke(); txt(c, String(v), x0 - 5, yT(v), F.rot, 9, 'right', 1, 600); txt(c, String(v * 2), x1 + 5, yT(v), F.blau, 9, 'left', 1, 600); }
+    c.strokeStyle = F.text; c.lineWidth = 1.5; c.beginPath(); c.moveTo(x0, yt - 8); c.lineTo(x0, yb); c.lineTo(x1, yb); c.lineTo(x1, yt - 8); c.stroke();
+    'JFMAMJJASOND'.split('').forEach((m, i) => txt(c, m, xm(i), yb + 12, F.text, 10, 'center', 1, 600));
+    txt(c, '°C', x0 - 5, yt - 16, F.rot, 10, 'right', A(0));
+    txt(c, 'mm', x1 + 5, yt - 16, F.blau, 10, 'left', A(0));
+    if (k === 0) txt(c, '10 °C ≙ 20 mm', 180, 30, F.akz, 10, 'center', A(0));
+    // Balken
+    if (k >= 2) {
+      const al = A(2), bw = (x1 - x0) / 12 - 6;
+      N.forEach((v, i) => { const f = k === 2 ? ph(sek, i * .15, i * .15 + 1) : 1; c.save(); c.globalAlpha = al * .85; c.fillStyle = F.blau; c.fillRect(xm(i) - bw / 2, yN(v * f), bw, yb - yN(v * f)); c.restore(); });
+    }
+    // Humid-Fläche
+    if (k >= 4) {
+      const al = A(4);
+      c.save(); c.globalAlpha = al * .3; c.fillStyle = F.blau; c.beginPath();
+      N.forEach((v, i) => i ? c.lineTo(xm(i), yN(v)) : c.moveTo(xm(i), yN(v)));
+      for (let i = 11; i >= 0; i--) c.lineTo(xm(i), yT(T[i]));
+      c.closePath(); c.fill(); c.restore();
+      c.save(); c.globalAlpha = al; c.strokeStyle = F.blau; c.lineWidth = 2; c.beginPath(); N.forEach((v, i) => i ? c.lineTo(xm(i), yN(v)) : c.moveTo(xm(i), yN(v))); c.stroke(); c.restore();
+    }
+    // Temperatur
+    if (k >= 1) {
+      const f = k === 1 ? ph(sek, 0, 3.5) : 1;
+      c.save(); c.strokeStyle = F.rot; c.lineWidth = 3; c.lineJoin = 'round'; c.beginPath();
+      const n = 11 * f; for (let i = 0; i <= Math.floor(n); i++) i ? c.lineTo(xm(i), yT(T[i])) : c.moveTo(xm(0), yT(T[0]));
+      const r = n - Math.floor(n), j = Math.floor(n); if (j < 11) c.lineTo(xm(j) + (xm(j + 1) - xm(j)) * r, yT(T[j] + (T[j + 1] - T[j]) * r));
+      c.stroke(); c.restore();
+    }
+    if (k >= 3) { const al = A(3); txt(c, 'Berlin · Ø 10 °C · 550 mm/Jahr', 180, 18, F.text, 11, 'center', al); txt(c, 'gerundete Durchschnittswerte', 180, 33, F.grau, 9, 'center', al, 500); }
+    if (k >= 4) txt(c, 'Blau über Rot = humid (feucht)', 180, 270, F.akz, 10, 'center', A(4));
+  },
+
+  treibhaus(c, k, t, F, sek) {
+    const A = i => sicht(i, k, t), D = F.dunkel;
+    sonne(c, 28, 26, 14, F);
+    const dicht = k >= 3 ? 1 + A(3) : 1;
+    c.save(); c.fillStyle = D ? 'rgba(77,163,255,.14)' : 'rgba(28,107,208,.12)'; c.fillRect(0, 58, 360, 52); c.restore();
+    txt(c, 'Atmosphäre', 352, 102, F.grau, 9, 'right', 1, 600);
+    // Moleküle
+    const n = Math.round(14 * dicht);
+    for (let i = 0; i < n; i++) {
+      const x = (i * 67 + 13) % 350 + 5, y = 64 + (i * 29) % 40 + Math.sin(sek + i) * 2;
+      c.save(); c.globalAlpha = k >= 2 ? .5 + .5 * A(2) : .35; c.fillStyle = i >= 14 ? F.rot : F.grau; c.beginPath(); c.arc(x, y, 3, 0, 7); c.fill(); c.beginPath(); c.arc(x + 5, y, 2.2, 0, 7); c.fill(); c.beginPath(); c.arc(x - 5, y, 2.2, 0, 7); c.fill(); c.restore();
+    }
+    // Boden
+    c.fillStyle = D ? '#3F6E45' : '#7DBB7F'; c.fillRect(0, 230, 360, 50);
+    c.fillStyle = D ? '#2C5A34' : '#4E9A55'; for (let x = 70; x < 130; x += 16) { c.fillRect(x, 214, 3, 16); c.beginPath(); c.arc(x + 1.5, 212, 7, 0, 7); c.fill(); }
+    c.fillStyle = D ? '#C8CED8' : '#E9ECF1'; c.fillRect(250, 210, 26, 20); c.fillStyle = F.rot; c.beginPath(); c.moveTo(247, 210); c.lineTo(263, 198); c.lineTo(279, 210); c.closePath(); c.fill();
+    // Sonnenlicht
+    const f0 = k === 0 ? ph(sek, 0, 2.5) : 1;
+    [[44, 40, 150], [50, 36, 190], [38, 46, 120]].forEach(([x, y, ex]) => pfeil(c, x, y, x + (ex - x) * f0, y + (226 - y) * f0, F.gold, .95, 2.6));
+    pille(c, 246, 124, 108, 'Sonnenlicht', 'erwärmt Boden', F.gold, F, k === 0 ? A(0) : .0);
+    // Wärmestrahlung
+    if (k >= 1) {
+      const al = A(1);
+      const welle = (x, yA, yE, al2, zurueck) => { c.save(); c.globalAlpha = al2; c.strokeStyle = F.rot; c.lineWidth = 2; c.beginPath();
+        for (let yy = yA; zurueck ? yy <= yE : yy >= yE; yy += zurueck ? 3 : -3) { const xx = x + Math.sin(yy / 5) * 3; yy === yA ? c.moveTo(xx, yy) : c.lineTo(xx, yy); } c.stroke(); c.restore();
+        pfeil(c, x, zurueck ? yE - 6 : yE + 6, x, yE, F.rot, al2, 2); };
+      const ff = k === 1 ? ph(sek, 0, 2.5) : 1;
+      [170, 205].forEach(x => welle(x, 226, 226 - (226 - 30) * ff, al, false));
+      if (k >= 2) {
+        const a2 = A(2), fr = k === 2 ? ph(sek, 1, 3) : 1;
+        const zahl = k >= 3 ? 4 : 2;
+        [150, 190, 225, 140].slice(0, zahl).forEach((x, i) => { welle(x, 226, 226 - 130 * fr, a2 * (i < 2 ? 1 : A(3)), false); const fb = k === 2 ? ph(sek, 3, 5) : 1; if (fr > .95 && fb > 0) welle(x + 12, 104, 104 + 118 * fb, a2 * (i < 2 ? 1 : A(3)), true); });
+        pille(c, 246, 8, 108, 'Treibhausgase', 'CO₂, Methan', F.rot, F, a2);
+      }
+      pille(c, 246, 160, 108, 'Wärme', 'geht nach oben', F.rot, F, k === 1 ? al : 0);
+    }
+    if (k === 2) pille(c, 246, 124, 108, 'Ohne Gase', '−18 statt +15 °C', F.akz, F, A(2));
+    if (k >= 3) {
+      const al = A(3);
+      c.save(); c.globalAlpha = al; c.fillStyle = D ? '#5A6474' : '#9AA3B0'; c.fillRect(300, 186, 30, 44); c.fillRect(318, 160, 8, 26); c.restore();
+      for (let i = 0; i < 4; i++) { const r = 6 + i * 3, yy = 150 - ((sek * 12 + i * 12) % 48); c.save(); c.globalAlpha = al * .5 * (1 - (150 - yy) / 48); c.fillStyle = F.grau; c.beginPath(); c.arc(322 + i * 3, yy, r, 0, 7); c.fill(); c.restore(); }
+      pille(c, 246, 124, 108, 'Mensch', '280 → 420 ppm', F.rot, F, k === 3 ? al : 0);
+    }
+    if (k >= 4) {
+      const al = A(4), f = ph(sek, .5, 4);
+      c.save(); c.globalAlpha = al; c.beginPath(); c.roundRect(14, 120, 16, 96, 8); c.fillStyle = F.bg; c.fill(); c.strokeStyle = F.text; c.lineWidth = 1.5; c.stroke();
+      c.fillStyle = F.rot; c.fillRect(18, 200 - 30 - 40 * f, 8, 30 + 40 * f); c.beginPath(); c.arc(22, 214, 9, 0, 7); c.fill(); c.restore();
+      pille(c, 38, 124, 104, 'Seit 1850', 'über +1 °C', F.rot, F, al);
+    }
+  }
+});
+
+/* ---------- Bereich 4: Landschaften & Wasser ---------- */
+function glatt(c, pts) {
+  c.moveTo(pts[0][0], pts[0][1]);
+  for (let i = 1; i < pts.length - 1; i++) { const mx = (pts[i][0] + pts[i + 1][0]) / 2, my = (pts[i][1] + pts[i + 1][1]) / 2; c.quadraticCurveTo(pts[i][0], pts[i][1], mx, my); }
+  const n = pts.length - 1; c.lineTo(pts[n][0], pts[n][1]);
+}
+function baum(c, x, yb, h, kr, farbe, stamm) {
+  c.fillStyle = stamm; c.fillRect(x - Math.max(1.5, h * .025), yb - h, Math.max(3, h * .05), h);
+  c.fillStyle = farbe; c.beginPath(); c.ellipse(x, yb - h, kr, kr * .55, 0, 0, 7); c.fill();
+}
+erweitere([
+  {id:'fluss', schritte:[
+    {titel:'Der Oberlauf', dauer:7, text:'Ein Fluss beginnt an einer Quelle, oft im Gebirge. Im Oberlauf ist das Gefälle steil, das Wasser fließt schnell und reißt Steine mit. Dabei gräbt es sich tief in den Untergrund ein. So entsteht ein enges Tal mit V-förmigem Querschnitt, ein Kerbtal.'},
+    {titel:'Der Mittellauf', dauer:7, text:'Im Mittellauf wird das Gefälle geringer. Der Fluss transportiert Kies und Sand und beginnt, sich in Schlingen durch die Landschaft zu winden. Das Tal wird breiter und bekommt einen flachen Talboden, ein Sohlental.'},
+    {titel:'Prallhang und Gleithang', dauer:8, text:'Eine Flussschlinge heißt Mäander. Außen in der Kurve fließt das Wasser schnell und trägt das Ufer ab: Es entsteht ein steiler Prallhang. Innen fließt es langsam und lagert Sand und Kies ab: Es entsteht ein flacher Gleithang. So wandern Mäander mit der Zeit.'},
+    {titel:'Der Unterlauf', dauer:7, text:'Im Unterlauf ist das Land fast flach. Der Fluss ist breit und fließt langsam. Er lagert Sand und feinen Schlamm ab. Bei Hochwasser überflutet er die Aue, das flache Land neben dem Fluss, und düngt sie mit Schlamm.'},
+    {titel:'Die Mündung', dauer:7, text:'Am Ende mündet der Fluss ins Meer oder in einen See. Lagert er dabei viel Material ab, teilt er sich in viele Arme: ein Delta, wie beim Nil. Spülen die Gezeiten das Material immer wieder fort, entsteht eine breite Trichtermündung, wie bei der Elbe.'}],
+   merksatz:'Oberlauf: steil, schnell, V-Tal. Mittellauf: Mäander, Sohlental. Unterlauf: flach, langsam, Ablagerung. Prallhang außen, Gleithang innen.',
+   boxen:{was:'Ein Fluss ist ein natürliches fließendes Gewässer von der Quelle bis zur Mündung. Er formt die Landschaft, durch die er fließt.',
+     erkennen:'Am Oberlauf rauscht klares Wasser zwischen großen Steinen, am Unterlauf fließt ein breiter, ruhiger Strom mit Sandbänken.',
+     bedeutung:'Flüsse liefern Wasser, sind Verkehrswege, erzeugen Strom und bringen fruchtbaren Schlamm auf die Felder. Viele große Städte liegen an Flüssen.',
+     tipp:'Am Prallhang prallt das Wasser gegen das Ufer, am Gleithang gleitet es langsam vorbei. So verwechselst du die beiden nicht.'}},
+  {id:'eiszeit', schritte:[
+    {titel:'Es wird kalt', dauer:7, text:'In den letzten gut zwei Millionen Jahren gab es immer wieder Kaltzeiten. In der letzten, die vor etwa 11.700 Jahren endete, schob sich ein bis zu 3 km dicker Eispanzer von Skandinavien bis nach Norddeutschland. Auch aus den Alpen flossen riesige Gletscher ins Vorland.'},
+    {titel:'Das Eis schiebt und schleift', dauer:7, text:'Gletscher fließen langsam, wie ein sehr zäher Brei. Dabei schleifen sie den Untergrund ab und schieben Gestein, Sand und Lehm vor sich her. Am Rand des Eises häuft sich dieser Schutt zu Hügeln auf.'},
+    {titel:'Die glaziale Serie', dauer:8, text:'So entsteht eine typische Abfolge: Unter dem Eis bleibt die Grundmoräne, eine flachwellige Lehmlandschaft. Am Eisrand liegt die Endmoräne, eine Hügelkette. Davor schüttet das Schmelzwasser den Sander aus Sand auf. Ganz vorn fließt das Wasser im breiten Urstromtal ab.'},
+    {titel:'Das Eis schmilzt', dauer:8, text:'Als es wärmer wurde, schmolz das Eis. Zurück blieben Mulden, die sich mit Wasser füllten. So entstanden viele Seen, zum Beispiel die Mecklenburgische Seenplatte. Große Felsbrocken, die das Eis aus Skandinavien mitgebracht hat, liegen noch heute als Findlinge in der Landschaft.'},
+    {titel:'Spuren in den Alpen', dauer:7, text:'In den Alpen haben die Gletscher die Täler ausgeschliffen. Aus engen V-Tälern der Flüsse wurden breite U-Täler, auch Trogtäler genannt. Im Alpenvorland hinterließen sie Seen wie den Chiemsee und den Bodensee.'}],
+   merksatz:'Glaziale Serie von innen nach außen: Grundmoräne – Endmoräne – Sander – Urstromtal.',
+   boxen:{was:'Eiszeiten sind Abschnitte der Erdgeschichte, in denen große Teile der Erde von Eis bedeckt waren. Gletscher haben dabei ganze Landschaften geformt.',
+     erkennen:'Sanfte Hügel mit Lehmböden, sandige Heiden mit Kiefern, breite Täler ohne großen Fluss, viele Seen und große Findlinge: Das sind Spuren der Eiszeit.',
+     bedeutung:'Die Eiszeit bestimmt, wo es heute fruchtbare Böden gibt (Grundmoräne) und wo eher arme Sandböden (Sander). Auch viele Seen und Kiesgruben verdanken wir ihr.',
+     tipp:'Berlin liegt in einem Urstromtal. Darum ist der Boden dort so sandig, und darum fließt die Spree heute in einem viel zu breiten Tal.'}},
+  {id:'kueste', schritte:[
+    {titel:'Ebbe und Flut', dauer:8, text:'An der Nordsee steigt und fällt das Wasser jeden Tag zweimal. Steigt es, ist Flut, bis das Hochwasser erreicht ist. Fällt es, ist Ebbe, bis zum Niedrigwasser. Ein ganzer Wechsel dauert etwa 12 Stunden und 25 Minuten. Zusammen nennt man das die Gezeiten.'},
+    {titel:'Der Mond zieht', dauer:8, text:'Die Gezeiten entstehen vor allem durch die Anziehungskraft des Mondes. Sie zieht das Wasser auf der Seite, die dem Mond zugewandt ist, zu einem Flutberg. Auf der gegenüberliegenden Seite entsteht ein zweiter Flutberg. Die Erde dreht sich unter beiden hindurch, darum gibt es zweimal am Tag Flut.'},
+    {titel:'Der Tidenhub', dauer:7, text:'Der Unterschied zwischen Hochwasser und Niedrigwasser heißt Tidenhub. An der deutschen Nordseeküste beträgt er meist 2 bis 4 m. An der Ostsee sind es nur wenige Zentimeter, weil sie fast ganz vom offenen Meer abgeschlossen ist.'},
+    {titel:'Das Wattenmeer', dauer:7, text:'Bei Ebbe fällt an der flachen Nordseeküste der Meeresboden trocken: das Watt. Wasser bleibt nur in Rinnen zurück, den Prielen. Das Wattenmeer ist voller Leben, von Wattwürmern bis zu Seehunden, und seit 2009 UNESCO-Weltnaturerbe.'},
+    {titel:'Springtide und Nipptide', dauer:8, text:'Bei Vollmond und Neumond stehen Sonne, Mond und Erde in einer Linie. Ihre Kräfte addieren sich, und die Flut wird besonders hoch: Springtide. Bei Halbmond ziehen Sonne und Mond über Kreuz, die Flut fällt schwächer aus: Nipptide.'}],
+   merksatz:'Flut steigt, Ebbe fällt, zweimal am Tag. Ursache ist vor allem der Mond. Bei Ebbe fällt das Watt trocken.',
+   boxen:{was:'Gezeiten sind das regelmäßige Steigen und Fallen des Meeresspiegels, ausgelöst durch die Anziehungskraft von Mond und Sonne.',
+     erkennen:'Gezeitentabellen zeigen die Zeiten von Hoch- und Niedrigwasser. Am Strand zeigt ein Streifen aus Algen und Muscheln, wie hoch das Wasser zuletzt stand.',
+     bedeutung:'Große Schiffe fahren mit der Flut in Häfen wie Hamburg ein. Deiche schützen das Land, besonders wenn eine Sturmflut mit einer Springtide zusammentrifft.',
+     tipp:'Wattwanderungen nur mit Führung! Die Flut kommt schneller, als man denkt, und Priele können sich in kurzer Zeit füllen.'}},
+  {id:'wueste', schritte:[
+    {titel:'Was ist eine Wüste?', dauer:7, text:'Eine Wüste ist ein Gebiet, in dem es so trocken ist, dass kaum Pflanzen wachsen. Meist fallen weniger als 250 mm Niederschlag im Jahr, oft viel weniger. Die größte heiße Wüste der Erde ist die Sahara in Nordafrika, fast so groß wie die USA.'},
+    {titel:'Warum es dort nicht regnet', dauer:8, text:'Viele Wüsten liegen rund um die Wendekreise. Dort sinkt Luft aus großer Höhe ab, die am Äquator aufgestiegen ist und sich dort bereits abgeregnet hat. Beim Absinken erwärmt sie sich und wird noch trockener. Wolken lösen sich auf, es regnet fast nie.'},
+    {titel:'Heiß am Tag, kalt in der Nacht', dauer:8, text:'Ohne Wolken heizt die Sonne tagsüber stark ein, oft auf über 40 °C. Nachts entweicht die Wärme ungehindert ins Weltall, und es kann bis nahe 0 °C abkühlen. Solche großen Unterschiede zwischen Tag und Nacht sind typisch für Wüsten.'},
+    {titel:'Fels, Kies und Sand', dauer:7, text:'Die meisten Wüsten bestehen gar nicht aus Sand. Es gibt Felswüsten, Kieswüsten und Sandwüsten. Sanddünen bedecken nur etwa ein Fünftel der Sahara. Hitze, Kälte und Wind zerkleinern das Gestein, und der Wind formt den Sand zu Dünen.'},
+    {titel:'Leben in der Wüste', dauer:8, text:'Wo Grundwasser an die Oberfläche kommt, liegt eine Oase mit Dattelpalmen und Feldern. Pflanzen und Tiere sind angepasst: Kakteen speichern Wasser, Kamele kommen lange ohne Trinken aus. An den Rändern breiten sich Wüsten durch Übernutzung aus, das nennt man Desertifikation.'}],
+   merksatz:'Wüste = weniger als 250 mm Niederschlag im Jahr. Viele liegen an den Wendekreisen, wo trockene Luft absinkt. Tags heiß, nachts kalt.',
+   boxen:{was:'Wüsten sind sehr trockene Gebiete mit wenig oder gar keinem Pflanzenwuchs. Es gibt heiße Wüsten wie die Sahara und kalte Wüsten wie die Gobi oder die Antarktis.',
+     erkennen:'Kahler Boden aus Fels, Kies oder Sand, kaum Wolken, sehr wenig Regen und große Unterschiede zwischen Tag- und Nachttemperatur.',
+     bedeutung:'In Wüsten liegen wichtige Rohstoffe wie Erdöl. Sie eignen sich gut für Solarkraftwerke, sind aber ein schwieriger Lebensraum für Menschen.',
+     tipp:'Auch die Antarktis ist eine Wüste, denn dort fällt sehr wenig Niederschlag. Wüste heißt also trocken, nicht unbedingt heiß.'}},
+  {id:'regenwald', schritte:[
+    {titel:'Lage und Klima', dauer:7, text:'Tropische Regenwälder liegen beiderseits des Äquators, zum Beispiel am Amazonas, im Kongobecken und in Südostasien. Es ist das ganze Jahr etwa 25 bis 27 °C warm, und es fallen meist über 2.000 mm Regen im Jahr. Jahreszeiten wie bei uns gibt es nicht.'},
+    {titel:'Ein Tag im Regenwald', dauer:8, text:'Fast jeder Tag läuft gleich ab: Morgens scheint die Sonne, Wasser verdunstet aus Boden und Blättern. Die feuchtwarme Luft steigt auf, bis zum Nachmittag türmen sich Wolken. Dann prasselt ein heftiger Gewitterregen nieder. Abends klart es wieder auf.'},
+    {titel:'Die Stockwerke', dauer:8, text:'Der Regenwald ist in Stockwerken aufgebaut. Unten wachsen Kräuter und junge Bäume, darüber Sträucher und kleinere Bäume. In 30 bis 40 m Höhe schließt sich das dichte Kronendach. Einzelne Urwaldriesen ragen bis 60 m hoch heraus. Im Regenwald lebt mehr als die Hälfte aller Tier- und Pflanzenarten der Erde.'},
+    {titel:'Der kurze Nährstoffkreislauf', dauer:8, text:'Erstaunlich: Die Böden sind arm an Nährstoffen. Die Nährstoffe stecken fast alle in den Pflanzen. Herabfallendes Laub wird bei Wärme und Feuchtigkeit schnell zersetzt, und flache Wurzeln mit Pilzen nehmen die Nährstoffe sofort wieder auf. Der Kreislauf ist kurz und geschlossen.'},
+    {titel:'Gefahr durch Rodung', dauer:8, text:'Jedes Jahr werden große Flächen gerodet, für Rinderweiden, Soja- und Palmölplantagen und für Holz. Ohne Bäume ist der Kreislauf unterbrochen: Der Regen spült den dünnen Boden fort, nach wenigen Jahren ist er ausgelaugt. Außerdem gelangt viel CO₂ in die Luft.'}],
+   merksatz:'Immer warm, immer nass, Gewitter am Nachmittag. Stockwerke bis 60 m. Die Nährstoffe stecken in den Pflanzen, nicht im Boden.',
+   boxen:{was:'Der tropische Regenwald ist ein immergrüner Wald in den Tropen mit sehr viel Regen und der größten Artenvielfalt der Erde.',
+     erkennen:'Dichte, hohe Bäume in mehreren Stockwerken, Lianen und Pflanzen, die auf Ästen wachsen, schwüle Luft und fast täglicher Regen.',
+     bedeutung:'Regenwälder speichern riesige Mengen Kohlenstoff, beeinflussen das Klima und liefern Nahrung, Medizin und Holz. Viele Völker leben dort seit Jahrtausenden.',
+     tipp:'Achte beim Einkaufen auf Siegel für nachhaltiges Palmöl, Soja und Holz. So hilfst du mit, Regenwald zu schützen.'}}
+], {
+  fluss(c, k, t, F, sek) {
+    const A = i => sicht(i, k, t), D = F.dunkel;
+    c.fillStyle = D ? '#16291F' : '#E2F1DF'; c.fillRect(0, 0, 240, 280);
+    c.fillStyle = D ? '#5A6474' : '#A9B2BF';
+    [[180, 50, 30], [215, 44, 26], [235, 56, 22], [150, 58, 18]].forEach(([x, y, s]) => { c.beginPath(); c.moveTo(x - s, y); c.lineTo(x, y - s * 1.3); c.lineTo(x + s, y); c.closePath(); c.fill(); });
+    c.fillStyle = D ? '#1F5A8A' : '#7FB4E6'; c.beginPath(); c.moveTo(0, 222); c.quadraticCurveTo(60, 250, 112, 280); c.lineTo(0, 280); c.closePath(); c.fill();
+    const P = [[205, 22], [190, 45], [200, 65], [180, 90], [150, 104], [118, 100], [104, 122], [130, 142], [162, 150], [150, 174], [110, 182], [78, 198], [66, 222], [50, 240]];
+    const zug = (a, b, dick, farbe, al, strich) => { c.save(); c.globalAlpha = al; c.strokeStyle = farbe; c.lineWidth = dick; c.lineCap = 'round'; c.lineJoin = 'round'; if (strich) { c.setLineDash(strich); c.lineDashOffset = -sek * 22; } c.beginPath(); glatt(c, P.slice(a, b + 1)); c.stroke(); c.restore(); };
+    const blau = D ? '#4DA3FF' : '#2E7BD6';
+    zug(0, 3, 3, blau, 1); zug(3, 9, 5, blau, 1); zug(9, 13, 8, blau, 1);
+    const seg = [[0, 3], [3, 9], [9, 13]];
+    const aktiv = k === 0 ? 0 : k <= 2 ? 1 : 2;
+    if (k <= 3) zug(...seg[aktiv], 2, 'rgba(255,255,255,.85)', A(k), [4, 7]);
+    // Querschnitte
+    const quer = (y, typ, titel, al) => {
+      if (al <= 0) return;
+      c.save(); c.globalAlpha = al; c.beginPath(); c.roundRect(250, y, 104, 64, 7); c.fillStyle = F.bg; c.fill(); c.strokeStyle = F.akz; c.lineWidth = 1.5; c.stroke();
+      c.beginPath(); c.rect(252, y + 2, 100, 60); c.clip();
+      c.fillStyle = D ? '#7A6650' : '#B9A07F'; c.beginPath(); c.moveTo(252, y + 22);
+      if (typ === 0) { c.lineTo(296, y + 54); c.lineTo(308, y + 54); c.lineTo(352, y + 22); }
+      if (typ === 1) { c.lineTo(272, y + 26); c.lineTo(282, y + 48); c.lineTo(322, y + 48); c.lineTo(332, y + 26); c.lineTo(352, y + 22); }
+      if (typ === 2) { c.lineTo(270, y + 38); c.lineTo(300, y + 46); c.lineTo(330, y + 38); c.lineTo(352, y + 34); }
+      c.lineTo(352, y + 64); c.lineTo(252, y + 64); c.closePath(); c.fill();
+      c.fillStyle = blau; if (typ === 0) c.fillRect(297, y + 50, 10, 4); if (typ === 1) c.fillRect(294, y + 44, 16, 4); if (typ === 2) c.fillRect(282, y + 41, 36, 5);
+      c.restore();
+      txt(c, titel, 302, y + 11, F.text, 9, 'center', al, 700);
+    };
+    quer(8, 0, 'Oberlauf: V-Tal', A(0));
+    quer(78, 1, 'Mittel: Sohlental', A(1));
+    quer(148, 2, 'Unterlauf: flach', A(3));
+    txt(c, 'Quelle', 205, 12, F.text, 9, 'center', 1, 600);
+    // Prall- und Gleithang an der Schlinge um (104,122)
+    if (k >= 2) {
+      const al = A(2);
+      c.save(); c.globalAlpha = al; c.strokeStyle = F.rot; c.lineWidth = 4; c.beginPath(); c.arc(116, 121, 20, Math.PI * .55, Math.PI * 1.4); c.stroke();
+      c.fillStyle = D ? '#C9A646' : '#EBCB7A'; c.beginPath(); c.ellipse(130, 120, 9, 14, 0, 0, 7); c.fill(); c.restore();
+      pille(c, 6, 98, 76, 'Prallhang', null, F.rot, F, al);
+      pille(c, 140, 112, 80, 'Gleithang', null, F.gold, F, al);
+    }
+    if (k >= 3) {
+      const al = A(3);
+      c.save(); c.globalAlpha = al * .35; c.fillStyle = D ? '#3F8F57' : '#9CCB94'; c.beginPath(); c.ellipse(108, 190, 54, 14, -.3, 0, 7); c.fill(); c.restore();
+      txt(c, 'Aue', 140, 204, F.text, 9, 'center', al, 600);
+    }
+    if (k >= 4) {
+      const al = A(4);
+      c.save(); c.globalAlpha = al; c.strokeStyle = blau; c.lineWidth = 3; c.lineCap = 'round';
+      [[[50, 240], [30, 252], [18, 262]], [[50, 240], [46, 258], [40, 272]], [[50, 240], [62, 256], [70, 270]]].forEach(p => { c.beginPath(); glatt(c, p); c.stroke(); });
+      c.fillStyle = D ? '#C9A646' : '#EBCB7A'; c.globalAlpha = al * .8; c.beginPath(); c.moveTo(50, 240); c.lineTo(20, 262); c.lineTo(40, 272); c.lineTo(70, 270); c.closePath(); c.fill(); c.restore();
+      c.save(); c.globalAlpha = al; c.strokeStyle = blau; c.lineWidth = 3; [[[50, 240], [30, 252], [18, 262]], [[50, 240], [46, 258], [40, 272]], [[50, 240], [62, 256], [70, 270]]].forEach(p => { c.beginPath(); glatt(c, p); c.stroke(); }); c.restore();
+      pille(c, 250, 226, 104, 'Delta', 'viele Arme', F.akz, F, al);
+      linie(c, 70, 262, 250, 242, F.text, al * .8);
+    }
+  },
+
+  eiszeit(c, k, t, F, sek) {
+    const A = i => sicht(i, k, t), D = F.dunkel;
+    const boden = D ? '#6B5A48' : '#B9A07F', sand = D ? '#C9A646' : '#EBCB7A', eis = D ? '#CFE6F7' : '#E8F4FC';
+    // Grundprofil
+    const gy = x => x < 150 ? 200 + Math.sin(x / 14) * 3 : x < 186 ? 200 - Math.sin((x - 150) / 36 * Math.PI) * 26 * (k >= 1 ? (k === 1 ? ph(sek, 1, 5) : 1) : 0) : x < 296 ? 200 + (x - 186) * .1 : x < 340 ? 211 + Math.sin((x - 296) / 44 * Math.PI) * 6 : 211;
+    c.fillStyle = boden; c.beginPath(); c.moveTo(0, 280); for (let x = 0; x <= 360; x += 3) c.lineTo(x, gy(x)); c.lineTo(360, 280); c.closePath(); c.fill();
+    if (k >= 2) { const al = A(2); c.save(); c.globalAlpha = al; c.fillStyle = sand; c.beginPath(); c.moveTo(186, gy(186)); for (let x = 186; x <= 296; x += 3) c.lineTo(x, gy(x)); c.lineTo(296, gy(296) + 8); c.lineTo(186, gy(186) + 14); c.closePath(); c.fill();
+      c.fillStyle = D ? '#4DA3FF' : '#2E7BD6'; c.beginPath(); c.ellipse(318, 222, 16, 4, 0, 0, 7); c.fill(); c.restore(); }
+    // Eis
+    let breite = 150;
+    if (k === 0) breite = 150 * ph(sek, 0, 4);
+    if (k >= 3) breite = 150 * (1 - (k === 3 ? ph(sek, .5, 4.5) : 1));
+    if (breite > 2) {
+      c.save(); c.fillStyle = eis; c.beginPath(); c.moveTo(0, 200);
+      for (let x = 0; x <= breite; x += 3) { const u = x / Math.max(breite, 1); c.lineTo(x, 200 - 104 * Math.sqrt(Math.max(0, 1 - u))); }
+      c.lineTo(breite, 200); c.closePath(); c.fill(); c.strokeStyle = D ? '#9CC4E4' : '#B5D6EE'; c.lineWidth = 1.5; c.stroke(); c.restore();
+      txt(c, 'Inlandeis', Math.min(breite / 2, 60), 170, '#2A4A66', 10, 'center', breite > 60 ? 1 : 0);
+      if (k === 1 || k === 2) [0, 1, 2].forEach(i => { const x = ((sek * 18 + i * 45) % 110) + 10; pfeil(c, x, 186 - i * 10, x + 16, 186 - i * 10, '#5A86AE', .8, 1.5); });
+    }
+    if (k >= 1 && k <= 2) for (let i = 0; i < 5; i++) { c.fillStyle = D ? '#9A8D80' : '#7D7064'; c.beginPath(); c.arc(140 + (i % 3) * 6, 194 - Math.floor(i / 3) * 5, 3, 0, 7); c.fill(); }
+    // Seen und Findling
+    if (k >= 3) {
+      const al = A(3);
+      c.save(); c.globalAlpha = al; c.fillStyle = D ? '#4DA3FF' : '#2E7BD6';
+      [[40, 202, 18], [100, 202, 14]].forEach(([x, y, r]) => { c.beginPath(); c.ellipse(x, y, r, 4, 0, 0, 7); c.fill(); });
+      c.fillStyle = D ? '#9AA3B0' : '#7D8796'; c.beginPath(); c.ellipse(70, 196, 8, 6, 0, 0, 7); c.fill(); c.restore();
+    }
+    const reihe = k === 4 ? 1 - A(4) : 1;
+    pille(c, 6, 10, 108, 'Inlandeis', 'bis 3 km dick', F.blau, F, A(0) * reihe * (k >= 3 ? 0 : 1));
+    if (k >= 1) { pille(c, 124, 10, 108, 'Endmoräne', 'Hügelkette', F.akz, F, A(1) * reihe); linie(c, 168, 180, 178, 42, F.text, A(1) * reihe * .8); }
+    if (k >= 2) {
+      const al = A(2) * reihe;
+      pille(c, 242, 10, 112, 'Sander', 'Sand', F.gold, F, al); linie(c, 240, 208, 290, 42, F.text, al * .8);
+      pille(c, 6, 52, 108, 'Grundmoräne', 'Lehm, fruchtbar', F.akz, F, al * (k >= 3 ? 0 : 1)); linie(c, 60, 204, 60, 84, F.text, al * .8 * (k >= 3 ? 0 : 1));
+      pille(c, 242, 52, 112, 'Urstromtal', 'Schmelzwasser', F.blau, F, al); linie(c, 318, 218, 318, 84, F.text, al * .8);
+    }
+    if (k >= 3) { const al = A(3) * reihe; pille(c, 6, 52, 108, 'Seen', 'und Findlinge', F.blau, F, al); linie(c, 50, 198, 40, 84, F.text, al * .8); }
+    if (k >= 4) {
+      const al = A(4);
+      c.save(); c.globalAlpha = al; c.beginPath(); c.roundRect(40, 10, 280, 110, 8); c.fillStyle = F.bg; c.fill(); c.strokeStyle = F.akz; c.lineWidth = 1.5; c.stroke();
+      c.fillStyle = D ? '#5A6474' : '#A9B2BF';
+      c.beginPath(); c.moveTo(56, 30); c.lineTo(110, 100); c.lineTo(120, 100); c.lineTo(174, 30); c.lineTo(174, 112); c.lineTo(56, 112); c.closePath(); c.fill();
+      c.beginPath(); c.moveTo(186, 30); c.quadraticCurveTo(190, 100, 245, 100); c.quadraticCurveTo(300, 100, 304, 30); c.lineTo(304, 112); c.lineTo(186, 112); c.closePath(); c.fill();
+      c.restore();
+      txt(c, 'V-Tal (Fluss)', 115, 22, F.text, 10, 'center', al);
+      txt(c, 'U-Tal (Gletscher)', 245, 22, F.text, 10, 'center', al);
+    }
+  },
+
+  kueste(c, k, t, F, sek) {
+    const A = i => sicht(i, k, t), D = F.dunkel;
+    const HW = 196, NW = 236;
+    let lv;
+    if (k <= 1) lv = (HW + NW) / 2 + (NW - HW) / 2 * Math.cos(sek * 1.1);
+    else if (k === 2) lv = HW;
+    else if (k === 3) lv = HW + (NW - HW) * ph(sek, 0, 3);
+    else lv = HW - 8 + 6 * Math.cos(sek * 1.1);
+    const sb = x => { let y = 212 + (x - 60) * .12; if (x > 150 && x < 178) y += Math.sin((x - 150) / 28 * Math.PI) * 18; return x < 60 ? 212 - (60 - x) * 1.6 : y; };
+    c.fillStyle = D ? '#1F5A8A' : '#7FB4E6'; c.fillRect(0, lv, 360, 280 - lv);
+    c.fillStyle = D ? '#8A7550' : '#D8C49A'; c.beginPath(); c.moveTo(0, 280); for (let x = 0; x <= 360; x += 3) c.lineTo(x, sb(x)); c.lineTo(360, 280); c.closePath(); c.fill();
+    c.fillStyle = D ? '#3F6E45' : '#7DBB7F'; c.beginPath(); c.moveTo(0, 150); c.lineTo(22, 150); c.lineTo(48, 196); c.lineTo(0, 196); c.closePath(); c.fill();
+    txt(c, 'Deich', 14, 140, F.text, 9, 'center', 1, 600);
+    // Wasserstand-Anzeige
+    if (k <= 1) {
+      const steigt = Math.sin(sek * 1.1) < 0;
+      pille(c, 246, 150, 108, steigt ? 'Flut' : 'Ebbe', steigt ? 'Wasser steigt' : 'Wasser fällt', steigt ? F.blau : F.akz, F, A(0) * (k === 0 ? 1 : 0));
+    }
+    if (k >= 2) {
+      const al = k === 2 ? A(2) : .5;
+      c.save(); c.globalAlpha = al; c.setLineDash([5, 4]); c.strokeStyle = F.text; c.lineWidth = 1.3;
+      c.beginPath(); c.moveTo(60, HW); c.lineTo(360, HW); c.moveTo(60, NW); c.lineTo(360, NW); c.stroke(); c.restore();
+      txt(c, 'Hochwasser', 356, HW - 7, F.text, 9, 'right', al, 600);
+      txt(c, 'Niedrigwasser', 356, NW - 7, F.text, 9, 'right', al, 600);
+      pfeil(c, 230, NW, 230, HW + 2, F.rot, al); pfeil(c, 230, HW, 230, NW - 2, F.rot, al);
+      if (k === 2) pille(c, 246, 52, 108, 'Tidenhub', 'Nordsee: 2–4 m', F.rot, F, al);
+    }
+    if (k >= 3) {
+      const al = A(3) * (k === 3 ? 1 : 0);
+      c.save(); c.globalAlpha = al; c.fillStyle = D ? '#5A4A30' : '#A68D60';
+      for (let i = 0; i < 9; i++) { c.beginPath(); c.arc(80 + i * 22 + (i > 3 ? 30 : 0), sb(80 + i * 22 + (i > 3 ? 30 : 0)) - 1, 1.8, 0, 7); c.fill(); }
+      c.restore();
+      txt(c, 'Priel', 164, 250, '#fff', 9, 'center', al, 700);
+      pille(c, 246, 52, 108, 'Watt', 'fällt trocken', F.akz, F, al);
+    }
+    // Erde und Mond oben
+    if (k >= 1) {
+      const al = k === 1 ? A(1) : (k === 4 ? A(4) : .0), ex = 96, ey = 70, mx = 196;
+      if (al > 0) {
+        const sp = k === 4 ? 1.25 : 1;
+        c.save(); c.globalAlpha = al; c.fillStyle = D ? 'rgba(77,163,255,.45)' : 'rgba(46,123,214,.35)'; c.beginPath(); c.ellipse(ex, ey, 34 * sp, 25, 0, 0, 7); c.fill();
+        c.fillStyle = D ? '#2F79C4' : '#4E9BE6'; c.beginPath(); c.arc(ex, ey, 22, 0, 7); c.fill();
+        c.fillStyle = '#B9C0CB'; c.beginPath(); c.arc(mx, ey, 9, 0, 7); c.fill(); c.restore();
+        txt(c, 'Erde', ex, ey, '#fff', 9, 'center', al);
+        txt(c, 'Mond', mx, ey + 18, F.text, 9, 'center', al, 600);
+        txt(c, 'Flutberg', ex + 40 * sp, ey - 24, F.text, 9, 'left', al, 600);
+        txt(c, 'Flutberg', ex - 40 * sp, ey - 24, F.text, 9, 'right', al, 600);
+        pfeil(c, mx - 14, ey, ex + 40 * sp, ey, F.grau, al * .8, 1.5);
+        if (k === 4) { sonne(c, 228, ey, 9, F, al); pfeil(c, 218, ey + 12, mx + 12, ey + 12, F.gold, al * .8, 1.5); pille(c, 250, 92, 104, 'Springtide', 'Sonne + Mond', F.gold, F, al); }
+        if (k === 1) pille(c, 246, 92, 108, 'Mond zieht', 'zwei Flutberge', F.akz, F, al);
+      }
+    }
+  },
+
+  wueste(c, k, t, F, sek) {
+    const A = i => sicht(i, k, t), D = F.dunkel;
+    const nacht = k === 2 ? (Math.sin(sek * .9 - 1.5) + 1) / 2 : 0;
+    c.save(); c.globalAlpha = .55 * nacht; c.fillStyle = '#000814'; c.fillRect(0, 0, 360, 190); c.restore();
+    if (nacht < .95) sonne(c, 300, 40, 15, F, 1 - nacht);
+    if (nacht > .05) { c.save(); c.globalAlpha = nacht; c.fillStyle = '#E8EEF5'; c.beginPath(); c.arc(300, 40, 11, 0, 7); c.fill(); for (let i = 0; i < 12; i++) c.fillRect((i * 73) % 340 + 10, (i * 37) % 120 + 8, 1.6, 1.6); c.restore(); }
+    // Boden
+    c.fillStyle = D ? '#7A6650' : '#C4A27A'; c.fillRect(0, 196, 360, 84);
+    c.fillStyle = D ? '#6B5A48' : '#A88660'; c.beginPath(); c.moveTo(0, 196); c.lineTo(0, 160); c.lineTo(30, 158); c.lineTo(40, 170); c.lineTo(78, 168); c.lineTo(96, 196); c.closePath(); c.fill();
+    c.fillStyle = D ? '#8A7860' : '#B59472'; for (let i = 0; i < 26; i++) { c.beginPath(); c.arc(112 + (i * 37) % 100, 200 + (i * 13) % 12, 2 + (i % 3), 0, 7); c.fill(); }
+    c.fillStyle = D ? '#C9A646' : '#EBCB7A';
+    [[250, 196, 50, 34], [310, 196, 44, 26], [350, 196, 30, 20]].forEach(([x, y, w, h]) => { c.beginPath(); c.moveTo(x - w, y); c.quadraticCurveTo(x - w * .2, y - h * 1.4, x + w * .3, y - h * .2); c.lineTo(x + w * .6, y); c.closePath(); c.fill(); });
+    pille(c, 124, 236, 112, '< 250 mm Regen', 'pro Jahr', F.akz, F, k === 0 ? A(0) : 0);
+    // Absinkende Luft
+    if (k >= 1) {
+      const al = k === 1 ? A(1) : .25;
+      [70, 160, 250].forEach((x, i) => { const off = (sek * 25 + i * 20) % 40; c.save(); c.globalAlpha = al; c.strokeStyle = F.rot; c.lineWidth = 3; c.setLineDash([10, 6]); c.lineDashOffset = off;
+        c.beginPath(); c.moveTo(x, 20); c.lineTo(x, 140); c.stroke(); c.restore(); pfeil(c, x, 130, x, 150, F.rot, al, 3); });
+      if (k === 1) { wolke(c, 205, 70, .8 * (1 - ph(sek, 2, 6)), D ? '#C9D2DE' : '#9AA6B6', 1 - ph(sek, 2, 6)); pille(c, 6, 10, 108, 'Luft sinkt', 'warm und trocken', F.rot, F, al); }
+    }
+    if (k >= 2) {
+      const al = A(2), temp = 2 + 40 * (1 - nacht);
+      c.save(); c.globalAlpha = al; c.beginPath(); c.roundRect(20, 40, 14, 90, 7); c.fillStyle = F.bg; c.fill(); c.strokeStyle = F.text; c.lineWidth = 1.5; c.stroke();
+      c.fillStyle = nacht > .5 ? F.blau : F.rot; c.fillRect(24, 124 - 70 * temp / 45, 6, 70 * temp / 45); c.beginPath(); c.arc(27, 132, 8, 0, 7); c.fill(); c.restore();
+      txt(c, Math.round(temp) + ' °C', 42, 80, F.text, 13, 'left', al);
+      if (k === 2) txt(c, nacht > .5 ? 'Nacht' : 'Tag', 42, 98, F.grau, 10, 'left', al, 600);
+    }
+    if (k >= 3) {
+      const al = A(3) * (k === 3 ? 1 : .0);
+      pille(c, 6, 226, 84, 'Felswüste', null, F.akz, F, al);
+      pille(c, 116, 226, 84, 'Kieswüste', null, F.akz, F, al);
+      pille(c, 250, 226, 92, 'Sandwüste', null, F.akz, F, al);
+    }
+    if (k >= 4) {
+      const al = A(4);
+      c.save(); c.globalAlpha = al; c.fillStyle = D ? '#1F5A8A' : '#4E9BE6'; c.beginPath(); c.ellipse(160, 214, 34, 7, 0, 0, 7); c.fill();
+      [[128, 42], [146, 52], [188, 46], [200, 36]].forEach(([x, h]) => { c.strokeStyle = D ? '#8A6A55' : '#7D5A3A'; c.lineWidth = 3; c.beginPath(); c.moveTo(x, 206); c.quadraticCurveTo(x + 3, 206 - h / 2, x, 206 - h); c.stroke();
+        c.strokeStyle = D ? '#3F8F57' : '#3E8F4E'; c.lineWidth = 3; for (let j = 0; j < 5; j++) { const w = -Math.PI * .9 + j * Math.PI * .45; c.beginPath(); c.moveTo(x, 206 - h); c.quadraticCurveTo(x + 9 * Math.cos(w), 206 - h - 6, x + 14 * Math.cos(w), 206 - h + 6 + 4 * Math.abs(Math.sin(w))); c.stroke(); } });
+      c.restore();
+      pille(c, 124, 236, 112, 'Oase', 'Grundwasser', F.akz, F, al);
+    }
+  },
+
+  regenwald(c, k, t, F, sek) {
+    const A = i => sicht(i, k, t), D = F.dunkel;
+    const m = h => 250 - h * 3.3;
+    // Skala
+    c.strokeStyle = F.linie; c.lineWidth = 1; c.beginPath(); c.moveTo(30, m(60)); c.lineTo(30, 250); c.stroke();
+    for (let h = 0; h <= 60; h += 10) { c.beginPath(); c.moveTo(27, m(h)); c.lineTo(33, m(h)); c.stroke(); txt(c, h + ' m', 25, m(h), F.grau, 8, 'right', 1, 600); }
+    // Boden
+    c.fillStyle = D ? '#5A3E28' : '#8A6040'; c.fillRect(34, 250, 210, 30);
+    c.fillStyle = D ? '#3A5A2E' : '#6E9A4E'; c.fillRect(34, 248, 210, 4);
+    const rod = k >= 4 ? A(4) : 0;
+    const gruen = [D ? '#1F5A34' : '#2E7D4A', D ? '#2E7D4A' : '#3E9B5C', D ? '#3E9B5C' : '#5DB874'];
+    const st = D ? '#5A4030' : '#6B4A30';
+    const baeume = [[52, 36, 22, 1], [86, 33, 24, 1], [122, 57, 26, 0], [160, 34, 24, 1], [196, 38, 22, 1], [228, 32, 18, 1], [70, 16, 12, 2], [104, 12, 10, 2], [142, 18, 12, 2], [180, 14, 11, 2], [214, 17, 12, 2], [60, 5, 7, 2], [132, 4, 6, 2], [204, 6, 7, 2]];
+    baeume.forEach(([x, h, kr, g]) => {
+      if (x > 150 && rod > 0) { c.save(); c.globalAlpha = 1 - rod; baum(c, x, 250, h * 3.3, kr, gruen[g], st); c.restore(); c.save(); c.globalAlpha = rod; c.fillStyle = st; c.fillRect(x - 3, 242, 6, 8); c.restore(); return; }
+      baum(c, x, 250, h * 3.3, kr, gruen[g], st);
+    });
+    if (rod > 0) { [170, 200, 230].forEach(x => pfeil(c, x, 254, x + 14, 270, F.rot, rod, 1.6)); }
+    // Schritt 1: Klima
+    pille(c, 250, 10, 104, 'Tropen', '25–27 °C, nass', F.akz, F, k === 0 ? A(0) : 0);
+    // Schritt 2: Tageslauf
+    if (k === 1) {
+      const u = (sek / 8) % 1;
+      if (u < .45) sonne(c, 60 + u * 300, 26, 11, F, 1);
+      wolke(c, 140, 30, .5 + ph(u * 8, 2, 4) * .5, D ? '#8A93A6' : '#7D8796', ph(u * 8, 2, 4));
+      if (u > .55 && u < .9) { c.save(); c.strokeStyle = D ? '#8EC8FF' : '#2E6DB0'; c.lineWidth = 1.5; for (let i = 0; i < 16; i++) { const x = 90 + (i * 29) % 110, y = 50 + ((sek * 90 + i * 17) % 60); c.beginPath(); c.moveTo(x, y); c.lineTo(x - 2, y + 7); c.stroke(); } c.restore(); }
+      pille(c, 250, 10, 104, u < .45 ? 'Vormittag' : u < .9 ? 'Nachmittag' : 'Abend', u < .45 ? 'Sonne, Dunst' : u < .9 ? 'Gewitterregen' : 'klart auf', F.akz, F, A(1));
+    }
+    // Schritt 3: Stockwerke
+    if (k >= 2) {
+      const al = A(2) * (k === 2 ? 1 : .0);
+      [['Urwaldriesen', 'bis 60 m', 56, 40], ['Kronendach', '30–40 m', 36, 98], ['Unterholz', 'bis 20 m', 15, 156], ['Bodenschicht', 'Kräuter', 3, 214]].forEach(([n, s, h, py]) => {
+        c.save(); c.globalAlpha = al * .6; c.setLineDash([3, 3]); c.strokeStyle = F.text; c.beginPath(); c.moveTo(30, m(h)); c.lineTo(244, m(h)); c.stroke(); c.restore();
+        linie(c, 244, m(h), 250, py + 16, F.text, al * .8); pille(c, 250, py, 104, n, s, F.akz, F, al);
+      });
+    }
+    // Schritt 4: Nährstoffkreislauf
+    if (k >= 3) {
+      const al = A(3) * (k === 3 ? 1 : .0), f = ph(sek, 0, 3);
+      for (let i = 0; i < 6; i++) { const x = 70 + i * 26, y = 120 + ((sek * 30 + i * 37) % 120); c.save(); c.globalAlpha = al; c.fillStyle = F.gold; c.beginPath(); c.ellipse(x + Math.sin(y / 10) * 5, y, 3, 1.6, y / 20, 0, 7); c.fill(); c.restore(); }
+      pfeilKurve(c, [100, 252], [130, 268], [160, 252], F.gold, f, al, 2);
+      pfeilKurve(c, [170, 252], [190, 200], [200, 150], F.gruen, ph(sek, 1.5, 4), al, 2);
+      pille(c, 250, 120, 104, 'Laub fällt', 'zerfällt rasch', F.gold, F, al);
+      pille(c, 250, 226, 104, 'Boden', 'arm, dünn', F.akz, F, al);
+      pille(c, 250, 172, 104, 'Wurzeln', 'holen sofort', F.gruen, F, al);
+    }
+    if (k >= 4) { pille(c, 250, 120, 104, 'Rodung', 'Boden spült weg', F.rot, F, rod); pille(c, 250, 172, 104, 'Folge', 'mehr CO₂', F.rot, F, rod); }
+  }
+});
+
+/* ---------- Bereich 5: Mensch & Raum ---------- */
+const KONTINENTE = [
+  [[-165, 65], [-140, 70], [-95, 72], [-60, 55], [-75, 40], [-82, 25], [-97, 18], [-105, 22], [-125, 40], [-130, 55]],
+  [[-80, 10], [-60, 8], [-35, -7], [-40, -23], [-58, -38], [-70, -55], [-75, -40], [-72, -15], [-81, -5]],
+  [[-10, 36], [-9, 44], [-5, 48], [5, 52], [10, 55], [5, 60], [20, 70], [30, 70], [40, 60], [40, 45], [25, 40], [15, 38]],
+  [[-17, 15], [-10, 30], [10, 37], [32, 31], [43, 12], [51, 12], [40, -5], [35, -25], [20, -35], [12, -18], [10, 5], [-8, 5]],
+  [[40, 45], [40, 60], [60, 70], [100, 77], [140, 72], [170, 65], [140, 50], [122, 30], [108, 18], [100, 5], [80, 8], [72, 20], [58, 25], [48, 30]],
+  [[113, -22], [130, -12], [142, -11], [153, -28], [145, -38], [130, -32], [115, -34]]
+];
+const kx = lo => 10 + (lo + 180) / 360 * 340, ky = la => 24 + (80 - la) / 140 * 176;
+function weltkarte(c, F, al = 1) {
+  c.save(); c.globalAlpha = al; c.fillStyle = F.dunkel ? '#10233A' : '#DCEBF8'; c.beginPath(); c.roundRect(8, 20, 344, 182, 8); c.fill();
+  c.fillStyle = F.dunkel ? '#3A4A5E' : '#B8C4D2';
+  KONTINENTE.forEach(p => { c.beginPath(); p.forEach(([lo, la], i) => i ? c.lineTo(kx(lo), ky(la)) : c.moveTo(kx(lo), ky(la))); c.closePath(); c.fill(); });
+  c.restore();
+}
+erweitere([
+  {id:'pyramide', schritte:[
+    {titel:'So ist sie aufgebaut', dauer:7, text:'Eine Bevölkerungspyramide zeigt, wie viele Menschen eines Landes in welchem Alter sind. Jeder Balken steht für eine Altersgruppe von fünf Jahren: unten die Jüngsten, oben die Ältesten. Links stehen die Männer, rechts die Frauen.'},
+    {titel:'Die Pyramide', dauer:7, text:'Ist der Fuß breit und die Spitze schmal, gibt es viele Kinder und wenige alte Menschen. Die Bevölkerung wächst schnell. Diese Form findet man in Ländern mit hoher Geburtenrate, zum Beispiel in Niger in Afrika.'},
+    {titel:'Die Glocke', dauer:7, text:'Sind die unteren Balken etwa gleich breit und werden erst weiter oben schmaler, werden ungefähr so viele Kinder geboren, wie Menschen sterben. Die Bevölkerung bleibt etwa gleich groß. Das nennt man Glockenform.'},
+    {titel:'Die Urne', dauer:7, text:'Ist der Fuß schmaler als die Mitte, werden wenige Kinder geboren, und viele Menschen sind im mittleren oder höheren Alter. Die Bevölkerung altert und kann schrumpfen. Diese Urnenform hat zum Beispiel Deutschland.'},
+    {titel:'Was man daraus liest', dauer:8, text:'In Deutschland fallen die geburtenstarken Jahrgänge auf, die Babyboomer, geboren etwa zwischen 1955 und 1969. Sie gehen nun in Rente. Das Land braucht deshalb mehr Pflege und Renten, aber auch junge Fachkräfte. Ein Land mit Pyramidenform braucht dagegen vor allem Schulen und Arbeitsplätze.'}],
+   merksatz:'Pyramide = wachsend (viele Kinder), Glocke = gleichbleibend, Urne = alternd und schrumpfend.',
+   boxen:{was:'Die Bevölkerungspyramide ist ein Diagramm, das den Altersaufbau einer Bevölkerung getrennt nach Männern und Frauen zeigt.',
+     erkennen:'Achte auf den Fuß: Ist er breit, gibt es viele Kinder, ist er schmal, gibt es wenige. Einbuchtungen zeigen Jahrgänge mit wenigen Geburten, zum Beispiel durch Kriege.',
+     bedeutung:'Regierungen planen damit Kitas, Schulen, Krankenhäuser, Pflegeheime und Renten. Die Form verrät viel über die Entwicklung eines Landes.',
+     tipp:'Lies die Pyramide von unten nach oben wie eine Zeitreise: Die unteren Balken sind die Zukunft des Landes, die oberen seine Vergangenheit.'}},
+  {id:'stadt', schritte:[
+    {titel:'Die Welt zieht in die Stadt', dauer:7, text:'Im Jahr 1950 lebte nur knapp ein Drittel der Menschen in Städten. Seit etwa 2007 ist es mehr als die Hälfte. Bis 2050 werden es nach Schätzungen der Vereinten Nationen rund zwei Drittel sein. Diesen Vorgang nennt man Verstädterung.'},
+    {titel:'Was vom Land wegtreibt', dauer:7, text:'Auf dem Land fehlt oft Arbeit, die Landwirtschaft ernährt nicht alle, und Schulen und Ärzte sind weit weg. Dürren oder Konflikte verschärfen die Not. Solche Gründe, die Menschen fortdrängen, heißen Push-Faktoren.'},
+    {titel:'Was die Stadt anzieht', dauer:7, text:'Die Stadt lockt mit Arbeitsplätzen, Schulen, Krankenhäusern und der Hoffnung auf ein besseres Leben. Solche anziehenden Gründe heißen Pull-Faktoren. Vor allem junge Menschen ziehen deshalb in die Städte.'},
+    {titel:'Megastädte', dauer:7, text:'So entstehen riesige Städte. Hat eine Stadt mit ihrem Umland mehr als 10 Millionen Einwohner, spricht man von einer Megastadt. Heute gibt es mehr als 30 davon, etwa Tokio, Delhi, Shanghai, São Paulo und Lagos. Die meisten liegen in Asien.'},
+    {titel:'Probleme und Lösungen', dauer:8, text:'Wachsen Städte zu schnell, fehlen Wohnungen, Wasser und Strom. Am Stadtrand entstehen Elendsviertel, sogenannte Slums. Dazu kommen Staus und schlechte Luft. Helfen können Bahnen und Busse, bezahlbare Wohnungen und mehr Grün in der Stadt.'}],
+   merksatz:'Push-Faktoren drängen vom Land weg, Pull-Faktoren ziehen in die Stadt. Seit etwa 2007 lebt mehr als die Hälfte der Menschheit in Städten.',
+   boxen:{was:'Verstädterung bedeutet, dass ein immer größerer Teil der Menschen in Städten lebt und die Städte wachsen.',
+     erkennen:'Neue Hochhäuser, wachsende Vororte, viel Verkehr und am Rand mancher Städte einfache Hütten aus Blech und Holz.',
+     bedeutung:'Städte sind Motoren für Wirtschaft und Ideen. Gleichzeitig müssen sie Wohnungen, Wasser, Verkehr und Müllabfuhr für Millionen Menschen organisieren.',
+     tipp:'Push heißt drücken, pull heißt ziehen: Das Land drückt die Menschen weg, die Stadt zieht sie an.'}},
+  {id:'landwirtschaft', schritte:[
+    {titel:'Vom Acker auf den Teller', dauer:7, text:'Fast alles, was wir essen, kommt aus der Landwirtschaft. Im Ackerbau wachsen Getreide, Kartoffeln und Gemüse, in der Viehhaltung entstehen Milch, Eier und Fleisch. In Deutschland wird etwa die Hälfte der Fläche landwirtschaftlich genutzt.'},
+    {titel:'Was wächst wo?', dauer:8, text:'Klima und Boden bestimmen, was angebaut wird. Auf den fruchtbaren Lössböden der Börden wachsen Weizen und Zuckerrüben. Im feuchten, hügeligen Allgäu gedeiht vor allem Gras, deshalb gibt es dort viele Milchkühe. An sonnigen Hängen von Rhein und Mosel wächst Wein.'},
+    {titel:'Moderne Landwirtschaft', dauer:7, text:'Heute arbeiten Landwirte mit großen Maschinen, Dünger und Pflanzenschutzmitteln. Die Erträge sind dadurch stark gestiegen: Ernährte ein Landwirt um 1950 etwa 10 Menschen, sind es heute rund 140. Diese Wirtschaftsweise nennt man konventionell.'},
+    {titel:'Ökologischer Landbau', dauer:8, text:'Ökobetriebe verzichten auf chemisch-synthetische Dünger und Pflanzenschutzmittel. Sie wechseln die Pflanzen auf dem Feld regelmäßig ab, das ist die Fruchtfolge, und halten ihre Tiere artgerechter. Die Erträge sind kleiner, die Natur wird geschont. In Deutschland wird gut ein Zehntel der Fläche so bewirtschaftet.'},
+    {titel:'Landwirtschaft weltweit', dauer:8, text:'In anderen Klimazonen sieht Landwirtschaft anders aus: In Asien wird Reis auf überfluteten Feldern und Terrassen angebaut. In den Tropen wachsen auf großen Plantagen Kaffee, Kakao und Bananen. In trockenen Gebieten ziehen Hirtenvölker mit ihren Herden umher. Zusammen ernähren sie über 8 Milliarden Menschen.'}],
+   merksatz:'Klima und Boden bestimmen, was wächst. Konventionell = hohe Erträge mit Technik und Chemie, ökologisch = naturnah mit Fruchtfolge.',
+   boxen:{was:'Landwirtschaft ist der Anbau von Pflanzen und die Haltung von Tieren, um Nahrung und Rohstoffe zu gewinnen.',
+     erkennen:'Felder, Wiesen, Ställe, Gewächshäuser und Plantagen. Im Supermarkt zeigen Siegel wie das Bio-Siegel, wie etwas erzeugt wurde.',
+     bedeutung:'Die Landwirtschaft ernährt die Menschen und prägt die Landschaft. Sie beeinflusst Böden, Wasser, Artenvielfalt und Klima.',
+     tipp:'Schau im Supermarkt auf die Herkunft: Äpfel aus der Region haben einen viel kürzeren Weg hinter sich als Äpfel aus Neuseeland.'}},
+  {id:'rohstoffe', schritte:[
+    {titel:'Schätze aus der Erde', dauer:7, text:'Rohstoffe sind Stoffe aus der Natur, aus denen wir Dinge herstellen oder Energie gewinnen. Bodenschätze wie Kies, Salz, Kohle, Erdöl, Erdgas und Erze holen wir aus der Erde. Holz oder Raps wachsen nach und heißen nachwachsende Rohstoffe.'},
+    {titel:'Fossile Energie', dauer:7, text:'Kohle, Erdöl und Erdgas sind vor vielen Millionen Jahren aus abgestorbenen Pflanzen und winzigen Meereslebewesen entstanden. Man nennt sie fossile Energieträger. Ihre Vorräte sind begrenzt, und beim Verbrennen entsteht das Treibhausgas CO₂.'},
+    {titel:'Braunkohle im Tagebau', dauer:8, text:'Braunkohle liegt in Deutschland nicht tief und wird im Tagebau gefördert, etwa im Rheinland und in der Lausitz. Riesige Bagger tragen ganze Landschaften ab, manchmal müssen Dörfer weichen. Danach wird das Gelände rekultiviert, oft entstehen Seen. Spätestens 2038 soll in Deutschland der letzte Kohlestrom erzeugt werden.'},
+    {titel:'Erneuerbare Energien', dauer:7, text:'Wind, Sonne, Wasser, Biomasse und Erdwärme gehen nicht zur Neige und verursachen kaum CO₂. Man nennt sie erneuerbare Energien. In Deutschland stammt inzwischen mehr als die Hälfte des Stroms aus ihnen, vor allem aus Windrädern und Solaranlagen.'},
+    {titel:'Sparen und wiederverwerten', dauer:7, text:'Viele Rohstoffe werden knapp. Darum lohnt Recycling: In einem alten Handy stecken Kupfer, Silber, Gold und seltene Metalle, die man zurückgewinnen kann. Und die sauberste Energie ist die, die man gar nicht erst verbraucht.'}],
+   merksatz:'Fossil (Kohle, Öl, Gas) = begrenzt und klimaschädlich. Erneuerbar (Wind, Sonne, Wasser) = unerschöpflich und klimafreundlich.',
+   boxen:{was:'Rohstoffe sind Naturstoffe, die wir zu Produkten verarbeiten oder zur Energiegewinnung nutzen.',
+     erkennen:'Tagebaue, Bohrtürme und Kieswerke, aber auch Windparks und Solarfelder zeigen, wo Rohstoffe und Energie gewonnen werden.',
+     bedeutung:'Ohne Rohstoffe gäbe es keine Häuser, Autos, Handys und keinen Strom. Ihr Abbau verändert aber Landschaften, und um manche Rohstoffe gibt es weltweit Streit.',
+     tipp:'Bring alte Handys und Batterien zur Sammelstelle statt in den Hausmüll. So werden wertvolle Rohstoffe zurückgewonnen.'}},
+  {id:'handel', schritte:[
+    {titel:'Die Welt handelt', dauer:6, text:'Kaum etwas, das wir kaufen, kommt nur aus Deutschland. Länder tauschen Waren, Rohstoffe, Geld und Ideen über die ganze Welt. Diese enge Verflechtung nennt man Globalisierung.'},
+    {titel:'Die Reise eines T-Shirts', dauer:9, text:'Ein T-Shirt reist oft um die halbe Welt: Die Baumwolle wächst zum Beispiel in den USA, gesponnen und gewebt wird in China, genäht in Bangladesch, verkauft in Deutschland. Dabei legt es viele tausend Kilometer zurück. Jedes Land übernimmt den Arbeitsschritt, den es am günstigsten erledigen kann.'},
+    {titel:'Container machen es möglich', dauer:8, text:'Rund 80 Prozent aller Waren werden mit Schiffen transportiert, meist in genormten Stahlcontainern. Die größten Containerschiffe tragen über 24.000 Container. Weil das so effizient ist, kostet der Transport eines T-Shirts nur wenige Cent.'},
+    {titel:'Gewinner und Verlierer', dauer:8, text:'Wir bekommen günstige Waren, und in vielen Ländern entstehen Arbeitsplätze. Doch Näherinnen verdienen oft sehr wenig und arbeiten unter gefährlichen Bedingungen. 2013 stürzte in Bangladesch die Textilfabrik Rana Plaza ein, über 1.100 Menschen starben.'},
+    {titel:'Fairer Handel', dauer:8, text:'Siegel wie Fairtrade stehen für faire Löhne und bessere Arbeitsbedingungen. Gesetze wie das deutsche Lieferkettengesetz von 2023 sollen große Firmen verpflichten, auf Menschenrechte bei ihren Zulieferern zu achten. Und jeder kann etwas tun: Kleidung länger tragen, tauschen oder gebraucht kaufen.'}],
+   merksatz:'Globalisierung = weltweite Arbeitsteilung. Ein T-Shirt reist durch viele Länder, meist per Containerschiff. Fairer Handel achtet auf gerechte Löhne.',
+   boxen:{was:'Welthandel ist der Austausch von Waren und Dienstleistungen zwischen Ländern auf der ganzen Welt.',
+     erkennen:'In Häfen wie Hamburg stapeln sich bunte Container. Auf Etiketten steht „Made in …“ mit dem Land, in dem etwas hergestellt wurde.',
+     bedeutung:'Der Welthandel bringt Wohlstand und Vielfalt, macht Länder aber auch voneinander abhängig. Stockt eine Lieferkette, fehlen schnell Waren.',
+     tipp:'Zähle die Länder auf den Etiketten in deinem Kleiderschrank. Du wirst staunen, wie weit deine Kleidung schon gereist ist.'}}
+], {
+  pyramide(c, k, t, F, sek) {
+    const A = i => sicht(i, k, t);
+    const pyr = i => Math.exp(-i * .17), gl = i => i < 10 ? .9 - i * .01 : .8 * Math.exp(-(i - 9) * .4), urn = i => i <= 11 ? .5 + .4 * i / 11 : .9 * Math.exp(-(i - 11) * .32);
+    let form = pyr;
+    if (k === 2) { const f = ph(sek, .3, 2.5); form = i => pyr(i) + (gl(i) - pyr(i)) * f; }
+    if (k === 3) { const f = ph(sek, .3, 2.5); form = i => gl(i) + (urn(i) - gl(i)) * f; }
+    if (k >= 4) form = urn;
+    const cx = 180, gap = 14, W = 130, y0 = 262, bh = 12;
+    const wachs = k === 0 ? ph(sek, 0, 2.5) : 1;
+    for (let i = 0; i < 18; i++) {
+      const w = W * form(i) * wachs, y = y0 - (i + 1) * bh;
+      const boom = k >= 4 && i >= 11 && i <= 13;
+      c.fillStyle = boom ? F.gold : F.blau; c.fillRect(cx - gap - w, y + 1, w, bh - 2);
+      c.fillStyle = boom ? F.gold : F.rot; c.fillRect(cx + gap, y + 1, w * (i > 13 ? 1.12 : 1), bh - 2);
+      if (i % 4 === 0) txt(c, String(i * 5), cx, y + bh / 2, F.grau, 8, 'center', 1, 600);
+    }
+    txt(c, 'Alter', cx, y0 - 18 * bh - 8, F.grau, 9, 'center', 1, 600);
+    txt(c, 'Männer', cx - 60, 272, F.blau, 10, 'center', 1);
+    txt(c, 'Frauen', cx + 60, 272, F.rot, 10, 'center', 1);
+    if (k === 0) { pille(c, 6, 6, 108, 'Unten jung', 'oben alt', F.akz, F, A(0)); }
+    if (k === 1) pille(c, 6, 6, 108, 'Pyramide', 'z. B. Niger', F.akz, F, A(1));
+    if (k === 2) pille(c, 6, 6, 108, 'Glocke', 'gleichbleibend', F.akz, F, A(2));
+    if (k >= 3) pille(c, 6, 6, 108, 'Urne', 'Deutschland', F.akz, F, k === 3 ? A(3) : 1);
+    if (k === 1) pille(c, 246, 6, 108, 'Wächst', 'viele Kinder', F.gruen, F, A(1));
+    if (k === 3) pille(c, 246, 6, 108, 'Altert', 'wenige Kinder', F.rot, F, A(3));
+    if (k >= 4) { const al = A(4); pille(c, 246, 6, 108, 'Babyboomer', 'geb. 1955–1969', F.gold, F, al); linie(c, cx + gap + 60, y0 - 12.5 * bh, 300, 38, F.text, al * .8); }
+  },
+
+  stadt(c, k, t, F, sek) {
+    const A = i => sicht(i, k, t), D = F.dunkel;
+    // Szene unten
+    c.fillStyle = D ? '#3F6E45' : '#9CCB94'; c.fillRect(0, 236, 360, 44);
+    c.strokeStyle = D ? '#5A6474' : '#B9C0CB'; c.lineWidth = 5; c.beginPath(); c.moveTo(70, 246); c.lineTo(250, 246); c.stroke();
+    const dorf = D ? '#C8A87A' : '#D8B98A';
+    [[20, 236], [44, 236], [68, 236], [32, 222]].forEach(([x, y]) => { c.fillStyle = dorf; c.fillRect(x, y - 14, 18, 14); c.fillStyle = F.rot; c.beginPath(); c.moveTo(x - 2, y - 14); c.lineTo(x + 9, y - 22); c.lineTo(x + 20, y - 14); c.closePath(); c.fill(); });
+    txt(c, 'Land', 50, 268, '#fff', 10, 'center', .9);
+    const wachs = k >= 3 ? 1 + .6 * (k === 3 ? ph(sek, 0, 3) : 1) : 1;
+    const hh = [[214, 50], [232, 76], [252, 60], [270, 96], [290, 70], [308, 84], [328, 54]];
+    hh.forEach(([x, h], i) => { c.fillStyle = D ? '#5A6474' : '#8C96A6'; const H = h * (i % 2 ? wachs : 1 + (wachs - 1) * .5); c.fillRect(x, 236 - H, 17, H);
+      c.fillStyle = D ? '#F5C442' : '#FFF2B0'; for (let yy = 236 - H + 5; yy < 230; yy += 9) { c.fillRect(x + 3, yy, 4, 4); c.fillRect(x + 10, yy, 4, 4); } });
+    txt(c, 'Stadt', 274, 268, '#fff', 10, 'center', .9);
+    // Diagramm
+    if (k === 0) {
+      const al = A(0), f = ph(sek, .3, 4);
+      const pts = [[1950, 30], [1975, 37], [2000, 47], [2007, 50], [2025, 58], [2050, 68]];
+      const X = j => 40 + (j - 1950) / 100 * 290, Y = v => 130 - v * 1.4;
+      c.save(); c.globalAlpha = al; c.strokeStyle = F.linie; c.lineWidth = 1; c.beginPath(); c.moveTo(40, Y(0)); c.lineTo(330, Y(0)); c.moveTo(40, Y(50)); c.lineTo(330, Y(50)); c.stroke(); c.restore();
+      txt(c, '50 %', 36, Y(50), F.grau, 9, 'right', al, 600);
+      [1950, 2000, 2050].forEach(j => txt(c, String(j), X(j), Y(0) + 10, F.grau, 9, 'center', al, 600));
+      c.save(); c.globalAlpha = al; c.strokeStyle = F.akz; c.lineWidth = 3; c.beginPath();
+      const end = 1950 + 100 * f;
+      pts.forEach(([j, v], i) => { if (j <= end) i ? c.lineTo(X(j), Y(v)) : c.moveTo(X(j), Y(v)); });
+      c.stroke(); c.restore();
+      txt(c, 'Anteil der Menschen in Städten', 180, 14, F.text, 10, 'center', al);
+      if (f > .6) txt(c, '2007: über 50 %', X(2007), Y(50) - 12, F.akz, 9, 'center', ph(sek, 2.6, 3.2), 700);
+      if (f > .99) txt(c, '2050: ~68 %', X(2050) - 4, Y(68) - 10, F.akz, 9, 'right', 1, 700);
+    }
+    if (k >= 1) {
+      const al = A(1) * (k <= 2 ? 1 : .0);
+      ['wenig Arbeit', 'Armut, Dürre', 'Schule weit weg'].forEach((s, i) => txt(c, '– ' + s, 10, 40 + i * 18, F.text, 10, 'left', al, 600));
+      txt(c, 'Push', 10, 18, F.rot, 12, 'left', al);
+      if (k <= 2) pfeil(c, 90, 196, 140, 196, F.rot, al, 3);
+    }
+    if (k >= 2) {
+      const al = A(2) * (k === 2 ? 1 : 0);
+      ['Arbeitsplätze', 'Schulen, Ärzte', 'Hoffnung'].forEach((s, i) => txt(c, '+ ' + s, 200, 40 + i * 18, F.text, 10, 'left', al, 600));
+      txt(c, 'Pull', 200, 18, F.gruen, 12, 'left', al);
+      pfeil(c, 150, 196, 200, 196, F.gruen, al, 3);
+      for (let i = 0; i < 5; i++) { const x = 80 + ((sek * 30 + i * 34) % 170); c.save(); c.globalAlpha = al; c.fillStyle = F.text; c.beginPath(); c.arc(x, 238, 3, 0, 7); c.fill(); c.fillRect(x - 1.5, 240, 3, 5); c.restore(); }
+    }
+    if (k >= 3) pille(c, 6, 10, 112, 'Megastadt', 'über 10 Mio.', F.akz, F, k === 3 ? A(3) : 0);
+    if (k >= 4) {
+      const al = A(4);
+      c.save(); c.globalAlpha = al;
+      for (let i = 0; i < 7; i++) { const x = 150 + i * 9; c.fillStyle = ['#8A7A6A', '#9A8A70', '#7A6A5A'][i % 3]; c.fillRect(x, 228, 8, 8); c.fillStyle = '#A9B2BF'; c.fillRect(x - 1, 226, 10, 2); }
+      c.fillStyle = F.rot; c.beginPath(); c.roundRect(200 + ((sek * 25) % 120), 240, 26, 9, 3); c.fill(); c.restore();
+      pille(c, 6, 10, 112, 'Slums', 'am Stadtrand', F.rot, F, al); linie(c, 170, 226, 60, 42, F.text, al * .8);
+      pille(c, 242, 10, 112, 'Lösungen', 'Bahn, Wohnungen', F.gruen, F, al);
+    }
+  },
+
+  landwirtschaft(c, k, t, F, sek) {
+    const al = ease(t), D = F.dunkel;
+    const feld = (x, y, w, h, farbe) => { c.fillStyle = farbe; c.fillRect(x, y, w, h); };
+    const kuh = (x, y) => { c.fillStyle = '#F2F2F2'; c.fillRect(x, y - 10, 18, 9); c.fillRect(x + 16, y - 13, 6, 6); c.fillStyle = '#222'; c.fillRect(x + 4, y - 9, 5, 4); c.fillRect(x + 2, y - 1, 2, 5); c.fillRect(x + 14, y - 1, 2, 5); };
+    const panel = (x, titel, zeichne) => { c.save(); c.globalAlpha = al; c.beginPath(); c.roundRect(x, 30, 110, 190, 8); c.fillStyle = D ? '#16291F' : '#E8F3E4'; c.fill(); c.clip(); zeichne(x); c.restore(); txt(c, titel, x + 55, 234, F.text, 10, 'center', al); };
+    c.save(); c.globalAlpha = al;
+    if (k === 0) {
+      const g = ['#E7C66A', '#7DBB7F', '#C98E4E', '#E7C66A'];
+      for (let i = 0; i < 4; i++) feld(10, 120 + i * 36, 210, 34, D ? ['#9A8030', '#3F6E45', '#7A5130', '#9A8030'][i] : g[i]);
+      c.strokeStyle = D ? '#C9A646' : '#B8962E'; c.lineWidth = 1.5;
+      for (let x = 16; x < 216; x += 8) { const y = 150 + Math.sin(x + sek * 2) * 1.5; c.beginPath(); c.moveTo(x, 152); c.lineTo(x + 1, y - 12); c.stroke(); }
+      kuh(150, 186); kuh(180, 188);
+      pfeil(c, 228, 170, 268, 170, F.akz, 1, 3);
+      c.fillStyle = F.bg; c.beginPath(); c.ellipse(310, 175, 40, 14, 0, 0, 7); c.fill(); c.strokeStyle = F.linie; c.lineWidth = 2; c.stroke();
+      c.fillStyle = '#C98E4E'; c.beginPath(); c.ellipse(298, 170, 12, 7, 0, 0, 7); c.fill(); c.fillStyle = '#F2D675'; c.beginPath(); c.arc(320, 170, 7, 0, 7); c.fill();
+      c.restore();
+      pille(c, 124, 30, 112, 'Etwa 50 %', 'der Fläche', F.akz, F, al);
+      txt(c, 'Acker und Weide', 115, 270, F.grau, 10, 'center', al, 600);
+      return;
+    }
+    c.restore();
+    if (k === 1) {
+      panel(8, 'Börde: Ackerbau', x => { for (let i = 0; i < 5; i++) feld(x, 120 + i * 20, 110, 18, D ? (i % 2 ? '#7A5130' : '#9A8030') : (i % 2 ? '#C98E4E' : '#E7C66A')); });
+      panel(125, 'Allgäu: Milch', x => { c.fillStyle = D ? '#3F6E45' : '#7DBB7F'; c.beginPath(); c.moveTo(x, 220); c.quadraticCurveTo(x + 40, 90, x + 110, 150); c.lineTo(x + 110, 220); c.closePath(); c.fill(); kuh(x + 30, 190); kuh(x + 64, 180); });
+      panel(242, 'Mosel: Wein', x => { c.fillStyle = D ? '#6B5A48' : '#C9A77E'; c.beginPath(); c.moveTo(x, 220); c.lineTo(x, 100); c.lineTo(x + 110, 210); c.lineTo(x + 110, 220); c.closePath(); c.fill();
+        c.strokeStyle = D ? '#3F8F57' : '#3E8F4E'; c.lineWidth = 3; for (let i = 0; i < 6; i++) { const y = 120 + i * 16; c.beginPath(); c.moveTo(x + 4, y); c.lineTo(x + 4 + (y - 100) * 1, y + (y - 100) * 0 + 6); c.stroke(); } });
+      return;
+    }
+    if (k === 2) {
+      c.save(); c.globalAlpha = al;
+      for (let i = 0; i < 4; i++) feld(10, 40 + i * 30, 340, 28, D ? (i % 2 ? '#7A5130' : '#9A8030') : (i % 2 ? '#C98E4E' : '#E7C66A'));
+      const tx = 30 + (sek * 30) % 300;
+      c.fillStyle = F.rot; c.fillRect(tx, 70, 34, 16); c.fillRect(tx + 18, 58, 14, 14); c.fillStyle = '#222'; c.beginPath(); c.arc(tx + 8, 88, 8, 0, 7); c.fill(); c.beginPath(); c.arc(tx + 28, 90, 6, 0, 7); c.fill();
+      c.restore();
+      const bar = (y, n, l, s) => { txt(c, l, 10, y + 8, F.text, 10, 'left', al); c.save(); c.globalAlpha = al; c.fillStyle = F.akz; c.fillRect(80, y, 260 * n / 140 * ph(sek, .5, 3), 16); c.restore(); txt(c, s, 84 + 260 * n / 140 * ph(sek, .5, 3), y + 8, F.text, 10, 'left', al * ph(sek, 2.5, 3)); };
+      txt(c, 'Ein Landwirt ernährt …', 10, 180, F.grau, 10, 'left', al, 600);
+      bar(196, 10, 'um 1950', '10'); bar(224, 140, 'heute', '');
+      txt(c, 'rund 140 Menschen', 330, 232, F.bg, 10, 'right', al * ph(sek, 2.5, 3));
+      return;
+    }
+    if (k === 3) {
+      c.save(); c.globalAlpha = al;
+      feld(10, 150, 220, 90, D ? '#3F6E45' : '#9CCB94');
+      for (let i = 0; i < 40; i++) { c.fillStyle = ['#F05A5A', '#F5C442', '#A98BFF', '#fff'][i % 4]; c.beginPath(); c.arc(16 + (i * 53) % 210, 158 + (i * 31) % 76, 2.5, 0, 7); c.fill(); }
+      c.restore();
+      const cx = 290, cy = 150, r = 46;
+      ['Weizen', 'Klee', 'Kartoffel', 'Roggen'].forEach((n, i) => {
+        const w = i * Math.PI / 2 - Math.PI / 2, w2 = w + Math.PI / 2;
+        pfeilKurve(c, [cx + r * Math.cos(w + .25), cy + r * Math.sin(w + .25)], [cx + r * 1.35 * Math.cos(w + Math.PI / 4), cy + r * 1.35 * Math.sin(w + Math.PI / 4)], [cx + r * Math.cos(w2 - .25), cy + r * Math.sin(w2 - .25)], F.akz, ph(sek, i * .5, i * .5 + .6), al, 2);
+        txt(c, n, cx + (r - 2) * Math.cos(w) * .62, cy + (r - 2) * Math.sin(w) * .62, F.text, 9, 'center', al, 700);
+      });
+      txt(c, 'Fruchtfolge', cx, 220, F.akz, 10, 'center', al);
+      pille(c, 10, 40, 116, 'Ökolandbau', 'gut 10 % Fläche', F.akz, F, al);
+      pille(c, 10, 84, 116, 'Ohne Chemie', 'mehr Blüten', F.gruen, F, al);
+      return;
+    }
+    panel(8, 'Asien: Reis', x => { for (let i = 0; i < 6; i++) { c.fillStyle = D ? '#3F6E45' : '#7DBB7F'; c.fillRect(x, 100 + i * 20, 110 - i * 12, 18); c.fillStyle = D ? '#1F5A8A' : '#9CCBF0'; c.fillRect(x, 100 + i * 20, 110 - i * 12, 5); } });
+    panel(125, 'Tropen: Plantage', x => { for (let i = 0; i < 3; i++) for (let j = 0; j < 3; j++) { const px = x + 20 + i * 34, py = 110 + j * 34; c.fillStyle = D ? '#5A4030' : '#6B4A30'; c.fillRect(px - 1.5, py, 3, 20); c.fillStyle = D ? '#2E7D4A' : '#3E9B5C'; c.beginPath(); c.arc(px, py, 11, 0, 7); c.fill(); c.fillStyle = '#C0392B'; c.beginPath(); c.arc(px + 4, py + 3, 2.5, 0, 7); c.fill(); } });
+    panel(242, 'Trocken: Herden', x => { c.fillStyle = D ? '#7A6650' : '#D8C49A'; c.fillRect(x, 160, 110, 60); for (let i = 0; i < 5; i++) { const px = x + 10 + ((sek * 8 + i * 22) % 90); c.fillStyle = '#EDE6DA'; c.beginPath(); c.ellipse(px, 170 + (i % 2) * 14, 7, 5, 0, 0, 7); c.fill(); c.fillStyle = '#333'; c.fillRect(px + 5, 166 + (i % 2) * 14, 3, 3); } });
+  },
+
+  rohstoffe(c, k, t, F, sek) {
+    const A = i => sicht(i, k, t), D = F.dunkel;
+    const OB = 120;
+    c.fillStyle = D ? '#3F6E45' : '#9CCB94'; c.fillRect(0, OB - 4, 360, 6);
+    c.fillStyle = D ? '#6B5A48' : '#C9A77E'; c.fillRect(0, OB + 2, 360, 160);
+    c.fillStyle = D ? '#5C4C3D' : '#B49A7C'; c.fillRect(0, 170, 360, 110);
+    // Lagerstätten
+    const lag = (al) => {
+      c.save(); c.globalAlpha = al;
+      c.fillStyle = D ? '#C9B080' : '#E2D1A6'; c.fillRect(150, OB + 4, 70, 12);
+      c.fillStyle = '#2A2420'; c.beginPath(); c.moveTo(0, 150); c.quadraticCurveTo(80, 140, 140, 152); c.lineTo(140, 168); c.quadraticCurveTo(80, 158, 0, 166); c.closePath(); c.fill();
+      c.fillStyle = '#EDEDED'; c.beginPath(); c.ellipse(300, 250, 44, 14, 0, 0, 7); c.fill();
+      c.fillStyle = '#4A4A2A'; c.beginPath(); c.moveTo(170, 230); c.quadraticCurveTo(220, 196, 270, 230); c.lineTo(255, 236); c.quadraticCurveTo(220, 214, 185, 236); c.closePath(); c.fill();
+      c.fillStyle = D ? '#8A93A6' : '#A7B0BD'; c.beginPath(); c.moveTo(178, 226); c.quadraticCurveTo(220, 190, 262, 226); c.quadraticCurveTo(220, 206, 178, 226); c.fill();
+      c.restore();
+      txt(c, 'Kies', 185, OB + 10, '#2A2420', 9, 'center', al);
+      txt(c, 'Braunkohle', 70, 158, '#fff', 9, 'center', al);
+      txt(c, 'Salz', 300, 250, '#2A2420', 9, 'center', al);
+      txt(c, 'Erdöl, Erdgas', 220, 246, '#fff', 9, 'center', al);
+    };
+    let tagebau = k >= 2 ? (k === 2 ? ph(sek, 0, 3) : 1) : 0;
+    lag(1);
+    pille(c, 246, 10, 108, 'Bodenschätze', 'unter der Erde', F.akz, F, k === 0 ? A(0) : 0);
+    c.save(); c.globalAlpha = k === 0 ? A(0) : 1; c.fillStyle = D ? '#2E7D4A' : '#3E9B5C'; for (let x = 20; x < 140; x += 18) { if (x < 140 * tagebau + 10) continue; c.fillRect(x - 1, OB - 18, 3, 14); c.beginPath(); c.arc(x, OB - 20, 7, 0, 7); c.fill(); } c.restore();
+    txt(c, 'Holz: wächst nach', 78, OB - 36, F.text, 9, 'center', k === 0 ? A(0) : 0, 600);
+    // Fossil
+    if (k >= 1) {
+      const al = A(1) * (k === 1 ? 1 : 0);
+      c.save(); c.globalAlpha = al; c.fillStyle = D ? '#5A6474' : '#9AA3B0'; c.fillRect(250, 70, 40, 46); c.fillRect(296, 40, 12, 76); c.restore();
+      for (let i = 0; i < 4; i++) { const yy = 34 - ((sek * 10 + i * 9) % 30); c.save(); c.globalAlpha = al * .6; c.fillStyle = F.grau; c.beginPath(); c.arc(302 + i * 4, yy, 6 + i * 2, 0, 7); c.fill(); c.restore(); }
+      txt(c, 'CO₂', 330, 20, F.rot, 11, 'center', al);
+      pille(c, 6, 10, 112, 'Fossil', 'Millionen Jahre', F.akz, F, al);
+      txt(c, 'begrenzt', 62, 50, F.rot, 10, 'center', al);
+    }
+    // Tagebau
+    if (tagebau > 0) {
+      const al = k >= 2 ? 1 : 0, see = k >= 3 ? A(3) : 0;
+      c.save(); c.globalAlpha = al; c.fillStyle = F.bg; c.beginPath(); c.moveTo(10, OB - 4); c.lineTo(140 * tagebau, OB - 4); c.lineTo(120 * tagebau, 168); c.lineTo(20, 168); c.closePath(); c.fill();
+      if (see > 0) { c.globalAlpha = see; c.fillStyle = D ? '#1F5A8A' : '#7FB4E6'; c.beginPath(); c.moveTo(18, 128); c.lineTo(134, 128); c.lineTo(120, 168); c.lineTo(20, 168); c.closePath(); c.fill(); }
+      c.restore();
+      if (k === 2) {
+        const bx = 20 + 100 * tagebau;
+        c.save(); c.fillStyle = F.gold; c.fillRect(bx - 4, 130, 30, 12); c.strokeStyle = F.gold; c.lineWidth = 3; c.beginPath(); c.moveTo(bx + 10, 130); c.lineTo(bx - 6, 112); c.stroke();
+        c.translate(bx - 6, 112); c.rotate(sek * 2); for (let i = 0; i < 6; i++) { c.rotate(Math.PI / 3); c.fillRect(-2, -12, 4, 8); } c.restore();
+        pille(c, 160, 10, 104, 'Tagebau', 'Bagger, Gruben', F.akz, F, A(2));
+      }
+      if (k >= 3) txt(c, 'See nach Tagebau', 76, 146, '#fff', 9, 'center', see * (k === 3 ? 1 : .8), 600);
+    }
+    // Erneuerbar
+    if (k >= 3) {
+      const al = A(3);
+      [[200, 30], [250, 22], [300, 34]].forEach(([x, y], i) => {
+        c.save(); c.globalAlpha = al; c.strokeStyle = F.text; c.lineWidth = 3; c.beginPath(); c.moveTo(x, OB - 4); c.lineTo(x, y); c.stroke();
+        c.translate(x, y); c.rotate(sek * 1.5 + i); c.fillStyle = F.text; for (let j = 0; j < 3; j++) { c.rotate(Math.PI * 2 / 3); c.beginPath(); c.moveTo(0, 0); c.lineTo(-3, -24); c.lineTo(2, -24); c.closePath(); c.fill(); } c.restore();
+      });
+      c.save(); c.globalAlpha = al; c.fillStyle = D ? '#2A4E7A' : '#3A6EA5'; for (let i = 0; i < 4; i++) { c.save(); c.translate(160 + i * 14, OB - 10); c.transform(1, 0, -.4, 1, 0, 0); c.fillRect(0, 0, 12, 7); c.restore(); } c.restore();
+      if (k === 3) pille(c, 6, 10, 112, 'Erneuerbar', 'über 50 % Strom', F.gruen, F, al);
+    }
+    if (k >= 4) {
+      const al = A(4), cx = 300, cy = 190;
+      c.save(); c.globalAlpha = al; c.beginPath(); c.arc(cx, cy, 40, 0, 7); c.fillStyle = F.bg; c.fill(); c.restore();
+      for (let i = 0; i < 3; i++) { const w = i * Math.PI * 2 / 3 + sek * .6; pfeilKurve(c, [cx + 32 * Math.cos(w), cy + 32 * Math.sin(w)], [cx + 40 * Math.cos(w + .5), cy + 40 * Math.sin(w + .5)], [cx + 32 * Math.cos(w + 1.6), cy + 32 * Math.sin(w + 1.6)], F.gruen, 1, al, 3); }
+      c.save(); c.globalAlpha = al; c.fillStyle = F.text; c.beginPath(); c.roundRect(cx - 8, cy - 14, 16, 28, 3); c.fill(); c.fillStyle = F.blau; c.fillRect(cx - 6, cy - 11, 12, 20); c.restore();
+      pille(c, 6, 10, 112, 'Recycling', 'Gold, Kupfer', F.gruen, F, al);
+    }
+  },
+
+  handel(c, k, t, F, sek) {
+    const A = i => sicht(i, k, t), D = F.dunkel;
+    weltkarte(c, F);
+    const P = {usa:[-100, 33], china:[118, 32], bang:[90, 23], de:[10, 53]};
+    const pt = n => [kx(P[n][0]), ky(P[n][1])];
+    if (k === 0) {
+      const al = A(0);
+      [['usa', 'de'], ['de', 'china'], ['china', 'usa'], ['bang', 'de']].forEach(([a, b], i) => { const p = pt(a), q = pt(b), m = [(p[0] + q[0]) / 2, Math.min(p[1], q[1]) - 30];
+        c.save(); c.globalAlpha = al * .7; c.strokeStyle = F.akz; c.lineWidth = 1.5; c.setLineDash([4, 4]); c.lineDashOffset = -sek * 15; c.beginPath(); c.moveTo(...p); c.quadraticCurveTo(...m, ...q); c.stroke(); c.restore(); });
+      pille(c, 124, 226, 112, 'Globalisierung', 'alles vernetzt', F.akz, F, al);
+    }
+    if (k >= 1) {
+      const route = ['usa', 'china', 'bang', 'de'], namen = ['Baumwolle', 'Stoff', 'Nähen', 'Verkauf'];
+      route.forEach((n, i) => {
+        const [x, y] = pt(n), al = k === 1 ? ph(sek, i * 1.8, i * 1.8 + .5) : 1;
+        c.save(); c.globalAlpha = al; c.fillStyle = F.gold; c.strokeStyle = '#000'; c.beginPath(); c.arc(x, y, 5, 0, 7); c.fill(); c.stroke(); c.restore();
+        txt(c, namen[i], x + (n === 'de' ? -8 : 0), y + (n === 'bang' ? 14 : -12), F.text, 9, n === 'de' ? 'right' : 'center', al, 700);
+        if (i > 0) { const p = pt(route[i - 1]), q = [x, y], m = [(p[0] + q[0]) / 2, Math.min(p[1], q[1]) - (i === 1 ? 40 : 20)];
+          c.save(); c.strokeStyle = F.gold; c.lineWidth = 2; c.globalAlpha = k === 1 ? 1 : .5; kurve(c, p, m, q, k === 1 ? ph(sek, i * 1.8 - 1.2, i * 1.8) : 1); c.restore(); }
+      });
+      if (k === 1) pille(c, 124, 226, 112, 'T-Shirt', 'viele 1.000 km', F.gold, F, A(1));
+    }
+    if (k >= 2) {
+      const al = A(2) * (k === 2 ? 1 : .6);
+      const weg = [[90, 18], [80, 5], [55, 12], [43, 13], [35, 28], [20, 34], [-6, 36], [-10, 45], [5, 54]].map(([lo, la]) => [kx(lo), ky(la)]);
+      c.save(); c.globalAlpha = al; c.strokeStyle = F.blau; c.lineWidth = 2; c.setLineDash([3, 4]); c.beginPath(); weg.forEach(([x, y], i) => i ? c.lineTo(x, y) : c.moveTo(x, y)); c.stroke(); c.restore();
+      const u = (sek * .12) % 1, s = u * (weg.length - 1), j = Math.floor(s), r = s - j;
+      const x = weg[j][0] + (weg[j + 1][0] - weg[j][0]) * r, y = weg[j][1] + (weg[j + 1][1] - weg[j][1]) * r;
+      c.save(); c.globalAlpha = al; c.fillStyle = F.text; c.beginPath(); c.moveTo(x - 10, y - 2); c.lineTo(x + 10, y - 2); c.lineTo(x + 7, y + 4); c.lineTo(x - 7, y + 4); c.closePath(); c.fill();
+      ['#F05A5A', '#4DA3FF', '#F5C442'].forEach((f, i) => { c.fillStyle = f; c.fillRect(x - 8 + i * 5.5, y - 7, 5, 5); }); c.restore();
+      if (k === 2) pille(c, 124, 226, 112, 'Containerschiff', '80 % der Waren', F.blau, F, A(2));
+    }
+    if (k >= 3) {
+      const al = A(3) * (k === 3 ? 1 : 0);
+      pille(c, 6, 226, 112, '+ billig', 'Arbeitsplätze', F.gruen, F, al);
+      pille(c, 242, 226, 112, '− Niedriglohn', 'gefährlich', F.rot, F, al);
+    }
+    if (k >= 4) {
+      const al = A(4);
+      c.save(); c.globalAlpha = al; c.beginPath(); c.arc(180, 250, 22, 0, 7); c.fillStyle = F.gruen; c.fill(); c.restore();
+      txt(c, 'fair', 180, 250, '#10141C', 11, 'center', al);
+      pille(c, 6, 226, 112, 'Fairer Handel', 'faire Löhne', F.gruen, F, al);
+      pille(c, 242, 226, 112, 'Selbst tun', 'länger tragen', F.akz, F, al);
+    }
+  }
+});
+
+/* ================= QUIZ ================= */
+const QUIZ = [
+  ['schalenbau', 'Welche Schicht der Erde ist flüssig?', ['Der äußere Kern', 'Der innere Kern', 'Die Erdkruste', 'Der Erdmantel'], 'Der äußere Kern besteht aus flüssigem Eisen und Nickel. Der innere Kern ist trotz der Hitze fest, weil der Druck so groß ist.'],
+  ['schalenbau', 'Wie dick ist die Erdkruste unter den Kontinenten etwa?', ['30 bis 70 km', '5 bis 10 km', 'etwa 2.900 km', '300 bis 700 km'], 'Unter Kontinenten ist die Kruste 30 bis 70 km dick, unter den Ozeanen nur 5 bis 10 km.'],
+  ['platten', 'Was treibt die Erdplatten an?', ['Konvektionsströme im Erdmantel', 'Ebbe und Flut', 'Der Wind', 'Die Wärme der Sonne'], 'Heißes Gestein steigt im Mantel auf, kühlt ab und sinkt wieder. Diese Walzen bewegen zusammen mit dem Gewicht abtauchender Platten die Platten.'],
+  ['platten', 'Was entsteht, wenn eine ozeanische Platte unter eine Kontinentalplatte abtaucht?', ['Eine Tiefseerinne und Vulkane', 'Ein Mittelozeanischer Rücken', 'Ein Delta', 'Eine Wüste'], 'Beim Abtauchen (Subduktion) entsteht eine Tiefseerinne. In der Tiefe schmilzt Gestein, und Magma steigt zu Vulkanen auf.'],
+  ['vulkane', 'Wie heißt Magma, sobald es an der Oberfläche austritt?', ['Lava', 'Asche', 'Basalt', 'Schlot'], 'Unter der Erde heißt es Magma, an der Oberfläche Lava.'],
+  ['vulkane', 'Welcher Vulkan ist flach und breit und hat dünnflüssige Lava?', ['Der Schildvulkan', 'Der Schichtvulkan', 'Die Magmakammer', 'Der Krater'], 'Dünnflüssige Lava fließt weit, deshalb sind Schildvulkane wie auf Hawaii flach und breit.'],
+  ['erdbeben', 'Wie heißt der Punkt an der Oberfläche genau über dem Erdbebenherd?', ['Epizentrum', 'Hypozentrum', 'Seismograph', 'Verwerfung'], '„Epi“ heißt auf: Das Epizentrum liegt an der Oberfläche über dem Hypozentrum in der Tiefe.'],
+  ['erdbeben', 'Wie viel mehr Energie setzt ein Beben pro Magnitudenstufe frei?', ['Rund 32-mal so viel', 'Doppelt so viel', '10 Prozent mehr', 'Genau gleich viel'], 'Jede Stufe auf der Magnitudenskala bedeutet rund 32-mal so viel freigesetzte Energie.'],
+  ['gebirge', 'Wie heißen die Aufwölbungen beim Falten von Gesteinsschichten?', ['Sättel', 'Mulden', 'Moränen', 'Priele'], 'Aufwölbungen heißen Sättel, die Senken dazwischen Mulden.'],
+  ['gebirge', 'Wie hoch ist der Mount Everest?', ['8.849 m', '4.806 m', '2.962 m', '12.262 m'], 'Der Mount Everest im Himalaya ist mit 8.849 m der höchste Berg der Erde. 4.806 m ist der Mont Blanc, 2.962 m die Zugspitze.'],
+  ['gestein', 'Was wird aus Kalkstein unter großem Druck und hoher Hitze?', ['Marmor', 'Granit', 'Basalt', 'Sandstein'], 'Kalkstein verwandelt sich zu Marmor, einem Metamorphit (Umwandlungsgestein).'],
+  ['gestein', 'Wie heißt Gestein, das aus erstarrtem Magma entsteht?', ['Magmatit', 'Sedimentgestein', 'Metamorphit', 'Findling'], 'Erstarrtes Magma ergibt Magmatit, zum Beispiel Granit oder Basalt.'],
+  ['kompass', 'Wo steht die Sonne bei uns mittags?', ['Im Süden', 'Im Norden', 'Im Osten', 'Im Westen'], 'Die Sonne geht im Osten auf, steht mittags im Süden und geht im Westen unter.'],
+  ['kompass', 'Welche Richtung liegt zwischen Süden und Westen?', ['Südwesten', 'Nordwesten', 'Südosten', 'Nordosten'], 'Zwischen Süden und Westen liegt Südwesten, abgekürzt SW.'],
+  ['gradnetz', 'Welche Breite hat der Äquator?', ['0°', '90°', '180°', '23,5°'], 'Der Äquator ist die Nulllinie der Breitenkreise. Die Pole haben 90°.'],
+  ['gradnetz', 'Durch welchen Ort verläuft der Nullmeridian?', ['Greenwich bei London', 'Berlin', 'Paris', 'New York'], 'Der Nullmeridian (0° Länge) verläuft durch Greenwich bei London.'],
+  ['massstab', 'Was bedeutet der Maßstab 1 : 50.000?', ['1 cm auf der Karte sind 500 m', '1 cm auf der Karte sind 50 m', '1 cm auf der Karte sind 5 km', '1 cm auf der Karte sind 50 km'], '50.000 cm sind 500 m. Trick: zwei Nullen streichen ergibt die Meter.'],
+  ['massstab', 'Welche Karte hat den größten Maßstab?', ['1 : 5.000', '1 : 25.000', '1 : 100.000', '1 : 1.000.000'], 'Je kleiner die Zahl hinter dem Doppelpunkt, desto größer der Maßstab und desto mehr Einzelheiten.'],
+  ['hoehen', 'Was bedeuten eng beieinanderliegende Höhenlinien?', ['Das Gelände ist steil', 'Das Gelände ist flach', 'Dort liegt ein See', 'Dort verläuft eine Straße'], 'Eng = steil, weit = flach.'],
+  ['hoehen', 'Was verbindet eine Höhenlinie?', ['Punkte gleicher Höhe', 'Orte gleicher Temperatur', 'Punkte gleichen Luftdrucks', 'Orte gleicher Uhrzeit'], 'Eine Höhenlinie verbindet alle Punkte, die gleich hoch über dem Meeresspiegel liegen.'],
+  ['zeitzonen', 'Um wie viel Grad dreht sich die Erde in einer Stunde?', ['15°', '1°', '24°', '30°'], '360° in 24 Stunden ergibt 15° pro Stunde.'],
+  ['zeitzonen', 'Was passiert, wenn man die Datumsgrenze nach Westen überquert?', ['Man springt einen Tag vor', 'Man verliert eine Stunde', 'Man erlebt den Tag zweimal', 'Es passiert nichts'], 'Nach Westen springt das Datum einen Tag vor, nach Osten erlebt man ein Datum zweimal.'],
+  ['projektion', 'Warum wirkt Grönland auf der Mercator-Karte so groß?', ['Flächen werden zu den Polen hin vergrößert', 'Grönland ist größer als Afrika', 'Die Karte ist flächentreu', 'Grönland liegt am Äquator'], 'Die Mercator-Karte ist winkeltreu, bläht aber Flächen zu den Polen hin stark auf. Afrika ist etwa 14-mal so groß wie Grönland.'],
+  ['projektion', 'Was zeigt Formen und Flächen zugleich richtig?', ['Der Globus', 'Die Mercator-Karte', 'Eine flächentreue Karte', 'Jede Weltkarte'], 'Jede flache Karte verzerrt etwas. Nur der Globus stimmt in allem.'],
+  ['jahreszeiten', 'Warum gibt es Jahreszeiten?', ['Weil die Erdachse geneigt ist', 'Weil die Erde im Sommer näher an der Sonne ist', 'Weil die Sonne im Sommer heißer brennt', 'Weil der Mond im Winter die Sonne verdeckt'], 'Die um 23,5° geneigte Achse sorgt dafür, dass mal die Nord-, mal die Südhalbkugel steiler beschienen wird. Im Januar ist die Erde der Sonne sogar am nächsten.'],
+  ['jahreszeiten', 'Wie lange braucht die Erde für eine Runde um die Sonne?', ['Etwa 365 Tage', '24 Stunden', 'Einen Monat', '12 Stunden und 25 Minuten'], 'Ein Umlauf dauert ein Jahr, genau 365 Tage und knapp 6 Stunden. Daher kommt das Schaltjahr.'],
+  ['klimazonen', 'In welcher Klimazone liegt Deutschland?', ['In der gemäßigten Zone', 'In den Subtropen', 'In den Tropen', 'In der kalten Zone'], 'Deutschland liegt zwischen 47° und 55° Nord, mitten in der gemäßigten Zone mit vier Jahreszeiten.'],
+  ['klimazonen', 'Bei welcher Breite liegen die Polarkreise?', ['66,5°', '23,5°', '45°', '90°'], 'Die Polarkreise liegen bei 66,5°, die Wendekreise bei 23,5°.'],
+  ['wasser', 'Wie heißt der Vorgang, bei dem Wasserdampf wieder zu Tröpfchen wird?', ['Kondensation', 'Verdunstung', 'Versickerung', 'Abfluss'], 'Kühlt Wasserdampf ab, kondensiert er zu winzigen Tröpfchen. So entstehen Wolken.'],
+  ['wasser', 'Wo regnet es an einem Gebirge besonders viel?', ['Auf der Seite, die dem Wind zugewandt ist', 'Auf der windabgewandten Seite', 'Nur auf dem Gipfel', 'Überall gleich viel'], 'Die Wolken müssen am Gebirge aufsteigen, kühlen ab und regnen auf der Windseite ab.'],
+  ['wind', 'In welche Richtung weht der Wind?', ['Vom Hoch zum Tief', 'Vom Tief zum Hoch', 'Immer von Norden', 'Immer vom Meer aufs Land'], 'Wind gleicht den Luftdruck aus und weht deshalb vom Hoch zum Tief.'],
+  ['wind', 'Wann weht an der Küste der Seewind?', ['Tagsüber', 'Nachts', 'Nur im Winter', 'Nur bei Regen'], 'Tagsüber wird das Land schneller warm, Luft steigt dort auf, und vom kühleren Meer strömt Luft nach.'],
+  ['klimadiagramm', 'Was zeigen die blauen Balken in einem Klimadiagramm?', ['Den Niederschlag', 'Die Temperatur', 'Die Sonnenstunden', 'Die Windstärke'], 'Blaue Balken = Niederschlag in mm, rote Linie = Temperatur in °C.'],
+  ['klimadiagramm', 'Im Juli fallen 30 mm Regen bei 25 °C. Ist der Monat humid oder arid?', ['Arid (trocken)', 'Humid (feucht)', 'Beides gleichzeitig', 'Das kann man nicht sagen'], '25 °C entsprechen 50 mm. Die 30 mm Niederschlag liegen darunter, also ist der Monat arid.'],
+  ['treibhaus', 'Wie warm wäre die Erde im Schnitt ohne natürlichen Treibhauseffekt?', ['Etwa −18 °C', 'Etwa +15 °C', 'Etwa 0 °C', 'Etwa +30 °C'], 'Ohne Treibhausgase läge die Durchschnittstemperatur bei etwa −18 °C statt bei rund +15 °C.'],
+  ['treibhaus', 'Welches Gas gelangt vor allem durch das Verbrennen von Kohle, Öl und Gas in die Luft?', ['Kohlenstoffdioxid (CO₂)', 'Sauerstoff', 'Stickstoff', 'Helium'], 'Beim Verbrennen fossiler Brennstoffe entsteht CO₂, das wichtigste vom Menschen verursachte Treibhausgas.'],
+  ['fluss', 'Wo trägt ein Fluss das Ufer ab?', ['Am Prallhang, außen in der Kurve', 'Am Gleithang, innen in der Kurve', 'An der Quelle', 'Im Delta'], 'Außen in der Kurve fließt das Wasser schnell und trägt ab. Innen am Gleithang lagert es ab.'],
+  ['fluss', 'Welche Talform hat ein Fluss im Oberlauf?', ['V-Tal (Kerbtal)', 'U-Tal', 'Sohlental', 'Delta'], 'Im steilen Oberlauf gräbt sich der Fluss tief ein. So entsteht ein V-förmiges Kerbtal.'],
+  ['eiszeit', 'Was schüttet das Schmelzwasser vor der Endmoräne auf?', ['Den Sander', 'Die Grundmoräne', 'Ein Delta', 'Einen Vulkan'], 'Vor der Endmoräne lagert das Schmelzwasser Sand ab: den Sander.'],
+  ['eiszeit', 'Welche Talform hinterlassen Gletscher in den Alpen?', ['U-Tal', 'V-Tal', 'Kerbtal', 'Sohlental'], 'Gletscher schleifen die Täler breit aus. So werden aus V-Tälern breite U-Täler (Trogtäler).'],
+  ['kueste', 'Was verursacht vor allem Ebbe und Flut?', ['Die Anziehungskraft des Mondes', 'Der Wind', 'Die Erdwärme', 'Die Flüsse'], 'Der Mond zieht das Wasser zu Flutbergen. Die Sonne verstärkt oder schwächt das.'],
+  ['kueste', 'Wie heißt der Unterschied zwischen Hochwasser und Niedrigwasser?', ['Tidenhub', 'Springtide', 'Priel', 'Watt'], 'Der Tidenhub beträgt an der deutschen Nordseeküste meist 2 bis 4 m.'],
+  ['wueste', 'Wie viel Niederschlag fällt in einer Wüste meist im Jahr?', ['Weniger als 250 mm', 'Mehr als 2.000 mm', 'Etwa 550 mm', 'Etwa 1.000 mm'], 'Wüsten erhalten meist weniger als 250 mm im Jahr. Berlin hat etwa 550 mm, der Regenwald über 2.000 mm.'],
+  ['wueste', 'Warum wird es in der Wüste nachts so kalt?', ['Ohne Wolken entweicht die Wärme ins Weltall', 'Der Sand kühlt die Luft', 'Es weht immer Nordwind', 'Der Mond strahlt Kälte ab'], 'Wolken halten Wärme zurück. Fehlen sie, kühlt es nachts stark ab.'],
+  ['regenwald', 'Wie hoch werden die Urwaldriesen im Regenwald?', ['Bis etwa 60 m', 'Bis etwa 10 m', 'Bis etwa 20 m', 'Bis etwa 200 m'], 'Das Kronendach liegt bei 30 bis 40 m, einzelne Urwaldriesen ragen bis etwa 60 m hoch.'],
+  ['regenwald', 'Wo stecken im Regenwald die meisten Nährstoffe?', ['In den Pflanzen', 'Tief im Boden', 'Im Flusswasser', 'Im Gestein'], 'Die Böden sind arm. Laub zersetzt sich schnell, und die Wurzeln nehmen die Nährstoffe sofort wieder auf.'],
+  ['pyramide', 'Welche Form hat der Altersaufbau Deutschlands?', ['Urne', 'Pyramide', 'Glocke', 'Würfel'], 'In Deutschland gibt es wenige Kinder und viele Menschen im mittleren und höheren Alter: Urnenform.'],
+  ['pyramide', 'Was zeigt ein breiter Fuß der Bevölkerungspyramide?', ['Viele Kinder', 'Viele alte Menschen', 'Mehr Männer als Frauen', 'Wenige Geburten'], 'Unten stehen die Jüngsten. Ein breiter Fuß bedeutet viele Kinder und eine wachsende Bevölkerung.'],
+  ['stadt', 'Seit wann lebt etwa mehr als die Hälfte der Menschen in Städten?', ['Seit etwa 2007', 'Seit 1950', 'Seit 1900', 'Das ist noch nie passiert'], '1950 war es knapp ein Drittel, seit etwa 2007 mehr als die Hälfte.'],
+  ['stadt', 'Was ist ein Pull-Faktor?', ['Arbeitsplätze in der Stadt', 'Dürre auf dem Land', 'Armut auf dem Land', 'Fehlende Schulen auf dem Land'], 'Pull-Faktoren ziehen Menschen in die Stadt. Die anderen drei sind Push-Faktoren, die vom Land wegdrängen.'],
+  ['landwirtschaft', 'Wie viele Menschen ernährt ein Landwirt in Deutschland heute etwa?', ['Rund 140', 'Rund 10', 'Rund 40', 'Rund 1.000'], 'Um 1950 waren es etwa 10 Menschen, heute rund 140.'],
+  ['landwirtschaft', 'Was bedeutet Fruchtfolge?', ['Die Pflanzen auf einem Feld wechseln regelmäßig', 'Obst wird nach Größe sortiert', 'Die Ernte folgt dem Kalender', 'Dünger wird nacheinander gestreut'], 'Bei der Fruchtfolge wechseln die Pflanzen auf dem Feld, zum Beispiel Weizen, Klee, Kartoffeln. Das schont den Boden.'],
+  ['rohstoffe', 'Welcher dieser Energieträger ist erneuerbar?', ['Wind', 'Braunkohle', 'Erdöl', 'Erdgas'], 'Wind, Sonne und Wasser gehen nicht zur Neige. Kohle, Öl und Gas sind fossil und begrenzt.'],
+  ['rohstoffe', 'Wie wird Braunkohle in Deutschland gefördert?', ['Im Tagebau', 'Mit Bohrinseln im Meer', 'Aus Salzseen', 'Aus Holz gepresst'], 'Braunkohle liegt nicht tief und wird mit riesigen Baggern im Tagebau abgebaut.'],
+  ['handel', 'Womit werden weltweit die meisten Waren transportiert?', ['Mit dem Schiff', 'Mit dem Flugzeug', 'Mit dem Lkw', 'Mit der Bahn'], 'Rund 80 Prozent aller Waren reisen per Schiff, meist in Containern.'],
+  ['handel', 'Wofür steht das Fairtrade-Siegel?', ['Faire Löhne und bessere Arbeitsbedingungen', 'Besonders billige Ware', 'Ware aus Deutschland', 'Kurze Transportwege'], 'Fairtrade steht für faire Bezahlung und bessere Arbeitsbedingungen der Erzeuger.']
+];
+const zahl = v => v.toLocaleString('de-DE', {maximumFractionDigits:2});
+function rechenFrage() {
+  if (Math.random() < .5) {
+    const cm = [2, 3, 4, 5, 6, 8][Math.floor(Math.random() * 6)], m = [10000, 25000, 50000, 100000][Math.floor(Math.random() * 4)], km = cm * m / 100000;
+    return {l:'massstab', f:`Auf einer Karte im Maßstab 1 : ${zahl(m)} misst du ${cm} cm. Wie lang ist die Strecke in Wirklichkeit?`,
+      a:[zahl(km) + ' km', zahl(km * 10) + ' km', zahl(km / 10) + ' km', zahl(km * 2) + ' km'],
+      e:`${cm} cm · ${zahl(m)} = ${zahl(cm * m)} cm. Fünf Nullen streichen ergibt ${zahl(km)} km.`};
+  }
+  const h = 8 + Math.floor(Math.random() * 12), ny = (h + 18) % 24, to = (h + 8) % 24, tokio = Math.random() < .5;
+  const r = tokio ? to : ny, u = x => ((x % 24) + 24) % 24 + ':00 Uhr';
+  return {l:'zeitzonen', f:`In Berlin ist es ${h}:00 Uhr (Winterzeit). Wie spät ist es in ${tokio ? 'Tokio' : 'New York'}?`,
+    a:[u(r), u(tokio ? h - 8 : h + 6), u(h), u(r + (tokio ? -2 : 2))],
+    e: tokio ? `Tokio liegt 8 Stunden weiter östlich in der Zeit (UTC+9 gegenüber UTC+1): ${h} + 8 = ${u(to)}.` : `New York liegt 6 Stunden zurück (UTC−5 gegenüber UTC+1): ${h} − 6 = ${u(ny)}.`};
+}
+function bildFrage() {
+  const fertige = LEKTIONEN.filter(l => l.fertig), l = fertige[Math.floor(Math.random() * fertige.length)];
+  const andere = fertige.filter(x => x !== l).sort(() => Math.random() - .5).slice(0, 3);
+  return {l:l.id, bild:true, k:l.schritte.length - 1, f:'Welches Thema zeigt diese Zeichnung?', a:[l.titel, ...andere.map(x => x.titel)], e:`Die Zeichnung stammt aus der Lektion „${l.titel}“.`};
+}
+function neueRunde() {
+  const wissen = QUIZ.filter(q => LEKTIONEN.find(l => l.id === q[0]).fertig).sort(() => Math.random() - .5).slice(0, 5).map(([l, f, a, e]) => ({l, f, a, e}));
+  const fragen = [...wissen, bildFrage(), bildFrage(), bildFrage(), rechenFrage(), rechenFrage()].sort(() => Math.random() - .5);
+  fragen.forEach(q => { q.richtig = q.a[0]; q.opts = [...new Set(q.a)].sort(() => Math.random() - .5); });
+  return {fragen, i:0, punkte:0, falsch:[]};
+}
+let runde = null;
+function quizFarben() {
+  const cs = getComputedStyle(root), g = n => cs.getPropertyValue(n).trim();
+  return {bg:g('--flaeche'), text:g('--text'), grau:g('--grau'), linie:g('--linie'), akz:g('--gold'), blau:g('--blau'), rot:g('--rot'), gruen:g('--gruen'), gold:g('--gold'), dunkel:g('--bg').toLowerCase() === '#04070e'};
+}
+function quizBild(q) {
+  const cv = $('#qcv'); if (!cv) return;
+  const l = LEKTIONEN.find(x => x.id === q.l), b = bereichVon(l.bereich);
+  const dpr = Math.min(window.devicePixelRatio || 1, 2), w = cv.clientWidth;
+  cv.width = Math.round(w * dpr); cv.height = Math.round(w * 280 / 360 * dpr);
+  const ctx = cv.getContext('2d'); ctx.setTransform(cv.width / 360, 0, 0, cv.height / 280, 0, 0);
+  const F = quizFarben(); F.akz = getComputedStyle(root).getPropertyValue(b.farbe).trim();
+  ctx.fillStyle = F.bg; ctx.fillRect(0, 0, 360, 280);
+  try { ZEICHNUNGEN[l.zeichnung](ctx, q.k, 1, F, 99); } catch (e) {}
+}
+function quizseite() {
+  if (!runde || runde.fertig) runde = neueRunde();
+  return `<div style="--akz:var(--gold)"><a class="zurueck" href="#start">← Startseite</a><div id="quiz"></div></div>`;
+}
+function zeigeFrage() {
+  const box = $('#quiz'); if (!box) return;
+  if (runde.i >= runde.fragen.length) {
+    runde.fertig = true;
+    const best = Math.max(lies('erdk-best', 0), runde.punkte); schreib('erdk-best', best);
+    const wdh = [...new Set(runde.falsch)].map(id => LEKTIONEN.find(l => l.id === id));
+    box.innerHTML = `<div class="titelblock"><span class="klein">Quiz beendet</span><h1>${runde.punkte} von ${runde.fragen.length} richtig</h1><p>Dein Bestwert: ${best} von 10</p></div>
+      ${wdh.length ? `<div class="erkl"><span class="klein">Diese Lektionen solltest du wiederholen</span>${wdh.map(l => `<a class="zurLektion" href="#l-${l.id}">→ ${esc(l.titel)}</a>`).join('')}</div>` : '<div class="erkl"><h2>Alles richtig, stark!</h2></div>'}
+      <button class="gross" id="nochmal">Neue Runde</button>`;
+    $('#nochmal').addEventListener('click', () => { runde = neueRunde(); zeigeFrage(); });
+    return;
+  }
+  const q = runde.fragen[runde.i], l = LEKTIONEN.find(x => x.id === q.l);
+  box.innerHTML = `<div class="titelblock"><span class="klein">Frage ${runde.i + 1} / ${runde.fragen.length} · Punkte ${runde.punkte}</span><h1>${esc(q.f)}</h1></div>
+    ${q.bild ? '<div class="buehne" style="border-radius:16px"><canvas id="qcv" role="img" aria-label="Zeichnung aus einer Lektion"></canvas></div>' : ''}
+    <div class="opts">${q.opts.map((o, j) => `<button class="opt" data-j="${j}">${esc(o)}</button>`).join('')}</div><div id="rueck"></div>`;
+  if (q.bild) quizBild(q);
+  box.querySelectorAll('.opt').forEach(btn => btn.addEventListener('click', () => {
+    const wahl = q.opts[+btn.dataset.j], ok = wahl === q.richtig;
+    if (ok) runde.punkte++; else runde.falsch.push(q.l);
+    box.querySelectorAll('.opt').forEach(b2 => { b2.disabled = true; const o = q.opts[+b2.dataset.j]; if (o === q.richtig) b2.classList.add('richtig'); else if (b2 === btn) b2.classList.add('falsch'); });
+    $('#rueck').innerHTML = `<div class="erkl"><span class="klein" style="color:var(${ok ? '--gruen' : '--rot'})">${ok ? 'Richtig!' : 'Leider falsch'}</span><p>${esc(q.e)}</p>
+      <a class="zurLektion" href="#l-${l.id}">→ Zur Lektion „${esc(l.titel)}“</a></div>
+      <button class="gross" id="weiter">${runde.i + 1 < runde.fragen.length ? 'Nächste Frage' : 'Ergebnis ansehen'}</button>`;
+    $('#weiter').addEventListener('click', () => { runde.i++; zeigeFrage(); window.scrollTo(0, 0); });
+  }));
+}
+
 /* ================= Routing über #name ================= */
 function zeige() {
   if (spieler) { spieler.stop(); spieler = null; }
@@ -1262,8 +2407,10 @@ function zeige() {
   let html = '', lek = null;
   if (h.startsWith('b-')) { const b = bereichVon(h.slice(2)); html = b ? bereichsseite(b) : startseite(); }
   else if (h.startsWith('l-')) { lek = LEKTIONEN.find(l => l.id === h.slice(2) && l.fertig); html = lek ? lektionsseite(lek) : startseite(); }
+  else if (h === 'quiz') html = quizseite();
   else html = startseite();
   $('#inhalt').innerHTML = html;
+  if (h === 'quiz') zeigeFrage();
   aktuelleLektion = lek ? lek.id : null;
   seitenleiste(aktuelleLektion);
   if (lek) spieler = neuerSpieler(lek);
