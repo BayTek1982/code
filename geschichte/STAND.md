@@ -11,6 +11,7 @@ Zuletzt bearbeitet: 04.12.2026
   - Bereich 4 Neuzeit: Buchdruck & Entdeckungen, Reformation, Absolutismus, Französische Revolution, Industrialisierung, Kaiserreich 1871
 - Automatische Prüfung aller Schritte (keine Überlappung, nichts über den Rand, kein Text zu lang) bestanden; Stichproben-Bilder angesehen.
 - Privates Artefakt aktualisiert (Stand: Bereiche 1–4).
+- Hochgeladen ins Repo BayTek1982/geschichte (Branch main): index.html, manifest.json, icon.svg, icon-192.png, icon-512.png, sw.js, CNAME (geschichte.kompassapps.de), .nojekyll. Service Worker nur auf kompassapps.de aktiv.
 
 ## Entschieden (mit Grund)
 - Zielgruppe Klasse 5–10; Subdomain-Vorschlag geschichte.kompassapps.de.
@@ -22,10 +23,12 @@ Zuletzt bearbeitet: 04.12.2026
 ## Offen / als Nächstes
 1. Bereich 5 „20. Jahrhundert“ (6 Lektionen): Erster Weltkrieg, Weimarer Republik, NS-Diktatur, Zweiter Weltkrieg & Holocaust, Teilung & Kalter Krieg, Mauerfall & Einheit. Neue Lektionen vor der Zeile /*NEUE-LEKTIONEN*/ einfügen.
 2. Danach Gesamttest am Handy (Dunkel und Hell) → Haltepunkt 4 vor dem Veröffentlichen.
-3. Veröffentlichen auf geschichte.kompassapps.de (Tekin: Repo „geschichte“ anlegen + CNAME bei INWX).
+3. GitHub Pages einschalten und DNS-Eintrag prüfen (Tekin, siehe Warten auf Tekin). Bei jeder neuen Version: index.html ins Repo geschichte kopieren und VERSION in sw.js erhöhen.
 4. Shorts/Reels und Vorlese-Stimme: nur auf Tekins PC (Video-Werkstatt), in dieser Cloud-Sitzung nicht möglich.
 
 ## Warten auf Tekin
+- GitHub Pages einschalten: https://github.com/BayTek1982/geschichte/settings/pages (Branch main, Ordner /root), Custom domain geschichte.kompassapps.de, danach „Enforce HTTPS“. Claude darf diese Einstellung über die Schnittstelle nicht ändern.
+- DNS bei INWX: CNAME geschichte → baytek1982.github.io (falls noch nicht angelegt; von hier nicht prüfbar).
 - Ja für Bereich 5 (am besten in einem frischen 5-Stunden-Fenster).
 
 ## Verbrauch bisher (nicht messbar, nur geschätzt)
@@ -35,6 +38,8 @@ Zuletzt bearbeitet: 04.12.2026
 - Erfahrungswert: ein Bereich mit 5–6 Lektionen ≈ 10–15 % des 5-Stunden-Fensters.
 
 ## Wo liegt was
+- Webseite (sobald Pages an ist): https://geschichte.kompassapps.de
+- Repo der Webseite: https://github.com/BayTek1982/geschichte
 - Artefakt: https://claude.ai/artifact/5ouNxkpqgiRPhGFRBnz5T1 (privat)
 - App-Ordner: geschichte/ im Repo BayTek1982/code (Branch ccr-f5c03c2d-tana49)
 - Prüf-Skripte lagen nur im Zwischenspeicher dieser Sitzung (nicht gesichert).

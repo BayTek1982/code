@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kompass Geschichte</title>
+<meta name="theme-color" content="#05080d">
+<meta name="description" content="Kompass Geschichte: Geschichte verstehen – von der Steinzeit bis heute, Schritt für Schritt erklärt.">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
 <script>(function(){var m='dark';try{m=localStorage.getItem('kompass-theme')||'dark'}catch(e){}var t=m==='auto'?(window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'):m;document.documentElement.setAttribute('data-theme',t);})();</script>
@@ -967,6 +972,7 @@ window.addEventListener('hashchange',route);
 document.addEventListener('keydown',e=>{if(!P.L||e.target.tagName==='INPUT')return;if(e.key===' '){e.preventDefault();toggle()}
  if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const s=stepAt(P.t)+(e.key==='ArrowRight'?1:-1);if(s>=0&&s<P.L.steps.length){P.t=P.cum[s]+(P.playing?0:P.L.steps[s].dur*.7);draw()}}});
 updProg();route();
+if('serviceWorker' in navigator&&location.protocol==='https:'&&/kompassapps\.de$/.test(location.hostname)){window.addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').catch(()=>{})})}
 }
 </script>
 </body>
