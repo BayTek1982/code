@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bayazit Erdkunde-Schule</title>
+<meta name="theme-color" content="#04070E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* Kompass Dark: Terminal-Look, große Bento-Kacheln, Mono-Überschriften, eine Akzentfarbe pro Bereich.
+   IDEE: Atlas und Schnittbild – jede Lektion zeichnet sich wie eine Atlas-Tafel Schritt für Schritt auf.
+   Bereiche: Planet Erde blau · Karten grün · Wetter & Klima gold · Landschaften türkis · Mensch & Raum rot. */
+:root{
+  --bg:#F3F5F9; --flaeche:#FFFFFF; --flaeche2:#E9EDF4; --linie:#D5DBE6;
+  --text:#0D1320; --grau:#566074;
+  --blau:#1C6BD0; --gruen:#0B8F59; --gold:#9A6A00; --rot:#CC3838; --tuerkis:#0A8794;
+  --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;
+  --sans:"Inter",system-ui,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#04070E; --flaeche:#0B111C; --flaeche2:#121A28; --linie:#1D2636;
+    --text:#ECF0F6; --grau:#8A93A6;
+    --blau:#4DA3FF; --gruen:#26D68C; --gold:#F5C442; --rot:#F05A5A; --tuerkis:#2CD3E1;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#04070E; --flaeche:#0B111C; --flaeche2:#121A28; --linie:#1D2636;
+  --text:#ECF0F6; --grau:#8A93A6;
+  --blau:#4DA3FF; --gruen:#26D68C; --gold:#F5C442; --rot:#F05A5A; --tuerkis:#2CD3E1;
+  color-scheme:dark;
+}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.55;-webkit-text-size-adjust:100%;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--blau);outline-offset:2px}
+h1,h2,h3{font-family:var(--mono);text-wrap:balance;margin:0;line-height:1.2}
+p{margin:0}
+.klein{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--grau)}
+
+.rahmen{max-width:1180px;margin:0 auto;padding:0 16px 48px}
+.kopf{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;flex-wrap:wrap}
+.marke{display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.marke b{font-family:var(--mono);font-size:18px}
+.thema{display:flex;border:1px solid var(--linie);border-radius:10px;overflow:hidden;background:var(--flaeche)}
+.thema button{border:0;background:none;padding:8px 10px;min-height:40px;font-size:13px;font-family:var(--mono);color:var(--grau)}
+.thema button[aria-pressed="true"]{background:var(--flaeche2);color:var(--text)}
+
+.gitter{display:block}
+.seite{display:none}
+@media (min-width:960px){
+  .gitter{display:grid;grid-template-columns:270px minmax(0,1fr);gap:28px;align-items:start}
+  .seite{display:flex;flex-direction:column;gap:6px;position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;border:1px solid var(--linie);border-radius:14px;background:var(--flaeche);padding:14px}
+}
+.seite input{width:100%;padding:9px 10px;border-radius:8px;border:1px solid var(--linie);background:var(--bg);color:var(--text);font:inherit;font-size:16px;margin-bottom:6px}
+.seite h3{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--akz);margin-top:8px}
+.seite a{display:block;padding:5px 6px;border-radius:6px;font-size:14px;color:var(--text);text-decoration:none}
+.seite a:hover{background:var(--flaeche2)}
+.seite a.aus{color:var(--grau);pointer-events:none}
+.seite a.hier{background:var(--flaeche2)}
+
+.zurueck{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--linie);background:var(--flaeche);border-radius:10px;padding:10px 14px;font-family:var(--mono);font-size:13px;text-decoration:none;color:var(--text);margin-bottom:14px}
+.titelblock{display:flex;flex-direction:column;gap:6px;margin-bottom:18px}
+.titelblock h1{font-size:26px}
+.titelblock p{color:var(--grau);max-width:60ch}
+
+.bento{display:grid;grid-template-columns:1fr;gap:12px}
+@media (min-width:620px){.bento{grid-template-columns:1fr 1fr}.bento .breit{grid-column:span 2}}
+.kachel{display:flex;flex-direction:column;gap:10px;text-align:left;text-decoration:none;color:var(--text);background:var(--flaeche);border:1px solid var(--linie);border-top:3px solid var(--akz);border-radius:16px;padding:18px;min-height:170px}
+.kachel:hover{background:var(--flaeche2)}
+.kachel svg{width:44px;height:44px;color:var(--akz)}
+.kachel h2{font-size:19px}
+.kachel p{color:var(--grau);font-size:15px;flex:1}
+.balken{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:13px;color:var(--grau);font-variant-numeric:tabular-nums}
+.balken i{flex:1;height:6px;border-radius:3px;background:var(--flaeche2);overflow:hidden;display:block}
+.balken i b{display:block;height:100%;background:var(--akz)}
+.kachel.aus{opacity:.6;pointer-events:none}
+
+.karten{display:grid;grid-template-columns:1fr;gap:10px}
+@media (min-width:620px){.karten{grid-template-columns:1fr 1fr}}
+.karte{display:flex;flex-direction:column;gap:4px;text-decoration:none;color:var(--text);background:var(--flaeche);border:1px solid var(--linie);border-left:3px solid var(--akz);border-radius:12px;padding:14px}
+.karte:hover{background:var(--flaeche2)}
+.karte .klein{display:flex;justify-content:space-between;gap:8px}
+.karte b{font-family:var(--mono);font-size:16px}
+.karte span.kurz{color:var(--grau);font-size:14px}
+.karte.aus{border-left-color:var(--linie);color:var(--grau);pointer-events:none}
+.haken{color:var(--gruen)}
+
+.buehne{background:var(--flaeche);border:1px solid var(--linie);border-radius:16px 16px 0 0;overflow:hidden}
+canvas{display:block;width:100%;aspect-ratio:360/280}
+.steuer{background:var(--flaeche);border:1px solid var(--linie);border-top:0;border-radius:0 0 16px 16px;padding:10px 12px;display:flex;flex-direction:column;gap:10px}
+.reihe{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.rund{width:44px;height:44px;border-radius:50%;border:1px solid var(--linie);background:var(--flaeche2);display:grid;place-items:center;flex:none}
+.rund.haupt{background:var(--akz);border-color:var(--akz);color:var(--bg)}
+.rund svg{width:18px;height:18px}
+input[type=range]{flex:1;min-width:120px;accent-color:var(--akz);height:28px}
+.zeit{font-family:var(--mono);font-size:13px;color:var(--grau);font-variant-numeric:tabular-nums;white-space:nowrap}
+.chip{min-width:44px;height:40px;padding:0 10px;border-radius:9px;border:1px solid var(--linie);background:var(--flaeche2);font-family:var(--mono);font-size:14px}
+.chip[aria-pressed="true"]{background:var(--akz);border-color:var(--akz);color:var(--bg);font-weight:700}
+.tempo{display:flex;align-items:center;gap:6px;margin-left:auto}
+.erkl{margin-top:14px;background:var(--flaeche);border:1px solid var(--linie);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px;min-height:150px}
+.erkl .klein{color:var(--akz)}
+.erkl h2{font-size:18px}
+.erkl p{max-width:65ch}
+.merk{margin-top:12px;border:1px dashed var(--akz);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.merk p{font-family:var(--mono);font-weight:700}
+.boxen{display:grid;grid-template-columns:1fr;gap:10px;margin-top:12px}
+@media (min-width:620px){.boxen{grid-template-columns:1fr 1fr}}
+.box{background:var(--flaeche);border:1px solid var(--linie);border-left:3px solid var(--f);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:6px}
+.box .klein{color:var(--f)}
+.box p{font-size:15px}
+.blaettern{display:flex;justify-content:space-between;gap:10px;margin-top:16px;flex-wrap:wrap}
+.blaettern a{flex:1 1 200px;display:flex;flex-direction:column;gap:2px;padding:12px 14px;border:1px solid var(--linie);border-radius:12px;background:var(--flaeche);text-decoration:none;color:var(--text)}
+.blaettern a.r{text-align:right}
+.blaettern a b{font-family:var(--mono);font-size:15px}
+.blaettern a.aus{color:var(--grau);pointer-events:none;opacity:.6}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="rahmen">
+  <header class="kopf">
+    <a class="marke" href="#start"><span class="klein">Kompass Schule</span><b>Bayazit Erdkunde-Schule</b></a>
+    <div class="thema" role="group" aria-label="Farbschema">
+      <button data-t="dark" aria-pressed="false">☾ Dunkel</button>
+      <button data-t="light" aria-pressed="false">☀ Hell</button>
+      <button data-t="auto" aria-pressed="false">◐ Auto</button>
+    </div>
+  </header>
+  <div class="gitter">
+    <nav class="seite" aria-label="Alle Lektionen">
+      <input id="suche" type="search" placeholder="Lektion suchen …" aria-label="Lektion suchen">
+      <div id="liste"></div>
+    </nav>
+    <main id="inhalt"></main>
+  </div>
+</div>
+
+<script>
+{
+/* ================= DATEN: einzige Quelle für App, Shorts und Stimme ================= */
+const BEREICHE = [
+  {id:'erde',   titel:'Planet Erde',            farbe:'--blau',    text:'Wie die Erde innen aussieht und warum Kontinente wandern, Vulkane ausbrechen und die Erde bebt.',
+   symbol:'<circle cx="24" cy="24" r="18"/><path d="M24 6a18 18 0 0 1 0 36" /><circle cx="24" cy="24" r="10"/><circle cx="24" cy="24" r="4"/>'},
+  {id:'karten', titel:'Karten & Orientierung',  farbe:'--gruen',   text:'Himmelsrichtungen, Gradnetz, Maßstab und Höhenlinien: So liest du jede Karte.',
+   symbol:'<path d="M6 12l12-5 12 5 12-5v29l-12 5-12-5-12 5z"/><path d="M18 7v29M30 12v29"/>'},
+  {id:'klima',  titel:'Wetter & Klima',         farbe:'--gold',    text:'Warum es Jahreszeiten gibt, wie Wind entsteht und wie man ein Klimadiagramm liest.',
+   symbol:'<circle cx="18" cy="18" r="7"/><path d="M18 4v4M18 28v4M4 18h4M28 18h4M8 8l3 3M25 25l3 3M8 28l3-3M25 11l3-3"/><path d="M22 38h16a6 6 0 0 0 0-12 9 9 0 0 0-17 3 5 5 0 0 0 1 9z"/>'},
+  {id:'land',   titel:'Landschaften & Wasser',  farbe:'--tuerkis', text:'Flüsse, Gletscher, Küsten, Wüsten und Regenwald: wie Landschaften geformt werden.',
+   symbol:'<path d="M4 38l12-18 8 10 6-8 14 16z"/><path d="M4 44c6-3 10 3 16 0s10 3 16 0 8 2 8 2"/>'},
+  {id:'mensch', titel:'Mensch & Raum',          farbe:'--rot',     text:'Wie Menschen die Erde nutzen: Bevölkerung, Städte, Landwirtschaft, Rohstoffe und Handel.',
+   symbol:'<circle cx="16" cy="14" r="5"/><circle cx="32" cy="14" r="5"/><path d="M6 40c0-9 4-15 10-15s10 6 10 15M22 40c0-9 4-15 10-15s10 6 10 15"/>'}
+];
+
+const LEKTIONEN = [
+  {id:'schalenbau', bereich:'erde', titel:'Schalenbau der Erde', kurz:'Kruste, Mantel, Kern: der Aufbau unseres Planeten',
+   zeichnung:'schalen', fertig:true,
+   schritte:[
+     {titel:'Die Erde von außen', dauer:6,
+      text:'Von außen sehen wir nur Meere und Kontinente. Die Erde ist eine Kugel mit einem Radius von etwa 6.370 km. Vom Rand bis zum Mittelpunkt ist es also so weit wie von Berlin nach New York.'},
+     {titel:'Die Erdkruste', dauer:7,
+      text:'Ganz außen liegt die Erdkruste. Sie ist hart und sehr dünn: unter den Ozeanen nur 5 bis 10 km, unter den Kontinenten 30 bis 70 km. Im Vergleich zur ganzen Erde ist sie dünner als die Schale eines Apfels. In der Zeichnung ist sie viel dicker dargestellt, sonst könnte man sie nicht sehen.'},
+     {titel:'Der Erdmantel', dauer:7,
+      text:'Unter der Kruste beginnt der Erdmantel. Er reicht bis in 2.900 km Tiefe und ist die dickste Schicht. Das Gestein ist sehr heiß und verhält sich wie zäher Kunststoff: Es fließt ganz langsam, wenige Zentimeter im Jahr. Diese Bewegung schiebt die Platten der Erdkruste an.'},
+     {titel:'Der äußere Kern', dauer:7,
+      text:'Von 2.900 bis 5.100 km Tiefe liegt der äußere Kern. Er besteht vor allem aus Eisen und Nickel und ist flüssig, bei etwa 4.000 bis 5.000 °C. Das flüssige Metall ist ständig in Bewegung und erzeugt das Magnetfeld der Erde. Deshalb zeigt eine Kompassnadel nach Norden.'},
+     {titel:'Der innere Kern', dauer:7,
+      text:'In der Mitte, ab 5.100 km Tiefe, liegt der innere Kern. Er ist etwa 5.000 bis 6.000 °C heiß, also ungefähr so heiß wie die Oberfläche der Sonne. Trotzdem ist er fest: Der riesige Druck der darüberliegenden Schichten presst das Eisen so stark zusammen, dass es nicht schmelzen kann.'},
+     {titel:'Woher wissen wir das?', dauer:8,
+      text:'Niemand war je dort: Das tiefste Bohrloch der Welt reicht nur gut 12 km tief. Die Forschung nutzt Erdbebenwellen. P-Wellen laufen durch feste und flüssige Stoffe, S-Wellen nur durch feste. Hinter dem flüssigen äußeren Kern kommen keine S-Wellen an. Diese Schattenzone verrät, dass der äußere Kern flüssig ist.'}
+   ],
+   merksatz:'Von außen nach innen: Kruste (hart, dünn) – Mantel (heiß, zäh) – äußerer Kern (flüssig) – innerer Kern (fest).',
+   boxen:{
+     was:'Die Erde ist aus Schalen aufgebaut, ähnlich wie ein Pfirsich: dünne Haut (Kruste), dickes Fruchtfleisch (Mantel) und ein Kern in der Mitte.',
+     erkennen:'Nach innen wird es immer heißer und der Druck immer größer. Die Schalen unterscheiden sich darin, woraus sie bestehen und ob sie fest, zäh oder flüssig sind.',
+     bedeutung:'Der fließende Mantel bewegt die Erdplatten. Daraus entstehen Vulkane, Erdbeben und Gebirge. Der flüssige Kern erzeugt das Magnetfeld, das uns vor Teilchen aus dem Weltall schützt.',
+     tipp:'Eselsbrücke „Kurze Mäuse kauen Kekse“: Kruste, Mantel, äußerer Kern, innerer Kern. Und: Der innere Kern ist fest, weil der Druck so groß ist, nicht weil er kühl ist.'
+   }},
+  {id:'platten',      bereich:'erde',   titel:'Plattentektonik',            kurz:'Warum Kontinente wandern'},
+  {id:'vulkane',      bereich:'erde',   titel:'Vulkane',                    kurz:'Wie Magma an die Oberfläche kommt'},
+  {id:'erdbeben',     bereich:'erde',   titel:'Erdbeben',                   kurz:'Spannung, Bruch und Wellen'},
+  {id:'gebirge',      bereich:'erde',   titel:'Gebirgsbildung',             kurz:'Wie die Alpen entstanden'},
+  {id:'gestein',      bereich:'erde',   titel:'Gesteinskreislauf',          kurz:'Magmatit, Sedimentgestein, Metamorphit'},
+  {id:'kompass',      bereich:'karten', titel:'Himmelsrichtungen & Kompass',kurz:'Norden finden mit und ohne Kompass'},
+  {id:'gradnetz',     bereich:'karten', titel:'Das Gradnetz',               kurz:'Breitengrade, Längengrade, Koordinaten'},
+  {id:'massstab',     bereich:'karten', titel:'Maßstab rechnen',            kurz:'1 : 25.000 einfach erklärt'},
+  {id:'hoehen',       bereich:'karten', titel:'Höhenlinien',                kurz:'Berge auf einer flachen Karte'},
+  {id:'zeitzonen',    bereich:'karten', titel:'Zeitzonen',                  kurz:'Warum es in New York früher ist'},
+  {id:'projektion',   bereich:'karten', titel:'Kartenprojektionen',         kurz:'Warum Grönland so groß aussieht'},
+  {id:'jahreszeiten', bereich:'klima',  titel:'Tag & Nacht, Jahreszeiten',  kurz:'Die schiefe Erdachse'},
+  {id:'klimazonen',   bereich:'klima',  titel:'Klimazonen',                 kurz:'Von den Tropen bis zu den Polen'},
+  {id:'wasser',       bereich:'klima',  titel:'Der Wasserkreislauf',        kurz:'Verdunsten, Wolken, Regen'},
+  {id:'wind',         bereich:'klima',  titel:'Luftdruck & Wind',           kurz:'Hoch, Tief und Seewind'},
+  {id:'klimadiagramm',bereich:'klima',  titel:'Klimadiagramm lesen',        kurz:'Temperatur und Niederschlag'},
+  {id:'treibhaus',    bereich:'klima',  titel:'Der Treibhauseffekt',        kurz:'Warum sich die Erde erwärmt'},
+  {id:'fluss',        bereich:'land',   titel:'Der Flusslauf',              kurz:'Oberlauf, Mittellauf, Unterlauf'},
+  {id:'eiszeit',      bereich:'land',   titel:'Eiszeit & Gletscher',        kurz:'Wie das Eis Norddeutschland formte'},
+  {id:'kueste',       bereich:'land',   titel:'Küste, Ebbe & Flut',         kurz:'Gezeiten und Wattenmeer'},
+  {id:'wueste',       bereich:'land',   titel:'Wüsten',                     kurz:'Sand, Fels und wenig Regen'},
+  {id:'regenwald',    bereich:'land',   titel:'Tropischer Regenwald',       kurz:'Stockwerke und Nährstoffkreislauf'},
+  {id:'pyramide',     bereich:'mensch', titel:'Bevölkerungspyramide',       kurz:'Altersaufbau eines Landes lesen'},
+  {id:'stadt',        bereich:'mensch', titel:'Verstädterung',              kurz:'Warum Städte wachsen'},
+  {id:'landwirtschaft',bereich:'mensch',titel:'Landwirtschaft',             kurz:'Vom Acker auf den Teller'},
+  {id:'rohstoffe',    bereich:'mensch', titel:'Rohstoffe & Energie',        kurz:'Woher Öl, Kohle und Strom kommen'},
+  {id:'handel',       bereich:'mensch', titel:'Welthandel',                 kurz:'Wie ein T-Shirt um die Welt reist'}
+];
+
+/* ================= Speicher ================= */
+const lies = (k, d) => { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } };
+const schreib = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
+let gesehen = lies('erdk-gesehen', []);
+let themaWahl = lies('erdk-thema', 'auto');
+
+/* ================= Farbschema ================= */
+const root = document.documentElement;
+function setzeThema(t) {
+  themaWahl = t; schreib('erdk-thema', t);
+  if (t === 'auto') root.removeAttribute('data-theme'); else root.setAttribute('data-theme', t);
+  document.querySelectorAll('.thema button').forEach(b => b.setAttribute('aria-pressed', b.dataset.t === t));
+  if (spieler) spieler.zeichne();
+}
+document.querySelectorAll('.thema button').forEach(b => b.addEventListener('click', () => setzeThema(b.dataset.t)));
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { if (spieler) spieler.zeichne(); });
+
+/* ================= Hilfen ================= */
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const bereichVon = id => BEREICHE.find(b => b.id === id);
+const lektionenIn = id => LEKTIONEN.filter(l => l.bereich === id);
+const ICON = {
+  play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg>',
+  pause:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>',
+  neu:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 12a8 8 0 1 0 2.5-5.8M4 4v5h5"/></svg>'
+};
+const symbolSvg = b => `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">${b.symbol}</svg>`;
+
+/* ================= Seitenleiste ================= */
+function seitenleiste(aktiv) {
+  const q = ($('#suche').value || '').trim().toLowerCase();
+  $('#liste').innerHTML = BEREICHE.map(b => {
+    const ls = lektionenIn(b.id).filter(l => !q || (l.titel + ' ' + l.kurz).toLowerCase().includes(q));
+    if (!ls.length) return '';
+    return `<h3 style="--akz:var(${b.farbe})">${esc(b.titel)}</h3>` + ls.map(l =>
+      `<a href="#l-${l.id}" class="${l.fertig ? '' : 'aus'} ${l.id === aktiv ? 'hier' : ''}">${gesehen.includes(l.id) ? '✓ ' : ''}${esc(l.titel)}</a>`).join('');
+  }).join('') || '<p class="klein">Nichts gefunden</p>';
+}
+$('#suche').addEventListener('input', () => seitenleiste(aktuelleLektion));
+
+/* ================= Seiten ================= */
+let spieler = null, aktuelleLektion = null;
+
+function startseite() {
+  const kacheln = BEREICHE.map(b => {
+    const ls = lektionenIn(b.id), fertig = ls.filter(l => l.fertig).length, ges = ls.filter(l => gesehen.includes(l.id)).length;
+    return `<a class="kachel ${fertig ? '' : 'aus'}" href="#b-${b.id}" style="--akz:var(${b.farbe})">
+      ${symbolSvg(b)}<h2>${esc(b.titel)}</h2><p>${esc(b.text)}${fertig ? '' : ' <br><em>Kommt bald.</em>'}</p>
+      <div class="balken"><i><b style="width:${ls.length ? ges / ls.length * 100 : 0}%"></b></i>${ges}/${ls.length}</div></a>`;
+  }).join('');
+  return `<div class="titelblock"><span class="klein">Erdkunde · ${LEKTIONEN.length} Lektionen in ${BEREICHE.length} Bereichen</span>
+    <h1>Die Erde verstehen, Schritt für Schritt</h1>
+    <p>Jede Lektion zeichnet sich wie ein kleines Video auf. Tippe auf einen Bereich und fang an.</p></div>
+    <div class="bento">${kacheln}
+      <div class="kachel breit aus" style="--akz:var(--gold)">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="24" cy="24" r="18"/><path d="M18 19a6 6 0 1 1 8 5.6c-1.4.6-2 1.6-2 3.4M24 34v.5"/></svg>
+        <h2>Quiz</h2><p>10 zufällige Fragen aus allen Lektionen. Kommt, sobald der erste Bereich fertig ist.</p></div>
+    </div>`;
+}
+
+function bereichsseite(b) {
+  const karten = lektionenIn(b.id).map((l, i) => `<a class="karte ${l.fertig ? '' : 'aus'}" href="#l-${l.id}">
+    <span class="klein"><span>Lektion ${i + 1}</span>${gesehen.includes(l.id) ? '<span class="haken">✓ gesehen</span>' : (l.fertig ? '' : '<span>kommt bald</span>')}</span>
+    <b>${esc(l.titel)}</b><span class="kurz">${esc(l.kurz)}</span></a>`).join('');
+  return `<div style="--akz:var(${b.farbe})"><a class="zurueck" href="#start">← Startseite</a>
+    <div class="titelblock"><span class="klein" style="color:var(--akz)">Bereich</span><h1>${esc(b.titel)}</h1><p>${esc(b.text)}</p></div>
+    <div class="karten">${karten}</div></div>`;
+}
+
+function lektionsseite(l) {
+  const b = bereichVon(l.bereich), ls = lektionenIn(b.id), i = ls.indexOf(l);
+  const vor = ls[i - 1], nach = ls[i + 1];
+  const link = (x, txt, cls) => x ? `<a class="${cls} ${x.fertig ? '' : 'aus'}" href="#l-${x.id}"><span class="klein">${txt}</span><b>${esc(x.titel)}</b></a>` : `<a class="${cls} aus"><span class="klein">${txt}</span><b>–</b></a>`;
+  const box = (f, t, x) => `<div class="box" style="--f:var(${f})"><span class="klein">${t}</span><p>${esc(x)}</p></div>`;
+  return `<div style="--akz:var(${b.farbe})"><a class="zurueck" href="#b-${b.id}">← ${esc(b.titel)}</a>
+    <div class="titelblock"><span class="klein" style="color:var(--akz)">Lektion ${i + 1} · ${esc(b.titel)}</span><h1>${esc(l.titel)}</h1></div>
+    <div class="buehne"><canvas id="cv" role="img" aria-label="Animierte Zeichnung: ${esc(l.titel)}"></canvas></div>
+    <div class="steuer">
+      <div class="reihe">
+        <button class="rund haupt" id="pp" aria-label="Abspielen">${ICON.play}</button>
+        <input type="range" id="spul" min="0" max="1000" value="0" aria-label="Spulen">
+        <span class="zeit" id="zeit">0:00</span>
+        <button class="rund" id="neu" aria-label="Neustart">${ICON.neu}</button>
+      </div>
+      <div class="reihe">
+        <div class="reihe" id="schrittknoepfe" role="group" aria-label="Schritte">${l.schritte.map((s, k) => `<button class="chip" data-k="${k}" aria-label="Schritt ${k + 1}">${k + 1}</button>`).join('')}</div>
+        <div class="tempo" role="group" aria-label="Geschwindigkeit">${[0.5, 1, 2].map(v => `<button class="chip" data-v="${v}">${v === 0.5 ? '½' : v}×</button>`).join('')}</div>
+      </div>
+    </div>
+    <div class="erkl" aria-live="polite"><span class="klein" id="snr"></span><h2 id="stitel"></h2><p id="stext"></p></div>
+    <div class="merk"><span class="klein" style="color:var(--akz)">Merksatz</span><p>${esc(l.merksatz)}</p></div>
+    <div class="boxen">${box('--blau', 'Was ist das?', l.boxen.was)}${box('--gruen', 'So erkennst du es', l.boxen.erkennen)}${box('--gold', 'Was bedeutet es?', l.boxen.bedeutung)}${box('--rot', 'Tipp', l.boxen.tipp)}</div>
+    <div class="blaettern">${link(vor, '← Vorherige Lektion', '')}${link(nach, 'Nächste Lektion →', 'r')}</div></div>`;
+}
+
+/* ================= Spieler: jede Lektion ist ein kleines Video ================= */
+let tempo = lies('erdk-tempo', 1);
+function neuerSpieler(l) {
+  const cv = $('#cv'), ctx = cv.getContext('2d');
+  const starts = []; let summe = 0;
+  l.schritte.forEach(s => { starts.push(summe); summe += s.dauer; });
+  const gesamt = summe;
+  let pos = 0, laeuft = false, letzt = 0, alterSchritt = -1, raf = 0, aktiv = true;
+
+  const schrittBei = p => { let k = 0; for (let i = 0; i < starts.length; i++) if (p >= starts[i]) k = i; return k; };
+  const fmt = s => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+
+  function groesse() {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2), w = cv.clientWidth;
+    cv.width = Math.round(w * dpr); cv.height = Math.round(w * 280 / 360 * dpr);
+  }
+  function farben() {
+    const cs = getComputedStyle(root), g = n => cs.getPropertyValue(n).trim();
+    const dunkel = g('--bg').toLowerCase() === '#04070e';
+    return {bg:g('--flaeche'), text:g('--text'), grau:g('--grau'), linie:g('--linie'), akz:g(BEREICHE.find(b => b.id === l.bereich).farbe),
+            blau:g('--blau'), rot:g('--rot'), gruen:g('--gruen'), gold:g('--gold'), dunkel};
+  }
+  function zeichne() {
+    if (!aktiv) return;
+    const k = schrittBei(pos), t = Math.min(1, (pos - starts[k]) / 1.6);
+    ctx.setTransform(cv.width / 360, 0, 0, cv.height / 280, 0, 0);
+    const F = farben();
+    ctx.fillStyle = F.bg; ctx.fillRect(0, 0, 360, 280);
+    ZEICHNUNGEN[l.zeichnung](ctx, k, t, F, pos - starts[k]);
+    if (k !== alterSchritt) {
+      alterSchritt = k;
+      const s = l.schritte[k];
+      $('#snr').textContent = `Schritt ${k + 1} / ${l.schritte.length}`;
+      $('#stitel').textContent = s.titel;
+      $('#stext').textContent = s.text;
+      document.querySelectorAll('#schrittknoepfe .chip').forEach(b => b.setAttribute('aria-pressed', +b.dataset.k === k));
+      if (k === l.schritte.length - 1 && !gesehen.includes(l.id)) { gesehen.push(l.id); schreib('erdk-gesehen', gesehen); seitenleiste(l.id); }
+    }
+    $('#spul').value = Math.round(pos / gesamt * 1000);
+    $('#zeit').textContent = fmt(pos) + ' / ' + fmt(gesamt);
+  }
+  function schleife(ts) {
+    if (!aktiv) return;
+    const dt = letzt ? (ts - letzt) / 1000 : 0; letzt = ts;
+    if (laeuft) { pos += dt * tempo; if (pos >= gesamt) { pos = gesamt - 0.001; setze(false); } }
+    zeichne();
+    raf = requestAnimationFrame(schleife);
+  }
+  function setze(an) {
+    laeuft = an; letzt = 0;
+    const b = $('#pp'); b.innerHTML = an ? ICON.pause : ICON.play; b.setAttribute('aria-label', an ? 'Pause' : 'Abspielen');
+  }
+  function tempoKnoepfe() { document.querySelectorAll('.tempo .chip').forEach(b => b.setAttribute('aria-pressed', +b.dataset.v === tempo)); }
+
+  $('#pp').addEventListener('click', () => { if (!laeuft && pos >= gesamt - 0.01) pos = 0; setze(!laeuft); });
+  $('#neu').addEventListener('click', () => { pos = 0; setze(true); });
+  $('#spul').addEventListener('input', e => { pos = Math.min(gesamt - 0.001, e.target.value / 1000 * gesamt); });
+  document.querySelectorAll('#schrittknoepfe .chip').forEach(b => b.addEventListener('click', () => { pos = starts[+b.dataset.k]; setze(true); }));
+  document.querySelectorAll('.tempo .chip').forEach(b => b.addEventListener('click', () => { tempo = +b.dataset.v; schreib('erdk-tempo', tempo); tempoKnoepfe(); }));
+  const ro = new ResizeObserver(() => { groesse(); zeichne(); }); ro.observe(cv);
+  groesse(); tempoKnoepfe(); setze(false);
+  raf = requestAnimationFrame(schleife);
+  return { zeichne, stop() { aktiv = false; cancelAnimationFrame(raf); ro.disconnect(); } };
+}
+
+/* ================= Zeichen-Werkzeuge ================= */
+const ease = t => t < 0 ? 0 : t > 1 ? 1 : 1 - Math.pow(1 - t, 3);
+function pille(c, x, y, w, titel, unter, farbe, F, alpha) {
+  c.save(); c.globalAlpha = alpha;
+  const h = unter ? 32 : 20;
+  c.beginPath(); c.roundRect(x, y, w, h, 7);
+  c.fillStyle = F.bg; c.fill(); c.lineWidth = 1.5; c.strokeStyle = farbe; c.stroke();
+  c.fillStyle = F.text; c.font = '700 11px "JetBrains Mono", monospace'; c.textBaseline = 'middle';
+  c.fillText(titel, x + 8, y + (unter ? 11 : 10.5));
+  if (unter) { c.fillStyle = F.grau; c.font = '500 10px "JetBrains Mono", monospace'; c.fillText(unter, x + 8, y + 23); }
+  c.restore();
+}
+function linie(c, x1, y1, x2, y2, farbe, alpha) {
+  c.save(); c.globalAlpha = alpha; c.strokeStyle = farbe; c.lineWidth = 1.3;
+  c.beginPath(); c.moveTo(x1, y1); c.lineTo(x2, y2); c.stroke();
+  c.beginPath(); c.arc(x1, y1, 2.6, 0, 7); c.fillStyle = farbe; c.fill(); c.restore();
+}
+/* Kurve teilweise zeichnen (Anteil f), für Wellen-Strahlen */
+function kurve(c, a, k, e, f) {
+  c.beginPath(); c.moveTo(a[0], a[1]);
+  const n = 30;
+  for (let i = 1; i <= n * f; i++) {
+    const u = i / n, v = 1 - u;
+    c.lineTo(v * v * a[0] + 2 * v * u * k[0] + u * u * e[0], v * v * a[1] + 2 * v * u * k[1] + u * u * e[1]);
+  }
+  c.stroke();
+}
+
+const ZEICHNUNGEN = {
+  /* Querschnitt der Erde: Kugel → Viertel aufgeschnitten → Schalen → Erdbebenwellen */
+  schalen(c, k, t, F, sek) {
+    const cx = 125, cy = 150, R = 110;
+    const SCH = [
+      {r:R,         farbe:F.dunkel ? '#8B6B4A' : '#9C7650', name:'Erdkruste',     tiefe:'0–70 km',        an:[-60, R - 4],  py:30},
+      {r:R - 8,     farbe:F.dunkel ? '#C2502E' : '#D0603A', name:'Erdmantel',     tiefe:'bis 2.900 km',   an:[-38, R * .75], py:80},
+      {r:R * .545,  farbe:F.dunkel ? '#F08A24' : '#F0962E', name:'Äußerer Kern',  tiefe:'bis 5.100 km', an:[-22, R * .38], py:130},
+      {r:R * .2,    farbe:F.dunkel ? '#FFE07A' : '#FFD45C', name:'Innerer Kern',  tiefe:'bis 6.370 km', an:[-8, R * .1],  py:180}
+    ];
+    // Weltall-Punkte
+    c.fillStyle = F.grau;
+    for (let i = 0; i < 26; i++) { const x = (i * 97) % 360, y = (i * 53) % 280; c.globalAlpha = .25; c.fillRect(x, y, 1.4, 1.4); }
+    c.globalAlpha = 1;
+
+    // Kugel
+    const g = c.createRadialGradient(cx - 35, cy - 40, 10, cx, cy, R);
+    g.addColorStop(0, F.dunkel ? '#3E8EDB' : '#5AA6EE'); g.addColorStop(1, F.dunkel ? '#123C70' : '#2468B4');
+    c.save(); c.beginPath(); c.arc(cx, cy, R, 0, 7); c.fillStyle = g; c.fill(); c.clip();
+    c.fillStyle = F.dunkel ? '#3F8F57' : '#4FA864';
+    [[60, 95, 34, 22, .5], [92, 70, 22, 14, -.3], [150, 120, 30, 46, .2], [170, 200, 24, 30, -.4], [70, 190, 38, 18, .7], [200, 80, 16, 26, .1]]
+      .forEach(([x, y, a, b, w]) => { c.beginPath(); c.ellipse(x, y, a, b, w, 0, 7); c.fill(); });
+    c.restore();
+    c.lineWidth = 1.5; c.strokeStyle = F.linie; c.beginPath(); c.arc(cx, cy, R, 0, 7); c.stroke();
+
+    // Schritt 1: Radius
+    if (k === 0) {
+      const f = ease(t);
+      c.save(); c.setLineDash([5, 4]); c.strokeStyle = '#fff'; c.lineWidth = 2;
+      c.beginPath(); c.moveTo(cx, cy); c.lineTo(cx + R * f, cy); c.stroke(); c.restore();
+      c.beginPath(); c.arc(cx, cy, 3.5, 0, 7); c.fillStyle = '#fff'; c.fill();
+      pille(c, 248, 135, 104, 'Radius', '≈ 6.370 km', F.akz, F, f);
+      linie(c, cx + R * f, cy, 248, cy + 1, F.akz, f);
+      return;
+    }
+
+    // Keil aufschneiden; ab Schritt 6 ganzer Querschnitt
+    const auf = k === 1 ? ease(t) : 1;
+    const ganz = k >= 5 ? ease(t) : 0;
+    const a0 = -Math.PI / 2, a1 = a0 + Math.PI / 2 * auf + ganz * Math.PI * 1.5;
+    c.beginPath(); c.moveTo(cx, cy); c.arc(cx, cy, R, a0, a1); c.closePath(); c.fillStyle = F.dunkel ? '#1A2130' : '#C9D0DC'; c.fill();
+    SCH.forEach((s, i) => {
+      const bekannt = i <= k - 1 || k >= 5;
+      c.beginPath(); c.moveTo(cx, cy); c.arc(cx, cy, s.r, a0, a1); c.closePath();
+      c.fillStyle = s.farbe; c.globalAlpha = bekannt ? 1 : .28; c.fill(); c.globalAlpha = 1;
+      if (i === k - 1 && k <= 4) { c.lineWidth = 2.5; c.strokeStyle = F.text; c.globalAlpha = .55 + .45 * Math.sin(t * 6); c.stroke(); c.globalAlpha = 1; }
+    });
+    c.lineWidth = 1; c.strokeStyle = 'rgba(0,0,0,.35)';
+    c.beginPath(); c.moveTo(cx, cy - R); c.lineTo(cx, cy); c.lineTo(cx + R * Math.cos(a1), cy + R * Math.sin(a1)); c.stroke();
+
+    // Beschriftungen der Schalen (Schritte 2–5), blenden in Schritt 6 aus
+    const pA = 1 - ganz;
+    SCH.forEach((s, i) => {
+      if (i > k - 1 || pA <= 0) return;
+      const al = (i === k - 1 ? ease(t) : 1) * pA;
+      const w = s.an[0] * Math.PI / 180, x = cx + s.an[1] * Math.cos(w), y = cy + s.an[1] * Math.sin(w);
+      linie(c, x, y, 246, s.py + 16, F.text, al * .8);
+      pille(c, 246, s.py, 108, s.name, s.tiefe, s.farbe, F, al);
+    });
+
+    // Schritt 6: Erdbebenwellen und Schattenzone
+    if (k >= 5) {
+      const f = ease((sek - 1.2) / 3);
+      const E = [cx, cy - R];
+      const P = th => [cx + R * Math.sin(th * Math.PI / 180), cy - R * Math.cos(th * Math.PI / 180)];
+      const strahl = (th, farbe, tief, gestrichelt) => {
+        const e = P(th), m = [(E[0] + e[0]) / 2, (E[1] + e[1]) / 2];
+        const kp = [m[0] + (cx - m[0]) * tief, m[1] + (cy - m[1]) * tief];
+        c.save(); c.strokeStyle = farbe; c.lineWidth = 2.2; if (gestrichelt) c.setLineDash([6, 4]);
+        kurve(c, E, kp, e, f); c.restore();
+      };
+      // P-Wellen links (blau), S-Wellen rechts (rot)
+      [-45, -75, -100].forEach(th => strahl(th, F.blau, .45, false));
+      c.save(); c.strokeStyle = F.blau; c.lineWidth = 2.2; c.beginPath(); c.moveTo(E[0] - 2, E[1]); c.lineTo(E[0] - 2, E[1] + 2 * R * f); c.stroke(); c.restore();
+      [45, 75, 100].forEach(th => strahl(th, F.rot, .45, true));
+      // S-Welle nach unten: stoppt am flüssigen Kern
+      const stop = cy - R * .545;
+      c.save(); c.strokeStyle = F.rot; c.lineWidth = 2.2; c.setLineDash([6, 4]);
+      c.beginPath(); c.moveTo(E[0] + 3, E[1]); c.lineTo(E[0] + 3, E[1] + (stop - E[1]) * f); c.stroke(); c.restore();
+      if (f > .95) { c.strokeStyle = F.rot; c.lineWidth = 2.5; c.beginPath(); c.moveTo(cx - 3, stop - 6); c.lineTo(cx + 9, stop + 6); c.moveTo(cx + 9, stop - 6); c.lineTo(cx - 3, stop + 6); c.stroke(); }
+      // Schattenzone der S-Wellen (103° bis 257°)
+      const sz = Math.max(0, (f - .6) / .4);
+      c.save(); c.globalAlpha = sz; c.strokeStyle = F.grau; c.lineWidth = 7;
+      c.beginPath(); c.arc(cx, cy, R + 5, (103 - 90) * Math.PI / 180, (257 - 90) * Math.PI / 180); c.stroke(); c.restore();
+      // Erdbeben-Stern
+      c.save(); c.translate(E[0], E[1]); c.fillStyle = F.gold; c.beginPath();
+      for (let i = 0; i < 10; i++) { const r = i % 2 ? 4 : 10, w = i * Math.PI / 5 - Math.PI / 2; c.lineTo(r * Math.cos(w), r * Math.sin(w)); }
+      c.closePath(); c.fill(); c.restore();
+      pille(c, 6, 6, 92, 'P-Wellen', 'durch alles', F.blau, F, ganz);
+      pille(c, 250, 22, 104, 'Erdbeben', null, F.gold, F, ganz);
+      linie(c, E[0] + 10, E[1], 250, 32, F.gold, ganz * .8);
+      pille(c, 246, 92, 108, 'S-Wellen', 'nur durch Festes', F.rot, F, ganz);
+      pille(c, 250, 236, 104, 'Schattenzone', 'keine S-Wellen', F.grau, F, sz);
+      linie(c, cx + 60, cy + R * .93, 250, 252, F.grau, sz * .8);
+    }
+  }
+};
+
+/* ================= Routing über #name ================= */
+function zeige() {
+  if (spieler) { spieler.stop(); spieler = null; }
+  const h = location.hash.slice(1) || 'start';
+  let html = '', lek = null;
+  if (h.startsWith('b-')) { const b = bereichVon(h.slice(2)); html = b ? bereichsseite(b) : startseite(); }
+  else if (h.startsWith('l-')) { lek = LEKTIONEN.find(l => l.id === h.slice(2) && l.fertig); html = lek ? lektionsseite(lek) : startseite(); }
+  else html = startseite();
+  $('#inhalt').innerHTML = html;
+  aktuelleLektion = lek ? lek.id : null;
+  seitenleiste(aktuelleLektion);
+  if (lek) spieler = neuerSpieler(lek);
+  window.scrollTo(0, 0);
+}
+window.addEventListener('hashchange', zeige);
+setzeThema(themaWahl);
+zeige();
+}
+</script>
+</body>
+</html>
