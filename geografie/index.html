@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kompass Geografie</title>
+<meta name="theme-color" content="#0a0e16">
+<meta name="description" content="Geografie verstehen – Schritt für Schritt: kleine Lern-Videos zu Karten, Erde, Klima, Landschaften und Menschen.">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>
@@ -363,6 +368,7 @@ function route(){if(P){cancelAnimationFrame(P.raf);P.ro.disconnect();P=null}Q=nu
  side();scrollTo(0,0)}
 addEventListener('hashchange',route);
 applyTheme();route();
+if('serviceWorker' in navigator&&location.protocol==='https:'&&/kompassapps\.de$/.test(location.hostname)){try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}}
 }
 </script>
 </body>
