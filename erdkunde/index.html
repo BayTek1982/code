@@ -496,6 +496,765 @@ const ZEICHNUNGEN = {
   }
 };
 
+/* ================= Erweiterung: weitere Lektionen als Pakete ================= */
+function erweitere(daten, zeichnungen) {
+  daten.forEach(d => { const l = LEKTIONEN.find(x => x.id === d.id); Object.assign(l, d, {fertig:true, zeichnung:d.zeichnung || d.id}); });
+  Object.assign(ZEICHNUNGEN, zeichnungen);
+}
+const ph = (s, a, b) => ease((s - a) / (b - a));
+const sicht = (i, k, t) => i < k ? 1 : i === k ? ease(t) : 0;
+function pfeil(c, x1, y1, x2, y2, farbe, al = 1, dick = 2.2) {
+  if (al <= 0) return;
+  c.save(); c.globalAlpha = al; c.strokeStyle = c.fillStyle = farbe; c.lineWidth = dick;
+  c.beginPath(); c.moveTo(x1, y1); c.lineTo(x2, y2); c.stroke();
+  const w = Math.atan2(y2 - y1, x2 - x1);
+  c.beginPath(); c.moveTo(x2, y2); c.lineTo(x2 - 9 * Math.cos(w - .45), y2 - 9 * Math.sin(w - .45)); c.lineTo(x2 - 9 * Math.cos(w + .45), y2 - 9 * Math.sin(w + .45)); c.closePath(); c.fill();
+  c.restore();
+}
+function pfeilKurve(c, a, kp, e, farbe, f, al = 1, dick = 2.2, strich) {
+  if (al <= 0 || f <= 0) return;
+  c.save(); c.globalAlpha = al; c.strokeStyle = c.fillStyle = farbe; c.lineWidth = dick; if (strich) c.setLineDash(strich);
+  kurve(c, a, kp, e, f); c.setLineDash([]);
+  if (f > .97) {
+    const w = Math.atan2(e[1] - kp[1], e[0] - kp[0]);
+    c.beginPath(); c.moveTo(e[0], e[1]); c.lineTo(e[0] - 9 * Math.cos(w - .45), e[1] - 9 * Math.sin(w - .45)); c.lineTo(e[0] - 9 * Math.cos(w + .45), e[1] - 9 * Math.sin(w + .45)); c.closePath(); c.fill();
+  }
+  c.restore();
+}
+function txt(c, s, x, y, farbe, gr = 11, ausr = 'left', al = 1, fett = 700) {
+  if (al <= 0) return;
+  c.save(); c.globalAlpha = al; c.fillStyle = farbe; c.font = `${fett} ${gr}px "JetBrains Mono", monospace`;
+  c.textAlign = ausr; c.textBaseline = 'middle'; c.fillText(s, x, y); c.restore();
+}
+function knoten(c, x, y, w, h, titel, unter, fuell, al) {
+  if (al <= 0) return;
+  c.save(); c.globalAlpha = al; c.beginPath(); c.roundRect(x - w / 2, y - h / 2, w, h, 9); c.fillStyle = fuell; c.fill();
+  c.fillStyle = '#10141C'; c.textAlign = 'center'; c.textBaseline = 'middle';
+  c.font = '700 11px "JetBrains Mono", monospace'; c.fillText(titel, x, unter ? y - 7 : y);
+  if (unter) { c.font = '500 10px "JetBrains Mono", monospace'; c.fillText(unter, x, y + 8); }
+  c.restore();
+}
+
+/* ---------- Bereich 1: Planet Erde ---------- */
+erweitere([
+  {id:'platten', schritte:[
+    {titel:'Die Erdkruste ist zerbrochen', dauer:7, text:'Die harte äußere Schale der Erde heißt Lithosphäre. Sie ist rund 100 km dick und besteht aus der Kruste und dem obersten Teil des Mantels. Sie ist in sieben große und viele kleine Platten zerbrochen. Die Platten liegen auf einer zähen, langsam fließenden Schicht, der Asthenosphäre.'},
+    {titel:'Der Antrieb: Konvektion', dauer:7, text:'Im Mantel steigt heißes Gestein langsam auf, kühlt oben ab und sinkt wieder nach unten, wie Wasser in einem Kochtopf. Diese Walzen heißen Konvektionsströme. Zusammen mit dem Gewicht der abtauchenden Platten bewegen sie die Platten um wenige Zentimeter im Jahr, etwa so schnell, wie Fingernägel wachsen.'},
+    {titel:'Auseinander: neuer Meeresboden', dauer:7, text:'Wo zwei Platten auseinanderdriften, steigt Magma auf und bildet neuen Meeresboden. So entsteht ein Mittelozeanischer Rücken, ein Gebirge unter Wasser. Der Atlantik wird dadurch jedes Jahr etwa 2 bis 3 cm breiter. Auf Island kann man diese Grenze sogar an Land sehen.'},
+    {titel:'Aufeinander zu: Abtauchen', dauer:7, text:'Trifft eine schwere ozeanische Platte auf eine leichtere Kontinentalplatte, taucht sie nach unten ab. Das heißt Subduktion. Dort entsteht eine Tiefseerinne. In der Tiefe schmilzt Gestein, Magma steigt auf und bildet Vulkane, wie in den Anden in Südamerika.'},
+    {titel:'Aneinander vorbei', dauer:7, text:'An manchen Grenzen gleiten Platten seitlich aneinander vorbei. Sie verhaken sich, Spannung baut sich auf und entlädt sich ruckartig in Erdbeben. Das bekannteste Beispiel ist die San-Andreas-Verwerfung in Kalifornien. Die kleine Zeichnung oben zeigt sie von oben gesehen.'}],
+   merksatz:'Platten bewegen sich auf drei Arten: auseinander (neuer Meeresboden), aufeinander zu (Abtauchen, Vulkane, Gebirge) und aneinander vorbei (Erdbeben).',
+   boxen:{was:'Plattentektonik erklärt, warum sich die Erdoberfläche ständig verändert. Die Platten tragen Kontinente und Meeresböden mit sich.',
+     erkennen:'An Plattengrenzen häufen sich Vulkane, Erdbeben, Tiefseerinnen und junge Gebirge. Auf einer Weltkarte aller Erdbeben sieht man die Plattengrenzen fast wie aufgemalt.',
+     bedeutung:'Vor etwa 250 Millionen Jahren hingen alle Kontinente zu einem Superkontinent zusammen, Pangäa. Seitdem sind sie auseinandergedriftet, und sie wandern immer weiter.',
+     tipp:'Schau dir die Küsten von Südamerika und Afrika an: Sie passen wie Puzzleteile zusammen. Genau das fiel Alfred Wegener auf, der 1912 die Kontinentalverschiebung vorschlug.'}},
+  {id:'vulkane', schritte:[
+    {titel:'Die Magmakammer', dauer:6, text:'Einige Kilometer unter einem Vulkan sammelt sich geschmolzenes Gestein in einer Magmakammer. Magma ist leichter als das feste Gestein ringsum und enthält gelöste Gase, ähnlich wie die Kohlensäure in einer Sprudelflasche.'},
+    {titel:'Der Schlot', dauer:6, text:'Steigt der Druck in der Kammer, drückt das Magma nach oben. Es bahnt sich einen Weg durch den Schlot, einen Kanal bis zum Krater an der Spitze des Vulkans.'},
+    {titel:'Der Ausbruch', dauer:8, text:'Beim Ausbruch werden Gase, Asche und Gesteinsbrocken herausgeschleudert. Sobald Magma an der Oberfläche austritt, heißt es Lava. Lava ist etwa 700 bis 1.200 °C heiß und fließt den Hang hinab.'},
+    {titel:'Schichtvulkan und Schildvulkan', dauer:8, text:'Ein Schichtvulkan ist steil und aus Lagen von Lava und Asche aufgebaut. Seine Lava ist zäh, deshalb bricht er oft explosiv aus, wie der Vesuv in Italien. Ein Schildvulkan ist flach und breit, denn seine dünnflüssige Lava fließt weit. Beispiele sind die Vulkane auf Hawaii.'},
+    {titel:'Leben am Vulkan', dauer:7, text:'Trotz der Gefahr leben Millionen Menschen an Vulkanen. Verwitterte Asche macht die Böden sehr fruchtbar, und die Erdwärme lässt sich für Strom und Heizung nutzen. Fachleute beobachten aktive Vulkane genau, um rechtzeitig vor Ausbrüchen zu warnen.'}],
+   merksatz:'Magmakammer – Schlot – Krater: Magma steigt auf, tritt aus und heißt dann Lava.',
+   boxen:{was:'Ein Vulkan ist eine Stelle, an der Magma aus dem Erdinneren an die Oberfläche gelangt. Mit der Zeit türmt sich daraus ein Berg auf.',
+     erkennen:'Kegelform, Krater an der Spitze, oft Dampf oder Rauch. Die meisten Vulkane liegen an Plattengrenzen, besonders rund um den Pazifik im sogenannten Feuerring.',
+     bedeutung:'Vulkane formen Inseln und Gebirge und liefern fruchtbare Böden und Erdwärme. Große Ausbrüche können aber Städte zerstören und mit ihrer Asche sogar das Klima für kurze Zeit abkühlen.',
+     tipp:'Magma oder Lava? Unter der Erde Magma, an der Oberfläche Lava. Auch Deutschland hat Vulkane: Die runden Maarseen in der Eifel sind Spuren früherer Ausbrüche.'}},
+  {id:'erdbeben', schritte:[
+    {titel:'Spannung baut sich auf', dauer:7, text:'An einer Bruchfläche im Gestein, einer Verwerfung, wollen sich zwei Gesteinsblöcke gegeneinander bewegen. Doch sie verhaken sich. Über Jahre staut sich Spannung auf, und das Gestein verbiegt sich langsam wie ein gespannter Bogen.'},
+    {titel:'Der Bruch', dauer:7, text:'Irgendwann ist die Spannung zu groß: Das Gestein bricht in Sekunden, und die Blöcke rucken weiter. Der Ort des Bruchs in der Tiefe heißt Erdbebenherd oder Hypozentrum. Der Punkt genau darüber an der Oberfläche heißt Epizentrum.'},
+    {titel:'Die Wellen', dauer:7, text:'Vom Herd laufen Erdbebenwellen in alle Richtungen, wie Kreise auf einem Teich, in den man einen Stein wirft. An der Oberfläche lassen sie den Boden schwanken und Gebäude wackeln. Nahe am Epizentrum ist es meist am stärksten.'},
+    {titel:'Messen', dauer:7, text:'Ein Seismograph zeichnet die Erschütterungen als Zickzacklinie auf, das Seismogramm. Die Stärke wird als Magnitude angegeben. Jede Stufe mehr bedeutet rund 32-mal so viel freigesetzte Energie: Ein Beben der Stärke 7 ist also viel stärker als eines der Stärke 6.'},
+    {titel:'Richtig verhalten', dauer:8, text:'Drinnen: unter einen stabilen Tisch, Kopf und Nacken schützen, weg von Fenstern. Draußen: Abstand zu Gebäuden, Mauern und Stromleitungen halten. An der Küste nach einem starken Beben sofort auf höheres Gelände gehen, denn ein Seebeben kann einen Tsunami auslösen.'}],
+   merksatz:'Spannung – Bruch – Wellen: Der Herd liegt in der Tiefe, das Epizentrum genau darüber.',
+   boxen:{was:'Ein Erdbeben ist eine plötzliche Erschütterung des Bodens, ausgelöst durch einen Bruch im Gestein. Die meisten Beben entstehen an Plattengrenzen.',
+     erkennen:'Spürbares Schwanken oder Rütteln, oft nur wenige Sekunden lang. Messgeräte erfassen weltweit jeden Tag viele Beben, die meisten sind aber so schwach, dass niemand sie spürt.',
+     bedeutung:'Starke Beben können Gebäude einstürzen lassen und Tsunamis auslösen. Erdbebensicheres Bauen und Warnsysteme retten Leben. Genau vorhersagen kann man Beben bis heute nicht.',
+     tipp:'„Hypo“ heißt unter, „epi“ heißt auf: Das Hypozentrum liegt unten im Gestein, das Epizentrum oben an der Oberfläche.'}},
+  {id:'gebirge', schritte:[
+    {titel:'Zwei Kontinente treffen sich', dauer:6, text:'Treffen zwei Kontinentalplatten aufeinander, kann keine richtig abtauchen, denn beide sind zu leicht. Zwischen ihnen liegen dicke Schichten aus Sand, Schlamm und Kalk, die sich über Jahrmillionen im Meer abgelagert haben.'},
+    {titel:'Die Schichten falten sich', dauer:7, text:'Die Platten schieben weiter und pressen die Schichten zusammen. Sie werfen sich in Falten wie ein Tischtuch, das man zusammenschiebt. Die Aufwölbungen heißen Sättel, die Senken dazwischen Mulden.'},
+    {titel:'Das Gebirge hebt sich', dauer:7, text:'Die gefalteten Schichten werden übereinandergestapelt und immer weiter nach oben gedrückt. So entsteht ein Faltengebirge. Die Alpen entstanden, als die Afrikanische Platte gegen Europa drückte. Sie heben sich noch heute um etwa 1 bis 2 mm pro Jahr.'},
+    {titel:'Abtragung', dauer:7, text:'Gleichzeitig nagen Frost, Wasser, Wind und Gletscher am Gebirge. Sie tragen Gestein ab und schaffen Täler. Darum sieht man im Gebirge oft schräg gestellte, angeschnittene Gesteinsschichten. Sehr alte Gebirge wie der Harz sind schon stark abgetragen.'},
+    {titel:'Wie hoch?', dauer:7, text:'Junge Faltengebirge sind am höchsten. Die Zugspitze, Deutschlands höchster Berg, ist 2.962 m hoch, der Mont Blanc in den Alpen 4.806 m. Im Himalaya, wo Indien gegen Asien drückt, steht der höchste Berg der Erde: der Mount Everest mit 8.849 m.'}],
+   merksatz:'Zusammenschieben – Falten – Heben – Abtragen: So entsteht ein Faltengebirge.',
+   boxen:{was:'Ein Faltengebirge entsteht, wenn Platten Gesteinsschichten zusammenschieben und anheben. Alpen, Himalaya und Anden sind Beispiele.',
+     erkennen:'Hohe, schroffe Gipfel und verbogene Gesteinsschichten in Felswänden. In den Alpen findet man sogar versteinerte Muscheln weit oben: Diese Schichten lagen einst am Meeresgrund.',
+     bedeutung:'Gebirge speichern Wasser in Schnee und Gletschern, trennen Klimazonen und bieten Lebensräume. Sie bestimmen, wo Flüsse fließen und wo Menschen Straßen und Bahnen bauen.',
+     tipp:'Schieb ein Handtuch auf dem Tisch von beiden Seiten zusammen: Genau so falten sich Gesteinsschichten, nur Millionen Jahre langsamer.'}},
+  {id:'gestein', schritte:[
+    {titel:'Magma erstarrt: Magmatit', dauer:7, text:'Am Anfang steht Magma, geschmolzenes Gestein. Kühlt es ab und erstarrt, entsteht ein Magmatit, auch Erstarrungsgestein genannt. Erstarrt es langsam tief in der Erde, entsteht Granit. Erstarrt Lava schnell an der Oberfläche, entsteht Basalt.'},
+    {titel:'Verwittern und ablagern', dauer:7, text:'An der Oberfläche zerbröseln Wind, Wasser und Frost das Gestein. Flüsse tragen Sand und Schlamm ins Meer, wo sich Schicht um Schicht ablagert. Unter dem Gewicht der oberen Schichten wird es fest: Es entsteht Sedimentgestein wie Sandstein oder Kalkstein.'},
+    {titel:'Druck und Hitze: Metamorphit', dauer:7, text:'Gerät Gestein tief in die Erde, etwa bei der Gebirgsbildung, wirken großer Druck und hohe Hitze. Es schmilzt nicht, verwandelt sich aber: Aus Kalkstein wird Marmor, aus Granit wird Gneis. Solches Gestein heißt Metamorphit oder Umwandlungsgestein.'},
+    {titel:'Schmelzen: zurück zu Magma', dauer:6, text:'Sinkt das Gestein noch tiefer, etwa an einer Subduktionszone, wird es so heiß, dass es schmilzt. Es wird wieder zu Magma, und der Kreislauf beginnt von vorn.'},
+    {titel:'Abkürzungen und Zeit', dauer:7, text:'Der Kreislauf läuft nicht immer ganz herum: Ein Magmatit kann auch direkt zu Metamorphit werden, und jedes Gestein kann an der Oberfläche wieder verwittern. Eine ganze Runde dauert viele Millionen Jahre.'}],
+   merksatz:'Magmatit (erstarrt) – Sedimentgestein (abgelagert) – Metamorphit (umgewandelt): Alle Gesteine gehen ineinander über.',
+   boxen:{was:'Der Gesteinskreislauf zeigt, wie Gesteine entstehen, zerstört werden und sich in andere Gesteine verwandeln.',
+     erkennen:'Magmatite haben oft sichtbare Kristalle (Granit) oder sind dunkel und feinkörnig (Basalt). Sedimentgesteine haben Schichten und manchmal Fossilien. Metamorphite sind oft gestreift oder schiefrig.',
+     bedeutung:'Gesteine sind Baustoffe wie Granit, Marmor und Sandstein. Viele Rohstoffe und Bodenschätze entstehen in bestimmten Abschnitten dieses Kreislaufs.',
+     tipp:'Drei Wörter merken: erstarrt, abgelagert, umgewandelt. Dazu gehören Magmatit, Sedimentgestein und Metamorphit.'}}
+], {
+  platten(c, k, t, F, sek) {
+    const A = i => sicht(i, k, t), D = F.dunkel;
+    const meer = D ? '#14365E' : '#86B9E8', ast = D ? '#6E2A1A' : '#E9967A', oz = D ? '#525D70' : '#7D8796', kont = D ? '#8B6B4A' : '#A88660', gruen = D ? '#3F8F57' : '#5BAA6A';
+    c.fillStyle = ast; c.fillRect(0, 140, 360, 140);
+    txt(c, 'Asthenosphäre (zäh)', 180, 268, '#fff', 10, 'center', .9, 600);
+    c.fillStyle = meer; c.fillRect(96, 98, 264, 16);
+    c.fillStyle = oz;
+    c.beginPath(); c.moveTo(216, 112); c.lineTo(104, 112); c.quadraticCurveTo(70, 122, 42, 250); c.lineTo(68, 256); c.quadraticCurveTo(92, 150, 112, 140); c.lineTo(216, 140); c.closePath(); c.fill();
+    c.fillRect(224, 112, 136, 28);
+    c.fillStyle = kont; c.beginPath(); c.moveTo(0, 96); c.lineTo(98, 96); c.lineTo(110, 112); c.quadraticCurveTo(84, 126, 74, 156); c.lineTo(0, 156); c.closePath(); c.fill();
+    c.fillStyle = gruen; c.fillRect(0, 92, 98, 5);
+    // Rücken
+    c.fillStyle = oz; c.beginPath(); c.moveTo(204, 112); c.lineTo(220, 103); c.lineTo(236, 112); c.closePath(); c.fill();
+    // Schritt 1: Plattengrenzen
+    c.save(); c.globalAlpha = A(0); c.setLineDash([4, 3]); c.strokeStyle = F.text; c.lineWidth = 1.5;
+    c.beginPath(); c.moveTo(220, 104); c.lineTo(220, 140); c.moveTo(106, 112); c.lineTo(96, 150); c.stroke(); c.restore();
+    pille(c, 246, 50, 108, 'Lithosphäre', 'Platten, ~100 km', F.akz, F, A(0));
+    linie(c, 300, 126, 300, 82, F.text, A(0) * .8);
+    // Schritt 2: Konvektion
+    if (k >= 1) {
+      const al = A(1);
+      [[160, 215, -1], [290, 215, 1]].forEach(([x, y, r]) => {
+        c.save(); c.globalAlpha = al; c.strokeStyle = '#FFD7A8'; c.lineWidth = 2.4; c.setLineDash([10, 7]); c.lineDashOffset = r * sek * 18;
+        c.beginPath(); c.ellipse(x, y, 58, 28, 0, 0, 7); c.stroke(); c.restore();
+        pfeil(c, x + 10 * r, y - 28, x + 26 * r, y - 28, '#FFD7A8', al);
+        pfeil(c, x - 10 * r, y + 28, x - 26 * r, y + 28, '#FFD7A8', al);
+      });
+      pille(c, 246, 146, 108, 'Konvektion', 'heiß steigt auf', '#FFD7A8', F, al);
+    }
+    // Schritt 3: Rücken, Platten auseinander
+    if (k >= 2) {
+      const al = A(2), f = ph(sek - (k === 2 ? 0 : 99), 0, 2.5) || 1;
+      c.save(); c.globalAlpha = al; c.strokeStyle = '#FF5A2A'; c.lineWidth = 4;
+      c.beginPath(); c.moveTo(220, 190); c.lineTo(220, 190 - 86 * (k === 2 ? f : 1)); c.stroke(); c.restore();
+      pfeil(c, 204, 126, 160, 126, '#fff', al); pfeil(c, 236, 126, 280, 126, '#fff', al);
+      pille(c, 148, 50, 92, 'Rücken', 'neuer Boden', F.akz, F, al);
+      linie(c, 220, 102, 194, 82, F.text, al * .8);
+    }
+    // Schritt 4: Subduktion und Vulkan
+    if (k >= 3) {
+      const al = A(3);
+      c.save(); c.globalAlpha = al;
+      c.fillStyle = kont; c.beginPath(); c.moveTo(36, 93); c.lineTo(56, 70); c.lineTo(64, 70); c.lineTo(84, 93); c.closePath(); c.fill();
+      c.strokeStyle = '#FF5A2A'; c.lineWidth = 3; c.beginPath(); c.moveTo(78, 168); c.quadraticCurveTo(64, 120, 60, 72); c.stroke();
+      c.fillStyle = '#FF5A2A'; c.beginPath(); c.arc(60, 68, 4, 0, 7); c.fill();
+      c.restore();
+      pfeil(c, 180, 126, 130, 126, '#fff', al);
+      pille(c, 6, 6, 110, 'Subduktion', 'Platte taucht ab', F.akz, F, al);
+      linie(c, 100, 116, 60, 38, F.text, al * .8);
+      txt(c, 'Vulkan', 60, 58, F.text, 10, 'center', al, 600);
+    }
+    // Schritt 5: Transformstörung von oben
+    if (k >= 4) {
+      const al = A(4), d = Math.sin(sek * 1.5) * 6;
+      c.save(); c.globalAlpha = al;
+      c.beginPath(); c.roundRect(124, 4, 112, 44, 6); c.fillStyle = F.bg; c.fill(); c.strokeStyle = F.akz; c.lineWidth = 1.5; c.stroke();
+      c.fillStyle = D ? '#3B4558' : '#C9D0DC'; c.fillRect(128 + d, 8, 104, 17); c.fillRect(128 - d, 27, 104, 17);
+      c.setLineDash([4, 3]); c.strokeStyle = F.rot; c.beginPath(); c.moveTo(126, 26); c.lineTo(234, 26); c.stroke(); c.restore();
+      txt(c, 'Transform →', 180, 16, F.text, 10, 'center', al);
+      txt(c, '← von oben', 180, 36, F.text, 10, 'center', al);
+    }
+  },
+
+  vulkane(c, k, t, F, sek) {
+    const A = i => sicht(i, k, t), D = F.dunkel;
+    const rot = '#FF5A2A';
+    ['#6B5A48', '#5C4C3D', '#4E4034', '#43372D'].forEach((f, i) => { c.fillStyle = D ? f : ['#B49A7C', '#A58B6E', '#957D62', '#877057'][i]; c.fillRect(0, 200 + i * 20, 360, 20); });
+    // Kegel mit Schichten
+    c.save(); c.beginPath(); c.moveTo(20, 200); c.lineTo(112, 72); c.lineTo(122, 80); c.lineTo(138, 80); c.lineTo(148, 72); c.lineTo(240, 200); c.closePath();
+    c.fillStyle = D ? '#5E5248' : '#9C8E80'; c.fill(); c.clip();
+    c.strokeStyle = D ? '#7A6C60' : '#B8AA9C'; c.lineWidth = 3;
+    for (let y = 92; y < 200; y += 14) { c.beginPath(); c.moveTo(0, y); c.quadraticCurveTo(130, y - 26, 260, y); c.stroke(); }
+    c.restore();
+    // Magmakammer
+    c.save(); c.globalAlpha = .35 + .65 * A(0); c.fillStyle = rot; c.beginPath(); c.ellipse(130, 248, 56, 17, 0, 0, 7); c.fill(); c.restore();
+    pille(c, 246, 230, 108, 'Magmakammer', 'einige km tief', rot, F, A(0)); linie(c, 184, 246, 246, 246, F.text, A(0) * .8);
+    // Schlot
+    if (k >= 1) {
+      const h = k === 1 ? ph(sek, 0, 3) : 1;
+      c.fillStyle = rot; c.fillRect(126, 232 - 152 * h, 8, 152 * h);
+      pille(c, 246, 98, 108, 'Schlot', 'Weg nach oben', rot, F, A(1)); linie(c, 134, 150, 246, 114, F.text, A(1) * .8);
+    }
+    // Ausbruch
+    if (k >= 2) {
+      const f = k === 2 ? ph(sek, .5, 5) : 1, al = A(2);
+      c.save(); c.globalAlpha = al; c.strokeStyle = rot; c.lineWidth = 6; c.lineCap = 'round';
+      kurve(c, [146, 76], [190, 120], [226, 192], f); c.restore();
+      for (let i = 0; i < 9; i++) {
+        const r = 10 + i * 3 + Math.sin(sek * 1.3 + i) * 2, x = 130 + Math.sin(i * 2.1) * 26 * f, y = 62 - i * 6 * f;
+        c.save(); c.globalAlpha = al * .8; c.fillStyle = D ? '#7C8494' : '#8A919E'; c.beginPath(); c.arc(x, y, r * f, 0, 7); c.fill(); c.restore();
+      }
+      pille(c, 246, 10, 108, 'Aschewolke', 'Gase und Asche', F.grau, F, al); linie(c, 168, 30, 246, 26, F.text, al * .8);
+      pille(c, 246, 54, 108, 'Lava', '700–1.200 °C', rot, F, al); linie(c, 196, 132, 246, 70, F.text, al * .8);
+    }
+    // Schicht- und Schildvulkan
+    if (k >= 3) {
+      const al = A(3);
+      c.save(); c.globalAlpha = al; c.beginPath(); c.roundRect(6, 30, 90, 52, 6); c.fillStyle = F.bg; c.fill(); c.strokeStyle = F.linie; c.stroke();
+      c.fillStyle = D ? '#5E5248' : '#9C8E80'; c.beginPath(); c.moveTo(12, 68); c.quadraticCurveTo(51, 44, 90, 68); c.closePath(); c.fill(); c.restore();
+      txt(c, 'Schildvulkan', 51, 75, F.text, 9, 'center', al, 600);
+      txt(c, 'flach, breit', 51, 38, F.grau, 9, 'center', al, 500);
+      pille(c, 246, 142, 108, 'Schichtvulkan', 'steil, explosiv', F.akz, F, al); linie(c, 204, 166, 246, 158, F.text, al * .8);
+    }
+    // Fruchtbarer Boden
+    if (k >= 4) {
+      const al = A(4);
+      c.save(); c.globalAlpha = al; c.fillStyle = F.dunkel ? '#3F8F57' : '#5BAA6A';
+      c.beginPath(); c.moveTo(0, 200); c.lineTo(34, 200); c.lineTo(24, 194); c.lineTo(0, 194); c.closePath(); c.fill();
+      c.beginPath(); c.moveTo(226, 194); c.lineTo(360, 194); c.lineTo(360, 200); c.lineTo(240, 200); c.closePath(); c.fill();
+      for (let x = 254; x < 360; x += 14) { c.fillRect(x, 184, 3, 10); c.beginPath(); c.arc(x + 1.5, 182, 5, 0, 7); c.fill(); }
+      c.restore();
+      pille(c, 6, 150, 110, 'Fruchtbar', 'Boden aus Asche', F.gruen, F, al); linie(c, 14, 196, 30, 182, F.text, al * .8);
+    }
+  },
+
+  erdbeben(c, k, t, F, sek) {
+    const A = i => sicht(i, k, t), D = F.dunkel;
+    const versatz = k >= 1 ? 8 * (k === 1 ? ph(sek, .3, .6) : 1) : 0;
+    const zittern = k >= 2 ? Math.sin(sek * 40) * 1.5 * Math.max(0, 1 - (sek % 7) / 5) : (k === 1 ? Math.sin(sek * 40) * 2 * Math.max(0, 1 - sek / 2) : 0);
+    const fx = y => 150 + (y - 95) / 185 * 80;
+    const fl = D ? ['#6B5A48', '#5C4C3D', '#4E4034', '#43372D'] : ['#B49A7C', '#A58B6E', '#957D62', '#877057'];
+    const spann = k === 0 ? A(0) : 0;
+    function block(links, dy) {
+      c.save(); c.translate(zittern, dy);
+      c.beginPath();
+      if (links) { c.moveTo(0, 95); c.lineTo(150, 95); c.lineTo(230, 280); c.lineTo(0, 280); }
+      else { c.moveTo(150, 95); c.lineTo(360, 95); c.lineTo(360, 280); c.lineTo(230, 280); }
+      c.closePath(); c.clip();
+      fl.forEach((f, i) => { c.fillStyle = f; c.fillRect(0, 95 + i * 46, 360, 47); });
+      c.fillStyle = D ? '#3F8F57' : '#5BAA6A'; c.fillRect(0, 95, 360, 5);
+      c.strokeStyle = 'rgba(255,255,255,.25)'; c.lineWidth = 1.5;
+      [141, 187, 233].forEach(y => { c.beginPath(); for (let x = 0; x <= 360; x += 6) { const d = fx(y) - x; const b = spann * 10 * Math.exp(-Math.abs(d) / 40) * (links ? -1 : 1); x ? c.lineTo(x, y + b) : c.moveTo(x, y + b); } c.stroke(); });
+      c.restore();
+    }
+    block(true, 0); block(false, versatz);
+    c.strokeStyle = F.dunkel ? '#E6E9EF' : '#2A2F3A'; c.lineWidth = 2; c.beginPath(); c.moveTo(150, 95); c.lineTo(230, 280); c.stroke();
+    // Schritt 1: Spannung
+    pfeil(c, 120, 226, 100, 180, '#fff', A(0) * (k === 0 ? 1 : .5)); pfeil(c, 262, 152, 282, 198, '#fff', A(0) * (k === 0 ? 1 : .5));
+    pille(c, 246, 104, 108, 'Spannung', 'Blöcke verhaken', F.akz, F, k === 0 ? A(0) : 0);
+    // Schritt 2: Herd und Epizentrum
+    const hx = fx(190), hy = 190;
+    if (k >= 1) {
+      const al = A(1);
+      c.save(); c.globalAlpha = al; c.translate(hx, hy); c.fillStyle = F.gold; c.beginPath();
+      for (let i = 0; i < 10; i++) { const r = i % 2 ? 4 : 10, w = i * Math.PI / 5 - Math.PI / 2; c.lineTo(r * Math.cos(w), r * Math.sin(w)); }
+      c.closePath(); c.fill(); c.restore();
+      c.save(); c.globalAlpha = al; c.setLineDash([4, 3]); c.strokeStyle = F.text; c.lineWidth = 1.3; c.beginPath(); c.moveTo(hx, hy - 10); c.lineTo(hx, 96); c.stroke(); c.restore();
+      c.save(); c.globalAlpha = al; c.fillStyle = F.rot; c.beginPath(); c.moveTo(hx, 95); c.lineTo(hx - 7, 84); c.lineTo(hx + 7, 84); c.closePath(); c.fill(); c.restore();
+      pille(c, 246, 210, 108, 'Hypozentrum', 'Herd, tief unten', F.gold, F, al); linie(c, hx + 8, hy + 4, 246, 226, F.text, al * .8);
+      pille(c, 84, 36, 100, 'Epizentrum', 'genau darüber', F.rot, F, al); linie(c, hx - 4, 84, 172, 68, F.text, al * .8);
+    }
+    // Schritt 3: Wellen
+    if (k >= 2) {
+      const al = A(2);
+      c.save(); c.beginPath(); c.rect(0, 95, 360, 185); c.clip();
+      for (let i = 0; i < 4; i++) {
+        const r = (sek * 45 + i * 45) % 180;
+        c.globalAlpha = al * (1 - r / 180); c.strokeStyle = '#fff'; c.lineWidth = 2;
+        c.beginPath(); c.arc(hx, hy, r, 0, 7); c.stroke();
+      }
+      c.restore();
+      pille(c, 6, 236, 110, 'Wellen', 'nach allen Seiten', F.akz, F, al);
+    }
+    // Schritt 4: Seismogramm
+    if (k >= 3) {
+      const al = A(3), f = k === 3 ? ph(sek, 0, 4) : 1;
+      c.save(); c.globalAlpha = al; c.beginPath(); c.roundRect(200, 6, 154, 56, 7); c.fillStyle = F.bg; c.fill(); c.strokeStyle = F.akz; c.lineWidth = 1.5; c.stroke();
+      c.beginPath(); c.rect(204, 8, 146, 52); c.clip();
+      c.strokeStyle = F.text; c.lineWidth = 1.2; c.beginPath();
+      for (let i = 0; i <= 140 * f; i++) {
+        const u = i / 140, env = u < .25 ? .05 : Math.exp(-Math.pow((u - .45) / .17, 2)) + .05;
+        const y = 40 + Math.sin(i * 1.7) * Math.cos(i * .63) * 18 * env;
+        i ? c.lineTo(206 + i, y) : c.moveTo(206 + i, y);
+      }
+      c.stroke(); c.restore();
+      txt(c, 'Seismogramm', 208, 16, F.grau, 9, 'left', al, 600);
+    }
+    // Schritt 5: Haus und Verhalten
+    if (k >= 4) {
+      const al = A(4), w = Math.sin(sek * 22) * 2 * (Math.sin(sek * 1.2) > 0 ? 1 : .2);
+      c.save(); c.globalAlpha = al; c.translate(30 + w, 95);
+      c.fillStyle = D ? '#C8CED8' : '#E9ECF1'; c.fillRect(0, -26, 34, 26);
+      c.fillStyle = F.rot; c.beginPath(); c.moveTo(-4, -26); c.lineTo(17, -42); c.lineTo(38, -26); c.closePath(); c.fill();
+      c.fillStyle = '#4A5568'; c.fillRect(13, -14, 8, 14); c.restore();
+      pille(c, 6, 110, 110, 'In Deckung!', 'unter den Tisch', F.rot, F, al);
+    }
+  },
+
+  gebirge(c, k, t, F, sek) {
+    const A = i => sicht(i, k, t), D = F.dunkel;
+    let p = 0;
+    if (k >= 1) p = k === 1 ? .5 * ph(sek, 0, 5) : .5;
+    if (k >= 2) p = .5 + (k === 2 ? .5 * ph(sek, 0, 5) : .5);
+    const fold = Math.min(p, .5) * 2, up = Math.max(0, p - .5) * 2;
+    const L = 40 + 50 * p, R = 320 - 50 * p;
+    const er = k >= 3 ? A(3) : 0;
+    const y = (j, x) => { const u = Math.min(1, Math.max(0, (x - L) / (R - L))), env = Math.sin(Math.PI * u);
+      return 230 - j * 14 * (1 + fold * .5) - fold * 16 * Math.sin(u * Math.PI * 6) * env - up * 80 * env; };
+    const farben = D ? ['#8A6A3E', '#A88550', '#6D7F8E', '#B9A06C'] : ['#B78E55', '#D4B378', '#8FA3B3', '#E2C98F'];
+    const schnitt = 58 + er * 48;
+    c.save();
+    if (er > 0) { c.beginPath(); c.rect(0, schnitt, 360, 280); c.clip(); }
+    // Grundgebirge
+    c.fillStyle = D ? '#3B3F4A' : '#8C919C'; c.beginPath(); c.moveTo(L, 280);
+    for (let x = L; x <= R; x += 4) c.lineTo(x, y(0, x)); c.lineTo(R, 280); c.closePath(); c.fill();
+    for (let j = 0; j < 4; j++) {
+      c.fillStyle = farben[j]; c.beginPath();
+      for (let x = L; x <= R; x += 4) x === L ? c.moveTo(x, y(j, x)) : c.lineTo(x, y(j, x));
+      for (let x = R; x >= L; x -= 4) c.lineTo(x, y(j + 1, x));
+      c.closePath(); c.fill();
+    }
+    c.restore();
+    if (er > 0) {
+      c.save(); c.globalAlpha = er * .7; c.setLineDash([3, 4]); c.strokeStyle = F.grau; c.lineWidth = 1.2; c.beginPath();
+      for (let x = L; x <= R; x += 4) { const yy = y(4, x); x === L ? c.moveTo(x, yy) : c.lineTo(x, yy); } c.stroke(); c.restore();
+      [[150, schnitt + 6, 132, schnitt + 40], [215, schnitt + 6, 236, schnitt + 40]].forEach(([a, b, d, e]) => pfeil(c, a, b, d, e, F.blau, er));
+    }
+    // Platten
+    c.fillStyle = D ? '#525D70' : '#9AA3B0';
+    c.fillRect(0, 180, L, 100); c.fillRect(R, 180, 360 - R, 100);
+    txt(c, 'Europa', 4, 262, '#fff', 10, 'left', 1, 600);
+    txt(c, 'Afrika', 356, 262, '#fff', 10, 'right', 1, 600);
+    const pa = k <= 2 ? 1 : .4;
+    pfeil(c, L - 46, 200, L - 8, 200, '#fff', pa); pfeil(c, R + 46, 200, R + 8, 200, '#fff', pa);
+    pille(c, 124, 236, 112, 'Ablagerungen', 'Sand und Kalk', F.akz, F, k === 0 ? A(0) : 0);
+    pille(c, 246, 8, 108, 'Faltung', 'Sättel, Mulden', F.akz, F, k >= 1 && k <= 3 ? A(1) : 0);
+    pille(c, 246, 48, 108, 'Hebung', '1–2 mm pro Jahr', F.akz, F, k >= 2 && k <= 3 ? A(2) : 0);
+    pille(c, 6, 64, 108, 'Abtragung', 'Wasser und Eis', F.blau, F, k === 3 ? A(3) : 0);
+    if (k >= 4) {
+      const al = A(4), f = ph(sek, 0, 3);
+      c.save(); c.globalAlpha = al; c.beginPath(); c.roundRect(6, 6, 348, 52, 7); c.fillStyle = F.bg; c.fill(); c.strokeStyle = F.linie; c.stroke(); c.restore();
+      [['Zugspitze', 2962], ['Mont Blanc', 4806], ['Everest', 8849]].forEach(([n, h], i) => {
+        const yy = 17 + i * 15;
+        txt(c, n, 12, yy, F.text, 10, 'left', al, 600);
+        c.save(); c.globalAlpha = al; c.fillStyle = F.akz; c.fillRect(92, yy - 4, 180 * h / 8849 * f, 8); c.restore();
+        txt(c, h.toLocaleString('de-DE') + ' m', 92 + 180 * h / 8849 * f + 6, yy, F.grau, 10, 'left', al * f, 600);
+      });
+    }
+  },
+
+  gestein(c, k, t, F, sek) {
+    const A = i => sicht(i, k, t), D = F.dunkel;
+    const N = {magma:[180, 248], magmatit:[66, 140], sediment:[180, 36], meta:[294, 140]};
+    const f = i => i < k ? 1 : i === k ? ph(sek, 0, 2.5) : 0;
+    const pf = D ? '#C9D2DE' : '#4A5568';
+    pfeilKurve(c, [124, 244], [62, 236], [66, 162], pf, f(0), A(0) ? 1 : 0);
+    txt(c, 'abkühlen', 8, 222, F.text, 10, 'left', A(0), 600);
+    pfeilKurve(c, [62, 118], [66, 38], [122, 36], pf, f(1), A(1) ? 1 : 0);
+    txt(c, 'verwittern,', 8, 70, F.text, 10, 'left', A(1), 600);
+    txt(c, 'ablagern', 8, 84, F.text, 10, 'left', A(1), 600);
+    pfeilKurve(c, [238, 36], [294, 38], [298, 118], pf, f(2), A(2) ? 1 : 0);
+    txt(c, 'Druck &', 282, 74, F.text, 10, 'right', A(2), 600);
+    txt(c, 'Hitze', 282, 88, F.text, 10, 'right', A(2), 600);
+    pfeilKurve(c, [298, 162], [300, 238], [238, 246], pf, f(3), A(3) ? 1 : 0);
+    txt(c, 'schmelzen', 354, 222, F.text, 10, 'right', A(3), 600);
+    if (k >= 4) {
+      const al = A(4);
+      pfeilKurve(c, [124, 140], [180, 140], [234, 140], F.akz, ph(sek, 0, 2), al, 2, [5, 4]);
+      txt(c, 'auch direkt', 180, 128, F.akz, 10, 'center', al, 600);
+      pille(c, 126, 168, 108, 'Millionen Jahre', 'für eine Runde', F.akz, F, al);
+    }
+    knoten(c, ...N.magma, 112, 40, 'Magma', 'flüssig, heiß', '#FF7A45', 1);
+    knoten(c, ...N.magmatit, 112, 40, 'Magmatit', 'Granit, Basalt', '#E3C6C0', A(0));
+    knoten(c, ...N.sediment, 116, 40, 'Sedimentgestein', 'Sandstein, Kalk', '#EBD9A6', A(1));
+    knoten(c, ...N.meta, 112, 40, 'Metamorphit', 'Marmor, Gneis', '#BFC6EA', A(2));
+  }
+});
+
+/* ---------- Bereich 2: Karten & Orientierung ---------- */
+function globusProj(cx, cy, R, lat0, lon0) {
+  const r = Math.PI / 180, s0 = Math.sin(lat0 * r), c0 = Math.cos(lat0 * r);
+  return (la, lo) => { const d = (lo - lon0) * r, cl = Math.cos(la * r), sl = Math.sin(la * r);
+    return {x:cx + R * cl * Math.sin(d), y:cy - R * (c0 * sl - s0 * cl * Math.cos(d)), v:s0 * sl + c0 * cl * Math.cos(d)}; };
+}
+function geoLinie(c, pr, pts) {
+  c.beginPath(); let an = false;
+  pts.forEach(([la, lo]) => { const p = pr(la, lo); if (p.v > 0) { an ? c.lineTo(p.x, p.y) : c.moveTo(p.x, p.y); an = true; } else an = false; });
+  c.stroke();
+}
+const breite = (la, f = 1) => { const a = []; for (let lo = -180; lo <= -180 + 360 * f; lo += 3) a.push([la, lo]); return a; };
+const laenge = (lo, f = 1) => { const a = []; for (let la = -90; la <= -90 + 180 * f; la += 3) a.push([la, lo]); return a; };
+function globus(c, cx, cy, R, F) {
+  const g = c.createRadialGradient(cx - R * .3, cy - R * .35, 8, cx, cy, R);
+  g.addColorStop(0, F.dunkel ? '#2F79C4' : '#5AA6EE'); g.addColorStop(1, F.dunkel ? '#0F3463' : '#2468B4');
+  c.beginPath(); c.arc(cx, cy, R, 0, 7); c.fillStyle = g; c.fill();
+}
+
+erweitere([
+  {id:'kompass', schritte:[
+    {titel:'Die vier Himmelsrichtungen', dauer:7, text:'Es gibt vier Haupthimmelsrichtungen: Norden, Osten, Süden und Westen. Im Uhrzeigersinn merkst du sie dir mit dem Spruch „Nie Ohne Seife Waschen“. Auf fast allen Karten ist Norden oben.'},
+    {titel:'Die Zwischenrichtungen', dauer:6, text:'Zwischen den Hauptrichtungen liegen die Nebenrichtungen: Nordosten, Südosten, Südwesten und Nordwesten. Man kürzt sie mit NO, SO, SW und NW ab. So kann man Richtungen genauer angeben, zum Beispiel: Der Wind kommt aus Nordwest.'},
+    {titel:'Der Kompass', dauer:7, text:'Die Nadel eines Kompasses ist ein kleiner Magnet. Sie richtet sich am Magnetfeld der Erde aus, und ihre farbige Spitze zeigt nach Norden. Genau genommen zeigt sie zum magnetischen Nordpol, der etwas vom geografischen Nordpol entfernt liegt. Für den Alltag reicht das völlig.'},
+    {titel:'Norden ohne Kompass', dauer:8, text:'Die Sonne hilft: Sie geht im Osten auf, steht mittags bei uns im Süden und geht im Westen unter. Wer mittags die Sonne vor sich hat, hat also den Norden im Rücken. Nachts zeigt der Polarstern ziemlich genau nach Norden.'},
+    {titel:'Die Karte einnorden', dauer:7, text:'Um dich mit einer Karte zurechtzufinden, drehst du sie so, dass ihr Norden in die echte Nordrichtung zeigt. Dann liegen Wege und Gebäude auf der Karte in derselben Richtung wie in der Wirklichkeit. Das nennt man Einnorden.'}],
+   merksatz:'Nie Ohne Seife Waschen: Norden, Osten, Süden, Westen im Uhrzeigersinn. Die Sonne wandert von Osten über Süden nach Westen.',
+   boxen:{was:'Himmelsrichtungen geben an, in welcher Richtung etwas liegt. Sie gelten überall auf der Erde gleich.',
+     erkennen:'Auf Karten zeigt ein Nordpfeil oder eine Windrose die Richtung. Fehlt beides, ist Norden fast immer oben.',
+     bedeutung:'Ohne Himmelsrichtungen gäbe es keine Wegbeschreibung, keine Seefahrt und keine Wetterkarte. Der Wetterbericht sagt zum Beispiel, aus welcher Richtung der Wind weht.',
+     tipp:'Die Sonnen-Regel gilt für die Nordhalbkugel. Auf der Südhalbkugel, etwa in Australien, steht die Sonne mittags im Norden.'}},
+  {id:'gradnetz', schritte:[
+    {titel:'Der Äquator', dauer:7, text:'Um die Erde liegt ein gedachtes Netz aus Linien, das Gradnetz. Die wichtigste Linie ist der Äquator. Er läuft einmal um die dickste Stelle der Erde, ist rund 40.000 km lang und teilt die Erde in Nordhalbkugel und Südhalbkugel.'},
+    {titel:'Die Breitenkreise', dauer:7, text:'Parallel zum Äquator laufen die Breitenkreise. Der Äquator hat 0°, die Pole haben 90°. Nördlich des Äquators spricht man von nördlicher Breite (N), südlich davon von südlicher Breite (S). Je näher am Pol, desto kleiner werden die Kreise.'},
+    {titel:'Die Längenhalbkreise', dauer:7, text:'Von Pol zu Pol laufen die Längenhalbkreise, auch Meridiane genannt. Der Nullmeridian mit 0° führt durch Greenwich bei London. Von dort zählt man bis 180° nach Osten (O) und bis 180° nach Westen (W).'},
+    {titel:'Koordinaten', dauer:7, text:'Jeder Ort liegt am Schnittpunkt eines Breitenkreises und eines Längenhalbkreises. Diese zwei Zahlen sind seine Koordinaten. Berlin liegt zum Beispiel bei etwa 52° nördlicher Breite und 13° östlicher Länge. Navis und Handys rechnen genau damit.'},
+    {titel:'Wie weit ist ein Grad?', dauer:7, text:'Von einem Breitenkreis zum nächsten sind es immer etwa 111 km, für 10° also rund 1.110 km. Bei den Längenhalbkreisen ist es anders: Am Äquator liegen sie ebenfalls 111 km auseinander, zu den Polen hin rücken sie immer enger zusammen, bis sie sich treffen.'}],
+   merksatz:'Breite: vom Äquator nach Norden oder Süden (0° bis 90°). Länge: vom Nullmeridian nach Osten oder Westen (0° bis 180°).',
+   boxen:{was:'Das Gradnetz ist ein gedachtes Netz aus Linien über der Erde. Mit ihm lässt sich jeder Ort genau bestimmen.',
+     erkennen:'Auf Atlaskarten sind die Linien dünn eingezeichnet und am Rand beschriftet, zum Beispiel 50° N oder 10° O.',
+     bedeutung:'Schiffe, Flugzeuge, Navis und Rettungsdienste nutzen Koordinaten, um einen Ort eindeutig zu finden, auch dort, wo es keine Straßen und Hausnummern gibt.',
+     tipp:'Erst die Breite, dann die Länge nennen. Merkhilfe: Breitenkreise liegen quer wie die Sprossen einer Leiter, Längenhalbkreise laufen lang von Pol zu Pol.'}},
+  {id:'massstab', schritte:[
+    {titel:'Was bedeutet 1 : 25.000?', dauer:7, text:'Eine Karte zeigt die Wirklichkeit stark verkleinert. Der Maßstab sagt, wie stark. 1 : 25.000 heißt: 1 cm auf der Karte sind 25.000 cm in Wirklichkeit, also 250 m.'},
+    {titel:'Umrechnen', dauer:7, text:'Zum Umrechnen hilft eine einfache Regel: Von Zentimetern zu Metern streichst du zwei Nullen, von Zentimetern zu Kilometern fünf Nullen. 25.000 cm sind also 250 m oder 0,25 km.'},
+    {titel:'Eine Strecke messen', dauer:8, text:'Miss die Strecke auf der Karte mit dem Lineal: Von der Schule zum Bahnhof sind es 4 cm. Das rechnest du mal 25.000. Das ergibt 100.000 cm, also 1.000 m oder genau 1 km.'},
+    {titel:'Groß oder klein?', dauer:8, text:'Ein großer Maßstab wie 1 : 5.000 zeigt ein kleines Gebiet mit vielen Einzelheiten, etwa einen Stadtplan. Ein kleiner Maßstab wie 1 : 1.000.000 zeigt ein großes Gebiet mit wenigen Einzelheiten, etwa ganz Deutschland. Merke: Je größer die Zahl hinter dem Doppelpunkt, desto kleiner der Maßstab.'},
+    {titel:'Die Maßstabsleiste', dauer:7, text:'Viele Karten haben zusätzlich eine Maßstabsleiste: einen Balken mit Entfernungen. Du kannst eine Strecke direkt daran abtragen, ohne zu rechnen. Und die Leiste stimmt auch dann noch, wenn die Karte vergrößert oder verkleinert kopiert wurde.'}],
+   merksatz:'Kartenstrecke mal Maßstabszahl = echte Strecke. Von cm zu m zwei Nullen streichen, von cm zu km fünf Nullen.',
+   boxen:{was:'Der Maßstab gibt an, wie stark eine Karte die Wirklichkeit verkleinert.',
+     erkennen:'Er steht meist am Kartenrand als Verhältnis wie 1 : 50.000 und oft zusätzlich als Maßstabsleiste.',
+     bedeutung:'Mit dem Maßstab berechnest du Entfernungen und Wanderzeiten und wählst die passende Karte: zum Wandern einen großen Maßstab, für die Reiseplanung einen kleinen.',
+     tipp:'Schnell-Trick: Streiche bei der Maßstabszahl die letzten zwei Nullen, dann weißt du, wie viele Meter 1 cm sind. Bei 1 : 25.000 sind das 250 m.'}},
+  {id:'hoehen', schritte:[
+    {titel:'Ein Berg von der Seite', dauer:6, text:'Unten siehst du einen Berg von der Seite, sein Profil. Links steigt er sanft an, rechts fällt er steil ab. Sein Gipfel ist etwas über 400 m hoch. Auf einer Karte schaut man aber von oben darauf. Wie zeigt man dort die Höhe?'},
+    {titel:'In gleicher Höhe schneiden', dauer:6, text:'Man schneidet den Berg in Gedanken in gleichen Abständen waagerecht durch, hier alle 100 m. Jede Schnittlinie verbindet Punkte, die genau gleich hoch liegen.'},
+    {titel:'Von oben betrachtet', dauer:7, text:'Schaut man von oben auf die Schnitte, entstehen geschlossene Ringe: die Höhenlinien. Die Zahl an der Linie nennt die Höhe über dem Meeresspiegel. Der innerste Ring umschließt den Gipfel.'},
+    {titel:'Eng heißt steil', dauer:7, text:'Wo die Höhenlinien eng beieinanderliegen, ist das Gelände steil. Wo sie weit auseinanderliegen, ist es flach. Hier liegen sie rechts eng zusammen: Dort ist der steile Hang.'},
+    {titel:'Höhenschichten in Farbe', dauer:7, text:'Im Atlas werden die Flächen zwischen den Höhenlinien oft eingefärbt: Grün steht für tiefes Land, Gelb und Braun für höhere Lagen. So erkennst du auf einen Blick, wo Tiefland und wo Gebirge ist.'}],
+   merksatz:'Höhenlinien verbinden Punkte gleicher Höhe. Eng = steil, weit = flach.',
+   boxen:{was:'Höhenlinien zeigen auf einer flachen Karte, wie hoch das Gelände ist und welche Form es hat.',
+     erkennen:'Feine, meist braune Linien mit Höhenzahlen. Geschlossene Ringe bedeuten einen Hügel oder Berg.',
+     bedeutung:'Wanderer erkennen damit, wie steil ein Weg wird. Planer brauchen Höhenlinien für Straßen, Bahnstrecken und den Hochwasserschutz.',
+     tipp:'Lies die Zahlen an den Linien: Steigen sie zur Mitte hin an, liegt dort ein Berg. Fallen sie, ist es eine Senke.'}},
+  {id:'zeitzonen', schritte:[
+    {titel:'Die Erde dreht sich', dauer:7, text:'Die Erde dreht sich in 24 Stunden einmal um sich selbst, also um 360°. Das sind 15° in jeder Stunde. Immer ist eine Hälfte der Sonne zugewandt und hat Tag, die andere hat Nacht. Hier schauen wir von oben auf den Nordpol.'},
+    {titel:'24 Zeitzonen', dauer:6, text:'Deshalb ist die Erde in 24 Zeitzonen eingeteilt, jede etwa 15° breit. Innerhalb einer Zone gilt dieselbe Uhrzeit. Von einer Zone zur nächsten springt die Uhr um eine Stunde.'},
+    {titel:'Im Osten ist es später', dauer:8, text:'Im Osten geht die Sonne früher auf, darum ist es dort später. Ist es in Berlin 12 Uhr mittags, ist es in New York erst 6 Uhr morgens und in Tokio schon 20 Uhr abends. Die Angaben gelten für die Winterzeit.'},
+    {titel:'Die Datumsgrenze', dauer:7, text:'Irgendwo muss ein neuer Tag beginnen. Dafür gibt es die Datumsgrenze, ungefähr bei 180° im Pazifik. Wer sie nach Westen überquert, springt einen Tag vor. Wer nach Osten fährt, erlebt ein Datum zweimal.'},
+    {titel:'Weltzeit und Sommerzeit', dauer:8, text:'Als Bezug dient die Weltzeit UTC am Nullmeridian. Deutschland hat im Winter UTC plus 1 Stunde, im Sommer wegen der Sommerzeit UTC plus 2 Stunden. Die Grenzen der Zeitzonen folgen oft Ländergrenzen: China ist riesig, hat aber nur eine Zeitzone.'}],
+   merksatz:'360° in 24 Stunden = 15° pro Stunde. Nach Osten wird es später, nach Westen früher.',
+   boxen:{was:'Zeitzonen sind Gebiete, in denen dieselbe Uhrzeit gilt. Es gibt sie, weil nicht überall gleichzeitig Mittag ist.',
+     erkennen:'Auf Zeitzonenkarten sind die Zonen als Streifen von Pol zu Pol eingezeichnet, mit Angaben wie UTC+1 oder UTC−5.',
+     bedeutung:'Flugpläne, Videoanrufe und Börsen müssen Zeitzonen beachten. Nach langen Flügen gerät die innere Uhr durcheinander, das nennt man Jetlag.',
+     tipp:'Rechne über die Weltzeit: Erst die Ortszeit in UTC umrechnen, dann in die andere Zone. Berlin 12 Uhr (UTC+1) ist 11 Uhr UTC, in New York (UTC−5) also 6 Uhr.'}},
+  {id:'projektion', schritte:[
+    {titel:'Die Orangenschale', dauer:7, text:'Die Erde ist eine Kugel, eine Karte ist flach. Versuch einmal, eine Orangenschale flach zu drücken: Sie reißt, es entstehen Lücken. Genauso lässt sich die Erdoberfläche nicht ohne Verzerrung auf Papier bringen. Den Weg von der Kugel zur flachen Karte nennt man Projektion.'},
+    {titel:'Die Mercator-Karte', dauer:8, text:'Die bekannteste Projektion ist die Mercator-Karte von 1569. Sie ist winkeltreu: Richtungen stimmen, darum war sie ideal für die Seefahrt. Dafür werden Flächen zu den Polen hin immer stärker vergrößert. Die Kreise zeigen das: In Wirklichkeit sind sie alle gleich groß.'},
+    {titel:'Grönland gegen Afrika', dauer:8, text:'Auf der Mercator-Karte wirkt Grönland fast so groß wie Afrika. In Wirklichkeit ist Afrika etwa 14-mal so groß. Grönland liegt so weit im Norden, dass es stark aufgebläht wird. In der Zeichnung schrumpft es auf seine echte Größe.'},
+    {titel:'Flächentreue Karten', dauer:7, text:'Flächentreue Karten zeigen die Größen richtig. Dafür werden die Formen verzerrt: Gebiete nahe den Polen erscheinen gestaucht und in die Breite gezogen. Hier werden aus den gleichen Kreisen flache Ovale, die aber alle dieselbe Fläche haben.'},
+    {titel:'Jede Karte ist ein Kompromiss', dauer:7, text:'Keine flache Karte ist in allem richtig: Sie ist entweder winkeltreu, flächentreu oder ein Mittelweg. Nur der Globus zeigt Formen, Flächen und Entfernungen zugleich richtig. Darum lohnt beim Kartenlesen ein Blick auf die Projektion.'}],
+   merksatz:'Von der Kugel zur Fläche geht es nie ohne Verzerrung: winkeltreu (Mercator) oder flächentreu. Nur der Globus stimmt ganz.',
+   boxen:{was:'Eine Kartenprojektion ist eine Methode, die gekrümmte Erdoberfläche auf eine flache Karte zu übertragen.',
+     erkennen:'Bei Mercator laufen alle Linien des Gradnetzes gerade und rechtwinklig, und die Breitenkreise rücken nach Norden immer weiter auseinander. Flächentreue Karten haben oft gebogene Ränder oder gestauchte Polargebiete.',
+     bedeutung:'Karten prägen unser Bild der Welt: Auf Mercator-Karten wirken Europa und Nordamerika größer, Afrika und Südamerika kleiner, als sie wirklich sind.',
+     tipp:'Auf der Internetseite „The True Size Of“ kannst du Länder über die Karte schieben und sehen, wie sich ihre Größe dabei verändert.'}}
+], {
+  kompass(c, k, t, F, sek) {
+    const A = i => sicht(i, k, t), cx = 128, cy = 140, R = 92, D = F.dunkel;
+    c.lineWidth = 2; c.strokeStyle = F.linie; c.beginPath(); c.arc(cx, cy, R, 0, 7); c.stroke();
+    for (let i = 0; i < 24; i++) { const w = i * Math.PI / 12; c.beginPath(); c.moveTo(cx + R * Math.cos(w), cy + R * Math.sin(w)); c.lineTo(cx + (R - (i % 6 ? 5 : 10)) * Math.cos(w), cy + (R - (i % 6 ? 5 : 10)) * Math.sin(w)); c.stroke(); }
+    const spitze = (w, l, b, farbe, al) => { if (al <= 0) return; c.save(); c.globalAlpha = al; c.fillStyle = farbe; c.beginPath();
+      c.moveTo(cx + l * Math.cos(w), cy + l * Math.sin(w)); c.lineTo(cx + b * Math.cos(w + Math.PI / 2), cy + b * Math.sin(w + Math.PI / 2));
+      c.lineTo(cx, cy); c.lineTo(cx + b * Math.cos(w - Math.PI / 2), cy + b * Math.sin(w - Math.PI / 2)); c.closePath(); c.fill(); c.restore(); };
+    // Nebenrichtungen
+    if (k >= 1) [45, 135, 225, 315].forEach((g, i) => { const w = (g - 90) * Math.PI / 180, al = k === 1 ? ph(sek, i * .5, i * .5 + .6) : 1;
+      spitze(w, R * .58, 9, D ? '#5B6577' : '#AEB6C3', al);
+      txt(c, ['NO', 'SO', 'SW', 'NW'][i], cx + R * .74 * Math.cos(w), cy + R * .74 * Math.sin(w), F.grau, 10, 'center', al); });
+    const namen = ['N', 'O', 'S', 'W'];
+    namen.forEach((n, i) => { const w = (i * 90 - 90) * Math.PI / 180, al = k === 0 ? ph(sek, i * .8, i * .8 + .6) : 1;
+      spitze(w, R * .9, 13, i === 0 ? F.rot : (D ? '#C9D2DE' : '#4A5568'), al);
+      txt(c, n, cx + (R + 13) * Math.cos(w), cy + (R + 13) * Math.sin(w), i === 0 ? F.rot : F.text, 15, 'center', al); });
+    txt(c, 'Nie Ohne Seife Waschen', cx, 274, F.akz, 10, 'center', A(0), 600);
+    // Kompassnadel
+    if (k >= 2) {
+      const ang = k === 2 ? 75 * Math.exp(-sek * .7) * Math.cos(sek * 3) : 0, w = (ang - 90) * Math.PI / 180, al = A(2);
+      c.save(); c.globalAlpha = al; c.beginPath(); c.arc(cx, cy, 34, 0, 7); c.fillStyle = F.bg; c.fill(); c.strokeStyle = F.akz; c.lineWidth = 2; c.stroke(); c.restore();
+      spitze(w, 30, 6, F.rot, al); spitze(w + Math.PI, 30, 6, D ? '#C9D2DE' : '#4A5568', al);
+      c.save(); c.globalAlpha = al; c.beginPath(); c.arc(cx, cy, 3, 0, 7); c.fillStyle = F.text; c.fill(); c.restore();
+      pille(c, 246, 10, 108, 'Kompassnadel', 'Rot zeigt Norden', F.rot, F, al);
+    }
+    // Sonne
+    if (k >= 3) {
+      const u = k === 3 ? (sek * .22) % 1 : .5, w = -u * Math.PI, al = A(3);
+      const sx = cx + (R + 22) * Math.cos(w) * -1 * -1, sy = cy - (R + 22) * Math.sin(w);
+      c.save(); c.globalAlpha = al * .5; c.setLineDash([3, 4]); c.strokeStyle = F.gold; c.lineWidth = 1.5; c.beginPath(); c.arc(cx, cy, R + 22, 0, Math.PI); c.stroke(); c.restore();
+      c.save(); c.globalAlpha = al; c.fillStyle = F.gold; c.beginPath(); c.arc(sx, sy, 8, 0, 7); c.fill();
+      for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4; c.fillRect(sx + 11 * Math.cos(a) - 1.2, sy + 11 * Math.sin(a) - 1.2, 2.4, 2.4); } c.restore();
+      txt(c, 'morgens', cx + R + 22, cy - 14, F.grau, 9, 'center', al, 600);
+      txt(c, 'abends', cx - R - 4, cy - 14, F.grau, 9, 'center', al, 600);
+      pille(c, 246, 52, 108, 'Sonne', 'mittags im Süden', F.gold, F, al);
+    }
+    // Karte einnorden
+    if (k >= 4) {
+      const al = A(4), dreh = (k === 4 ? 1 - ph(sek, 1.2, 4.2) : 0) * 40 * Math.PI / 180;
+      c.save(); c.globalAlpha = al; c.translate(310, 172); c.rotate(dreh);
+      c.fillStyle = D ? '#1E3A2A' : '#DCEFD9'; c.strokeStyle = F.akz; c.lineWidth = 1.5; c.fillRect(-38, -44, 76, 88); c.strokeRect(-38, -44, 76, 88);
+      c.strokeStyle = F.grau; c.lineWidth = 3; c.beginPath(); c.moveTo(-38, 10); c.lineTo(38, -6); c.moveTo(-6, -44); c.lineTo(4, 44); c.stroke();
+      c.fillStyle = F.blau; c.beginPath(); c.ellipse(18, 22, 12, 8, 0, 0, 7); c.fill();
+      c.fillStyle = F.rot; c.beginPath(); c.moveTo(0, -40); c.lineTo(-6, -26); c.lineTo(6, -26); c.closePath(); c.fill();
+      c.restore();
+      txt(c, 'N', 310 + 46 * Math.sin(dreh), 172 - 46 * Math.cos(dreh) - 8, F.rot, 11, 'center', al);
+      txt(c, 'Karte einnorden', 306, 240, F.text, 10, 'center', al, 600);
+    }
+  },
+
+  gradnetz(c, k, t, F, sek) {
+    const A = i => sicht(i, k, t), cx = 125, cy = 145, R = 110;
+    const pr = globusProj(cx, cy, R, 25, 15);
+    globus(c, cx, cy, R, F);
+    c.lineCap = 'round';
+    // Breitenkreise
+    if (k >= 1) {
+      const al = A(1);
+      c.save(); c.globalAlpha = al * .75; c.strokeStyle = '#fff'; c.lineWidth = 1.2;
+      [-60, -30, 30, 60].forEach(la => geoLinie(c, pr, breite(la))); c.restore();
+      [[60, '60° N'], [30, '30° N'], [-30, '30° S']].forEach(([la, n]) => { const p = pr(la, -40); txt(c, n, p.x, p.y - 7, '#fff', 9, 'center', al, 600); });
+      const np = pr(90, 0); c.save(); c.globalAlpha = al; c.fillStyle = '#fff'; c.beginPath(); c.arc(np.x, np.y, 3, 0, 7); c.fill(); c.restore();
+      txt(c, 'Nordpol', np.x, np.y - 10, '#fff', 9, 'center', al, 600);
+      const q = pr(60, 75); linie(c, q.x, q.y, 246, 76, F.text, al * .8);
+      pille(c, 246, 60, 108, 'Breitenkreise', '0° bis 90°', F.akz, F, al);
+    }
+    // Längenhalbkreise
+    if (k >= 2) {
+      const al = A(2), f = k === 2 ? ph(sek, 0, 3) : 1;
+      c.save(); c.globalAlpha = al * .55; c.strokeStyle = '#fff'; c.lineWidth = 1;
+      for (let lo = -150; lo <= 180; lo += 30) if (lo) geoLinie(c, pr, laenge(lo, f)); c.restore();
+      c.save(); c.globalAlpha = al; c.strokeStyle = F.gold; c.lineWidth = 2.6; geoLinie(c, pr, laenge(0, f)); c.restore();
+      const q = pr(58, 0); linie(c, q.x, q.y, 246, 26, F.text, al * .8);
+      pille(c, 246, 10, 108, 'Nullmeridian', 'durch Greenwich', F.gold, F, al);
+    }
+    // Äquator
+    const fa = k === 0 ? ph(sek, .3, 3.5) : 1;
+    c.save(); c.strokeStyle = F.rot; c.lineWidth = 3; geoLinie(c, pr, breite(0, fa)); c.restore();
+    { const q = pr(0, 85); linie(c, q.x, q.y, 246, 156, F.text, A(0) * .8); }
+    pille(c, 246, 140, 108, 'Äquator', '0° · 40.000 km', F.rot, F, A(0));
+    // Berlin
+    if (k >= 3) {
+      const al = A(3), b = pr(52.5, 13.4);
+      c.save(); c.globalAlpha = al; c.strokeStyle = F.gold; c.lineWidth = 1.5; c.setLineDash([3, 3]);
+      geoLinie(c, pr, breite(52.5)); geoLinie(c, pr, laenge(13.4)); c.restore();
+      c.save(); c.globalAlpha = al; c.fillStyle = F.gold; c.strokeStyle = '#000'; c.beginPath(); c.arc(b.x, b.y, 5, 0, 7); c.fill(); c.stroke(); c.restore();
+      linie(c, b.x + 4, b.y, 246, 204, F.text, al * .8);
+      pille(c, 246, 188, 108, 'Berlin', '52° N · 13° O', F.gold, F, al);
+    }
+    // Abstand
+    if (k >= 4) {
+      const al = A(4);
+      c.save(); c.globalAlpha = al * .45; c.fillStyle = F.akz; c.beginPath();
+      breite(40).forEach(([la, lo], i) => { const p = pr(la, lo); if (p.v > 0) c.lineTo(p.x, p.y); });
+      breite(50).reverse().forEach(([la, lo]) => { const p = pr(la, lo); if (p.v > 0) c.lineTo(p.x, p.y); });
+      c.closePath(); c.fill(); c.restore();
+      const q = pr(45, 70); linie(c, q.x, q.y, 246, 250, F.text, al * .8);
+      pille(c, 246, 234, 108, '10° Breite', '≈ 1.110 km', F.akz, F, al);
+    }
+  },
+
+  massstab(c, k, t, F, sek) {
+    const A = i => sicht(i, k, t), D = F.dunkel;
+    c.fillStyle = D ? '#16291F' : '#E2F1DF'; c.fillRect(10, 10, 220, 170);
+    c.fillStyle = D ? '#1F5A8A' : '#9CCBF0'; c.beginPath(); c.ellipse(170, 58, 36, 20, .2, 0, 7); c.fill();
+    c.strokeStyle = D ? '#5A6474' : '#B9C0CB'; c.lineWidth = 5;
+    c.beginPath(); c.moveTo(10, 140); c.lineTo(230, 140); c.moveTo(70, 10); c.lineTo(80, 180); c.moveTo(130, 140); c.quadraticCurveTo(140, 100, 120, 10); c.stroke();
+    c.fillStyle = D ? '#8A6A55' : '#C99A7A';
+    for (let i = 0; i < 6; i++) for (let j = 0; j < 3; j++) c.fillRect(18 + i * 9 + (i > 2 ? 30 : 0), 30 + j * 28, 7, 7);
+    c.save(); c.beginPath(); c.rect(10, 10, 220, 170); c.clip();
+    c.fillStyle = D ? '#2E6A3E' : '#9CCB94'; for (let i = 0; i < 9; i++) { c.beginPath(); c.arc(160 + (i % 3) * 16, 100 + Math.floor(i / 3) * 10, 6, 0, 7); c.fill(); }
+    c.restore();
+    const ort = (x, n) => { c.beginPath(); c.arc(x, 140, 6, 0, 7); c.fillStyle = F.akz; c.fill(); c.lineWidth = 2; c.strokeStyle = F.bg; c.stroke(); txt(c, n, x, 124, F.text, 10, 'center', 1, 700); };
+    ort(30, 'Schule'); ort(190, 'Bahnhof');
+    txt(c, '1 : 25.000', 224, 170, F.text, 10, 'right', 1, 700);
+    // Lineal
+    c.fillStyle = D ? '#C9A646' : '#F2D675'; c.beginPath(); c.roundRect(20, 192, 210, 30, 4); c.fill();
+    for (let i = 0; i <= 50; i++) { const x = 30 + i * 4; c.fillStyle = '#3A3020'; c.fillRect(x, 192, 1, i % 10 ? (i % 5 ? 5 : 8) : 12); }
+    for (let i = 0; i <= 4; i++) txt(c, String(i), 30 + i * 40, 214, '#3A3020', 10, 'center', 1, 700);
+    txt(c, 'cm', 222, 214, '#3A3020', 9, 'right', 1, 600);
+    const zeile = (s, y, farbe, al) => txt(c, s, 242, y, farbe, 10, 'left', al, 600);
+    zeile('1 cm ≙ 25.000 cm', 22, F.text, A(0)); zeile('= 250 m', 38, F.akz, A(0));
+    if (k >= 1) { zeile('cm→m:  2 Nullen weg', 70, F.text, A(1)); zeile('cm→km: 5 Nullen weg', 86, F.text, A(1)); }
+    if (k >= 2) {
+      const al = A(2), f = k === 2 ? ph(sek, .5, 3) : 1;
+      c.save(); c.globalAlpha = al; c.strokeStyle = F.rot; c.lineWidth = 2.5; c.setLineDash([6, 4]);
+      c.beginPath(); c.moveTo(30, 150); c.lineTo(30 + 160 * f, 150); c.stroke(); c.restore();
+      c.save(); c.globalAlpha = al; c.fillStyle = F.rot; c.fillRect(30, 188, 160 * f, 3); c.restore();
+      txt(c, '4 cm', 110, 160, F.rot, 10, 'center', al * f, 700);
+      zeile('4 cm · 25.000', 118, F.text, al); zeile('= 100.000 cm', 134, F.text, al); zeile('= 1 km', 150, F.akz, al);
+    }
+    if (k >= 3) { const al = A(3); zeile('groß:  1 : 5.000', 182, F.text, al); zeile('klein: 1 : 1 Mio.', 198, F.text, al); zeile('Zahl ↑ = Maßstab ↓', 214, F.grau, al); }
+    if (k >= 4) {
+      const al = A(4);
+      c.save(); c.globalAlpha = al;
+      for (let i = 0; i < 4; i++) { c.fillStyle = i % 2 ? F.bg : F.text; c.fillRect(30 + i * 40, 238, 40, 8); }
+      c.strokeStyle = F.text; c.lineWidth = 1; c.strokeRect(30, 238, 160, 8); c.restore();
+      [['0', 30], ['500 m', 110], ['1 km', 190]].forEach(([s, x]) => txt(c, s, x, 258, F.text, 10, 'center', al, 600));
+      txt(c, 'Maßstabsleiste', 242, 242, F.akz, 10, 'left', al, 700);
+    }
+  },
+
+  hoehen(c, k, t, F, sek) {
+    const A = i => sicht(i, k, t), D = F.dunkel;
+    const H = x => { if (x <= 30 || x >= 305) return 0; if (x <= 220) { const u = (x - 30) / 190; return 420 * Math.pow(Math.sin(u * Math.PI / 2), 1.5); } return 420 * Math.pow((305 - x) / 85, .8); };
+    const py = h => 262 - h * .26;
+    const stufen = [100, 200, 300, 400];
+    const grenzen = lv => { let xl = 30, xr = 305; while (H(xl) < lv && xl < 220) xl += .5; while (H(xr) < lv && xr > 220) xr -= .5; return [xl, xr]; };
+    const farbe = ['#86C77E', '#C9D97A', '#E7C66A', '#C98E4E', '#9B6A3A'];
+    const farbeD = ['#2F6B3C', '#6A7A2E', '#8A7330', '#7A5130', '#5E3E22'];
+    const fa = k >= 4 ? A(4) : 0;
+    // Profil
+    const f0 = k === 0 ? ph(sek, 0, 2.5) : 1;
+    c.save(); c.beginPath(); c.rect(0, 140, 30 + 300 * f0, 140); c.clip();
+    c.beginPath(); c.moveTo(20, 262); for (let x = 20; x <= 320; x += 2) c.lineTo(x, py(H(x))); c.lineTo(320, 262); c.closePath();
+    c.fillStyle = D ? '#5E5248' : '#A89480'; c.fill();
+    if (fa > 0) { c.save(); c.clip(); c.globalAlpha = fa; [0, ...stufen].forEach((lv, i) => { c.fillStyle = (D ? farbeD : farbe)[i]; c.fillRect(0, py(lv + 100), 360, 26.5); }); c.restore(); }
+    c.restore();
+    c.strokeStyle = F.linie; c.lineWidth = 1; c.beginPath(); c.moveTo(10, 262.5); c.lineTo(350, 262.5); c.stroke();
+    pille(c, 6, 148, 108, 'Profil', 'Seitenansicht', F.akz, F, k <= 1 ? A(0) : 0);
+    // Schnitte
+    if (k >= 1) {
+      const al = A(1);
+      stufen.forEach((lv, i) => { const [xl, xr] = grenzen(lv), f = k === 1 ? ph(sek, i * .4, i * .4 + 1) : 1;
+        c.save(); c.globalAlpha = al; c.strokeStyle = F.text; c.lineWidth = 1.3; c.setLineDash([4, 3]); c.beginPath(); c.moveTo(xl, py(lv)); c.lineTo(xl + (xr - xl) * f, py(lv)); c.stroke(); c.restore();
+        txt(c, lv + ' m', xl - 4, py(lv), F.text, 9, 'right', al * f, 600); });
+    }
+    // Karte von oben
+    if (k >= 2) {
+      const al = A(2), my = 72;
+      c.save(); c.globalAlpha = al; c.fillStyle = fa ? (D ? farbeD : farbe)[0] : (D ? '#16291F' : '#EEF5EA'); c.fillRect(16, 10, 328, 124); c.strokeStyle = F.linie; c.strokeRect(16, 10, 328, 124); c.restore();
+      stufen.forEach((lv, i) => {
+        const [xl, xr] = grenzen(lv), ry = (xr - xl) * .25, f = k === 2 ? ph(sek, .5 + i * .5, 1.5 + i * .5) : 1;
+        c.save(); c.globalAlpha = al; c.beginPath();
+        for (let a = 0; a <= Math.PI * 2 * f + .01; a += .05) { const co = Math.cos(a), x = 220 + (co > 0 ? xr - 220 : 220 - xl) * co, y = my - ry * Math.sin(a); a ? c.lineTo(x, y) : c.moveTo(x, y); }
+        if (fa > 0 && f >= 1) { c.closePath(); c.save(); c.globalAlpha = al * fa; c.fillStyle = (D ? farbeD : farbe)[i + 1]; c.fill(); c.restore(); }
+        c.strokeStyle = D ? '#D9B48A' : '#8A5A2E'; c.lineWidth = 1.6; c.stroke(); c.restore();
+        txt(c, String(lv), xl + 4, my, D ? '#F0E2CF' : '#5A3A1A', 9, 'left', al * f, 700);
+        c.save(); c.globalAlpha = al * .35 * (1 - fa); c.strokeStyle = F.text; c.setLineDash([2, 3]); c.beginPath();
+        c.moveTo(xl, py(lv)); c.lineTo(xl, my); c.moveTo(xr, py(lv)); c.lineTo(xr, my); c.stroke(); c.restore();
+      });
+      c.save(); c.globalAlpha = al; c.fillStyle = F.rot; c.beginPath(); c.moveTo(220, my - 5); c.lineTo(215, my + 4); c.lineTo(225, my + 4); c.closePath(); c.fill(); c.restore();
+      pille(c, 246, 140, 108, 'Von oben', 'Höhenlinien', F.akz, F, k <= 3 ? al : 0);
+    }
+    if (k >= 3) {
+      const al = A(3);
+      pille(c, 298, 56, 52, 'steil', null, F.rot, F, al);
+      pille(c, 20, 96, 52, 'flach', null, F.blau, F, al);
+    }
+    if (k >= 4) pille(c, 246, 140, 108, 'Höhenschichten', 'grün → braun', F.akz, F, A(4));
+  },
+
+  zeitzonen(c, k, t, F, sek) {
+    const A = i => sicht(i, k, t), cx = 130, cy = 150, R = 100, rad = Math.PI / 180, D = F.dunkel;
+    let rot = 167;
+    if (k === 0) rot = 167 + sek * 30;
+    if (k === 1) rot = 167 + (1 - ph(sek, 0, 2.5)) * 50;
+    // Sonne
+    const g = c.createRadialGradient(-30, cy, 10, -30, cy, 150);
+    g.addColorStop(0, 'rgba(255,200,60,.55)'); g.addColorStop(1, 'rgba(255,200,60,0)');
+    c.fillStyle = g; c.fillRect(0, 0, 200, 280);
+    c.fillStyle = F.gold; c.beginPath(); c.arc(4, cy, 12, 0, 7); c.fill();
+    txt(c, 'Sonne', 8, cy + 24, F.gold, 9, 'left', 1, 700);
+    // Erde
+    c.beginPath(); c.arc(cx, cy, R, 0, 7); c.fillStyle = D ? '#2F79C4' : '#5AA6EE'; c.fill();
+    const pos = (lo, r) => [cx + r * Math.cos((rot + lo) * rad), cy - r * Math.sin((rot + lo) * rad)];
+    if (k >= 1) {
+      const al = A(1);
+      c.save(); c.globalAlpha = al;
+      for (let i = 0; i < 24; i++) {
+        const a1 = (rot + 7.5 + i * 15) * rad, a2 = a1 + 15 * rad;
+        if (i % 2) { c.beginPath(); c.moveTo(cx, cy); c.arc(cx, cy, R, -a2, -a1); c.closePath(); c.fillStyle = 'rgba(255,255,255,.12)'; c.fill(); }
+        c.strokeStyle = 'rgba(255,255,255,.4)'; c.lineWidth = 1; c.beginPath(); c.moveTo(cx, cy); c.lineTo(cx + R * Math.cos(a1), cy - R * Math.sin(a1)); c.stroke();
+      }
+      c.restore();
+      pille(c, 246, 104, 108, '24 Zonen', 'je 15° breit', F.akz, F, al);
+    }
+    // Nacht
+    c.save(); c.beginPath(); c.arc(cx, cy, R, -Math.PI / 2, Math.PI / 2); c.closePath(); c.fillStyle = 'rgba(0,8,30,.5)'; c.fill(); c.restore();
+    c.strokeStyle = F.linie; c.lineWidth = 1.5; c.beginPath(); c.arc(cx, cy, R, 0, 7); c.stroke();
+    c.beginPath(); c.arc(cx, cy, 3, 0, 7); c.fillStyle = '#fff'; c.fill();
+    txt(c, 'Nordpol', cx, cy + 12, '#fff', 9, 'center', 1, 600);
+    txt(c, 'Tag', cx - 60, cy, '#fff', 11, 'center', .8, 700);
+    txt(c, 'Nacht', cx + 60, cy, '#fff', 11, 'center', .8, 700);
+    // Drehpfeil
+    c.save(); c.strokeStyle = F.text; c.lineWidth = 2; c.globalAlpha = .8; c.beginPath(); c.arc(cx, cy, R + 10, -70 * rad, -25 * rad); c.stroke(); c.restore();
+    pfeil(c, cx + (R + 10) * Math.cos(-74 * rad), cy + (R + 10) * Math.sin(-74 * rad), cx + (R + 10) * Math.cos(-80 * rad), cy + (R + 10) * Math.sin(-80 * rad), F.text, .8);
+    pille(c, 246, 60, 108, '360° in 24 h', '15° pro Stunde', F.akz, F, A(0));
+    // Städte
+    if (k >= 2) {
+      const al = A(2);
+      [['Berlin', 13.4, '12:00 Uhr', 6, 6], ['New York', -74, '6:00 Uhr', 150, 6], ['Tokio', 139.7, '20:00 Uhr', 246, 230]].forEach(([n, lo, z, px, pyy]) => {
+        const [x, y] = pos(lo, R * .82);
+        c.save(); c.globalAlpha = al; c.fillStyle = F.gold; c.strokeStyle = '#000'; c.beginPath(); c.arc(x, y, 5, 0, 7); c.fill(); c.stroke(); c.restore();
+        linie(c, x, y, px + 30, pyy + (pyy < 100 ? 32 : 0), F.text, al * .8);
+        pille(c, px, pyy, 96, n, z, F.gold, F, al);
+      });
+    }
+    if (k >= 3) {
+      const al = A(3), [x, y] = pos(180, R);
+      c.save(); c.globalAlpha = al; c.strokeStyle = F.rot; c.lineWidth = 3; c.beginPath(); c.moveTo(cx, cy); c.lineTo(x, y); c.stroke(); c.restore();
+      linie(c, x, y, 246, 166, F.text, al * .8);
+      pille(c, 246, 150, 108, 'Datumsgrenze', 'etwa 180°', F.rot, F, al);
+    }
+    if (k >= 4) pille(c, 246, 190, 108, 'Weltzeit UTC', 'Berlin: UTC+1', F.akz, F, A(4));
+  },
+
+  projektion(c, k, t, F, sek) {
+    const al = ease(t), D = F.dunkel, rad = Math.PI / 180;
+    const gx0 = 30, gx1 = 230, cy = 140;
+    const gitter = (yf) => {
+      c.save(); c.strokeStyle = F.grau; c.lineWidth = 1; c.globalAlpha = al * .7;
+      for (let i = 0; i <= 6; i++) { const x = gx0 + i * (gx1 - gx0) / 6; c.beginPath(); c.moveTo(x, yf(80)); c.lineTo(x, yf(-80)); c.stroke(); }
+      [-80, -60, -40, -20, 0, 20, 40, 60, 80].forEach(la => { c.beginPath(); c.moveTo(gx0, yf(la)); c.lineTo(gx1, yf(la)); c.stroke(); });
+      c.restore();
+      [80, 60, 40, 0, -40, -60, -80].forEach(la => txt(c, Math.abs(la) + '°', gx0 - 4, yf(la), F.grau, 9, 'right', al, 600));
+    };
+    const merc = la => cy - 49 * Math.log(Math.tan(Math.PI / 4 + la * rad / 2));
+    const flaech = la => cy - 122 * Math.sin(la * rad);
+    if (k === 0) {
+      const f = ph(sek, .5, 3.5);
+      c.save(); c.globalAlpha = 1 - f; c.beginPath(); c.arc(180, 140, 80, 0, 7); c.fillStyle = '#F39A2E'; c.fill(); c.restore();
+      for (let i = 0; i < 8; i++) {
+        const x = 180 + (i - 3.5) * 40 * f, w = 6 + 14 * f;
+        c.save(); c.globalAlpha = f; c.beginPath(); c.moveTo(x, 60); c.quadraticCurveTo(x + w * 2, 140, x, 220); c.quadraticCurveTo(x - w * 2, 140, x, 60);
+        c.fillStyle = '#F39A2E'; c.fill(); c.strokeStyle = '#C0661A'; c.lineWidth = 1; c.stroke();
+        c.strokeStyle = 'rgba(255,255,255,.5)'; c.beginPath(); c.moveTo(x - w * 1.5, 140); c.lineTo(x + w * 1.5, 140); c.stroke(); c.restore();
+      }
+      pille(c, 124, 236, 112, 'Lücken!', 'Schale reißt', F.akz, F, ph(sek, 3, 4));
+      return;
+    }
+    if (k === 1 || k === 3) {
+      const yf = k === 1 ? merc : flaech;
+      gitter(yf);
+      [0, 40, 60, 75, -40, -60, -75].forEach(la => [80, 180].forEach(x => {
+        const s = 1 / Math.cos(la * rad), rx = k === 1 ? 7 * s : 7 * s, ry = k === 1 ? 7 * s : 7 / s;
+        c.save(); c.globalAlpha = al * .8; c.fillStyle = F.akz; c.beginPath(); c.ellipse(x, yf(la), rx, Math.max(ry, 1.2), 0, 0, 7); c.fill(); c.restore();
+      }));
+      if (k === 1) { pille(c, 246, 10, 108, 'Mercator', 'winkeltreu', F.akz, F, al); pille(c, 246, 52, 108, 'Zum Pol hin', 'immer größer', F.rot, F, al); }
+      else { pille(c, 246, 10, 108, 'Flächentreu', 'Größen stimmen', F.akz, F, al); pille(c, 246, 52, 108, 'Formen', 'gestaucht', F.rot, F, al); }
+      return;
+    }
+    if (k === 2) {
+      gitter(merc);
+      const AF = [[-.45, -.45], [-.1, -.5], [.15, -.42], [.35, -.2], [.48, -.18], [.3, .05], [.2, .3], [.05, .5], [-.05, .45], [-.12, .15], [-.2, 0], [-.45, -.1], [-.5, -.3]];
+      const GR = [[-.2, -.5], [.25, -.5], [.35, -.3], [.2, .1], [.05, .5], [-.1, .3], [-.3, -.1], [-.35, -.35]];
+      const form = (pts, x, y, s, farbe) => { c.beginPath(); pts.forEach(([a, b], i) => i ? c.lineTo(x + a * s, y + b * s) : c.moveTo(x + a * s, y + b * s)); c.closePath(); c.fillStyle = farbe; c.fill(); };
+      c.save(); c.globalAlpha = al; form(AF, 150, 196, 120, D ? '#B9873E' : '#D9A85A'); c.restore();
+      txt(c, 'Afrika', 150, 196, '#10141C', 11, 'center', al);
+      const f = ph(sek, 2, 5.5), gx = 80 + (300 - 80) * f, gy = 66 + (196 - 66) * f, gs = 98 + (32 - 98) * f;
+      c.save(); c.globalAlpha = al * .3 * f; form(GR, 80, 66, 98, '#9AA3B0'); c.restore();
+      c.save(); c.globalAlpha = al; form(GR, gx, gy, gs, '#E8EEF5'); c.strokeStyle = '#6B7686'; c.lineWidth = 1; c.stroke(); c.restore();
+      txt(c, 'Grönland', gx, gy + gs * .55 + 8, F.text, 10, 'center', al, 700);
+      pille(c, 246, 10, 108, 'Afrika ist', 'ca. 14 × größer', F.akz, F, al);
+      txt(c, 'echte Größe', 300, 168, F.grau, 9, 'center', f, 600);
+      return;
+    }
+    const pr = globusProj(130, 145, 105, 20, 10);
+    c.save(); c.globalAlpha = al; globus(c, 130, 145, 105, F);
+    c.strokeStyle = 'rgba(255,255,255,.55)'; c.lineWidth = 1;
+    for (let la = -60; la <= 60; la += 30) geoLinie(c, pr, breite(la));
+    for (let lo = -180; lo < 180; lo += 30) geoLinie(c, pr, laenge(lo));
+    [[0, -20], [40, 20], [-40, 30], [60, -10]].forEach(([la, lo]) => { const p = pr(la, lo); if (p.v > .2) { c.fillStyle = F.akz; c.beginPath(); c.arc(p.x, p.y, 7 * p.v, 0, 7); c.fill(); } });
+    c.restore();
+    pille(c, 246, 10, 108, 'Nur der Globus', 'stimmt in allem', F.akz, F, al);
+  }
+});
+
 /* ================= Routing über #name ================= */
 function zeige() {
   if (spieler) { spieler.stop(); spieler = null; }
