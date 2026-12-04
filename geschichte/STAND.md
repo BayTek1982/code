@@ -18,6 +18,7 @@ Zuletzt bearbeitet: 04.12.2026
 - Zeichnungen als SVG mit Theme-Farben (schalten bei Hell/Dunkel mit); Schrift in der Zeichnung 13 px, damit am Handy lesbar.
 - Gemeinsame Bausteine in index.html: tbox (Kasten), arr (Pfeil), ev (Ereignis am Zeitstrahl), pyr (Pyramide), chain5 (Kette aus 5 Kästen). Neue Lektionen damit bauen.
 - Noch fehlende Lektionen stehen mit „BALD“ in der App (Liste PLAN; fertige werden automatisch ausgeblendet, wenn der Titel gleich ist).
+- Lektionen starten beim Öffnen automatisch (Wunsch von Tekin, 04.12.2026).
 - Halt nach Bereich 4 wegen geschätzter 30-%-Grenze im 5-Stunden-Fenster.
 
 ## Offen / als Nächstes
