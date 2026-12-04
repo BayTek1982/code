@@ -142,6 +142,7 @@ h1{font-family:var(--mono);font-weight:800;letter-spacing:.03em;font-size:clamp(
 .s-gold{stroke:var(--gold)}.s-blue{stroke:var(--blue)}.s-purple{stroke:var(--purple)}.s-orange{stroke:var(--orange)}.s-red{stroke:var(--down)}.s-green{stroke:var(--up)}.s-text{stroke:var(--text)}
 .f-gold{fill:var(--gold)}.f-blue{fill:var(--blue)}.f-purple{fill:var(--purple)}.f-orange{fill:var(--orange)}.f-red{fill:var(--down)}.f-green{fill:var(--up)}.f-text{fill:var(--text)}.f-mute{fill:var(--mute)}
 .box2{fill:var(--card);stroke:var(--line2);stroke-width:1.2}
+.bx{fill:var(--card);stroke-width:1.5}.f-soft{fill:var(--soft)}.band{stroke-width:1.5;fill-opacity:.2}
 .el{transition:none}
 @media (prefers-reduced-motion:reduce){.big{transition:none}}
 @media (max-width:860px){
@@ -188,7 +189,7 @@ const GLOW={'--gold':'rgba(245,197,66,.16)','--blue':'rgba(76,154,255,.16)','--p
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const CW=7.9; /* Breite je Zeichen (Mono 13 px) */
 function pill(x,y,text,col,anchor){const w=text.length*CW+16,h=24;let x0=anchor==='end'?x-w:anchor==='start'?x:x-w/2;
-  return `<rect class="pr s-${col}" x="${x0}" y="${y-h/2}" width="${w}" height="${h}" rx="11"/><text class="pt f-${col}" x="${x0+w/2}" y="${y+4.5}" text-anchor="middle">${esc(text)}</text>`;}
+  return `<g class="pl"><rect class="pr s-${col}" x="${x0}" y="${y-h/2}" width="${w}" height="${h}" rx="11"/><text class="pt f-${col}" x="${x0+w/2}" y="${y+4.5}" text-anchor="middle">${esc(text)}</text></g>`;}
 const txt=(x,y,s,cls='t',anchor='middle')=>`<text class="${cls}" x="${x}" y="${y}" text-anchor="${anchor}">${esc(s)}</text>`;
 const line=(x1,y1,x2,y2,cls='tk')=>`<line class="${cls}" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`;
 const dot=(x,y,col,r=5)=>`<circle class="f-${col}" cx="${x}" cy="${y}" r="${r}"/>`;
@@ -196,6 +197,28 @@ const dot=(x,y,col,r=5)=>`<circle class="f-${col}" cx="${x}" cy="${y}" r="${r}"/
 /* Zeitstrahl-Maßstab: 3000 v. Chr. bis 2100, Breite 30–455 */
 const X=y=>+(30+(y+3000)*425/5100).toFixed(1);
 const AY=190;
+
+/* Bausteine für alle Lektionen */
+const TW=7.25; /* Breite je Zeichen (Mono 12 px) */
+function wrap(s,n){const L=[];let c='';for(const w of s.split(' ')){if(c&&(c+' '+w).length>n){L.push(c);c=w}else c=c?c+' '+w:w}if(c)L.push(c);return L}
+function tbox(x,y,w,title,body,col,h){const ls=body?wrap(body,Math.floor((w-16)/TW)):[];const H=h||(body?36+ls.length*16:32);
+ return `<g class="tb"><rect class="bx s-${col}" x="${x}" y="${y}" width="${w}" height="${H}" rx="10"/><text class="pt f-${col}" x="${x+w/2}" y="${y+(body?21:20.5)}" text-anchor="middle">${esc(title)}</text>${ls.map((l,i)=>`<text class="ts f-soft" x="${x+w/2}" y="${y+40+i*16}" text-anchor="middle">${esc(l)}</text>`).join('')}</g>`}
+function arr(x1,y1,x2,y2,col='text'){const a=Math.atan2(y2-y1,x2-x1),h=9,p=d=>[(x2-h*Math.cos(a+d)).toFixed(1),(y2-h*Math.sin(a+d)).toFixed(1)];const[ax,ay]=p(.45),[bx,by]=p(-.45);
+ return `<line class="s-${col}" stroke-width="2" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/><path class="f-${col}" d="M${x2} ${y2}L${ax} ${ay}L${bx} ${by}z"/>`}
+const mk=(a,b,x0=40,x1=440)=>y=>+(x0+(y-a)*(x1-x0)/(b-a)).toFixed(1);
+const axis=(y,x0=22,x1=462)=>`<path class="ax" d="M${x0} ${y}H${x1}"/><path class="f-text" d="M${x1+10} ${y}l-11-6v12z"/>`;
+const tick=(x,y,l)=>line(x,y-6,x,y+6)+txt(x,y+22,l);
+/* Ereignis am Zeitstrahl: Punkt, gestrichelte Linie, Pille */
+function ev(x,ay,py,label,col,anchor,px){const y2=py<ay?py+12:py-12;return line(x,y2,x,ay,'ld')+dot(x,ay,col)+pill(px??x,py,label,col,anchor)}
+/* Pyramide: Stufe i von n */
+function pyr(i,n,label,col,sub){const top=36,base=318,H=base-top,hw=y=>(100+(y-top)/H*340)/2,y0=top+i*H/n,y1=top+(i+1)*H/n,m=(y0+y1)/2;
+ return `<path class="band c-${col}" d="M${240-hw(y0)} ${y0}H${240+hw(y0)}L${240+hw(y1)} ${y1}H${240-hw(y1)}z"/>`+txt(240,sub?m-2:m+5,label,'pt f-'+col)+(sub?txt(240,m+15,sub,'ts f-soft'):'')}
+/* Fünf Kästen als Kette: oben 2, Mitte 2, unten 1 breit */
+function chain5(b){const P=[[20,56],[250,56],[20,172],[250,172]],A=[null,arr(232,100,248,100),arr(330,146,150,170),arr(232,216,248,216),arr(355,262,355,282)];
+ return b.map((o,i)=>!o?'':(A[i]||'')+(i<4?tbox(P[i][0],P[i][1],210,o[0],o[1],o[2],88):tbox(20,284,440,o[0],o[1],o[2])))}
+function ico(k,x,y,col){const d={cas:'M8 50V20h8v6h6v-6h16v6h6v-6h8v30z M26 50V38a4 4 0 018 0v12',church:'M10 50V24l20-14 20 14v26z M30 0v12 M24 5h12 M24 50V36h12v14',
+ house:'M4 50V28l12-10 12 10v22z M28 50V20l14-12 14 12v30z',pyr:'M6 46L30 10l24 36z M30 10l6 36'};
+ return `<path transform="translate(${x} ${y})" class="s-${col}" fill="none" stroke-width="2.4" stroke-linejoin="round" d="${d[k]}"/>`}
 
 /* ============ Lektionen (einzige Quelle für App, Shorts, Stimme) ============ */
 const LESSONS=[
@@ -246,7 +269,387 @@ const LESSONS=[
    {q:'In welchem Jahrhundert liegt das Jahr 1789?',a:['18. Jahrhundert','17. Jahrhundert','19. Jahrhundert','7. Jahrhundert'],why:'17 + 1 = 18. Die Französische Revolution war im 18. Jahrhundert.'},
    {q:'Wo liegt der markierte Punkt auf dem Zeitstrahl?',pic:'vchr',a:['vor Christus','nach Christus','genau bei Christi Geburt','in der Zukunft'],why:'Der Punkt liegt links von Christi Geburt – also vor Christus.'},
    {q:'Was ist hier gelb markiert?',pic:'jh',a:['ein Jahrhundert','ein Jahrtausend','ein Jahrzehnt','eine Epoche'],why:'Die Markierung umfasst 100 Jahre (1501–1600): ein Jahrhundert.'}
+  ]},
+ /* ---------- Bereich 1: Grundlagen & Frühzeit ---------- */
+ {id:'quellen',area:'grund',title:'Quellen',sub:'Wie wir etwas über früher wissen',
+  lead:'Niemand von uns war dabei, als die Pyramiden gebaut wurden. Trotzdem wissen wir viel darüber – dank Quellen.',
+  steps:[
+   {dur:7000,text:'Wir wissen viel über die Vergangenheit, obwohl wir nicht dabei waren. Unser Wissen stammt aus Quellen: Spuren, die Menschen aus ihrer Zeit hinterlassen haben.',
+    els:[pill(240,24,'WOHER WISSEN WIR DAS?','text'),tbox(140,56,200,'VERGANGENHEIT','was Menschen früher taten','gold')]},
+   {dur:7000,text:'Sachquellen sind Gegenstände aus früherer Zeit: Werkzeuge, Münzen, Schmuck, Gebäude oder Knochen. Archäologen graben sie oft aus der Erde aus.',
+    els:[arr(85,186,185,118,'green')+tbox(15,190,140,'SACHQUELLEN','Gegenstände: Werkzeug, Münzen, Gebäude, Knochen','green',104)]},
+   {dur:7000,text:'Schriftquellen sind Texte aus der damaligen Zeit: Urkunden, Briefe, Gesetze, Chroniken oder Tagebücher.',
+    els:[arr(240,186,240,118,'blue')+tbox(170,190,140,'SCHRIFTQUELLEN','Texte: Urkunden, Briefe, Gesetze, Tagebücher','blue',104)]},
+   {dur:7000,text:'Bildquellen zeigen, wie Menschen sich und ihre Welt gesehen haben: Wandmalereien, Gemälde, Fotos oder Plakate.',
+    els:[arr(395,186,295,118,'purple')+tbox(325,190,140,'BILDQUELLEN','Bilder: Malereien, Gemälde, Fotos, Plakate','purple',104)]},
+   {dur:8000,text:'Wichtig: Eine Quelle stammt aus der Zeit selbst. Ein Schulbuch oder ein Film über früher ist dagegen eine Darstellung – sie wurde erst später geschrieben.',
+    els:[tbox(15,308,450,'QUELLE ≠ DARSTELLUNG','Darstellung: später geschrieben, z. B. ein Schulbuch','orange')]}
+  ],
+  merk:'Quellen stammen aus der damaligen Zeit: Sachen, Texte und Bilder. Darstellungen wurden erst später geschrieben.',
+  box:{was:'Quellen sind alle Überreste aus der Vergangenheit, aus denen wir etwas über früher erfahren.',
+   erkennen:['Sachquelle: ein Gegenstand (Faustkeil, Münze, Burg)','Schriftquelle: ein Text (Urkunde, Brief)','Bildquelle: ein Bild (Höhlenmalerei, Foto)','Darstellung: später entstanden (Schulbuch, Film)'],
+   bedeutung:'Ohne Quellen gäbe es keine Geschichte. Je mehr Quellen zusammenpassen, desto sicherer ist unser Wissen.',
+   tipp:'Frag bei jeder Quelle: Wer hat sie gemacht? Wann? Und warum? Ein König schreibt über sich selbst meist nur Gutes.'},
+  quiz:[
+   {q:'Ein Archäologe findet eine alte römische Münze. Was für eine Quelle ist das?',a:['Sachquelle','Schriftquelle','Bildquelle','Darstellung'],why:'Die Münze ist ein Gegenstand – also eine Sachquelle.'},
+   {q:'Ein Brief eines Soldaten aus dem Jahr 1916 ist …',a:['eine Schriftquelle','eine Sachquelle','eine Darstellung','keine Quelle'],why:'Ein Text aus der damaligen Zeit ist eine Schriftquelle.'},
+   {q:'Dein Geschichtsbuch erklärt das Mittelalter. Was ist es?',a:['eine Darstellung','eine Schriftquelle','eine Sachquelle','eine Bildquelle'],why:'Das Buch wurde viel später geschrieben – es ist eine Darstellung.'},
+   {q:'Was zeigt dieses Schaubild?',pic:{l:'quellen',s:3},a:['Die drei Arten von Quellen','Die drei Stände','Die Epochen der Geschichte','Den Aufbau einer Burg'],why:'Sachquellen, Schriftquellen und Bildquellen – drei Wege zur Vergangenheit.'}
+  ]},
+
+ {id:'altsteinzeit',area:'grund',title:'Altsteinzeit',sub:'Jäger und Sammler',
+  lead:'Die Altsteinzeit ist der längste Abschnitt der Menschheitsgeschichte. Die Menschen lebten als Jäger und Sammler.',
+  steps:[
+   {dur:7500,text:'Die Altsteinzeit begann vor etwa 2,5 Millionen Jahren und dauerte bis etwa 10.000 v. Chr. Sie ist damit viel länger als alle späteren Epochen zusammen.',
+    els:[`<rect class="f-gold" x="20" y="44" width="380" height="26" rx="5" opacity=".85"/><text class="pt" x="210" y="62" text-anchor="middle" style="fill:var(--on-gold)">ALTSTEINZEIT · ca. 2,5 Mio. Jahre</text><rect class="f-purple" x="404" y="44" width="56" height="26" rx="5"/>`+txt(460,90,'danach: Jungsteinzeit und alles andere','ts','end')]},
+   {dur:7000,text:'Die Menschen waren Jäger und Sammler: Sie jagten Tiere wie Mammuts, Rentiere und Wildpferde und sammelten Beeren, Nüsse und Wurzeln.',
+    els:[tbox(20,110,215,'JÄGER & SAMMLER','jagen Tiere, sammeln Beeren, Nüsse und Wurzeln','gold',88)]},
+   {dur:7000,text:'Ihre Werkzeuge stellten sie aus Stein, Holz und Knochen her. Das bekannteste ist der Faustkeil. Später kamen Speere und Nadeln aus Knochen dazu.',
+    els:[tbox(245,110,215,'WERKZEUGE','Faustkeil, Speer, Nadeln aus Stein, Holz, Knochen','blue',88)]},
+   {dur:7000,text:'Eine riesige Erfindung war die Nutzung des Feuers: Es wärmt, spendet Licht, schützt vor wilden Tieren und macht Fleisch besser genießbar.',
+    els:[tbox(20,210,215,'FEUER','wärmt, gibt Licht, schützt vor Tieren, gart Fleisch','red',88)]},
+   {dur:7000,text:'Die Menschen waren Nomaden: Sie hatten keinen festen Wohnort, sondern zogen den Tierherden hinterher und lebten in Zelten oder unter Felsdächern.',
+    els:[tbox(245,210,215,'NOMADEN','ziehen den Herden nach, wohnen in Zelten und Höhlen','green',88)]},
+   {dur:7500,text:'Schon in der Altsteinzeit entstand Kunst: Höhlenmalereien zeigen Tiere und Jagdszenen. Die Bilder in der Höhle von Lascaux in Frankreich sind etwa 17.000 Jahre alt.',
+    els:[tbox(20,310,440,'HÖHLENMALEREI','z. B. Lascaux (Frankreich), etwa 17.000 Jahre alt','purple')]}
+  ],
+  merk:'Altsteinzeit: Jäger und Sammler, Werkzeuge aus Stein, Feuer, kein fester Wohnort.',
+  box:{was:'Die Altsteinzeit (Paläolithikum) ist die Zeit der ersten Menschen. Sie lebten in kleinen Gruppen von der Jagd und vom Sammeln.',
+   erkennen:['Werkzeuge aus Stein, Holz und Knochen','kein Ackerbau, keine Dörfer','Leben als Nomaden in kleinen Gruppen','Höhlenmalereien als erste Kunst'],
+   bedeutung:'In dieser Zeit lernten die Menschen die wichtigsten Grundlagen: Werkzeuge bauen, Feuer nutzen, gemeinsam jagen und sich verständigen.',
+   tipp:'„Paläo“ heißt alt, „lithos“ heißt Stein. Darum Paläolithikum = Altsteinzeit.'},
+  quiz:[
+   {q:'Wie ernährten sich die Menschen in der Altsteinzeit?',a:['Durch Jagen und Sammeln','Durch Ackerbau','Durch Handel in Städten','Durch Fischzucht in Teichen'],why:'Sie waren Jäger und Sammler – Ackerbau kam erst in der Jungsteinzeit.'},
+   {q:'Was ist ein Faustkeil?',a:['Ein Werkzeug aus Stein','Eine Waffe aus Eisen','Ein Musikinstrument','Ein Zelt aus Fell'],why:'Der Faustkeil ist das bekannteste Steinwerkzeug der Altsteinzeit.'},
+   {q:'Was bedeutet „Nomaden“?',a:['Menschen ohne festen Wohnort','Menschen, die in Städten leben','Bauern mit großen Feldern','Krieger mit Pferden'],why:'Nomaden ziehen umher – in der Altsteinzeit folgten sie den Tierherden.'},
+   {q:'Wie alt sind die Höhlenmalereien von Lascaux ungefähr?',a:['etwa 17.000 Jahre','etwa 1.700 Jahre','etwa 170 Jahre','etwa 170.000 Jahre'],why:'Die Malereien in Lascaux sind etwa 17.000 Jahre alt.'}
+  ]},
+
+ {id:'jungsteinzeit',area:'grund',title:'Jungsteinzeit',sub:'Die Menschen werden sesshaft',
+  lead:'Vor etwa 12.000 Jahren veränderte sich das Leben der Menschen grundlegend: Aus Jägern wurden Bauern.',
+  steps:[
+   {dur:7500,text:'Ab etwa 10.000 v. Chr. begannen Menschen im Nahen Osten, Getreide anzubauen und Tiere wie Ziegen und Schafe zu halten. In Mitteleuropa kam der Ackerbau um 5500 v. Chr. an.',
+    els:[pill(240,24,'AB CA. 10.000 V. CHR.','gold'),...chain5([['ACKERBAU & VIEHZUCHT','Getreide anbauen, Ziegen und Schafe halten','gold']])]},
+   {dur:6500,text:'Wer Felder hat, muss in der Nähe bleiben. Die Menschen wurden sesshaft: Sie bauten feste Häuser aus Holz und Lehm, es entstanden die ersten Dörfer.',
+    els:chain5([0,['SESSHAFT','feste Häuser aus Holz und Lehm, erste Dörfer','green']]).slice(1)},
+   {dur:6500,text:'Die Ernte reichte oft für mehrere Monate. Die Menschen legten Vorräte an und lagerten Getreide in Gefäßen aus gebranntem Ton.',
+    els:chain5([0,0,['VORRÄTE','Getreide in Tongefäßen für den Winter lagern','blue']]).slice(2)},
+   {dur:7000,text:'Nicht mehr alle mussten Essen beschaffen. Es gab nun Spezialisten: Töpfer, Weber und Werkzeugmacher. Das nennt man Arbeitsteilung.',
+    els:chain5([0,0,0,['ARBEITSTEILUNG','Töpfer, Weber, Werkzeugmacher: jeder kann etwas','purple']]).slice(3)},
+   {dur:7500,text:'Dieser riesige Wandel vom Jäger zum Bauern heißt „Neolithische Revolution“. Er ist die Grundlage für Dörfer, Städte und spätere Hochkulturen.',
+    els:chain5([0,0,0,0,['NEOLITHISCHE REVOLUTION','So heißt der Wandel vom Jäger und Sammler zum Bauern.','orange']]).slice(4)}
+  ],
+  merk:'Jungsteinzeit: Ackerbau und Viehzucht → sesshaft → Vorräte → Arbeitsteilung.',
+  box:{was:'Die Jungsteinzeit (Neolithikum) ist die Zeit, in der die Menschen Bauern wurden und in Dörfern lebten.',
+   erkennen:['Felder, Haustiere und feste Häuser','Gefäße aus gebranntem Ton (Keramik)','geschliffene Steinbeile','Arbeitsteilung im Dorf'],
+   bedeutung:'Durch Vorräte konnten mehr Menschen ernährt werden. Es entstanden Besitz, Handel – aber auch Streit um Land.',
+   tipp:'Revolution heißt hier nicht „über Nacht“: Der Wandel dauerte viele Jahrhunderte.'},
+  quiz:[
+   {q:'Was ist die „Neolithische Revolution“?',a:['Der Übergang vom Jäger und Sammler zum Bauern','Ein Aufstand gegen einen König','Die Erfindung des Buchdrucks','Der Bau der ersten Pyramide'],why:'Neolithisch = jungsteinzeitlich. Die Menschen wurden zu sesshaften Bauern.'},
+   {q:'Warum wurden die Menschen sesshaft?',a:['Weil sie ihre Felder bewirtschaften mussten','Weil es keine Tiere mehr gab','Weil der König es befahl','Weil sie Angst vor dem Feuer hatten'],why:'Felder brauchen Pflege und Schutz – also blieb man an einem Ort.'},
+   {q:'Wo begann der Ackerbau zuerst?',a:['Im Nahen Osten','In Mitteleuropa','In Amerika','In Skandinavien'],why:'Im Nahen Osten ab etwa 10.000 v. Chr., in Mitteleuropa erst um 5500 v. Chr.'},
+   {q:'Was zeigt dieses Schaubild?',pic:{l:'jungsteinzeit',s:4},a:['Die Folgen der Sesshaftigkeit','Den Aufbau der römischen Republik','Die Ursachen des Ersten Weltkriegs','Die Stände im Mittelalter'],why:'Ackerbau → sesshaft → Vorräte → Arbeitsteilung: die Neolithische Revolution.'}
+  ]},
+
+ {id:'aegypten',area:'grund',title:'Ägypten',sub:'Nil, Pharao und Pyramiden',
+  lead:'Am Nil entstand vor etwa 5000 Jahren eine der ersten Hochkulturen der Welt.',
+  steps:[
+   {dur:7500,text:'Ägypten liegt fast ganz in der Wüste. Nur entlang des Nils gibt es einen schmalen grünen Streifen, auf dem Menschen leben und Felder bestellen können.',
+    els:[`<rect class="f-blue" x="20" y="34" width="180" height="36" rx="6" opacity=".25"/>`+txt(110,57,'MITTELMEER','ts f-blue'),
+     `<path class="s-green" stroke-width="22" stroke-linecap="round" fill="none" opacity=".25" d="M110 352C130 320 95 290 118 250S100 170 110 112"/><path class="s-blue" stroke-width="4" fill="none" d="M110 352C130 320 95 290 118 250S100 170 110 112M110 112L78 72M110 112V72M110 112L142 72"/>`+txt(132,210,'NIL','pt f-blue','start'),
+     txt(52,215,'WÜSTE','ts')+txt(172,300,'WÜSTE','ts')]},
+   {dur:7500,text:'Jeden Sommer trat der Nil über die Ufer. Danach blieb fruchtbarer Schlamm auf den Feldern zurück. Ohne diese Nilschwemme gäbe es kein Ägypten.',
+    els:[tbox(215,40,250,'NILSCHWEMME','Jeden Sommer tritt der Nil über die Ufer und bringt fruchtbaren Schlamm.','blue')]},
+   {dur:8000,text:'An der Spitze stand der Pharao. Er galt als König und Gott zugleich. Für einige Pharaonen wurden riesige Pyramiden als Grab gebaut, die berühmtesten in Gizeh um 2500 v. Chr.',
+    els:[ico('pyr',38,104,'gold')+ico('pyr',64,116,'gold')+txt(72,184,'GIZEH','ts f-gold'),tbox(215,148,250,'PHARAO','König und Gott zugleich; Pyramiden waren Gräber.','gold')]},
+   {dur:7500,text:'Die Ägypter erfanden eine Schrift aus Bildzeichen: die Hieroglyphen. Schreiber notierten damit Ernten, Steuern und Gesetze auf Papyrus.',
+    els:[tbox(215,240,250,'HIEROGLYPHEN','Bilderschrift auf Papyrus und Tempelwänden','purple')]},
+   {dur:7500,text:'Ein Staat mit Herrscher, Verwaltung, Schrift und großen Bauwerken – das nennen wir eine Hochkultur. Das alte Ägypten bestand fast 3000 Jahre lang.',
+    els:[dot(126,286,'orange')+txt(80,290,'THEBEN','ts f-orange','middle'),tbox(15,330,450,'HOCHKULTUR: STAAT · SCHRIFT · BAUWERKE','','orange')]}
+  ],
+  merk:'Ägypten ist ein Geschenk des Nils: Nilschwemme, Pharao, Pyramiden, Hieroglyphen.',
+  box:{was:'Das alte Ägypten war eine Hochkultur am Nil, die von etwa 3000 v. Chr. bis 30 v. Chr. bestand.',
+   erkennen:['Leben am Nil, ringsum Wüste','Pharao als König und Gott','Pyramiden und Tempel','Hieroglyphen als Schrift'],
+   bedeutung:'Um die Nilschwemme zu nutzen, mussten viele Menschen zusammenarbeiten. Daraus entstanden Verwaltung, Schrift und ein starker Staat.',
+   tipp:'Der griechische Forscher Herodot nannte Ägypten „ein Geschenk des Nils“ – ein guter Merksatz für die Prüfung.'},
+  quiz:[
+   {q:'Warum war der Nil für Ägypten so wichtig?',a:['Seine Überschwemmung machte die Felder fruchtbar','Er schützte vor den Römern','Auf ihm fuhren Dampfschiffe','Er lieferte Gold'],why:'Die Nilschwemme brachte fruchtbaren Schlamm – ohne sie wäre alles Wüste.'},
+   {q:'Wer war der Pharao?',a:['König und Gott zugleich','Ein einfacher Priester','Ein Baumeister der Pyramiden','Ein römischer Kaiser'],why:'Der Pharao stand an der Spitze und wurde als Gott verehrt.'},
+   {q:'Wozu dienten die Pyramiden?',a:['Als Grab für Pharaonen','Als Wohnhaus','Als Getreidespeicher','Als Festung gegen Feinde'],why:'Die großen Pyramiden waren Grabmäler für die Pharaonen.'},
+   {q:'Was sind Hieroglyphen?',a:['Eine Bilderschrift','Ein Getreide','Ägyptische Soldaten','Boote auf dem Nil'],why:'Hieroglyphen sind die Bildzeichen der ägyptischen Schrift.'}
+  ]},
+
+ /* ---------- Bereich 2: Antike ---------- */
+ {id:'athen',area:'antike',title:'Athen & Demokratie',sub:'Das Volk entscheidet mit',
+  lead:'Im antiken Athen durften Bürger zum ersten Mal selbst über ihren Staat bestimmen. Daher kommt das Wort Demokratie: Herrschaft des Volkes.',
+  steps:[
+   {dur:7000,text:'Griechenland war kein einheitlicher Staat. Es bestand aus vielen Stadtstaaten, den Poleis. Eine Polis war eine Stadt mit dem Land drumherum. Die bekannteste war Athen.',
+    els:[pill(240,22,'ATHEN · 5. JH. V. CHR.','blue'),tbox(20,45,440,'POLIS','Stadtstaat: eine Stadt mit ihrem Umland','blue')]},
+   {dur:7500,text:'In Athen traf sich die Volksversammlung auf einem Hügel. Dort stimmten die Bürger direkt über Gesetze, Steuern, Krieg und Frieden ab.',
+    els:[tbox(20,111,440,'VOLKSVERSAMMLUNG','Bürger stimmen direkt über Gesetze und Krieg ab.','gold')]},
+   {dur:8000,text:'Aber: Mitbestimmen durften nur erwachsene Männer, deren Eltern aus Athen stammten. Frauen, Kinder, Sklaven und Fremde, die Metöken, hatten kein Stimmrecht.',
+    els:[Array.from({length:10},(_,i)=>{const x=60+i*40,c=i===0?'green':'mute';return `<circle class="f-${c}" cx="${x}" cy="190" r="8"/><path class="f-${c}" d="M${x-11} 226q0-24 11-24t11 24z"/>`}).join('')+
+     txt(60,248,'BÜRGER','pt f-green')+txt(260,248,'FRAUEN · KINDER · SKLAVEN · FREMDE','ts')]},
+   {dur:6500,text:'Von rund 300.000 Menschen in Athen durften nur etwa 30.000 abstimmen – ungefähr jeder Zehnte.',
+    els:[pill(240,274,'NUR CA. 10 % DURFTEN ABSTIMMEN','red')]},
+   {dur:7500,text:'Heute dürfen in einer Demokratie alle erwachsenen Bürgerinnen und Bürger wählen. Meist wählen wir Vertreter, die im Parlament für uns entscheiden.',
+    els:[tbox(20,296,440,'DEMOKRATIE HEUTE','Alle Erwachsenen wählen – Frauen und Männer.','green')]}
+  ],
+  merk:'Demokratie heißt Volksherrschaft. In Athen durften aber nur männliche Bürger mitbestimmen.',
+  box:{was:'Die attische Demokratie war die Herrschaftsform Athens im 5. und 4. Jahrhundert v. Chr. Die Bürger entschieden selbst in der Volksversammlung.',
+   erkennen:['Volksversammlung: Bürger stimmen direkt ab','Ämter oft per Los verteilt','Stimmrecht nur für Männer mit Athener Eltern','Frauen, Sklaven und Metöken ausgeschlossen'],
+   bedeutung:'Athen ist das Vorbild für unsere heutige Demokratie – auch wenn damals nur ein kleiner Teil der Menschen mitbestimmen durfte.',
+   tipp:'„Demos“ heißt Volk, „kratos“ heißt Herrschaft. Direkte Demokratie: selbst abstimmen. Heute meist: Vertreter wählen.'},
+  quiz:[
+   {q:'Was bedeutet das Wort „Demokratie“?',a:['Herrschaft des Volkes','Herrschaft eines Königs','Herrschaft der Priester','Herrschaft der Reichen'],why:'Demos = Volk, kratos = Herrschaft.'},
+   {q:'Wer durfte in Athen in der Volksversammlung abstimmen?',a:['Nur erwachsene männliche Bürger','Alle Einwohner','Frauen und Männer','Nur der König'],why:'Frauen, Sklaven und Fremde waren ausgeschlossen.'},
+   {q:'Was ist eine Polis?',a:['Ein griechischer Stadtstaat','Ein römischer Soldat','Ein ägyptischer Tempel','Ein Gesetzbuch'],why:'Eine Polis ist eine Stadt mit ihrem Umland, die sich selbst regiert.'},
+   {q:'Rechne: Von 300.000 Menschen durften 30.000 abstimmen. Wie viel Prozent sind das?',a:['10 %','30 %','3 %','1 %'],why:'30.000 von 300.000 ist ein Zehntel – also 10 %.'}
+  ]},
+
+ {id:'rom-republik',area:'antike',title:'Rom: Gründung & Republik',sub:'Von der Stadt zur Großmacht',
+  lead:'Aus einem kleinen Dorf am Tiber wurde die mächtigste Stadt der Antike. Lange regierten sich die Römer als Republik.',
+  steps:[
+   {dur:7500,text:'Der Sage nach gründeten die Zwillinge Romulus und Remus die Stadt Rom im Jahr 753 v. Chr. Zuerst herrschten in Rom Könige.',
+    els:[axis(75),ev(mk(-800,0)(-753),75,40,'753 GRÜNDUNG','gold','start',20)+txt(20,100,'Sage: Romulus und Remus','ts','start')]},
+   {dur:7000,text:'509 v. Chr. vertrieben die Römer ihren letzten König. Rom wurde eine Republik – „res publica“ heißt „öffentliche Sache“: Der Staat gehört allen Bürgern.',
+    els:[ev(mk(-800,0)(-509),75,40,'509 REPUBLIK','blue',null,198)]},
+   {dur:8000,text:'An der Spitze standen zwei Konsuln. Sie wurden jedes Jahr neu von der Volksversammlung gewählt. Zwei, damit keiner allein zu mächtig wird.',
+    els:[tbox(160,118,160,'2 KONSULN','führen 1 Jahr','gold'),arr(330,206,290,178,'text')+txt(338,196,'wählt','ts','start')+tbox(260,208,200,'VOLKSVERSAMMLUNG','Bürger wählen jährlich','green')]},
+   {dur:7000,text:'Der Senat war eine Versammlung erfahrener Männer aus den reichen Familien. Er beriet die Konsuln und hatte großen Einfluss.',
+    els:[arr(140,206,190,178,'text')+txt(132,196,'berät','ts','end')+tbox(20,208,180,'SENAT','erfahrene Männer aus reichen Familien','purple')]},
+   {dur:8000,text:'Die Bürger waren in Patrizier, die alten Adelsfamilien, und Plebejer, das einfache Volk, geteilt. In langen Kämpfen erstritten die Plebejer mehr Rechte.',
+    els:[tbox(20,296,440,'PATRIZIER & PLEBEJER','Adel gegen einfaches Volk – die Plebejer erkämpfen mehr Rechte.','orange')]},
+   {dur:7000,text:'Rom eroberte nach und nach den ganzen Mittelmeerraum. Nach Bürgerkriegen endete die Republik: 27 v. Chr. begann die Kaiserzeit.',
+    els:[ev(mk(-800,0)(-27),75,40,'27 KAISERZEIT','red','end',470)]}
+  ],
+  merk:'Rom: 753 v. Chr. gegründet, 509 v. Chr. Republik mit Konsuln, Senat und Volksversammlung, 27 v. Chr. Kaiserzeit.',
+  box:{was:'Die Römische Republik war die Staatsform Roms von 509 bis 27 v. Chr. Die Macht war auf mehrere Ämter verteilt.',
+   erkennen:['zwei Konsuln, jedes Jahr neu gewählt','Senat aus erfahrenen Adligen','Volksversammlung der Bürger','Patrizier und Plebejer'],
+   bedeutung:'Die Idee, Macht zu verteilen und zeitlich zu begrenzen, findet sich bis heute in vielen Verfassungen.',
+   tipp:'Das Wort „Republik“ kommt von „res publica“. Auch Deutschland ist heute eine Republik: Bundesrepublik.'},
+  quiz:[
+   {q:'Wann wurde Rom der Sage nach gegründet?',a:['753 v. Chr.','509 v. Chr.','27 v. Chr.','476 n. Chr.'],why:'Der Sage nach gründeten Romulus und Remus Rom 753 v. Chr.'},
+   {q:'Warum gab es in der Republik zwei Konsuln?',a:['Damit keiner allein zu mächtig wird','Weil Rom zwei Hauptstädte hatte','Einer für Männer, einer für Frauen','Weil der König zwei Söhne hatte'],why:'Zwei Konsuln kontrollierten sich gegenseitig – und nur für ein Jahr.'},
+   {q:'Wer waren die Plebejer?',a:['Das einfache Volk','Die Adelsfamilien','Die Sklaven','Die Priester'],why:'Plebejer = einfaches Volk, Patrizier = alter Adel.'},
+   {q:'Was zeigt dieses Schaubild?',pic:{l:'rom-republik',s:3},a:['Die Ämter der Römischen Republik','Das Lehnswesen','Die Volksversammlung in Athen','Die Regierung im Kaiserreich 1871'],why:'Konsuln, Senat und Volksversammlung – so war die Republik aufgebaut.'}
+  ]},
+
+ {id:'augustus',area:'antike',title:'Kaiserreich & Augustus',sub:'Ein Mann regiert das Reich',
+  lead:'Nach blutigen Bürgerkriegen lag die Macht in Rom bei einem einzigen Mann: dem Kaiser.',
+  steps:[
+   {dur:7000,text:'Im 1. Jahrhundert v. Chr. kämpften mächtige Feldherren um die Macht. Julius Caesar wurde 44 v. Chr. im Senat ermordet, weil man fürchtete, er wolle König werden.',
+    els:[axis(75),ev(mk(-60,200)(-44),75,40,'44 V. CHR. CAESAR †','red','start',20)]},
+   {dur:8000,text:'Caesars Adoptivsohn Octavian gewann die Bürgerkriege. 27 v. Chr. erhielt er den Ehrennamen Augustus, „der Erhabene“. Er war der erste römische Kaiser – auch wenn er sich nur „Erster Bürger“ nannte.',
+    els:[ev(mk(-60,200)(-27),75,125,'27 V. CHR. AUGUSTUS','gold','start',40),tbox(20,150,215,'KAISER','hat die Macht allein; der Senat bleibt nur zum Schein','gold',88)]},
+   {dur:7500,text:'Mit Augustus begann eine lange Friedenszeit im Inneren des Reiches, die Pax Romana. Sie dauerte etwa 200 Jahre.',
+    els:[`<rect class="f-green" x="${mk(-60,200)(-27)}" y="68" width="${(mk(-60,200)(180)-mk(-60,200)(-27)).toFixed(1)}" height="14" rx="3" opacity=".45"/>`+txt(260,100,'PAX ROMANA · ca. 200 Jahre Frieden','ts f-green')]},
+   {dur:7000,text:'Unter Kaiser Trajan erreichte das Reich 117 n. Chr. seine größte Ausdehnung: von Britannien bis Ägypten und von Spanien bis Mesopotamien.',
+    els:[ev(mk(-60,200)(117),75,40,'117: GRÖSSTE AUSDEHNUNG','blue','end',470)]},
+   {dur:8000,text:'Das Reich wurde durch Straßen und Wasserleitungen, die Aquädukte, verbunden und versorgt. Im Westen sprach man Latein – die Grundlage vieler heutiger Sprachen.',
+    els:[tbox(245,150,215,'STRASSEN','über 80.000 km gepflasterte Straßen','orange',88),tbox(20,250,215,'AQUÄDUKTE','bringen frisches Wasser in die Städte','blue',88),tbox(245,250,215,'LATEIN','gemeinsame Sprache im Westen des Reiches','purple',88)]}
+  ],
+  merk:'27 v. Chr. wird Augustus erster Kaiser. Es folgt die Pax Romana – 200 Jahre Frieden im Reich.',
+  box:{was:'Das Römische Kaiserreich begann 27 v. Chr. mit Augustus. Der Kaiser hatte die ganze Macht, Senat und Ämter blieben nur äußerlich bestehen.',
+   erkennen:['ein Herrscher an der Spitze: der Kaiser','Pax Romana: Frieden im Inneren','Straßen, Aquädukte, Städte','Latein als gemeinsame Sprache'],
+   bedeutung:'Viele Dinge aus dem Römerreich prägen uns bis heute: Straßen, Städte, das Recht und unsere Schrift.',
+   tipp:'Das Wort „Kaiser“ kommt von Caesar. Auch der russische „Zar“ stammt davon ab.'},
+  quiz:[
+   {q:'Wer war der erste römische Kaiser?',a:['Augustus','Julius Caesar','Romulus','Trajan'],why:'Caesar wurde nie Kaiser – sein Adoptivsohn Augustus war der erste (27 v. Chr.).'},
+   {q:'Was war die „Pax Romana“?',a:['Eine lange Friedenszeit im Römischen Reich','Ein römisches Gesetzbuch','Eine Straße nach Rom','Ein Krieg gegen Ägypten'],why:'Pax heißt Frieden – etwa 200 Jahre Frieden im Inneren des Reiches.'},
+   {q:'Wozu dienten Aquädukte?',a:['Sie brachten Wasser in die Städte','Sie dienten als Gefängnis','Sie schützten die Grenze','Sie waren Tempel für Götter'],why:'Aquädukte waren Wasserleitungen, oft über große Brücken.'},
+   {q:'Rechne: Von 27 v. Chr. bis 117 n. Chr. – wie viele Jahre sind das ungefähr?',a:['etwa 144 Jahre','etwa 90 Jahre','etwa 117 Jahre','etwa 27 Jahre'],why:'27 + 117 = 144 (genau 143, weil es kein Jahr 0 gibt).'}
+  ]},
+
+ {id:'limes',area:'antike',title:'Limes, Römer & Germanen',sub:'Die Grenze am Rhein und an der Donau',
+  lead:'Mitten durch das heutige Deutschland verlief die Grenze des Römischen Reiches. Auf der einen Seite die Römer, auf der anderen die Germanen.',
+  steps:[
+   {dur:7500,text:'Die großen Flüsse Rhein und Donau bildeten lange die Grenze des Römischen Reiches. Was westlich des Rheins und südlich der Donau lag, gehörte zu Rom.',
+    els:[`<path class="s-blue" stroke-width="4" fill="none" d="M92 352C108 300 98 270 112 230S86 120 96 74"/><path class="s-blue" stroke-width="4" fill="none" d="M130 300C180 280 230 296 300 280"/>`+
+     txt(84,136,'RHEIN','ts f-blue','end')+txt(262,306,'DONAU','ts f-blue')+txt(48,280,'römisch','ts')+pill(200,340,'RÖMISCHES REICH','red')]},
+   {dur:7500,text:'Im Jahr 9 n. Chr. besiegten Germanen unter Arminius drei römische Legionen in der Varusschlacht. Danach gab Rom den Plan auf, Germanien bis zur Elbe zu erobern.',
+    els:[pill(160,36,'9 N. CHR.: VARUSSCHLACHT','orange')]},
+   {dur:8000,text:'Zwischen Rhein und Donau bauten die Römer eine befestigte Grenze: den Limes. Er war etwa 550 Kilometer lang, mit Wall, Graben, Palisaden und Wachtürmen.',
+    els:[`<path class="s-red" stroke-width="3.5" stroke-dasharray="7 5" fill="none" d="M108 168L150 196L170 236L232 284"/>`+pill(214,110,'GERMANIEN','green'),tbox(310,30,160,'LIMES','550 km Grenze mit Wachtürmen','red')]},
+   {dur:6500,text:'Hinter dem Limes lagen Kastelle, befestigte Lager der Soldaten. Eines der bekanntesten ist die Saalburg bei Bad Homburg, die man heute besuchen kann.',
+    els:[tbox(310,112,160,'KASTELLE','Lager der Soldaten, z. B. Saalburg','purple')]},
+   {dur:7000,text:'Der Limes war keine undurchdringliche Mauer. An Toren wurde gehandelt: Germanen brachten Felle und Bernstein, Römer verkauften Wein, Schmuck und Geschirr.',
+    els:[tbox(310,194,160,'HANDEL','Tausch von Waren über die Grenze','green')]},
+   {dur:7000,text:'Viele deutsche Städte wurden von den Römern gegründet, zum Beispiel Köln, Trier, Mainz und Augsburg. Sie sind damit fast 2000 Jahre alt.',
+    els:[tbox(310,276,160,'STÄDTE','Köln, Trier, Mainz, Augsburg','gold')]}
+  ],
+  merk:'Der Limes war die befestigte Grenze zwischen dem Römischen Reich und Germanien – etwa 550 km lang.',
+  box:{was:'Der Limes war der Grenzwall des Römischen Reiches zwischen Rhein und Donau. Er bestand vom 1. bis ins 3. Jahrhundert n. Chr.',
+   erkennen:['Wall, Graben, Palisade und Wachtürme','Kastelle mit Soldaten dahinter','Tore für Handel und Kontrolle','heute UNESCO-Welterbe'],
+   bedeutung:'Römer und Germanen lebten nicht nur im Krieg, sondern auch im Austausch. Viele Wörter wie „Mauer“, „Fenster“ und „Wein“ kommen aus dem Lateinischen.',
+   tipp:'Auf der Karte merken: Rhein im Westen, Donau im Süden, dazwischen der Limes.'},
+  quiz:[
+   {q:'Was war der Limes?',a:['Die befestigte Grenze des Römischen Reiches','Ein germanischer König','Eine römische Stadt am Rhein','Ein Fluss in Italien'],why:'Der Limes war der Grenzwall zwischen Rhein und Donau.'},
+   {q:'Wer siegte in der Varusschlacht 9 n. Chr.?',a:['Die Germanen unter Arminius','Die Römer unter Augustus','Die Ägypter','Die Griechen'],why:'Arminius besiegte drei römische Legionen unter Varus.'},
+   {q:'Welche Stadt wurde von den Römern gegründet?',a:['Köln','Berlin','Hamburg','Dresden'],why:'Köln, Trier, Mainz und Augsburg sind römische Gründungen.'},
+   {q:'Was zeigt diese vereinfachte Karte?',pic:{l:'limes',s:2},a:['Den Limes zwischen Rhein und Donau','Den Nil in Ägypten','Die Teilung Deutschlands','Die Kreuzzüge nach Jerusalem'],why:'Die rote Linie ist der Limes zwischen den Flüssen Rhein und Donau.'}
+  ]},
+
+ {id:'westrom',area:'antike',title:'Untergang Westroms',sub:'Das Ende im Jahr 476',
+  lead:'Das riesige Römische Reich zerbrach. Im Westen endete es 476, im Osten bestand es noch fast 1000 Jahre weiter.',
+  steps:[
+   {dur:7500,text:'Das Reich war zu groß, um es von einer Stadt aus zu regieren. 395 wurde es endgültig in eine westliche und eine östliche Hälfte geteilt.',
+    els:[pill(240,20,'395: DAS REICH WIRD GETEILT','text'),tbox(20,40,210,'WESTROM','Hauptstadt: Rom, später Ravenna','blue'),tbox(250,40,210,'OSTROM','Hauptstadt: Konstantinopel','purple')]},
+   {dur:8000,text:'Ab 375 drangen die Hunnen aus Asien nach Westen vor. Viele germanische Völker flohen und zogen ins Römische Reich. Man nennt das die Völkerwanderung.',
+    els:[tbox(20,140,210,'VÖLKERWANDERUNG','Ab 375 drängen Hunnen die Germanen ins Reich.','orange')]},
+   {dur:7500,text:'Gleichzeitig hatte das Reich innere Probleme: Bürgerkriege um den Kaiserthron, hohe Steuern, Geldmangel und eine schwache Armee.',
+    els:[tbox(250,140,210,'INNERE KRISE','Bürgerkriege, hohe Steuern, Geldnot','red')]},
+   {dur:8000,text:'476 setzte der germanische Heerführer Odoaker den letzten weströmischen Kaiser Romulus Augustulus ab. Damit endete das Weströmische Reich – und mit ihm die Antike.',
+    els:[arr(125,216,180,256,'text')+arr(355,216,300,256,'text')+tbox(90,260,300,'476: ENDE WESTROMS','Odoaker setzt den letzten Kaiser ab.','gold')]},
+   {dur:7000,text:'Das Oströmische Reich, auch Byzanz genannt, bestand weiter. Erst 1453 eroberten die Osmanen seine Hauptstadt Konstantinopel, das heutige Istanbul.',
+    els:[pill(240,346,'OSTROM BESTEHT BIS 1453','purple')]}
+  ],
+  merk:'476: Ende Westroms – Ende der Antike. Ursachen: Völkerwanderung und innere Krise.',
+  box:{was:'Der Untergang Westroms war ein langer Prozess, der im Jahr 476 mit der Absetzung des letzten Kaisers endete.',
+   erkennen:['395 Teilung in West und Ost','Völkerwanderung ab 375','Bürgerkriege und Geldnot','476 Odoaker setzt Romulus Augustulus ab'],
+   bedeutung:'Mit dem Jahr 476 lassen Historiker die Antike enden und das Mittelalter beginnen. Auf römischem Boden entstanden germanische Reiche, z. B. das der Franken.',
+   tipp:'Das Wort „Untergang“ täuscht: Viele Römer lebten einfach unter neuen Herrschern weiter.'},
+  quiz:[
+   {q:'In welchem Jahr endete das Weströmische Reich?',a:['476','395','753','1453'],why:'476 setzte Odoaker den letzten weströmischen Kaiser ab.'},
+   {q:'Was löste die Völkerwanderung aus?',a:['Der Vorstoß der Hunnen ab 375','Die Erfindung des Buchdrucks','Die Pest','Ein Erdbeben in Rom'],why:'Die Hunnen drängten germanische Völker nach Westen ins Reich.'},
+   {q:'Wie hieß die Hauptstadt von Ostrom?',a:['Konstantinopel','Rom','Athen','Alexandria'],why:'Konstantinopel, heute Istanbul. Ostrom bestand bis 1453.'},
+   {q:'Welche Epoche beginnt nach dem Ende Westroms?',a:['Das Mittelalter','Die Neuzeit','Die Steinzeit','Die Antike'],why:'Mit 476 endet die Antike – es beginnt das Mittelalter.'}
   ]}
+,
+ /* ---------- Bereich 3: Mittelalter ---------- */
+ {id:'staende',area:'ma',title:'Ständegesellschaft',sub:'Wer betet, wer kämpft, wer arbeitet',
+  lead:'Im Mittelalter hatte jeder Mensch seinen festen Platz in der Gesellschaft – und der hing von der Geburt ab.',
+  steps:[
+   {dur:7000,text:'An der Spitze stand der König. Nach damaliger Vorstellung hatte Gott ihn eingesetzt. Er war oberster Richter und Heerführer.',
+    els:[pyr(0,4,'KÖNIG','gold')]},
+   {dur:7500,text:'Der erste Stand waren die Geistlichen: Bischöfe, Priester, Mönche und Nonnen. Ihre Aufgabe war es, für alle zu beten.',
+    els:[pyr(1,4,'1. STAND: GEISTLICHE','blue','beten')]},
+   {dur:7500,text:'Der zweite Stand war der Adel: Herzöge, Grafen und Ritter. Sie besaßen Land und sollten die Menschen mit Waffen schützen.',
+    els:[pyr(2,4,'2. STAND: ADEL','purple','kämpfen und schützen')]},
+   {dur:8000,text:'Der dritte Stand waren die Bauern – später auch die Bürger in den Städten. Sie arbeiteten und ernährten alle anderen. Etwa neun von zehn Menschen waren Bauern.',
+    els:[pyr(3,4,'3. STAND: BAUERN','green','arbeiten · ca. 90 % der Menschen')]},
+   {dur:7000,text:'Die Zugehörigkeit zu einem Stand war von Geburt an festgelegt. Ein Bauernkind blieb in aller Regel sein Leben lang Bauer.',
+    els:[pill(240,346,'STAND = VON GEBURT AN FESTGELEGT','red')]}
+  ],
+  merk:'Geistliche beten, Adlige kämpfen, Bauern arbeiten. Der Stand ist von Geburt an festgelegt.',
+  box:{was:'Die Ständegesellschaft war die Ordnung des Mittelalters. Die Menschen wurden nach ihrer Geburt in Stände eingeteilt.',
+   erkennen:['Spitze: König','1. Stand: Geistliche (Klerus)','2. Stand: Adel','3. Stand: Bauern, später auch Bürger'],
+   bedeutung:'Die Menschen glaubten, diese Ordnung sei von Gott gewollt. Wer sie in Frage stellte, galt als Sünder oder Aufrührer.',
+   tipp:'Merkhilfe: Lehrstand (beten), Wehrstand (kämpfen), Nährstand (arbeiten).'},
+  quiz:[
+   {q:'Welche Aufgabe hatte der erste Stand?',a:['Beten','Kämpfen','Arbeiten auf dem Feld','Handel treiben'],why:'Der erste Stand waren die Geistlichen – sie beteten für alle.'},
+   {q:'Wie viele Menschen im Mittelalter waren ungefähr Bauern?',a:['etwa 90 %','etwa 10 %','etwa 50 %','etwa 25 %'],why:'Etwa neun von zehn Menschen lebten als Bauern.'},
+   {q:'Wodurch wurde festgelegt, zu welchem Stand man gehörte?',a:['Durch die Geburt','Durch eine Prüfung','Durch Wahl','Durch das Alter'],why:'Man wurde in seinen Stand hineingeboren.'},
+   {q:'Was zeigt dieses Schaubild?',pic:{l:'staende',s:3},a:['Die Ständegesellschaft im Mittelalter','Das Lehnswesen','Die Demokratie in Athen','Die Gesellschaft im alten Ägypten'],why:'König, Geistliche, Adel und Bauern – die Ständepyramide.'}
+  ]},
+
+ {id:'lehnswesen',area:'ma',title:'Lehnswesen',sub:'Land gegen Treue',
+  lead:'Wie regiert ein König ein großes Reich ohne Beamte und ohne Geld? Mit dem Lehnswesen: Er verleiht Land und bekommt dafür Treue.',
+  steps:[
+   {dur:7000,text:'Der König war der oberste Lehnsherr. Ihm gehörte – so die Vorstellung – das ganze Land im Reich.',
+    els:[tbox(140,24,200,'KÖNIG','oberster Lehnsherr','gold')]},
+   {dur:8500,text:'Der König verlieh Land, ein Lehen, an mächtige Adlige und Bischöfe, die Kronvasallen. Dafür schworen sie ihm Treue und leisteten Kriegsdienst.',
+    els:[arr(180,82,180,116,'green')+txt(172,104,'gibt Land','ts f-green','end')+arr(300,116,300,82,'red')+txt(308,104,'Treue, Dienst','ts f-red','start'),tbox(140,118,200,'KRONVASALLEN','Herzöge, Grafen, Bischöfe','blue')]},
+   {dur:8000,text:'Die Kronvasallen gaben wiederum Teile ihres Landes an Ritter weiter, die Untervasallen. Auch diese mussten Treue schwören und mitkämpfen.',
+    els:[arr(180,176,180,210,'green')+txt(172,198,'gibt Land','ts f-green','end')+arr(300,210,300,176,'red')+txt(308,198,'Treue, Dienst','ts f-red','start'),tbox(140,212,200,'UNTERVASALLEN','Ritter, niederer Adel','purple')]},
+   {dur:8000,text:'Ganz unten standen die Bauern. Sie waren oft unfrei, das heißt hörig. Sie bearbeiteten das Land und mussten Abgaben und Frondienste leisten.',
+    els:[arr(180,270,180,304,'green')+arr(300,304,300,270,'red')+txt(308,292,'Abgaben, Frondienst','ts f-red','start'),tbox(140,306,200,'BAUERN','bearbeiten das Land','orange')]}
+  ],
+  merk:'Lehnswesen: Der Lehnsherr gibt Land (Lehen), der Vasall gibt Treue und Kriegsdienst.',
+  box:{was:'Das Lehnswesen war ein System gegenseitiger Pflichten im Mittelalter. Land wurde verliehen, nicht verschenkt.',
+   erkennen:['Lehnsherr verleiht Land = Lehen','Vasall schwört Treue und leistet Kriegsdienst','Pyramide: König → Kronvasallen → Untervasallen','Bauern leisten Abgaben und Frondienste'],
+   bedeutung:'So konnte ein König sein Reich regieren und ein Heer aufstellen. Später wurden die Lehen erblich und die Fürsten immer mächtiger.',
+   tipp:'„Vasall“ heißt Gefolgsmann. Beim Lehnseid legte der Vasall seine Hände in die Hände des Herrn.'},
+  quiz:[
+   {q:'Was ist ein Lehen?',a:['Verliehenes Land','Ein Ritterschwert','Eine Steuer an die Kirche','Ein Schloss des Königs'],why:'Ein Lehen ist Land, das ein Lehnsherr einem Vasallen verleiht.'},
+   {q:'Was musste ein Vasall seinem Lehnsherrn geben?',a:['Treue und Kriegsdienst','Gold und Silber','Seine Kinder','Nichts'],why:'Der Vasall schwor Treue und kämpfte für seinen Herrn.'},
+   {q:'Wer waren die Untervasallen meist?',a:['Ritter','Bischöfe','Könige','Händler'],why:'Kronvasallen gaben Land an Ritter weiter – die Untervasallen.'},
+   {q:'Was zeigt dieses Schaubild?',pic:{l:'lehnswesen',s:3},a:['Das Lehnswesen','Die Römische Republik','Die Industrialisierung','Den Absolutismus'],why:'Land wird nach unten verliehen, Treue und Dienst gehen nach oben.'}
+  ]},
+
+ {id:'karl',area:'ma',title:'Karl der Große',sub:'Kaiser im Jahr 800',
+  lead:'Karl der Große schuf das größte Reich seit den Römern. Er gilt als „Vater Europas“.',
+  steps:[
+   {dur:7000,text:'768 wurde Karl König der Franken. Die Franken waren ein germanisches Volk, das nach dem Ende Westroms ein großes Reich aufgebaut hatte.',
+    els:[axis(75),ev(mk(750,860)(768),75,40,'768 KÖNIG','gold')]},
+   {dur:8000,text:'In vielen Kriegen vergrößerte Karl sein Reich: Er besiegte die Sachsen und die Langobarden in Italien. Sein Reich reichte von Nordspanien bis zur Elbe.',
+    els:[tbox(15,140,140,'REICH','von Nordspanien bis zur Elbe','gold',88)]},
+   {dur:8000,text:'Am Weihnachtstag des Jahres 800 krönte Papst Leo III. Karl in Rom zum Kaiser. Damit sah er sich als Nachfolger der römischen Kaiser.',
+    els:[ev(mk(750,860)(800),75,40,'800 KAISER','red')]},
+   {dur:7500,text:'Karl hatte keine feste Hauptstadt. Er reiste mit seinem Hof von Pfalz zu Pfalz. Am liebsten war er in Aachen, wo er auch begraben ist.',
+    els:[tbox(170,140,140,'AACHEN','Lieblingspfalz, dort begraben','blue',88)]},
+   {dur:8000,text:'Karl förderte die Bildung: Klöster richteten Schulen ein, alte Texte wurden abgeschrieben und eine neue, gut lesbare Schrift wurde entwickelt.',
+    els:[tbox(325,140,140,'BILDUNG','Schulen in Klöstern, neue Schrift','green',88)]},
+   {dur:9000,text:'Karl starb 814. Seine Enkel teilten das Reich 843 im Vertrag von Verdun. Aus dem Westteil wurde später Frankreich, aus dem Ostteil Deutschland.',
+    els:[ev(mk(750,860)(814),75,108,'814 †','text'),ev(mk(750,860)(843),75,40,'843 TEILUNG','purple'),
+     tbox(15,250,140,'WESTFRANKEN','→ Frankreich','orange'),tbox(170,250,140,'MITTELREICH','Lothringen, Italien','purple'),tbox(325,250,140,'OSTFRANKEN','→ Deutschland','red')]}
+  ],
+  merk:'Karl der Große: 768 König der Franken, 800 Kaiserkrönung in Rom, 843 Teilung des Reiches.',
+  box:{was:'Karl der Große (747/748–814) war König der Franken und ab 800 Kaiser. Er regierte das größte Reich im Westen seit der Römerzeit.',
+   erkennen:['768 König der Franken','800 Kaiserkrönung durch den Papst','Reisekönigtum mit Pfalzen, besonders Aachen','Förderung von Bildung und Kirche'],
+   bedeutung:'Aus seinem Reich entstanden Frankreich und Deutschland. Darum nennt man ihn oft „Vater Europas“.',
+   tipp:'Die Jahreszahl 800 ist leicht zu merken – und eine der wichtigsten im ganzen Mittelalter.'},
+  quiz:[
+   {q:'Wann wurde Karl der Große zum Kaiser gekrönt?',a:['800','768','843','476'],why:'Am Weihnachtstag 800 krönte ihn Papst Leo III. in Rom.'},
+   {q:'Wer krönte Karl zum Kaiser?',a:['Der Papst','Der Kaiser von Ostrom','Die Volksversammlung','Sein Vater'],why:'Papst Leo III. setzte ihm in Rom die Krone auf.'},
+   {q:'Welche Stadt war Karls Lieblingspfalz?',a:['Aachen','Berlin','Paris','Wien'],why:'Karl hielt sich am liebsten in Aachen auf und ist dort begraben.'},
+   {q:'Was entstand später aus dem Ostfrankenreich?',a:['Deutschland','Frankreich','Italien','Spanien'],why:'Nach der Teilung 843 wurde aus dem Ostteil später Deutschland.'}
+  ]},
+
+ {id:'leben-ma',area:'ma',title:'Burg, Kloster, Stadt',sub:'Leben im Mittelalter',
+  lead:'Wo lebten die Menschen im Mittelalter? Drei Orte prägten diese Zeit: die Burg, das Kloster und die Stadt.',
+  steps:[
+   {dur:7500,text:'Die Burg war Wohnsitz und Festung eines Adligen. Dicke Mauern, ein hoher Turm, der Bergfried, und ein Graben schützten vor Angreifern.',
+    els:[ico('cas',60,44,'purple'),tbox(15,116,140,'BURG','Wohnsitz und Festung des Adels: Mauern, Turm, Graben','purple',104)]},
+   {dur:8000,text:'Im Kloster lebten Mönche oder Nonnen nach festen Regeln: „Bete und arbeite“. Sie schrieben Bücher ab, pflegten Kranke und betrieben Schulen.',
+    els:[ico('church',210,44,'blue'),tbox(170,116,140,'KLOSTER','Mönche und Nonnen beten, arbeiten und schreiben Bücher ab','blue',104)]},
+   {dur:7500,text:'Ab dem 12. Jahrhundert entstanden viele neue Städte. Dort lebten Handwerker und Kaufleute. Es gab einen Markt und eine Stadtmauer.',
+    els:[ico('house',362,44,'orange'),tbox(325,116,140,'STADT','Handwerker und Kaufleute, Markt, Stadtmauer','orange',104)]},
+   {dur:8000,text:'„Stadtluft macht frei“: Ein unfreier Bauer, der ein Jahr und einen Tag in einer Stadt lebte, ohne dass sein Herr ihn zurückholte, war frei.',
+    els:[tbox(15,234,450,'STADTLUFT MACHT FREI','Wer ein Jahr und einen Tag in der Stadt lebte, war kein Unfreier mehr.','green')]},
+   {dur:7000,text:'Handwerker schlossen sich in Zünften zusammen, Kaufleute in Gilden. Die Zünfte legten Preise, Qualität und die Ausbildung fest.',
+    els:[tbox(15,318,450,'ZÜNFTE: VEREINE DER HANDWERKER','','gold')]}
+  ],
+  merk:'Burg = Adel, Kloster = Geistliche, Stadt = Bürger. Stadtluft macht frei.',
+  box:{was:'Das Leben im Mittelalter spielte sich auf dem Land, in Burgen, in Klöstern und zunehmend in Städten ab.',
+   erkennen:['Burg: Mauern, Bergfried, Graben, Zugbrücke','Kloster: Kirche, Kreuzgang, Schreibstube','Stadt: Mauer, Markt, Rathaus, Zünfte','Dorf: Bauern, Felder, Grundherr'],
+   bedeutung:'In den Städten entstand ein neuer Stand: das Bürgertum. Es wurde durch Handel reich und selbstbewusst.',
+   tipp:'Viele Städte erkennst du heute noch an alten Stadtmauern, Marktplätzen und Namen wie „Burg“ oder „Münster“.'},
+  quiz:[
+   {q:'Wer lebte auf einer Burg?',a:['Ein Adliger mit seiner Familie','Mönche','Händler','Der Papst'],why:'Burgen waren Wohnsitz und Festung des Adels.'},
+   {q:'Was bedeutet „Stadtluft macht frei“?',a:['Ein Unfreier wurde nach einem Jahr und einem Tag in der Stadt frei','In der Stadt war die Luft sauberer','In der Stadt musste man keine Steuern zahlen','Jeder durfte in der Stadt König werden'],why:'Holte der Herr ihn nicht zurück, war der Bauer nach einem Jahr und einem Tag frei.'},
+   {q:'Was war eine Zunft?',a:['Ein Zusammenschluss von Handwerkern','Ein Teil der Burg','Ein Gebet im Kloster','Eine Steuer des Königs'],why:'Zünfte regelten Preise, Qualität und Ausbildung im Handwerk.'},
+   {q:'Nach welcher Regel lebten Mönche?',a:['Bete und arbeite','Kämpfe und herrsche','Handle und verdiene','Reise und entdecke'],why:'„Ora et labora“ – bete und arbeite.'}
+  ]},
+
+ {id:'kreuzzuege',area:'ma',title:'Kreuzzüge',sub:'Krieg um Jerusalem',
+  lead:'Fast 200 Jahre lang zogen Heere aus Europa in den Nahen Osten. Ihr Ziel: Jerusalem, die heilige Stadt.',
+  steps:[
+   {dur:8000,text:'1095 rief Papst Urban II. die Christen auf, Jerusalem zu erobern. Die Stadt war für Christen, Juden und Muslime heilig und stand unter muslimischer Herrschaft.',
+    els:[`<path class="c-blue" opacity=".22" d="M55 190a175 48 0 1 0 350 0a175 48 0 1 0-350 0"/>`+txt(200,194,'MITTELMEER','ts f-blue'),pill(110,60,'EUROPA','text'),
+     axis(322,22,462),ev(mk(1080,1300)(1095),322,296,'1095 AUFRUF','gold','start',30)]},
+   {dur:8000,text:'Tausende Ritter, aber auch Bauern zogen los. Sie hofften auf Vergebung ihrer Sünden, auf Abenteuer oder auf Reichtum. Ihr Weg führte über Konstantinopel.',
+    els:[dot(330,110,'purple')+txt(330,96,'KONSTANTINOPEL','ts f-purple'),
+     `<path class="s-red" stroke-width="2.5" stroke-dasharray="6 4" fill="none" d="M110 76Q300 40 330 110Q370 168 402 190"/>`+arr(398,186,422,208,'red')]},
+   {dur:8000,text:'1099 eroberten die Kreuzfahrer Jerusalem. Dabei töteten sie einen großen Teil der Bewohner, Muslime wie Juden.',
+    els:[dot(430,214,'red',6)+pill(470,246,'JERUSALEM','red','end')+txt(470,272,'heilig für drei Religionen','ts','end'),ev(mk(1080,1300)(1099),322,350,'1099 JERUSALEM','red','start',30)]},
+   {dur:8000,text:'Es folgten viele weitere Kreuzzüge, doch die Christen konnten das Heilige Land nicht halten. 1291 fiel mit Akkon die letzte Stadt der Kreuzfahrer.',
+    els:[ev(mk(1080,1300)(1291),322,296,'1291 AKKON FÄLLT','purple','end',470)]},
+   {dur:8000,text:'Die Folgen: Es entstand Hass zwischen den Religionen, auch Juden in Europa wurden verfolgt. Gleichzeitig wuchs der Handel, und Europa lernte vom Wissen der arabischen Welt.',
+    els:[pill(240,24,'FOLGEN: HASS – ABER AUCH HANDEL UND WISSEN','orange')]}
+  ],
+  merk:'Kreuzzüge 1096–1291: Kriegszüge nach Jerusalem. Sie brachten Gewalt, aber auch Handel und neues Wissen.',
+  box:{was:'Die Kreuzzüge waren Kriegszüge christlicher Heere ins Heilige Land zwischen 1096 und 1291.',
+   erkennen:['Aufruf von Papst Urban II. 1095','Ziel: Jerusalem','1099 Eroberung mit vielen Toten','1291 Ende mit dem Fall von Akkon'],
+   bedeutung:'Europa lernte arabische Zahlen, Medizin, Gewürze und Seide kennen. Gleichzeitig vergifteten die Kreuzzüge das Verhältnis zwischen den Religionen für lange Zeit.',
+   tipp:'Die Ziffern 0 bis 9, die wir heute benutzen, kamen über die arabische Welt nach Europa.'},
+  quiz:[
+   {q:'Wer rief 1095 zum Kreuzzug auf?',a:['Papst Urban II.','Karl der Große','Kaiser Augustus','Martin Luther'],why:'Papst Urban II. rief 1095 zur Eroberung Jerusalems auf.'},
+   {q:'Was war das Ziel der Kreuzzüge?',a:['Jerusalem','Rom','Konstantinopel','Aachen'],why:'Die Kreuzfahrer wollten Jerusalem unter christliche Herrschaft bringen.'},
+   {q:'Rechne: Von 1095 bis 1291 – wie viele Jahre sind das?',a:['196 Jahre','96 Jahre','206 Jahre','186 Jahre'],why:'1291 − 1095 = 196 Jahre.'},
+   {q:'Welche positive Folge hatten die Kontakte zur arabischen Welt?',a:['Europa lernte neues Wissen, z. B. die arabischen Ziffern','Es gab keine Kriege mehr','Alle Menschen wurden frei','Der Buchdruck wurde erfunden'],why:'Handel und Wissen kamen nach Europa – etwa Zahlen, Medizin und Gewürze.'}
+  ]}
+ /*NEUE-LEKTIONEN*/
 ];
 /* Geplante Lektionen (folgen in Paketen) */
 const PLAN=[
@@ -256,7 +659,7 @@ const PLAN=[
  ['nz','Buchdruck & Entdeckungen','Gutenberg und Kolumbus'],['nz','Reformation 1517','Luther und die Spaltung der Kirche'],['nz','Absolutismus','Der Sonnenkönig'],['nz','Französische Revolution','Freiheit, Gleichheit, Brüderlichkeit'],['nz','Industrialisierung','Dampfmaschine und Fabrik'],['nz','Kaiserreich 1871','Deutschland wird ein Staat'],
  ['jh20','Erster Weltkrieg','1914 – 1918'],['jh20','Weimarer Republik','Die erste deutsche Demokratie'],['jh20','NS-Diktatur','1933 – 1945'],['jh20','Zweiter Weltkrieg & Holocaust','Krieg und Völkermord'],['jh20','Teilung & Kalter Krieg','BRD, DDR und die Mauer'],['jh20','Mauerfall & Einheit','1989 und 1990']
 ];
-const ALL=[...LESSONS.map(l=>({...l,ready:true})),...PLAN.map(([area,title,sub],i)=>({id:'p'+i,area,title,sub,ready:false}))];
+const ALL=[...LESSONS.map(l=>({...l,ready:true})),...PLAN.filter(p=>!LESSONS.some(l=>l.title===p[1])).map(([area,title,sub],i)=>({id:'p'+i,area,title,sub,ready:false}))];
 const byArea=a=>ALL.filter(l=>l.area===a);
 const LBY=Object.fromEntries(LESSONS.map(l=>[l.id,l]));
 
@@ -363,7 +766,9 @@ function pause(){P.playing=false;cancelAnimationFrame(P.raf);draw()}
 function toggle(){P.playing?pause():play()}
 
 /* ============ Quiz ============ */
+function elsStatic(L,s){let o='';L.steps.forEach((st,i)=>{if(i>s)return;st.els.forEach(e=>{const x=typeof e==='string'?{s:e}:e;if(x.until!=null&&s>=x.until)return;o+=x.s})});return o}
 function quizPic(k){
+ if(typeof k==='object')return `<svg viewBox="0 0 480 370" aria-hidden="true">${elsStatic(LBY[k.l],k.s)}</svg>`;
  if(k==='vchr')return `<svg viewBox="0 0 480 110" aria-hidden="true"><path class="ax" d="M22 60H462"/><path class="f-text" d="M472 60l-11-6v12z"/>${line(X(0),46,X(0),74,'tk s-gold')}${txt(X(0),94,'CHRISTI GEBURT','ts')}${dot(X(-1400),60,'red',8)}${txt(X(-1400),36,'?','pt f-red')}</svg>`;
  if(k==='jh')return `<svg viewBox="0 0 480 110" aria-hidden="true"><path class="ax" d="M22 60H462"/><path class="f-text" d="M472 60l-11-6v12z"/>${[1400,1500,1600,1700].map(y=>{const x=60+(y-1400)*120;return line(x,52,x,68)+txt(x,90,String(y===1500?1501:y))}).join('')}<rect class="f-gold" x="180" y="51" width="120" height="18" opacity=".6"/></svg>`;
  return ''}
