@@ -376,7 +376,7 @@ function neuerSpieler(l) {
   document.querySelectorAll('#schrittknoepfe .chip').forEach(b => b.addEventListener('click', () => { pos = starts[+b.dataset.k]; setze(true); }));
   document.querySelectorAll('.tempo .chip').forEach(b => b.addEventListener('click', () => { tempo = +b.dataset.v; schreib('erdk-tempo', tempo); tempoKnoepfe(); }));
   const ro = new ResizeObserver(() => { groesse(); zeichne(); }); ro.observe(cv);
-  groesse(); tempoKnoepfe(); setze(false);
+  groesse(); tempoKnoepfe(); setze(true);
   raf = requestAnimationFrame(schleife);
   return { zeichne, stop() { aktiv = false; cancelAnimationFrame(raf); ro.disconnect(); } };
 }
