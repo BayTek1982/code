@@ -262,7 +262,7 @@ function picDraw(c,deg,C){
  const a=deg*Math.PI/180;arrow(c,100,100,100+Math.sin(a)*58,100-Math.cos(a)*58,C.blue,5,14);circle(c,100,100,5,C.ink)}
 let Q=null;
 function genQ(l){const g=typeof l.gen==='function'?l.gen:GEN[l.gen];const q=g(l);q.lid=l.id;return q}
-function quizStart(){let pool=[];ready.forEach(l=>{(l.quiz||[]).forEach(q=>pool.push({...q,lid:l.id}));if(l.gen){pool.push(genQ(l));pool.push(genQ(l))}});pool=shuffle(pool).slice(0,10);
+function quizStart(){let pool=[];ready.forEach(l=>{(l.quiz||[]).forEach(q=>pool.push({...q,lid:l.id}));if(l.gen){pool.push(genQ(l));pool.push(genQ(l))}});const pics=shuffle(pool.filter(q=>q.pic)).slice(0,3);pool=[...pics,...shuffle(pool.filter(q=>!q.pic)).slice(0,10-pics.length)];
  const gens=ready.filter(l=>l.gen);while(pool.length<10&&gens.length)pool.push(genQ(pick(gens)));
  Q={list:shuffle(pool).map(q=>({...q,opts:shuffle([q.a,...q.o])})),i:0,score:0,wrong:new Set()};quizQ()}
 function drawQuizPic(){const cv=document.getElementById('qp');if(!cv||Q.list[Q.i]?.pic==null)return;const d=devicePixelRatio||1;cv.width=cv.height=Math.round(cv.clientWidth*d)||260;const c=cv.getContext('2d'),s=cv.width/200;c.setTransform(s,0,0,s,0,0);c.clearRect(0,0,200,200);Q.list[Q.i].pic(c,colors('red'))}
