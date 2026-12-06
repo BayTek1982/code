@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Code-Kompass</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE  Lern-App für Klasse 6, ruhig und verspielt zugleich
+   IDEA   Kompass Dark: ein Taschen-Terminal, in dem ein kleiner Roboter auf einem Spielfeld lebt
+   PICTURE Kompi auf seinem Gitter, in jeder Lektion als Animation
+   COLOUR fast schwarzer Grund, Kacheln, eine Akzentfarbe je Bereich
+   TYPE   JetBrains Mono für Überschriften und Code, Inter für Text
+   LAYOUT Handy zuerst: Kacheln untereinander; am PC Seitenleiste mit Suche */
+:root{color-scheme:light dark;
+--bg:light-dark(#f3f5f8,#0a0e13);--panel:light-dark(#ffffff,#111821);--panel2:light-dark(#eceff4,#17202b);--line:light-dark(#d6dce4,#243041);
+--ink:light-dark(#101820,#e8edf3);--mute:light-dark(#4f5b69,#8d9aab);
+--c1:light-dark(#1d64c8,#4da3ff);--c2:light-dark(#0b8a57,#3ddc97);--c3:light-dark(#9a6a00,#ffc24b);--c4:light-dark(#c73535,#ff6b6b);--c5:light-dark(#6e46c8,#b18cff);--c6:light-dark(#08808f,#36d6e7);
+--cell:light-dark(#e6eaf0,#162029);--wall:light-dark(#5d6878,#3b4757);--code:light-dark(#0f1720,#0b1118);--codeink:#d8e3ee}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.mono{font-family:"JetBrains Mono",ui-monospace,monospace;letter-spacing:-.02em}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.08;margin:0 0 10px;text-wrap:balance}
+h2{font-size:clamp(22px,3.4vw,30px);line-height:1.1;margin:0 0 8px}
+h3{font-size:17px;margin:0 0 6px}
+p{margin:0 0 10px}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--c1);outline-offset:2px}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:12px;padding:10px max(16px,4vw);background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.logo{font-family:"JetBrains Mono",monospace;font-weight:700;font-size:18px;text-decoration:none;display:flex;align-items:center;gap:8px;white-space:nowrap}
+@media(max-width:480px){.theme .lbl{display:none}.theme button{padding:8px 12px;font-size:17px}}
+.logo svg{width:28px;height:28px}
+.theme{margin-left:auto;display:flex;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.theme button{border:0;background:none;padding:8px 10px;min-height:40px;font-size:14px;color:var(--mute)}
+.theme button[aria-pressed=true]{background:var(--panel2);color:var(--ink);font-weight:600}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr);max-width:1240px;margin:0 auto}
+.side{display:none}
+main{padding:20px max(16px,4vw) 60px}
+@media(min-width:900px){.wrap{grid-template-columns:270px minmax(0,1fr)}.side{display:block;position:sticky;top:61px;height:calc(100vh - 61px);overflow:auto;padding:20px 12px 20px max(16px,2vw);border-right:1px solid var(--line)}main{padding:24px 32px 60px}}
+.side input{width:100%;font-size:16px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
+.side h3{font-size:13px;color:var(--mute);margin:16px 0 4px;font-weight:600}
+.side a{display:block;padding:6px 8px;border-radius:8px;text-decoration:none;font-size:14px}
+.side a:hover{background:var(--panel2)}
+.side a.off{color:var(--mute)}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center;margin-bottom:24px}
+.hero p{color:var(--mute);max-width:44ch}
+.hero svg{width:100%;height:auto;display:block}
+@media(max-width:640px){.hero{grid-template-columns:minmax(0,1fr)}}
+.bento{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.tile{position:relative;display:flex;flex-direction:column;gap:6px;text-align:left;padding:18px;border-radius:18px;background:var(--panel);border:1px solid var(--line);text-decoration:none;min-height:170px;transition:transform .15s,border-color .15s}
+.tile:hover{transform:translateY(-2px);border-color:var(--ac)}
+.tile .ic{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--ac) 16%,transparent);color:var(--ac)}
+.tile .ic svg{width:28px;height:28px}
+.tile h2{font-size:20px;margin:6px 0 0;color:var(--ink)}
+.tile p{color:var(--mute);font-size:15px;margin:0}
+.bar{margin-top:auto;display:flex;align-items:center;gap:10px;font-size:13px;color:var(--mute)}
+.bar i{flex:1;height:6px;border-radius:3px;background:var(--panel2);overflow:hidden}
+.bar b{display:block;height:100%;background:var(--ac);border-radius:3px}
+.tile.wide{grid-column:1/-1;min-height:0;flex-direction:row;align-items:center;gap:16px}
+.back{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:8px 12px;min-height:44px;text-decoration:none;font-size:15px;margin-bottom:16px}
+.head{border-left:5px solid var(--ac);padding-left:14px;margin-bottom:18px}
+.head p{color:var(--mute);margin:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.card{display:block;padding:16px;border-radius:14px;background:var(--panel);border:1px solid var(--line);text-decoration:none}
+.card small{font-family:"JetBrains Mono",monospace;color:var(--ac);font-weight:700;font-size:13px}
+.card h3{margin:6px 0 0;font-family:Inter,sans-serif;letter-spacing:0;font-size:17px}
+.card .st{font-size:13px;color:var(--mute);margin-top:8px}
+.card.done .st{color:var(--c2)}
+.card.soon{opacity:.6}
+.card:not(.soon):hover{border-color:var(--ac)}
+.stage{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.stage svg{display:block;width:100%;height:auto}
+.ctrl{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 12px;border-top:1px solid var(--line);background:var(--panel2)}
+.btn{border:1px solid var(--line);background:var(--panel);border-radius:10px;min-height:44px;min-width:44px;padding:0 12px;font-size:15px;display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none}
+.btn.pri{background:var(--ac,var(--c1));border-color:transparent;color:#061018;font-weight:700}
+.btn[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ctrl input[type=range]{flex:1 1 160px;accent-color:var(--ac)}
+.steps{display:flex;flex-wrap:wrap;gap:6px;padding:10px 12px;border-top:1px solid var(--line)}
+.steps button{width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--panel);font-family:"JetBrains Mono",monospace;font-weight:700}
+.steps button.on{background:var(--ac);color:#061018;border-color:transparent}
+.say{margin:14px 0;padding:16px 18px;border-radius:14px;background:var(--panel);border:1px solid var(--line)}
+.say small{font-family:"JetBrains Mono",monospace;color:var(--ac);font-weight:700}
+.say p{font-size:17px;margin:6px 0 0}
+.merk{margin:14px 0;padding:16px 18px;border-radius:14px;border:2px solid var(--ac);background:color-mix(in srgb,var(--ac) 9%,var(--panel))}
+.merk b{font-family:"JetBrains Mono",monospace}
+.boxes{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:14px 0}
+.box{padding:16px;border-radius:14px;background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--bc)}
+.box h3{color:var(--bc);font-family:Inter,sans-serif;letter-spacing:0}
+.box p{margin:0;font-size:15px}
+.nav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:18px}
+.play{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
+@media(max-width:760px){.play{grid-template-columns:minmax(0,1fr)}}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.chip{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:6px 12px;min-height:38px;font-size:14px}
+.chip.on{background:var(--c2);color:#061018;border-color:transparent;font-weight:700}
+.chip.code{font-family:"JetBrains Mono",monospace;font-size:13px}
+textarea{width:100%;min-height:220px;resize:vertical;font:16px/1.6 "JetBrains Mono",monospace;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--code);color:var(--codeink);tab-size:2}
+.msg{margin-top:10px;padding:12px 14px;border-radius:12px;background:var(--panel2);font-size:15px;min-height:48px}
+.msg.ok{background:color-mix(in srgb,var(--c2) 18%,var(--panel));}
+.msg.err{background:color-mix(in srgb,var(--c4) 18%,var(--panel));}
+.task{padding:14px 16px;border-radius:14px;background:var(--panel);border:1px solid var(--line);margin-bottom:12px}
+.task p{margin:0}
+.help{font-size:14px;color:var(--mute)}
+.help code{font-family:"JetBrains Mono",monospace;color:var(--ink)}
+.q{padding:18px;border-radius:18px;background:var(--panel);border:1px solid var(--line);max-width:720px}
+.q .pic{max-width:340px;margin:10px 0}
+.q .pic svg{width:100%;height:auto;display:block}
+.opts{display:grid;gap:8px;margin-top:12px}
+.opt{text-align:left;border:1px solid var(--line);background:var(--panel2);border-radius:12px;padding:12px 14px;min-height:48px;font-size:16px}
+.opt.right{border-color:var(--c2);background:color-mix(in srgb,var(--c2) 18%,var(--panel))}
+.opt.wrong{border-color:var(--c4);background:color-mix(in srgb,var(--c4) 18%,var(--panel))}
+.big{font-family:"JetBrains Mono",monospace;font-size:clamp(40px,8vw,64px);font-weight:700;color:var(--c2);line-height:1}
+.sample{font-size:13px;color:var(--mute)}
+@media(prefers-reduced-motion:reduce){.tile{transition:none}.tile:hover{transform:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#start" aria-label="Startseite"><svg viewBox="0 0 28 28" aria-hidden="true"><rect x="3" y="6" width="22" height="18" rx="6" fill="var(--c2)"/><rect x="7" y="9" width="14" height="7" rx="3" fill="#0a0e13"/><circle cx="11" cy="12.5" r="1.6" fill="#7ff0ff"/><circle cx="17" cy="12.5" r="1.6" fill="#7ff0ff"/><path d="M11 6 14 2 17 6Z" fill="var(--c2)"/></svg>Code-Kompass</a>
+  <div class="theme" role="group" aria-label="Farbmodus">
+    <button data-t="dark" aria-pressed="false" aria-label="Dunkel">☾<span class="lbl"> Dunkel</span></button><button data-t="light" aria-pressed="false" aria-label="Hell">☀<span class="lbl"> Hell</span></button><button data-t="auto" aria-pressed="false" aria-label="Automatisch">◐<span class="lbl"> Auto</span></button>
+  </div>
+</header>
+<div class="wrap">
+  <aside class="side" aria-label="Alle Lektionen">
+    <label for="such" class="mono" style="font-size:13px;color:var(--mute)">Lektion suchen</label>
+    <input id="such" type="search" placeholder="z. B. Schleife" autocomplete="off">
+    <nav id="sideList"></nav>
+  </aside>
+  <main id="view" tabindex="-1"><h1>Code-Kompass</h1><p>Die App wird geladen …</p></main>
+</div>
+<script>
+{
+/* ---------- Hilfen ---------- */
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store = {
+  get(k, d){ try{ const v = localStorage.getItem('ck-' + k); return v == null ? d : JSON.parse(v); }catch(e){ return d; } },
+  set(k, v){ try{ localStorage.setItem('ck-' + k, JSON.stringify(v)); }catch(e){} }
+};
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+
+/* ---------- Farbmodus ---------- */
+function setTheme(t){
+  if(t === 'auto') document.documentElement.removeAttribute('data-theme');
+  else document.documentElement.setAttribute('data-theme', t);
+  document.querySelectorAll('.theme button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.t === t)));
+  store.set('theme', t);
+}
+document.querySelectorAll('.theme button').forEach(b => b.addEventListener('click', () => setTheme(b.dataset.t)));
+setTheme(store.get('theme', 'dark'));
+
+/* ---------- Kompis Welt ---------- */
+const DIRS = [[0,-1],[1,0],[0,1],[-1,0]];             // Norden, Osten, Süden, Westen
+const DIRNAME = ['Norden','Osten','Süden','Westen'];
+function mkWorld(o){ return { w:o.w, h:o.h, walls:new Set(o.walls || []), bricks:{...(o.bricks || {})}, star:o.star || null, goalBricks:o.goalBricks || null, k:{x:o.k[0], y:o.k[1], d:o.k[2]} }; }
+function cloneW(W){ return { ...W, bricks:{...W.bricks}, k:{...W.k} }; }
+function blocked(W, x, y){ return x < 0 || y < 0 || x >= W.w || y >= W.h || W.walls.has(x + ',' + y); }
+
+function starSvg(cx, cy, r, extra = ''){
+  let p = '';
+  for(let i = 0; i < 10; i++){ const a = Math.PI / 5 * i - Math.PI / 2, rr = i % 2 ? r * .45 : r; p += (cx + rr * Math.cos(a)).toFixed(1) + ',' + (cy + rr * Math.sin(a)).toFixed(1) + ' '; }
+  return `<polygon points="${p}" fill="var(--c3)" ${extra}/>`;
+}
+function kompiSvg(cx, cy, cs, ang){
+  const r = cs * .34;
+  return `<g transform="translate(${cx.toFixed(1)},${cy.toFixed(1)}) rotate(${ang.toFixed(1)})">
+  <ellipse cx="0" cy="${r * 1.05}" rx="${r * .95}" ry="${r * .22}" fill="#000" opacity=".2"/>
+  <rect x="${-r * 1.18}" y="${-r * .45}" width="${r * .3}" height="${r * 1.05}" rx="${r * .12}" fill="#2a3542"/>
+  <rect x="${r * .88}" y="${-r * .45}" width="${r * .3}" height="${r * 1.05}" rx="${r * .12}" fill="#2a3542"/>
+  <path d="M${-r * .38} ${-r * .78} L0 ${-r * 1.3} L${r * .38} ${-r * .78}Z" fill="var(--c2)"/>
+  <rect x="${-r}" y="${-r * .82}" width="${2 * r}" height="${r * 1.78}" rx="${r * .45}" fill="var(--c2)"/>
+  <rect x="${-r}" y="${r * .3}" width="${2 * r}" height="${r * .66}" rx="${r * .3}" fill="#000" opacity=".12"/>
+  <rect x="${-r * .7}" y="${-r * .6}" width="${r * 1.4}" height="${r * .62}" rx="${r * .26}" fill="#0a0e13"/>
+  <circle cx="${-r * .32}" cy="${-r * .29}" r="${r * .14}" fill="#7ff0ff"/><circle cx="${r * .32}" cy="${-r * .29}" r="${r * .14}" fill="#7ff0ff"/>
+  </g>`;
+}
+function drawWorld(W, pose, bx, by, cs, bricks){
+  const B = bricks || W.bricks;
+  let s = '';
+  for(let y = 0; y < W.h; y++) for(let x = 0; x < W.w; x++){
+    const X = bx + x * cs, Y = by + y * cs, key = x + ',' + y, wall = W.walls.has(key);
+    s += `<rect x="${X + 2}" y="${Y + 2}" width="${cs - 4}" height="${cs - 4}" rx="${cs * .14}" fill="var(${wall ? '--wall' : '--cell'})"/>`;
+    if(W.goalBricks && W.goalBricks.includes(key) && !B[key]) s += `<rect x="${X + cs * .18}" y="${Y + cs * .28}" width="${cs * .64}" height="${cs * .44}" rx="5" fill="none" stroke="var(--c4)" stroke-width="2" stroke-dasharray="5 4"/>`;
+    const b = B[key];
+    if(b){
+      s += `<rect x="${X + cs * .18}" y="${Y + cs * .28}" width="${cs * .64}" height="${cs * .44}" rx="5" fill="var(--c4)"/><path d="M${X + cs * .18} ${Y + cs * .5}h${cs * .64}M${X + cs * .5} ${Y + cs * .28}v${cs * .22}" stroke="#000" stroke-opacity=".25" stroke-width="2"/>`;
+      if(b > 1) s += `<text x="${X + cs * .8}" y="${Y + cs * .26}" text-anchor="middle" font-size="${Math.max(13, cs * .26)}" font-weight="700" fill="var(--ink)">${b}</text>`;
+    }
+  }
+  if(W.star) s += starSvg(bx + (W.star[0] + .5) * cs, by + (W.star[1] + .5) * cs, cs * .32);
+  if(pose) s += kompiSvg(bx + (pose.x + .5) * cs, by + (pose.y + .5) * cs, cs, pose.a);
+  return s;
+}
+
+/* ---------- Kompi-Sprache: Parser und Ausführung ---------- */
+const CMDS = ['schritt','linksdrehen','rechtsdrehen','hinlegen','aufheben'];
+const CONDS = {
+  istwand: W => { const [dx, dy] = DIRS[W.k.d]; return blocked(W, W.k.x + dx, W.k.y + dy); },
+  istziegel: W => !!W.bricks[W.k.x + ',' + W.k.y],
+  istziel: W => !!W.star && W.star[0] === W.k.x && W.star[1] === W.k.y
+};
+function parse(src){
+  const lines = src.split('\n').map((t, i) => ({ t:t.replace(/#.*/, '').trim().toLowerCase().replace(/\s+/g, ' '), n:i + 1 })).filter(l => l.t);
+  let i = 0;
+  const cond = (s, n) => {
+    let neg = false; s = s.trim();
+    if(s.startsWith('nicht ')){ neg = true; s = s.slice(6).trim(); }
+    else if(s.startsWith('nicht') && CONDS[s.slice(5)]){ neg = true; s = s.slice(5); }
+    if(!CONDS[s]) throw { n, msg:`Die Bedingung „${s}“ kenne ich nicht. Möglich sind istWand, istZiegel und istZiel, auch mit „nicht“ davor.` };
+    return { c:s, neg };
+  };
+  const expectEnd = (n, w) => { if(i >= lines.length || lines[i].t !== 'ende') throw { n, msg:`Zu „${w}“ in Zeile ${n} fehlt das passende „ende“.` }; i++; };
+  function block(ends){
+    const out = [];
+    while(i < lines.length){
+      const { t, n } = lines[i];
+      if(ends.includes(t)) return out;
+      i++;
+      let m;
+      if(CMDS.includes(t)) out.push({ k:'cmd', c:t, n });
+      else if((m = t.match(/^wiederhole (\d+) ?mal$/))){ const body = block(['ende']); expectEnd(n, 'wiederhole'); out.push({ k:'rep', times:+m[1], body, n }); }
+      else if((m = t.match(/^solange (.+)$/))){ const c = cond(m[1], n); const body = block(['ende']); expectEnd(n, 'solange'); out.push({ k:'while', ...c, body, n }); }
+      else if((m = t.match(/^wenn (.+?)( dann)?$/))){ const c = cond(m[1], n); const body = block(['ende','sonst']); let els = []; if(i < lines.length && lines[i].t === 'sonst'){ i++; els = block(['ende']); } expectEnd(n, 'wenn'); out.push({ k:'if', ...c, body, els, n }); }
+      else if(t === 'ende' || t === 'sonst') throw { n, msg:`„${t}“ steht hier ohne passenden Anfang.` };
+      else throw { n, msg:`Den Befehl „${t}“ kenne ich nicht. Tippe auf die grauen Befehle über dem Eingabefeld, dann stimmt die Schreibweise.` };
+    }
+    return out;
+  }
+  return block([]);
+}
+function run(prog, W0, max = 500){
+  const W = cloneW(W0);
+  const frames = [{ k:{...W.k}, bricks:{...W.bricks}, n:0 }];
+  let steps = 0, err = null;
+  const act = (c, n) => {
+    if(++steps > max) throw { n, msg:'Das Programm läuft zu lange. Steckt Kompi in einer Endlosschleife?' };
+    const k = W.k, key = k.x + ',' + k.y;
+    if(c === 'schritt'){ const [dx, dy] = DIRS[k.d]; if(blocked(W, k.x + dx, k.y + dy)) throw { n, msg:'Autsch! Vor Kompi ist eine Wand.' }; k.x += dx; k.y += dy; }
+    else if(c === 'linksdrehen') k.d = (k.d + 3) % 4;
+    else if(c === 'rechtsdrehen') k.d = (k.d + 1) % 4;
+    else if(c === 'hinlegen') W.bricks[key] = (W.bricks[key] || 0) + 1;
+    else if(c === 'aufheben'){ if(!W.bricks[key]) throw { n, msg:'Hier liegt kein Ziegel zum Aufheben.' }; if(--W.bricks[key] === 0) delete W.bricks[key]; }
+    frames.push({ k:{...k}, bricks:{...W.bricks}, n, c });
+  };
+  const test = s => { const v = CONDS[s.c](W); return s.neg ? !v : v; };
+  const exec = list => { for(const s of list){
+    if(s.k === 'cmd') act(s.c, s.n);
+    else if(s.k === 'rep'){ for(let j = 0; j < s.times; j++) exec(s.body); }
+    else if(s.k === 'while'){ let g = 0; while(test(s)){ if(++g > max) throw { n:s.n, msg:'Diese solange-Schleife hört nie auf.' }; exec(s.body); } }
+    else if(s.k === 'if') exec(test(s) ? s.body : s.els);
+  } };
+  try{ exec(prog); }catch(e){ if(e && e.msg) err = e; else throw e; }
+  // Winkel fortlaufend berechnen, damit Drehungen weich aussehen
+  let a = frames[0].k.d * 90;
+  frames.forEach((f, idx) => { if(idx){ let d = f.k.d - frames[idx - 1].k.d; if(d === 3) d = -1; if(d === -3) d = 1; a += d * 90; } f.a = a; });
+  return { frames, err, W };
+}
+function poseAt(frames, f){
+  const i = Math.min(frames.length - 1, Math.floor(f)), j = Math.min(frames.length - 1, i + 1), t = clamp(f - i);
+  const A = frames[i], B = frames[j], e = t < .5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2;
+  return { x:A.k.x + (B.k.x - A.k.x) * e, y:A.k.y + (B.k.y - A.k.y) * e, a:A.a + (B.a - A.a) * e, bricks:(t > .5 ? B : A).bricks, n:B.n };
+}
+
+/* ---------- Szenen-Bausteine (SVG 600 × 380) ---------- */
+const T = (x, y, s, txt, o = '') => `<text x="${x}" y="${y}" font-size="${s}" ${o}>${esc(txt)}</text>`;
+const pill = (x, y, txt, col, fs = 22) => { const ww = txt.length * fs * .56 + 36, h = fs * 2.1; return { w:ww, s:`<rect x="${x}" y="${y}" width="${ww}" height="${h}" rx="${h / 2}" fill="color-mix(in srgb,${col} 18%,transparent)" stroke="${col}" stroke-width="2"/>` + T(x + ww / 2, y + h * .66, fs, txt, `text-anchor="middle" font-weight="600" fill="var(--ink)"`) }; };
+const codePanel = (x, y, w, h, lines, shown, hi) => {
+  let s = `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="14" fill="var(--code)"/>`;
+  lines.forEach((l, i) => { if(i >= shown) return; const ly = y + 38 + i * 50;
+    if(i === hi) s += `<rect x="${x + 6}" y="${ly - 30}" width="${w - 12}" height="44" rx="8" fill="var(--c2)" opacity=".28"/>`;
+    s += T(x + 12, ly, 17, String(i + 1), `fill="#6b7a8c" font-family="JetBrains Mono,monospace"`) + T(x + 36, ly, 22, l, `fill="var(--codeink)" font-family="JetBrains Mono,monospace" font-weight="500"`); });
+  return s;
+};
+
+/* ---------- Lektion 1: Was ist ein Algorithmus? ---------- */
+const L1code = ['schritt','schritt','linksDrehen','schritt','schritt'];
+const L1world = mkWorld({ w:5, h:4, k:[0,3,1], star:[2,1] });
+const L1run = run(parse(L1code.join('\n')), L1world);
+const rezept = ['Mehl, Milch und Eier in eine Schüssel','Alles glatt verrühren','Pfanne mit etwas Öl heiß machen','Teig hineingeben, beide Seiten backen'];
+function sceneAlgo1(step, p){
+  let s = '';
+  if(step <= 1){
+    s += T(30, 44, 26, 'Rezept: Pfannkuchen', `font-family="JetBrains Mono,monospace" font-weight="700" fill="var(--c1)"`);
+    const shown = step === 0 ? 1 + Math.floor(p * 3.99) : 4;
+    rezept.forEach((r, i) => { if(i >= shown) return; const y = 70 + i * 72, op = step === 1 ? .3 : 1;
+      s += `<g opacity="${op}"><rect x="30" y="${y}" width="540" height="58" rx="14" fill="var(--panel2)" stroke="var(--line)"/><circle cx="62" cy="${y + 29}" r="17" fill="var(--c1)"/>` + T(62, y + 36, 20, String(i + 1), `text-anchor="middle" font-weight="700" fill="#061018"`) + T(92, y + 37, 22, r, `fill="var(--ink)"`) + '</g>'; });
+    if(step === 1){
+      s += `<rect x="40" y="70" width="520" height="270" rx="20" fill="var(--panel)" stroke="var(--c1)" stroke-width="3"/>` + T(300, 132, 44, 'Algorithmus', `text-anchor="middle" font-family="JetBrains Mono,monospace" font-weight="700" fill="var(--c1)"`);
+      const n = 1 + Math.floor(p * 2.99), a1 = pill(0, 0, 'eindeutig', 'var(--c1)'), a2 = pill(0, 0, 'führt zum Ziel', 'var(--c1)'), a3 = pill(0, 0, 'Schritt für Schritt', 'var(--c1)');
+      const x1 = 300 - (a1.w + a2.w + 14) / 2;
+      if(n > 0) s += pill(x1, 168, 'eindeutig', 'var(--c1)').s;
+      if(n > 1) s += pill(300 - a3.w / 2, 248, 'Schritt für Schritt', 'var(--c1)').s;
+      if(n > 2) s += pill(x1 + a1.w + 14, 168, 'führt zum Ziel', 'var(--c1)').s;
+    }
+    return s;
+  }
+  const cs = 72, bx = 16, by = 46;
+  let pose = { x:0, y:3, a:90 }, hi = -1, shown = 0;
+  if(step === 2){ s += T(16, 34, 24, 'Ziel: Kompi soll zum Stern', `font-weight="700" fill="var(--c3)"`); }
+  if(step === 3){ shown = 1 + Math.floor(p * 4.99); s += T(16, 34, 24, 'Das Programm', `font-weight="700" fill="var(--c2)"`); }
+  if(step === 4){ const n = L1run.frames.length - 1, f = p * n; pose = poseAt(L1run.frames, f); hi = Math.min(n - 1, Math.floor(f)); shown = 5; s += T(16, 34, 24, 'Kompi führt aus …', `font-weight="700" fill="var(--c2)"`); }
+  if(step === 5){ const fr = L1run.frames.at(-1); pose = { x:fr.k.x, y:fr.k.y, a:fr.a }; shown = 5; }
+  s += drawWorld(L1world, null, bx, by, cs);
+  if(step === 5){ const g = .55 + .45 * Math.sin(p * Math.PI * 4); s += `<circle cx="${bx + 2.5 * cs}" cy="${by + 1.5 * cs}" r="${cs * .5}" fill="var(--c3)" opacity="${(.25 * g).toFixed(2)}"/>`; }
+  s += kompiSvg(bx + (pose.x + .5) * cs, by + (pose.y + .5) * cs, cs, pose.a);
+  if(shown) s += codePanel(386, 46, 204, 288, L1code, shown, hi);
+  if(step === 5) s += `<rect x="80" y="270" width="232" height="58" rx="29" fill="var(--c2)"/>` + T(196, 308, 24, '✓ Ziel erreicht!', `text-anchor="middle" font-weight="700" fill="#061018"`);
+  if(step === 2) s += `<path d="M${bx + .5 * cs + 30} ${by + 3.5 * cs} q60 -10 ${cs * 1.5} ${-cs * 1.3}" fill="none" stroke="var(--c3)" stroke-width="3" stroke-dasharray="7 7" opacity=".8"/>`;
+  return s;
+}
+
+/* ---------- Inhalte: Bereiche und Lektionen ---------- */
+const ICONS = {
+  algo:'<svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M10 7h13M10 14h13M10 21h13"/><circle cx="5" cy="7" r="1.6" fill="currentColor"/><circle cx="5" cy="14" r="1.6" fill="currentColor"/><circle cx="5" cy="21" r="1.6" fill="currentColor"/></svg>',
+  kompi:'<svg viewBox="0 0 28 28"><rect x="4" y="7" width="20" height="16" rx="6" fill="currentColor"/><rect x="8" y="10" width="12" height="6" rx="3" fill="#0a0e13"/><path d="M11 7 14 3 17 7Z" fill="currentColor"/></svg>',
+  loop:'<svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12a8 8 0 1 0 0 5"/><path d="M23 6v6h-6"/></svg>',
+  cond:'<svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v8M14 11 6 19v6M14 11l8 8v6"/></svg>',
+  obj:'<svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M14 3 24 8.5v11L14 25 4 19.5v-11Z"/><path d="M4 8.5 14 14l10-5.5M14 14v11"/></svg>',
+  py:'<svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7 3 14l6 7M19 7l6 7-6 7M16 5l-4 18"/></svg>',
+  play:'<svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><rect x="3" y="3" width="22" height="22" rx="4"/><path d="M3 10h22M3 17h22M10 3v22M17 3v22"/></svg>',
+  quiz:'<svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M10 10a4 4 0 1 1 6 3.5c-1.4.8-2 1.7-2 3.5"/><circle cx="14" cy="22" r="1.4" fill="currentColor"/></svg>'
+};
+const AREAS = [
+  { id:'algo', name:'Wie Computer denken', col:'--c1', desc:'Was ein Algorithmus ist und warum jede Anweisung genau sein muss.', lessons:[
+    { id:'algo-1', title:'Was ist ein Algorithmus?', scene:sceneAlgo1,
+      steps:[
+        { text:'Du kennst Algorithmen schon aus dem Alltag. Ein Rezept sagt dir Schritt für Schritt, was du tun musst.', anim:3000, dur:4800 },
+        { text:'So eine Anleitung heißt Algorithmus. Sie ist eindeutig, geht Schritt für Schritt vor und führt sicher zum Ziel.', anim:2400, dur:4800 },
+        { text:'Auch Computer brauchen solche Anleitungen. Das ist Kompi, unser Roboter. Er soll zum Stern fahren.', anim:1000, dur:4000 },
+        { text:'Wir schreiben die Anleitung in Befehlen, die Kompi versteht. Ein Algorithmus in einer Computersprache heißt Programm.', anim:3000, dur:4800 },
+        { text:'Kompi führt die Befehle der Reihe nach aus: zwei Schritte vor, nach links drehen, wieder zwei Schritte vor.', anim:6000, dur:7000 },
+        { text:'Ziel erreicht! Kompi macht genau das, was im Programm steht, nicht mehr und nicht weniger. Darum muss jede Anweisung stimmen.', anim:4000, dur:4000 }
+      ],
+      merk:'Ein Algorithmus ist eine eindeutige Schritt-für-Schritt-Anleitung, die ein Problem löst. Schreibt man ihn in einer Computersprache auf, heißt er Programm.',
+      boxes:{ was:'Eine Anleitung aus einzelnen, klaren Schritten. Wer sie genau befolgt, kommt immer zum selben Ergebnis.',
+        so:'Jeder Schritt ist eindeutig, die Reihenfolge steht fest, und am Ende ist das Ziel erreicht. Beispiele: Rezept, Bastelanleitung, Wegbeschreibung.',
+        bed:'Ein Computer kann nicht raten. Er führt nur aus, was im Programm steht. Deshalb muss der Algorithmus vorher gut durchdacht sein.',
+        tipp:'Öffne den Spielplatz und lass Kompi in Aufgabe 1 mit deinen eigenen Befehlen zum Stern fahren.' },
+      try:1 },
+    { id:'algo-2', title:'Anweisungen müssen genau sein' },
+    { id:'algo-3', title:'Die Reihenfolge zählt' },
+    { id:'algo-4', title:'Fehler finden (Debugging)' } ] },
+  { id:'kompi', name:'Kompi steuern', col:'--c2', desc:'Das Spielfeld und die ersten Befehle: laufen, drehen, Ziegel legen.', lessons:[
+    { id:'kompi-1', title:'Das Spielfeld' }, { id:'kompi-2', title:'Erste Befehle' }, { id:'kompi-3', title:'Drehen und Laufen' }, { id:'kompi-4', title:'Ziegel legen und aufheben' } ] },
+  { id:'loop', name:'Wiederholen', col:'--c3', desc:'Schleifen sparen Arbeit: wiederhole … mal und solange.', lessons:[
+    { id:'loop-1', title:'wiederhole … mal' }, { id:'loop-2', title:'Schleife in der Schleife' }, { id:'loop-3', title:'solange …' }, { id:'loop-4', title:'Muster zeichnen' } ] },
+  { id:'cond', name:'Entscheiden', col:'--c4', desc:'Mit wenn und sonst reagiert Kompi auf seine Umgebung.', lessons:[
+    { id:'cond-1', title:'wenn … dann' }, { id:'cond-2', title:'wenn … sonst' }, { id:'cond-3', title:'Sensoren: Wand und Ziegel' }, { id:'cond-4', title:'Bedingungen kombinieren' } ] },
+  { id:'obj', name:'Objekte und Klassen', col:'--c5', desc:'Wie Informatiker die Welt beschreiben: Objekte, Attribute, Methoden.', lessons:[
+    { id:'obj-1', title:'Was ist ein Objekt?' }, { id:'obj-2', title:'Attribute und Werte' }, { id:'obj-3', title:'Methoden' }, { id:'obj-4', title:'Klassen als Bauplan' }, { id:'obj-5', title:'Die Punktschreibweise' } ] },
+  { id:'py', name:'Erste Schritte in Python', col:'--c6', desc:'Eine echte Programmiersprache: Ausgaben, Variablen, if und for.', lessons:[
+    { id:'py-1', title:'print: der Computer spricht' }, { id:'py-2', title:'Variablen' }, { id:'py-3', title:'Eingaben' }, { id:'py-4', title:'if in Python' }, { id:'py-5', title:'for-Schleifen' } ] }
+];
+const ALL = AREAS.flatMap(a => a.lessons.map((l, i) => ({ ...l, area:a, idx:i })));
+const findLesson = id => ALL.find(l => l.id === id);
+let seen = new Set(store.get('seen', []));
+const markSeen = id => { if(!seen.has(id)){ seen.add(id); store.set('seen', [...seen]); renderSide(); } };
+
+/* ---------- Spielplatz-Aufgaben ---------- */
+const LEVELS = [
+  { name:'1 · Geradeaus', task:'Fahre Kompi zum Stern.', world:{ w:6, h:3, k:[0,1,1], star:[4,1] }, start:'schritt\n', hint:'Kompi schaut nach Osten. Wie viele Schritte braucht er?' },
+  { name:'2 · Um die Ecke', task:'Der Stern liegt um die Ecke. Denk ans Drehen.', world:{ w:5, h:4, k:[0,3,1], star:[3,0] }, start:'schritt\nschritt\nschritt\n', hint:'Erst nach rechts fahren, dann linksDrehen und nach oben fahren.' },
+  { name:'3 · Ziegel-Reihe', task:'Lege auf jedes rot markierte Feld einen Ziegel. hinlegen legt den Ziegel auf das Feld, auf dem Kompi steht.', world:{ w:6, h:3, k:[0,1,1], goalBricks:['0,1','1,1','2,1','3,1'] }, start:'wiederhole 4 mal\n  hinlegen\n  \nende\n', hint:'Innerhalb der Schleife: hinlegen und danach einen schritt.' },
+  { name:'4 · Bis zur Wand', task:'Fahre bis zur Wand, ohne die Felder zu zählen.', world:{ w:8, h:3, k:[0,1,1], star:[7,1] }, start:'solange nicht istWand\n  \nende\n', hint:'Was soll Kompi tun, solange vor ihm keine Wand ist?' },
+  { name:'5 · Hindernis', task:'Eine Mauer steht im Weg. Umfahre sie und erreiche den Stern.', world:{ w:7, h:3, k:[0,2,1], walls:['3,2'], star:[6,2] }, start:'', hint:'Zum Beispiel: hoch, an der Mauer vorbei, wieder runter. Oder mit wenn istWand dann … ende.' },
+  { name:'Freies Spiel', task:'Hier gibt es keine Aufgabe. Probiere alles aus, was dir einfällt.', world:{ w:8, h:6, k:[0,5,0] }, start:'# Lass Kompi ein Quadrat aus Ziegeln legen\nwiederhole 4 mal\n  wiederhole 3 mal\n    hinlegen\n    schritt\n  ende\n  rechtsDrehen\nende\n', hint:'' }
+];
+const levelDone = (L, W) => {
+  if(L.world.star && !(W.k.x === L.world.star[0] && W.k.y === L.world.star[1])) return false;
+  if(L.world.goalBricks){ const want = new Set(L.world.goalBricks); for(const k of want) if(!W.bricks[k]) return false; for(const k in W.bricks) if(!want.has(k)) return false; }
+  return !!(L.world.star || L.world.goalBricks);
+};
+
+/* ---------- Quiz-Fragen ---------- */
+const picKompi = d => { const W = mkWorld({ w:3, h:3, k:[1,1,d] }); return `<svg viewBox="0 0 240 240" role="img" aria-label="Kompi auf einem Spielfeld">${drawWorld(W, { x:1, y:1, a:d * 90 }, 0, 0, 80)}</svg>`; };
+const QUIZ = [
+  { q:'Was ist ein Algorithmus?', o:['Eine eindeutige Schritt-für-Schritt-Anleitung','Ein besonders schneller Computer','Ein Fehler im Programm','Ein Bauteil im Roboter'], a:0, why:'Ein Algorithmus ist eine Anleitung aus klaren Schritten, die zum Ziel führt.', l:'algo-1' },
+  { q:'Welche Eigenschaft hat ein Algorithmus NICHT?', o:['Er ist eindeutig','Er hat eine feste Reihenfolge','Er darf an manchen Stellen geraten werden','Er führt zum Ziel'], a:2, why:'Ein Computer kann nicht raten. Jeder Schritt muss eindeutig sein.', l:'algo-1' },
+  { q:'Wie heißt ein Algorithmus, der in einer Computersprache aufgeschrieben ist?', o:['Rezept','Programm','Roboter','Tabelle'], a:1, why:'Ein Algorithmus in einer Computersprache heißt Programm.', l:'algo-1' },
+  { q:'In welche Himmelsrichtung schaut Kompi?', pic:() => picKompi(3), o:['Norden','Osten','Süden','Westen'], a:3, why:'Die Spitze von Kompi zeigt nach links. Auf der Karte ist links Westen.', l:'algo-1' },
+  { q:'In welche Himmelsrichtung schaut Kompi?', pic:() => picKompi(2), o:['Norden','Osten','Süden','Westen'], a:2, why:'Die Spitze zeigt nach unten, also nach Süden.', l:'algo-1' },
+  { q:'Kompi schaut nach Osten. Wohin schaut er nach dem Befehl linksDrehen?', o:['Norden','Süden','Westen','Er schaut weiter nach Osten'], a:0, why:'Von Osten aus eine Vierteldrehung nach links ergibt Norden.', l:'algo-1' },
+  { q:'Kompi schaut nach Norden und dreht sich zweimal nach rechts. Wohin schaut er jetzt?', o:['Osten','Süden','Westen','Norden'], a:1, why:'Norden, eine Drehung nach Osten, noch eine nach Süden.', l:'algo-1' },
+  { q:'Was ist ein Beispiel für einen Algorithmus aus dem Alltag?', o:['Ein Kochrezept','Eine Farbe','Ein Hund','Ein Lied ohne Text'], a:0, why:'Ein Rezept beschreibt Schritt für Schritt, was zu tun ist.', l:'algo-1' }
+];
+
+/* ---------- Seitenleiste mit Suche ---------- */
+function renderSide(){
+  const q = ($('#such').value || '').trim().toLowerCase();
+  let h = '';
+  AREAS.forEach(a => {
+    const ls = a.lessons.filter(l => !q || l.title.toLowerCase().includes(q) || a.name.toLowerCase().includes(q));
+    if(!ls.length) return;
+    h += `<h3>${esc(a.name)}</h3>` + ls.map(l => `<a href="${l.steps ? '#lektion-' + l.id : '#bereich-' + a.id}" class="${l.steps ? '' : 'off'}">${seen.has(l.id) ? '✓ ' : ''}${esc(l.title)}${l.steps ? '' : ' · bald'}</a>`).join('');
+  });
+  if(!q || 'spielplatz quiz'.includes(q)) h += `<h3>Üben</h3><a href="#spielplatz">Spielplatz</a><a href="#quiz">Quiz</a>`;
+  $('#sideList').innerHTML = h || '<p class="help">Nichts gefunden.</p>';
+}
+$('#such').addEventListener('input', renderSide);
+
+/* ---------- Seiten ---------- */
+let P = null, playTimer = null;
+function stopAll(){ if(P){ cancelAnimationFrame(P.raf); P = null; } if(playTimer){ cancelAnimationFrame(playTimer); playTimer = null; } }
+
+function viewStart(){
+  const W = mkWorld({ w:6, h:4, k:[1,2,1], star:[4,1], bricks:{'2,2':1,'3,2':2}, walls:['5,3'] });
+  const tile = (href, col, ic, name, desc, done, tot) => `<a class="tile" href="${href}" style="--ac:var(${col})"><span class="ic">${ICONS[ic]}</span><h2>${esc(name)}</h2><p>${esc(desc)}</p>${tot ? `<span class="bar"><i><b style="width:${Math.round(done / tot * 100)}%"></b></i>${done}/${tot}</span>` : ''}</a>`;
+  $('#view').innerHTML = `
+  <section class="hero">
+    <div><h1>Programmieren lernen mit Kompi</h1><p>Von der ersten Anleitung bis zu echtem Python-Code. Jede Lektion ist ein kleines Video zum Durchklicken. Auf dem Spielplatz steuerst du den Roboter Kompi mit eigenen Befehlen.</p>
+    <a class="btn pri" style="--ac:var(--c2)" href="#lektion-algo-1">Mit Lektion 1 starten</a></div>
+    <svg viewBox="0 0 480 320" role="img" aria-label="Der Roboter Kompi auf seinem Spielfeld">${drawWorld(W, { x:1, y:2, a:90 }, 0, 0, 80)}</svg>
+  </section>
+  <div class="bento">
+    ${AREAS.map(a => tile('#bereich-' + a.id, a.col, a.id, a.name, a.desc, a.lessons.filter(l => seen.has(l.id)).length, a.lessons.length)).join('')}
+    ${tile('#spielplatz', '--c2', 'play', 'Spielplatz', 'Schreibe eigene Programme für Kompi und löse fünf Aufgaben.', 0, 0)}
+    ${tile('#quiz', '--c3', 'quiz', 'Quiz', 'Zehn gemischte Fragen. Bestwert bisher: ' + store.get('best', 0) + ' Punkte.', 0, 0)}
+  </div>`;
+}
+
+function viewArea(a){
+  $('#view').innerHTML = `<a class="back" href="#start">← Startseite</a>
+  <div class="head" style="--ac:var(${a.col})"><h1>${esc(a.name)}</h1><p>${esc(a.desc)}</p></div>
+  <div class="cards" style="--ac:var(${a.col})">${a.lessons.map((l, i) => {
+    const ok = !!l.steps, cls = ok ? (seen.has(l.id) ? 'card done' : 'card') : 'card soon';
+    const inner = `<small>LEKTION ${i + 1}</small><h3>${esc(l.title)}</h3><div class="st">${ok ? (seen.has(l.id) ? '✓ angesehen' : 'Jetzt ansehen') : 'Kommt bald'}</div>`;
+    return ok ? `<a class="${cls}" href="#lektion-${l.id}">${inner}</a>` : `<div class="${cls}">${inner}</div>`;
+  }).join('')}</div>`;
+}
+
+function viewLesson(L){
+  const a = L.area, n = L.steps.length;
+  const ready = ALL.filter(x => x.steps), pos = ready.findIndex(x => x.id === L.id), prev = ready[pos - 1], next = ready[pos + 1];
+  $('#view').innerHTML = `<a class="back" href="#bereich-${a.id}">← ${esc(a.name)}</a>
+  <div style="--ac:var(${a.col})">
+  <div class="head"><small class="mono" style="color:var(--ac);font-weight:700">LEKTION ${L.idx + 1}</small><h1>${esc(L.title)}</h1></div>
+  <div class="stage"><svg id="stg" viewBox="0 0 600 380" role="img" aria-label="Animation zur Lektion"></svg>
+    <div class="ctrl">
+      <button class="btn pri" id="pp" aria-label="Abspielen oder Pause">▶</button>
+      <button class="btn" id="rs" aria-label="Neu starten">↺</button>
+      <input type="range" id="scrub" min="0" max="1000" value="0" aria-label="Spulen">
+      <span role="group" aria-label="Geschwindigkeit" style="display:flex;gap:4px">${[.5,1,2].map(v => `<button class="btn sp" data-v="${v}" aria-pressed="false">${v === .5 ? '½' : v}×</button>`).join('')}</span>
+    </div>
+    <div class="steps" id="stepBtns">${L.steps.map((_, i) => `<button data-i="${i}" aria-label="Schritt ${i + 1}">${i + 1}</button>`).join('')}</div>
+  </div>
+  <div class="say" aria-live="polite"><small id="stepNo"></small><p id="stepTxt"></p></div>
+  <div class="merk"><b>Merksatz:</b> ${esc(L.merk)}</div>
+  <div class="boxes">
+    <div class="box" style="--bc:var(--c1)"><h3>Was ist das?</h3><p>${esc(L.boxes.was)}</p></div>
+    <div class="box" style="--bc:var(--c2)"><h3>So erkennst du es</h3><p>${esc(L.boxes.so)}</p></div>
+    <div class="box" style="--bc:var(--c3)"><h3>Was bedeutet es?</h3><p>${esc(L.boxes.bed)}</p></div>
+    <div class="box" style="--bc:var(--c4)"><h3>Tipp</h3><p>${esc(L.boxes.tipp)}</p></div>
+  </div>
+  ${L.try ? `<a class="btn pri" href="#spielplatz" data-lv="${L.try - 1}" id="tryBtn">Selbst ausprobieren: Aufgabe ${L.try} im Spielplatz</a>` : ''}
+  <div class="nav">${prev ? `<a class="btn" href="#lektion-${prev.id}">← ${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a class="btn" href="#lektion-${next.id}">${esc(next.title)} →</a>` : `<a class="btn" href="#bereich-${a.id}">Zurück zur Übersicht →</a>`}</div>
+  </div>`;
+  const durs = L.steps.map(s => s.dur), total = durs.reduce((x, y) => x + y, 0), offs = durs.map((_, i) => durs.slice(0, i).reduce((x, y) => x + y, 0));
+  P = { L, step:0, t:0, playing:!reduced, speed:store.get('speed', 1), last:performance.now(), raf:0, shownStep:-1 };
+  const ui = { stg:$('#stg'), pp:$('#pp'), scrub:$('#scrub') };
+  const syncStep = () => {
+    if(P.shownStep === P.step) return; P.shownStep = P.step;
+    $('#stepNo').textContent = `SCHRITT ${P.step + 1} / ${n}`;
+    $('#stepTxt').textContent = L.steps[P.step].text;
+    document.querySelectorAll('#stepBtns button').forEach((b, i) => b.classList.toggle('on', i === P.step));
+  };
+  const draw = () => {
+    const st = L.steps[P.step], p = reduced ? 1 : clamp(P.t / st.anim);
+    ui.stg.innerHTML = L.scene(P.step, p);
+    ui.scrub.value = Math.round((offs[P.step] + P.t) / total * 1000);
+    ui.pp.textContent = P.playing ? '❚❚' : '▶';
+    syncStep();
+  };
+  const tick = now => {
+    if(!P) return;
+    const dt = Math.min(100, now - P.last); P.last = now;
+    if(P.playing){
+      P.t += dt * P.speed;
+      if(P.t >= durs[P.step]){
+        if(P.step < n - 1){ P.step++; P.t = 0; }
+        else { P.t = durs[P.step]; P.playing = false; markSeen(L.id); }
+      }
+    }
+    draw();
+    P.raf = requestAnimationFrame(tick);
+  };
+  const setSpeed = v => { P.speed = v; store.set('speed', v); document.querySelectorAll('.sp').forEach(b => b.setAttribute('aria-pressed', String(+b.dataset.v === v))); };
+  setSpeed(P.speed);
+  ui.pp.addEventListener('click', () => { if(!P.playing && P.step === n - 1 && P.t >= durs[n - 1]){ P.step = 0; P.t = 0; } P.playing = !P.playing; });
+  $('#rs').addEventListener('click', () => { P.step = 0; P.t = 0; P.playing = true; });
+  ui.scrub.addEventListener('input', () => { const g = ui.scrub.value / 1000 * total; let i = 0; while(i < n - 1 && g >= offs[i + 1]) i++; P.step = i; P.t = Math.min(durs[i] - 1, g - offs[i]); });
+  document.querySelectorAll('.sp').forEach(b => b.addEventListener('click', () => setSpeed(+b.dataset.v)));
+  document.querySelectorAll('#stepBtns button').forEach(b => b.addEventListener('click', () => { P.step = +b.dataset.i; P.t = 0; P.playing = true; if(P.step === n - 1) markSeen(L.id); }));
+  const tb = $('#tryBtn'); if(tb) tb.addEventListener('click', () => store.set('level', +tb.dataset.lv));
+  P.raf = requestAnimationFrame(tick);
+}
+
+function viewPlay(){
+  let lv = clamp(store.get('level', 0), 0, LEVELS.length - 1);
+  const codes = store.get('codes', {});
+  const solved = new Set(store.get('solved', []));
+  $('#view').innerHTML = `<a class="back" href="#start">← Startseite</a>
+  <div class="head" style="--ac:var(--c2)"><h1>Spielplatz</h1><p>Schreibe ein Programm und drücke auf Start.</p></div>
+  <div class="chips" id="lvls" role="group" aria-label="Aufgaben"></div>
+  <div class="play">
+    <div>
+      <div class="task" id="task"></div>
+      <div class="stage"><svg id="pw" role="img" aria-label="Spielfeld mit Kompi"></svg></div>
+      <div class="msg" id="msg" aria-live="polite">Bereit.</div>
+    </div>
+    <div>
+      <div class="chips" aria-label="Befehle einfügen">${['schritt','linksDrehen','rechtsDrehen','hinlegen','aufheben','wiederhole 3 mal','solange nicht istWand','wenn istWand dann','sonst','ende'].map(c => `<button class="chip code" data-c="${esc(c)}">${esc(c)}</button>`).join('')}</div>
+      <label for="code" class="help">Dein Programm (ein Befehl pro Zeile)</label>
+      <textarea id="code" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+      <div class="ctrl" style="border:1px solid var(--line);border-radius:12px;margin-top:8px">
+        <button class="btn pri" id="go" style="--ac:var(--c2)">▶ Start</button>
+        <button class="btn" id="stop">■ Stopp</button>
+        <button class="btn" id="reset">↺ Zurücksetzen</button>
+        <span role="group" aria-label="Tempo" style="display:flex;gap:4px">${[.5,1,2].map(v => `<button class="btn psp" data-v="${v}" aria-pressed="${v === 1}">${v === .5 ? '½' : v}×</button>`).join('')}</span>
+      </div>
+      <p class="help" style="margin-top:10px"><b>Befehle:</b> <code>schritt</code>, <code>linksDrehen</code>, <code>rechtsDrehen</code>, <code>hinlegen</code>, <code>aufheben</code>.<br><b>Schleifen:</b> <code>wiederhole 4 mal</code> … <code>ende</code> und <code>solange nicht istWand</code> … <code>ende</code>.<br><b>Entscheiden:</b> <code>wenn istWand dann</code> … <code>sonst</code> … <code>ende</code>. Bedingungen: <code>istWand</code>, <code>istZiegel</code>, <code>istZiel</code>. Zeilen mit <code>#</code> sind Notizen.</p>
+    </div>
+  </div>`;
+  let speed = 1, W0, cs;
+  const svg = $('#pw'), ta = $('#code'), msg = $('#msg');
+  const say = (t, cls = '') => { msg.textContent = t; msg.className = 'msg ' + cls; };
+  const paint = (pose, bricks) => { svg.innerHTML = drawWorld(W0, pose, 0, 0, cs, bricks); };
+  const load = i => {
+    stopRun(); lv = i; store.set('level', i);
+    const L = LEVELS[i]; W0 = mkWorld(L.world); cs = 60;
+    svg.setAttribute('viewBox', `0 0 ${W0.w * cs} ${W0.h * cs}`);
+    ta.value = codes[i] != null ? codes[i] : L.start;
+    $('#task').innerHTML = `<p><b>${esc(L.name)}:</b> ${esc(L.task)}</p>${L.hint ? `<details style="margin-top:6px"><summary class="help">Hinweis anzeigen</summary><p class="help">${esc(L.hint)}</p></details>` : ''}`;
+    $('#lvls').innerHTML = LEVELS.map((x, j) => `<button class="chip ${j === i ? 'on' : ''}" data-i="${j}">${solved.has(j) ? '✓ ' : ''}${esc(x.name)}</button>`).join('');
+    $('#lvls').querySelectorAll('button').forEach(b => b.addEventListener('click', () => load(+b.dataset.i)));
+    paint({ x:W0.k.x, y:W0.k.y, a:W0.k.d * 90 }); say('Bereit. Kompi schaut nach ' + DIRNAME[W0.k.d] + '.');
+  };
+  function stopRun(){ if(playTimer){ cancelAnimationFrame(playTimer); playTimer = null; } }
+  const start = () => {
+    stopRun(); codes[lv] = ta.value; store.set('codes', codes);
+    let prog;
+    try{ prog = parse(ta.value); }catch(e){ if(e && e.msg){ say(`Zeile ${e.n}: ${e.msg}`, 'err'); return; } throw e; }
+    const R = run(prog, W0), fr = R.frames, total = fr.length - 1;
+    if(!total && !R.err){ say('Das Programm ist leer. Schreib mindestens einen Befehl.', 'err'); return; }
+    let f = 0, last = performance.now();
+    const step = now => {
+      const dt = Math.min(100, now - last); last = now;
+      f = Math.min(total, f + dt * speed / 600);
+      const p = poseAt(fr, f); paint(p, p.bricks);
+      say(`Zeile ${fr[Math.min(total, Math.floor(f) + 1)].n || '–'} läuft …`);
+      if(f >= total){
+        playTimer = null;
+        if(R.err) say(`Zeile ${R.err.n}: ${R.err.msg}`, 'err');
+        else if(LEVELS[lv].world.star || LEVELS[lv].world.goalBricks){
+          if(levelDone(LEVELS[lv], R.W)){ solved.add(lv); store.set('solved', [...solved]); say('Geschafft! Aufgabe gelöst. ' + (lv < LEVELS.length - 2 ? 'Weiter mit der nächsten Aufgabe?' : ''), 'ok'); $('#lvls').querySelector(`[data-i="${lv}"]`).textContent = '✓ ' + LEVELS[lv].name; }
+          else say('Fertig, aber das Ziel ist noch nicht erreicht. Prüfe dein Programm Zeile für Zeile.', 'err');
+        } else say(`Fertig! Kompi hat ${total} Befehle ausgeführt.`, 'ok');
+        return;
+      }
+      playTimer = requestAnimationFrame(step);
+    };
+    if(reduced){ f = total; }
+    playTimer = requestAnimationFrame(step);
+  };
+  $('#go').addEventListener('click', start);
+  $('#stop').addEventListener('click', () => { stopRun(); say('Angehalten.'); });
+  $('#reset').addEventListener('click', () => { stopRun(); paint({ x:W0.k.x, y:W0.k.y, a:W0.k.d * 90 }); say('Zurückgesetzt.'); });
+  document.querySelectorAll('.psp').forEach(b => b.addEventListener('click', () => { speed = +b.dataset.v; document.querySelectorAll('.psp').forEach(x => x.setAttribute('aria-pressed', String(x === b))); }));
+  document.querySelectorAll('.chip.code').forEach(b => b.addEventListener('click', () => {
+    const s = ta.selectionStart, before = ta.value.slice(0, s), after = ta.value.slice(ta.selectionEnd);
+    const ind = (before.split('\n').pop().match(/^\s*/) || [''])[0];
+    const line = before.endsWith('\n') || !before ? b.dataset.c : '\n' + ind + b.dataset.c;
+    ta.value = before + line + '\n' + after; const c = (before + line + '\n').length; ta.focus(); ta.setSelectionRange(c, c);
+  }));
+  ta.addEventListener('input', () => { codes[lv] = ta.value; store.set('codes', codes); });
+  ta.addEventListener('keydown', e => { if(e.key === 'Tab'){ e.preventDefault(); const s = ta.selectionStart; ta.setRangeText('  ', s, ta.selectionEnd, 'end'); } });
+  load(lv);
+}
+
+function viewQuiz(){
+  const pool = [...QUIZ].sort(() => Math.random() - .5).slice(0, 10);
+  let i = 0, pts = 0; const wrong = new Set();
+  const show = () => {
+    if(i >= pool.length){
+      const best = Math.max(store.get('best', 0), pts); store.set('best', best);
+      const rep = [...wrong].map(findLesson);
+      $('#view').innerHTML = `<a class="back" href="#start">← Startseite</a><div class="q"><h1>Ergebnis</h1><div class="big">${pts} / ${pool.length}</div><p style="margin-top:8px">Bestwert: ${best} Punkte</p>
+      ${rep.length ? `<h3 style="margin-top:14px">Diese Lektionen solltest du wiederholen:</h3>${rep.map(l => `<p><a href="#lektion-${l.id}">${esc(l.title)}</a></p>`).join('')}` : '<p>Alles richtig, stark!</p>'}
+      <button class="btn pri" id="again" style="--ac:var(--c3)">Neue Runde</button></div>
+      <p class="sample">Mit jeder neuen Lektion kommen weitere Fragen dazu.</p>`;
+      $('#again').addEventListener('click', viewQuiz); return;
+    }
+    const Q = pool[i];
+    $('#view').innerHTML = `<a class="back" href="#start">← Startseite</a><div class="q"><small class="mono" style="color:var(--c3);font-weight:700">FRAGE ${i + 1} / ${pool.length} · ${pts} Punkte</small><h2 style="margin-top:6px">${esc(Q.q)}</h2>${Q.pic ? `<div class="pic">${Q.pic()}</div>` : ''}
+    <div class="opts">${Q.o.map((o, j) => `<button class="opt" data-j="${j}">${esc(o)}</button>`).join('')}</div><div id="fb"></div></div>`;
+    document.querySelectorAll('.opt').forEach(b => b.addEventListener('click', () => {
+      const j = +b.dataset.j, ok = j === Q.a; if(ok) pts++; else wrong.add(Q.l);
+      document.querySelectorAll('.opt').forEach((x, k) => { x.disabled = true; if(k === Q.a) x.classList.add('right'); else if(k === j) x.classList.add('wrong'); });
+      $('#fb').innerHTML = `<div class="msg ${ok ? 'ok' : 'err'}"><b>${ok ? 'Richtig!' : 'Leider falsch.'}</b> ${esc(Q.why)}</div>
+      <div class="nav"><a class="btn" href="#lektion-${Q.l}">Zur Lektion</a><button class="btn pri" id="nx" style="--ac:var(--c3)">${i + 1 < pool.length ? 'Nächste Frage →' : 'Ergebnis ansehen'}</button></div>`;
+      $('#nx').addEventListener('click', () => { i++; show(); });
+    }));
+  };
+  show();
+}
+
+/* ---------- Navigation über den Hash ---------- */
+function route(){
+  stopAll();
+  const h = location.hash.slice(1) || 'start';
+  let m;
+  if((m = h.match(/^bereich-(\w+)$/)) && AREAS.find(a => a.id === m[1])) viewArea(AREAS.find(a => a.id === m[1]));
+  else if((m = h.match(/^lektion-([\w-]+)$/)) && findLesson(m[1]) && findLesson(m[1]).steps) viewLesson(findLesson(m[1]));
+  else if(h === 'spielplatz') viewPlay();
+  else if(h === 'quiz') viewQuiz();
+  else viewStart();
+  window.scrollTo(0, 0);
+}
+addEventListener('hashchange', route);
+renderSide();
+route();
+}
+</script>
+</body>
+</html>
