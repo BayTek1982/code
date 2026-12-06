@@ -24,6 +24,7 @@
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+svg text,textarea,pre,code{font-variant-ligatures:none;font-feature-settings:"calt" 0,"liga" 0}
 h1,h2,h3,.mono{font-family:"JetBrains Mono",ui-monospace,monospace;letter-spacing:-.02em}
 h1{font-size:clamp(28px,5vw,44px);line-height:1.08;margin:0 0 10px;text-wrap:balance}
 h2{font-size:clamp(22px,3.4vw,30px);line-height:1.1;margin:0 0 8px}
@@ -111,6 +112,7 @@ textarea{width:100%;min-height:220px;resize:vertical;font:16px/1.6 "JetBrains Mo
 .q{padding:18px;border-radius:18px;background:var(--panel);border:1px solid var(--line);max-width:720px}
 .q .pic{max-width:340px;margin:10px 0}
 .q .pic svg{width:100%;height:auto;display:block}
+.qcode{font:15px/1.6 "JetBrains Mono",monospace;background:var(--code);color:var(--codeink);padding:12px 14px;border-radius:12px;margin:10px 0 0;white-space:pre;overflow-x:auto}
 .opts{display:grid;gap:8px;margin-top:12px}
 .opt{text-align:left;border:1px solid var(--line);background:var(--panel2);border-radius:12px;padding:12px 14px;min-height:48px;font-size:16px}
 .opt.right{border-color:var(--c2);background:color-mix(in srgb,var(--c2) 18%,var(--panel))}
@@ -272,11 +274,12 @@ function poseAt(frames, f){
 /* ---------- Szenen-Bausteine (SVG 600 × 380) ---------- */
 const T = (x, y, s, txt, o = '') => `<text x="${x}" y="${y}" font-size="${s}" ${o}>${esc(txt)}</text>`;
 const pill = (x, y, txt, col, fs = 22) => { const ww = txt.length * fs * .56 + 36, h = fs * 2.1; return { w:ww, s:`<rect x="${x}" y="${y}" width="${ww}" height="${h}" rx="${h / 2}" fill="color-mix(in srgb,${col} 18%,transparent)" stroke="${col}" stroke-width="2"/>` + T(x + ww / 2, y + h * .66, fs, txt, `text-anchor="middle" font-weight="600" fill="var(--ink)"`) }; };
-const codePanel = (x, y, w, h, lines, shown, hi) => {
+const codePanel = (x, y, w, h, lines, shown, hi, o = {}) => {
+  const n = lines.length, maxLen = Math.max(...lines.map(l => l.length)), lh = Math.min(50, (h - 20) / n), fs = Math.min(22, lh * .62, (w - 44) / (maxLen * .6));
   let s = `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="14" fill="var(--code)"/>`;
-  lines.forEach((l, i) => { if(i >= shown) return; const ly = y + 38 + i * 50;
-    if(i === hi) s += `<rect x="${x + 6}" y="${ly - 30}" width="${w - 12}" height="44" rx="8" fill="var(--c2)" opacity=".28"/>`;
-    s += T(x + 12, ly, 17, String(i + 1), `fill="#6b7a8c" font-family="JetBrains Mono,monospace"`) + T(x + 36, ly, 22, l, `fill="var(--codeink)" font-family="JetBrains Mono,monospace" font-weight="500"`); });
+  lines.forEach((l, i) => { if(i >= shown) return; const ly = y + 10 + lh * (i + .5) + fs * .36;
+    if(i === hi) s += `<rect x="${x + 6}" y="${y + 12 + lh * i}" width="${w - 12}" height="${lh - 4}" rx="7" fill="var(${o.err ? '--c4' : '--c2'})" opacity=".3"/>`;
+    s += T(x + 10, ly, Math.min(15, fs * .8), String(i + 1), `fill="#6b7a8c" font-family="JetBrains Mono,monospace"`) + `<text x="${x + 34}" y="${ly}" font-size="${fs.toFixed(1)}" fill="var(--codeink)" font-family="JetBrains Mono,monospace" font-weight="500" style="white-space:pre">${esc(l)}</text>`; });
   return s;
 };
 
@@ -317,6 +320,169 @@ function sceneAlgo1(step, p){
   return s;
 }
 
+/* ---------- Bausteine für alle weiteren Lektionen ---------- */
+const MONO = 'font-family="JetBrains Mono,monospace"';
+const fit = (len, w, max, k = .6) => Math.max(12, Math.min(max, w / (Math.max(1, len) * k)));
+const runCache = new Map();
+function kRun(v){
+  const key = JSON.stringify([v.world, v.code]);
+  if(!runCache.has(key)){
+    const W = mkWorld(v.world); let r;
+    try{ r = run(parse(v.code.join('\n')), W); }
+    catch(e){ if(!(e && e.msg)) throw e; r = { frames:[{ k:{...W.k}, bricks:{...W.bricks}, n:0, a:W.k.d * 90 }], err:e, W:cloneW(W) }; }
+    runCache.set(key, r);
+  }
+  return runCache.get(key);
+}
+function banner(txt, kind){
+  const col = { ok:'--c2', err:'--c4', warn:'--c3', info:'--c1', code:'--c5' }[kind] || '--c1', fs = fit(txt.length, 540, 20, kind === 'code' ? .62 : .55);
+  return `<rect x="10" y="338" width="580" height="38" rx="12" fill="color-mix(in srgb,var(${col}) 22%,var(--panel))" stroke="var(${col})" stroke-width="2"/>` + T(300, 357 + fs * .36, fs, txt, `text-anchor="middle" font-weight="700" fill="var(--ink)" ${kind === 'code' ? MONO : ''}`);
+}
+function outcome(v, r){
+  if(r.err) return [`Zeile ${r.err.n}: ${r.err.msg.split('. ')[0].replace(/\.$/, '')}`, 'err'];
+  if(v.world.star) return r.W.k.x === v.world.star[0] && r.W.k.y === v.world.star[1] ? [v.ok || '✓ Ziel erreicht!', 'ok'] : ['✗ Ziel verfehlt: Kompi steht woanders', 'warn'];
+  if(v.world.goalBricks) return levelDone({ world:v.world }, r.W) ? [v.ok || '✓ Alle Ziegel liegen richtig', 'ok'] : ['✗ Die Ziegel liegen noch nicht richtig', 'warn'];
+  return [v.ok || '✓ Fertig', 'ok'];
+}
+function compass(cx, cy){
+  let s = `<circle cx="${cx}" cy="${cy}" r="62" fill="none" stroke="var(--line)" stroke-width="2"/>`;
+  [['Norden',0,-1],['Osten',1,0],['Süden',0,1],['Westen',-1,0]].forEach(([n, dx, dy]) => {
+    s += `<path d="M${cx} ${cy}L${cx + dx * 54} ${cy + dy * 54}" stroke="var(--c3)" stroke-width="3" stroke-linecap="round"/>`;
+    s += T(cx + dx * 72, cy + dy * 80 + 7, 19, n, `text-anchor="${dx > 0 ? 'start' : dx < 0 ? 'end' : 'middle'}" font-weight="700" fill="var(--ink)"`);
+  });
+  return s + `<circle cx="${cx}" cy="${cy}" r="6" fill="var(--c3)"/>`;
+}
+function visKompi(v, p){
+  const W = mkWorld(v.world), hasCode = !!v.code, areaW = hasCode ? 360 : (v.compass ? 330 : 568);
+  const cs = Math.min(areaW / W.w, 288 / W.h, 80), bx = 16 + (areaW - W.w * cs) / 2, by = 46 + (288 - W.h * cs) / 2;
+  let s = v.label ? T(16, 34, 22, v.label, `font-weight="700" fill="var(${v.lc || '--c2'})"`) : '';
+  let pose = { x:W.k.x, y:W.k.y, a:W.k.d * 90 }, bricks = W.bricks, hi = -1, shown = hasCode ? v.code.length : 0, err = false, ban = null;
+  if(v.mode === 'code') shown = 1 + Math.floor(p * (v.code.length - .01));
+  if(v.mode === 'run' || v.mode === 'end' || v.mode === 'trace'){
+    const r = kRun(v), fr = r.frames, n = fr.length - 1;
+    if(v.mode === 'run' && n){ const f = p * n, q = poseAt(fr, f); pose = q; bricks = q.bricks; hi = fr[Math.min(n, Math.floor(f) + 1)].n - 1; }
+    else if(v.mode === 'trace'){ const k = Math.min(n, v.stopAt), q = poseAt(fr, p * k); pose = q; bricks = q.bricks; hi = fr[Math.max(1, Math.min(k, Math.floor(p * k) + 1))].n - 1; if(p >= 1){ err = true; ban = [v.note, 'warn']; } }
+    else if(v.mode === 'end' || (v.mode === 'run' && !n)){ const last = fr[n]; pose = { x:last.k.x, y:last.k.y, a:last.a }; bricks = last.bricks; if(v.mode === 'end'){ ban = outcome(v, r); if(r.err){ hi = r.err.n - 1; err = true; } } }
+  }
+  s += drawWorld(W, null, bx, by, cs, bricks) + kompiSvg(bx + (pose.x + .5) * cs, by + (pose.y + .5) * cs, cs, pose.a);
+  if(hasCode) s += codePanel(386, 46, 204, 288, v.code, shown, hi, { err });
+  if(v.compass) s += compass(468, 190);
+  if(ban) s += banner(ban[0], ban[1]); else if(v.note && v.mode !== 'trace') s += banner(v.note, 'info');
+  return s;
+}
+function visCards(v, p){
+  const n = v.items.length, shown = 1 + Math.floor(p * (n - .01)), col = `var(${v.col || '--c1'})`, gap = 10, h = Math.min(64, (290 - gap * (n - 1)) / n);
+  let s = T(30, 42, 26, v.title, `${MONO} font-weight="700" fill="${col}"`);
+  v.items.forEach((t, i) => { if(i >= shown) return; const y = 62 + i * (h + gap), fs = fit(t.length, 470, 22, .5);
+    s += `<rect x="30" y="${y}" width="540" height="${h}" rx="14" fill="var(--panel2)" stroke="var(--line)"/><circle cx="60" cy="${y + h / 2}" r="${Math.min(16, h * .3)}" fill="${col}"/>` + T(60, y + h / 2 + 6, 17, String(i + 1), `text-anchor="middle" font-weight="700" fill="#061018"`) + T(88, y + h / 2 + fs * .36, fs, t, `fill="var(--ink)"`); });
+  return s;
+}
+function visDef(v, p){
+  const col = `var(${v.col || '--c1'})`, n = 1 + Math.floor(p * (v.pills.length - .01)), ps = v.pills.map(t => pill(0, 0, t, col)), rows = [[]];
+  let s = `<rect x="30" y="50" width="540" height="290" rx="20" fill="var(--panel)" stroke="${col}" stroke-width="3"/>` + T(300, 120, fit(v.title.length, 480, 44, .62), v.title, `text-anchor="middle" ${MONO} font-weight="700" fill="${col}"`), rw = 0;
+  ps.forEach((q, i) => { if(rw + q.w > 500 && rows.at(-1).length){ rows.push([]); rw = 0; } rows.at(-1).push(i); rw += q.w + 14; });
+  rows.forEach((r, ri) => { let x = 300 - (r.reduce((a, i) => a + ps[i].w, 0) + 14 * (r.length - 1)) / 2; r.forEach(i => { if(i < n) s += pill(x, 160 + ri * 70, v.pills[i], col).s; x += ps[i].w + 14; }); });
+  return s;
+}
+function visCompare(v, p){
+  const rs = Math.ceil(clamp(p * 1.3) * v.right.length);
+  let s = T(16, 34, 22, v.lt, `font-weight="700" fill="var(${v.lc || '--c4'})"`) + T(308, 34, 22, v.rt, `font-weight="700" fill="var(${v.rc || '--c2'})"`);
+  s += codePanel(16, 46, 276, 288, v.left, v.left.length, -1) + codePanel(308, 46, 276, 288, v.right, rs, -1);
+  return s + (v.note && p >= 1 ? banner(v.note, 'info') : '');
+}
+const COL = { rot:'#e5484d', blau:'#3b82f6', 'grün':'#22c55e', gelb:'#facc15', schwarz:'#1f2937', orange:'#f97316' };
+const DIRIDX = { Norden:0, Osten:1, 'Süden':2, Westen:3 };
+function visObj(v, p){
+  const ch = clamp((p - .25) / .5), on = p >= .5 && v.set;
+  const cur = k => { const a = v.attrs.find(x => x[0] === k); if(!a) return null; return on && v.set[k] != null ? v.set[k] : a[1]; };
+  const num = (k, d) => { const a = v.attrs.find(x => x[0] === k); if(!a) return d; const x0 = parseFloat(a[1]), x1 = v.set && v.set[k] != null ? parseFloat(v.set[k]) : x0; return x0 + (x1 - x0) * ch; };
+  let s = '';
+  if(v.shape === 'kreis'){
+    const r = Math.min(110, num('radius', 2) * 32), cx = v.attrs.some(a => a[0] === 'x') ? 80 + num('x', 0) * 40 : 156;
+    s += `<path d="M16 ${190 + 115}H296" stroke="var(--line)" stroke-width="2" stroke-dasharray="4 6"/>`;
+    s += `<circle cx="${cx}" cy="190" r="${r}" fill="${COL[cur('füllfarbe')] || '#999'}" stroke="${COL[cur('linienfarbe')] || 'var(--ink)'}" stroke-width="${cur('linienstärke') ? 4 : 3}"/>`;
+  } else if(v.shape === 'kompi'){
+    const W = mkWorld({ w:4, h:3, k:[0,0,1] }), cs = 66, bx = 20, by = 92, x = num('x', 0), y = num('y', 0);
+    const d0 = DIRIDX[v.attrs.find(a => a[0] === 'blickrichtung')[1]], d1 = DIRIDX[cur('blickrichtung')]; let dd = (on ? d1 : d0) - d0; if(dd === 3) dd = -1; if(dd === -3) dd = 1;
+    s += drawWorld(W, null, bx, by, cs) + kompiSvg(bx + (x + .5) * cs, by + (y + .5) * cs, cs, (d0 + dd * ch) * 90);
+  }
+  const lines = v.hide ? [] : v.attrs.map(([k]) => [k, cur(k), on && v.set[k] != null]), nA = v.reveal ? Math.ceil(clamp(p * 1.4) * lines.length) : lines.length;
+  const meth = v.methods || [], cx = 310, cw = 274, lh = 34, h = 54 + (v.hide ? 0 : Math.max(1, lines.length) * lh) + (meth.length ? 12 + meth.length * 30 : 0) + 8, cy = Math.max(40, 190 - h / 2);
+  s += `<rect x="${cx}" y="${cy}" width="${cw}" height="${h}" rx="14" fill="var(--panel)" stroke="var(--c5)" stroke-width="2.5"/>`;
+  const head = `${v.name} : ${v.cls}`, hf = fit(head.length, cw - 30, 22, .6);
+  s += T(cx + cw / 2, cy + 34, hf, head, `text-anchor="middle" ${MONO} font-weight="700" fill="var(--ink)" text-decoration="underline"`) + `<path d="M${cx} ${cy + 50}h${cw}" stroke="var(--c5)" stroke-width="1.5"/>`;
+  lines.forEach(([k, val, hiL], i) => { if(i >= nA) return; const y = cy + 50 + lh * (i + .5) + 7, t = `${k} = ${val}`;
+    if(hiL) s += `<rect x="${cx + 6}" y="${cy + 54 + lh * i}" width="${cw - 12}" height="${lh - 6}" rx="7" fill="var(--c3)" opacity=".3"/>`;
+    s += T(cx + 16, y, fit(t.length, cw - 30, 19, .6), t, `${MONO} fill="var(--ink)"`); });
+  if(meth.length){ const my = cy + 54 + Math.max(1, lines.length) * lh; s += `<path d="M${cx} ${my}h${cw}" stroke="var(--c5)" stroke-width="1.5"/>`; meth.forEach((m, i) => { s += T(cx + 16, my + 28 + i * 30, fit(m.length, cw - 30, 18, .6), m, `${MONO} fill="var(--mute)"`); }); }
+  if(v.call) s += banner(v.call, 'code');
+  return s;
+}
+function visShapes(v, p){
+  const n = 1 + Math.floor(p * 2.99);
+  let s = `<path d="M16 330H584" stroke="var(--line)" stroke-width="2"/>`;
+  s += `<rect x="110" y="190" width="200" height="140" fill="#3b82f6" stroke="var(--ink)" stroke-width="3"/><path d="M96 192 210 96 324 192Z" fill="#e5484d" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/><circle cx="470" cy="104" r="46" fill="#facc15" stroke="#f97316" stroke-width="4"/>`;
+  const lab = [['rechteck1 : RECHTECK', 210, 262], ['dreieck1 : DREIECK', 210, 230], ['kreis1 : KREIS', 470, 190]];
+  lab.slice(0, n).forEach(([t, x, y], i) => { const q = pill(0, 0, t, 'var(--c5)', 17); const px = i === 1 ? 210 - q.w / 2 : x - q.w / 2, py = i === 1 ? 32 : y - 18;
+    if(i === 1) s += `<path d="M210 ${py + 36}V140" stroke="var(--c5)" stroke-width="2"/>`;
+    s += pill(px, py, t, 'var(--c5)', 17).s.replace('transparent', 'var(--panel)'); });
+  return s;
+}
+function visClass(v, p){
+  const C = v.cls, cx = 16, cw = 250, lh = 32, h = 52 + C.attrs.length * lh + 10 + C.methods.length * lh + 6, cy = 190 - h / 2;
+  let s = T(16, 34, 22, 'Klasse', `font-weight="700" fill="var(--c5)"`) + (v.objs.length ? T(330, 34, 22, 'Objekte', `font-weight="700" fill="var(--mute)"`) : '');
+  s += `<rect x="${cx}" y="${cy}" width="${cw}" height="${h}" rx="14" fill="var(--panel)" stroke="var(--c5)" stroke-width="3"/>` + T(cx + cw / 2, cy + 34, 24, C.name, `text-anchor="middle" ${MONO} font-weight="700" fill="var(--c5)"`) + `<path d="M${cx} ${cy + 50}h${cw}" stroke="var(--c5)" stroke-width="1.5"/>`;
+  C.attrs.forEach((a, i) => { s += T(cx + 16, cy + 50 + lh * (i + .5) + 7, 19, a, `${MONO} fill="var(--ink)"`); });
+  const my = cy + 56 + C.attrs.length * lh; s += `<path d="M${cx} ${my}h${cw}" stroke="var(--c5)" stroke-width="1.5"/>`;
+  C.methods.forEach((m, i) => { s += T(cx + 16, my + lh * (i + .5) + 7, 18, m, `${MONO} fill="var(--mute)"`); });
+  const n = v.objs.length, shown = n ? 1 + Math.floor(p * (n - .01)) : 0, oh = 34 + 2 * 26 + 6, gap = 12, top = 190 - (n * oh + (n - 1) * gap) / 2;
+  v.objs.forEach((o, i) => { if(i >= shown) return; const y = top + i * (oh + gap), ox = 330, ow = 254;
+    s += `<path d="M${cx + cw} 190 C 300 190, 300 ${y + oh / 2}, ${ox} ${y + oh / 2}" fill="none" stroke="var(--c5)" stroke-width="2" stroke-dasharray="6 5"/>`;
+    s += `<rect x="${ox}" y="${y}" width="${ow}" height="${oh}" rx="12" fill="var(--panel)" stroke="var(--line)" stroke-width="2"/><circle cx="${ox + ow - 30}" cy="${y + oh / 2 + 10}" r="${8 + parseFloat(o.r) * 5}" fill="${COL[o.f]}"/>`;
+    s += T(ox + 14, y + 26, 18, `${o.name} : ${C.name}`, `${MONO} font-weight="700" fill="var(--ink)" text-decoration="underline"`) + T(ox + 14, y + 54, 17, `füllfarbe = ${o.f}`, `${MONO} fill="var(--ink)"`) + T(ox + 14, y + 80, 17, `radius = ${o.r}`, `${MONO} fill="var(--ink)"`); });
+  return s;
+}
+function visPy(v, p){
+  let s = T(16, 34, 22, v.label || 'Python-Programm', `font-weight="700" fill="var(--c6)"`) + T(380, 34, 22, 'Ausgabe', `font-weight="700" fill="var(--mute)"`);
+  let shown = v.code.length, hi = -1, outN = v.out.length, vars = v.vars;
+  if(v.mode === 'code'){ shown = 1 + Math.floor(p * (v.code.length - .01)); outN = 0; if(p < 1) vars = null; }
+  if(v.mode === 'run'){ const k = Math.min(v.trace.length - 1, Math.floor(p * v.trace.length)), t = v.trace[k]; hi = t[0]; outN = t[1]; if(t[2]) vars = t[2]; }
+  s += codePanel(16, 46, 350, 288, v.code, shown, hi);
+  const vh = vars ? 104 : 0, ch = 288 - (vh ? vh + 12 : 0);
+  s += `<rect x="380" y="46" width="204" height="${ch}" rx="14" fill="var(--code)"/>`;
+  const ofs = Math.min(18, ...v.out.map(o => fit(o.length, 180, 18, .6)));
+  v.out.slice(0, outN).forEach((o, i) => { s += `<text x="394" y="${76 + i * 30}" font-size="${ofs}" ${MONO} fill="#9be7a8" style="white-space:pre">${esc(o)}</text>`; });
+  if(vars){ const n = vars.length, bw = (204 - 10 * (n - 1)) / n, y0 = 46 + ch + 12;
+    s += T(380, y0 + 16, 15, 'Variablen', `fill="var(--mute)" font-weight="600"`);
+    vars.forEach(([k, val], i) => { const x = 380 + i * (bw + 10);
+      s += T(x + bw / 2, y0 + 40, fit(k.length, bw - 8, 17, .6), k, `text-anchor="middle" ${MONO} font-weight="700" fill="var(--c6)"`) + `<rect x="${x}" y="${y0 + 48}" width="${bw}" height="44" rx="8" fill="var(--panel2)" stroke="var(--c6)" stroke-width="2"/>` + T(x + bw / 2, y0 + 77, fit(val.length, bw - 10, 19, .6), val, `text-anchor="middle" ${MONO} fill="var(--ink)"`); }); }
+  return s;
+}
+const VIS = { kompi:visKompi, cards:visCards, def:visDef, compare:visCompare, obj:visObj, shapes:visShapes, cls:visClass, py:visPy };
+function prep(L){
+  if(!L.steps || L.scene) return;
+  L.scene = (i, p) => VIS[L.steps[i].v.type](L.steps[i].v, p);
+  L.steps.forEach(s => { const v = s.v; let anim = 2200;
+    if(v.type === 'cards') anim = v.items.length * 750;
+    else if(v.type === 'def') anim = v.pills.length * 750;
+    else if(v.type === 'kompi' && (v.mode === 'run' || v.mode === 'trace')){ const n = v.mode === 'trace' ? v.stopAt : kRun(v).frames.length - 1; anim = Math.max(1200, n * (n > 15 ? 430 : 650)); }
+    else if(v.type === 'kompi' && v.mode === 'code') anim = v.code.length * 500;
+    else if(v.type === 'py' && v.mode === 'run') anim = v.trace.length * 900;
+    else if(v.type === 'py' && v.mode === 'code') anim = v.code.length * 600;
+    else if(v.type === 'cls') anim = Math.max(1, v.objs.length) * 900;
+    else if(v.type === 'kompi' && v.mode === 'end') anim = 600;
+    s.anim = anim; s.dur = Math.max(anim + 1800, s.text.length * 58); });
+}
+
+/* ---------- Welten und Programme, die mehrfach vorkommen ---------- */
+const WA = { w:5, h:4, k:[0,3,1], star:[2,1] };
+const CODE_OK = ['schritt','schritt','linksDrehen','schritt','schritt'];
+const SQ = ['wiederhole 4 mal','  wiederhole 3 mal','    hinlegen','    schritt','  ende','  rechtsDrehen','ende'];
+const CB = ['solange nicht istWand','  wenn istZiegel dann','    aufheben','  ende','  schritt','ende','wenn istZiegel dann','  aufheben','ende'];
+const WCB = { w:7, h:3, k:[0,1,1], bricks:{'1,1':1,'3,1':1,'4,1':1,'6,1':1} };
+const KR = [['füllfarbe','rot'],['radius','2 cm'],['linienfarbe','schwarz'],['linienstärke','1 pt']];
+const K = (o) => ({ type:'kompi', ...o });
+
 /* ---------- Inhalte: Bereiche und Lektionen ---------- */
 const ICONS = {
   algo:'<svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M10 7h13M10 14h13M10 21h13"/><circle cx="5" cy="7" r="1.6" fill="currentColor"/><circle cx="5" cy="14" r="1.6" fill="currentColor"/><circle cx="5" cy="21" r="1.6" fill="currentColor"/></svg>',
@@ -345,21 +511,276 @@ const AREAS = [
         bed:'Ein Computer kann nicht raten. Er führt nur aus, was im Programm steht. Deshalb muss der Algorithmus vorher gut durchdacht sein.',
         tipp:'Öffne den Spielplatz und lass Kompi in Aufgabe 1 mit deinen eigenen Befehlen zum Stern fahren.' },
       try:1 },
-    { id:'algo-2', title:'Anweisungen müssen genau sein' },
-    { id:'algo-3', title:'Die Reihenfolge zählt' },
-    { id:'algo-4', title:'Fehler finden (Debugging)' } ] },
+    { id:'algo-2', title:'Anweisungen müssen genau sein', steps:[
+      { text:'Stell dir vor, jemand beschreibt dir so den Weg zur Schule. Du wüsstest nicht, wie weit, wo und wohin.', v:{ type:'cards', title:'Wegbeschreibung: unklar', col:'--c4', items:['Geh ein Stück geradeaus.','Bieg irgendwann ab.','Dann bist du ungefähr da.'] } },
+      { text:'So ist es eindeutig. Jeder, der diese Anleitung befolgt, kommt am selben Ziel an.', v:{ type:'cards', title:'Wegbeschreibung: genau', col:'--c2', items:['Geh 200 m geradeaus bis zur Ampel.','Bieg an der Ampel links ab.','Das dritte Haus rechts ist die Schule.'] } },
+      { text:'Bei Computern ist das noch strenger. Kompi kennt den Befehl „drehen“ nicht. Links oder rechts? Er bricht mit einer Fehlermeldung ab.', v:K({ world:WA, code:['schritt','schritt','drehen','schritt','schritt'], mode:'end', label:'Unklarer Befehl', lc:'--c4' }) },
+      { text:'Mit „linksDrehen“ ist klar, was gemeint ist. Jeder Befehl muss genau so geschrieben sein, wie Kompi ihn kennt.', v:K({ world:WA, code:CODE_OK, mode:'code', label:'Genauer Befehl' }) },
+      { text:'Jetzt führt Kompi jeden Befehl ohne Rückfrage aus.', v:K({ world:WA, code:CODE_OK, mode:'run', label:'Kompi führt aus …' }) },
+      { text:'Ziel erreicht. Eindeutige Befehle, eindeutiges Ergebnis.', v:K({ world:WA, code:CODE_OK, mode:'end' }) } ],
+      merk:'Ein Computer versteht nur genau festgelegte Befehle. Jede Anweisung muss so klar sein, dass es nur eine Möglichkeit gibt, sie auszuführen.',
+      boxes:{ was:'Eindeutig heißt: Eine Anweisung lässt nur eine Deutung zu. „Geh ein Stück“ ist unklar, „Geh 3 Schritte“ ist eindeutig.',
+        so:'Achte auf genaue Zahlen, Richtungen und die richtige Schreibweise der Befehle. Ein Tippfehler reicht, und der Computer versteht nichts.',
+        bed:'Ein Mensch kann bei unklaren Anweisungen nachdenken oder nachfragen. Ein Computer kann das nicht. Er bricht ab oder macht etwas Falsches.',
+        tipp:'Schreib im Spielplatz absichtlich „schrit“ statt „schritt“ und lies, was Kompi dir als Fehlermeldung sagt.' }, try:1 },
+    { id:'algo-3', title:'Die Reihenfolge zählt', steps:[
+      { text:'Dieselben Schritte in einer anderen Reihenfolge ergeben etwas ganz anderes. Socken über den Schuhen sehen komisch aus.', v:{ type:'compare', lt:'Richtig', lc:'--c2', rt:'Falsch', rc:'--c4', left:['Socken anziehen','Schuhe anziehen','Schuhe zubinden'], right:['Schuhe anziehen','Socken anziehen','Schuhe zubinden'] } },
+      { text:'Hier sind die gleichen fünf Befehle wie in Lektion 1. Nur steht linksDrehen jetzt an zweiter Stelle.', v:K({ world:WA, code:['schritt','linksDrehen','schritt','schritt','schritt'], mode:'code', label:'Vertauschte Reihenfolge', lc:'--c4' }) },
+      { text:'Kompi dreht sich zu früh und fährt deshalb nach oben, bevor er weit genug rechts ist.', v:K({ world:WA, code:['schritt','linksDrehen','schritt','schritt','schritt'], mode:'run', label:'Vertauschte Reihenfolge', lc:'--c4' }) },
+      { text:'Ziel verfehlt. Kein einziger Befehl ist falsch geschrieben, nur die Reihenfolge stimmt nicht.', v:K({ world:WA, code:['schritt','linksDrehen','schritt','schritt','schritt'], mode:'end', label:'Vertauschte Reihenfolge', lc:'--c4' }) },
+      { text:'Mit der richtigen Reihenfolge kommt Kompi an: erst zwei Schritte, dann drehen, dann wieder zwei Schritte.', v:K({ world:WA, code:CODE_OK, mode:'run', label:'Richtige Reihenfolge' }) },
+      { text:'Geschafft. Die Reihenfolge ist ein Teil des Algorithmus.', v:K({ world:WA, code:CODE_OK, mode:'end', label:'Richtige Reihenfolge' }) } ],
+      merk:'Ein Computer führt Befehle immer von oben nach unten aus. Werden Befehle vertauscht, kommt meist ein anderes Ergebnis heraus.',
+      boxes:{ was:'Die Reihenfolge legt fest, welcher Befehl zuerst und welcher danach ausgeführt wird. Man nennt das auch Sequenz.',
+        so:'Lies dein Programm von oben nach unten und spiele es im Kopf oder mit dem Finger auf dem Spielfeld nach.',
+        bed:'Zwei Programme mit genau denselben Befehlen können ganz unterschiedliche Ergebnisse haben.',
+        tipp:'Löse Aufgabe 2 im Spielplatz einmal richtig und einmal mit vertauschtem linksDrehen. Vergleiche, wo Kompi landet.' }, try:2 },
+    { id:'algo-4', title:'Fehler finden (Debugging)', steps:[
+      { text:'Ein Fehler im Programm heißt Bug, auf Deutsch Käfer. Das Suchen und Beheben von Fehlern heißt Debugging.', v:{ type:'def', title:'Debugging', pills:['Fehler bemerken','Zeile für Zeile prüfen','verbessern und testen'] } },
+      { text:'Dieses Programm soll Kompi zum Stern bringen. Schauen wir, was passiert.', v:K({ world:WA, code:['schritt','schritt','schritt','linksDrehen','schritt','schritt'], mode:'run', label:'Programm mit Fehler', lc:'--c4' }) },
+      { text:'Kompi landet neben dem Stern. Irgendwo steckt ein Fehler.', v:K({ world:WA, code:['schritt','schritt','schritt','linksDrehen','schritt','schritt'], mode:'end', label:'Programm mit Fehler', lc:'--c4' }) },
+      { text:'Wir gehen Zeile für Zeile durch. Nach dem dritten Schritt steht Kompi schon rechts vom Stern. Der Fehler liegt in Zeile 3.', v:K({ world:WA, code:['schritt','schritt','schritt','linksDrehen','schritt','schritt'], mode:'trace', stopAt:3, note:'Nach Zeile 3 steht Kompi zu weit rechts', label:'Zeile für Zeile', lc:'--c3' }) },
+      { text:'Wir löschen einen Schritt und testen noch einmal.', v:K({ world:WA, code:CODE_OK, mode:'run', label:'Verbessert' }) },
+      { text:'Jetzt stimmt es. Testen, Fehler suchen, verbessern, wieder testen: So arbeiten auch echte Programmierer.', v:K({ world:WA, code:CODE_OK, mode:'end', label:'Verbessert' }) } ],
+      merk:'Debugging heißt Fehler finden und beheben: Programm testen, Zeile für Zeile prüfen, verbessern und wieder testen.',
+      boxes:{ was:'Ein Bug ist ein Fehler im Programm. Debugging ist die Suche danach. Fehler passieren jedem, auch Profis.',
+        so:'Verfolge das Programm Schritt für Schritt. Frage dich nach jeder Zeile: Steht Kompi da, wo er stehen soll?',
+        bed:'Fehlermeldungen sind Hilfen, keine Strafe. Sie sagen dir oft genau, in welcher Zeile das Problem liegt.',
+        tipp:'Ändere immer nur eine Sache und teste dann. So weißt du genau, was geholfen hat.' } } ] },
   { id:'kompi', name:'Kompi steuern', col:'--c2', desc:'Das Spielfeld und die ersten Befehle: laufen, drehen, Ziegel legen.', lessons:[
-    { id:'kompi-1', title:'Das Spielfeld' }, { id:'kompi-2', title:'Erste Befehle' }, { id:'kompi-3', title:'Drehen und Laufen' }, { id:'kompi-4', title:'Ziegel legen und aufheben' } ] },
+    { id:'kompi-1', title:'Das Spielfeld', steps:[
+      { text:'Kompi lebt auf einem Spielfeld aus Feldern, ähnlich wie ein Schachbrett. Er steht immer genau auf einem Feld.', v:K({ world:{ w:6, h:4, k:[1,2,1] }, label:'Das Spielfeld' }) },
+      { text:'Oben ist Norden, rechts Osten, unten Süden, links Westen. Die Spitze von Kompi zeigt, wohin er schaut. Hier schaut er nach Osten.', v:K({ world:{ w:6, h:4, k:[1,2,1] }, compass:true, label:'Himmelsrichtungen', lc:'--c3' }) },
+      { text:'Dunkle Felder sind Mauern. Auch der Rand des Spielfelds zählt als Wand. Dort kann Kompi nicht hin.', v:K({ world:{ w:6, h:4, k:[1,2,1], walls:['3,1','3,2','4,2'] }, label:'Mauern', lc:'--mute' }) },
+      { text:'Ein Stern ist ein Ziel. Rote Ziegel kann Kompi hinlegen und aufheben. Ein gestrichelter Rahmen zeigt, wo ein Ziegel hin soll.', v:K({ world:{ w:6, h:4, k:[1,2,1], star:[5,0], bricks:{'0,0':1,'1,0':2}, goalBricks:['4,3'] }, label:'Ziele und Ziegel', lc:'--c3' }) } ],
+      merk:'Kompi steht auf einem Feld und schaut in eine Himmelsrichtung. Mauern und der Rand sind Hindernisse, Sterne sind Ziele.',
+      boxes:{ was:'Das Spielfeld ist Kompis Welt. Es besteht aus gleich großen Feldern in Reihen und Spalten.',
+        so:'Die Spitze von Kompi zeigt seine Blickrichtung. Dunkle Felder sind Mauern, der gelbe Stern ist das Ziel.',
+        bed:'Bevor du ein Programm schreibst, schau dir das Spielfeld genau an: Wo steht Kompi, wohin schaut er, wo ist das Ziel?',
+        tipp:'Zähle vor dem Programmieren die Felder bis zum Ziel. Das erspart viele Fehlversuche.' } },
+    { id:'kompi-2', title:'Erste Befehle', steps:[
+      { text:'Kompi kennt nur wenige Befehle. Jeder steht in einer eigenen Zeile.', v:{ type:'cards', title:'Kompis Befehle', col:'--c2', items:['schritt: ein Feld nach vorne','linksDrehen: Vierteldrehung nach links','rechtsDrehen: Vierteldrehung nach rechts','hinlegen und aufheben: Ziegel'] } },
+      { text:'Mit „schritt“ geht Kompi genau ein Feld in seine Blickrichtung.', v:K({ world:{ w:6, h:3, k:[0,1,1], star:[3,1] }, code:['schritt'], mode:'run', label:'Ein Befehl' }) },
+      { text:'Für drei Felder schreiben wir dreimal „schritt“, jeden in eine neue Zeile.', v:K({ world:{ w:6, h:3, k:[0,1,1], star:[3,1] }, code:['schritt','schritt','schritt'], mode:'code', label:'Drei Befehle' }) },
+      { text:'Kompi führt die Zeilen nacheinander aus, von oben nach unten.', v:K({ world:{ w:6, h:3, k:[0,1,1], star:[3,1] }, code:['schritt','schritt','schritt'], mode:'run', label:'Drei Befehle' }) },
+      { text:'Ziel erreicht. Das war dein erstes Programm mit mehreren Befehlen.', v:K({ world:{ w:6, h:3, k:[0,1,1], star:[3,1] }, code:['schritt','schritt','schritt'], mode:'end', label:'Drei Befehle' }) } ],
+      merk:'Jeder Befehl steht in einer eigenen Zeile. schritt bewegt Kompi ein Feld nach vorne, in die Richtung, in die er schaut.',
+      boxes:{ was:'Ein Befehl ist eine einzelne Anweisung an den Computer, zum Beispiel „schritt“.',
+        so:'Befehle werden genau so geschrieben, wie Kompi sie kennt. Groß- und Kleinschreibung ist bei Kompi egal, bei echten Programmiersprachen oft nicht.',
+        bed:'Mit wenigen einfachen Befehlen kann man schon erstaunlich viel bauen, wenn man sie geschickt kombiniert.',
+        tipp:'Löse im Spielplatz Aufgabe 1 „Geradeaus“.' }, try:1 },
+    { id:'kompi-3', title:'Drehen und Laufen', steps:[
+      { text:'Kompi schaut nach Norden. Nach „rechtsDrehen“ schaut er nach Osten. Er bleibt dabei auf seinem Feld.', v:K({ world:{ w:3, h:3, k:[1,1,0] }, code:['rechtsDrehen'], mode:'run', label:'rechtsDrehen' }) },
+      { text:'Zweimal „linksDrehen“ ergibt eine halbe Drehung. Jetzt schaut Kompi nach Süden.', v:K({ world:{ w:3, h:3, k:[1,1,0] }, code:['linksDrehen','linksDrehen'], mode:'run', label:'Umdrehen' }) },
+      { text:'Für einen Weg um die Ecke kombinieren wir Laufen und Drehen.', v:K({ world:{ w:5, h:4, k:[0,3,1], star:[3,0] }, code:['schritt','schritt','schritt','linksDrehen','schritt','schritt','schritt'], mode:'code', label:'Um die Ecke' }) },
+      { text:'Kompi fährt drei Felder nach rechts, dreht sich nach links und fährt drei Felder nach oben.', v:K({ world:{ w:5, h:4, k:[0,3,1], star:[3,0] }, code:['schritt','schritt','schritt','linksDrehen','schritt','schritt','schritt'], mode:'run', label:'Um die Ecke' }) },
+      { text:'Angekommen. Merke: Kompi läuft immer nur vorwärts. Um die Richtung zu ändern, muss er sich erst drehen.', v:K({ world:{ w:5, h:4, k:[0,3,1], star:[3,0] }, code:['schritt','schritt','schritt','linksDrehen','schritt','schritt','schritt'], mode:'end', label:'Um die Ecke' }) } ],
+      merk:'Kompi kann nur vorwärts laufen. Mit linksDrehen und rechtsDrehen ändert er seine Blickrichtung um eine Vierteldrehung, ohne das Feld zu verlassen.',
+      boxes:{ was:'Eine Drehung ändert nur die Blickrichtung, nicht den Ort. Vier gleiche Drehungen ergeben eine ganze Runde.',
+        so:'Dreh dich selbst mit, wenn du unsicher bist: Schau in Kompis Richtung und überlege, wo links und rechts ist.',
+        bed:'Rechts herum geht es Norden, Osten, Süden, Westen. Links herum genau umgekehrt.',
+        tipp:'Statt dreimal linksDrehen reicht einmal rechtsDrehen. Kürzere Programme sind übersichtlicher.' }, try:2 },
+    { id:'kompi-4', title:'Ziegel legen und aufheben', steps:[
+      { text:'„hinlegen“ legt einen Ziegel auf das Feld, auf dem Kompi gerade steht.', v:K({ world:{ w:6, h:3, k:[0,1,1], goalBricks:['0,1','1,1','2,1'] }, code:['hinlegen','schritt','hinlegen','schritt','hinlegen'], mode:'run', label:'hinlegen' }) },
+      { text:'Drei Ziegel liegen auf den markierten Feldern.', v:K({ world:{ w:6, h:3, k:[0,1,1], goalBricks:['0,1','1,1','2,1'] }, code:['hinlegen','schritt','hinlegen','schritt','hinlegen'], mode:'end', label:'hinlegen' }) },
+      { text:'Auf einem Feld können mehrere Ziegel liegen. „aufheben“ nimmt einen davon weg.', v:K({ world:{ w:6, h:3, k:[0,1,1], bricks:{'2,1':2} }, code:['schritt','schritt','aufheben','aufheben'], mode:'run', label:'aufheben', lc:'--c4' }) },
+      { text:'Zweimal aufheben, und das Feld ist leer.', v:K({ world:{ w:6, h:3, k:[0,1,1], bricks:{'2,1':2} }, code:['schritt','schritt','aufheben','aufheben'], mode:'end', ok:'✓ Beide Ziegel aufgehoben', label:'aufheben', lc:'--c4' }) },
+      { text:'Liegt kein Ziegel da, kann Kompi auch keinen aufheben. Dann meldet er einen Fehler.', v:K({ world:{ w:4, h:3, k:[0,1,1] }, code:['schritt','aufheben'], mode:'end', label:'Fehler', lc:'--c4' }) } ],
+      merk:'hinlegen legt einen Ziegel auf Kompis Feld, aufheben nimmt einen weg. Aufheben geht nur, wenn dort ein Ziegel liegt.',
+      boxes:{ was:'Ziegel sind Gegenstände, mit denen Kompi seine Welt verändern kann. Sie bleiben liegen, bis er sie aufhebt.',
+        so:'Eine Zahl am Ziegel zeigt, wie viele Ziegel übereinander liegen.',
+        bed:'Mit Ziegeln kann Kompi Muster und Wege bauen. Später erkennt er sie mit einem Sensor wieder.',
+        tipp:'Probiere im Freien Spiel, deinen Anfangsbuchstaben aus Ziegeln zu legen.' }, try:6 } ] },
   { id:'loop', name:'Wiederholen', col:'--c3', desc:'Schleifen sparen Arbeit: wiederhole … mal und solange.', lessons:[
-    { id:'loop-1', title:'wiederhole … mal' }, { id:'loop-2', title:'Schleife in der Schleife' }, { id:'loop-3', title:'solange …' }, { id:'loop-4', title:'Muster zeichnen' } ] },
+    { id:'loop-1', title:'wiederhole … mal', steps:[
+      { text:'Sechsmal dasselbe zu schreiben ist mühsam. Eine Schleife wiederholt Befehle für uns.', v:{ type:'compare', lt:'Ohne Schleife', lc:'--c4', rt:'Mit Schleife', rc:'--c3', left:['schritt','schritt','schritt','schritt','schritt','schritt'], right:['wiederhole 6 mal','  schritt','ende'] } },
+      { text:'Alles zwischen „wiederhole 6 mal“ und „ende“ wird sechsmal ausgeführt. Die eingerückten Zeilen gehören zur Schleife.', v:K({ world:{ w:8, h:3, k:[0,1,1], star:[6,1] }, code:['wiederhole 6 mal','  schritt','ende'], mode:'code', label:'Die Schleife', lc:'--c3' }) },
+      { text:'Achte auf die Markierung: Zeile 2 leuchtet sechsmal auf.', v:K({ world:{ w:8, h:3, k:[0,1,1], star:[6,1] }, code:['wiederhole 6 mal','  schritt','ende'], mode:'run', label:'Die Schleife läuft', lc:'--c3' }) },
+      { text:'Ziel erreicht, mit drei statt sechs Zeilen.', v:K({ world:{ w:8, h:3, k:[0,1,1], star:[6,1] }, code:['wiederhole 6 mal','  schritt','ende'], mode:'end', label:'Die Schleife', lc:'--c3' }) },
+      { text:'In einer Schleife dürfen auch mehrere Befehle stehen. Sie werden in jeder Runde der Reihe nach ausgeführt.', v:K({ world:{ w:6, h:3, k:[0,1,1], goalBricks:['0,1','1,1','2,1','3,1'] }, code:['wiederhole 4 mal','  hinlegen','  schritt','ende'], mode:'run', label:'Mehrere Befehle', lc:'--c3' }) },
+      { text:'Vier Ziegel, eine Schleife.', v:K({ world:{ w:6, h:3, k:[0,1,1], goalBricks:['0,1','1,1','2,1','3,1'] }, code:['wiederhole 4 mal','  hinlegen','  schritt','ende'], mode:'end', label:'Mehrere Befehle', lc:'--c3' }) } ],
+      merk:'wiederhole N mal … ende führt die Befehle dazwischen genau N-mal aus. Die Befehle in der Schleife rückt man ein, damit man sieht, was dazugehört.',
+      boxes:{ was:'Eine Schleife wiederholt einen Teil des Programms. Bei „wiederhole … mal“ steht vorher fest, wie oft.',
+        so:'Erkennbar an „wiederhole“, einer Zahl, „mal“ und dem passenden „ende“. Alles dazwischen ist der Schleifenkörper.',
+        bed:'Schleifen machen Programme kürzer und weniger fehleranfällig. Für 100 Schritte reicht eine Zahl statt 100 Zeilen.',
+        tipp:'Löse Aufgabe 3 „Ziegel-Reihe“ mit einer Schleife.' }, try:3 },
+    { id:'loop-2', title:'Schleife in der Schleife', steps:[
+      { text:'Eine Schleife kann in einer anderen Schleife stehen. Man nennt das verschachtelte Schleifen.', v:K({ world:{ w:5, h:5, k:[0,4,0] }, code:SQ, mode:'code', label:'Zwei Schleifen', lc:'--c3' }) },
+      { text:'Die innere Schleife legt eine Seite mit drei Ziegeln. Danach dreht sich Kompi nach rechts. Die äußere Schleife wiederholt das viermal.', v:K({ world:{ w:5, h:5, k:[0,4,0] }, code:SQ, mode:'run', label:'Zwei Schleifen', lc:'--c3' }) },
+      { text:'So entsteht ein Quadrat aus 12 Ziegeln mit nur 7 Zeilen.', v:K({ world:{ w:5, h:5, k:[0,4,0] }, code:SQ, mode:'end', ok:'✓ Ein Quadrat aus 12 Ziegeln', label:'Zwei Schleifen', lc:'--c3' }) },
+      { text:'Um zu wissen, wie oft etwas passiert, multipliziert man die Zahlen der Schleifen.', v:{ type:'cards', title:'So zählst du', col:'--c3', items:['Innere Schleife: 3 × hinlegen und schritt','Äußere Schleife: 4 × innere Schleife und rechtsDrehen','Zusammen: 4 · 3 = 12 Ziegel'] } } ],
+      merk:'Steht eine Schleife in einer anderen, läuft die innere in jeder Runde der äußeren komplett durch. Die Anzahl ergibt sich durch Malnehmen.',
+      boxes:{ was:'Verschachtelte Schleifen sind Schleifen in Schleifen. Jede braucht ihr eigenes „ende“.',
+        so:'Die Einrückung zeigt, was zu welcher Schleife gehört. Je tiefer eingerückt, desto weiter innen.',
+        bed:'Damit lassen sich Muster, Flächen und Tabellen mit sehr wenig Code erzeugen.',
+        tipp:'Im Freien Spiel steht genau dieses Quadrat-Programm. Ändere die 3 in eine 4 und schau, was passiert.' }, try:6 },
+    { id:'loop-3', title:'solange …', steps:[
+      { text:'Manchmal weiß man nicht, wie oft etwas wiederholt werden muss. Dann hilft die solange-Schleife.', v:{ type:'cards', title:'Zwei Arten von Schleifen', col:'--c3', items:['wiederhole 5 mal: Du weißt vorher, wie oft.','solange Bedingung: wiederholen, bis sich etwas ändert','Die Bedingung wird vor jeder Runde geprüft.'] } },
+      { text:'„solange nicht istWand“ heißt: Wiederhole, solange vor Kompi keine Wand ist.', v:K({ world:{ w:8, h:3, k:[0,1,1], star:[7,1] }, code:['solange nicht istWand','  schritt','ende'], mode:'code', label:'solange-Schleife', lc:'--c3' }) },
+      { text:'Vor jedem Schritt prüft Kompi seinen Sensor. Ist der Weg frei, macht er noch einen Schritt.', v:K({ world:{ w:8, h:3, k:[0,1,1], star:[7,1] }, code:['solange nicht istWand','  schritt','ende'], mode:'run', label:'solange-Schleife', lc:'--c3' }) },
+      { text:'Kompi hält genau vor der Wand an. Wir mussten die Felder nicht zählen.', v:K({ world:{ w:8, h:3, k:[0,1,1], star:[7,1] }, code:['solange nicht istWand','  schritt','ende'], mode:'end', label:'solange-Schleife', lc:'--c3' }) },
+      { text:'Das gleiche Programm funktioniert auch auf einem kleineren Spielfeld, ganz ohne Änderung.', v:K({ world:{ w:4, h:3, k:[0,1,1], star:[3,1] }, code:['solange nicht istWand','  schritt','ende'], mode:'run', label:'Gleiches Programm, kürzerer Weg', lc:'--c3' }) },
+      { text:'Das ist der große Vorteil der solange-Schleife.', v:K({ world:{ w:4, h:3, k:[0,1,1], star:[3,1] }, code:['solange nicht istWand','  schritt','ende'], mode:'end', label:'Gleiches Programm, kürzerer Weg', lc:'--c3' }) } ],
+      merk:'solange Bedingung … ende wiederholt die Befehle, solange die Bedingung wahr ist. Vor jeder Runde wird neu geprüft.',
+      boxes:{ was:'Eine bedingte Schleife. Wie oft sie läuft, hängt von der Situation ab, nicht von einer festen Zahl.',
+        so:'Erkennbar an „solange“, einer Bedingung wie „nicht istWand“ und dem passenden „ende“.',
+        bed:'Ändert sich die Bedingung nie, läuft die Schleife endlos. Dann hängt das Programm. Kompi bricht nach einer Weile ab.',
+        tipp:'Löse Aufgabe 4 „Bis zur Wand“.' }, try:4 },
+    { id:'loop-4', title:'Muster zeichnen', steps:[
+      { text:'Mit Schleifen lassen sich Muster bauen. Hier legt Kompi einen Ziegel und lässt dann ein Feld frei.', v:K({ world:{ w:7, h:3, k:[0,1,1] }, code:['wiederhole 3 mal','  hinlegen','  schritt','  schritt','ende'], mode:'code', label:'Lücken-Muster', lc:'--c3' }) },
+      { text:'In jeder Runde: hinlegen, dann zwei Schritte.', v:K({ world:{ w:7, h:3, k:[0,1,1] }, code:['wiederhole 3 mal','  hinlegen','  schritt','  schritt','ende'], mode:'run', label:'Lücken-Muster', lc:'--c3' }) },
+      { text:'So entsteht eine gestrichelte Linie.', v:K({ world:{ w:7, h:3, k:[0,1,1] }, code:['wiederhole 3 mal','  hinlegen','  schritt','  schritt','ende'], mode:'end', ok:'✓ Muster fertig', label:'Lücken-Muster', lc:'--c3' }) },
+      { text:'Eine Treppe: Ziegel legen, ein Feld nach rechts, ein Feld nach oben, wieder nach rechts schauen.', v:K({ world:{ w:5, h:5, k:[0,4,1] }, code:['wiederhole 4 mal','  hinlegen','  schritt','  linksDrehen','  schritt','  rechtsDrehen','ende'], mode:'run', label:'Treppe', lc:'--c3' }) },
+      { text:'Vier Runden ergeben vier Stufen. Mit einer größeren Zahl wird die Treppe länger.', v:K({ world:{ w:5, h:5, k:[0,4,1] }, code:['wiederhole 4 mal','  hinlegen','  schritt','  linksDrehen','  schritt','  rechtsDrehen','ende'], mode:'end', ok:'✓ Treppe fertig', label:'Treppe', lc:'--c3' }) } ],
+      merk:'Ein Muster ist etwas, das sich wiederholt. Findest du den Teil, der sich wiederholt, steckst du ihn in eine Schleife.',
+      boxes:{ was:'Muster bestehen aus einem Grundbaustein, der mehrmals hintereinander gesetzt wird.',
+        so:'Suche den kleinsten Teil, der sich wiederholt. Das ist der Inhalt der Schleife. Wie oft er vorkommt, ist die Zahl.',
+        bed:'Dieses Denken heißt Mustererkennung. Es ist eine der wichtigsten Fähigkeiten beim Programmieren.',
+        tipp:'Baue im Freien Spiel eine ganze Reihe im Wechsel: Ziegel, frei, Ziegel, frei …' }, try:6 } ] },
   { id:'cond', name:'Entscheiden', col:'--c4', desc:'Mit wenn und sonst reagiert Kompi auf seine Umgebung.', lessons:[
-    { id:'cond-1', title:'wenn … dann' }, { id:'cond-2', title:'wenn … sonst' }, { id:'cond-3', title:'Sensoren: Wand und Ziegel' }, { id:'cond-4', title:'Bedingungen kombinieren' } ] },
+    { id:'cond-1', title:'wenn … dann', steps:[
+      { text:'Wir treffen ständig Entscheidungen. Programme können das auch.', v:{ type:'cards', title:'Entscheiden im Alltag', col:'--c4', items:['Wenn es regnet, dann nimm einen Schirm.','Die Bedingung „es regnet“ ist wahr oder falsch.','Nur wenn sie wahr ist, nimmst du den Schirm.'] } },
+      { text:'Kompi läuft vier Felder. Auf jedem Feld fragt er: Liegt hier ein Ziegel? Nur dann hebt er ihn auf.', v:K({ world:{ w:5, h:3, k:[0,1,1], bricks:{'2,1':1} }, code:['wiederhole 4 mal','  schritt','  wenn istZiegel dann','    aufheben','  ende','ende'], mode:'code', label:'wenn … dann', lc:'--c4' }) },
+      { text:'Achte darauf, wann Zeile 4 leuchtet: nur auf dem Feld mit dem Ziegel.', v:K({ world:{ w:5, h:3, k:[0,1,1], bricks:{'2,1':1} }, code:['wiederhole 4 mal','  schritt','  wenn istZiegel dann','    aufheben','  ende','ende'], mode:'run', label:'wenn … dann', lc:'--c4' }) },
+      { text:'Ohne die Bedingung hätte Kompi auf leeren Feldern aufheben wollen und einen Fehler gemeldet.', v:K({ world:{ w:5, h:3, k:[0,1,1], bricks:{'2,1':1} }, code:['wiederhole 4 mal','  schritt','  wenn istZiegel dann','    aufheben','  ende','ende'], mode:'end', ok:'✓ Ziegel eingesammelt', label:'wenn … dann', lc:'--c4' }) } ],
+      merk:'wenn Bedingung dann … ende führt die Befehle nur aus, wenn die Bedingung wahr ist. Ist sie falsch, wird der Teil übersprungen.',
+      boxes:{ was:'Eine bedingte Anweisung. Das Programm entscheidet selbst, ob ein Teil ausgeführt wird.',
+        so:'Erkennbar an „wenn“, einer Bedingung, „dann“ und dem passenden „ende“.',
+        bed:'Mit Bedingungen reagieren Programme auf ihre Umgebung, zum Beispiel ein Spiel auf deinen Tastendruck.',
+        tipp:'Bedingungen sind immer Ja-Nein-Fragen. Formuliere sie im Kopf als Frage: Liegt hier ein Ziegel?' } },
+    { id:'cond-2', title:'wenn … sonst', steps:[
+      { text:'Oft gibt es zwei Möglichkeiten: Wenn es regnet, nimm den Schirm, sonst nimm die Sonnenbrille.', v:{ type:'cards', title:'wenn … sonst', col:'--c4', items:['wenn Bedingung dann: Weg A','sonst: Weg B','Genau einer der beiden Wege wird ausgeführt.'] } },
+      { text:'Kompi soll das Muster umkehren: Wo ein Ziegel liegt, hebt er ihn auf. Wo keiner liegt, legt er einen hin.', v:K({ world:{ w:6, h:3, k:[0,1,1], bricks:{'1,1':1,'3,1':1} }, code:['wiederhole 5 mal','  schritt','  wenn istZiegel dann','    aufheben','  sonst','    hinlegen','  ende','ende'], mode:'code', label:'Muster umkehren', lc:'--c4' }) },
+      { text:'Auf jedem Feld wird entweder Zeile 4 oder Zeile 6 ausgeführt, nie beide.', v:K({ world:{ w:6, h:3, k:[0,1,1], bricks:{'1,1':1,'3,1':1} }, code:['wiederhole 5 mal','  schritt','  wenn istZiegel dann','    aufheben','  sonst','    hinlegen','  ende','ende'], mode:'run', label:'Muster umkehren', lc:'--c4' }) },
+      { text:'Wo vorher Ziegel lagen, ist es jetzt frei, und auf den freien Feldern liegen jetzt Ziegel.', v:K({ world:{ w:6, h:3, k:[0,1,1], bricks:{'1,1':1,'3,1':1} }, code:['wiederhole 5 mal','  schritt','  wenn istZiegel dann','    aufheben','  sonst','    hinlegen','  ende','ende'], mode:'end', ok:'✓ Muster umgekehrt', label:'Muster umkehren', lc:'--c4' }) } ],
+      merk:'wenn … sonst … ende hat zwei Wege. Ist die Bedingung wahr, läuft der wenn-Teil, sonst der sonst-Teil. Genau einer wird ausgeführt.',
+      boxes:{ was:'Eine Verzweigung mit zwei Ästen. Man nennt sie auch zweiseitige Auswahl.',
+        so:'Erkennbar an „wenn … dann“, „sonst“ und einem gemeinsamen „ende“ am Schluss.',
+        bed:'So kann ein Programm in jeder Situation etwas Sinnvolles tun, egal wie die Bedingung ausfällt.',
+        tipp:'Zeichne eine Verzweigung als Weg, der sich gabelt: links „ja“, rechts „nein“.' } },
+    { id:'cond-3', title:'Sensoren: Wand und Ziegel', steps:[
+      { text:'Bedingungen fragen Kompis Sensoren ab. Die Antwort ist immer wahr oder falsch.', v:{ type:'cards', title:'Kompis Sensoren', col:'--c4', items:['istWand: Ist vor Kompi eine Wand oder der Rand?','istZiegel: Liegt auf Kompis Feld ein Ziegel?','istZiel: Steht Kompi auf dem Stern?','nicht: macht aus wahr falsch und umgekehrt'] } },
+      { text:'Kompi schaut nach Osten, direkt auf den Rand. Der Sensor istWand meldet: wahr.', v:K({ world:{ w:3, h:3, k:[2,1,1] }, label:'istWand ist wahr', lc:'--c4', note:'Vor Kompi ist der Rand: istWand = wahr' }) },
+      { text:'Jetzt ist der Weg frei. istWand ist falsch, also ist „nicht istWand“ wahr.', v:K({ world:{ w:3, h:3, k:[0,1,1] }, label:'istWand ist falsch', note:'Weg frei: istWand = falsch, nicht istWand = wahr' }) },
+      { text:'Mit dem Sensor findet Kompi den Weg in die Ecke, ohne dass wir Felder zählen.', v:K({ world:{ w:6, h:4, k:[0,3,1], star:[5,0] }, code:['wiederhole 2 mal','  solange nicht istWand','    schritt','  ende','  linksDrehen','ende'], mode:'code', label:'Sensoren nutzen', lc:'--c4' }) },
+      { text:'Kompi fährt bis zur Wand, dreht sich und fährt wieder bis zur Wand.', v:K({ world:{ w:6, h:4, k:[0,3,1], star:[5,0] }, code:['wiederhole 2 mal','  solange nicht istWand','    schritt','  ende','  linksDrehen','ende'], mode:'run', label:'Sensoren nutzen', lc:'--c4' }) },
+      { text:'Angekommen. Das Programm würde auch auf einem größeren Spielfeld funktionieren.', v:K({ world:{ w:6, h:4, k:[0,3,1], star:[5,0] }, code:['wiederhole 2 mal','  solange nicht istWand','    schritt','  ende','  linksDrehen','ende'], mode:'end', label:'Sensoren nutzen', lc:'--c4' }) } ],
+      merk:'Sensoren beantworten Ja-Nein-Fragen über Kompis Umgebung. Mit „nicht“ davor dreht sich die Antwort um.',
+      boxes:{ was:'Ein Sensor misst etwas in der Umgebung. Echte Roboter haben Sensoren für Abstand, Licht oder Berührung.',
+        so:'Kompis Sensoren heißen istWand, istZiegel und istZiel. Sie stehen hinter wenn oder solange.',
+        bed:'Wahr und falsch heißen in der Informatik Wahrheitswerte. Jede Bedingung hat genau einen davon.',
+        tipp:'Löse Aufgabe 5 „Hindernis“ mit einem wenn istWand dann.' }, try:5 },
+    { id:'cond-4', title:'Bedingungen kombinieren', steps:[
+      { text:'Die echte Stärke zeigt sich, wenn man Schleifen und Bedingungen kombiniert.', v:{ type:'cards', title:'Bausteine kombinieren', col:'--c4', items:['Eine Schleife läuft über alle Felder.','Eine Bedingung prüft jedes Feld.','Das letzte Feld braucht eine Extra-Prüfung.'] } },
+      { text:'Kompi soll alle Ziegel in der Reihe einsammeln, egal wo sie liegen.', v:K({ world:WCB, code:CB, mode:'code', label:'Alle Ziegel einsammeln', lc:'--c4' }) },
+      { text:'In der Schleife prüft Kompi jedes Feld und geht dann weiter, bis er vor der Wand steht.', v:K({ world:WCB, code:CB, mode:'run', label:'Alle Ziegel einsammeln', lc:'--c4' }) },
+      { text:'Die Prüfung in Zeile 7 bis 9 ist wichtig: Das letzte Feld wird in der Schleife nicht mehr geprüft, weil die Schleife vorher endet.', v:K({ world:WCB, code:CB, mode:'end', ok:'✓ Alle 4 Ziegel eingesammelt', label:'Alle Ziegel einsammeln', lc:'--c4' }) } ],
+      merk:'Schleifen und Bedingungen lassen sich ineinander schachteln. So löst ein kurzes Programm viele verschiedene Situationen.',
+      boxes:{ was:'Ein Algorithmus aus Sequenz, Schleife und Bedingung. Mit diesen drei Bausteinen lässt sich fast jedes Programm bauen.',
+        so:'Die Einrückung zeigt die Ebenen: Was gehört zur Schleife, was zur Bedingung?',
+        bed:'Das Programm funktioniert für jede Verteilung der Ziegel. Es ist allgemein und nicht nur für ein Spielfeld gebaut.',
+        tipp:'Teste ein Programm immer auch mit Sonderfällen: Liegt ein Ziegel auf dem ersten oder letzten Feld?' } } ] },
   { id:'obj', name:'Objekte und Klassen', col:'--c5', desc:'Wie Informatiker die Welt beschreiben: Objekte, Attribute, Methoden.', lessons:[
-    { id:'obj-1', title:'Was ist ein Objekt?' }, { id:'obj-2', title:'Attribute und Werte' }, { id:'obj-3', title:'Methoden' }, { id:'obj-4', title:'Klassen als Bauplan' }, { id:'obj-5', title:'Die Punktschreibweise' } ] },
+    { id:'obj-1', title:'Was ist ein Objekt?', steps:[
+      { text:'In der Informatik ist fast alles ein Objekt: Dinge, die man benennen und beschreiben kann.', v:{ type:'cards', title:'Objekte im Alltag', col:'--c5', items:['Dein Fahrrad','Dein Handy','Ein Kreis in einer Zeichnung','Ein Absatz in einem Text'] } },
+      { text:'Diese Grafik besteht aus drei Objekten: einem Rechteck, einem Dreieck und einem Kreis. Jedes hat einen eigenen Namen.', v:{ type:'shapes' } },
+      { text:'Auf einer Objektkarte steht oben der Name des Objekts, hier kreis1. Hinter dem Doppelpunkt steht, zu welcher Klasse es gehört: KREIS.', v:{ type:'obj', shape:'kreis', name:'kreis1', cls:'KREIS', attrs:[['füllfarbe','gelb'],['radius','2 cm'],['linienfarbe','orange']], hide:true } },
+      { text:'Darunter stehen die Eigenschaften des Objekts, zum Beispiel seine Farbe und Größe.', v:{ type:'obj', shape:'kreis', name:'kreis1', cls:'KREIS', attrs:[['füllfarbe','gelb'],['radius','2 cm'],['linienfarbe','orange']], reveal:true } } ],
+      merk:'Ein Objekt ist ein Ding, das man benennen und durch seine Eigenschaften beschreiben kann. Jedes Objekt hat einen eindeutigen Namen.',
+      boxes:{ was:'Objekte sind die Bausteine, aus denen Informatiker Grafiken, Texte und Programme beschreiben.',
+        so:'Auf einer Objektkarte steht oben unterstrichen der Name und die Klasse, zum Beispiel kreis1 : KREIS.',
+        bed:'Wer eine Grafik in Objekte zerlegt, kann jedes Teil einzeln ändern, ohne die anderen anzufassen.',
+        tipp:'Zerlege dein Zimmer in Gedanken in Objekte: tisch1, stuhl1, lampe1 … Welche Eigenschaften haben sie?' } },
+    { id:'obj-2', title:'Attribute und Werte', steps:[
+      { text:'Die Eigenschaften eines Objekts heißen Attribute. Jedes Attribut hat einen Wert.', v:{ type:'obj', shape:'kreis', name:'kreis1', cls:'KREIS', attrs:KR, reveal:true } },
+      { text:'Ändern wir den Wert von füllfarbe von rot auf blau, ändert sich das Objekt sofort.', v:{ type:'obj', shape:'kreis', name:'kreis1', cls:'KREIS', attrs:KR, set:{ 'füllfarbe':'blau' } } },
+      { text:'Wird der Wert von radius größer, wird auch der Kreis größer.', v:{ type:'obj', shape:'kreis', name:'kreis1', cls:'KREIS', attrs:[['füllfarbe','blau'],['radius','2 cm'],['linienfarbe','schwarz'],['linienstärke','1 pt']], set:{ radius:'3 cm' } } },
+      { text:'Merke den Unterschied: Das Attribut ist die Frage, der Wert ist die Antwort.', v:{ type:'cards', title:'Attribut und Wert', col:'--c5', items:['Attribut: die Eigenschaft, z. B. füllfarbe','Wert: die konkrete Ausprägung, z. B. rot','Schreibweise: füllfarbe = rot'] } } ],
+      merk:'Attribute sind die Eigenschaften eines Objekts, zum Beispiel füllfarbe. Jedes Attribut hat einen Wert, zum Beispiel rot.',
+      boxes:{ was:'Ein Attribut beschreibt eine Eigenschaft. Der Attributwert sagt, wie diese Eigenschaft gerade ist.',
+        so:'Auf der Objektkarte steht jedes Attribut in einer eigenen Zeile: Attributname = Wert.',
+        bed:'Zwei Kreise haben die gleichen Attribute, aber verschiedene Werte. Deshalb sehen sie unterschiedlich aus.',
+        tipp:'Im Zeichenprogramm siehst du Attribute, wenn du ein Objekt anklickst: Füllfarbe, Linienfarbe, Größe.' } },
+    { id:'obj-3', title:'Methoden', steps:[
+      { text:'Objekte haben nicht nur Eigenschaften, sie können auch etwas tun. Was ein Objekt kann, heißt Methode.', v:{ type:'cards', title:'Methoden', col:'--c5', items:['Methoden sind Fähigkeiten eines Objekts.','Sie ändern oft die Werte von Attributen.','Aufruf: objekt.methode(wert)'] } },
+      { text:'Wir rufen die Methode füllfarbeSetzen mit dem Wert blau auf. Der Kreis färbt sich blau.', v:{ type:'obj', shape:'kreis', name:'kreis1', cls:'KREIS', attrs:[['füllfarbe','rot'],['radius','2 cm']], methods:['füllfarbeSetzen(farbe)','verschieben(strecke)'], call:'kreis1.füllfarbeSetzen(blau)', set:{ 'füllfarbe':'blau' } } },
+      { text:'Die Methode verschieben bewegt den Kreis um 3 cm nach rechts. Dabei ändert sich der Wert von x.', v:{ type:'obj', shape:'kreis', name:'kreis1', cls:'KREIS', attrs:[['x','0 cm'],['füllfarbe','blau'],['radius','2 cm']], methods:['füllfarbeSetzen(farbe)','verschieben(strecke)'], call:'kreis1.verschieben(3 cm)', set:{ x:'3 cm' } } },
+      { text:'Auch Kompi ist ein Objekt, und zwar der Klasse ROBOTER. Seine Befehle sind Methoden. kompi.schritt() ändert den Wert von x.', v:{ type:'obj', shape:'kompi', name:'kompi', cls:'ROBOTER', attrs:[['x','0'],['y','1'],['blickrichtung','Osten']], methods:['schritt()','linksDrehen()','hinlegen()'], call:'kompi.schritt()', set:{ x:'1' } } } ],
+      merk:'Methoden beschreiben, was ein Objekt kann. Ruft man eine Methode auf, ändert sie oft Attributwerte des Objekts.',
+      boxes:{ was:'Eine Methode ist eine Fähigkeit eines Objekts, zum Beispiel verschieben oder füllfarbeSetzen.',
+        so:'Methoden erkennt man an den runden Klammern. In den Klammern steht, womit die Methode arbeiten soll.',
+        bed:'Statt jeden Wert von Hand zu ändern, sagt man dem Objekt, was es tun soll. Das Objekt kümmert sich selbst um die Einzelheiten.',
+        tipp:'Auf der Objektkarte stehen die Methoden unter einem zweiten Strich, unterhalb der Attribute.' } },
+    { id:'obj-4', title:'Klassen als Bauplan', steps:[
+      { text:'Eine Klasse ist ein Bauplan. Sie legt fest, welche Attribute und Methoden alle ihre Objekte haben.', v:{ type:'cls', cls:{ name:'KREIS', attrs:['füllfarbe','radius','linienfarbe'], methods:['füllfarbeSetzen()','verschieben()'] }, objs:[] } },
+      { text:'Nach diesem Bauplan entstehen Objekte. kreis1 und kreis2 haben die gleichen Attribute, aber andere Werte.', v:{ type:'cls', cls:{ name:'KREIS', attrs:['füllfarbe','radius','linienfarbe'], methods:['füllfarbeSetzen()','verschieben()'] }, objs:[{ name:'kreis1', f:'rot', r:'2 cm' },{ name:'kreis2', f:'blau', r:'1 cm' }] } },
+      { text:'Aus einem Bauplan kann man beliebig viele Objekte bauen.', v:{ type:'cls', cls:{ name:'KREIS', attrs:['füllfarbe','radius','linienfarbe'], methods:['füllfarbeSetzen()','verschieben()'] }, objs:[{ name:'kreis1', f:'rot', r:'2 cm' },{ name:'kreis2', f:'blau', r:'1 cm' },{ name:'kreis3', f:'grün', r:'3 cm' }] } },
+      { text:'Die Klasse beschreibt, was alle gemeinsam haben. Die Objekte unterscheiden sich in ihren Werten.', v:{ type:'cards', title:'Klasse und Objekt', col:'--c5', items:['Klasse: der Bauplan, z. B. KREIS','Objekt: ein Ding nach dem Bauplan, z. B. kreis1','Alle Objekte einer Klasse haben die gleichen Attribute.','Ihre Werte können sich unterscheiden.'] } } ],
+      merk:'Eine Klasse ist der Bauplan für gleichartige Objekte. Sie legt Attribute und Methoden fest. Jedes Objekt ist ein Exemplar seiner Klasse.',
+      boxes:{ was:'Die Klasse beschreibt, was alle Objekte gemeinsam haben. Klassennamen schreibt man hier groß: KREIS, RECHTECK, ROBOTER.',
+        so:'Eine Klassenkarte hat drei Teile: oben den Namen, in der Mitte die Attribute, unten die Methoden. Werte stehen dort keine.',
+        bed:'Mit einer Klasse kann man beliebig viele Objekte erzeugen, ohne jedes Mal alles neu zu beschreiben.',
+        tipp:'Überlege: Welche Attribute hätte eine Klasse SCHÜLER? Name, Klasse, Alter … Du selbst wärst ein Objekt davon.' } },
+    { id:'obj-5', title:'Die Punktschreibweise', steps:[
+      { text:'In Programmen schreibt man Objekt und Attribut mit einem Punkt zusammen.', v:{ type:'cards', title:'Die Punktschreibweise', col:'--c5', items:['objekt.attribut = wert','objekt.methode(wert)','Den Punkt liest man als „von“.'] } },
+      { text:'kreis1.füllfarbe = grün bedeutet: Setze das Attribut füllfarbe von kreis1 auf den Wert grün.', v:{ type:'obj', shape:'kreis', name:'kreis1', cls:'KREIS', attrs:[['füllfarbe','rot'],['radius','2 cm']], call:'kreis1.füllfarbe = grün', set:{ 'füllfarbe':'grün' } } },
+      { text:'Genauso ändern wir den Radius. Links vom Punkt steht immer das Objekt, rechts das Attribut.', v:{ type:'obj', shape:'kreis', name:'kreis1', cls:'KREIS', attrs:[['füllfarbe','grün'],['radius','2 cm']], call:'kreis1.radius = 3 cm', set:{ radius:'3 cm' } } },
+      { text:'Bei Methoden folgen nach dem Punkt der Methodenname und Klammern: kompi.rechtsDrehen().', v:{ type:'obj', shape:'kompi', name:'kompi', cls:'ROBOTER', attrs:[['x','1'],['y','1'],['blickrichtung','Osten']], call:'kompi.rechtsDrehen()', set:{ blickrichtung:'Süden' } } } ],
+      merk:'Mit der Punktschreibweise spricht man ein Attribut oder eine Methode eines bestimmten Objekts an: kreis1.füllfarbe = grün oder kompi.schritt().',
+      boxes:{ was:'Eine Schreibweise, die in fast allen Programmiersprachen gilt, auch in Python und Java.',
+        so:'Links vom Punkt steht das Objekt, rechts davon ein Attribut mit = und Wert oder eine Methode mit Klammern.',
+        bed:'Weil der Objektname davorsteht, weiß der Computer genau, welches Objekt gemeint ist, auch wenn es viele Kreise gibt.',
+        tipp:'Lies den Punkt laut als „von“: kreis1.füllfarbe heißt „die Füllfarbe von kreis1“.' } } ] },
   { id:'py', name:'Erste Schritte in Python', col:'--c6', desc:'Eine echte Programmiersprache: Ausgaben, Variablen, if und for.', lessons:[
-    { id:'py-1', title:'print: der Computer spricht' }, { id:'py-2', title:'Variablen' }, { id:'py-3', title:'Eingaben' }, { id:'py-4', title:'if in Python' }, { id:'py-5', title:'for-Schleifen' } ] }
+    { id:'py-1', title:'print: der Computer spricht', steps:[
+      { text:'Python ist eine echte Programmiersprache, die auch Profis nutzen. Der Befehl print gibt Text aus.', v:{ type:'py', code:['print("Hallo Welt!")'], out:['Hallo Welt!'], mode:'code' } },
+      { text:'Der Text in den Anführungszeichen erscheint rechts in der Ausgabe.', v:{ type:'py', code:['print("Hallo Welt!")'], out:['Hallo Welt!'], mode:'run', trace:[[0,1]] } },
+      { text:'Ohne Anführungszeichen rechnet Python: print(3 + 4) gibt 7 aus. Mit Anführungszeichen wird der Text genau so ausgegeben, wie er dasteht.', v:{ type:'py', code:['print("Hallo Welt!")','print("Ich lerne Python.")','print(3 + 4)','print("3 + 4")'], out:['Hallo Welt!','Ich lerne Python.','7','3 + 4'], mode:'run', trace:[[0,1],[1,2],[2,3],[3,4]] } } ],
+      merk:'print(…) gibt etwas aus. Text steht in Anführungszeichen. Rechnungen ohne Anführungszeichen rechnet Python aus.',
+      boxes:{ was:'print ist ein Befehl, der Text oder Zahlen auf dem Bildschirm anzeigt. Er ist meist der erste Befehl, den man lernt.',
+        so:'Nach print kommen runde Klammern. Text kommt zusätzlich in Anführungszeichen.',
+        bed:'Anführungszeichen machen den Unterschied: Mit ihnen ist 3 + 4 nur Text, ohne sie eine Rechnung mit dem Ergebnis 7.',
+        tipp:'Python kannst du kostenlos im Browser ausprobieren, zum Beispiel in einem Online-Python-Editor. Frag deine Lehrkraft, welchen ihr nutzt.' } },
+    { id:'py-2', title:'Variablen', steps:[
+      { text:'Eine Variable ist wie eine beschriftete Kiste, in der man einen Wert speichert.', v:{ type:'py', code:['name = "Mia"','alter = 12'], out:[], mode:'code', vars:[['name','"Mia"'],['alter','12']] } },
+      { text:'Mit dem Namen der Variable holt man den Wert wieder heraus. print(alter + 1) rechnet mit dem gespeicherten Wert.', v:{ type:'py', code:['name = "Mia"','alter = 12','print(name)','print(alter + 1)'], out:['Mia','13'], mode:'run', trace:[[0,0,[['name','"Mia"']]],[1,0,[['name','"Mia"'],['alter','12']]],[2,1],[3,2]], vars:[['name','"Mia"'],['alter','12']] } },
+      { text:'Variablen können sich ändern. alter = alter + 1 heißt: Nimm den alten Wert, zähle 1 dazu und speichere das Ergebnis wieder in alter.', v:{ type:'py', code:['alter = 12','alter = alter + 1','print(alter)'], out:['13'], mode:'run', trace:[[0,0,[['alter','12']]],[1,0,[['alter','13']]],[2,1,[['alter','13']]]], vars:[['alter','13']] } } ],
+      merk:'Eine Variable speichert einen Wert unter einem Namen. Mit = bekommt sie einen Wert. Der Wert kann sich später ändern.',
+      boxes:{ was:'Ein Speicherplatz mit Namen. Der Name bleibt, der Inhalt kann wechseln.',
+        so:'Links vom = steht der Name, rechts der Wert. Das = heißt hier nicht „ist gleich“, sondern „bekommt den Wert“.',
+        bed:'Variablen merken sich Dinge, zum Beispiel den Punktestand in einem Spiel.',
+        tipp:'Wähle sprechende Namen wie punkte oder alter. Bei x und y weißt du später nicht mehr, was gemeint war.' } },
+    { id:'py-3', title:'Eingaben', steps:[
+      { text:'Mit input fragt das Programm den Benutzer etwas. Die Antwort wird in einer Variable gespeichert.', v:{ type:'py', code:['name = input("Wie heißt du? ")','print("Hallo " + name + "!")'], out:['Wie heißt du? Lea','Hallo Lea!'], mode:'code' } },
+      { text:'Das Programm wartet, bis jemand etwas eintippt, hier „Lea“. Danach begrüßt es Lea mit ihrem Namen.', v:{ type:'py', code:['name = input("Wie heißt du? ")','print("Hallo " + name + "!")'], out:['Wie heißt du? Lea','Hallo Lea!'], mode:'run', trace:[[0,1,[['name','"Lea"']]],[1,2,[['name','"Lea"']]]], vars:[['name','"Lea"']] } },
+      { text:'input liefert immer Text. Mit int(…) wird daraus eine Zahl, mit der man rechnen kann.', v:{ type:'py', code:['zahl = int(input("Zahl: "))','print(zahl * 2)'], out:['Zahl: 21','42'], mode:'run', trace:[[0,1,[['zahl','21']]],[1,2,[['zahl','21']]]], vars:[['zahl','21']] } } ],
+      merk:'input(…) stellt eine Frage und liefert die Antwort als Text. Für Rechnungen wandelt man sie mit int(…) in eine ganze Zahl um.',
+      boxes:{ was:'Eine Eingabe ist das, was der Benutzer dem Programm mitteilt, meist über die Tastatur.',
+        so:'input steht rechts vom =. Links steht die Variable, in der die Antwort landet.',
+        bed:'Erst durch Eingaben werden Programme interaktiv: Sie reagieren auf den Menschen davor.',
+        tipp:'Vergisst du int, verdoppelt Python den Text statt der Zahl: Aus 21 wird dann 2121.' } },
+    { id:'py-4', title:'if in Python', steps:[
+      { text:'In Python heißt wenn if und sonst else. Nach der Bedingung steht ein Doppelpunkt.', v:{ type:'py', code:['alter = 12','if alter >= 12:','    print("Darfst mitfahren")','else:','    print("Noch zu jung")'], out:['Darfst mitfahren'], mode:'code' } },
+      { text:'12 >= 12 ist wahr. Darum läuft die eingerückte Zeile unter if, der else-Teil wird übersprungen.', v:{ type:'py', code:['alter = 12','if alter >= 12:','    print("Darfst mitfahren")','else:','    print("Noch zu jung")'], out:['Darfst mitfahren'], mode:'run', trace:[[0,0],[1,0],[2,1]], vars:[['alter','12']] } },
+      { text:'Mit alter = 9 ist die Bedingung falsch. Jetzt läuft der else-Teil.', v:{ type:'py', code:['alter = 9','if alter >= 12:','    print("Darfst mitfahren")','else:','    print("Noch zu jung")'], out:['Noch zu jung'], mode:'run', trace:[[0,0],[1,0],[3,0],[4,1]], vars:[['alter','9']] } },
+      { text:'Das Prinzip kennst du schon von Kompi. Statt ende zeigt in Python die Einrückung, wo der Block aufhört.', v:{ type:'compare', lt:'Kompi', lc:'--c4', rt:'Python', rc:'--c6', left:['wenn istZiegel dann','  aufheben','sonst','  hinlegen','ende'], right:['if ist_ziegel():','    aufheben()','else:','    hinlegen()'] } } ],
+      merk:'if Bedingung: führt den eingerückten Block nur aus, wenn die Bedingung wahr ist. else: ist der Weg für alle anderen Fälle. Die Einrückung gehört zur Sprache.',
+      boxes:{ was:'Eine Verzweigung in Python. Vergleiche wie >= (größer oder gleich), == (gleich) oder < (kleiner) liefern wahr oder falsch.',
+        so:'Doppelpunkt am Ende der if-Zeile, darunter alles um vier Leerzeichen eingerückt.',
+        bed:'Fehlt die Einrückung oder der Doppelpunkt, meldet Python einen Fehler. Die Form ist in Python Teil der Bedeutung.',
+        tipp:'Ein doppeltes == vergleicht, ein einfaches = speichert. Das verwechseln am Anfang fast alle.' } },
+    { id:'py-5', title:'for-Schleifen', steps:[
+      { text:'Die Schleife „wiederhole 3 mal“ heißt in Python for i in range(3).', v:{ type:'compare', lt:'Kompi', lc:'--c3', rt:'Python', rc:'--c6', left:['wiederhole 3 mal','  schritt','ende'], right:['for i in range(3):','    schritt()'] } },
+      { text:'Die Variable i zählt mit. Python beginnt bei 0, deshalb sind es die Zahlen 0, 1 und 2.', v:{ type:'py', code:['for i in range(3):','    print("Hallo", i)'], out:['Hallo 0','Hallo 1','Hallo 2'], mode:'run', trace:[[0,0,[['i','0']]],[1,1,[['i','0']]],[0,1,[['i','1']]],[1,2,[['i','1']]],[0,2,[['i','2']]],[1,3,[['i','2']]]], vars:[['i','2']] } },
+      { text:'range(1, 5) liefert 1, 2, 3 und 4. Die Schleife zählt alle zusammen: 1 + 2 + 3 + 4 = 10.', v:{ type:'py', code:['summe = 0','for zahl in range(1, 5):','    summe = summe + zahl','print(summe)'], out:['10'], mode:'run', trace:[[0,0,[['summe','0']]],[1,0,[['summe','0'],['zahl','1']]],[2,0,[['summe','1'],['zahl','1']]],[1,0,[['summe','1'],['zahl','2']]],[2,0,[['summe','3'],['zahl','2']]],[1,0,[['summe','3'],['zahl','3']]],[2,0,[['summe','6'],['zahl','3']]],[1,0,[['summe','6'],['zahl','4']]],[2,0,[['summe','10'],['zahl','4']]],[3,1,[['summe','10'],['zahl','4']]]], vars:[['summe','10'],['zahl','4']] } } ],
+      merk:'for i in range(n): wiederholt den eingerückten Block n-mal. Die Zählvariable i läuft dabei von 0 bis n − 1.',
+      boxes:{ was:'Eine Zählschleife. Sie ist das Python-Gegenstück zu „wiederhole … mal“.',
+        so:'for, ein Variablenname, in, range(…) und ein Doppelpunkt. Der Schleifenkörper ist eingerückt.',
+        bed:'range(5) zählt 0, 1, 2, 3, 4. Die 5 selbst ist nicht dabei. Informatiker beginnen fast immer bei 0.',
+        tipp:'Glückwunsch, du kennst jetzt die drei Grundbausteine: Sequenz, Schleife und Verzweigung. Mit ihnen kannst du in jeder Sprache programmieren.' } } ] }
 ];
-const ALL = AREAS.flatMap(a => a.lessons.map((l, i) => ({ ...l, area:a, idx:i })));
+AREAS.forEach(a => a.lessons.forEach(prep));
+const ALL = AREAS.flatMap(a => a.lessons.map((l, i) => Object.assign(l, { area:a, idx:i })));
 const findLesson = id => ALL.find(l => l.id === id);
 let seen = new Set(store.get('seen', []));
 const markSeen = id => { if(!seen.has(id)){ seen.add(id); store.set('seen', [...seen]); renderSide(); } };
@@ -382,14 +803,60 @@ const levelDone = (L, W) => {
 /* ---------- Quiz-Fragen ---------- */
 const picKompi = d => { const W = mkWorld({ w:3, h:3, k:[1,1,d] }); return `<svg viewBox="0 0 240 240" role="img" aria-label="Kompi auf einem Spielfeld">${drawWorld(W, { x:1, y:1, a:d * 90 }, 0, 0, 80)}</svg>`; };
 const QUIZ = [
-  { q:'Was ist ein Algorithmus?', o:['Eine eindeutige Schritt-für-Schritt-Anleitung','Ein besonders schneller Computer','Ein Fehler im Programm','Ein Bauteil im Roboter'], a:0, why:'Ein Algorithmus ist eine Anleitung aus klaren Schritten, die zum Ziel führt.', l:'algo-1' },
-  { q:'Welche Eigenschaft hat ein Algorithmus NICHT?', o:['Er ist eindeutig','Er hat eine feste Reihenfolge','Er darf an manchen Stellen geraten werden','Er führt zum Ziel'], a:2, why:'Ein Computer kann nicht raten. Jeder Schritt muss eindeutig sein.', l:'algo-1' },
-  { q:'Wie heißt ein Algorithmus, der in einer Computersprache aufgeschrieben ist?', o:['Rezept','Programm','Roboter','Tabelle'], a:1, why:'Ein Algorithmus in einer Computersprache heißt Programm.', l:'algo-1' },
-  { q:'In welche Himmelsrichtung schaut Kompi?', pic:() => picKompi(3), o:['Norden','Osten','Süden','Westen'], a:3, why:'Die Spitze von Kompi zeigt nach links. Auf der Karte ist links Westen.', l:'algo-1' },
-  { q:'In welche Himmelsrichtung schaut Kompi?', pic:() => picKompi(2), o:['Norden','Osten','Süden','Westen'], a:2, why:'Die Spitze zeigt nach unten, also nach Süden.', l:'algo-1' },
-  { q:'Kompi schaut nach Osten. Wohin schaut er nach dem Befehl linksDrehen?', o:['Norden','Süden','Westen','Er schaut weiter nach Osten'], a:0, why:'Von Osten aus eine Vierteldrehung nach links ergibt Norden.', l:'algo-1' },
-  { q:'Kompi schaut nach Norden und dreht sich zweimal nach rechts. Wohin schaut er jetzt?', o:['Osten','Süden','Westen','Norden'], a:1, why:'Norden, eine Drehung nach Osten, noch eine nach Süden.', l:'algo-1' },
-  { q:'Was ist ein Beispiel für einen Algorithmus aus dem Alltag?', o:['Ein Kochrezept','Eine Farbe','Ein Hund','Ein Lied ohne Text'], a:0, why:'Ein Rezept beschreibt Schritt für Schritt, was zu tun ist.', l:'algo-1' }
+  { q:'Was ist ein Algorithmus?', o:['Eine eindeutige Schritt-für-Schritt-Anleitung','Ein besonders schneller Computer','Ein Fehler im Programm','Ein Bauteil im Roboter'], why:'Ein Algorithmus ist eine Anleitung aus klaren Schritten, die zum Ziel führt.', l:'algo-1' },
+  { q:'Wie heißt ein Algorithmus, der in einer Computersprache aufgeschrieben ist?', o:['Programm','Rezept','Roboter','Tabelle'], why:'Ein Algorithmus in einer Computersprache heißt Programm.', l:'algo-1' },
+  { q:'Was ist ein Beispiel für einen Algorithmus aus dem Alltag?', o:['Ein Kochrezept','Eine Farbe','Ein Hund','Ein Lied ohne Text'], why:'Ein Rezept beschreibt Schritt für Schritt, was zu tun ist.', l:'algo-1' },
+  { q:'Warum versteht Kompi den Befehl „drehen“ nicht?', o:['Weil nicht klar ist, ob links oder rechts gemeint ist','Weil Kompi müde ist','Weil das Wort zu kurz ist','Weil Kompi sich nicht drehen kann'], why:'Kompi kennt nur die eindeutigen Befehle linksDrehen und rechtsDrehen.', l:'algo-2' },
+  { q:'Welche Anweisung ist eindeutig?', o:['Geh 3 Schritte nach vorne.','Geh ein Stück weiter.','Bieg irgendwann ab.','Mach es ungefähr so.'], why:'Nur hier stehen eine genaue Zahl und eine Richtung.', l:'algo-2' },
+  { q:'Kompi bekommt dieselben Befehle in einer anderen Reihenfolge. Was passiert meistens?', o:['Er landet woanders.','Immer dasselbe wie vorher.','Er bleibt stehen.','Er läuft doppelt so schnell.'], why:'Die Reihenfolge ist Teil des Algorithmus.', l:'algo-3' },
+  { q:'In welcher Reihenfolge führt ein Computer Befehle aus?', o:['Von oben nach unten','Von unten nach oben','Zufällig','Alle gleichzeitig'], why:'Befehle werden der Reihe nach von oben nach unten ausgeführt.', l:'algo-3' },
+  { q:'Was bedeutet Debugging?', o:['Fehler finden und beheben','Ein Programm löschen','Einen Roboter bauen','Schneller tippen'], why:'Ein Bug ist ein Fehler, Debugging die Suche danach.', l:'algo-4' },
+  { q:'Was hilft beim Fehlersuchen am meisten?', o:['Das Programm Zeile für Zeile durchgehen','Alles auf einmal ändern','Die Fehlermeldung ignorieren','Das Programm neu tippen, ohne nachzudenken'], why:'Zeile für Zeile findest du die Stelle, an der es schiefgeht.', l:'algo-4' },
+  { q:'Was ist auf Kompis Spielfeld ein dunkles Feld?', o:['Eine Mauer','Ein Ziel','Ein Ziegel','Ein Startfeld'], why:'Dunkle Felder sind Mauern. Dort kann Kompi nicht hin.', l:'kompi-1' },
+  { q:'In welche Himmelsrichtung schaut Kompi?', pic:3, o:['Westen','Norden','Osten','Süden'], why:'Die Spitze von Kompi zeigt nach links. Links ist Westen.', l:'kompi-1' },
+  { q:'In welche Himmelsrichtung schaut Kompi?', pic:2, o:['Süden','Norden','Osten','Westen'], why:'Die Spitze zeigt nach unten, also nach Süden.', l:'kompi-1' },
+  { q:'Was macht der Befehl schritt?', o:['Kompi geht ein Feld in seine Blickrichtung.','Kompi dreht sich.','Kompi legt einen Ziegel.','Kompi geht immer nach Norden.'], why:'schritt bewegt Kompi ein Feld nach vorne.', l:'kompi-2' },
+  { q:'Wie viele Felder geht Kompi bei diesem Programm?', code:'schritt\nschritt\nschritt', o:['3','1','6','0'], why:'Jede Zeile ist ein Schritt.', l:'kompi-2' },
+  { q:'Kompi schaut nach Osten. Wohin schaut er nach linksDrehen?', o:['Norden','Süden','Westen','Weiter nach Osten'], why:'Von Osten aus eine Vierteldrehung nach links ergibt Norden.', l:'kompi-3' },
+  { q:'Kompi schaut nach Norden und dreht sich zweimal nach rechts. Wohin schaut er jetzt?', o:['Süden','Osten','Westen','Norden'], why:'Norden, nach Osten, dann nach Süden.', l:'kompi-3' },
+  { q:'Kann Kompi rückwärts laufen?', o:['Nein, er muss sich erst umdrehen.','Ja, mit dem Befehl rückwärts.','Ja, mit schritt -1.','Nur auf Ziegeln.'], why:'Kompi läuft nur vorwärts. Zum Umkehren dreht er sich zweimal.', l:'kompi-3' },
+  { q:'Wo legt hinlegen den Ziegel ab?', o:['Auf dem Feld, auf dem Kompi steht','Auf dem Feld vor Kompi','Immer in der Ecke','Auf dem Stern'], why:'hinlegen legt den Ziegel auf Kompis eigenes Feld.', l:'kompi-4' },
+  { q:'Was passiert, wenn Kompi auf einem leeren Feld aufheben soll?', o:['Er meldet einen Fehler.','Er findet trotzdem einen Ziegel.','Er legt einen hin.','Nichts, er läuft weiter.'], why:'Ohne Ziegel gibt es nichts aufzuheben.', l:'kompi-4' },
+  { q:'Wie oft wird schritt ausgeführt?', code:'wiederhole 5 mal\n  schritt\nende', o:['5-mal','1-mal','6-mal','Gar nicht'], why:'Die Zahl hinter wiederhole gibt an, wie oft.', l:'loop-1' },
+  { q:'Warum rückt man die Befehle in einer Schleife ein?', o:['Damit man sieht, was zur Schleife gehört','Damit das Programm schneller läuft','Damit Kompi größer wird','Das darf man gar nicht'], why:'Bei Kompi hilft die Einrückung beim Lesen. In Python ist sie sogar Pflicht.', l:'loop-1' },
+  { q:'Wie viele Ziegel legt dieses Programm?', code:'wiederhole 3 mal\n  wiederhole 4 mal\n    hinlegen\n  ende\nende', o:['12','7','3','4'], why:'Die innere Schleife läuft 4-mal, und das 3-mal: 3 · 4 = 12.', l:'loop-2' },
+  { q:'Was ist eine verschachtelte Schleife?', o:['Eine Schleife in einer anderen Schleife','Eine kaputte Schleife','Eine Schleife ohne ende','Eine besonders lange Schleife'], why:'Verschachtelt heißt: ineinander.', l:'loop-2' },
+  { q:'Wann ist eine solange-Schleife besser als wiederhole … mal?', o:['Wenn man vorher nicht weiß, wie oft','Wenn man genau weiß, wie oft','Nie','Nur bei Ziegeln'], why:'solange wiederholt, bis sich die Bedingung ändert.', l:'loop-3' },
+  { q:'Was passiert, wenn die Bedingung einer solange-Schleife nie falsch wird?', o:['Die Schleife läuft endlos.','Sie läuft genau einmal.','Sie läuft gar nicht.','Das Programm wird schneller.'], why:'Das nennt man Endlosschleife.', l:'loop-3' },
+  { q:'Kompi soll legen: Ziegel, frei, Ziegel, frei, Ziegel, frei. Was gehört in die Schleife?', o:['hinlegen, schritt, schritt','nur hinlegen','nur schritt','linksDrehen, hinlegen'], why:'Der Grundbaustein ist: Ziegel legen und zwei Felder weitergehen.', l:'loop-4' },
+  { q:'Wann wird der Teil zwischen wenn … dann und ende ausgeführt?', o:['Nur wenn die Bedingung wahr ist','Immer','Nie','Nur wenn sie falsch ist'], why:'Ist die Bedingung falsch, wird der Teil übersprungen.', l:'cond-1' },
+  { q:'Welche Antworten kann eine Bedingung haben?', o:['wahr oder falsch','eine beliebige Zahl','rot oder blau','vielleicht'], why:'Bedingungen sind Ja-Nein-Fragen.', l:'cond-1' },
+  { q:'Wie viele Wege von wenn … sonst werden ausgeführt?', o:['Genau einer','Beide','Keiner','Das ist zufällig'], why:'Entweder der wenn-Teil oder der sonst-Teil.', l:'cond-2' },
+  { q:'Kompi steht auf einem leeren Feld. Was macht er?', code:'wenn istZiegel dann\n  aufheben\nsonst\n  hinlegen\nende', o:['Er legt einen Ziegel hin.','Er hebt einen Ziegel auf.','Er meldet einen Fehler.','Er macht einen Schritt.'], why:'istZiegel ist falsch, also läuft der sonst-Teil.', l:'cond-2' },
+  { q:'Kompi schaut direkt auf den Rand des Spielfelds. Was meldet istWand?', o:['wahr','falsch','einen Fehler','nichts'], why:'Der Rand zählt wie eine Wand.', l:'cond-3' },
+  { q:'istWand ist falsch. Was ist dann „nicht istWand“?', o:['wahr','falsch','auch falsch','ein Fehler'], why:'nicht dreht wahr und falsch um.', l:'cond-3' },
+  { q:'Warum prüft das Sammel-Programm das letzte Feld nach der Schleife extra?', o:['Weil die Schleife vor dem letzten Feld endet','Weil Kompi müde ist','Weil das letzte Feld größer ist','Das ist überflüssig'], why:'Vor der Wand hört die Schleife auf, bevor das Feld geprüft wurde.', l:'cond-4' },
+  { q:'Aus welchen drei Grundbausteinen bestehen fast alle Programme?', o:['Sequenz, Schleife, Verzweigung','Maus, Tastatur, Bildschirm','Ziegel, Stern, Mauer','Text, Bild, Ton'], why:'Reihenfolge, Wiederholung und Entscheidung reichen für fast alles.', l:'cond-4' },
+  { q:'Wie lautet die Kopfzeile der Objektkarte für den Kreis kreis1?', o:['kreis1 : KREIS','KREIS : kreis1','kreis1 = rot','Kreis Nummer 1'], why:'Erst der Objektname, dann Doppelpunkt und Klasse.', l:'obj-1' },
+  { q:'Was ist ein Objekt in der Informatik?', o:['Ein Ding, das man benennen und beschreiben kann','Nur ein Gegenstand aus Holz','Ein Fehler im Programm','Eine Zahl'], why:'Objekte haben einen Namen und Eigenschaften.', l:'obj-1' },
+  { q:'Bei „füllfarbe = rot“: Was ist das Attribut?', o:['füllfarbe','rot','=','kreis1'], why:'Das Attribut ist die Eigenschaft, rot ist ihr Wert.', l:'obj-2' },
+  { q:'Bei „radius = 2 cm“: Was ist der Wert?', o:['2 cm','radius','KREIS','='], why:'Der Wert steht rechts vom Gleichheitszeichen.', l:'obj-2' },
+  { q:'Woran erkennt man eine Methode?', o:['An den runden Klammern','Am Gleichheitszeichen','An der Farbe','An Großbuchstaben'], why:'Zum Beispiel verschieben(3 cm) oder schritt().', l:'obj-3' },
+  { q:'Was macht kreis1.füllfarbeSetzen(blau)?', o:['Der Kreis wird blau.','Ein neuer Kreis entsteht.','Der Kreis wird gelöscht.','Der Kreis wird größer.'], why:'Die Methode ändert den Wert von füllfarbe.', l:'obj-3' },
+  { q:'Was ist eine Klasse?', o:['Ein Bauplan für gleichartige Objekte','Ein einzelnes Objekt','Eine Farbe','Eine Methode'], why:'Die Klasse legt Attribute und Methoden fest.', l:'obj-4' },
+  { q:'kreis1 und kreis2 gehören zur Klasse KREIS. Was haben sie sicher gemeinsam?', o:['Die gleichen Attribute','Die gleiche Farbe','Die gleiche Größe','Den gleichen Namen'], why:'Gleiche Attribute, aber die Werte können verschieden sein.', l:'obj-4' },
+  { q:'Was bedeutet kreis1.radius = 3 cm?', o:['Der Radius von kreis1 bekommt den Wert 3 cm.','kreis1 wird verschoben.','Es entsteht ein dritter Kreis.','Der Radius wird gelöscht.'], why:'Links vom Punkt das Objekt, rechts das Attribut und der neue Wert.', l:'obj-5' },
+  { q:'Was steht in kompi.schritt() links vom Punkt?', o:['Das Objekt','Die Methode','Der Wert','Die Klasse'], why:'kompi ist das Objekt, schritt() die Methode.', l:'obj-5' },
+  { q:'Was gibt dieses Programm aus?', code:'print(3 + 4)', o:['7','3 + 4','34','print(3 + 4)'], why:'Ohne Anführungszeichen rechnet Python.', l:'py-1' },
+  { q:'Was gibt dieses Programm aus?', code:'print("3 + 4")', o:['3 + 4','7','34','Einen Fehler'], why:'In Anführungszeichen ist es Text und wird genau so ausgegeben.', l:'py-1' },
+  { q:'Was gibt dieses Programm aus?', code:'punkte = 5\npunkte = punkte + 2\nprint(punkte)', o:['7','5','2','punkte'], why:'Der alte Wert 5 plus 2 wird wieder in punkte gespeichert.', l:'py-2' },
+  { q:'Was bedeutet das = in alter = 12?', o:['alter bekommt den Wert 12.','Es wird geprüft, ob alter gleich 12 ist.','alter wird gelöscht.','12 wird ausgegeben.'], why:'Ein einfaches = speichert einen Wert.', l:'py-2' },
+  { q:'Was liefert input(…) immer?', o:['Text','Eine Zahl','Eine Farbe','Nichts'], why:'Für Rechnungen muss man den Text mit int umwandeln.', l:'py-3' },
+  { q:'Womit wird aus einer Eingabe eine ganze Zahl?', o:['int(…)','print(…)','text(…)','zahl(…)'], why:'int steht für integer, englisch für ganze Zahl.', l:'py-3' },
+  { q:'Was gibt dieses Programm aus?', code:'x = 3\nif x > 5:\n    print("groß")\nelse:\n    print("klein")', o:['klein','groß','groß und klein','nichts'], why:'3 > 5 ist falsch, also läuft der else-Teil.', l:'py-4' },
+  { q:'Was steht in Python am Ende einer if-Zeile?', o:['Ein Doppelpunkt','Ein Punkt','Das Wort ende','Ein Komma'], why:'Danach folgt der eingerückte Block.', l:'py-4' },
+  { q:'Welche Zahlen liefert range(4)?', o:['0, 1, 2, 3','1, 2, 3, 4','0, 1, 2, 3, 4','nur die 4'], why:'range beginnt bei 0 und hört vor der 4 auf.', l:'py-5' },
+  { q:'Wie oft wird Hi ausgegeben?', code:'for i in range(5):\n    print("Hi")', o:['5-mal','4-mal','6-mal','1-mal'], why:'range(5) liefert fünf Zahlen: 0 bis 4.', l:'py-5' }
 ];
 
 /* ---------- Seitenleiste mit Suche ---------- */
@@ -422,7 +889,7 @@ function viewStart(){
   <div class="bento">
     ${AREAS.map(a => tile('#bereich-' + a.id, a.col, a.id, a.name, a.desc, a.lessons.filter(l => seen.has(l.id)).length, a.lessons.length)).join('')}
     ${tile('#spielplatz', '--c2', 'play', 'Spielplatz', 'Schreibe eigene Programme für Kompi und löse fünf Aufgaben.', 0, 0)}
-    ${tile('#quiz', '--c3', 'quiz', 'Quiz', 'Zehn gemischte Fragen. Bestwert bisher: ' + store.get('best', 0) + ' Punkte.', 0, 0)}
+    ${tile('#quiz', '--c3', 'quiz', 'Quiz', '10 Fragen aus allen Bereichen. Bestwert bisher: ' + store.get('best', 0) + ' Punkte.', 0, 0)}
   </div>`;
 }
 
@@ -455,11 +922,11 @@ function viewLesson(L){
   <div class="merk"><b>Merksatz:</b> ${esc(L.merk)}</div>
   <div class="boxes">
     <div class="box" style="--bc:var(--c1)"><h3>Was ist das?</h3><p>${esc(L.boxes.was)}</p></div>
-    <div class="box" style="--bc:var(--c2)"><h3>So erkennst du es</h3><p>${esc(L.boxes.so)}</p></div>
+    <div class="box" style="--bc:var(--c2)"><h3>So geht’s</h3><p>${esc(L.boxes.so)}</p></div>
     <div class="box" style="--bc:var(--c3)"><h3>Was bedeutet es?</h3><p>${esc(L.boxes.bed)}</p></div>
     <div class="box" style="--bc:var(--c4)"><h3>Tipp</h3><p>${esc(L.boxes.tipp)}</p></div>
   </div>
-  ${L.try ? `<a class="btn pri" href="#spielplatz" data-lv="${L.try - 1}" id="tryBtn">Selbst ausprobieren: Aufgabe ${L.try} im Spielplatz</a>` : ''}
+  ${L.try ? `<a class="btn pri" href="#spielplatz" data-lv="${L.try - 1}" id="tryBtn">Selbst ausprobieren im Spielplatz: ${esc(LEVELS[L.try - 1].name)}</a>` : ''}
   <div class="nav">${prev ? `<a class="btn" href="#lektion-${prev.id}">← ${esc(prev.title)}</a>` : '<span></span>'}${next ? `<a class="btn" href="#lektion-${next.id}">${esc(next.title)} →</a>` : `<a class="btn" href="#bereich-${a.id}">Zurück zur Übersicht →</a>`}</div>
   </div>`;
   const durs = L.steps.map(s => s.dur), total = durs.reduce((x, y) => x + y, 0), offs = durs.map((_, i) => durs.slice(0, i).reduce((x, y) => x + y, 0));
@@ -594,11 +1061,11 @@ function viewQuiz(){
       $('#view').innerHTML = `<a class="back" href="#start">← Startseite</a><div class="q"><h1>Ergebnis</h1><div class="big">${pts} / ${pool.length}</div><p style="margin-top:8px">Bestwert: ${best} Punkte</p>
       ${rep.length ? `<h3 style="margin-top:14px">Diese Lektionen solltest du wiederholen:</h3>${rep.map(l => `<p><a href="#lektion-${l.id}">${esc(l.title)}</a></p>`).join('')}` : '<p>Alles richtig, stark!</p>'}
       <button class="btn pri" id="again" style="--ac:var(--c3)">Neue Runde</button></div>
-      <p class="sample">Mit jeder neuen Lektion kommen weitere Fragen dazu.</p>`;
+      <p class="sample">Jede Runde zieht 10 von ${QUIZ.length} Fragen.</p>`;
       $('#again').addEventListener('click', viewQuiz); return;
     }
-    const Q = pool[i];
-    $('#view').innerHTML = `<a class="back" href="#start">← Startseite</a><div class="q"><small class="mono" style="color:var(--c3);font-weight:700">FRAGE ${i + 1} / ${pool.length} · ${pts} Punkte</small><h2 style="margin-top:6px">${esc(Q.q)}</h2>${Q.pic ? `<div class="pic">${Q.pic()}</div>` : ''}
+    const Q0 = pool[i], ord = Q0.o.map((_, k) => k).sort(() => Math.random() - .5), Q = { ...Q0, o:ord.map(k => Q0.o[k]), a:ord.indexOf(0) };
+    $('#view').innerHTML = `<a class="back" href="#start">← Startseite</a><div class="q"><small class="mono" style="color:var(--c3);font-weight:700">FRAGE ${i + 1} / ${pool.length} · ${pts} Punkte</small><h2 style="margin-top:6px">${esc(Q.q)}</h2>${Q.pic != null ? `<div class="pic">${picKompi(Q.pic)}</div>` : ''}${Q.code ? `<pre class="qcode">${esc(Q.code)}</pre>` : ''}
     <div class="opts">${Q.o.map((o, j) => `<button class="opt" data-j="${j}">${esc(o)}</button>`).join('')}</div><div id="fb"></div></div>`;
     document.querySelectorAll('.opt').forEach(b => b.addEventListener('click', () => {
       const j = +b.dataset.j, ok = j === Q.a; if(ok) pts++; else wrong.add(Q.l);
@@ -624,6 +1091,11 @@ function route(){
   window.scrollTo(0, 0);
 }
 addEventListener('hashchange', route);
+if(/kompassapps\.de$/.test(location.hostname)){
+  const add = (rel, href) => { const l = document.createElement('link'); l.rel = rel; l.href = href; document.head.appendChild(l); };
+  add('manifest', 'manifest.json'); add('apple-touch-icon', 'icon-192.png'); add('icon', 'icon-192.png');
+  if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+}
 renderSide();
 route();
 }

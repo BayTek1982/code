@@ -2,36 +2,36 @@
 Zuletzt bearbeitet: 06.12.2026
 
 ## Fertig
-- Grundgerüst der App in `index.html` (eine Datei, Kompass Dark, Hell/Dunkel/Auto, Fortschritt in localStorage)
-- Startseite mit 6 Bereichs-Kacheln, Spielplatz-Kachel und Quiz-Kachel
-- Seitenleiste mit Suche (ab 900 px Breite)
-- Roboter „Kompi“ mit eigener Befehlssprache (Parser + Ausführung):
-  schritt, linksDrehen, rechtsDrehen, hinlegen, aufheben, wiederhole N mal … ende,
-  solange [nicht] istWand/istZiegel/istZiel … ende, wenn … dann … sonst … ende
-- Spielplatz mit 5 Aufgaben + Freies Spiel (alle 5 Aufgaben im Test lösbar)
-- Lektion 1 „Was ist ein Algorithmus?“ fertig (6 Schritte, Animation, Merksatz, 4 Infoboxen) = Muster
-- Quiz mit 8 Fragen zu Lektion 1 (je Runde bis zu 10)
-- Getestet in Handygröße 390 px (Dunkel und Hell) und am PC 1280 px: keine Fehler in der Konsole, kein seitliches Scrollen
+- App komplett in `index.html` (Kompass Dark, Hell/Dunkel/Auto, Fortschritt in localStorage, Suche am PC)
+- Alle 6 Bereiche mit 26 Lektionen, jede mit Animation, Schritt-Texten, Merksatz und 4 Infoboxen:
+  Wie Computer denken (4), Kompi steuern (4), Wiederholen (4), Entscheiden (4), Objekte und Klassen (5), Python (5)
+- Roboter Kompi mit eigener Befehlssprache, Spielplatz mit 5 Aufgaben und Freiem Spiel
+- Quiz mit 56 Fragen (10 zufällige je Runde, Antworten werden gemischt)
+- Dateien für die Webseite: `manifest.json`, `sw.js` (Offline), `icon-192.png`, `icon-512.png`, `CNAME` (programmieren.kompassapps.de)
+- Test: alle 118 Lektionsschritte gerendert, Spielplatz-Aufgaben lösbar, Quiz läuft, keine Konsolenfehler, Handy 390 px ohne seitliches Scrollen
 
 ## Entschieden (mit Grund)
-- Eigene Befehlssprache auf Deutsch statt fertiger Programme: Kinder sehen sofort, was passiert, und es läuft ohne Installation
-- Reihenfolge nach LehrplanPLUS Bayern (Kl. 6/7: Algorithmen, Objekte und Klassen), danach Python als Ausblick
+- Eigene deutsche Befehlssprache: sofort sichtbar, ohne Installation
+- Reihenfolge nach LehrplanPLUS Bayern (Algorithmen, Objekte und Klassen), Python als Ausblick
 - Lektionen als Datenliste (AREAS) → Quelle für spätere Shorts
+- Subdomain-Vorschlag „programmieren“, weil das Repo „code“ schon belegt ist
+- Manifest und Service Worker werden nur auf kompassapps.de geladen (im Artefakt nicht erlaubt)
 
 ## Offen / als Nächstes
-1. Warten auf Tekins Ja zum Muster (Haltepunkt 2)
-2. Bereich 1 fertigstellen: Lektionen algo-2 bis algo-4
-3. Bereiche 2 bis 6 (insgesamt noch 25 Lektionen), je Lektion 2–3 Quizfragen
-4. Test, dann Veröffentlichung auf kompassapps.de (z. B. code.kompassapps.de)
-5. Shorts / Reels: offen, brauchen die Video-Werkstatt auf Tekins PC
-6. Vorlese-Stimme: nur auf Wunsch, am Schluss
+1. Tekin: Repo „programmieren“ anlegen + DNS-Eintrag bei INWX (Anleitung im Chat)
+2. Danach: Dateien ins Repo, GitHub Pages einschalten, HTTPS prüfen
+3. Shorts / Reels: offen, brauchen die Video-Werkstatt auf Tekins PC
+4. Vorlese-Stimme: nur auf Wunsch
+5. Ideen: mehr Spielplatz-Aufgaben, Spielplatz auf dem Handy mit Spielfeld neben dem Code
 
 ## Warten auf Tekin
-- Rückmeldung zur ersten Lektion und zum Spielplatz
+- „erledigt“ für Repo und DNS
 
 ## Verbrauch bisher
-- 06.12.2026 · Plan, Grundgerüst, Spielplatz, Lektion 1 · Opus, hoch · geschätzt etwa 15–20 % eines 5-Stunden-Fensters (nicht gemessen)
+- 06.12.2026 · Plan, Grundgerüst, Spielplatz, Lektion 1 · Opus, hoch · geschätzt 15–20 % eines 5-Stunden-Fensters
+- 06.12.2026 · 25 weitere Lektionen, Quiz, Web-Dateien, Test · Opus, hoch · geschätzt 30–40 % eines 5-Stunden-Fensters (nicht gemessen)
 
 ## Wo liegt was
 - App-Ordner: `code-kompass/` im Repo BayTek1982/code, Branch `ccr-f3de694f-n4haqz`
 - Artefakt: https://claude.ai/artifact/QrdjBpy8isekhVosFWGXkg
+- Ziel-Adresse: https://programmieren.kompassapps.de (noch nicht eingerichtet)
