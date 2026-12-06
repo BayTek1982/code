@@ -18,20 +18,21 @@ Zuletzt bearbeitet: 06.12.2026
 - Manifest und Service Worker werden nur auf kompassapps.de geladen (im Artefakt nicht erlaubt)
 
 ## Offen / als Nächstes
-1. Tekin: Repo „programmieren“ anlegen + DNS-Eintrag bei INWX (Anleitung im Chat)
-2. Danach: Dateien ins Repo, GitHub Pages einschalten, HTTPS prüfen
+1. Tekin: GitHub Pages einschalten (Settings → Pages → Branch main, / (root)), Custom domain prüfen, „Enforce HTTPS“ anhaken
+2. Danach: Seite auf programmieren.kompassapps.de testen (Handy, Offline, Installieren)
 3. Shorts / Reels: offen, brauchen die Video-Werkstatt auf Tekins PC
 4. Vorlese-Stimme: nur auf Wunsch
 5. Ideen: mehr Spielplatz-Aufgaben, Spielplatz auf dem Handy mit Spielfeld neben dem Code
 
 ## Warten auf Tekin
-- „erledigt“ für Repo und DNS
+- GitHub Pages einschalten (darf ich über die Schnittstelle nicht)
 
 ## Verbrauch bisher
 - 06.12.2026 · Plan, Grundgerüst, Spielplatz, Lektion 1 · Opus, hoch · geschätzt 15–20 % eines 5-Stunden-Fensters
+- 06.12.2026 · Upload ins Repo programmieren · Opus, hoch · geschätzt 2–3 %
 - 06.12.2026 · 25 weitere Lektionen, Quiz, Web-Dateien, Test · Opus, hoch · geschätzt 30–40 % eines 5-Stunden-Fensters (nicht gemessen)
 
 ## Wo liegt was
 - App-Ordner: `code-kompass/` im Repo BayTek1982/code, Branch `ccr-f3de694f-n4haqz`
 - Artefakt: https://claude.ai/artifact/QrdjBpy8isekhVosFWGXkg
-- Ziel-Adresse: https://programmieren.kompassapps.de (noch nicht eingerichtet)
+- Ziel-Adresse: https://programmieren.kompassapps.de (Dateien liegen im Repo BayTek1982/programmieren, Branch main; Pages noch einschalten)
