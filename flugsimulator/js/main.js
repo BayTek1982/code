@@ -4,7 +4,7 @@
   const FS = window.FS;
   const U = FS.U;
   const { clamp, RAD, DEG, KT, FT } = U;
-  const { World, Aircraft, Failures, Warn, Panel, Model } = FS;
+  const { World, Aircraft, Failures, Warn, Panel, Model, Cockpit, GFX } = FS;
   const Snd = FS.Audio;
   const $ = (id) => document.getElementById(id);
 
@@ -57,10 +57,11 @@
   const env = { wind: new THREE.Vector3(), turb: 0, wet: false };
   let shakeImp = 0, flashRed = 0;
   let pixelRatio = Math.min(window.devicePixelRatio || 1, 2), slowT = 0;
-  const VIEW_SHIFT = 0.1;
+  let viewShift = 0.1; // Blickachse nach oben versetzen (nur bei breitem Fenster)
   let viewW = 1, viewH = 1, baseFov = 45, camMode = '';
   const camPos = new THREE.Vector3(), tmpV = new THREE.Vector3(), tmpQ = new THREE.Quaternion(), tmpE = new THREE.Euler();
-  let menuAng = 0.6;
+  let menuAng = 0.6, ready = false;
+  const shakeQ = new THREE.Quaternion();
   let best = {};
   try {
     best = JSON.parse(localStorage.getItem('flugsim_best') || '{}') || {};
@@ -69,16 +70,27 @@
   }
 
   /* ---------- Aufbau ---------- */
-  function init() {
+  async function init() {
     renderer = new THREE.WebGLRenderer({ canvas: $('gl'), antialias: true, powerPreference: 'high-performance' });
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    GFX.init(renderer);
+    pixelRatio = Math.min(window.devicePixelRatio || 1, GFX.q.dpr);
     renderer.setPixelRatio(pixelRatio);
     scene = new THREE.Scene();
-    camera = new THREE.PerspectiveCamera(50, 2, 2.5, 90000);
-    World.init(scene, renderer);
+    camera = new THREE.PerspectiveCamera(50, 2, 2.5, 95000);
+    const bar = $('loadBar'), txt = $('loadTxt');
+    await World.build(scene, renderer, (t, pct) => {
+      txt.textContent = t;
+      bar.style.width = pct + '%';
+    });
+    Model.build(scene);
+    World.addParked(() => Model.makeParked());
+    Cockpit.build(renderer);
     World.setWeather('clear');
     ac = new Aircraft(World);
-    Model.build(scene, World.cloudTex);
     Panel.init($('pfd'), $('nd'), $('eicas'));
+    document.querySelectorAll('#gfxRow button').forEach((b) => b.classList.toggle('sel', b.dataset.gfx === GFX.chosen));
+    $('gfxNow').textContent = GFX.chosen === 'auto' ? '(aktuell: ' + GFX.q.label + ')' : '';
     $('keysMenu').innerHTML = KEYS_HTML;
     $('keysHelp').innerHTML = KEYS_HTML;
     bindUI();
@@ -90,6 +102,8 @@
     resize();
     window.addEventListener('resize', resize);
     window.addEventListener('orientationchange', () => setTimeout(resize, 200));
+    $('loader').classList.add('hidden');
+    ready = true;
     requestAnimationFrame(frame);
   }
 
@@ -100,7 +114,8 @@
     camera.aspect = w / h;
     viewW = w;
     viewH = h;
-    baseFov = clamp(2 * Math.atan(Math.tan((96 * RAD) / 2) / camera.aspect) * DEG, 36, 60);
+    baseFov = clamp(2 * Math.atan(Math.tan((96 * RAD) / 2) / camera.aspect) * DEG, 36, 50);
+    viewShift = clamp((camera.aspect - 1.25) / 1.2, 0, 1) * 0.1;
     camMode = '';
     setCamMode(state !== 'menu' && !extView ? 'cockpit' : 'free');
     const fx = $('fx');
@@ -115,14 +130,23 @@
     if (mode === camMode) return;
     camMode = mode;
     if (mode === 'cockpit') {
-      const k = 1 + 2 * VIEW_SHIFT;
+      const k = 1 + 2 * viewShift;
       camera.fov = 2 * Math.atan(Math.tan((baseFov * RAD) / 2) * k) * DEG;
-      camera.setViewOffset(viewW, viewH * k, 0, viewH * 2 * VIEW_SHIFT, viewW, viewH);
+      camera.setViewOffset(viewW, viewH * k, 0, viewH * 2 * viewShift, viewW, viewH);
     } else {
       camera.clearViewOffset();
       camera.fov = baseFov;
     }
     camera.updateProjectionMatrix();
+    // Cockpit-Kamera: gleiche Optik, aber sehr kurze Nah-Ebene
+    const cc = Cockpit.camera;
+    if (cc) {
+      cc.aspect = camera.aspect;
+      cc.fov = camera.fov;
+      if (mode === 'cockpit') cc.setViewOffset(viewW, viewH * (1 + 2 * viewShift), 0, viewH * 2 * viewShift, viewW, viewH);
+      else cc.clearViewOffset();
+      cc.updateProjectionMatrix();
+    }
   }
 
   function showBest() {
@@ -144,6 +168,23 @@
       document.querySelectorAll('#scenRow button').forEach((x) => x.classList.toggle('sel', x === b));
     }));
     $('optInvert').addEventListener('change', (e) => { invert = e.target.checked; });
+    document.querySelectorAll('#gfxRow button').forEach((b) => b.addEventListener('click', () => {
+      if (b.dataset.gfx === GFX.chosen) return;
+      GFX.setQuality(b.dataset.gfx);
+      $('loader').classList.remove('hidden');
+      $('loadTxt').textContent = 'Grafik wird umgestellt …';
+      setTimeout(() => {
+        try {
+          location.reload();
+        } catch (e) { /* in manchen Vorschauen nicht erlaubt */ }
+      }, 60);
+      // falls das Neuladen nicht möglich ist: Hinweis statt endlosem Ladebild
+      setTimeout(() => {
+        $('loader').classList.add('hidden');
+        document.querySelectorAll('#gfxRow button').forEach((x) => x.classList.toggle('sel', x === b));
+        $('gfxNow').textContent = 'Gespeichert – gilt nach dem nächsten Öffnen der Seite.';
+      }, 4000);
+    }));
     $('btnStart').addEventListener('click', () => { Snd.init(); startFlight(); });
     $('btnAgain').addEventListener('click', () => { Snd.init(); startFlight(); });
     $('btnMenu').addEventListener('click', toMenu);
@@ -1009,11 +1050,13 @@
   /* ---------- Kamera ---------- */
   function updateCamera(dt) {
     setCamMode(state !== 'menu' && !extView ? 'cockpit' : 'free');
+    shakeQ.identity();
     if (state === 'menu') {
-      menuAng += dt * 0.045;
-      const A = World.airports[0];
-      camera.position.set(A.x - 700 + Math.cos(menuAng) * 1500, A.elev + 190 + Math.sin(menuAng * 0.7) * 50, A.z + Math.sin(menuAng) * 1500);
-      camera.lookAt(A.x - 600, A.elev + 10, A.z);
+      // langsame Kamerafahrt um das eigene Flugzeug auf der Startbahn
+      menuAng += dt * 0.05;
+      const r = 46 + Math.sin(menuAng * 0.6) * 12;
+      camera.position.set(ac.pos.x + Math.cos(menuAng) * r, ac.pos.y + 5 + Math.sin(menuAng * 0.8) * 3.5, ac.pos.z + Math.sin(menuAng) * r);
+      camera.lookAt(ac.pos.x, ac.pos.y + 1, ac.pos.z);
       return;
     }
     shakeImp = Math.max(0, shakeImp - dt * (1.2 + shakeImp * 1.5));
@@ -1036,7 +1079,8 @@
     }
     if (sh > 0) {
       tmpE.set((Math.random() - 0.5) * sh, (Math.random() - 0.5) * sh * 0.6, (Math.random() - 0.5) * sh * 0.8);
-      camera.quaternion.multiply(tmpQ.setFromEuler(tmpE));
+      shakeQ.setFromEuler(tmpE);
+      camera.quaternion.multiply(shakeQ);
     }
   }
 
@@ -1066,7 +1110,7 @@
     if (dt > 0.034 && dt < 0.25) {
       slowT += dt;
       if (slowT > 2.5 && pixelRatio > 0.75) {
-        pixelRatio = pixelRatio > 1 ? 1 : 0.75;
+        pixelRatio = pixelRatio > 1.5 ? 1.5 : pixelRatio > 1 ? 1 : 0.75;
         slowT = 0;
         resize();
       }
@@ -1088,12 +1132,20 @@
     }
 
     updateCamera(dt);
-    const ev = World.update(paused ? 0 : dt, camera.position, ac.pos);
+    const ev = World.update(paused ? 0 : dt, camera.position, ac.pos, ac);
     if (ev.lightning != null && m && state === 'fly' && !paused) m.thunderQ.push(ev.lightning);
     const inFlight = state === 'fly' || state === 'ending' || state === 'result';
     Model.update(paused ? 0 : dt, ac, state === 'menu' || (inFlight && extView), env.wind);
     World.showGates(m ? m.gateIdx : 0, !!m && m.D.gates && state === 'fly');
     renderer.render(scene, camera);
+    if (state !== 'menu' && !extView) {
+      // Cockpit als zweite Ebene darüber (eigene Tiefe, damit nichts flimmert)
+      Cockpit.update(paused ? 0 : dt, ac, World, shakeQ);
+      renderer.autoClear = false;
+      renderer.clearDepth();
+      renderer.render(Cockpit.scene, Cockpit.camera);
+      renderer.autoClear = true;
+    }
 
     // Blitz / roter Einschlag
     const fl = $('flash');
@@ -1129,6 +1181,7 @@
     get ac() { return ac; },
     get m() { return m; },
     get state() { return state; },
+    get ready() { return ready; },
     ctl, env, keys,
     start(diff, scen) {
       selDiff = diff || 'easy';
@@ -1154,14 +1207,12 @@
   if (typeof THREE === 'undefined') {
     document.body.innerHTML = '<p style="padding:24px;font:16px sans-serif;color:#fff">Die 3D-Bibliothek konnte nicht geladen werden.</p>';
   } else {
-    try {
-      init();
-    } catch (e) {
+    init().catch((e) => {
       console.error(e);
       const d = document.createElement('p');
       d.style.cssText = 'position:fixed;left:0;right:0;top:0;z-index:99;margin:0;padding:14px;background:#7a1f1a;color:#fff;font:14px sans-serif';
       d.textContent = 'Der Simulator konnte nicht gestartet werden (3D-Grafik/WebGL nicht verfügbar?): ' + e.message;
       document.body.appendChild(d);
-    }
+    });
   }
 })();

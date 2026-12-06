@@ -122,6 +122,12 @@
   .seg button { background: #151c25; border: 0; padding: 8px 14px; font: 700 13px/1.2 inherit; display: flex; flex-direction: column; gap: 2px; text-align: left; }
   .seg button small { font: 500 11px/1 inherit; color: #95a2b0; }
   .seg button.sel { background: #1f4660; }
+  .lbl { font-size: 13px; color: #a9b6c3; }
+  .seg.small button { padding: 7px 12px; font-size: 12.5px; }
+  #loader { z-index: 40; background: #0b0e12; }
+  #loadTrack { height: 8px; border-radius: 4px; background: #1c2530; overflow: hidden; }
+  #loadBar { height: 100%; width: 0; background: linear-gradient(90deg, #1689d6, #35c8ff); transition: width .25s; }
+  #view::after { content: ''; position: absolute; inset: 0; pointer-events: none; box-shadow: inset 0 0 140px rgba(0,0,0,.33); }
   .chk { display: flex; align-items: center; gap: 7px; font-size: 13px; color: #cfd8e0; cursor: pointer; }
   .chk input { width: 17px; height: 17px; accent-color: #42d4ff; }
   .primary { display: block; width: 100%; margin-top: 14px; padding: 14px; border: 0; border-radius: 12px;
@@ -196,7 +202,7 @@
   <div id="view">
     <canvas id="gl"></canvas>
     <canvas id="fx"></canvas>
-    <svg id="frame" viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true">
+    <svg id="frame" class="hidden" viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true">
       <defs>
         <linearGradient id="fg" x1="0" y1="0" x2="0" y2="1">
           <stop offset="0" stop-color="#2b3038"/><stop offset="1" stop-color="#0f1216"/>
@@ -255,6 +261,15 @@
     </div>
   </div>
 
+  <!-- Laden -->
+  <div id="loader" class="overlay">
+    <div class="card" style="width:min(420px,100%);text-align:center">
+      <h1>FLUG<span>SIMULATOR</span></h1>
+      <p class="sub" id="loadTxt">Die Welt wird aufgebaut …</p>
+      <div id="loadTrack"><div id="loadBar"></div></div>
+    </div>
+  </div>
+
   <!-- Menü -->
   <div id="menu" class="overlay">
     <div class="card">
@@ -274,6 +289,16 @@
           <button data-scen="approach">Nur Landeanflug<small>ca. 4 min</small></button>
         </div>
         <label class="chk"><input type="checkbox" id="optInvert"> Höhenruder umkehren (↑ = steigen)</label>
+      </div>
+      <div class="opts">
+        <span class="lbl">Grafik</span>
+        <div class="seg small" id="gfxRow">
+          <button data-gfx="auto">Automatisch</button>
+          <button data-gfx="high">Hoch</button>
+          <button data-gfx="medium">Mittel</button>
+          <button data-gfx="low">Niedrig</button>
+        </div>
+        <span class="lbl" id="gfxNow"></span>
       </div>
       <button class="primary" id="btnStart">▶ FLUG STARTEN</button>
       <details>
@@ -325,7 +350,11 @@
 
 <script src="vendor/three.min.js"></script>
 <script src="js/util.js"></script>
+<script src="js/gfx.js"></script>
 <script src="js/world.js"></script>
+<script src="js/world-terrain.js"></script>
+<script src="js/world-sky.js"></script>
+<script src="js/world-scenery.js"></script>
 <script src="js/physics.js"></script>
 <script src="js/failures.js"></script>
 <script src="js/audio.js"></script>

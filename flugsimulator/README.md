@@ -29,6 +29,12 @@ Stromausfall, Fahrtmesser-Ausfall, Treibstoffleck, Fahrwerksstörung, blockierte
 
 Außerdem wählbar: **Ganzer Flug** (Start bis Landung, ca. 8 Minuten) oder **Nur Landeanflug** (ca. 4 Minuten).
 
+## Grafik
+
+Die Landschaft wird beim Start berechnet (Gelände, Felder, Wälder, Orte, Straßen) – es werden keine Bilddateien geladen.
+Im Menü lässt sich die Grafik umstellen: **Automatisch**, **Hoch**, **Mittel**, **Niedrig**.
+Auf Handys wählt „Automatisch“ die mittlere Stufe; läuft es nicht flüssig, wird zusätzlich die Auflösung verringert.
+
 ## Steuerung
 
 | Taste | Funktion |
@@ -55,12 +61,16 @@ Touch: Im Fenster mit dem Finger ziehen = Steuerhorn. Schubhebel und alle Knöpf
 | Datei | Inhalt |
 |---|---|
 | `index.html` | Seite, Cockpit-Layout, Menüs |
-| `js/world.js` | Gelände, Flughäfen, Himmel, Wetter, Wegpunkt-Tore |
+| `js/gfx.js` | Grafik-Grundlagen: Qualitätsstufen, Atmosphäre (Himmel und Dunst), erzeugte Texturen |
+| `js/world.js` | Welt-Kern: Höhenmodell, Flughäfen, Route, Abfragen für die Flugphysik |
+| `js/world-terrain.js` | Orts- und Straßenplan, gemalte Landschaftstextur, Geländenetz, Wasser |
+| `js/world-sky.js` | Himmelskuppel, Sonnenlicht, Wolken mit Schatten, Wetterlagen |
+| `js/world-scenery.js` | Wälder, Orte, Flughäfen, Befeuerung, Schattenwurf |
 | `js/physics.js` | Flugphysik, Triebwerke, Fahrwerk, Systeme |
 | `js/failures.js` | Störungen, Checklisten, Warnsysteme |
 | `js/audio.js` | Geräusche und Alarme (Web Audio) |
 | `js/panel.js` | Instrumente (Hauptfluganzeige, Navigation, Triebwerke) |
-| `js/model.js` | Flugzeugmodell für die Außenansicht |
+| `js/model.js` | Flugzeugmodell (Außenansicht, abgestellte Maschinen) und räumliches Cockpit |
 | `js/main.js` | Spielablauf, Eingabe, Kamera, Auswertung |
 | `manifest.json`, `sw.js`, `icon-*.png`, `apple-touch-icon.png` | Damit sich der Simulator am Handy wie eine App installieren lässt und offline startet |
 | `vendor/three.min.js` | 3D-Bibliothek three.js (MIT-Lizenz, siehe `vendor/three.LICENSE.txt`) |

@@ -1,8 +1,9 @@
 // Kleiner Hintergrunddienst: speichert den Simulator, damit er als App startet und auch offline läuft.
 // Online wird immer die neueste Fassung geladen, der Speicher ist nur die Reserve.
-const CACHE = 'flugsimulator-v1';
+const CACHE = 'flugsimulator-v2';
 const FILES = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png',
-  './vendor/three.min.js', './js/util.js', './js/world.js', './js/physics.js', './js/failures.js',
+  './vendor/three.min.js', './js/util.js', './js/gfx.js', './js/world.js', './js/world-terrain.js', './js/world-sky.js',
+  './js/world-scenery.js', './js/physics.js', './js/failures.js',
   './js/audio.js', './js/panel.js', './js/model.js', './js/main.js'];
 self.addEventListener('install', (e) => { e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES))); self.skipWaiting(); });
 self.addEventListener('activate', (e) => {
