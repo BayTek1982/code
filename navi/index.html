@@ -1,0 +1,1293 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kompass Navi – Navigation mit Sprachansage</title>
+<meta name="description" content="Kostenloses Navi für Auto, Fahrrad und zu Fuß: Routen, Abbiegehinweise mit Sprachansage, Tempolimit, Verkehrsmeldungen – ohne Werbung.">
+<meta name="theme-color" content="#0a0d12">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" crossorigin="anonymous">
+<style>
+/* Kompass Dark – Navi. Akzentfarbe: Blau (Route), Grün (Start/Los), Gold (Hinweise), Rot (Warnung) */
+:root{--bg:#0a0d12;--card:#0f1620;--card2:#0b1118;--line:#1b2532;--txt:#dfe6ef;--mut:#7f8b9c;
+ --grn:#1fcf8f;--red:#f0605d;--gold:#f5c542;--blue:#4c9aff;--lila:#b388ff;--orange:#ff9f43;--acc:#4c9aff;
+ --glass:rgba(10,13,18,.88);--sh:0px;--vvh:100vh;
+ --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;--sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body.light{--bg:#f4f6f9;--card:#ffffff;--card2:#eef1f5;--line:#d6dce4;--txt:#16202c;--mut:#5d6a7a;--glass:rgba(255,255,255,.93);--acc:#1f6fe0;--blue:#1f6fe0;--grn:#0f9f6b;--gold:#b98800}
+body[data-theme=mitternacht]{--bg:#070b1a;--card:#0d1530;--card2:#0a1026;--line:#26326b;--glass:rgba(7,11,26,.9)}
+body[data-theme=grau]{--bg:#1d2025;--card:#282c33;--card2:#22262c;--line:#454b55;--glass:rgba(29,32,37,.92)}
+body[data-theme=schwarz]{--bg:#000;--card:#0a0a0a;--card2:#050505;--line:#262626;--glass:rgba(0,0,0,.9)}
+body[data-theme=sepia]{--bg:#f3ead6;--card:#fbf5e6;--card2:#ebdfc4;--line:#d8c8a4;--txt:#3b2f1e;--mut:#7a6a52;--glass:rgba(251,245,230,.94);--acc:#1f6fe0;--blue:#1f6fe0;--grn:#0f9f6b;--gold:#b98800}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html,body{height:100%;overflow:hidden}
+body{font-family:var(--sans);background:var(--bg);color:var(--txt);font-size:15px;line-height:1.45;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+a{color:var(--acc)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+#map{position:fixed;inset:0;background:var(--bg)}
+.maplibregl-ctrl-attrib{background:var(--glass)!important;color:var(--mut)!important;font-size:10px!important}
+.maplibregl-ctrl-attrib a{color:var(--mut)!important}
+.maplibregl-ctrl-bottom-right{bottom:calc(var(--sh) + env(safe-area-inset-bottom))}
+body.nav .maplibregl-ctrl-bottom-right{bottom:calc(74px + env(safe-area-inset-bottom))}
+body.kartefehlt #map::after{content:"Karte konnte nicht geladen werden. Bitte Internet prüfen und neu laden.";position:absolute;inset:0;display:grid;place-items:center;padding:30px;text-align:center;color:var(--mut)}
+
+/* Kopfleiste */
+.top{position:fixed;z-index:30;left:0;right:0;top:0;padding:calc(env(safe-area-inset-top) + 10px) 10px 0;display:flex;gap:8px;align-items:center;pointer-events:none}
+.top>*{pointer-events:auto}
+.glass{background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.zurueck{height:46px;padding:0 12px;border-radius:14px;display:none;align-items:center;font-family:var(--mono);font-weight:700;font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);text-decoration:none;flex:none}
+.zurueck.zeigen{display:inline-flex}
+.brand{display:flex;align-items:center;gap:10px;border-radius:14px;padding:8px 12px;height:46px;flex:none}
+.logo{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;background:color-mix(in srgb,var(--acc) 18%,transparent);color:var(--acc);flex:none}
+.logo svg{width:18px;height:18px}
+.brand h1{font-family:var(--mono);font-size:.8rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.brand small{display:block;font-family:var(--mono);font-size:.64rem;color:var(--mut);white-space:nowrap}
+@media(max-width:700px){.brand>div{display:none}.brand{padding:8px}}
+.suchfeld{flex:1;display:flex;align-items:center;gap:8px;height:46px;border-radius:14px;padding:0 6px 0 12px}
+.suchfeld input{flex:1;background:none;border:0;outline:0;height:100%;font-size:16px}
+.suchfeld input::placeholder{color:var(--mut)}
+.suchfeld input::-webkit-search-cancel-button{display:none}
+.suchfeld .x{width:36px;height:36px;border-radius:10px;color:var(--mut);font-size:1.05rem;display:none}
+.suchfeld.voll .x{display:block}
+.ib{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:1.15rem;flex:none}
+.ib:active,.fab:active{transform:scale(.96)}
+body.nav .top{display:none}
+
+/* Knöpfe rechts auf der Karte */
+.fabs{position:fixed;z-index:20;right:10px;bottom:calc(var(--sh) + env(safe-area-inset-bottom) + 28px);display:flex;flex-direction:column;gap:8px;transition:bottom .2s}
+.fab{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:1.2rem}
+.fab.on{border-color:var(--acc);color:var(--acc)}
+.fab svg{width:22px;height:22px}
+body.nav .fabs{bottom:calc(env(safe-area-inset-bottom) + 96px)}
+.nurnav{display:none}body.nav .nurnav{display:grid}body.nav .nurplan{display:none}
+#fZentrum{background:var(--acc);color:#fff;border-color:var(--acc);width:auto;padding:0 14px;font-family:var(--mono);font-weight:700;font-size:.74rem;letter-spacing:.05em;text-transform:uppercase;gap:6px;grid-auto-flow:column}
+
+/* Bogen (unten am Handy, links am großen Bildschirm) */
+.sheet{position:fixed;z-index:40;left:0;right:0;bottom:0;max-height:min(64vh,calc(var(--vvh) - 80px));display:flex;flex-direction:column;border-radius:18px 18px 0 0;border-bottom:0;padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -8px 30px rgba(0,0,0,.35)}
+.sheet.oben{bottom:auto;top:calc(env(safe-area-inset-top) + 64px);left:10px;right:10px;border-radius:16px;border:1px solid var(--line);max-height:calc(var(--vvh) - env(safe-area-inset-top) - 76px);padding-bottom:0}
+@media(min-width:700px){
+ .sheet,.sheet.oben{left:10px;right:auto;top:calc(env(safe-area-inset-top) + 64px);bottom:auto;width:390px;max-height:calc(100vh - env(safe-area-inset-top) - 80px);border-radius:16px;border:1px solid var(--line);padding-bottom:0}
+ .fabs{bottom:28px}
+ body.nav .sheet{top:calc(env(safe-area-inset-top) + 124px);max-height:calc(100vh - env(safe-area-inset-top) - 230px)}
+}
+.sh-kopf{display:flex;align-items:center;gap:8px;padding:10px 10px 6px 14px;flex:none}
+.sh-kopf h2{flex:1;font-family:var(--mono);font-size:.8rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sh-kopf button{width:40px;height:40px;border-radius:12px;color:var(--mut);font-size:1.1rem;flex:none}
+.sh-kopf button:hover{background:var(--card)}
+.sh-body{overflow-y:auto;overscroll-behavior:contain;padding:2px 12px 14px;-webkit-overflow-scrolling:touch}
+.mt{font-family:var(--mono);font-size:.66rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--mut);margin:14px 2px 6px}
+.mt:first-child{margin-top:4px}
+.hinweis{color:var(--mut);font-size:.82rem;margin:8px 2px}
+.hinweis.warn{color:var(--gold)}
+
+/* Listen */
+.li{display:flex;align-items:center;gap:10px;width:100%;text-align:left;padding:9px 8px;border-radius:12px;min-height:48px}
+.li:hover,.li:active{background:var(--card)}
+.li .e{width:34px;height:34px;border-radius:10px;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;flex:none;font-size:1rem}
+.li .tx{flex:1}
+.li b{display:block;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.li small{display:block;color:var(--mut);font-size:.8rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.li .r{font-family:var(--mono);font-size:.74rem;color:var(--mut);flex:none;text-align:right}
+.li .del{width:36px;height:36px;border-radius:10px;color:var(--mut);flex:none}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-size:.86rem;white-space:nowrap}
+.chip.on{border-color:var(--acc);color:var(--acc);background:color-mix(in srgb,var(--acc) 12%,var(--card))}
+.kacheln{display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:8px}
+.kachel{display:flex;flex-direction:column;gap:6px;align-items:flex-start;padding:10px;border-radius:14px;background:var(--card);border:1px solid var(--line);text-align:left;min-height:70px}
+.kachel span{font-size:1.25rem}
+.kachel b{font-family:var(--mono);font-size:.7rem;letter-spacing:.04em;text-transform:uppercase;font-weight:700}
+.kachel:active{border-color:var(--acc)}
+
+.knopf{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 16px;border-radius:13px;background:var(--card);border:1px solid var(--line);font-weight:600;white-space:nowrap}
+a.knopf{text-decoration:none;color:var(--txt)}
+.knopf.haupt{background:var(--acc);border-color:var(--acc);color:#fff}
+.knopf.los{background:var(--grn);border-color:var(--grn);color:#04130c;font-family:var(--mono);font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+.knopf.rot{color:var(--red)}
+.knopf:disabled{opacity:.5}
+.reihe{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.reihe .knopf{flex:1}
+
+/* Ort-Karte */
+.ort-t{font-size:1.1rem;font-weight:700;line-height:1.25}
+.ort-s{color:var(--mut);font-size:.88rem;margin-top:2px}
+
+/* Routenplaner */
+.wps{border:1px solid var(--line);border-radius:14px;background:var(--card2);overflow:hidden}
+.wp{display:flex;align-items:center;gap:8px;padding:0 6px 0 12px;min-height:46px;border-top:1px solid var(--line)}
+.wp:first-child{border-top:0}
+.wp .pkt{width:12px;height:12px;border-radius:50%;border:3px solid var(--grn);flex:none}
+.wp.ziel .pkt{border-color:var(--red);border-radius:3px}
+.wp.via .pkt{border-color:var(--gold)}
+.wp .n{flex:1;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:44px}
+.wp .mini{width:36px;height:36px;border-radius:10px;color:var(--mut);flex:none}
+.tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:10px}
+.tab{min-height:44px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-weight:600;display:flex;align-items:center;justify-content:center;gap:6px}
+.tab.on{background:color-mix(in srgb,var(--acc) 16%,var(--card));border-color:var(--acc);color:var(--acc)}
+.alt{display:flex;align-items:center;gap:10px;width:100%;text-align:left;padding:10px 12px;border-radius:14px;border:1px solid var(--line);background:var(--card);margin-top:8px}
+.alt.on{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 10%,var(--card))}
+.alt .z{font-family:var(--mono);font-weight:800;font-size:1.15rem;white-space:nowrap}
+.alt .z small{font-size:.7rem;color:var(--mut);font-weight:500;display:block}
+.alt .d{flex:1;font-size:.84rem;color:var(--mut)}
+.alt .d b{display:block;color:var(--txt);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.alt .tag{font-family:var(--mono);font-size:.62rem;letter-spacing:.06em;text-transform:uppercase;color:var(--grn)}
+.info{display:flex;gap:10px;align-items:flex-start;padding:9px 10px;border-radius:12px;background:var(--card2);border:1px solid var(--line);margin-top:8px;font-size:.86rem;width:100%;text-align:left}
+.info .e{flex:none;font-size:1.05rem}
+.info.warn{border-color:color-mix(in srgb,var(--gold) 55%,var(--line))}
+.info.rot{border-color:color-mix(in srgb,var(--red) 60%,var(--line))}
+.info small{color:var(--mut);display:block}
+.profil{display:block;width:100%;height:54px;margin-top:6px}
+select.wahl{width:100%;min-height:44px;border-radius:12px;background:var(--card);border:1px solid var(--line);padding:0 10px;margin-top:8px}
+.laden{display:flex;align-items:center;gap:10px;color:var(--mut);padding:16px 4px}
+.dreh{width:18px;height:18px;border-radius:50%;border:2px solid var(--line);border-top-color:var(--acc);animation:dreh .8s linear infinite;flex:none}
+@keyframes dreh{to{transform:rotate(360deg)}}
+
+/* Schritte */
+.st{display:flex;gap:10px;align-items:center;padding:8px 6px;border-radius:12px;width:100%;text-align:left}
+.st:active{background:var(--card)}
+.st .pf{width:34px;height:34px;flex:none;color:var(--acc)}
+.st .pf svg{width:100%;height:100%}
+.st .tx{flex:1;font-size:.9rem}
+.st .tx small{display:block;color:var(--mut)}
+.st .r{font-family:var(--mono);font-size:.74rem;color:var(--mut);flex:none}
+
+/* Einstellungen */
+.zeile{display:flex;align-items:center;gap:10px;min-height:50px;padding:4px 4px;border-bottom:1px solid var(--line)}
+.zeile:last-child{border-bottom:0}
+.zeile .tx{flex:1}
+.zeile small{display:block;color:var(--mut);font-size:.78rem}
+.zeile input[type=number]{width:84px;min-height:40px;border-radius:10px;background:var(--card);border:1px solid var(--line);padding:0 8px;text-align:right;font-size:16px}
+.zeile select{min-height:40px;border-radius:10px;background:var(--card);border:1px solid var(--line);padding:0 8px;max-width:150px}
+.sw{width:50px;height:30px;border-radius:15px;background:var(--line);position:relative;flex:none;transition:background .15s}
+.sw::after{content:"";position:absolute;left:3px;top:3px;width:24px;height:24px;border-radius:50%;background:#fff;transition:transform .15s}
+.sw.on{background:var(--grn)}.sw.on::after{transform:translateX(20px)}
+.feld{width:100%;min-height:46px;border-radius:12px;background:var(--card);border:1px solid var(--line);padding:0 12px;font-size:16px;outline:0}
+.feld:focus{border-color:var(--acc)}
+
+/* Menü oben rechts (Farbschema, Kartenstil) */
+.menu{position:fixed;z-index:60;right:10px;top:calc(env(safe-area-inset-top) + 64px);min-width:200px;border-radius:14px;padding:6px;display:none;max-height:70vh;overflow:auto}
+.menu.show{display:block}
+.menu button{display:flex;width:100%;text-align:left;padding:0 12px;min-height:42px;align-items:center;border-radius:10px}
+.menu button.on{color:var(--acc);font-weight:700}
+.menu button:hover{background:var(--card)}
+.menu .mt{margin:8px 10px 4px}
+
+/* Navigation */
+.hud{display:none}
+body.nav .hud{display:block}
+.navkopf{position:fixed;z-index:25;left:10px;right:10px;top:calc(env(safe-area-inset-top) + 10px);max-width:560px;margin:0 auto;display:flex;flex-direction:column;gap:6px;pointer-events:none}
+.navkopf>*{pointer-events:auto}
+.zeile2{display:flex;align-items:flex-start;gap:6px;pointer-events:none!important}.zeile2>*{pointer-events:auto}
+.banner{border-radius:18px;background:#0d2a1f;border:1px solid #1b6a4c;color:#eafff6;display:flex;align-items:center;gap:12px;padding:10px 14px;box-shadow:0 8px 24px rgba(0,0,0,.4)}
+.banner.neu{background:#3a2a08;border-color:#8a6a12;color:#fff6dc}
+.b-ico{width:58px;height:58px;flex:none}
+.b-ico svg{width:100%;height:100%}
+.b-main{flex:1}
+.b-dist{font-family:var(--mono);font-weight:800;font-size:1.7rem;line-height:1.1}
+.b-text{font-weight:600;font-size:1rem;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.b-next{flex:none;display:flex;flex-direction:column;align-items:center;font-family:var(--mono);font-size:.6rem;letter-spacing:.06em;text-transform:uppercase;opacity:.85;border-left:1px solid rgba(255,255,255,.2);padding-left:10px}
+.b-next svg{width:30px;height:30px}
+.lanes{display:flex;gap:3px;padding:5px 8px;border-radius:12px;background:var(--glass);border:1px solid var(--line)}
+.lanes span{width:26px;height:30px;color:var(--mut);opacity:.45}
+.lanes span.ok{color:#fff;opacity:1;background:var(--grn);border-radius:6px}
+.lanes svg{width:100%;height:100%}
+.meld{align-self:flex-start;display:flex;gap:8px;align-items:center;padding:7px 12px;border-radius:12px;background:var(--glass);border:1px solid var(--gold);font-size:.86rem;font-weight:600;max-width:100%}
+.meld.rot{border-color:var(--red)}
+.tempo{position:fixed;z-index:24;left:10px;bottom:calc(env(safe-area-inset-bottom) + 96px);display:flex;flex-direction:column;gap:8px;align-items:center}
+.limit{width:54px;height:54px;border-radius:50%;background:#fff;border:6px solid #e0251b;color:#111;display:grid;place-items:center;font-weight:800;font-size:1.15rem;font-family:var(--sans)}
+.limit.frei{border:3px solid #333;background:#fff repeating-linear-gradient(135deg,transparent 0 22px,#333 22px 24px,transparent 24px 27px,#333 27px 29px,transparent 29px 60px)}
+.speed{width:64px;border-radius:16px;text-align:center;padding:6px 0 5px}
+.speed b{display:block;font-family:var(--mono);font-size:1.5rem;font-weight:800;line-height:1}
+.speed small{font-size:.62rem;color:var(--mut);font-family:var(--mono)}
+.speed.zuschnell{background:var(--red);border-color:var(--red);color:#fff}.speed.zuschnell small{color:#fff}
+.navbar{position:fixed;z-index:25;left:10px;right:10px;bottom:calc(env(safe-area-inset-bottom) + 10px);border-radius:18px;display:flex;align-items:center;gap:6px;padding:8px 8px 8px 6px;max-width:560px;margin:0 auto}
+.nv{flex:1;text-align:center}
+.nv b{display:block;font-family:var(--mono);font-weight:800;font-size:1.15rem;white-space:nowrap}
+.nv small{font-family:var(--mono);font-size:.6rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.nv.eta b{color:var(--grn)}
+.ende{width:56px;height:56px;border-radius:14px;background:var(--red);color:#fff;font-size:1.3rem;flex:none}
+.simbar{display:none;gap:4px;padding:4px;border-radius:12px}
+body.nav.sim .simbar{display:flex}
+.simbar button{min-width:40px;height:36px;border-radius:9px;font-family:var(--mono);font-size:.74rem;font-weight:700}
+.simbar button.on{background:var(--acc);color:#fff}
+
+/* Markierungen */
+.ich{width:30px;height:30px;position:relative;pointer-events:none}
+.ich i{position:absolute;inset:5px;border-radius:50%;background:var(--blue);border:3px solid #fff;box-shadow:0 0 0 2px rgba(0,0,0,.25),0 2px 8px rgba(0,0,0,.5)}
+.ich.fahrt i{display:none}
+.ich svg{display:none;width:100%;height:100%;filter:drop-shadow(0 2px 4px rgba(0,0,0,.6))}
+.ich.fahrt svg{display:block}
+.ich.alt i{background:var(--mut)}
+.pin{width:30px;height:38px;pointer-events:none;filter:drop-shadow(0 3px 4px rgba(0,0,0,.5))}
+.pin svg{width:100%;height:100%}
+.poi{width:30px;height:30px;border-radius:10px;background:var(--card);border:2px solid var(--acc);display:grid;place-items:center;font-size:.95rem;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.45)}
+.poi.gold{border-color:var(--gold)}.poi.rot{border-color:var(--red)}.poi.gruen{border-color:var(--grn)}
+
+.toast{position:fixed;z-index:90;left:50%;transform:translateX(-50%);bottom:calc(var(--sh) + env(safe-area-inset-bottom) + 24px);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:.88rem;max-width:min(92vw,440px);text-align:center;box-shadow:0 6px 20px rgba(0,0,0,.4);display:none}
+.toast.show{display:block}
+body.nav .toast{bottom:calc(env(safe-area-inset-bottom) + 96px)}
+</style>
+</head>
+<body>
+<div id="map" role="application" aria-label="Karte"></div>
+
+<div class="top" id="top">
+  <a class="zurueck glass" id="zurueck" href="https://start.kompassapps.de">‹ Kompass</a>
+  <div class="brand glass"><span class="logo"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 4.5 20.3l.7.7L12 18l6.8 3 .7-.7z"/></svg></span><div><h1>Kompass Navi</h1><small id="stand">Bereit</small></div></div>
+  <label class="suchfeld glass" id="suchfeld"><span aria-hidden="true">🔍</span><input id="q" type="search" inputmode="search" enterkeyhint="search" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Wohin?" aria-label="Ziel suchen"><button class="x" id="qx" type="button" aria-label="Eingabe löschen">✕</button></label>
+  <button class="ib glass" id="themeBtn" aria-label="Farbschema wählen">🎨</button>
+  <button class="ib glass" id="menuBtn" aria-label="Menü">☰</button>
+</div>
+<div class="menu glass" id="themeMenu"></div>
+<div class="menu glass" id="stilMenu"></div>
+
+<div class="fabs" id="fabs">
+  <button class="fab glass nurnav" id="fZentrum" hidden>◎ Zentrieren</button>
+  <button class="fab glass nurnav" id="fTon" aria-label="Sprachansage an oder aus">🔊</button>
+  <button class="fab glass nurnav" id="fUeber" aria-label="Ganze Route zeigen">🗺️</button>
+  <button class="fab glass nurnav" id="fPoi" aria-label="Unterwegs suchen">⛽</button>
+  <button class="fab glass nurnav" id="fListe" aria-label="Alle Abbiegehinweise">☰</button>
+  <button class="fab glass nurplan" id="fStil" aria-label="Kartenstil wählen">🛰️</button>
+  <button class="fab glass nurplan" id="fNord" aria-label="Karte nach Norden drehen"><svg viewBox="0 0 24 24" id="nordSvg"><path d="M12 3l4 9H8z" fill="#f0605d"/><path d="M12 21l-4-9h8z" fill="currentColor" opacity=".55"/></svg></button>
+  <button class="fab glass nurplan" id="fOrt" aria-label="Mein Standort"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.5" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></button>
+</div>
+
+<section class="sheet glass" id="sheet" hidden aria-live="polite">
+  <div class="sh-kopf"><button id="shBack" aria-label="Zurück" hidden>‹</button><h2 id="shTitel"></h2><button id="shZu" aria-label="Schließen">✕</button></div>
+  <div class="sh-body" id="shBody"></div>
+</section>
+
+<div class="hud" id="hud">
+  <div class="navkopf">
+    <div class="banner" id="banner"><div class="b-ico" id="bIco"></div><div class="b-main"><div class="b-dist" id="bDist">–</div><div class="b-text" id="bText"></div></div><div class="b-next" id="bNext" hidden><span>dann</span><span id="bNextIco"></span></div></div>
+    <div class="zeile2"><div class="lanes" id="lanes" hidden></div><span style="flex:1"></span><div class="simbar glass" id="simbar"><button data-sim="1">1×</button><button data-sim="3">3×</button><button data-sim="8">8×</button><button data-sim="0" aria-label="Pause">❚❚</button></div></div>
+    <div class="meld" id="meld" hidden></div>
+  </div>
+  <div class="tempo"><div class="limit" id="limit" hidden></div><div class="speed glass" id="speed"><b id="spdZahl">0</b><small>km/h</small></div></div>
+  <div class="navbar glass"><div class="nv eta"><b id="nvEta">–</b><small>Ankunft</small></div><div class="nv"><b id="nvZeit">–</b><small>Restzeit</small></div><div class="nv"><b id="nvKm">–</b><small>Strecke</small></div><button class="ende" id="navEnde" aria-label="Navigation beenden">✕</button></div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js" crossorigin="anonymous"></script>
+<script>
+"use strict";
+// ================= KOMPASS NAVI =================
+// Karte: MapLibre + OpenFreeMap · Routen: OSRM (FOSSGIS) · Suche: Photon (Komoot) · alles ohne Schlüssel und kostenlos
+const LS = "navi", $ = id => document.getElementById(id);
+const store = {get(k,d){try{const v=localStorage.getItem(LS+"-"+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(LS+"-"+k,JSON.stringify(v))}catch(e){}}};
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt = (n, d=0) => (n==null||isNaN(n)) ? "–" : Number(n).toLocaleString("de-DE",{maximumFractionDigits:d,minimumFractionDigits:d});
+const RAD = Math.PI/180;
+const klemme = (v,a,b) => Math.max(a, Math.min(b, v));
+
+// Einstellungen (bleiben auf diesem Gerät gespeichert)
+const S = Object.assign({theme:"dark", karte:"auto", profil:"car", meiden:"", stimme:true, tempoWarn:true, tempoTol:5, drei:true, nordOben:false,
+  wach:true, verkehr:true, blitzer:false, verbrauch:6.5, preis:1.75, simTempo:3}, store.get("einst", {}));
+const sichere = () => store.set("einst", S);
+let orte = store.get("orte", []);        // Favoriten: {n,s,lat,lon,art:"home"|"work"|"fav"}
+let zuletzt = store.get("zuletzt", []);  // letzte Ziele
+let parkplatz = store.get("parkplatz", null);
+let fahrten = store.get("fahrten", []);
+
+// Zurück-Knopf nur, wenn über die Kompass-Startseite geöffnet
+try{
+  if(document.referrer.startsWith("https://start.kompassapps.de")) sessionStorage.setItem(LS+"-vonStart","1");
+  if(sessionStorage.getItem(LS+"-vonStart")==="1") $("zurueck").classList.add("zeigen");
+}catch(e){}
+
+// ---------- Format ----------
+function fmtDist(m){ if(m==null||isNaN(m)) return "–"; if(m<1000) return (m<100 ? Math.max(0,Math.round(m/5)*5) : Math.round(m/10)*10)+" m"; if(m<100000) return fmt(m/1000,1)+" km"; return fmt(m/1000)+" km"; }
+function fmtDauer(s){ if(s==null||isNaN(s)) return "–"; const min = Math.max(1, Math.round(s/60)); if(min<60) return min+" min"; const h=Math.floor(min/60), r=min%60; return h+" h "+String(r).padStart(2,"0"); }
+function fmtUhr(d){ return d.toLocaleTimeString("de-DE",{hour:"2-digit",minute:"2-digit"}); }
+function sprichDist(m, grundform){   // „in 300 Metern“ – mit grundform: „300 Meter“
+  if(m>=950){ const km = Math.round(m/500)/2; if(km===1) return grundform ? "einen Kilometer" : "einem Kilometer"; return String(km).replace(".",",")+(grundform ? " Kilometer" : " Kilometern"); }
+  const r = m>=250 ? Math.round(m/100)*100 : m>=75 ? Math.round(m/50)*50 : Math.max(10, Math.round(m/10)*10);
+  return r+(grundform ? " Meter" : " Metern");
+}
+let toastT = 0;
+function toast(t, ms=3200){ const el=$("toast"); el.textContent=t; el.classList.add("show"); clearTimeout(toastT); toastT=setTimeout(()=>el.classList.remove("show"), ms); }
+
+// ---------- Geometrie (Punkte immer als [Länge, Breite]) ----------
+function hav(a,b){ const dLat=(b[1]-a[1])*RAD, dLon=(b[0]-a[0])*RAD, s=Math.sin(dLat/2)**2+Math.cos(a[1]*RAD)*Math.cos(b[1]*RAD)*Math.sin(dLon/2)**2; return 12742000*Math.asin(Math.min(1,Math.sqrt(s))); }
+function kurs(a,b){ const y=Math.sin((b[0]-a[0])*RAD)*Math.cos(b[1]*RAD), x=Math.cos(a[1]*RAD)*Math.sin(b[1]*RAD)-Math.sin(a[1]*RAD)*Math.cos(b[1]*RAD)*Math.cos((b[0]-a[0])*RAD); return (Math.atan2(y,x)/RAD+360)%360; }
+const winkelDiff = (ziel, ist) => ((ziel-ist+540)%360)-180;
+function decodePoly(str, genau=6){
+  const out=[], f=Math.pow(10,genau); let i=0, lat=0, lon=0;
+  while(i<str.length){
+    let b, sh=0, r=0; do{ b=str.charCodeAt(i++)-63; r|=(b&0x1f)<<sh; sh+=5; }while(b>=0x20); lat += (r&1) ? ~(r>>1) : (r>>1);
+    sh=0; r=0; do{ b=str.charCodeAt(i++)-63; r|=(b&0x1f)<<sh; sh+=5; }while(b>=0x20); lon += (r&1) ? ~(r>>1) : (r>>1);
+    out.push([lon/f, lat/f]);
+  }
+  return out;
+}
+// Abstand eines Punkts zu einer Strecke a–b in Metern; liefert auch die Lage t (0…1) auf der Strecke
+function abstandStrecke(p,a,b){
+  const kx=Math.cos(p[1]*RAD)*111320, ky=110540;
+  const ax=(a[0]-p[0])*kx, ay=(a[1]-p[1])*ky, bx=(b[0]-p[0])*kx, by=(b[1]-p[1])*ky, dx=bx-ax, dy=by-ay, l2=dx*dx+dy*dy;
+  const t = l2 ? klemme(-(ax*dx+ay*dy)/l2,0,1) : 0, px=ax+t*dx, py=ay+t*dy;
+  return {d:Math.sqrt(px*px+py*py), t};
+}
+function leseKoord(q){ const m = q.replace(/°/g,"").match(/^\s*(-?\d{1,2}(?:[.,]\d+)?)\s*[,; ]\s*(-?\d{1,3}(?:[.,]\d+)?)\s*$/); if(!m) return null; const lat=+m[1].replace(",","."), lon=+m[2].replace(",","."); return (Math.abs(lat)<=90 && Math.abs(lon)<=180) ? {lat,lon} : null; }
+
+// ================= KARTE =================
+if(!window.maplibregl){ document.body.classList.add("kartefehlt"); throw new Error("Kartenbibliothek nicht geladen"); }
+const ANSICHT = store.get("ansicht", {c:[12.25,48.62], z:9});
+const map = new maplibregl.Map({container:"map", center:ANSICHT.c, zoom:ANSICHT.z, maxPitch:65, attributionControl:{compact:true},
+  style:{version:8, sources:{}, layers:[{id:"grund", type:"background", paint:{"background-color":"#0a0d12"}}]}});
+map.on("moveend", () => { if(!N.aktiv){ const c=map.getCenter(); store.set("ansicht", {c:[+c.lng.toFixed(4), +c.lat.toFixed(4)], z:+map.getZoom().toFixed(1)}); } });
+map.on("rotate", () => { $("nordSvg").style.transform = `rotate(${-map.getBearing()}deg)`; });
+
+const STILE = {hell:"https://tiles.openfreemap.org/styles/liberty", bright:"https://tiles.openfreemap.org/styles/bright", dunkel:"https://tiles.openfreemap.org/styles/dark"};
+const SAT = {version:8, sources:{sat:{type:"raster", tiles:["https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}"], tileSize:256, maxzoom:18, attribution:"Bilder © Esri, Maxar, Earthstar Geographics"}}, layers:[{id:"sat", type:"raster", source:"sat"}]};
+const STILNAMEN = [{id:"auto",name:"🌓 Automatisch"},{id:"hell",name:"🗺️ Hell"},{id:"bright",name:"🌈 Kräftig"},{id:"dunkel",name:"🌙 Dunkel"},{id:"sat",name:"🛰️ Satellit"}];
+let stilAktiv = "";
+const istHell = () => document.body.classList.contains("light");
+async function setzeStil(){
+  const art = S.karte==="auto" ? (istHell() ? "hell" : "dunkel") : S.karte;
+  $("stilMenu").innerHTML = '<div class="mt">Kartenstil</div>' + STILNAMEN.map(x=>`<button data-k="${x.id}" class="${x.id===S.karte?"on":""}">${x.name}</button>`).join("");
+  if(art===stilAktiv) return; stilAktiv = art;
+  if(art==="sat"){ map.setStyle(SAT, {diff:false}); return; }
+  try{
+    const r = await fetch(STILE[art]); if(!r.ok) throw 0; const j = await r.json();
+    if(stilAktiv!==art) return; map.setStyle(j, {diff:false});
+  }catch(e){
+    if(stilAktiv!==art) return;
+    if(art!=="hell"){ stilAktiv="hell"; map.setStyle(STILE.hell, {diff:false}); }   // Ersatz, falls ein Stil nicht erreichbar ist
+    else { map.setStyle(STILE.hell, {diff:false}); toast("Die Karte lädt nicht – bitte Internet prüfen."); }
+  }
+}
+const leer = () => ({type:"FeatureCollection", features:[]});
+function ueberLabels(){ const ls = map.getStyle().layers || []; let i = ls.length-1; while(i>=0 && ls[i].type==="symbol") i--; return i+1<ls.length ? ls[i+1].id : undefined; }
+function eigeneEbenen(){
+  if(map.getSource("route")){ zeichneRouten(); return; }
+  for(const q of ["alt","route","fertig"]) map.addSource(q, {type:"geojson", data:leer()});
+  const vor = ueberLabels(), rund = {"line-join":"round","line-cap":"round"}, w = (a,b) => ["interpolate",["linear"],["zoom"],7,a,17,b];
+  map.addLayer({id:"alt-rand", type:"line", source:"alt", layout:rund, paint:{"line-color":"#1c2532","line-width":w(5,12),"line-opacity":.6}}, vor);
+  map.addLayer({id:"alt", type:"line", source:"alt", layout:rund, paint:{"line-color":"#93a1b5","line-width":w(3,9)}}, vor);
+  map.addLayer({id:"alt-tipp", type:"line", source:"alt", layout:rund, paint:{"line-color":"#000","line-opacity":.01,"line-width":28}}, vor);
+  map.addLayer({id:"route-rand", type:"line", source:"route", layout:rund, paint:{"line-color":"#0b3a8c","line-width":w(7,16)}}, vor);
+  map.addLayer({id:"route", type:"line", source:"route", layout:rund, paint:{"line-color":"#3d8bff","line-width":w(4.5,12)}}, vor);
+  map.addLayer({id:"fertig", type:"line", source:"fertig", layout:rund, paint:{"line-color":"#7c8798","line-width":w(4.5,12)}}, vor);
+  zeichneRouten();
+}
+map.on("style.load", () => { try{ eigeneEbenen(); }catch(e){} });
+map.on("click", "alt-tipp", e => { const f = e.features && e.features[0]; if(f && !N.aktiv) waehleRoute(f.properties.nr); });
+
+// ---------- Farbschemata ----------
+const THEMES = [{id:"auto",name:"🌓 Auto"},{id:"light",name:"☀️ Hell"},{id:"dark",name:"🌙 Dunkel"},
+  {id:"mitternacht",name:"🌌 Mitternacht"},{id:"grau",name:"🩶 Grau"},{id:"schwarz",name:"⚫ Schwarz"},{id:"sepia",name:"📜 Sepia"}];
+const mq = window.matchMedia ? matchMedia("(prefers-color-scheme: light)") : null;
+function applyTheme(t){
+  const real = t==="auto" ? (mq && mq.matches ? "light" : "dark") : t;
+  const hell = real==="light" || real==="sepia";
+  document.body.classList.toggle("light", hell);
+  if(["mitternacht","grau","schwarz","sepia"].includes(real)) document.body.dataset.theme = real; else delete document.body.dataset.theme;
+  const bg = {light:"#f4f6f9",sepia:"#f3ead6",mitternacht:"#070b1a",grau:"#1d2025",schwarz:"#000000"}[real] || "#0a0d12";
+  document.querySelector('meta[name="theme-color"]').content = bg;
+  $("themeMenu").innerHTML = '<div class="mt">Farbschema</div>' + THEMES.map(x=>`<button data-t="${x.id}" class="${x.id===t?"on":""}">${x.name}</button>`).join("");
+  setzeStil();
+}
+if(mq && mq.addEventListener) mq.addEventListener("change", () => { if(S.theme==="auto") applyTheme("auto"); });
+function schliesseMenus(){ $("themeMenu").classList.remove("show"); $("stilMenu").classList.remove("show"); }
+$("themeBtn").addEventListener("click", e => { e.stopPropagation(); const an = $("themeMenu").classList.contains("show"); schliesseMenus(); if(!an) $("themeMenu").classList.add("show"); });
+$("fStil").addEventListener("click", e => { e.stopPropagation(); const an = $("stilMenu").classList.contains("show"); schliesseMenus(); if(!an) $("stilMenu").classList.add("show"); });
+$("themeMenu").addEventListener("click", e => { const b=e.target.closest("[data-t]"); if(!b) return; S.theme=b.dataset.t; sichere(); applyTheme(S.theme); schliesseMenus(); });
+$("stilMenu").addEventListener("click", e => { const b=e.target.closest("[data-k]"); if(!b) return; S.karte=b.dataset.k; sichere(); setzeStil(); schliesseMenus(); });
+document.addEventListener("click", e => { if(!e.target.closest(".menu")) schliesseMenus(); });
+
+// ================= STANDORT =================
+let pos = null, gpsId = null, gpsFehler = "", posWarter = [];
+const ichEl = document.createElement("div"); ichEl.className = "ich";
+ichEl.innerHTML = '<i></i><svg viewBox="0 0 30 30"><path d="M15 2 26 27 15 21.5 4 27z" fill="#3d8bff" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/></svg>';
+const ichMarker = new maplibregl.Marker({element:ichEl, rotationAlignment:"map", pitchAlignment:"map"});
+let ichAufKarte = false;
+function setzeIch(c, drehung){ ichMarker.setLngLat(c); if(drehung!=null) ichMarker.setRotation(drehung); if(!ichAufKarte){ ichMarker.addTo(map); ichAufKarte = true; } }
+function starteGPS(){
+  if(gpsId!=null) return true;
+  if(!navigator.geolocation){ gpsFehler = "Dieses Gerät gibt keinen Standort frei."; return false; }
+  gpsId = navigator.geolocation.watchPosition(p => {
+    const c = p.coords; aufFix({lat:c.latitude, lon:c.longitude, acc:c.accuracy||30, spd:(c.speed!=null && !isNaN(c.speed)) ? c.speed : null, hdg:(c.heading!=null && !isNaN(c.heading)) ? c.heading : null, t:p.timestamp||Date.now()});
+  }, err => {
+    gpsFehler = err.code===1 ? "Standort ist nicht erlaubt. Bitte im Browser für diese Seite freigeben." : "Standort gerade nicht verfügbar.";
+    if(err.code===1){ navigator.geolocation.clearWatch(gpsId); gpsId=null; }
+    posWarter.splice(0).forEach(w => w(null));
+    $("stand").textContent = "Kein Standort";
+  }, {enableHighAccuracy:true, maximumAge:1000, timeout:20000});
+  return true;
+}
+function wartePos(ms=15000){
+  if(pos && Date.now()-pos.t < 60000) return Promise.resolve(pos);
+  if(!starteGPS()) return Promise.resolve(null);
+  return new Promise(res => { let fertig=false; const ok = p => { if(fertig) return; fertig=true; res(p); }; posWarter.push(ok); setTimeout(() => ok(pos), ms); });
+}
+function aufFix(f){
+  if(N.sim && !f.sim) { pos = Object.assign({}, f); return; }       // während der Simulation echte Werte nur merken
+  if(pos && f.spd==null){ const dt=(f.t-pos.t)/1000, d=hav([pos.lon,pos.lat],[f.lon,f.lat]); f.spd = dt>0.3 && dt<10 ? d/dt : (pos.spd||0); }
+  if(f.spd==null) f.spd = 0;
+  if(f.hdg==null){ f.hdg = (pos && hav([pos.lon,pos.lat],[f.lon,f.lat])>4) ? kurs([pos.lon,pos.lat],[f.lon,f.lat]) : (pos ? pos.hdg : null); }
+  pos = f; gpsFehler = "";
+  posWarter.splice(0).forEach(w => w(pos));
+  if(N.aktiv) navFix(f);
+  else { ichEl.classList.toggle("fahrt", f.spd>1.5 && f.hdg!=null); setzeIch([f.lon,f.lat], f.spd>1.5 && f.hdg!=null ? f.hdg : 0); $("stand").textContent = "Standort ±"+Math.round(f.acc)+" m"; }
+}
+$("fOrt").addEventListener("click", async () => {
+  $("fOrt").classList.add("on"); const p = await wartePos(12000); $("fOrt").classList.remove("on");
+  if(!p){ toast(gpsFehler || "Standort wird noch gesucht …"); return; }
+  map.easeTo({center:[p.lon,p.lat], zoom:Math.max(map.getZoom(),15), duration:700});
+});
+$("fNord").addEventListener("click", () => map.easeTo({bearing:0, pitch:0, duration:500}));
+if(navigator.permissions && navigator.permissions.query){ navigator.permissions.query({name:"geolocation"}).then(r => { if(r.state==="granted") starteGPS(); }).catch(()=>{}); }
+
+// ================= BOGEN (Ansichten) =================
+const VIEWS = {}; let sicht = null; const stapel = [];
+function zeige(name, daten, opt={}){
+  if(sicht && opt.zurueck) stapel.push(sicht); else if(!opt.behalte) stapel.length = 0;
+  sicht = {name, daten}; male();
+}
+function male(){
+  if(!sicht){ $("sheet").hidden = true; setzeSh(); return; }
+  const v = VIEWS[sicht.name]; $("sheet").hidden = false;
+  $("sheet").classList.toggle("oben", !!v.oben);
+  $("shTitel").textContent = typeof v.titel==="function" ? v.titel(sicht.daten) : v.titel;
+  $("shBack").hidden = !stapel.length;
+  $("shBody").innerHTML = v.render(sicht.daten);
+  if(v.nach) v.nach(sicht.daten);
+  if(!v.behaltScroll) $("shBody").scrollTop = 0;
+  setzeSh();
+}
+function schliesse(){
+  const war = sicht && sicht.name, v = war && VIEWS[war]; sicht = null; stapel.length = 0;
+  if(v && v.zu) v.zu();
+  if(R && !N.aktiv && war!=="route") sicht = {name:"route"};      // Route bleibt sichtbar, bis sie selbst geschlossen wird
+  male();
+}
+function zurueck(){ const v = sicht && VIEWS[sicht.name]; if(v && v.weg) v.weg(); const alt = stapel.pop(); if(!alt){ schliesse(); return; } sicht = alt; male(); }
+$("shZu").addEventListener("click", schliesse);
+$("shBack").addEventListener("click", zurueck);
+function setzeSh(){
+  const s = $("sheet"), breit = innerWidth>=700;
+  const h = (s.hidden || breit || s.classList.contains("oben") || document.body.classList.contains("nav")) ? 0 : s.offsetHeight;
+  document.documentElement.style.setProperty("--sh", h+"px");
+}
+if(window.ResizeObserver) new ResizeObserver(setzeSh).observe($("sheet"));
+addEventListener("resize", setzeSh);
+function setzeVvh(){ const h = window.visualViewport ? visualViewport.height : innerHeight; document.documentElement.style.setProperty("--vvh", h+"px"); }
+if(window.visualViewport) visualViewport.addEventListener("resize", setzeVvh); setzeVvh();
+// Alle Knöpfe mit data-a laufen über diese Tabelle
+const AKT = {};
+document.addEventListener("click", e => { const el = e.target.closest("[data-a]"); if(!el) return; const f = AKT[el.dataset.a]; if(f){ e.preventDefault(); f(el, e); } });
+document.addEventListener("change", e => { const el = e.target.closest("[data-c]"); if(!el) return; const f = AKT[el.dataset.c]; if(f) f(el, e); });
+
+// ================= SUCHE =================
+const PHOTON = "https://photon.komoot.io";
+let suchAbort = null, suchT = 0, treffer = [], waehleFuer = null;   // waehleFuer: Nummer des Wegpunkts, der gerade ersetzt wird
+const KAT = [
+  {id:"tanken", e:"⛽", n:"Tanken", f:['["amenity"="fuel"]']},
+  {id:"laden", e:"🔌", n:"Laden", f:['["amenity"="charging_station"]']},
+  {id:"parken", e:"🅿️", n:"Parken", f:['["amenity"="parking"]["access"!~"private|no|customers"]']},
+  {id:"rast", e:"🛑", n:"Rastplatz", f:['["highway"~"^(rest_area|services)$"]']},
+  {id:"markt", e:"🛒", n:"Supermarkt", f:['["shop"~"^(supermarket|convenience)$"]']},
+  {id:"essen", e:"🍽️", n:"Essen", f:['["amenity"~"^(restaurant|fast_food)$"]']},
+  {id:"cafe", e:"☕", n:"Café & Bäcker", f:['["amenity"="cafe"]','["shop"="bakery"]']},
+  {id:"wc", e:"🚻", n:"WC", f:['["amenity"="toilets"]']},
+  {id:"geld", e:"🏧", n:"Geldautomat", f:['["amenity"="atm"]','["amenity"="bank"]["atm"="yes"]']},
+  {id:"apo", e:"💊", n:"Apotheke", f:['["amenity"="pharmacy"]']},
+  {id:"klinik", e:"🏥", n:"Krankenhaus", f:['["amenity"="hospital"]']},
+  {id:"hotel", e:"🏨", n:"Hotel", f:['["tourism"~"^(hotel|guest_house|motel)$"]']},
+  {id:"werk", e:"🔧", n:"Werkstatt", f:['["shop"="car_repair"]']},
+  {id:"wasch", e:"🚿", n:"Waschanlage", f:['["amenity"="car_wash"]']},
+  {id:"spiel", e:"🛝", n:"Spielplatz", f:['["leisure"="playground"]']}
+];
+const mitte = () => { const c = map.getCenter(); return {lat:c.lat, lon:c.lng}; };
+const bezug = () => pos || mitte();
+function symbolFuer(p){
+  const k=p.osm_key, v=p.osm_value;
+  if(k==="place") return ["city","town","village","hamlet","suburb"].includes(v) ? "🏙️" : "📍";
+  if(k==="highway") return "🛣️"; if(k==="railway"||v==="station") return "🚉"; if(k==="aeroway") return "✈️";
+  if(k==="shop") return "🛒"; if(k==="tourism") return v==="hotel" ? "🏨" : "🎡"; if(k==="leisure") return "🌳"; if(k==="natural"||k==="waterway") return "🏞️";
+  if(k==="amenity") return ({fuel:"⛽",restaurant:"🍽️",fast_food:"🍔",cafe:"☕",parking:"🅿️",hospital:"🏥",pharmacy:"💊",school:"🏫",bank:"🏦",charging_station:"🔌",place_of_worship:"⛪",doctors:"🩺"})[v] || "📍";
+  if(k==="building" || p.type==="house") return "🏠";
+  return "📍";
+}
+function ortAusPhoton(f){
+  const p = f.properties || {}, g = f.geometry.coordinates;
+  const str = p.street ? p.street + (p.housenumber ? " "+p.housenumber : "") : "";
+  const stadt = p.city || p.town || p.village || "";
+  const name = p.name || str || stadt || p.county || "Ort";
+  const teile = []; if(p.name && str) teile.push(str);
+  const plzOrt = [p.postcode, stadt && stadt!==name ? stadt : (p.postcode ? stadt : "")].filter(Boolean).join(" ");
+  if(plzOrt) teile.push(plzOrt); else if(p.district && p.district!==name) teile.push(p.district);
+  if(!stadt && p.county && p.county!==name) teile.push(p.county);
+  if(p.country && p.country!=="Deutschland") teile.push(p.country); else if(!teile.length && p.state) teile.push(p.state);
+  return {n:name, s:teile.join(", "), lat:g[1], lon:g[0], e:symbolFuer(p)};
+}
+async function photon(q, b, signal){
+  const r = await fetch(`${PHOTON}/api/?q=${encodeURIComponent(q)}&lang=de&limit=8&lat=${b.lat.toFixed(4)}&lon=${b.lon.toFixed(4)}`, {signal});
+  if(!r.ok) throw new Error("Suche "+r.status);
+  const j = await r.json(); return (j.features||[]).filter(f => f.geometry && f.geometry.coordinates).map(ortAusPhoton);
+}
+async function nominatim(q, signal){
+  const r = await fetch(`https://nominatim.openstreetmap.org/search?format=jsonv2&limit=8&accept-language=de&q=${encodeURIComponent(q)}`, {signal});
+  if(!r.ok) throw new Error("Suche "+r.status);
+  return (await r.json()).map(x => { const t = String(x.display_name||"").split(", "); return {n:x.name || t[0] || "Ort", s:t.slice(1,4).join(", "), lat:+x.lat, lon:+x.lon, e:"📍"}; });
+}
+async function rueckwaerts(lat, lon){
+  try{ const r = await fetch(`${PHOTON}/reverse?lon=${lon.toFixed(6)}&lat=${lat.toFixed(6)}&lang=de`); if(!r.ok) return null; const j = await r.json(); const f = j.features && j.features[0]; return f ? ortAusPhoton(f) : null; }catch(e){ return null; }
+}
+function distText(o){ const b = pos; return b ? fmtDist(hav([b.lon,b.lat],[o.lon,o.lat])) : ""; }
+function ortZeile(o, akt, i, extra=""){
+  return `<button class="li" data-a="${akt}" data-i="${i}"><span class="e">${o.e||"📍"}</span><span class="tx"><b>${esc(o.n)}</b><small>${esc(o.s||"")}</small></span><span class="r">${distText(o)}</span></button>${extra}`;
+}
+VIEWS.suche = {oben:true, behaltScroll:true, titel:() => waehleFuer!=null ? (waehleFuer===0 ? "Start wählen" : "Ziel wählen") : "Suchen", render:() => '<div id="sErg"></div>', nach:fuelleSuche, zu:raeumeLeer, weg:raeumeLeer};
+function raeumeLeer(){ waehleFuer = null; if(typeof W!=="undefined" && W.some(w => w.leer)){ W = W.filter(w => !w.leer); } }
+function fuelleSuche(){
+  const el = $("sErg"); if(!el) return; const q = $("q").value.trim(); let h = "";
+  if(!q){
+    const heim = orte.find(o=>o.art==="home"), arb = orte.find(o=>o.art==="work"), favs = orte.filter(o=>o.art==="fav");
+    h += '<div class="chips">';
+    if(waehleFuer!=null) h += '<button class="chip" data-a="wpGps">◎ Mein Standort</button>';
+    h += `<button class="chip" data-a="ortArt" data-art="home">🏠 ${heim ? "Zuhause" : "Zuhause festlegen"}</button><button class="chip" data-a="ortArt" data-art="work">💼 ${arb ? "Arbeit" : "Arbeit festlegen"}</button>`;
+    if(parkplatz) h += '<button class="chip" data-a="zumAuto">🅿️ Mein Auto</button>';
+    h += '</div>';
+    if(favs.length) h += '<div class="mt">Meine Orte</div>' + favs.map(o => ortZeile(Object.assign({e:"⭐"},o), "fav", orte.indexOf(o))).join("");
+    if(zuletzt.length) h += '<div class="mt">Zuletzt</div>' + zuletzt.slice(0,6).map((o,i) => ortZeile(Object.assign({},o,{e:"🕘"}), "letzt", i)).join("");
+    h += '<div class="mt">In der Nähe</div><div class="kacheln">' + KAT.map(k => `<button class="kachel" data-a="kat" data-id="${k.id}"><span>${k.e}</span><b>${k.n}</b></button>`).join("") + '</div>';
+    h += '<p class="hinweis">Tipp: Lange auf die Karte drücken, um dort ein Ziel zu setzen.</p>';
+  }else if(treffer===null){
+    h = '<p class="hinweis warn">Die Suche ist gerade nicht erreichbar. Bitte Internet prüfen und noch einmal versuchen.</p>';
+  }else if(!treffer.length){
+    h = suchT===-1 ? '<p class="hinweis">Nichts gefunden. Probier es mit Ort und Straße, zum Beispiel „Landshut Altstadt“.</p>' : '<div class="laden"><span class="dreh"></span>Suche …</div>';
+  }else h = treffer.map((o,i) => ortZeile(o, "treffer", i)).join("");
+  el.innerHTML = h; setzeSh();
+}
+async function suche(){
+  const q = $("q").value.trim(); $("suchfeld").classList.toggle("voll", !!q);
+  if(!sicht || sicht.name!=="suche") zeige("suche", null, {zurueck: !!(sicht && sicht.name==="route")});
+  if(!q){ treffer = []; fuelleSuche(); return; }
+  const k = leseKoord(q);
+  if(k){ treffer = [{n:"Koordinaten", s:k.lat.toFixed(5)+", "+k.lon.toFixed(5), lat:k.lat, lon:k.lon, e:"📍"}]; fuelleSuche(); return; }
+  if(suchAbort) suchAbort.abort(); suchAbort = new AbortController(); const sig = suchAbort.signal;
+  const ql = q.toLowerCase(), eigene = orte.concat(zuletzt).filter(o => (o.n+" "+(o.s||"")).toLowerCase().includes(ql)).slice(0,3).map(o => Object.assign({}, o, {e:"⭐"}));
+  let erg;
+  try{ erg = await photon(q, bezug(), sig); }
+  catch(e){ if(e.name==="AbortError") return; try{ erg = await nominatim(q, sig); }catch(e2){ if(e2.name==="AbortError") return; erg = null; } }
+  if(sig.aborted) return;
+  treffer = erg===null ? (eigene.length ? eigene : null) : eigene.concat(erg.filter(o => !eigene.some(x => hav([x.lon,x.lat],[o.lon,o.lat])<30)));
+  suchT = -1; fuelleSuche();
+}
+$("q").addEventListener("focus", () => { if(!sicht || sicht.name!=="suche"){ treffer = []; zeige("suche", null, {zurueck: !!(sicht && sicht.name==="route")}); if($("q").value.trim()) suche(); } });
+$("q").addEventListener("input", () => { clearTimeout(suchT); treffer = []; suchT = setTimeout(suche, 300); $("suchfeld").classList.toggle("voll", !!$("q").value); fuelleSuche(); });
+$("q").addEventListener("keydown", e => { if(e.key==="Enter"){ e.preventDefault(); if(treffer && treffer.length) nimmOrt(treffer[0]); else { clearTimeout(suchT); suche(); } } });
+$("qx").addEventListener("click", () => { $("q").value=""; $("suchfeld").classList.remove("voll"); treffer=[]; fuelleSuche(); $("q").focus(); });
+AKT.treffer = el => nimmOrt(treffer[+el.dataset.i]);
+AKT.fav = el => nimmOrt(orte[+el.dataset.i]);
+AKT.letzt = el => nimmOrt(zuletzt[+el.dataset.i]);
+AKT.ortArt = el => { const o = orte.find(x=>x.art===el.dataset.art); if(o) nimmOrt(o); else { toast((el.dataset.art==="home" ? "Zuhause" : "Arbeit")+": Adresse suchen und dann „Als "+(el.dataset.art==="home" ? "Zuhause" : "Arbeit")+"“ antippen."); $("q").focus(); } };
+AKT.wpGps = () => { if(waehleFuer!=null){ W[waehleFuer] = {gps:true}; waehleFuer = null; $("q").value=""; $("q").blur(); zeige("route"); berechne(); } };
+
+// ---------- Ort gewählt ----------
+const pins = [];
+function pinEl(farbe, text){ const d=document.createElement("div"); d.className="pin"; d.innerHTML=`<svg viewBox="0 0 30 38"><path d="M15 1C7.3 1 1 7.2 1 14.8 1 25 15 37 15 37s14-12 14-22.2C29 7.2 22.7 1 15 1z" fill="${farbe}" stroke="#fff" stroke-width="2"/>${text ? `<text x="15" y="20" text-anchor="middle" font-size="13" font-weight="800" fill="#fff" font-family="sans-serif">${text}</text>` : '<circle cx="15" cy="14.5" r="5" fill="#fff"/>'}</svg>`; return d; }
+function setzePins(liste){ pins.splice(0).forEach(m => m.remove()); for(const p of liste){ pins.push(new maplibregl.Marker({element:pinEl(p.farbe, p.text), anchor:"bottom"}).setLngLat([p.lon,p.lat]).addTo(map)); } }
+function merkeZuletzt(o){ if(!o || o.gps) return; zuletzt = [{n:o.n, s:o.s||"", lat:o.lat, lon:o.lon}].concat(zuletzt.filter(x => hav([x.lon,x.lat],[o.lon,o.lat])>30)).slice(0,12); store.set("zuletzt", zuletzt); }
+function nimmOrt(o){
+  if(!o) return; $("q").blur();
+  if(waehleFuer!=null){ W[waehleFuer] = {n:o.n, s:o.s, lat:o.lat, lon:o.lon}; waehleFuer = null; $("q").value=""; $("suchfeld").classList.remove("voll"); merkeZuletzt(o); zeige("route"); berechne(); return; }
+  zeigeOrt(o);
+}
+function zeigeOrt(o, ohneFlug){
+  const hatRoute = !!R && !N.aktiv;
+  if(!R) setzePins([{lat:o.lat, lon:o.lon, farbe:"#f0605d"}]); else setzePins(routenPins().concat([{lat:o.lat, lon:o.lon, farbe:"#f5c542"}]));
+  if(!ohneFlug && !N.aktiv) map.easeTo({center:[o.lon,o.lat], zoom:Math.max(map.getZoom(), 14), duration:700});
+  zeige("ort", o, {zurueck: hatRoute || (sicht && (sicht.name==="poiliste"))});
+}
+VIEWS.ort = {titel:"Ort", render:o => {
+  const fav = orte.find(x => x.art==="fav" && hav([x.lon,x.lat],[o.lon,o.lat])<30), d = distText(o);
+  let h = `<div class="ort-t">${o.e||"📍"} ${esc(o.n)}</div><div class="ort-s">${esc(o.s||"")}${d ? (o.s ? " · " : "")+d+" Luftlinie" : ""}</div>`;
+  if(o.zusatz) h += `<div class="ort-s">${esc(o.zusatz)}</div>`;
+  h += '<div class="reihe">';
+  if(N.aktiv) h += '<button class="knopf haupt" data-a="alsVia">➕ Als Zwischenziel einfügen</button>';
+  else { h += '<button class="knopf haupt" data-a="routeHin">➤ Route</button>'; if(R) h += '<button class="knopf" data-a="alsVia">➕ Zwischenziel</button>'; }
+  h += '</div><div class="reihe">';
+  h += `<button class="knopf" data-a="merken">${fav ? "★ Gemerkt" : "☆ Merken"}</button><button class="knopf" data-a="alsArt" data-art="home">🏠 Zuhause</button><button class="knopf" data-a="alsArt" data-art="work">💼 Arbeit</button><button class="knopf" data-a="teileOrt">↗ Teilen</button>`;
+  return h + '</div>';
+}, zu:() => { if(!R) setzePins([]); else setzePins(routenPins()); }};
+AKT.merken = () => { const o = sicht.daten, i = orte.findIndex(x => x.art==="fav" && hav([x.lon,x.lat],[o.lon,o.lat])<30); if(i>=0) orte.splice(i,1); else orte.push({n:o.n, s:o.s||"", lat:o.lat, lon:o.lon, art:"fav"}); store.set("orte", orte); male(); };
+AKT.alsArt = el => { const o = sicht.daten, art = el.dataset.art; orte = orte.filter(x => x.art!==art); orte.push({n:art==="home" ? "Zuhause" : "Arbeit", s:[o.n,o.s].filter(Boolean).join(", "), lat:o.lat, lon:o.lon, art, e:art==="home" ? "🏠" : "💼"}); store.set("orte", orte); toast("Als "+(art==="home" ? "Zuhause" : "Arbeit")+" gespeichert."); };
+AKT.teileOrt = () => teile(sicht.daten);
+AKT.routeHin = () => { const o = sicht.daten; merkeZuletzt(o); W = [{gps:true}, {n:o.n, s:o.s, lat:o.lat, lon:o.lon}]; $("q").value=""; $("suchfeld").classList.remove("voll"); zeige("route"); berechne(); };
+AKT.alsVia = () => {
+  const o = sicht.daten, via = {n:o.n, s:o.s, lat:o.lat, lon:o.lon};
+  if(N.aktiv){ N.vias.unshift(via); stapel.length=0; sicht=null; male(); setzePins([]); raeumePoi(); neuBerechnen("Zwischenziel wird eingefügt"); return; }
+  W.splice(W.length-1, 0, via); zeige("route"); berechne();
+};
+async function teile(o){
+  const url = location.origin + location.pathname + `?z=${o.lat.toFixed(5)},${o.lon.toFixed(5)}&n=${encodeURIComponent(o.n||"Ort")}`;
+  try{ if(navigator.share){ await navigator.share({title:o.n||"Ort", text:(o.n||"Ort")+(o.s ? ", "+o.s : ""), url}); return; } }catch(e){ if(e && e.name==="AbortError") return; }
+  try{ await navigator.clipboard.writeText(url); toast("Link kopiert."); }catch(e){ toast(url, 8000); }
+}
+
+// ---------- Lange drücken / Rechtsklick: Ort auf der Karte wählen ----------
+let druckT = 0, druckP = null, letzteMarke = 0;
+async function markiere(ll){
+  if(Date.now()-letzteMarke < 700) return; letzteMarke = Date.now();
+  if(navigator.vibrate) try{ navigator.vibrate(15); }catch(e){}
+  const o = {n:"Markierter Ort", s:ll.lat.toFixed(5)+", "+ll.lng.toFixed(5), lat:ll.lat, lon:ll.lng, e:"📍"};
+  if(waehleFuer!=null){ nimmOrt(o); return; }
+  zeigeOrt(o, true);
+  const g = await rueckwaerts(o.lat, o.lon);
+  if(g && sicht && sicht.name==="ort" && sicht.daten===o && hav([g.lon,g.lat],[o.lon,o.lat])<400){ o.n = g.n; o.s = g.s; o.e = g.e; male(); }
+}
+map.on("contextmenu", e => { e.preventDefault(); markiere(e.lngLat); });
+map.on("touchstart", e => { clearTimeout(druckT); if(e.originalEvent.touches.length!==1) return; druckP = e.point; const ll = e.lngLat; druckT = setTimeout(() => markiere(ll), 600); });
+map.on("touchmove", e => { if(druckP && (Math.abs(e.point.x-druckP.x)>8 || Math.abs(e.point.y-druckP.y)>8)) clearTimeout(druckT); });
+for(const ev of ["touchend","touchcancel","dragstart","zoomstart"]) map.on(ev, () => clearTimeout(druckT));
+
+// ================= ROUTE =================
+let W = [];                       // Wegpunkte: {gps:true} oder {n,s,lat,lon}
+let RL = [], R = null, rNr = 0, rStatus = "", rFehler = "", rHinweis = "", routeAbort = null;
+const ROUTER = {car:"https://routing.openstreetmap.de/routed-car", bike:"https://routing.openstreetmap.de/routed-bike", foot:"https://routing.openstreetmap.de/routed-foot"};
+const PROFILE = [{id:"car",e:"🚗",n:"Auto"},{id:"bike",e:"🚲",n:"Rad"},{id:"foot",e:"🚶",n:"Zu Fuß"}];
+const kann = {maxspeed:true, exclude:true};   // was der Routendienst versteht (wird beim ersten Abruf geprüft)
+
+async function holeRouten(punkte, opt={}){
+  const koord = punkte.map(p => (+p.lon).toFixed(6)+","+(+p.lat).toFixed(6)).join(";");
+  const grund = {overview:"false", steps:"true", geometries:"polyline6", alternatives:(opt.alternativen && punkte.length===2) ? "3" : "false"};
+  const mitEx = S.profil==="car" && !!S.meiden && kann.exclude, versuche = [];
+  const dazu = (ms, ex, brg) => { const p = Object.assign({}, grund, {annotations: ms ? "duration,distance,maxspeed" : "duration,distance"}); if(ex) p.exclude = S.meiden; if(brg) p.bearings = brg; versuche.push({p, ms, ex}); };
+  // Reihenfolge: erst alles, dann jeweils eine Fähigkeit weniger – so zeigt sich, was der Dienst nicht versteht
+  if(opt.kurs!=null) dazu(kann.maxspeed, mitEx, Math.round(opt.kurs)%360+",50"+";".repeat(punkte.length-1));
+  if(kann.maxspeed && mitEx) dazu(true, true);
+  if(mitEx) dazu(false, true);
+  if(kann.maxspeed) dazu(true, false);
+  dazu(false, false);
+  const hosts = [ROUTER[S.profil]]; if(S.profil==="car") hosts.push("https://router.project-osrm.org");
+  let fehler = null;
+  for(const host of hosts){
+    for(const v of versuche){
+      let r, j;
+      try{ r = await fetch(`${host}/route/v1/driving/${koord}?${new URLSearchParams(v.p)}`, {signal:opt.signal}); j = await r.json().catch(() => null); }
+      catch(e){ if(e.name==="AbortError") throw e; fehler = e; break; }
+      if(r.ok && j && j.code==="Ok" && j.routes && j.routes.length){
+        if(!v.p.bearings && host===hosts[0]){ if(kann.maxspeed && !v.ms) kann.maxspeed = false; if(mitEx && !v.ex) kann.exclude = false; }
+        return {routen:j.routes, ohneMeiden: S.profil==="car" && !!S.meiden && !v.ex};
+      }
+      const code = (j && j.code) || "";
+      if((code==="NoRoute" || code==="NoSegment") && !v.p.bearings && !v.ex) throw new Error(code);
+      fehler = new Error(code || "HTTP "+r.status);
+      if(r.status>=500 || r.status===429) break;          // anderer Server
+    }
+  }
+  throw fehler || new Error("Route");
+}
+
+// ---------- Text und Pfeile für Abbiegehinweise ----------
+const ORD = ["","erste","zweite","dritte","vierte","fünfte","sechste","siebte","achte","neunte","zehnte"];
+const RICHT = {left:"links", right:"rechts", "slight left":"leicht links", "slight right":"leicht rechts", "sharp left":"scharf links", "sharp right":"scharf rechts"};
+const gross = t => t ? t[0].toUpperCase()+t.slice(1) : t;
+const KLEIN = ["Rechts","Links","Leicht","Scharf","Im","Am","An","Weiter","Wenden","Geradeaus","Einfädeln"];
+const klein = t => KLEIN.includes(t.split(" ")[0]) ? t[0].toLowerCase()+t.slice(1) : t;
+function textFuer(s){
+  const weg = s.name || s.ref, auf = weg ? " auf "+weg : "", ri = s.ziel ? " Richtung "+s.ziel : "", r = RICHT[s.mod];
+  const seite = s.mod.includes("left") ? "links" : s.mod.includes("right") ? "rechts" : "";
+  if(s.modus==="ferry" && s.typ!=="arrive") return "Fähre nehmen"+(weg ? " ("+weg+")" : "");
+  switch(s.typ){
+    case "depart": return "Los geht's"+auf;
+    case "arrive": return (s.letzte ? "Ziel erreicht" : "Zwischenziel erreicht")+(seite ? ", es liegt "+seite : "");
+    case "roundabout": case "rotary": return "Im Kreisverkehr "+(s.exit ? "die "+(ORD[s.exit] || s.exit+".")+" Ausfahrt nehmen" : "ausfahren")+auf+ri;
+    case "exit roundabout": case "exit rotary": return "Kreisverkehr verlassen"+auf;
+    case "roundabout turn": return "Am Kreisverkehr "+(s.mod==="straight" || !r ? "geradeaus fahren" : r+" abbiegen")+auf;
+    case "on ramp": return (seite ? gross(seite)+" die Auffahrt nehmen" : "Auffahrt nehmen")+auf+ri;
+    case "off ramp": return (seite ? gross(seite)+" die Ausfahrt " : "Ausfahrt ")+(s.ausf ? s.ausf+" " : "")+"nehmen"+(ri || auf);
+    case "fork": return "An der Gabelung "+(seite || "geradeaus")+" halten"+(ri || auf);
+    case "merge": return (seite ? gross(seite)+" einfädeln" : "Einfädeln")+auf+ri;
+    case "end of road": return "Am Ende der Straße "+(r || "geradeaus")+(r ? " abbiegen" : " weiter")+auf+ri;
+    case "new name": case "notification": return "Weiter"+(auf || " geradeaus");
+    case "use lane": return "Spur halten"+ri;
+    case "continue":
+      if(s.mod==="uturn") return "Wenden"+(weg ? " und auf "+weg+" bleiben" : "");
+      if(!r) return "Weiter"+(auf || " geradeaus");
+      return gross(r)+" abbiegen"+(weg ? " und auf "+weg+" bleiben" : "");
+    default:
+      if(s.mod==="uturn") return "Wenden"+auf;
+      if(!r) return "Geradeaus weiter"+auf;
+      return gross(r)+" abbiegen"+auf+ri;
+  }
+}
+const LEISE = ["new name","notification","exit roundabout","exit rotary","depart","use lane"];
+const PF = {
+  straight:'<path d="M24 42V9"/><path d="M13 20 24 9l11 11"/>',
+  right:'<path d="M14 42V27a9 9 0 0 1 9-9h17"/><path d="M31 9l9 9-9 9"/>',
+  "slight right":'<path d="M17 42V31c0-3 1-5 3-7l14-14"/><path d="M21 10h13v13"/>',
+  "sharp right":'<path d="M14 42V13l21 20"/><path d="M35 19v14H21"/>',
+  uturn:'<path d="M14 42V20a9 9 0 0 1 18 0v17"/><path d="M23 29l9 9 9-9"/>'
+};
+function pfeilMod(mod){
+  let m = mod || "straight", spiegeln = false;
+  if(m.includes("left")){ spiegeln = true; m = m.replace("left","right"); }
+  if(m==="uturn") spiegeln = true;      // bei Rechtsverkehr wird nach links gewendet
+  const p = PF[m] || PF.straight;
+  return `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">${spiegeln ? `<g transform="translate(48,0) scale(-1,1)">${p}</g>` : p}</svg>`;
+}
+function pfeilSvg(s){
+  if(s.typ==="arrive") return '<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 43V7"/><path d="M14 9h22l-6 8 6 8H14z" fill="currentColor"/></svg>';
+  if(s.typ==="roundabout" || s.typ==="rotary") return `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="23" r="11"/><path d="M24 44V34"/><path d="M35 23h9"/><path d="M40 18l5 5-5 5"/>${s.exit ? `<text x="24" y="28.5" text-anchor="middle" font-size="15" font-weight="800" stroke="none" fill="currentColor" font-family="sans-serif">${s.exit}</text>` : ""}</svg>`;
+  if(s.typ==="fork" || s.typ==="on ramp" || s.typ==="off ramp" || s.typ==="merge"){ const m = s.mod.includes("left") ? "slight left" : s.mod.includes("right") ? "slight right" : "straight"; return pfeilMod(m); }
+  if(LEISE.includes(s.typ)) return pfeilMod("straight");
+  return pfeilMod(s.mod);
+}
+
+// ---------- OSRM-Antwort in eine fahrbare Route umbauen ----------
+function tempoAus(x){ if(!x || x.unknown) return null; if(x.none) return 0; if(typeof x.speed!=="number") return null; return x.unit==="mph" ? Math.round(x.speed*1.609) : x.speed; }
+function baueRoute(r){
+  const c = [], steps = [], lim = [], gew = [], viaAlong = [], nah = (a,b) => Math.abs(a[0]-b[0])<1e-7 && Math.abs(a[1]-b[1])<1e-7;
+  r.legs.forEach((leg, li) => {
+    const segStart = Math.max(0, c.length-1);
+    (leg.steps || []).forEach(s => {
+      const g = decodePoly(s.geometry || ""), l0 = c[c.length-1];
+      const i0 = !l0 ? 0 : (!g.length || nah(l0, g[0]) ? c.length-1 : c.length);
+      for(const p of g){ const l = c[c.length-1]; if(!l || !nah(l,p)) c.push(p); }
+      const m = s.maneuver || {};
+      const st = {i0, typ:m.type||"turn", mod:m.modifier||"", name:s.name||"", ref:String(s.ref||"").replace(/;\s*/g," / "),
+        ziel:String(s.destinations||"").split(/\s*[,;]\s*/).filter(Boolean).slice(0,2).join(", "), ausf:String(s.exits||"").split(";")[0], exit:m.exit||0,
+        dist:s.distance||0, dur:s.duration||0, modus:s.mode||"", leg:li, letzte:li===r.legs.length-1};
+      const kr = s.intersections && s.intersections[0] && s.intersections[0].lanes;
+      st.spuren = (kr && kr.length>1 && kr.some(x => !x.valid)) ? kr.map(x => ({ok:!!x.valid, ind:x.indications||[]})) : null;
+      st.text = textFuer(st); st.leise = LEISE.includes(st.typ) || (st.typ==="continue" && (!st.mod || st.mod==="straight"));
+      steps.push(st);
+    });
+    const nSeg = (c.length-1)-segStart, an = leg.annotation;
+    if(an && an.duration && an.duration.length===nSeg){ for(let k=0;k<nSeg;k++){ gew[segStart+k] = an.duration[k]; lim[segStart+k] = an.maxspeed ? tempoAus(an.maxspeed[k]) : null; } }
+    else for(let k=0;k<nSeg;k++){ gew[segStart+k] = null; lim[segStart+k] = null; }
+  });
+  if(c.length===1) c.push(c[0].slice());
+  const cum = [0]; for(let i=1;i<c.length;i++) cum[i] = cum[i-1]+hav(c[i-1],c[i]);
+  // Zeit je Abschnitt: Gewichte aus den Messwerten des Dienstes, je Schritt auf dessen Dauer gebracht
+  const cumT = [0];
+  for(let k=0;k<steps.length;k++){
+    const a = steps[k].i0, b = k+1<steps.length ? steps[k+1].i0 : c.length-1; let sum = 0;
+    for(let i=a;i<b;i++) sum += (gew[i]!=null ? gew[i] : (cum[i+1]-cum[i]));
+    const f = sum>0 ? steps[k].dur/sum : 0;
+    for(let i=a;i<b;i++) cumT[i+1] = cumT[i] + (gew[i]!=null ? gew[i] : (cum[i+1]-cum[i]))*f;
+  }
+  for(let i=1;i<c.length;i++) if(cumT[i]==null) cumT[i] = cumT[i-1];
+  steps.forEach(s => { if(s.typ==="arrive" && !s.letzte) viaAlong.push(cum[s.i0]); });
+  return {c, cum, cumT, lim, steps, viaAlong, viaFertig:0, dist:cum[cum.length-1], dur:r.duration || cumT[cumT.length-1], ueber:r.legs.map(l => l.summary).filter(Boolean).join(", "), x:{}};
+}
+function idxBei(r, along){ let lo=0, hi=r.cum.length-1; while(hi-lo>1){ const m=(lo+hi)>>1; if(r.cum[m]<=along) lo=m; else hi=m; } return lo; }
+function punktBei(r, along){ along = klemme(along,0,r.dist); const i = idxBei(r,along), a = r.c[i], b = r.c[i+1]||a, l = (r.cum[i+1]-r.cum[i])||1, t = klemme((along-r.cum[i])/l,0,1); return {c:[a[0]+(b[0]-a[0])*t, a[1]+(b[1]-a[1])*t], i}; }
+function zeitBei(r, along){ along = klemme(along,0,r.dist); const i = idxBei(r,along), l = (r.cum[i+1]-r.cum[i])||1; return r.cumT[i] + klemme((along-r.cum[i])/l,0,1)*((r.cumT[i+1]??r.cumT[i])-r.cumT[i]); }
+// Raster über der Route, damit Punkte (Meldungen, Blitzer, Orte) schnell der Strecke zugeordnet werden
+function gitter(r){
+  if(r.g) return r.g; const g = new Map(), Z = 100;
+  const dazu = (lon,lat,i) => { const k = Math.floor(lon*Z)+"_"+Math.floor(lat*Z); let a = g.get(k); if(!a){ a=[]; g.set(k,a); } if(a[a.length-1]!==i) a.push(i); };
+  for(let i=0;i<r.c.length-1;i++){ const a=r.c[i], b=r.c[i+1], n=Math.max(1, Math.ceil((r.cum[i+1]-r.cum[i])/400)); for(let k=0;k<=n;k++) dazu(a[0]+(b[0]-a[0])*k/n, a[1]+(b[1]-a[1])*k/n, i); }
+  return r.g = g;
+}
+function lageAufRoute(r, p, max){
+  const g = gitter(r), Z = 100, x = Math.floor(p[0]*Z), y = Math.floor(p[1]*Z); let best = null;
+  for(let dx=-1;dx<=1;dx++) for(let dy=-1;dy<=1;dy++){ const a = g.get((x+dx)+"_"+(y+dy)); if(!a) continue;
+    for(const i of a){ const q = abstandStrecke(p, r.c[i], r.c[i+1]); if(q.d<=max && (!best || q.d<best.d)) best = {d:q.d, i, along:r.cum[i]+q.t*(r.cum[i+1]-r.cum[i])}; } }
+  return best;
+}
+
+// ---------- Zeichnen ----------
+const linie = (c, eig) => ({type:"Feature", properties:eig||{}, geometry:{type:"LineString", coordinates:c}});
+function zeichneRouten(){
+  if(!map.getSource("route")) return;
+  map.getSource("alt").setData({type:"FeatureCollection", features:N.aktiv ? [] : RL.map((r,i) => i===rNr ? null : linie(r.c,{nr:i})).filter(Boolean)});
+  map.getSource("route").setData(R ? linie(R.c) : leer());
+  if(!N.aktiv || !R) map.getSource("fertig").setData(leer());
+}
+function routenPins(){
+  const out = [], liste = N.aktiv ? N.vias.concat([N.ziel]) : W;
+  liste.forEach((w,i) => { if(!w || w.gps) return; const letzter = i===liste.length-1, erster = !N.aktiv && i===0;
+    out.push({lat:w.lat, lon:w.lon, farbe:letzter ? "#f0605d" : erster ? "#1fcf8f" : "#d99a00", text:letzter || erster ? "" : String(N.aktiv ? i+1 : i)}); });
+  return out;
+}
+function grenzen(c){ let w=180,s=90,e=-180,n=-90; for(const p of c){ if(p[0]<w)w=p[0]; if(p[0]>e)e=p[0]; if(p[1]<s)s=p[1]; if(p[1]>n)n=p[1]; } return [[w,s],[e,n]]; }
+function passeEin(c){
+  const breit = innerWidth>=700, sh = parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--sh")) || 0;
+  const unten = N.aktiv ? 110 : Math.min(sh, innerHeight-260)+40;
+  try{ map.setPadding({top:0,bottom:0,left:0,right:0}); map.setPitch(0);
+    map.fitBounds(grenzen(c), {padding:{top:N.aktiv ? 130 : 84, bottom:Math.max(40,unten), left:breit && !N.aktiv ? 430 : 36, right:70}, maxZoom:16, duration:600, bearing:0}); }catch(e){}
+}
+function waehleRoute(nr){ nr = +nr; if(!RL[nr]) return; rNr = nr; R = RL[nr]; zeichneRouten(); if(sicht && sicht.name==="route") male(); ladeExtras(); }
+function loescheRoute(){ if(routeAbort) routeAbort.abort(); RL = []; R = null; W = []; rStatus = ""; zeichneRouten(); setzePins([]); raeumePoi(); }
+
+async function berechne(){
+  if(routeAbort) routeAbort.abort(); routeAbort = new AbortController(); const sig = routeAbort.signal;
+  W = W.filter(w => !w.leer); waehleFuer = null;
+  rStatus = "laden"; rFehler = ""; rHinweis = ""; RL = []; R = null; rNr = 0; zeichneRouten(); raeumePoi();
+  if(sicht && sicht.name==="route") male();
+  const fertig = () => { zeichneRouten(); setzePins(routenPins()); if(sicht && sicht.name==="route") male(); };
+  if(W.some(w => w.gps)){
+    const p = await wartePos(15000); if(sig.aborted) return;
+    if(!p){ rStatus = "fehler"; rFehler = (gpsFehler || "Dein Standort wurde noch nicht gefunden.")+" Du kannst den Start auch selbst wählen: oben auf „Mein Standort“ tippen."; fertig(); return; }
+  }
+  const punkte = W.map(w => w.gps ? {lat:pos.lat, lon:pos.lon} : w);
+  if(punkte.length===2 && hav([punkte[0].lon,punkte[0].lat],[punkte[1].lon,punkte[1].lat])<15){ rStatus = "fehler"; rFehler = "Start und Ziel sind derselbe Ort."; fertig(); return; }
+  try{
+    const erg = await holeRouten(punkte, {alternativen:true, signal:sig}); if(sig.aborted) return;
+    RL = erg.routen.map(baueRoute); R = RL[0]; rStatus = "ok";
+    if(erg.ohneMeiden) rHinweis = "„Meiden“ kann der kostenlose Routendienst gerade nicht – die Route ist ohne diese Einschränkung berechnet.";
+  }catch(e){
+    if(e.name==="AbortError") return; rStatus = "fehler";
+    rFehler = e.message==="NoRoute" ? "Zwischen diesen Orten wurde keine Route gefunden." : e.message==="NoSegment" ? "An einem der Orte ist keine passende Straße in der Nähe." : "Der Routendienst antwortet gerade nicht. Bitte gleich noch einmal versuchen.";
+  }
+  fertig();
+  if(R){ passeEin(R.c); ladeExtras(); }
+}
+
+// ---------- Routen-Ansicht ----------
+function spritText(r){ if(S.profil!=="car" || !(S.verbrauch>0) || !(S.preis>0)) return ""; const eur = r.dist/100000*S.verbrauch*S.preis; return " · ca. "+fmt(eur, eur<10 ? 2 : 0)+" € Sprit"; }
+VIEWS.route = {titel:"Route", behaltScroll:true, zu:() => loescheRoute(), render:() => {
+  let h = '<div class="wps">' + W.map((w,i) => { const art = i===0 ? "start" : i===W.length-1 ? "ziel" : "via";
+    return `<div class="wp ${art}"><span class="pkt"></span><button class="n" data-a="wpWahl" data-i="${i}">${w.gps ? "Mein Standort" : esc(w.n||"Ort")}</button>${art==="via" ? `<button class="mini" data-a="wpWeg" data-i="${i}" aria-label="Zwischenziel entfernen">✕</button>` : ""}</div>`; }).join("") + '</div>';
+  h += '<div class="chips" style="margin-top:8px"><button class="chip" data-a="wpNeu">➕ Zwischenziel</button><button class="chip" data-a="wpTausch">⇅ Tauschen</button></div>';
+  h += '<div class="tabs">' + PROFILE.map(p => `<button class="tab ${S.profil===p.id ? "on" : ""}" data-a="profil" data-id="${p.id}">${p.e} ${p.n}</button>`).join("") + '</div>';
+  if(S.profil==="car") h += `<select class="wahl" data-c="meiden" aria-label="Meiden"><option value="">Nichts meiden</option><option value="motorway"${S.meiden==="motorway"?" selected":""}>Autobahnen meiden</option><option value="toll"${S.meiden==="toll"?" selected":""}>Mautstraßen meiden</option><option value="ferry"${S.meiden==="ferry"?" selected":""}>Fähren meiden</option></select>`;
+  if(rStatus==="laden") return h + '<div class="laden"><span class="dreh"></span>Route wird berechnet …</div>';
+  if(rStatus==="fehler") return h + `<p class="hinweis warn">${esc(rFehler)}</p><div class="reihe"><button class="knopf" data-a="nochmal">↻ Noch einmal versuchen</button></div>`;
+  if(!R) return h;
+  const jetzt = Date.now(), kurz = Math.min(...RL.map(r => r.dur));
+  h += RL.map((r,i) => `<button class="alt ${i===rNr ? "on" : ""}" data-a="alt" data-i="${i}"><span class="z">${fmtDauer(r.dur)}<small>an ${fmtUhr(new Date(jetzt+r.dur*1000))}</small></span><span class="d"><b>${r.ueber ? "über "+esc(r.ueber) : "Direkter Weg"}</b>${fmtDist(r.dist)}${spritText(r)}</span>${r.dur===kurz && RL.length>1 ? '<span class="tag">schnellste</span>' : ""}</button>`).join("");
+  h += `<div class="reihe"><button class="knopf los" data-a="los">▶ Los</button><button class="knopf" data-a="probe">🎬 Probefahrt</button></div>`;
+  if(rHinweis) h += `<div class="info warn"><span class="e">ℹ️</span><span>${esc(rHinweis)}</span></div>`;
+  const x = R.x;
+  if(x.verkehr && x.verkehr.length){ const sp = x.verkehr.filter(m => m.art===2 || m.zu).length, me = x.verkehr.filter(m => m.art===1).length, ba = x.verkehr.filter(m => m.art===0).length;
+    h += `<button class="info ${sp ? "rot" : "warn"}" data-a="zeigVerkehr"><span class="e">${sp ? "⛔" : "⚠️"}</span><span><b>${x.verkehr.length} Meldung${x.verkehr.length>1 ? "en" : ""} auf der Autobahn-Strecke</b><small>${[sp && sp+" Sperrung"+(sp>1?"en":""), me && me+" Verkehrsmeldung"+(me>1?"en":""), ba && ba+" Baustelle"+(ba>1?"n":"")].filter(Boolean).join(" · ")} – antippen</small></span></button>`; }
+  else if(x.verkehr) h += '<div class="info"><span class="e">✅</span><span>Keine Autobahn-Meldungen auf dieser Strecke</span></div>';
+  if(x.blitzer && x.blitzer.length) h += `<div class="info"><span class="e">📸</span><span>${x.blitzer.length} fest${x.blitzer.length>1 ? "e" : "er"} Blitzer an der Strecke</span></div>`;
+  if(x.wetter) h += `<div class="info"><span class="e">${x.wetter.e}</span><span><b>Am Ziel um ${x.wetter.uhr}: ${x.wetter.temp} °C, ${esc(x.wetter.text)}</b><small>Regenwahrscheinlichkeit ${x.wetter.regen} %${x.wetter.glatt ? " · Achtung, Glätte möglich" : ""}</small></span></div>`;
+  if(x.hoehe) h += `<div class="info"><span class="e">⛰️</span><span style="flex:1"><b>${fmt(x.hoehe.auf)} m bergauf · ${fmt(x.hoehe.ab)} m bergab</b>${x.hoehe.svg}</span></div>`;
+  h += `<div class="reihe"><button class="knopf" data-a="schritte">☰ Wegbeschreibung</button><button class="knopf" data-a="unterwegs">⛽ An der Strecke</button></div>`;
+  h += `<div class="reihe"><button class="knopf" data-a="teileRoute">↗ Teilen</button><a class="knopf" target="_blank" rel="noopener" href="${esc(googleLink())}">Google Maps</a><button class="knopf" data-a="gpx">⬇ GPX</button></div>`;
+  return h;
+}};
+AKT.wpWahl = el => { waehleFuer = +el.dataset.i; $("q").value = ""; treffer = []; zeige("suche", null, {zurueck:true}); $("q").focus(); };
+AKT.wpWeg = el => { W.splice(+el.dataset.i, 1); berechne(); };
+AKT.wpNeu = () => { W.splice(W.length-1, 0, {n:"Zwischenziel wählen …", leer:true}); waehleFuer = W.length-2; $("q").value = ""; treffer = []; zeige("suche", null, {zurueck:true}); $("q").focus(); };
+AKT.wpTausch = () => { W.reverse(); berechne(); };
+AKT.profil = el => { S.profil = el.dataset.id; sichere(); berechne(); };
+AKT.meiden = el => { S.meiden = el.value; sichere(); berechne(); };
+AKT.nochmal = () => berechne();
+AKT.alt = el => waehleRoute(el.dataset.i);
+AKT.teileRoute = () => teile(W[W.length-1]);
+AKT.gpx = () => {
+  if(!R) return;
+  const x = '<?xml version="1.0" encoding="UTF-8"?>\n<gpx version="1.1" creator="Kompass Navi" xmlns="http://www.topografix.com/GPX/1/1"><trk><name>'+esc(W[W.length-1].n||"Route")+'</name><trkseg>'+R.c.map(p => `<trkpt lat="${p[1].toFixed(6)}" lon="${p[0].toFixed(6)}"/>`).join("")+'</trkseg></trk></gpx>';
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([x], {type:"application/gpx+xml"})); a.download = "route.gpx"; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+};
+function googleLink(){
+  const z = W[W.length-1], art = {car:"driving", bike:"bicycling", foot:"walking"}[S.profil], p = new URLSearchParams({api:"1", destination:z.lat+","+z.lon, travelmode:art});
+  if(!W[0].gps) p.set("origin", W[0].lat+","+W[0].lon);
+  const v = W.slice(1,-1).filter(w => !w.gps && w.lat!=null); if(v.length) p.set("waypoints", v.map(w => w.lat+","+w.lon).join("|"));
+  return "https://www.google.com/maps/dir/?"+p;
+}
+
+// ---------- Wegbeschreibung ----------
+VIEWS.schritte = {titel:"Wegbeschreibung", render:() => {
+  if(!R) return ""; const von = N.aktiv ? N.along : -1;
+  return R.steps.map((s,i) => { if(s.leise && s.typ!=="depart" || R.cum[s.i0] < von) return ""; const nxt = R.steps.slice(i+1).find(t => !t.leise);
+    return `<button class="st" data-a="zuSchritt" data-i="${i}"><span class="pf">${pfeilSvg(s)}</span><span class="tx">${esc(s.text)}</span><span class="r">${nxt ? fmtDist(R.cum[nxt.i0]-R.cum[s.i0]) : ""}</span></button>`; }).join("");
+}};
+AKT.schritte = () => zeige("schritte", null, {zurueck:true});
+AKT.zuSchritt = el => { const s = R.steps[+el.dataset.i]; if(N.aktiv){ N.folgt = false; $("fZentrum").hidden = false; } map.easeTo({center:R.c[s.i0], zoom:16, pitch:0, bearing:0, duration:600}); };
+
+// ================= ZUSATZ-INFOS ZUR ROUTE =================
+const OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter"];
+async function overpass(q, signal){
+  let letzter;
+  for(const u of OVERPASS){
+    try{ const r = q.length<1800 ? await fetch(u+"?data="+encodeURIComponent(q), {signal}) : await fetch(u, {method:"POST", body:new URLSearchParams({data:q}), signal});
+      if(r.ok) return await r.json(); letzter = new Error(r.status); }
+    catch(e){ if(e && e.name==="AbortError") throw e; letzter = e; }
+  }
+  throw letzter || new Error("Overpass");
+}
+function stuetzpunkte(r, von, bis, max){ const n = klemme(Math.ceil((bis-von)/800), 2, max), out = []; for(let k=0;k<=n;k++){ const p = punktBei(r, von+(bis-von)*k/n).c; out.push(p[1].toFixed(4)+","+p[0].toFixed(4)); } return out.join(","); }
+let verkehrDaten = null, verkehrZeit = 0;
+const WMO = c => c===0 ? ["☀️","klar"] : c<=2 ? ["⛅","heiter bis wolkig"] : c===3 ? ["☁️","bedeckt"] : c<=48 ? ["🌫️","Nebel"] : c<=57 ? ["🌦️","Nieselregen"] : c<=67 ? ["🌧️","Regen"] : c<=77 ? ["🌨️","Schnee"] : c<=82 ? ["🌧️","Regenschauer"] : c<=86 ? ["🌨️","Schneeschauer"] : ["⛈️","Gewitter"];
+function ladeExtras(){
+  const r = R; if(!r) return; const neu = () => { if(R===r && sicht && sicht.name==="route" && !N.aktiv) male(); };
+  // Verkehrsmeldungen der Autobahn GmbH (werden von der Kompass Karte alle 20 Minuten gesammelt)
+  if(S.profil==="car" && S.verkehr && !r.x.verkehr){
+    (async () => { try{
+      if(!verkehrDaten || Date.now()-verkehrZeit>600000){ const a = await fetch("https://raw.githubusercontent.com/BayTek1982/karte/verkehr/verkehr.json", {cache:"no-cache"}); if(!a.ok) throw 0; verkehrDaten = await a.json(); verkehrZeit = Date.now(); }
+      const out = [], gesehen = new Set();
+      for(const e of verkehrDaten.e || []){ const l = lageAufRoute(r, [e[2],e[1]], 70); if(!l) continue; const k = e[0]+"|"+e[3]+"|"+e[4]; if(gesehen.has(k)) continue; gesehen.add(k);
+        out.push({art:e[0], along:l.along, lat:e[1], lon:e[2], titel:e[3], sub:e[4], text:e[5], zu:!!e[6]}); }
+      r.x.verkehr = out.sort((a,b) => a.along-b.along); neu();
+    }catch(e){} })();
+  }
+  // Wetter am Ziel zur Ankunftszeit (Open-Meteo)
+  if(!r.x.wetter){
+    (async () => { try{
+      const z = r.c[r.c.length-1], an = Date.now()/1000+r.dur;
+      const a = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${z[1].toFixed(3)}&longitude=${z[0].toFixed(3)}&hourly=temperature_2m,precipitation_probability,weather_code&forecast_days=3&timeformat=unixtime&timezone=auto`); if(!a.ok) throw 0;
+      const j = await a.json(), t = j.hourly.time; let i = 0; for(let k=0;k<t.length;k++) if(Math.abs(t[k]-an) < Math.abs(t[i]-an)) i = k;
+      const w = WMO(j.hourly.weather_code[i]), temp = Math.round(j.hourly.temperature_2m[i]), regen = j.hourly.precipitation_probability[i] ?? 0;
+      r.x.wetter = {e:w[0], text:w[1], temp, regen, uhr:fmtUhr(new Date(an*1000)), glatt:temp<=1 && (regen>=40 || j.hourly.weather_code[i]>=45)}; neu();
+    }catch(e){} })();
+  }
+  // Höhenmeter für Rad und zu Fuß (Open-Meteo)
+  if(S.profil!=="car" && !r.x.hoehe && r.dist>300){
+    (async () => { try{
+      const n = klemme(Math.round(r.dist/150), 20, 100), la = [], lo = []; for(let k=0;k<n;k++){ const p = punktBei(r, r.dist*k/(n-1)).c; la.push(p[1].toFixed(5)); lo.push(p[0].toFixed(5)); }
+      const a = await fetch(`https://api.open-meteo.com/v1/elevation?latitude=${la.join(",")}&longitude=${lo.join(",")}`); if(!a.ok) throw 0;
+      const h = (await a.json()).elevation; if(!h || h.length<2) throw 0;
+      let auf = 0, ab = 0, anker = h[0]; for(const v of h){ if(v-anker>=3){ auf += v-anker; anker = v; } else if(anker-v>=3){ ab += anker-v; anker = v; } }
+      const mi = Math.min(...h), ma = Math.max(...h), sp = Math.max(1, ma-mi), pkt = h.map((v,k) => (k/(h.length-1)*300).toFixed(1)+","+(46-(v-mi)/sp*40).toFixed(1)).join(" ");
+      r.x.hoehe = {auf:Math.round(auf), ab:Math.round(ab), svg:`<svg class="profil" viewBox="0 0 300 50" preserveAspectRatio="none" role="img" aria-label="Höhenprofil"><polygon points="0,50 ${pkt} 300,50" fill="currentColor" opacity=".14"/><polyline points="${pkt}" fill="none" stroke="var(--acc)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg><small>${fmt(mi)} m bis ${fmt(ma)} m über dem Meer</small>`}; neu();
+    }catch(e){} })();
+  }
+  // Feste Blitzer aus OpenStreetMap (nur wenn eingeschaltet)
+  if(S.profil==="car" && S.blitzer && !r.x.blitzer && r.dist<400000){
+    (async () => { try{
+      const j = await overpass(`[out:json][timeout:25];(node["highway"="speed_camera"](around:120,${stuetzpunkte(r,0,r.dist,400)}););out body 300;`);
+      const out = []; for(const e of j.elements || []){ const l = lageAufRoute(r, [e.lon,e.lat], 45); if(l) out.push({along:l.along, lat:e.lat, lon:e.lon, tempo:e.tags && /^\d+$/.test(e.tags.maxspeed||"") ? +e.tags.maxspeed : 0}); }
+      r.x.blitzer = out.sort((a,b) => a.along-b.along); neu();
+    }catch(e){} })();
+  }
+}
+VIEWS.verkehr = {titel:"Meldungen auf der Strecke", render:() => {
+  const l = (R && R.x.verkehr) || []; if(!l.length) return '<p class="hinweis">Keine Meldungen.</p>';
+  return l.map((m,i) => `<button class="li" data-a="zuMeldung" data-i="${i}"><span class="e">${m.art===2 || m.zu ? "⛔" : m.art===1 ? "⚠️" : "🚧"}</span><span class="tx"><b>${esc(m.titel)}</b><small>${esc(m.sub || m.text || "")}</small></span><span class="r">nach ${fmtDist(Math.max(0, m.along-(N.aktiv ? N.along : 0)))}</span></button>`).join("")
+    + '<p class="hinweis">Quelle: Autobahn GmbH des Bundes. Es sind nur Autobahnen erfasst, und eine Meldung kann auch die Gegenrichtung betreffen.</p>';
+}};
+AKT.zeigVerkehr = () => zeige("verkehr", null, {zurueck:true});
+AKT.zuMeldung = el => { const m = R.x.verkehr[+el.dataset.i]; map.easeTo({center:[m.lon,m.lat], zoom:13, pitch:0, bearing:0, duration:600}); toast(m.text || m.titel, 7000); };
+
+// ---------- Orte in der Nähe und an der Strecke (OpenStreetMap) ----------
+const poiMarker = []; let poiAbort = null;
+function raeumePoi(){ poiMarker.splice(0).forEach(m => m.remove()); }
+function adresse(t){ const a = [[t["addr:street"], t["addr:housenumber"]].filter(Boolean).join(" "), [t["addr:postcode"], t["addr:city"]].filter(Boolean).join(" ")].filter(Boolean).join(", "); return a; }
+async function suchePoi(id){
+  const k = KAT.find(x => x.id===id); if(!k) return;
+  $("q").blur(); const anStrecke = !!R && rStatus!=="laden";
+  zeige("poiliste", {k, status:"laden", anStrecke}, {zurueck: !!sicht});
+  if(poiAbort) poiAbort.abort(); poiAbort = new AbortController(); const sig = poiAbort.signal, d = sicht.daten;
+  try{
+    let bereich, b = null, von = 0;
+    if(anStrecke){ von = N.aktiv ? N.along : 0; const bis = Math.min(R.dist, von+80000); bereich = `around:${["tanken","rast","laden"].includes(id) ? 900 : 500},${stuetzpunkte(R, von, bis, 100)}`; }
+    else { b = pos && hav([pos.lon,pos.lat],[mitte().lon,mitte().lat])<3000 ? pos : mitte(); bereich = `around:6000,${b.lat.toFixed(4)},${b.lon.toFixed(4)}`; }
+    const j = await overpass(`[out:json][timeout:25];(${k.f.map(f => `nwr${f}(${bereich});`).join("")});out center tags 120;`, sig);
+    if(sig.aborted || sicht.daten!==d) return;
+    let liste = (j.elements || []).map(e => { const t = e.tags || {}, lat = e.lat ?? (e.center && e.center.lat), lon = e.lon ?? (e.center && e.center.lon); if(lat==null) return null;
+      const o = {n:t.name || t.brand || t.operator || k.n, s:adresse(t), lat, lon, e:k.e, zusatz:[t.opening_hours && "Geöffnet: "+t.opening_hours, t.fee==="yes" && "gebührenpflichtig", t.capacity && t.capacity+" Plätze"].filter(Boolean).join(" · ")};
+      if(anStrecke){ const l = lageAufRoute(R, [lon,lat], 1200); if(!l || l.along<von) return null; o.along = l.along; o.ab = l.d; } else o.d = hav([b.lon,b.lat],[lon,lat]);
+      return o; }).filter(Boolean);
+    liste.sort((a,c) => anStrecke ? a.along-c.along : a.d-c.d); liste = liste.slice(0,40);
+    d.status = "ok"; d.liste = liste; d.von = von; raeumePoi();
+    liste.forEach((o,i) => { const el = document.createElement("div"); el.className = "poi"; el.textContent = k.e; el.addEventListener("click", ev => { ev.stopPropagation(); zeigeOrt(o, true); }); poiMarker.push(new maplibregl.Marker({element:el}).setLngLat([o.lon,o.lat]).addTo(map)); });
+    if(sicht && sicht.daten===d) male();
+    if(liste.length && !N.aktiv && !anStrecke) try{ map.fitBounds(grenzen(liste.slice(0,12).map(o => [o.lon,o.lat]).concat([[b.lon,b.lat]])), {padding:{top:90,bottom:Math.min(innerHeight*0.5,360),left:40,right:70}, maxZoom:15, duration:600}); }catch(e){}
+  }catch(e){ if(e.name==="AbortError") return; d.status = "fehler"; if(sicht && sicht.daten===d) male(); }
+}
+VIEWS.poiliste = {titel:d => d.k.e+" "+d.k.n+(d.anStrecke ? " an der Strecke" : " in der Nähe"), zu:raeumePoi, render:d => {
+  if(d.status==="laden") return '<div class="laden"><span class="dreh"></span>Suche …</div>';
+  if(d.status==="fehler") return '<p class="hinweis warn">Die Ortssuche ist gerade überlastet. Bitte in ein paar Sekunden noch einmal versuchen.</p>';
+  if(!d.liste.length) return `<p class="hinweis">Nichts gefunden${d.anStrecke ? " – auf den nächsten 80 km direkt an der Strecke." : " im Umkreis von 6 km."}</p>`;
+  return d.liste.map((o,i) => `<button class="li" data-a="poi" data-i="${i}"><span class="e">${o.e}</span><span class="tx"><b>${esc(o.n)}</b><small>${esc(o.s || o.zusatz || "")}</small></span><span class="r">${d.anStrecke ? "nach "+fmtDist(o.along-d.von) : fmtDist(o.d)}</span></button>`).join("");
+}};
+AKT.kat = el => suchePoi(el.dataset.id);
+AKT.poi = el => zeigeOrt(sicht.daten.liste[+el.dataset.i]);
+VIEWS.kategorien = {titel:"Was suchst du?", render:() => '<div class="kacheln">' + KAT.map(k => `<button class="kachel" data-a="kat" data-id="${k.id}"><span>${k.e}</span><b>${k.n}</b></button>`).join("") + '</div>'};
+AKT.unterwegs = () => zeige("kategorien", null, {zurueck:true});
+
+// ================= NAVIGATION =================
+const N = {aktiv:false, sim:false, simTempo:S.simTempo||3, simT:0, along:0, zeig:0, von:0, bis:0, t0:0, dauer:1000, folgt:true, ueber:false, kamBrg:0, kamZoom:16.5,
+  segIdx:0, ab:0, aufRoute:true, roh:null, spd:0, hdg:null, letzteNeu:0, rechnet:false, rechnetText:"", vias:[], ziel:null, raf:0, start:0, gefahren:0, letzterSchritt:-1, warSchnell:false, fixZeit:0, fertigZeit:0};
+
+// ---------- Sprache ----------
+let stimmeDe = null;
+function ladeStimmen(){ try{ const alle = speechSynthesis.getVoices().filter(v => /^de/i.test(v.lang)); stimmeDe = alle.find(v => v.name===S.stimmeName) || alle.find(v => /de[-_]DE/i.test(v.lang) && v.localService) || alle.find(v => /de[-_]DE/i.test(v.lang)) || alle[0] || null; return alle; }catch(e){ return []; } }
+if("speechSynthesis" in window){ ladeStimmen(); try{ speechSynthesis.addEventListener("voiceschanged", ladeStimmen); }catch(e){} }
+function sag(text, immer){
+  if((!S.stimme && !immer) || !("speechSynthesis" in window) || !text) return;
+  try{ speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); u.lang = "de-DE"; if(stimmeDe) u.voice = stimmeDe; u.rate = 1.03; setTimeout(() => { try{ speechSynthesis.speak(u); }catch(e){} }, 70); }catch(e){}
+}
+let ton = null;
+function piep(){ try{ ton = ton || new (window.AudioContext || window.webkitAudioContext)(); const t = ton.currentTime; for(const d of [0, .22]){ const o = ton.createOscillator(), g = ton.createGain(); o.frequency.value = 880; g.gain.setValueAtTime(.0001, t+d); g.gain.exponentialRampToValueAtTime(.25, t+d+.02); g.gain.exponentialRampToValueAtTime(.0001, t+d+.16); o.connect(g).connect(ton.destination); o.start(t+d); o.stop(t+d+.18); } }catch(e){} }
+let wach = null;
+async function haltWach(){ try{ if(S.wach && navigator.wakeLock && !wach){ wach = await navigator.wakeLock.request("screen"); wach.addEventListener("release", () => { wach = null; }); } }catch(e){} }
+document.addEventListener("visibilitychange", () => { if(document.visibilityState==="visible" && N.aktiv) haltWach(); });
+
+// ---------- Start und Ende ----------
+function starteNav(sim){
+  if(!R) return;
+  Object.assign(N, {aktiv:true, sim:!!sim, along:0, zeig:0, von:0, bis:0, t0:performance.now(), dauer:0, folgt:true, ueber:false, segIdx:0, ab:0, aufRoute:true, roh:null, spd:0,
+    rechnet:false, letzterSchritt:-1, warSchnell:false, start:Date.now(), gefahren:0, fertigZeit:0, letzteNeu:Date.now()});
+  N.vorher = sim ? {RL, R, rNr} : null;
+  R.viaFertig = 0; R.steps.forEach(s => { s.a0 = s.a1 = s.a2 = s.aF = false; }); for(const x of (R.x.verkehr||[]).concat(R.x.blitzer||[])) x.gesagt = false;
+  N.ziel = Object.assign({}, W[W.length-1]); N.vias = W.slice(1,-1).filter(w => !w.gps && w.lat!=null).map(w => Object.assign({}, w));
+  N.kamBrg = kurs(R.c[0], R.c[Math.min(1,R.c.length-1)]); N.kamZoom = 16.5;
+  document.body.classList.add("nav"); document.body.classList.toggle("sim", N.sim);
+  sicht = null; stapel.length = 0; male(); raeumePoi(); setzePins(routenPins()); zeichneRouten();
+  ichEl.classList.add("fahrt"); ichEl.classList.remove("alt"); $("fZentrum").hidden = true; maleTon(); maleSim();
+  haltWach();
+  const s1 = R.steps.find((s,i) => i>0 && !s.leise);
+  const lang = R.dist>=1000 ? fmt(R.dist/1000, R.dist<10000 ? 1 : 0)+" Kilometer" : Math.max(50, Math.round(R.dist/50)*50)+" Meter";
+  const d1 = s1 ? R.cum[s1.i0] : 0, nenn = s1 && d1>60;
+  sag((N.sim ? "Probefahrt. " : "")+"Die Route ist "+lang+" lang."+(nenn ? " "+vorText(s1, d1)+"." : ""));
+  if(nenn && d1<1300) s1.a1 = s1.a2 = true;
+  cancelAnimationFrame(N.raf); N.raf = requestAnimationFrame(bild);
+  clearTimeout(N.simT);
+  if(N.sim) N.simT = setTimeout(simSchritt, 600); else { starteGPS(); if(pos) navFix(pos); }
+  hudNeu();
+}
+function beendeNav(angekommen){
+  if(!N.aktiv) return;
+  const war = {sim:N.sim, km:N.gefahren, min:(Date.now()-N.start)/60000, ziel:N.ziel};
+  N.aktiv = false; N.sim = false; clearTimeout(N.simT); cancelAnimationFrame(N.raf);
+  document.body.classList.remove("nav","sim");
+  try{ speechSynthesis.cancel(); }catch(e){}
+  try{ if(wach) wach.release(); }catch(e){}
+  try{ map.setPadding({top:0,bottom:0,left:0,right:0}); map.easeTo({pitch:0, bearing:0, duration:500}); }catch(e){}
+  if(map.getSource("fertig")) map.getSource("fertig").setData(leer());
+  if(pos){ ichEl.classList.toggle("fahrt", pos.spd>1.5 && pos.hdg!=null); setzeIch([pos.lon,pos.lat], pos.hdg||0); } else if(war.sim){ ichMarker.remove(); ichAufKarte = false; }
+  if(!war.sim && war.km>300){ fahrten.unshift({t:Date.now(), n:war.ziel.n||"Ziel", km:+(war.km/1000).toFixed(1), min:Math.round(war.min), art:S.profil}); fahrten = fahrten.slice(0,60); store.set("fahrten", fahrten); }
+  if(war.sim && N.vorher){ if(angekommen) toast("Probefahrt beendet – mit „Los“ startet die echte Navigation.", 4500); RL = N.vorher.RL; R = N.vorher.R; rNr = N.vorher.rNr; zeige("route"); zeichneRouten(); setzePins(routenPins()); if(R) passeEin(R.c); }
+  else if(angekommen){ loescheRoute(); zeige("ankunft", war); }
+  else { W = [{gps:true}].concat(N.vias, [N.ziel]); zeige("route"); berechne(); }
+}
+$("navEnde").addEventListener("click", () => beendeNav(false));
+VIEWS.ankunft = {titel:"Angekommen", render:w => `<div class="ort-t">🏁 ${esc(w.ziel.n||"Ziel")}</div><div class="ort-s">${w.sim ? "Das war die Probefahrt." : fmt(w.km/1000,1)+" km in "+fmtDauer(w.min*60)}</div>
+  <div class="reihe">${S.profil==="car" && !w.sim ? '<button class="knopf haupt" data-a="parken">🅿️ Parkplatz merken</button>' : ""}<button class="knopf" data-a="zu">Fertig</button></div>`};
+AKT.zu = () => schliesse();
+AKT.los = () => {
+  if(!R) return;
+  if(W[0].gps && pos && hav([pos.lon,pos.lat], R.c[0])<1500){ starteNav(false); return; }
+  if(W[0].gps && !pos){ toast("Dein Standort fehlt noch. Bitte Standort erlauben und kurz warten."); starteGPS(); return; }
+  toast("Die Route beginnt nicht an deinem Standort – ich zeige sie dir als Probefahrt.", 4500); starteNav(true);
+};
+AKT.probe = () => starteNav(true);
+
+// ---------- Position auf der Route ----------
+function snap(p, hint){
+  const c = R.c, cum = R.cum; let i = klemme(hint,0,c.length-2), best = null; while(i>0 && cum[hint]-cum[i]<80) i--;
+  for(; i<c.length-1; i++){ if(cum[i]-cum[hint]>700) break; const q = abstandStrecke(p, c[i], c[i+1]); if(!best || q.d<best.d) best = {d:q.d, i, t:q.t}; }
+  if(best) best.along = cum[best.i]+best.t*(cum[best.i+1]-cum[best.i]); return best;
+}
+function navFix(f){
+  if(!R || !N.aktiv || N.sim) return;
+  const p = [f.lon,f.lat], auto = S.profil==="car", tol = auto ? Math.max(45, Math.min(f.acc,80)+25) : Math.max(30, Math.min(f.acc,60)+15);
+  let s = snap(p, N.segIdx);
+  if(!s || s.d>tol){ const g = lageAufRoute(R, p, tol*0.8); if(g && g.along>N.along-150) s = g; }
+  const dauer = klemme(f.t-N.fixZeit, 300, 1600); N.fixZeit = f.t; N.hdg = f.hdg; N.roh = p;
+  if(s && s.d<=tol){
+    N.segIdx = s.i; const along = (s.along<N.along && N.along-s.along<40) ? N.along : s.along;
+    if(!N.aufRoute){ N.zeig = along; }      // zurück auf der Route: nicht quer über die Karte gleiten
+    N.ab = 0; N.aufRoute = true; navWeiter(along, f.spd, dauer);
+  }else{
+    N.ab++; N.aufRoute = false; N.spd = f.spd; hudNeu();
+    if(N.ab>=3 && !N.rechnet && Date.now()-N.letzteNeu>8000 && f.acc<120) neuBerechnen();
+  }
+}
+function navWeiter(along, spd, dauer){
+  if(along>N.along) N.gefahren += Math.min(along-N.along, 400);
+  N.along = along; N.spd = spd||0; N.von = N.zeig; N.bis = along; N.t0 = performance.now(); N.dauer = dauer;
+  // erledigte Zwischenziele
+  while(R.viaFertig<R.viaAlong.length && along>=R.viaAlong[R.viaFertig]-35){ R.viaFertig++; const v = N.vias.shift(); sag("Zwischenziel erreicht"+(v && v.n ? ": "+v.n : "")); setzePins(routenPins()); }
+  if(map.getSource("fertig") && (!N.fertigZeit || Date.now()-N.fertigZeit>2500)){ N.fertigZeit = Date.now(); const a = punktBei(R, along); map.getSource("fertig").setData(linie(R.c.slice(0, a.i+1).concat([a.c]))); }
+  hudNeu(); ansagen();
+  if(R.dist-along < (S.profil==="car" ? 30 : 15)){ const l = R.steps[R.steps.length-1]; sag(l.text.replace("Zwischenziel","Ziel")); beendeNav(true); }
+}
+function simSchritt(){
+  if(!N.aktiv || !N.sim) return;
+  if(N.simTempo>0 && !N.rechnet && R){
+    const i = idxBei(R, N.along), l = R.cum[i+1]-R.cum[i], t = R.cumT[i+1]-R.cumT[i], v = klemme(t>0 ? l/t : 12, 1.2, 45);
+    N.aufRoute = true; navWeiter(Math.min(R.dist, N.along+v*0.5*N.simTempo), v, 500);
+  }
+  if(N.aktiv) N.simT = setTimeout(simSchritt, 500);
+}
+function zielZoom(){
+  const v = (N.spd||0)*3.6, j = naechster(N.along), d = R.cum[R.steps[j].i0]-N.along;
+  let z = S.profil==="foot" ? 18 : S.profil==="bike" ? 17.2 : v<25 ? 17.2 : v<55 ? 16.7 : v<90 ? 16.1 : v<120 ? 15.5 : 15;
+  if(d<220) z = Math.max(z, 16.9); return z;
+}
+function bild(jetzt){
+  if(!N.aktiv) return; N.raf = requestAnimationFrame(bild); if(!R) return;
+  let c, brg;
+  if(N.aufRoute){
+    const k = N.dauer>0 ? klemme((jetzt-N.t0)/N.dauer,0,1) : 1; N.zeig = N.von+(N.bis-N.von)*k;
+    c = punktBei(R, N.zeig).c; const v1 = punktBei(R, Math.min(R.dist, N.zeig+18)).c; brg = hav(c,v1)>0.5 ? kurs(c,v1) : (N.letztBrg||0); N.letztBrg = brg;
+  }else if(N.roh){ c = N.roh; brg = N.hdg!=null ? N.hdg : (N.letztBrg||0); }
+  else return;
+  setzeIch(c, brg);
+  if(N.folgt && !N.ueber){
+    const v2 = N.aufRoute ? punktBei(R, Math.min(R.dist, N.zeig+70)).c : c, vor = N.aufRoute && hav(c,v2)>2 ? kurs(c,v2) : brg, zb = S.nordOben ? 0 : vor;
+    N.kamBrg = (N.kamBrg + winkelDiff(zb, N.kamBrg)*0.07 + 360)%360; N.kamZoom += (zielZoom()-N.kamZoom)*0.04;
+    try{ map.jumpTo({center:c, bearing:N.kamBrg, zoom:N.kamZoom, pitch:S.drei && !S.nordOben ? 55 : 0, padding:{top:Math.round(map.getContainer().clientHeight*(S.nordOben ? 0.1 : 0.36)), bottom:0, left:0, right:0}}); }catch(e){}
+  }
+}
+for(const ev of ["dragstart","zoomstart","rotatestart","pitchstart"]) map.on(ev, e => { if(N.aktiv && e && e.originalEvent && N.folgt){ N.folgt = false; $("fZentrum").hidden = false; } });
+$("fZentrum").addEventListener("click", () => { N.folgt = true; N.ueber = false; $("fZentrum").hidden = true; });
+$("fUeber").addEventListener("click", () => { if(!R) return; N.folgt = false; N.ueber = true; $("fZentrum").hidden = false; const a = punktBei(R, N.along); passeEin([a.c].concat(R.c.slice(a.i+1))); });
+$("fListe").addEventListener("click", () => zeige("schritte"));
+$("fPoi").addEventListener("click", () => zeige("kategorien"));
+function maleTon(){ $("fTon").textContent = S.stimme ? "🔊" : "🔇"; }
+$("fTon").addEventListener("click", () => { S.stimme = !S.stimme; sichere(); maleTon(); if(S.stimme) sag("Sprachansage an"); else { try{ speechSynthesis.cancel(); }catch(e){} toast("Sprachansage aus"); } });
+function maleSim(){ document.querySelectorAll("#simbar button").forEach(b => b.classList.toggle("on", +b.dataset.sim===N.simTempo)); }
+$("simbar").addEventListener("click", e => { const b = e.target.closest("[data-sim]"); if(!b) return; N.simTempo = +b.dataset.sim; if(N.simTempo){ S.simTempo = N.simTempo; sichere(); } maleSim(); });
+
+// ---------- Anzeige während der Fahrt ----------
+function naechster(along){ const st = R.steps; for(let j=1;j<st.length;j++) if(!st[j].leise && R.cum[st[j].i0]>along+3) return j; return st.length-1; }
+function danach(j){ const st = R.steps; for(let k=j+1;k<st.length;k++) if(!st[k].leise) return k; return 0; }
+function hudNeu(){
+  if(!R || !N.aktiv) return;
+  const auto = S.profil==="car", j = naechster(N.along), s = R.steps[j], d = Math.max(0, R.cum[s.i0]-N.along);
+  $("banner").classList.toggle("neu", N.rechnet || !N.aufRoute);
+  if(N.rechnet || !N.aufRoute){ $("bDist").textContent = "…"; $("bText").textContent = N.rechnet ? N.rechnetText : "Du bist neben der Route"; $("bIco").innerHTML = pfeilMod("uturn"); $("bNext").hidden = true; $("lanes").hidden = true; }
+  else{
+    $("bDist").textContent = fmtDist(d); $("bText").textContent = s.text; $("bIco").innerHTML = pfeilSvg(s);
+    const k = danach(j), zeigDann = k && s.typ!=="arrive" && R.cum[R.steps[k].i0]-R.cum[s.i0] < (auto ? 350 : 80);
+    $("bNext").hidden = !zeigDann; if(zeigDann) $("bNextIco").innerHTML = pfeilSvg(R.steps[k]);
+    const sp = s.spuren && auto && d<900;
+    $("lanes").hidden = !sp;
+    if(sp) $("lanes").innerHTML = s.spuren.map(x => { const ind = x.ind.find(i => i===s.mod) || x.ind.find(i => i!=="none") || "straight"; return `<span class="${x.ok ? "ok" : ""}">${pfeilMod(ind)}</span>`; }).join("");
+  }
+  const seg = idxBei(R, N.along), lim = R.lim[seg], kmh = Math.round((N.spd||0)*3.6), lEl = $("limit");
+  lEl.hidden = !(auto && lim!=null); if(lim!=null){ lEl.classList.toggle("frei", lim===0); lEl.textContent = lim===0 ? "" : lim; }
+  $("spdZahl").textContent = kmh;
+  const schnell = auto && lim>0 && kmh>lim+(+S.tempoTol||0);
+  $("speed").classList.toggle("zuschnell", schnell);
+  if(schnell && !N.warSchnell && S.tempoWarn) piep();
+  N.warSchnell = schnell;
+  const rest = Math.max(0, R.cumT[R.cumT.length-1]-zeitBei(R, N.along));
+  $("nvEta").textContent = fmtUhr(new Date(Date.now()+rest*1000)); $("nvZeit").textContent = fmtDauer(rest); $("nvKm").textContent = fmtDist(R.dist-N.along);
+  // Meldungen und Blitzer voraus
+  const mEl = $("meld"); let m = null, mb = null;
+  for(const x of R.x.verkehr || []){ const a = x.along-N.along; if(a>-50 && a<(x.art===0 && !x.zu ? 1500 : 3500)){ m = x; break; } }
+  if(S.blitzer) for(const x of R.x.blitzer || []){ const a = x.along-N.along; if(a>0 && a<900){ mb = x; break; } }
+  if(mb){ const a = mb.along-N.along; mEl.hidden = false; mEl.className = "meld rot"; mEl.textContent = "📸 Blitzer in "+fmtDist(a)+(mb.tempo ? " · "+mb.tempo+" km/h" : ""); if(!mb.gesagt){ mb.gesagt = true; piep(); sag("Achtung, Blitzer in "+sprichDist(a)); } }
+  else if(m){ const a = Math.max(0, m.along-N.along), gesperrt = m.art===2 || m.zu; mEl.hidden = false; mEl.className = "meld"+(gesperrt ? " rot" : "");
+    mEl.textContent = (gesperrt ? "⛔ Sperrung" : m.art===1 ? "⚠️ Meldung" : "🚧 Baustelle")+" in "+fmtDist(a)+(m.sub ? " · "+m.sub : "");
+    if(!m.gesagt && m.art>0){ m.gesagt = true; sag("Achtung, "+(gesperrt ? "Sperrung" : "Verkehrsmeldung")+" in "+sprichDist(a)); } }
+  else mEl.hidden = true;
+}
+function vorText(s, d){ return s.typ==="arrive" ? "In "+sprichDist(d)+" ist das "+(s.letzte ? "Ziel" : "Zwischenziel")+" erreicht" : "In "+sprichDist(d)+" "+klein(s.text); }
+function ansagen(){
+  if(!N.aufRoute || N.rechnet || !R) return;
+  const auto = S.profil==="car", j = naechster(N.along), s = R.steps[j], d = R.cum[s.i0]-N.along, v = N.spd||0;
+  if(N.letzterSchritt!==j){ const erster = N.letzterSchritt===-1; N.letzterSchritt = j; if(!erster && d>(auto ? 2500 : 1200) && !s.aF){ s.aF = true; sag("Dem Straßenverlauf "+sprichDist(d, true)+" folgen"); return; } }
+  const jetzt = klemme(v*5, auto ? 60 : 20, 220), vor1 = auto ? (v>24 ? 1000 : v>14 ? 500 : 300) : (S.profil==="bike" ? 150 : 60), vor2 = auto && v>20 ? 2000 : 0;
+  const k = danach(j), dann = (k && s.typ!=="arrive" && R.cum[R.steps[k].i0]-R.cum[s.i0] < (auto ? 200 : 40)) ? R.steps[k] : null;
+  const anhang = dann ? ", danach "+klein(dann.text.replace(/^(Ziel|Zwischenziel) erreicht.*$/, "ist das $1 erreicht")) : "";
+  if(d<=jetzt){ if(!s.a0){ s.a0 = s.a1 = s.a2 = true; if(s.typ!=="arrive") sag(s.text+anhang); } }
+  else if(d<=vor1*1.15 && d>jetzt*1.5){ if(!s.a1){ s.a1 = s.a2 = true; sag(vorText(s,d)+anhang); } }
+  else if(vor2 && d<=vor2*1.1 && d>vor1*1.5){ if(!s.a2){ s.a2 = true; sag(vorText(s,d)); } }
+}
+async function neuBerechnen(text){
+  if(N.rechnet || !N.aktiv) return;
+  const start = N.sim ? punktBei(R, N.along).c : (pos ? [pos.lon,pos.lat] : null); if(!start) return;
+  N.rechnet = true; N.rechnetText = text || "Route wird neu berechnet"; N.letzteNeu = Date.now(); hudNeu(); if(!text) sag("Route wird neu berechnet");
+  try{
+    const punkte = [{lat:start[1], lon:start[0]}].concat(N.vias, [N.ziel]);
+    const erg = await holeRouten(punkte, {kurs:(!N.sim && pos && pos.spd>3 && pos.hdg!=null) ? pos.hdg : null});
+    if(!N.aktiv) return;
+    R = baueRoute(erg.routen[0]); RL = [R]; rNr = 0;
+    Object.assign(N, {along:0, zeig:0, von:0, bis:0, segIdx:0, ab:0, aufRoute:true, letzterSchritt:-1, fertigZeit:0});
+    zeichneRouten(); setzePins(routenPins()); ladeExtras();
+  }catch(e){ toast("Neue Route gerade nicht möglich – ich versuche es gleich wieder."); }
+  N.rechnet = false; N.letzteNeu = Date.now(); hudNeu();
+}
+
+// ================= MENÜ, EINSTELLUNGEN, EXTRAS =================
+$("menuBtn").addEventListener("click", () => { if(sicht && sicht.name==="menu") schliesse(); else zeige("menu"); });
+VIEWS.menu = {titel:"Menü", oben:true, render:() => {
+  const k = (a,e,n) => `<button class="kachel" data-a="${a}"><span>${e}</span><b>${n}</b></button>`;
+  return '<div class="kacheln">' + k("einst","⚙️","Einstellungen") + k("meineOrte","⭐","Meine Orte") + k("parken","🅿️","Parkplatz merken") + (parkplatz ? k("zumAuto","🚶","Zum Auto") : "") + k("teileStandort","📡","Standort teilen") + k("unterwegs","⛽","In der Nähe") + k("fahrtenZ","📒","Fahrten") + k("hilfe","ℹ️","Hinweise") + '</div>';
+}};
+const SCHALTER = [
+  ["stimme","Sprachansage","Abbiegehinweise werden vorgelesen"],
+  ["tempoWarn","Warnton bei zu hohem Tempo","Zwei kurze Töne, wenn du über dem Limit bist"],
+  ["drei","3D-Ansicht beim Fahren","Karte geneigt, in Fahrtrichtung"],
+  ["nordOben","Norden immer oben","Karte dreht sich nicht mit"],
+  ["wach","Bildschirm wach halten","Solange die Navigation läuft"],
+  ["verkehr","Autobahn-Meldungen","Baustellen, Sperrungen und Warnungen an der Strecke"],
+  ["blitzer","Feste Blitzer anzeigen","Achtung: Als Fahrer darfst du Blitzerwarner in Deutschland nicht benutzen (§ 23 StVO). Nur für Beifahrer oder zur Planung."]
+];
+VIEWS.einst = {titel:"Einstellungen", oben:true, behaltScroll:true, render:() => {
+  const st = ("speechSynthesis" in window) ? ladeStimmen() : [];
+  let h = SCHALTER.map(([k,n,t]) => `<div class="zeile"><span class="tx">${n}<small>${t}</small></span><button class="sw ${S[k] ? "on" : ""}" data-a="sw" data-k="${k}" role="switch" aria-checked="${!!S[k]}" aria-label="${n}"></button></div>`).join("");
+  if(st.length>1) h += `<div class="zeile"><span class="tx">Stimme</span><select data-c="stimmeWahl">${st.map(v => `<option${stimmeDe && v.name===stimmeDe.name ? " selected" : ""}>${esc(v.name)}</option>`).join("")}</select></div>`;
+  h += `<div class="zeile"><span class="tx">Ansage testen<small>${("speechSynthesis" in window) ? "Spielt einen Beispielsatz ab" : "Dieser Browser kann nicht vorlesen"}</small></span><button class="knopf" data-a="testStimme">▶ Test</button></div>`;
+  h += `<div class="zeile"><span class="tx">Tempo-Toleranz<small>km/h über dem Limit, bevor gewarnt wird</small></span><input type="number" inputmode="numeric" min="0" max="30" step="1" value="${+S.tempoTol||0}" data-c="zahl" data-k="tempoTol"></div>`;
+  h += `<div class="zeile"><span class="tx">Verbrauch<small>Liter auf 100 km</small></span><input type="number" inputmode="decimal" min="0" max="30" step="0.1" value="${S.verbrauch}" data-c="zahl" data-k="verbrauch"></div>`;
+  h += `<div class="zeile"><span class="tx">Spritpreis<small>Euro je Liter – für die Kosten-Schätzung</small></span><input type="number" inputmode="decimal" min="0" max="5" step="0.01" value="${S.preis}" data-c="zahl" data-k="preis"></div>`;
+  h += '<div class="reihe"><button class="knopf rot" data-a="leereZuletzt">Letzte Ziele löschen</button></div>';
+  return h;
+}};
+AKT.einst = () => zeige("einst", null, {zurueck:true});
+AKT.sw = el => { const k = el.dataset.k; S[k] = !S[k]; sichere(); maleTon(); if(k==="wach" && !S.wach && wach) try{ wach.release(); }catch(e){} male(); };
+AKT.zahl = el => { const v = parseFloat(String(el.value).replace(",",".")); if(!isNaN(v) && v>=0){ S[el.dataset.k] = v; sichere(); } };
+AKT.stimmeWahl = el => { S.stimmeName = el.value; sichere(); ladeStimmen(); sag("Das ist die neue Stimme.", true); };
+AKT.testStimme = () => { if(!("speechSynthesis" in window)){ toast("Dieser Browser kann leider nicht vorlesen."); return; } sag("In 300 Metern rechts abbiegen auf Landshuter Straße.", true); };
+AKT.leereZuletzt = () => { zuletzt = []; store.set("zuletzt", zuletzt); toast("Letzte Ziele gelöscht."); };
+VIEWS.orte = {titel:"Meine Orte", oben:true, render:() => {
+  if(!orte.length) return '<p class="hinweis">Noch nichts gemerkt. Such einen Ort und tippe auf „Merken“, „Zuhause“ oder „Arbeit“.</p>';
+  return orte.map((o,i) => `<div class="li"><button class="li" style="padding:0" data-a="fav" data-i="${i}"><span class="e">${o.art==="home" ? "🏠" : o.art==="work" ? "💼" : "⭐"}</span><span class="tx"><b>${esc(o.n)}</b><small>${esc(o.s||"")}</small></span></button><button class="del" data-a="ortWeg" data-i="${i}" aria-label="${esc(o.n)} löschen">🗑</button></div>`).join("");
+}};
+AKT.meineOrte = () => zeige("orte", null, {zurueck:true});
+AKT.ortWeg = el => { orte.splice(+el.dataset.i, 1); store.set("orte", orte); male(); };
+VIEWS.fahrten = {titel:"Fahrten", oben:true, render:() => {
+  if(!fahrten.length) return '<p class="hinweis">Hier erscheinen deine Fahrten, sobald du mit der Navigation unterwegs warst.</p>';
+  const km = fahrten.reduce((a,f) => a+f.km, 0), min = fahrten.reduce((a,f) => a+f.min, 0);
+  return `<div class="info"><span class="e">📒</span><span><b>${fahrten.length} Fahrten · ${fmt(km,1)} km · ${fmtDauer(min*60)}</b><small>Nur auf diesem Gerät gespeichert</small></span></div>` +
+    fahrten.map(f => `<div class="li"><span class="e">${f.art==="bike" ? "🚲" : f.art==="foot" ? "🚶" : "🚗"}</span><span class="tx"><b>${esc(f.n)}</b><small>${new Date(f.t).toLocaleDateString("de-DE",{weekday:"short",day:"2-digit",month:"2-digit",year:"numeric"})}</small></span><span class="r">${fmt(f.km,1)} km<br>${fmtDauer(f.min*60)}</span></div>`).join("") +
+    '<div class="reihe"><button class="knopf rot" data-a="leereFahrten">Alle Fahrten löschen</button></div>';
+}};
+AKT.fahrtenZ = () => zeige("fahrten", null, {zurueck:true});
+AKT.leereFahrten = () => { fahrten = []; store.set("fahrten", fahrten); male(); };
+VIEWS.hilfe = {titel:"Hinweise", oben:true, render:() => `
+  <div class="mt">So geht's</div>
+  <p class="hinweis">Oben das Ziel eintippen oder lange auf die Karte drücken. „Route“ zeigt bis zu drei Wege, „Los“ startet die Navigation mit Sprachansage. Mit „Probefahrt“ fährst du die Route am Bildschirm ab.</p>
+  <div class="mt">Wichtig zu wissen</div>
+  <p class="hinweis">Die Navigation läuft nur, solange die App offen und der Bildschirm an ist. Sie braucht Internet für Karte und Routen. Echte Stau-Umfahrung gibt es nicht – die Fahrzeiten sind Durchschnittswerte, die Autobahn-Meldungen nur Hinweise. Tempolimits stammen aus OpenStreetMap und können fehlen oder veraltet sein. Schilder und Verkehrsregeln gehen immer vor.</p>
+  <div class="mt">Als App installieren</div>
+  <p class="hinweis">In Chrome oben auf ⋮ tippen und „Zum Startbildschirm hinzufügen“ wählen. Danach kannst du auch aus anderen Apps eine Adresse über „Teilen“ an Kompass Navi schicken.</p>
+  <div class="mt">Quellen</div>
+  <p class="hinweis">Karte: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>-Mitwirkende, <a href="https://openfreemap.org" target="_blank" rel="noopener">OpenFreeMap</a>, OpenMapTiles · Satellit: Esri · Routen: OSRM auf dem Server des FOSSGIS e. V. · Suche: Photon (Komoot) · Orte: Overpass · Wetter und Höhen: Open-Meteo · Verkehr: Autobahn GmbH des Bundes.</p>`};
+AKT.hilfe = () => zeige("hilfe", null, {zurueck:true});
+
+// ---------- Parkplatz ----------
+let parkMarker = null;
+function maleParkplatz(){ if(parkMarker){ parkMarker.remove(); parkMarker = null; } if(!parkplatz) return; const el = document.createElement("div"); el.className = "poi gruen"; el.textContent = "🅿️"; el.addEventListener("click", e => { e.stopPropagation(); AKT.zumAuto(); }); parkMarker = new maplibregl.Marker({element:el}).setLngLat([parkplatz.lon,parkplatz.lat]).addTo(map); }
+AKT.parken = async () => { const p = await wartePos(10000); if(!p){ toast(gpsFehler || "Standort nicht gefunden."); return; } parkplatz = {lat:p.lat, lon:p.lon, t:Date.now()}; store.set("parkplatz", parkplatz); maleParkplatz(); schliesse(); toast("Parkplatz gemerkt. Über das Menü findest du „Zum Auto“."); };
+AKT.zumAuto = () => { if(!parkplatz) return; zeigeOrt({n:"Mein Auto", s:"Geparkt am "+new Date(parkplatz.t).toLocaleString("de-DE",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"})+" Uhr", lat:parkplatz.lat, lon:parkplatz.lon, e:"🅿️"}); };
+AKT.teileStandort = async () => { const p = await wartePos(10000); if(!p){ toast(gpsFehler || "Standort nicht gefunden."); return; } teile({n:"Mein Standort", lat:p.lat, lon:p.lon}); };
+
+// ================= START =================
+applyTheme(S.theme);
+maleParkplatz(); maleTon(); maleSim();
+addEventListener("keydown", e => { if(e.key==="Escape"){ if(document.querySelector(".menu.show")) schliesseMenus(); else if(sicht) zurueck(); } });
+(function ausAdresse(){
+  try{
+    const p = new URLSearchParams(location.search), z = p.get("z");
+    if(z){ const k = leseKoord(z); if(k){ const o = {n:p.get("n") || "Geteilter Ort", s:k.lat.toFixed(5)+", "+k.lon.toFixed(5), lat:k.lat, lon:k.lon, e:"📍"}; map.jumpTo({center:[o.lon,o.lat], zoom:14}); zeigeOrt(o, true); } }
+    else{
+      // Aus einer anderen App geteilt: Text, Titel oder Link auswerten
+      const roh = [p.get("q"), p.get("text"), p.get("title"), p.get("url")].filter(Boolean).join(" ");
+      if(roh){
+        const m = roh.match(/(-?\d{1,2}\.\d{3,})\s*,\s*(-?\d{1,3}\.\d{3,})/);
+        if(m){ const o = {n:"Geteilter Ort", s:m[1]+", "+m[2], lat:+m[1], lon:+m[2], e:"📍"}; map.jumpTo({center:[o.lon,o.lat], zoom:14}); zeigeOrt(o, true); }
+        else{ const text = roh.replace(/https?:\/\/\S+/g, " ").replace(/\s+/g, " ").trim(); if(text){ $("q").value = text.slice(0,120); suche(); } }
+      }
+    }
+    if(location.search) history.replaceState(null, "", location.pathname);
+  }catch(e){}
+})();
+if("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(()=>{}));
+</script>
+</body>
+</html>
