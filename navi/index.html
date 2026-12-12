@@ -879,7 +879,8 @@ VIEWS.route = {titel:"Route", behaltScroll:true, zu:() => loescheRoute(), render
   if(!R) return h;
   const jetzt = Date.now(), kurz = Math.min(...RL.map(r => r.dur));
   h += RL.map((r,i) => `<button class="alt ${i===rNr ? "on" : ""}" data-a="alt" data-i="${i}"><span class="z">${fmtDauer(r.dur)}<small>an ${fmtUhr(new Date(jetzt+r.dur*1000))}</small></span><span class="d"><b>${r.ueber ? "über "+esc(r.ueber) : "Direkter Weg"}</b>${fmtDist(r.dist)}${spritText(r)}</span>${r.dur===kurz && RL.length>1 ? '<span class="tag">schnellste</span>' : ""}</button>`).join("");
-  h += `<div class="reihe"><button class="knopf los" data-a="los">▶ Los</button><button class="knopf" data-a="probe">🎬 Probefahrt</button></div>`;
+  if(W[0].gps) h += `<div class="reihe"><button class="knopf los" data-a="los">▶ Los</button><button class="knopf" data-a="probe">🎬 Probefahrt</button></div>`;
+  else h += `<div class="reihe"><button class="knopf haupt" data-a="probe">🎬 Probefahrt ansehen</button></div><div class="info"><span class="e">ℹ️</span><span><b>Der Start ist von Hand gewählt</b><small>Die echte Navigation mit „Los“ gibt es nur ab deinem Standort.</small></span></div><div class="reihe"><button class="knopf" data-a="abStandort">◎ Ab meinem Standort navigieren</button></div>`;
   if(rHinweis) h += `<div class="info warn"><span class="e">ℹ️</span><span>${esc(rHinweis)}</span></div>`;
   const x = R.x;
   if(x.verkehr && x.verkehr.length){ const sp = x.verkehr.filter(m => m.art===2 || m.zu).length, me = x.verkehr.filter(m => m.art===1).length, ba = x.verkehr.filter(m => m.art===0).length;
@@ -899,6 +900,7 @@ AKT.wpTausch = () => { W.reverse(); berechne(); };
 AKT.profil = el => { S.profil = el.dataset.id; sichere(); berechne(); };
 AKT.meiden = el => { S.meiden = el.value; sichere(); berechne(); };
 AKT.nochmal = () => berechne();
+AKT.abStandort = () => { W[0] = {gps:true}; berechne(); };
 AKT.alt = el => waehleRoute(el.dataset.i);
 AKT.teileRoute = () => teile(W[W.length-1]);
 AKT.gpx = () => {
