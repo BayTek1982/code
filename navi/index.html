@@ -540,12 +540,17 @@ function ortAusPhoton(f){
   if(plzOrt) teile.push(plzOrt); else if(p.district && p.district!==name) teile.push(p.district);
   if(!stadt && p.county && p.county!==name) teile.push(p.county);
   if(p.country && p.country!=="Deutschland") teile.push(p.country); else if(!teile.length && p.state) teile.push(p.state);
-  return {n:name, s:teile.join(", "), lat:g[1], lon:g[0], e:symbolFuer(p)};
+  // Gebiete kenntlich machen: „Landshut“ gibt es als Stadt und als Landkreis – der Landkreis liegt mit seinem Mittelpunkt woanders
+  const art = p.type==="county" ? "Landkreis" : p.type==="state" ? "Bundesland" : p.type==="country" ? "Land" : (p.osm_key==="place" && (p.osm_value==="city" || p.osm_value==="town")) ? "Stadt" : (p.osm_key==="place" && (p.osm_value==="village" || p.osm_value==="hamlet")) ? "Ort" : (p.type==="district" || p.type==="locality") ? "Ortsteil" : "";
+  const gebiet = ["county","state","country"].includes(p.type) || (p.osm_key==="boundary" && !["city","district","locality"].includes(p.type));
+  if(art) teile.unshift(art);
+  return {n:name, s:teile.join(" · "), lat:g[1], lon:g[0], e:gebiet ? "🗺️" : symbolFuer(p), gebiet};
 }
 async function photon(q, b, signal){
   const r = await fetch(`${PHOTON}/api/?q=${encodeURIComponent(q)}&lang=de&limit=8&lat=${b.lat.toFixed(4)}&lon=${b.lon.toFixed(4)}`, {signal});
   if(!r.ok) throw new Error("Suche "+r.status);
-  const j = await r.json(); return (j.features||[]).filter(f => f.geometry && f.geometry.coordinates).map(ortAusPhoton);
+  const j = await r.json(), alle = (j.features||[]).filter(f => f.geometry && f.geometry.coordinates).map(ortAusPhoton);
+  return alle.filter(o => !o.gebiet).concat(alle.filter(o => o.gebiet));     // Städte und Adressen zuerst, Landkreise und Länder ans Ende
 }
 async function nominatim(q, signal){
   const r = await fetch(`https://nominatim.openstreetmap.org/search?format=jsonv2&limit=8&accept-language=de&q=${encodeURIComponent(q)}`, {signal});
