@@ -354,7 +354,19 @@ async function setzeStil(){
   const art = S.karte==="auto" ? (istHell() ? "hell" : "dunkel") : S.karte;
   $("stilMenu").innerHTML = '<div class="mt">Kartenstil</div>' + STILNAMEN.map(x=>`<button data-k="${x.id}" class="${x.id===S.karte?"on":""}">${x.name}</button>`).join("");
   if(art===stilAktiv) return; stilAktiv = art;
-  if(art==="sat"){ map.setStyle(SAT, {diff:false}); return; }
+  if(art==="sat"){
+    // Satellitenbild mit Orts- und Straßennamen darüber (Namen kommen aus der normalen Karte)
+    try{
+      const r = await fetch(STILE.hell); if(!r.ok) throw 0; const j = await r.json(); if(stilAktiv!==art) return;
+      const namen = (j.layers||[]).filter(l => l.type==="symbol" && l.layout && l.layout["text-field"] && ["place","transportation_name","water_name"].includes(l["source-layer"])).map(l => {
+        const k = JSON.parse(JSON.stringify(l));
+        if(!k.layout["icon-image"]) k.paint = Object.assign({}, k.paint, {"text-color":"#ffffff", "text-halo-color":"rgba(0,0,0,0.8)", "text-halo-width":1.5});
+        return k; });
+      const quellen = Object.assign({}, SAT.sources); for(const l of namen) if(j.sources[l.source]) quellen[l.source] = j.sources[l.source];
+      map.setStyle({version:8, glyphs:j.glyphs, sprite:j.sprite, sources:quellen, layers:SAT.layers.concat(namen)}, {diff:false});
+    }catch(e){ if(stilAktiv===art) map.setStyle(SAT, {diff:false}); }
+    return;
+  }
   try{
     const r = await fetch(STILE[art]); if(!r.ok) throw 0; const j = await r.json();
     if(stilAktiv!==art) return; map.setStyle(j, {diff:false});
