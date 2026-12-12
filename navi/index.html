@@ -453,11 +453,12 @@ function zeige(name, daten, opt={}){
   sicht = {name, daten}; male();
 }
 function male(){
-  if(!sicht){ $("sheet").hidden = true; setzeSh(); return; }
+  if(!sicht){ $("sheet").hidden = true; $("q").placeholder = "Wohin?"; setzeSh(); return; }
   const v = VIEWS[sicht.name]; $("sheet").hidden = false;
   $("sheet").classList.toggle("oben", !!v.oben);
   $("shTitel").textContent = typeof v.titel==="function" ? v.titel(sicht.daten) : v.titel;
   $("shBack").hidden = !stapel.length;
+  $("q").placeholder = (sicht.name==="suche" && waehleFuer!=null) ? (waehleFuer===0 ? "Start eingeben …" : "Ort eingeben …") : "Wohin?";
   $("shBody").innerHTML = v.render(sicht.daten);
   if(v.nach) v.nach(sicht.daten);
   if(!v.behaltScroll) $("shBody").scrollTop = 0;
@@ -653,7 +654,7 @@ for(const ev of ["touchend","touchcancel","dragstart","zoomstart"]) map.on(ev, (
 
 // ================= ROUTE =================
 let W = [];                       // Wegpunkte: {gps:true} oder {n,s,lat,lon}
-let RL = [], R = null, rNr = 0, rStatus = "", rFehler = "", rHinweis = "", routeAbort = null;
+let RL = [], R = null, rNr = 0, rStatus = "", rFehler = "", rHinweis = "", rOhneGps = false, routeAbort = null;
 const ROUTER = {car:"https://routing.openstreetmap.de/routed-car", bike:"https://routing.openstreetmap.de/routed-bike", foot:"https://routing.openstreetmap.de/routed-foot"};
 const PROFILE = [{id:"car",e:"🚗",n:"Auto"},{id:"bike",e:"🚲",n:"Rad"},{id:"foot",e:"🚶",n:"Zu Fuß"}];
 const kann = {maxspeed:true, exclude:true};   // was der Routendienst versteht (wird beim ersten Abruf geprüft)
@@ -826,12 +827,12 @@ function loescheRoute(){ if(routeAbort) routeAbort.abort(); RL = []; R = null; W
 async function berechne(){
   if(routeAbort) routeAbort.abort(); routeAbort = new AbortController(); const sig = routeAbort.signal;
   W = W.filter(w => !w.leer); waehleFuer = null;
-  rStatus = "laden"; rFehler = ""; rHinweis = ""; RL = []; R = null; rNr = 0; zeichneRouten(); raeumePoi();
+  rStatus = "laden"; rFehler = ""; rHinweis = ""; rOhneGps = false; RL = []; R = null; rNr = 0; zeichneRouten(); raeumePoi();
   if(sicht && sicht.name==="route") male();
   const fertig = () => { zeichneRouten(); setzePins(routenPins()); if(sicht && sicht.name==="route") male(); };
   if(W.some(w => w.gps)){
     const p = await wartePos(15000); if(sig.aborted) return;
-    if(!p){ rStatus = "fehler"; rFehler = (gpsFehler || "Dein Standort wurde noch nicht gefunden.")+" Du kannst den Start auch selbst wählen: oben auf „Mein Standort“ tippen."; fertig(); return; }
+    if(!p){ rStatus = "fehler"; rOhneGps = true; rFehler = (gpsFehler || "Dein Standort wurde noch nicht gefunden.")+" Du kannst den Start auch selbst eintragen – eine Adresse suchen oder lange auf die Karte drücken."; fertig(); return; }
   }
   const punkte = W.map(w => w.gps ? {lat:pos.lat, lon:pos.lon} : w);
   if(punkte.length===2 && hav([punkte[0].lon,punkte[0].lat],[punkte[1].lon,punkte[1].lat])<15){ rStatus = "fehler"; rFehler = "Start und Ziel sind derselbe Ort."; fertig(); return; }
@@ -851,12 +852,12 @@ async function berechne(){
 function spritText(r){ if(S.profil!=="car" || !(S.verbrauch>0) || !(S.preis>0)) return ""; const eur = r.dist/100000*S.verbrauch*S.preis; return " · ca. "+fmt(eur, eur<10 ? 2 : 0)+" € Sprit"; }
 VIEWS.route = {titel:"Route", behaltScroll:true, zu:() => loescheRoute(), render:() => {
   let h = '<div class="wps">' + W.map((w,i) => { const art = i===0 ? "start" : i===W.length-1 ? "ziel" : "via";
-    return `<div class="wp ${art}"><span class="pkt"></span><button class="n" data-a="wpWahl" data-i="${i}">${w.gps ? "Mein Standort" : esc(w.n||"Ort")}</button>${art==="via" ? `<button class="mini" data-a="wpWeg" data-i="${i}" aria-label="Zwischenziel entfernen">✕</button>` : ""}</div>`; }).join("") + '</div>';
+    return `<div class="wp ${art}"><span class="pkt"></span><button class="n" data-a="wpWahl" data-i="${i}">${w.gps ? "Mein Standort" : esc(w.n||"Ort")}</button><button class="mini" data-a="wpWahl" data-i="${i}" aria-label="${i===0 ? "Start" : "Ziel"} ändern">✎</button>${art==="via" ? `<button class="mini" data-a="wpWeg" data-i="${i}" aria-label="Zwischenziel entfernen">✕</button>` : ""}</div>`; }).join("") + '</div>';
   h += '<div class="chips" style="margin-top:8px"><button class="chip" data-a="wpNeu">➕ Zwischenziel</button><button class="chip" data-a="wpTausch">⇅ Tauschen</button></div>';
   h += '<div class="tabs">' + PROFILE.map(p => `<button class="tab ${S.profil===p.id ? "on" : ""}" data-a="profil" data-id="${p.id}">${p.e} ${p.n}</button>`).join("") + '</div>';
   if(S.profil==="car") h += `<select class="wahl" data-c="meiden" aria-label="Meiden"><option value="">Nichts meiden</option><option value="motorway"${S.meiden==="motorway"?" selected":""}>Autobahnen meiden</option><option value="toll"${S.meiden==="toll"?" selected":""}>Mautstraßen meiden</option><option value="ferry"${S.meiden==="ferry"?" selected":""}>Fähren meiden</option></select>`;
   if(rStatus==="laden") return h + '<div class="laden"><span class="dreh"></span>Route wird berechnet …</div>';
-  if(rStatus==="fehler") return h + `<p class="hinweis warn">${esc(rFehler)}</p><div class="reihe"><button class="knopf" data-a="nochmal">↻ Noch einmal versuchen</button></div>`;
+  if(rStatus==="fehler") return h + `<p class="hinweis warn">${esc(rFehler)}</p><div class="reihe">${rOhneGps ? '<button class="knopf haupt" data-a="wpWahl" data-i="0">✎ Start selbst eingeben</button>' : ""}<button class="knopf" data-a="nochmal">↻ Noch einmal versuchen</button></div>`;
   if(!R) return h;
   const jetzt = Date.now(), kurz = Math.min(...RL.map(r => r.dur));
   h += RL.map((r,i) => `<button class="alt ${i===rNr ? "on" : ""}" data-a="alt" data-i="${i}"><span class="z">${fmtDauer(r.dur)}<small>an ${fmtUhr(new Date(jetzt+r.dur*1000))}</small></span><span class="d"><b>${r.ueber ? "über "+esc(r.ueber) : "Direkter Weg"}</b>${fmtDist(r.dist)}${spritText(r)}</span>${r.dur===kurz && RL.length>1 ? '<span class="tag">schnellste</span>' : ""}</button>`).join("");
