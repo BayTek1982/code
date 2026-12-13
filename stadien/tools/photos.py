@@ -41,7 +41,7 @@ for name,v in wp.items():
 files=[v['file'] for v in wp.values() if v.get('file')]
 meta={}
 for i in range(0,len(files),40):
-    d=api('commons.wikimedia.org',action='query',titles='|'.join('File:'+f.replace('_',' ') for f in files[i:i+40]),prop='imageinfo',iiprop='url|extmetadata|size',iiurlwidth=800)
+    d=api('en.wikipedia.org',action='query',titles='|'.join('File:'+f.replace('_',' ') for f in files[i:i+40]),prop='imageinfo',iiprop='url|extmetadata|size',iiurlwidth=800)
     norm={n['to']:n['from'] for n in d['query'].get('normalized',[])}
     for p in d['query']['pages']:
         if 'imageinfo' not in p: print('missing',p['title']);continue
@@ -64,7 +64,7 @@ for name,v in wp.items():
             if fn.startswith(slug):os.remove(f'{DST}/{fn}')
         try: data=get(m['thumb'],tries=int(os.environ.get('WIKI_TRIES','20')))
         except Exception as e: print('skip',name,e,flush=True); continue
-        open(path,'wb').write(data);time.sleep(1.5);print('dl',slug,flush=True)
+        open(path,'wb').write(data);time.sleep(float(os.environ.get('WIKI_PAUSE','1.5')));print('dl',slug,flush=True)
         v['_f']=f;json.dump(wp,open(S+'/wp.json','w'),ensure_ascii=False,indent=1)
     v['_f']=f
     out[name]=[f'img/{slug}.jpg',m['art'],m['lic'],m['page'],v['article']]
