@@ -29,7 +29,7 @@ for name,v in wp.items():
         v['article']=o['article'];v['_ovart']=o['article']
         d=api('en.wikipedia.org',action='query',titles=o['article'],prop='pageimages',piprop='name',pilicense='free',redirects=1)
         v['file']=(d['query']['pages'][0]).get('pageimage')
-    if v.get('article') and (not v.get('file') or BAD.search(v['file'])):
+    if v.get('article') and not (o and o.get('file')) and (not v.get('file') or BAD.search(v['file'])):
         d=api('en.wikipedia.org',action='query',titles=v['article'],prop='images',imlimit=50,redirects=1)
         ims=[i['title'][5:] for i in d['query']['pages'][0].get('images',[]) if i['title'].lower().endswith(('.jpg','.jpeg'))]
         ims=[i for i in ims if not BAD.search(i)]
@@ -62,7 +62,9 @@ for name,v in wp.items():
     if not os.path.exists(path) or v.get('_f',f)!=f:
         for fn in os.listdir(DST):
             if fn.startswith(slug):os.remove(f'{DST}/{fn}')
-        data=get(m['thumb']);open(path,'wb').write(data);time.sleep(1.5);print('dl',slug,flush=True)
+        try: data=get(m['thumb'],tries=int(os.environ.get('WIKI_TRIES','20')))
+        except Exception as e: print('skip',name,e,flush=True); continue
+        open(path,'wb').write(data);time.sleep(1.5);print('dl',slug,flush=True)
         v['_f']=f;json.dump(wp,open(S+'/wp.json','w'),ensure_ascii=False,indent=1)
     v['_f']=f
     out[name]=[f'img/{slug}.jpg',m['art'],m['lic'],m['page'],v['article']]
