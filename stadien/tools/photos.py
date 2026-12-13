@@ -11,7 +11,9 @@ def get(u,tries=20):
     for t in range(tries):
         try: return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=60).read()
         except urllib.error.HTTPError as e:
-            if e.code==429: time.sleep(min(30*(t+1),120)); continue
+            if e.code==429:
+                ra=e.headers.get('Retry-After','1')
+                time.sleep(max(int(ra) if ra.isdigit() else 1,min(5*(t+1),60))); continue
             raise
     raise Exception('429')
 def api(host,**p):
@@ -57,10 +59,11 @@ for name,v in wp.items():
     slug=re.sub(r'[^a-z0-9]+','-',name.lower().encode('ascii','ignore').decode()).strip('-') or hashlib.md5(name.encode()).hexdigest()[:8]
     slug=slug+'-'+hashlib.md5(name.encode()).hexdigest()[:4]
     path=f'{DST}/{slug}.jpg'
-    if not os.path.exists(path) or v.get('_f')!=f:
+    if not os.path.exists(path) or v.get('_f',f)!=f:
         for fn in os.listdir(DST):
             if fn.startswith(slug):os.remove(f'{DST}/{fn}')
         data=get(m['thumb']);open(path,'wb').write(data);time.sleep(1.5);print('dl',slug,flush=True)
+        v['_f']=f;json.dump(wp,open(S+'/wp.json','w'),ensure_ascii=False,indent=1)
     v['_f']=f
     out[name]=[f'img/{slug}.jpg',m['art'],m['lic'],m['page'],v['article']]
 json.dump(wp,open(S+'/wp.json','w'),ensure_ascii=False,indent=1)
