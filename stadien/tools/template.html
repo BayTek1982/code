@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stadien der ersten Ligen</title>
+<meta name="claude:search" content="Eine Stadion-App mit Fotos aller Spielstätten der ersten Ligen in Deutschland, der Türkei, England, Spanien, Italien und Frankreich für die Saison 2026/27. Man wählt Land und Liga wie Ordner, sucht nach Verein oder Stadt, öffnet Steckbriefe mit Kapazität, Baujahr, Spitzname und Großereignissen und hakt besuchte Stadien ab wie ein Groundhopper. Dunkles Design mit blauem Akzent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f4f6f9,#0a0d12);--panel:light-dark(#ffffff,#141922);--panel2:light-dark(#eef1f5,#1b212c);
+--ink:light-dark(#0a0d12,#eef2f7);--mut:light-dark(#566173,#94a1b3);--line:light-dark(#dde2ea,#252d3a);
+--acc:light-dark(#1f6fe0,#4c9aff);--accink:#fff;--new:light-dark(#d9443f,#f0605d);--gold:#f5c542}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0;letter-spacing:-.02em}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+img{display:block;max-width:100%}
+[hidden]{display:none!important}
+
+header{background:#0a0d12;color:#eef2f7;position:relative;overflow:hidden}
+.hero:has(.mosaic[hidden]){grid-template-columns:minmax(0,1fr)}
+.hero{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px;align-items:center;padding-block:34px}
+.hero h1{font-size:clamp(36px,5.4vw,54px);font-weight:800}
+.hero p{margin:12px 0 0;color:#aeb9c8;max-width:46ch}
+.nums{display:flex;flex-wrap:wrap;gap:12px 30px;margin-top:22px}
+.nums div{font-size:34px;font-weight:800;line-height:1;letter-spacing:-.02em}
+.nums span{display:block;font-size:14px;font-weight:500;color:#aeb9c8;margin-top:6px;letter-spacing:0}
+.mosaic{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:8px;aspect-ratio:16/10}
+.mosaic figure{margin:0;position:relative;border-radius:14px;overflow:hidden;background:#1b212c}
+.mosaic figure:first-child{grid-row:span 2}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+.mosaic figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 10px 8px;font-size:13px;font-weight:600;background:linear-gradient(transparent,#000b)}
+@media(max-width:780px){.hero{grid-template-columns:minmax(0,1fr)}.mosaic{order:-1}}
+
+.layout{display:grid;grid-template-columns:250px minmax(0,1fr);gap:26px;padding-block:24px 10px;align-items:start}
+@media(max-width:900px){.layout{grid-template-columns:minmax(0,1fr)}}
+nav.tree{position:sticky;top:12px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px}
+nav.tree h2{font-size:13px;color:var(--mut);font-weight:600;letter-spacing:0;padding:6px 10px}
+.node{display:flex;align-items:center;gap:10px;width:100%;min-height:44px;padding:6px 10px;border:0;border-radius:10px;background:transparent;text-align:left;font-weight:600}
+.node:hover{background:var(--panel2)}
+.node[aria-current=true]{background:var(--acc);color:var(--accink)}
+.node .c{margin-left:auto;font-size:13px;font-weight:500;opacity:.75}
+.sub{margin:2px 0 6px 22px;border-left:2px solid var(--line);padding-left:8px}
+.sub .node{font-weight:500;min-height:40px}
+.sub .node::before{content:"";width:12px;height:9px;border-radius:2px;border:2px solid currentColor;opacity:.6;flex:none}
+.flag{width:22px;height:15px;border-radius:3px;flex:none;box-shadow:0 0 0 1px #0003}
+.f-de{background:linear-gradient(#000 33.3%,#dd0000 0 66.6%,#ffce00 0)}
+.f-tr{background:#e30a17 radial-gradient(circle at 42% 50%,#fff 0 22%,transparent 23%)}
+.f-en{background:linear-gradient(90deg,transparent 42%,#ce1124 0 58%,transparent 0),linear-gradient(transparent 38%,#ce1124 0 62%,transparent 0),#fff}
+.f-es{background:linear-gradient(#aa151b 25%,#f1bf00 0 75%,#aa151b 0)}
+.f-it{background:linear-gradient(90deg,#009246 33.3%,#fff 0 66.6%,#ce2b37 0)}
+.f-fr{background:linear-gradient(90deg,#002395 33.3%,#fff 0 66.6%,#ed2939 0)}
+.f-all{background:conic-gradient(var(--acc) 0 25%,var(--new) 0 50%,var(--gold) 0 75%,var(--mut) 0)}
+@media(max-width:900px){
+ nav.tree{position:static;padding:8px;display:grid;gap:6px}
+ nav.tree h2{display:none}
+ .tops,.subs{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px}
+ .tops .node,.subs .node{flex:none;width:auto;border:1px solid var(--line)}
+ .sub{display:none}
+}
+@media(min-width:901px){.subs{display:none}}
+
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+input,select{font:inherit;font-size:16px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:8px 12px}
+#q{flex:1 1 220px}
+.tog{display:flex;align-items:center;gap:8px;font-size:15px;min-height:44px;padding:0 4px}
+.tog input{min-height:auto;width:20px;height:20px;accent-color:var(--acc)}
+.status{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;color:var(--mut);margin-bottom:6px;font-size:15px}
+.status b{color:var(--ink)}
+.prog{height:6px;border-radius:4px;background:var(--line);overflow:hidden;margin-bottom:18px}
+.prog i{display:block;height:100%;background:var(--gold)}
+
+.grp{margin:8px 0 26px}
+.gh{display:flex;align-items:center;gap:12px;margin:0 0 12px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.gh h2{font-size:26px;font-weight:800}
+.gh .flag{width:30px;height:20px}
+.gh span{color:var(--mut);font-size:15px}
+.lh{font-size:15px;font-weight:700;color:var(--mut);margin:0 0 10px;display:flex;gap:8px;align-items:center}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card.seen{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold)}
+.open{all:unset;cursor:pointer;display:flex;flex-direction:column}
+.open:focus-visible{outline:3px solid var(--acc);outline-offset:-3px}
+.ph{position:relative;aspect-ratio:16/9;background:var(--panel2)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph .tag{position:absolute;top:10px;left:10px}
+.ph.none{display:grid;place-items:center;color:var(--mut);font-size:13px}
+.body{padding:12px 14px 4px;display:grid;gap:4px}
+.body h3{font-size:19px;font-weight:700}
+.meta{font-size:14px;color:var(--mut)}
+.cap{display:flex;align-items:center;gap:10px;margin-top:4px}
+.cap .t{flex:1;height:6px;background:var(--line);border-radius:4px;overflow:hidden}
+.cap .t i{display:block;height:100%;background:var(--acc)}
+.cap b{font-size:17px;min-width:5ch;text-align:right}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 14px 12px}
+.tag{font-size:12px;font-weight:700;padding:3px 8px;border-radius:6px;background:var(--panel2);color:var(--mut)}
+.tag.new{background:var(--new);color:#fff}
+.seenbtn{min-height:40px;padding:4px 12px;border-radius:10px;border:1px solid var(--line);background:transparent;font-size:14px;font-weight:600}
+.seen .seenbtn{background:var(--gold);border-color:var(--gold);color:#0a0d12}
+.empty{padding:40px 0;text-align:center;color:var(--mut)}
+
+section.band{padding:34px 0;border-top:1px solid var(--line);margin-top:10px}
+section.band h2{font-size:clamp(26px,3.4vw,36px);font-weight:800;margin-bottom:6px}
+section.band p.lead{color:var(--mut);margin:0 0 18px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+.rank{display:grid;gap:9px}
+.rk{display:grid;grid-template-columns:2em minmax(0,1fr);gap:4px 10px;align-items:center}
+.rk .n{font-size:18px;font-weight:800;color:var(--mut);grid-row:span 2}
+.rk .l{display:flex;justify-content:space-between;gap:8px;font-size:15px}
+.rk .l b{font-weight:600}
+.rk .t{height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+.rk .t i{display:block;height:100%;background:var(--acc)}
+.rk.lg .t i{background:var(--gold)}
+
+dialog{border:0;border-radius:18px;padding:0;max-width:min(620px,94vw);width:100%;max-height:92vh;background:var(--panel);color:var(--ink)}
+dialog::backdrop{background:#000b}
+.dimg{position:relative;aspect-ratio:16/9;background:var(--panel2)}
+.dimg img{width:100%;height:100%;object-fit:cover}
+.dimg small{position:absolute;right:8px;bottom:6px;font-size:11px;color:#fff;background:#0009;padding:2px 6px;border-radius:4px;max-width:90%}
+.dimg small a{color:#fff}
+.db{padding:18px 22px 22px;display:grid;gap:14px}
+.db h3{font-size:30px;font-weight:800}
+.db .sub2{color:var(--mut);margin-top:-8px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.facts div{background:var(--panel2);border-radius:10px;padding:10px 12px}
+.facts b{display:block;font-size:20px;font-weight:800;line-height:1.2}
+.facts span{font-size:13px;color:var(--mut)}
+.info{display:grid;gap:8px;margin:0}
+.info div{display:grid;grid-template-columns:9em minmax(0,1fr);gap:10px;font-size:15px}
+.info dt{color:var(--mut)}
+.info dd{margin:0}
+.note{margin:0}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 16px;border-radius:10px;border:1px solid var(--line);background:transparent;font-weight:600;text-decoration:none;color:var(--ink)}
+.btn.pri{background:var(--gold);border-color:var(--gold);color:#0a0d12}
+.x{position:absolute;top:10px;right:10px;width:44px;height:44px;border-radius:50%;border:0;background:#000a;color:#fff;font-size:22px;z-index:2}
+
+footer{padding:26px 0 40px;color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
+@media(prefers-reduced-motion:no-preference){.cap .t i,.rk .t i,.prog i{transition:width .4s}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hero">
+    <div>
+      <h1>Stadien der ersten Ligen</h1>
+      <p>Alle Spielstätten der ersten Ligen in Deutschland, der Türkei, England, Spanien, Italien und Frankreich – Saison 2026/27. Nach Land und Liga sortiert, mit Steckbrief zu jedem Stadion.</p>
+      <div class="nums" id="nums"></div>
+    </div>
+    <div class="mosaic" id="mosaic"></div>
+  </div>
+</header>
+
+<div class="wrap layout">
+  <nav class="tree" aria-label="Länder und Ligen">
+    <h2>Länder &amp; Ligen</h2>
+    <div class="tops" id="tree"></div>
+    <div class="subs" id="subs"></div>
+  </nav>
+  <main>
+    <div class="tools">
+      <input id="q" type="search" placeholder="Verein, Stadion oder Stadt" aria-label="Suchen">
+      <select id="sort" aria-label="Sortieren">
+        <option value="cap">Größte zuerst</option>
+        <option value="capa">Kleinste zuerst</option>
+        <option value="old">Älteste zuerst</option>
+        <option value="young">Neueste zuerst</option>
+        <option value="name">Stadion A–Z</option>
+      </select>
+      <label class="tog"><input type="checkbox" id="onlyNew"> Nur Aufsteiger</label>
+      <label class="tog"><input type="checkbox" id="onlySeen"> Nur besuchte</label>
+    </div>
+    <div class="status"><span id="count"></span><span id="seencount"></span></div>
+    <div class="prog"><i id="progbar" style="width:0"></i></div>
+    <div id="out"></div>
+  </main>
+</div>
+
+<section class="band">
+  <div class="wrap two">
+    <div>
+      <h2>Die zehn größten Stadien</h2>
+      <p class="lead">Camp Nou liegt nach dem Umbau vorn, dahinter Bernabéu und Signal Iduna Park.</p>
+      <div class="rank" id="top"></div>
+    </div>
+    <div>
+      <h2>Liga-Vergleich</h2>
+      <p class="lead">Durchschnittliche Kapazität je Stadion.</p>
+      <div class="rank" id="leagues"></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    Kapazitäten sind gerundete Werte nach Vereins- und Ligaangaben und können je nach Wettbewerb abweichen. Stand: Saison 2026/27. Besuchte Stadien werden nur in diesem Browser gespeichert.
+  </div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dt"><div style="position:relative">
+  <button class="x" id="dx" aria-label="Schließen">×</button>
+  <div class="dimg" id="dimg"></div>
+  <div class="db">
+    <h3 id="dt"></h3>
+    <div class="sub2" id="ds"></div>
+    <div class="facts" id="df"></div>
+    <dl class="info" id="di"></dl>
+    <p class="note" id="dn"></p>
+    <div class="acts"><button class="btn pri" id="dseen"></button><a class="btn" id="dmap" target="_blank" rel="noopener">Google Maps</a><a class="btn" id="dwiki" target="_blank" rel="noopener">Wikipedia</a></div>
+  </div>
+</div></dialog>
+
+<script>
+{
+// Länder in gewünschter Reihenfolge, darunter die Ligen als Unterordner
+const C=[
+{k:'de',n:'Deutschland',leagues:[{k:'de',n:'Bundesliga'}]},
+{k:'tr',n:'Türkei',leagues:[{k:'tr',n:'Süper Lig'}]},
+{k:'en',n:'England',leagues:[{k:'en',n:'Premier League'}]},
+{k:'es',n:'Spanien',leagues:[{k:'es',n:'LaLiga'}]},
+{k:'it',n:'Italien',leagues:[{k:'it',n:'Serie A'}]},
+{k:'fr',n:'Frankreich',leagues:[{k:'fr',n:'Ligue 1'}]}];
+const L={};C.forEach(c=>c.leagues.forEach(l=>L[l.k]={n:l.n,c:c.n,ck:c.k}));
+
+// [Liga, Verein(e), Stadion, Stadt, Kapazität, Eröffnet, Aufsteiger, Notiz]
+/*DATA*/
+
+// Spitzname und Großereignisse
+const X={
+'Allianz Arena':['Schlauchboot','WM 2006, EM 2021 und 2024, Champions-League-Finale 2012 und 2025'],
+'Signal Iduna Park':['Westfalenstadion','WM 1974 und 2006, EM 2024'],
+'Red Bull Arena':['','WM 2006, EM 2024'],
+'Deutsche Bank Park':['Waldstadion','WM 1974 und 2006, EM 2024'],
+'MHPArena':['Neckarstadion','WM 1974 und 2006, EM 1988 und 2024'],
+'RheinEnergieStadion':['Müngersdorfer Stadion','WM 2006, EM 2024'],
+'Volksparkstadion':['Volkspark','WM 1974 und 2006, EM 1988 und 2024'],
+'Veltins-Arena':['Arena AufSchalke','WM 2006, EM 2024, Champions-League-Finale 2004'],
+'Stadion An der Alten Försterei':['Försterei',''],
+'Weserstadion':['Weser',''],
+'Old Trafford':['Theatre of Dreams','WM 1966, EM 1996, Champions-League-Finale 2003'],
+'Anfield':['','EM 1996'],
+'Villa Park':['','WM 1966, EM 1996'],
+"St James’ Park":['','EM 1996, Olympia 2012'],
+'Stamford Bridge':['The Bridge',''],
+'Etihad Stadium':['City of Manchester Stadium','Commonwealth Games 2002'],
+'Tottenham Hotspur Stadium':['','NFL-Spiele in London'],
+'Emirates Stadium':['The Emirates',''],
+'Santiago Bernabéu':['','WM-Finale 1982, EM-Finale 1964, Europapokal-Finale 1957, 1969, 1980 und 2010, Copa-Libertadores-Finale 2018'],
+'Spotify Camp Nou':['Camp Nou','WM 1982, Olympia 1992, Europapokal-Finale 1989 und 1999'],
+'Riyadh Air Metropolitano':['Metropolitano','Champions-League-Finale 2019'],
+'San Mamés':['La Catedral','Europa-League-Finale 2025'],
+'Ramón Sánchez-Pizjuán':['','WM 1982, Europapokal-Finale 1986'],
+'Mestalla':['','WM 1982'],
+'Estadio de La Cartuja':['','Europa-League-Finale 2003, EM 2021, viele Pokalendspiele'],
+'Abanca-Riazor':['Riazor','WM 1982'],
+'La Rosaleda':['','WM 1982'],
+'Martínez Valero':['','WM 1982'],
+'Abanca Balaídos':['Balaídos','WM 1982'],
+'San Siro (Giuseppe Meazza)':['La Scala del Calcio','WM 1934 und 1990, Europapokal-Finale 1965, 1970, 2001 und 2016, Eröffnung Olympische Winterspiele 2026'],
+'Stadio Olimpico':['','Olympia 1960, WM-Finale 1990, EM-Finale 1968 und 1980, Europapokal-Finale 1977, 1984, 1996 und 2009'],
+'Stadio Diego Armando Maradona':['San Paolo','WM 1990, EM 1968 und 1980'],
+'Allianz Stadium':['','Europa-League-Finale 2014'],
+'Stadio Olimpico Grande Torino':['Stadio Comunale','Eröffnung Olympische Winterspiele 2006'],
+'Renato Dall’Ara':['','WM 1934 und 1990'],
+'Artemio Franchi':['','WM 1934 und 1990'],
+'Luigi Ferraris':['Marassi','WM 1934 und 1990'],
+'Bluenergy Stadium':['Friuli','WM 1990'],
+'Parc des Princes':['Le Parc','EM-Finale 1984, WM 1998, Olympia 2024'],
+'Orange Vélodrome':['Le Vélodrome','WM 1938 und 1998, EM 1984 und 2016, Olympia 2024'],
+'Groupama Stadium':['Parc OL','EM 2016, Europa-League-Finale 2018, Olympia 2024'],
+'Decathlon Arena – Stade Pierre-Mauroy':['','EM 2016, Olympia 2024'],
+'Stade Bollaert-Delelis':['Bollaert','EM 1984 und 2016, WM 1998'],
+'Allianz Riviera':['','EM 2016, Olympia 2024'],
+'Stade de la Meinau':['La Meinau','WM 1938, EM 1984'],
+'Stadium de Toulouse':['','WM 1938 und 1998, EM 2016'],
+'Stade Louis-II':['','UEFA-Supercup 1998 bis 2012'],
+'Roazhon Park':['','Frauen-WM 2019'],
+'Stade Océane':['','Frauen-WM 2019'],
+'Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu':['Kadıköy','UEFA-Pokal-Finale 2009'],
+'Tüpraş Stadyumu':['Dolmabahçe','UEFA-Supercup 2019'],
+'Konya Büyükşehir Stadyumu':['','Islamische Solidaritätsspiele 2022']};
+
+// Fotos: Datei, Urheber, Lizenz, Commons-Seite, Wikipedia-Artikel
+const P=/*PHOTOS*/{};
+
+const $=s=>document.querySelector(s);
+const fmt=n=>n.toLocaleString('de-DE');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const KEY='stadien-besucht-v1';
+let seen=new Set();
+try{seen=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch(e){}
+const keyOf=s=>s.lg+'|'+s.name;
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify([...seen]))}catch(e){}};
+// Auswahl: 'all', Land 'c:de' oder Liga 'l:de'
+let sel='all';
+try{sel=localStorage.getItem('stadien-auswahl')||'all'}catch(e){}
+if(!/^(all|[cl]:(de|tr|en|es|it|fr))$/.test(sel))sel='all';
+const MAX=Math.max(...D.map(s=>s.cap));
+const nClubs=a=>a.reduce((x,s)=>x+s.club.split(' · ').length,0);
+const rankIn={};C.forEach(c=>c.leagues.forEach(l=>D.filter(s=>s.lg===l.k).sort((a,b)=>b.cap-a.cap).forEach((s,i,a)=>rankIn[s.id]=[i+1,a.length])));
+const img=(s,cls)=>P[s.name]?`<img src="${esc(P[s.name][0])}" alt="${esc(s.name)}" loading="lazy" decoding="async">`:'';
+
+$('#nums').innerHTML=[[D.length,'Stadien'],[nClubs(D),'Vereine'],[C.length,'Länder'],[fmt(D.reduce((a,s)=>a+s.cap,0)),'Plätze']]
+  .map(([v,l])=>`<div>${v}<span>${l}</span></div>`).join('');
+$('#mosaic').hidden=!Object.keys(P).length;
+$('#mosaic').innerHTML=['Signal Iduna Park','Santiago Bernabéu','RAMS Park'].map(n=>D.find(s=>s.name===n)).filter(Boolean)
+  .map(s=>`<figure>${img(s)}<figcaption>${esc(s.name)}</figcaption></figure>`).join('');
+
+function tree(){
+  const node=(id,flag,label,count)=>`<button class="node" data-sel="${id}" aria-current="${sel===id}">${flag?`<span class="flag f-${flag}"></span>`:''}${esc(label)}<span class="c">${count}</span></button>`;
+  const curC=sel==='all'?null:(sel[0]==='c'?sel.slice(2):L[sel.slice(2)].ck);
+  $('#tree').innerHTML=node('all','all','Alle Länder',D.length)+C.map(c=>{
+    const n=D.filter(s=>L[s.lg].ck===c.k).length;
+    return node('c:'+c.k,c.k,c.n,n)+`<div class="sub">${c.leagues.map(l=>node('l:'+l.k,'',l.n,D.filter(s=>s.lg===l.k).length)).join('')}</div>`}).join('');
+  const c=C.find(c=>c.k===curC);
+  $('#subs').innerHTML=c?node('c:'+c.k,'','Alle Ligen',D.filter(s=>L[s.lg].ck===c.k).length)+c.leagues.map(l=>node('l:'+l.k,'',l.n,D.filter(s=>s.lg===l.k).length)).join(''):'';
+  $('#subs').hidden=!c;
+}
+
+function card(s){
+  const v=seen.has(keyOf(s));
+  return `<article class="card${v?' seen':''}">
+    <button class="open" data-id="${s.id}" aria-label="Steckbrief ${esc(s.name)}">
+      ${P[s.name]?`<div class="ph">${img(s)}${s.isNew?'<span class="tag new">Aufsteiger</span>':''}</div>`:''}
+      <div class="body">
+        <span class="meta">${esc(s.city)} · ${esc(L[s.lg].n)}</span>
+        <h3>${esc(s.name)}</h3>
+        <span>${esc(s.club)}</span>
+        <span class="cap"><span class="t"><i style="width:${(s.cap/MAX*100).toFixed(1)}%"></i></span><b>${fmt(s.cap)}</b></span>
+      </div>
+    </button>
+    <div class="row"><span>${s.isNew&&!P[s.name]?'<span class="tag new">Aufsteiger</span> ':''}<span class="tag">seit ${s.year}</span></span>
+      <button class="seenbtn" data-seen="${s.id}" aria-pressed="${v}">${v?'✓ Besucht':'Besucht?'}</button></div>
+  </article>`;
+}
+
+function list(){
+  const q=$('#q').value.trim().toLocaleLowerCase('de');
+  const onlyNew=$('#onlyNew').checked,onlySeen=$('#onlySeen').checked;
+  const inSel=s=>sel==='all'||(sel[0]==='c'?L[s.lg].ck===sel.slice(2):s.lg===sel.slice(2));
+  const r=D.filter(s=>inSel(s)&&(!onlyNew||s.isNew)&&(!onlySeen||seen.has(keyOf(s)))&&
+    (!q||(s.name+' '+s.club+' '+s.city+' '+L[s.lg].c+' '+L[s.lg].n+' '+(X[s.name]?.[0]||'')).toLocaleLowerCase('de').includes(q)));
+  const f={cap:(a,b)=>b.cap-a.cap,capa:(a,b)=>a.cap-b.cap,old:(a,b)=>a.year-b.year,young:(a,b)=>b.year-a.year,name:(a,b)=>a.name.localeCompare(b.name,'de')}[$('#sort').value];
+  r.sort(f);
+  $('#count').innerHTML=`<b>${r.length}</b> von ${D.length} Stadien`;
+  const sc=D.filter(s=>seen.has(keyOf(s))).length;
+  $('#seencount').innerHTML=`Besucht: <b>${sc}</b> von ${D.length}`;
+  $('#progbar').style.width=(sc/D.length*100)+'%';
+  if(!r.length){$('#out').innerHTML='<p class="empty">Kein Stadion passt zu dieser Auswahl.</p>';return;}
+  $('#out').innerHTML=C.map(c=>{
+    const cr=r.filter(s=>L[s.lg].ck===c.k);if(!cr.length)return '';
+    return `<section class="grp"><div class="gh"><span class="flag f-${c.k}"></span><h2>${esc(c.n)}</h2><span>${cr.length} Stadien</span></div>`+
+      c.leagues.map(l=>{const lr=cr.filter(s=>s.lg===l.k);return lr.length?`<h3 class="lh">${esc(l.n)} · 1. Liga</h3><div class="grid">${lr.map(card).join('')}</div>`:''}).join('')+'</section>';
+  }).join('');
+}
+
+function ranks(){
+  $('#top').innerHTML=[...D].sort((a,b)=>b.cap-a.cap).slice(0,10).map((s,i)=>`<div class="rk"><span class="n">${i+1}</span>
+    <span class="l"><span><b>${esc(s.name)}</b> · ${esc(s.city)}</span><span>${fmt(s.cap)}</span></span>
+    <span class="t"><i style="width:${(s.cap/MAX*100).toFixed(1)}%"></i></span></div>`).join('');
+  const av=Object.entries(L).map(([k,v])=>{const a=D.filter(s=>s.lg===k);return [v.n+' · '+v.c,Math.round(a.reduce((x,s)=>x+s.cap,0)/a.length)]}).sort((a,b)=>b[1]-a[1]);
+  const m=av[0][1];
+  $('#leagues').innerHTML=av.map(([n,c],i)=>`<div class="rk lg"><span class="n">${i+1}</span>
+    <span class="l"><b>${esc(n)}</b><span>Ø ${fmt(c)}</span></span>
+    <span class="t"><i style="width:${(c/m*100).toFixed(1)}%"></i></span></div>`).join('');
+}
+
+const dlg=$('#dlg');let cur=null;
+function show(s){
+  cur=s;const p=P[s.name],x=X[s.name]||['',''],[rk,of]=rankIn[s.id];
+  $('#dimg').innerHTML=p?`<img src="${esc(p[0])}" alt="${esc(s.name)}"><small>Foto: ${esc(p[1]||'unbekannt')} · ${esc(p[2])} · <a href="${esc(p[3])}" target="_blank" rel="noopener">Quelle</a></small>`:'';
+  $('#dimg').hidden=!p;
+  $('#dt').textContent=s.name;
+  $('#ds').textContent=s.club+' · '+s.city+', '+L[s.lg].c;
+  $('#df').innerHTML=[[fmt(s.cap),'Plätze'],[s.year,'eröffnet'],[`${rk}. von ${of}`,'Größe in der Liga'],[new Date().getFullYear()-s.year+' J.','Alter']]
+    .map(([b,t])=>`<div><b>${esc(b)}</b><span>${t}</span></div>`).join('');
+  $('#di').innerHTML=[['Land',L[s.lg].c],['Liga',L[s.lg].n+(s.isNew?' (Aufsteiger)':'')],['Spitzname',x[0]],['Großereignisse',x[1]]]
+    .filter(r=>r[1]).map(([a,b])=>`<div><dt>${a}</dt><dd>${esc(b)}</dd></div>`).join('');
+  $('#dn').textContent=s.note;
+  $('#dmap').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(s.name+' '+s.city);
+  $('#dwiki').href=p&&p[4]?'https://en.wikipedia.org/wiki/'+encodeURIComponent(p[4].replace(/ /g,'_')):'https://de.wikipedia.org/w/index.php?search='+encodeURIComponent(s.name);
+  seenLabel();
+  if(dlg.showModal)dlg.showModal();else dlg.setAttribute('open','');
+  dlg.scrollTop=0;
+}
+function seenLabel(){$('#dseen').textContent=seen.has(keyOf(cur))?'✓ Besucht – zurücknehmen':'Als besucht markieren';}
+function toggle(s){const k=keyOf(s);seen.has(k)?seen.delete(k):seen.add(k);save();}
+
+document.querySelector('nav.tree').addEventListener('click',e=>{const b=e.target.closest('[data-sel]');if(!b)return;sel=b.dataset.sel;try{localStorage.setItem('stadien-auswahl',sel)}catch(x){}tree();list();});
+['#q','#sort','#onlyNew','#onlySeen'].forEach(id=>$(id).addEventListener('input',list));
+$('#out').addEventListener('click',e=>{
+  const t=e.target.closest('[data-seen]');
+  if(t){toggle(D.find(s=>s.id===t.dataset.seen));list();return;}
+  const o=e.target.closest('[data-id]');
+  if(o)show(D.find(s=>s.id===o.dataset.id));
+});
+$('#dseen').addEventListener('click',()=>{toggle(cur);seenLabel();list();});
+$('#dx').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close();});
+
+tree();list();ranks();
+}
+</script>
+</body>
+</html>
