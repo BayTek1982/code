@@ -1,10 +1,13 @@
 # Stadien der ersten Ligen
 
-Web-App mit allen Stadien der ersten Ligen 2026/27: Bundesliga, Premier League, LaLiga, Serie A, Ligue 1 und Süper Lig (111 Stadien, 114 Vereine).
+Web-App mit allen Stadien der ersten Ligen 2026/27, sortiert nach Ländern und Ligen:
+Deutschland (Bundesliga), Türkei (Süper Lig), England (Premier League), Spanien (LaLiga), Italien (Serie A), Frankreich (Ligue 1).
 
-- Filter nach Liga, Suche, Sortierung (Kapazität, Alter, Name)
-- Aufsteiger markiert
+- Ordner-Navigation: Land → Liga
+- Fotos jedes Stadions (Wikimedia Commons, Urheber und Lizenz im Steckbrief)
+- Steckbrief: Kapazität, Baujahr, Alter, Größenrang in der Liga, Spitzname, Großereignisse, Fakt, Links zu Google Maps und Wikipedia
+- Suche, Sortierung, Aufsteiger-Filter
 - Besuchte Stadien abhaken (Groundhopping, speichert im Browser)
-- Rangliste der größten Stadien und Liga-Vergleich
 
-Alles steckt in `index.html` – die Daten stehen dort im Array `D`.
+Daten stehen in `index.html` im Array `D` (Stadien), `X` (Spitzname, Großereignisse) und `P` (Fotos).
+Weitere Ligen eines Landes kommen in `C` als zusätzlicher Unterordner dazu.
