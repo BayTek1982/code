@@ -101,6 +101,8 @@ input,select{font:inherit;font-size:16px;min-height:44px;border-radius:10px;bord
 .row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 14px 12px}
 .tag{font-size:12px;font-weight:700;padding:3px 8px;border-radius:6px;background:var(--panel2);color:var(--mut)}
 .tag.new{background:var(--new);color:#fff}
+.tag{white-space:nowrap}.row>span{display:flex;flex-wrap:wrap;gap:4px}
+.tag.nat{background:var(--acc);color:#fff}
 .seenbtn{min-height:40px;padding:4px 12px;border-radius:10px;border:1px solid var(--line);background:transparent;font-size:14px;font-weight:600}
 .seen .seenbtn{background:var(--gold);border-color:var(--gold);color:#0a0d12}
 .empty{padding:40px 0;text-align:center;color:var(--mut)}
@@ -151,7 +153,7 @@ footer{padding:26px 0 40px;color:var(--mut);font-size:14px;border-top:1px solid 
   <div class="wrap hero">
     <div>
       <h1>Stadien der ersten Ligen</h1>
-      <p>Alle Spielstätten der ersten Ligen in Deutschland, der Türkei, England, Spanien, Italien und Frankreich – Saison 2026/27. Nach Land und Liga sortiert, mit Steckbrief zu jedem Stadion.</p>
+      <p>Alle Spielstätten der ersten Ligen in Deutschland, der Türkei, England, Spanien, Italien und Frankreich – Saison 2026/27 – dazu die großen National- und Staatsstadien. Nach Land und Liga sortiert, mit Steckbrief zu jedem Stadion.</p>
       <div class="nums" id="nums"></div>
     </div>
     <div class="mosaic" id="mosaic"></div>
@@ -187,7 +189,7 @@ footer{padding:26px 0 40px;color:var(--mut);font-size:14px;border-top:1px solid 
   <div class="wrap two">
     <div>
       <h2>Die zehn größten Stadien</h2>
-      <p class="lead">Camp Nou liegt nach dem Umbau vorn, dahinter Bernabéu und Signal Iduna Park.</p>
+      <p class="lead">Camp Nou liegt nach dem Umbau vorn, dahinter Wembley und Bernabéu.</p>
       <div class="rank" id="top"></div>
     </div>
     <div>
@@ -221,19 +223,28 @@ footer{padding:26px 0 40px;color:var(--mut);font-size:14px;border-top:1px solid 
 {
 // Länder in gewünschter Reihenfolge, darunter die Ligen als Unterordner
 const C=[
-{k:'de',n:'Deutschland',leagues:[{k:'de',n:'Bundesliga'}]},
-{k:'tr',n:'Türkei',leagues:[{k:'tr',n:'Süper Lig'}]},
-{k:'en',n:'England',leagues:[{k:'en',n:'Premier League'}]},
-{k:'es',n:'Spanien',leagues:[{k:'es',n:'LaLiga'}]},
-{k:'it',n:'Italien',leagues:[{k:'it',n:'Serie A'}]},
-{k:'fr',n:'Frankreich',leagues:[{k:'fr',n:'Ligue 1'}]}];
+{k:'de',n:'Deutschland',leagues:[{k:'de',n:'Bundesliga'},{k:'de-n',n:'Nationalstadien'}]},
+{k:'tr',n:'Türkei',leagues:[{k:'tr',n:'Süper Lig'},{k:'tr-n',n:'Nationalstadien'}]},
+{k:'en',n:'England',leagues:[{k:'en',n:'Premier League'},{k:'en-n',n:'Nationalstadien'}]},
+{k:'es',n:'Spanien',leagues:[{k:'es',n:'LaLiga'},{k:'es-n',n:'Nationalstadien'}]},
+{k:'it',n:'Italien',leagues:[{k:'it',n:'Serie A'},{k:'it-n',n:'Nationalstadien'}]},
+{k:'fr',n:'Frankreich',leagues:[{k:'fr',n:'Ligue 1'},{k:'fr-n',n:'Nationalstadien'}]}];
 const L={};C.forEach(c=>c.leagues.forEach(l=>L[l.k]={n:l.n,c:c.n,ck:c.k}));
+const isN=k=>k.endsWith('-n');
+// Stadien eines Ligavereins, die zugleich National- oder Staatsstadion sind
+const NAT=new Set(['Stadio Olimpico','Estadio de La Cartuja']);
 
 // [Liga, Verein(e), Stadion, Stadt, Kapazität, Eröffnet, Aufsteiger, Notiz]
 /*DATA*/
 
 // Spitzname und Großereignisse
 const X={
+'Olympiastadion Berlin':['','Olympia 1936, WM 1974 und 2006 mit Finale, EM-Finale 2024, Champions-League-Finale 2015, jedes Jahr DFB-Pokal-Finale'],
+'Olympiastadion München':['','Olympia 1972, WM-Finale 1974, EM-Finale 1988, Europapokal-Finale 1979, 1993 und 1997'],
+'Wembley Stadium':['Wembley','EM-Finale 2021, Champions-League-Finale 2011, 2013 und 2024, jedes Jahr FA-Cup-Finale; im alten Wembley WM-Finale 1966 und EM-Finale 1996'],
+'Atatürk Olimpiyat Stadı':['','Champions-League-Finale 2005 und 2023'],
+'Estadi Olímpic Lluís Companys':['Montjuïc','Olympia 1992, Ausweichstadion des FC Barcelona 2023 bis 2025'],
+'Stade de France':['','WM-Finale 1998, EM-Finale 2016, Champions-League-Finale 2000, 2006 und 2022, Olympia 2024'],
 'Allianz Arena':['Schlauchboot','WM 2006, EM 2021 und 2024, Champions-League-Finale 2012 und 2025'],
 'Signal Iduna Park':['Westfalenstadion','WM 1974 und 2006, EM 2024'],
 'Red Bull Arena':['','WM 2006, EM 2024'],
@@ -304,10 +315,13 @@ try{sel=localStorage.getItem('stadien-auswahl')||'all'}catch(e){}
 if(!/^(all|[cl]:(de|tr|en|es|it|fr))$/.test(sel))sel='all';
 const MAX=Math.max(...D.map(s=>s.cap));
 const nClubs=a=>a.reduce((x,s)=>x+s.club.split(' · ').length,0);
-const rankIn={};C.forEach(c=>c.leagues.forEach(l=>D.filter(s=>s.lg===l.k).sort((a,b)=>b.cap-a.cap).forEach((s,i,a)=>rankIn[s.id]=[i+1,a.length])));
+D.forEach(s=>s.nat=isN(s.lg)||NAT.has(s.name));
+const inL=(s,k)=>s.lg===k||(isN(k)&&s.nat&&L[s.lg].ck===L[k].ck);
+const clubsOf=a=>a.filter(s=>!isN(s.lg));
+const rankIn={};C.forEach(c=>c.leagues.filter(l=>!isN(l.k)).forEach(l=>D.filter(s=>s.lg===l.k).sort((a,b)=>b.cap-a.cap).forEach((s,i,a)=>rankIn[s.id]=[i+1,a.length])));
 const img=(s,cls)=>P[s.name]?`<img src="${esc(P[s.name][0])}" alt="${esc(s.name)}" loading="lazy" decoding="async">`:'';
 
-$('#nums').innerHTML=[[D.length,'Stadien'],[nClubs(D),'Vereine'],[C.length,'Länder'],[fmt(D.reduce((a,s)=>a+s.cap,0)),'Plätze']]
+$('#nums').innerHTML=[[D.length,'Stadien'],[nClubs(clubsOf(D)),'Vereine'],[C.length,'Länder'],[fmt(D.reduce((a,s)=>a+s.cap,0)),'Plätze']]
   .map(([v,l])=>`<div>${v}<span>${l}</span></div>`).join('');
 $('#mosaic').hidden=!Object.keys(P).length;
 $('#mosaic').innerHTML=['Signal Iduna Park','Santiago Bernabéu','RAMS Park'].map(n=>D.find(s=>s.name===n)).filter(Boolean)
@@ -318,9 +332,9 @@ function tree(){
   const curC=sel==='all'?null:(sel[0]==='c'?sel.slice(2):L[sel.slice(2)].ck);
   $('#tree').innerHTML=node('all','all','Alle Länder',D.length)+C.map(c=>{
     const n=D.filter(s=>L[s.lg].ck===c.k).length;
-    return node('c:'+c.k,c.k,c.n,n)+`<div class="sub">${c.leagues.map(l=>node('l:'+l.k,'',l.n,D.filter(s=>s.lg===l.k).length)).join('')}</div>`}).join('');
+    return node('c:'+c.k,c.k,c.n,n)+`<div class="sub">${c.leagues.map(l=>node('l:'+l.k,'',l.n,D.filter(s=>inL(s,l.k)).length)).join('')}</div>`}).join('');
   const c=C.find(c=>c.k===curC);
-  $('#subs').innerHTML=c?node('c:'+c.k,'','Alle Ligen',D.filter(s=>L[s.lg].ck===c.k).length)+c.leagues.map(l=>node('l:'+l.k,'',l.n,D.filter(s=>s.lg===l.k).length)).join(''):'';
+  $('#subs').innerHTML=c?node('c:'+c.k,'','Alle Ligen',D.filter(s=>L[s.lg].ck===c.k).length)+c.leagues.map(l=>node('l:'+l.k,'',l.n,D.filter(s=>inL(s,l.k)).length)).join(''):'';
   $('#subs').hidden=!c;
 }
 
@@ -336,7 +350,7 @@ function card(s){
         <span class="cap"><span class="t"><i style="width:${(s.cap/MAX*100).toFixed(1)}%"></i></span><b>${fmt(s.cap)}</b></span>
       </div>
     </button>
-    <div class="row"><span>${s.isNew&&!P[s.name]?'<span class="tag new">Aufsteiger</span> ':''}<span class="tag">seit ${s.year}</span></span>
+    <div class="row"><span>${s.isNew&&!P[s.name]?'<span class="tag new">Aufsteiger</span> ':''}${s.nat?'<span class="tag nat">Nationalstadion</span> ':''}<span class="tag">seit ${s.year}</span></span>
       <button class="seenbtn" data-seen="${s.id}" aria-pressed="${v}">${v?'✓ Besucht':'Besucht?'}</button></div>
   </article>`;
 }
@@ -344,7 +358,7 @@ function card(s){
 function list(){
   const q=$('#q').value.trim().toLocaleLowerCase('de');
   const onlyNew=$('#onlyNew').checked,onlySeen=$('#onlySeen').checked;
-  const inSel=s=>sel==='all'||(sel[0]==='c'?L[s.lg].ck===sel.slice(2):s.lg===sel.slice(2));
+  const inSel=s=>sel==='all'||(sel[0]==='c'?L[s.lg].ck===sel.slice(2):inL(s,sel.slice(2)));
   const r=D.filter(s=>inSel(s)&&(!onlyNew||s.isNew)&&(!onlySeen||seen.has(keyOf(s)))&&
     (!q||(s.name+' '+s.club+' '+s.city+' '+L[s.lg].c+' '+L[s.lg].n+' '+(X[s.name]?.[0]||'')).toLocaleLowerCase('de').includes(q)));
   const f={cap:(a,b)=>b.cap-a.cap,capa:(a,b)=>a.cap-b.cap,old:(a,b)=>a.year-b.year,young:(a,b)=>b.year-a.year,name:(a,b)=>a.name.localeCompare(b.name,'de')}[$('#sort').value];
@@ -357,7 +371,7 @@ function list(){
   $('#out').innerHTML=C.map(c=>{
     const cr=r.filter(s=>L[s.lg].ck===c.k);if(!cr.length)return '';
     return `<section class="grp"><div class="gh"><span class="flag f-${c.k}"></span><h2>${esc(c.n)}</h2><span>${cr.length} Stadien</span></div>`+
-      c.leagues.map(l=>{const lr=cr.filter(s=>s.lg===l.k);return lr.length?`<h3 class="lh">${esc(l.n)} · 1. Liga</h3><div class="grid">${lr.map(card).join('')}</div>`:''}).join('')+'</section>';
+      c.leagues.filter(l=>sel[0]!=='l'||l.k===sel.slice(2)).map(l=>{const lr=cr.filter(s=>inL(s,l.k));return lr.length?`<h3 class="lh">${isN(l.k)?'National- und Staatsstadien':esc(l.n)+' · 1. Liga'}</h3><div class="grid">${lr.map(card).join('')}</div>`:''}).join('')+'</section>';
   }).join('');
 }
 
@@ -365,7 +379,7 @@ function ranks(){
   $('#top').innerHTML=[...D].sort((a,b)=>b.cap-a.cap).slice(0,10).map((s,i)=>`<div class="rk"><span class="n">${i+1}</span>
     <span class="l"><span><b>${esc(s.name)}</b> · ${esc(s.city)}</span><span>${fmt(s.cap)}</span></span>
     <span class="t"><i style="width:${(s.cap/MAX*100).toFixed(1)}%"></i></span></div>`).join('');
-  const av=Object.entries(L).map(([k,v])=>{const a=D.filter(s=>s.lg===k);return [v.n+' · '+v.c,Math.round(a.reduce((x,s)=>x+s.cap,0)/a.length)]}).sort((a,b)=>b[1]-a[1]);
+  const av=Object.entries(L).filter(([k])=>!isN(k)).map(([k,v])=>{const a=D.filter(s=>s.lg===k);return [v.n+' · '+v.c,Math.round(a.reduce((x,s)=>x+s.cap,0)/a.length)]}).sort((a,b)=>b[1]-a[1]);
   const m=av[0][1];
   $('#leagues').innerHTML=av.map(([n,c],i)=>`<div class="rk lg"><span class="n">${i+1}</span>
     <span class="l"><b>${esc(n)}</b><span>Ø ${fmt(c)}</span></span>
@@ -374,14 +388,14 @@ function ranks(){
 
 const dlg=$('#dlg');let cur=null;
 function show(s){
-  cur=s;const p=P[s.name],x=X[s.name]||['',''],[rk,of]=rankIn[s.id];
+  cur=s;const p=P[s.name],x=X[s.name]||['',''],[rk,of]=rankIn[s.id]||[0,0];
   $('#dimg').innerHTML=p?`<img src="${esc(p[0])}" alt="${esc(s.name)}"><small>Foto: ${esc(p[1]||'unbekannt')} · ${esc(p[2])} · <a href="${esc(p[3])}" target="_blank" rel="noopener">Quelle</a></small>`:'';
   $('#dimg').hidden=!p;
   $('#dt').textContent=s.name;
   $('#ds').textContent=s.club+' · '+s.city+', '+L[s.lg].c;
-  $('#df').innerHTML=[[fmt(s.cap),'Plätze'],[s.year,'eröffnet'],[`${rk}. von ${of}`,'Größe in der Liga'],[new Date().getFullYear()-s.year+' J.','Alter']]
+  $('#df').innerHTML=[[fmt(s.cap),'Plätze'],[s.year,'eröffnet'],...(rk?[[`${rk}. von ${of}`,'Größe in der Liga']]:[]),[new Date().getFullYear()-s.year+' J.','Alter']]
     .map(([b,t])=>`<div><b>${esc(b)}</b><span>${t}</span></div>`).join('');
-  $('#di').innerHTML=[['Land',L[s.lg].c],['Liga',L[s.lg].n+(s.isNew?' (Aufsteiger)':'')],['Spitzname',x[0]],['Großereignisse',x[1]]]
+  $('#di').innerHTML=[['Land',L[s.lg].c],[isN(s.lg)?'Art':'Liga',isN(s.lg)?'National- bzw. Staatsstadion':L[s.lg].n+(s.isNew?' (Aufsteiger)':'')+(s.nat?' · auch Nationalstadion':'')],[isN(s.lg)?'Nutzer':'',isN(s.lg)?s.club:''],['Spitzname',x[0]],['Großereignisse',x[1]]]
     .filter(r=>r[1]).map(([a,b])=>`<div><dt>${a}</dt><dd>${esc(b)}</dd></div>`).join('');
   $('#dn').textContent=s.note;
   $('#dmap').href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(s.name+' '+s.city);

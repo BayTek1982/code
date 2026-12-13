@@ -115,4 +115,11 @@ const D=[
 ['tr','Erzurumspor FK','Kazım Karabekir Stadyumu','Erzurum',21374,1968,1,'Auf fast 1.900 m Höhe – höchstgelegenes Stadion aller sechs Ligen. Erzurum ist Meister der 1. Lig.'],
 ['tr','Amed SK','Diyarbakır Stadyumu','Diyarbakır',33000,2018,1,'Amedspor spielt 2026/27 zum ersten Mal in der Süper Lig.'],
 ['tr','Çorum FK','Çorum Şehir Stadyumu','Çorum',15000,2018,1,'Çorum gewann das Play-off-Finale gegen Esenler Erokspor mit 2:0 und ist erstmals erstklassig.']
+,
+['de-n','Hertha BSC (2. Bundesliga) · DFB-Pokal-Finale','Olympiastadion Berlin','Berlin',74475,1936,0,'Gehört dem Land Berlin. Für die Olympischen Spiele 1936 gebaut, heute Heimat von Hertha BSC und Schauplatz des DFB-Pokal-Finales.'],
+['de-n','Konzerte und Großveranstaltungen','Olympiastadion München','München',63118,1972,0,'Gehört der Stadt München. Das Zeltdach von Behnisch und Frei Otto ist ein Wahrzeichen; bis 2005 spielten hier der FC Bayern und der TSV 1860.'],
+['tr-n','Türkische Nationalmannschaft · Endspiele','Atatürk Olimpiyat Stadı','Istanbul',76761,2002,0,'Größtes Stadion der Türkei, im Besitz des Staates. Schauplatz großer Endspiele wie dem „Wunder von Istanbul“ 2005.'],
+['en-n','Englische Nationalmannschaft · Pokalendspiele','Wembley Stadium','London',90000,2007,0,'Nationalstadion Englands im Besitz des Fußballverbands FA. Der 133 Meter hohe Bogen ist von weit her zu sehen; größtes Stadion Großbritanniens.'],
+['es-n','Leichtathletik, Konzerte, Länderspiele','Estadi Olímpic Lluís Companys','Barcelona',55926,1929,0,'Gehört der Stadt Barcelona. Auf dem Montjuïc für die Weltausstellung 1929 gebaut und für Olympia 1992 umgebaut.'],
+['fr-n','Französische Nationalmannschaft · Rugby','Stade de France','Saint-Denis',80698,1998,0,'Nationalstadion Frankreichs für Fußball und Rugby, gebaut für die WM 1998. Größtes Stadion Frankreichs.']
 ]
