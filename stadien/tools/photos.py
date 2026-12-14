@@ -38,8 +38,8 @@ for name,v in wp.items():
         json.dump(wp,open(S+'/wp.json','w'),ensure_ascii=False,indent=1)
         time.sleep(1)
 # Lizenz & URL
-files=[v['file'] for v in wp.values() if v.get('file')]
-meta={}
+meta={v['file'].replace(' ','_'):v['meta'] for v in wp.values() if v.get('file') and v.get('meta') and v.get('_mf')==v['file']}
+files=[v['file'] for v in wp.values() if v.get('file') and v['file'].replace(' ','_') not in meta]
 for i in range(0,len(files),40):
     d=api('en.wikipedia.org',action='query',titles='|'.join('File:'+f.replace('_',' ') for f in files[i:i+40]),prop='imageinfo',iiprop='url|extmetadata|size',iiurlwidth=800)
     norm={n['to']:n['from'] for n in d['query'].get('normalized',[])}
@@ -50,6 +50,10 @@ for i in range(0,len(files),40):
         art=re.sub(r'\s+',' ',art)[:70]
         meta[p['title'][5:].replace(' ','_')]=dict(thumb=ii['thumburl'].replace('thumb.wikimedia.org','upload.wikimedia.org').split('?')[0],page=ii['descriptionurl'],lic=m.get('LicenseShortName',{}).get('value',''),art=art)
     time.sleep(1)
+    for v in wp.values():
+        k=(v.get('file') or '').replace(' ','_')
+        if k in meta: v['meta']=meta[k];v['_mf']=v['file']
+    json.dump(wp,open(S+'/wp.json','w'),ensure_ascii=False,indent=1)
 out={}
 for name,v in wp.items():
     f=v.get('file')
@@ -66,6 +70,7 @@ for name,v in wp.items():
         except Exception as e: print('skip',name,e,flush=True); continue
         open(path,'wb').write(data);time.sleep(float(os.environ.get('WIKI_PAUSE','1.5')));print('dl',slug,flush=True)
         v['_f']=f;json.dump(wp,open(S+'/wp.json','w'),ensure_ascii=False,indent=1)
+        out[name]=[f'img/{slug}.jpg',m['art'],m['lic'],m['page'],v['article']];json.dump({**json.load(open(S+'/photos.json')),**out},open(S+'/photos.json','w'),ensure_ascii=False)
     v['_f']=f
     out[name]=[f'img/{slug}.jpg',m['art'],m['lic'],m['page'],v['article']]
 json.dump(wp,open(S+'/wp.json','w'),ensure_ascii=False,indent=1)
