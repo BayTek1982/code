@@ -2220,7 +2220,8 @@
    "lic": "CC0",
    "art": "Unknown authorUnknown author"
   },
-  "_mf": "Estádio_Major_Antônio_Couto_Pereira.jpg"
+  "_mf": "Estádio_Major_Antônio_Couto_Pereira.jpg",
+  "_f": "Estádio_Major_Antônio_Couto_Pereira.jpg"
  },
  "Barradão": {
   "article": "Estádio Manoel Barradas",
@@ -2232,7 +2233,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Jaorge"
   },
-  "_mf": "Estádio_Barradão_-_Esporte_Clube_Vitória_8.jpg"
+  "_mf": "Estádio_Barradão_-_Esporte_Clube_Vitória_8.jpg",
+  "_f": "Estádio_Barradão_-_Esporte_Clube_Vitória_8.jpg"
  },
  "São Januário": {
   "article": "Estádio São Januário",
@@ -2244,7 +2246,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Bernardo1989"
   },
-  "_mf": "Estadio_sao_januario_cropp.jpg"
+  "_mf": "Estadio_sao_januario_cropp.jpg",
+  "_f": "Estadio_sao_januario_cropp.jpg"
  },
  "Arena Condá": {
   "article": "Arena Condá",
@@ -2256,7 +2259,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Faxinalense"
   },
-  "_mf": "Arena_Condá,_estadio_da_Chapecoense.jpg"
+  "_mf": "Arena_Condá,_estadio_da_Chapecoense.jpg",
+  "_f": "Arena_Condá,_estadio_da_Chapecoense.jpg"
  },
  "Vila Belmiro": {
   "article": "Estádio Urbano Caldeira",
@@ -2268,19 +2272,12 @@
    "lic": "CC BY-SA 4.0",
    "art": "BrazilianDude70"
   },
-  "_mf": "Vila_Belmiro_pre-match_Santos_vs_Grêmio_2021.jpg"
+  "_mf": "Vila_Belmiro_pre-match_Santos_vs_Grêmio_2021.jpg",
+  "_f": "Vila_Belmiro_pre-match_Santos_vs_Grêmio_2021.jpg"
  },
  "Campos Maia": {
-  "article": "Estádio José Maria de Campos Maia",
-  "file": "Maracanã_Stadium_in_Rio_de_Janeiro.jpg",
-  "_ovart": "Estádio José Maria de Campos Maia",
-  "meta": {
-   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Maracan%C3%A3_Stadium_in_Rio_de_Janeiro.jpg/960px-Maracan%C3%A3_Stadium_in_Rio_de_Janeiro.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Maracan%C3%A3_Stadium_in_Rio_de_Janeiro.jpg",
-   "lic": "CC BY 2.0",
-   "art": "Arthur Boppré"
-  },
-  "_mf": "Maracanã_Stadium_in_Rio_de_Janeiro.jpg"
+  "article": null,
+  "file": null
  },
  "Cícero de Souza Marques": {
   "article": "Estádio Nabi Abi Chedid",
@@ -2292,7 +2289,8 @@
    "lic": "CC BY 3.0",
    "art": "FANÁTICO POR FUTEBOL TV"
   },
-  "_mf": "Estádio_Nabi.jpg"
+  "_mf": "Estádio_Nabi.jpg",
+  "_f": "Estádio_Nabi.jpg"
  },
  "Estádio Nacional Mané Garrincha": {
   "article": "Estádio Nacional Mané Garrincha",
@@ -2304,7 +2302,8 @@
    "lic": "CC BY 3.0 br",
    "art": "Danilo Borges/Portal da Copa"
   },
-  "_mf": "Estádio_Nacional_Brasília.jpg"
+  "_mf": "Estádio_Nacional_Brasília.jpg",
+  "_f": "Estádio_Nacional_Brasília.jpg"
  },
  "Estadio Monumental": {
   "article": "Estadio Monumental Antonio Vespucio Liberti",
@@ -2316,7 +2315,8 @@
    "lic": "CC0",
    "art": "Dibumartinez23"
   },
-  "_mf": "Estadio_mas_monumental.jpg"
+  "_mf": "Estadio_mas_monumental.jpg",
+  "_f": "Estadio_mas_monumental.jpg"
  },
  "Estadio Mario Alberto Kempes": {
   "article": "Estadio Mario Alberto Kempes",
@@ -2328,7 +2328,8 @@
    "lic": "CC BY-SA 3.0",
    "art": "jmmuguerza"
   },
-  "_mf": "Argentina_-_Colombia_2022_(134).jpg"
+  "_mf": "Argentina_-_Colombia_2022_(134).jpg",
+  "_f": "Argentina_-_Colombia_2022_(134).jpg"
  },
  "El Cilindro": {
   "article": "Estadio Presidente Perón",
@@ -2340,7 +2341,8 @@
    "lic": "CC BY-SA 2.0",
    "art": "Furnarius (Furnarius)"
   },
-  "_mf": "Racing_Club_vs._Corinthians_-_CONMEBOL_Sudamericana_2024.jpg"
+  "_mf": "Racing_Club_vs._Corinthians_-_CONMEBOL_Sudamericana_2024.jpg",
+  "_f": "Racing_Club_vs._Corinthians_-_CONMEBOL_Sudamericana_2024.jpg"
  },
  "La Bombonera": {
   "article": "La Bombonera",
@@ -2352,7 +2354,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "ProtoplasmaKid"
   },
-  "_mf": "Vista_aérea_del_Estadio_Alberto_J._Armando_\"La_Bombonera\"_01.jpg"
+  "_mf": "Vista_aérea_del_Estadio_Alberto_J._Armando_\"La_Bombonera\"_01.jpg",
+  "_f": "Vista_aérea_del_Estadio_Alberto_J._Armando_\"La_Bombonera\"_01.jpg"
  },
  "Estadio Libertadores de América": {
   "article": "Estadio Libertadores de América",
@@ -2364,7 +2367,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Nicolasmayercai"
   },
-  "_mf": "Panorama_Estadio_Libertadores_de_América.jpg"
+  "_mf": "Panorama_Estadio_Libertadores_de_América.jpg",
+  "_f": "Panorama_Estadio_Libertadores_de_América.jpg"
  },
  "Estadio José Amalfitani": {
   "article": "Estadio José Amalfitani",
@@ -2376,7 +2380,8 @@
    "lic": "CC0",
    "art": "Gonzabar77"
   },
-  "_mf": "Estadio_José_Amalfitani_2024.jpg"
+  "_mf": "Estadio_José_Amalfitani_2024.jpg",
+  "_f": "Estadio_José_Amalfitani_2024.jpg"
  },
  "Estadio Tomás Adolfo Ducó": {
   "article": "Estadio Tomás Adolfo Ducó",
@@ -2388,7 +2393,8 @@
    "lic": "CC BY 2.5 ar",
    "art": "Unknown authorUnknown author"
   },
-  "_mf": "Estadio_huracan_interior_tribuna_gcba.jpg"
+  "_mf": "Estadio_huracan_interior_tribuna_gcba.jpg",
+  "_f": "Estadio_huracan_interior_tribuna_gcba.jpg"
  },
  "Estadio Ciudad de Lanús": {
   "article": "Estadio Ciudad de Lanús – Néstor Díaz Pérez",
@@ -2400,7 +2406,8 @@
    "lic": "CC BY 4.0",
    "art": "1915CAL"
   },
-  "_mf": "Hinchada_del_Club_Lanús.jpg"
+  "_mf": "Hinchada_del_Club_Lanús.jpg",
+  "_f": "Hinchada_del_Club_Lanús.jpg"
  },
  "Gigante de Arroyito": {
   "article": "Estadio Gigante de Arroyito",
@@ -2412,7 +2419,8 @@
    "lic": "CC BY 2.0",
    "art": "Rodrigo Accurcio from São Paulo, Brasil"
   },
-  "_mf": "2009_Argentina-Brasil_en_el_Gigante.jpg"
+  "_mf": "2009_Argentina-Brasil_en_el_Gigante.jpg",
+  "_f": "2009_Argentina-Brasil_en_el_Gigante.jpg"
  },
  "Estadio Pedro Bidegain": {
   "article": "Estadio Pedro Bidegain",
@@ -2424,7 +2432,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Nicocuervo95"
   },
-  "_mf": "Platea_Este_Nuevo_Gasometro_1.jpg"
+  "_mf": "Platea_Este_Nuevo_Gasometro_1.jpg",
+  "_f": "Platea_Este_Nuevo_Gasometro_1.jpg"
  },
  "Estadio Julio César Villagra": {
   "article": "Estadio Julio César Villagra",
@@ -2441,7 +2450,8 @@
    "lic": "CC0",
    "art": "Juanmanob"
   },
-  "_mf": "ColosoDelParque.jpg"
+  "_mf": "ColosoDelParque.jpg",
+  "_f": "ColosoDelParque.jpg"
  },
  "Estadio José María Minella": {
   "article": "Estadio José María Minella",
@@ -2453,7 +2463,8 @@
    "lic": "CC BY-SA 3.0",
    "art": "Nachomdqcor"
   },
-  "_mf": "José-María-Minella-Stadium_present.JPG"
+  "_mf": "José-María-Minella-Stadium_present.JPG",
+  "_f": "José-María-Minella-Stadium_present.JPG"
  },
  "Estadio Único Madre de Ciudades": {
   "article": "Estadio Único Madre de Ciudades",
@@ -2465,7 +2476,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Gergas"
   },
-  "_mf": "Estadio_Único_Madre_de_Ciudades_(Este).jpg"
+  "_mf": "Estadio_Único_Madre_de_Ciudades_(Este).jpg",
+  "_f": "Estadio_Único_Madre_de_Ciudades_(Este).jpg"
  },
  "Estadio Monumental José Fierro": {
   "article": "Estadio Monumental José Fierro",
@@ -2477,7 +2489,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Jmmuguerza"
   },
-  "_mf": "Estadio_Monumental_José_Fierro_04.jpg"
+  "_mf": "Estadio_Monumental_José_Fierro_04.jpg",
+  "_f": "Estadio_Monumental_José_Fierro_04.jpg"
  },
  "Estadio Jorge Luis Hirschi": {
   "article": "Estadio Jorge Luis Hirschi",
@@ -2489,7 +2502,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Germanramos2"
   },
-  "_mf": "UNO_20220614_210130.jpg"
+  "_mf": "UNO_20220614_210130.jpg",
+  "_f": "UNO_20220614_210130.jpg"
  },
  "Estadio Juan Carmelo Zerillo": {
   "article": "Estadio Juan Carmelo Zerillo",
@@ -2501,7 +2515,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Gelpgim22 (Sergio Moises Panei Pitrau)"
   },
-  "_mf": "Museo_Tripero_-_Estadio_Juan_Carmelo_Zerillo._14.JPG"
+  "_mf": "Museo_Tripero_-_Estadio_Juan_Carmelo_Zerillo._14.JPG",
+  "_f": "Museo_Tripero_-_Estadio_Juan_Carmelo_Zerillo._14.JPG"
  },
  "Estadio Juan Domingo Perón": {
   "article": "Estadio Juan Domingo Perón (Córdoba)",
@@ -2518,7 +2533,8 @@
    "lic": "Public domain",
    "art": "Unknown authorUnknown author"
   },
-  "_mf": "Tigre_estadio_tribuna_peron.jpg"
+  "_mf": "Tigre_estadio_tribuna_peron.jpg",
+  "_f": "Tigre_estadio_tribuna_peron.jpg"
  },
  "Estadio Diego Armando Maradona": {
   "article": "Estadio Diego Armando Maradona",
@@ -2530,7 +2546,8 @@
    "lic": "CC BY 2.5 ar",
    "art": "Unknown authorUnknown author"
   },
-  "_mf": "Estadio_argentinos_juniors.jpg"
+  "_mf": "Estadio_argentinos_juniors.jpg",
+  "_f": "Estadio_argentinos_juniors.jpg"
  },
  "Estadio Bautista Gargantini": {
   "article": "Estadio Bautista Gargantini",
@@ -2542,7 +2559,8 @@
    "lic": "CC BY-SA 3.0",
    "art": "Gonce"
   },
-  "_mf": "UNCUECO_24.JPG"
+  "_mf": "UNCUECO_24.JPG",
+  "_f": "UNCUECO_24.JPG"
  },
  "Estadio 15 de Abril": {
   "article": "Estadio 15 de Abril",
@@ -2554,7 +2572,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "TitiNicola"
   },
-  "_mf": "Estadio_15_de_Abril_-_Club_Atlético_Unión_de_Santa_Fe.jpg"
+  "_mf": "Estadio_15_de_Abril_-_Club_Atlético_Unión_de_Santa_Fe.jpg",
+  "_f": "Estadio_15_de_Abril_-_Club_Atlético_Unión_de_Santa_Fe.jpg"
  },
  "Estadio Ciudad de Vicente López": {
   "article": "Estadio Ciudad de Vicente López",
@@ -2566,7 +2585,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Fernando Martello"
   },
-  "_mf": "Estadio_de_platense_tribuna_y_campo.jpg"
+  "_mf": "Estadio_de_platense_tribuna_y_campo.jpg",
+  "_f": "Estadio_de_platense_tribuna_y_campo.jpg"
  },
  "Estadio Florencio Sola": {
   "article": "Estadio Florencio Sola",
@@ -2578,7 +2598,8 @@
    "lic": "CC BY 4.0",
    "art": "Vincenzo.togni"
   },
-  "_mf": "The_Estadio_Florencio_Sola_during_a_match_between_Banfield_and_Platense_(2023).jpg"
+  "_mf": "The_Estadio_Florencio_Sola_during_a_match_between_Banfield_and_Platense_(2023).jpg",
+  "_f": "The_Estadio_Florencio_Sola_during_a_match_between_Banfield_and_Platense_(2023).jpg"
  },
  "Estadio Eva Perón": {
   "article": "Estadio Eva Perón (Junín)",
@@ -2601,16 +2622,8 @@
   "_ovart": "Estadio Víctor Antonio Legrotaglie"
  },
  "Estadio Claudio Chiqui Tapia": {
-  "article": "Estadio Claudio Chiqui Tapia",
-  "file": "Estadio_barracas_central_1922.jpg",
-  "_ovart": "Estadio Claudio Chiqui Tapia",
-  "meta": {
-   "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Estadio_barracas_central_1922.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Estadio_barracas_central_1922.jpg",
-   "lic": "Public domain",
-   "art": "Unknown"
-  },
-  "_mf": "Estadio_barracas_central_1922.jpg"
+  "article": null,
+  "file": null
  },
  "Estadio Guillermo Laza": {
   "article": "Estadio Guillermo Laza",
@@ -2627,6 +2640,7 @@
    "lic": "CC BY-SA 4.0",
    "art": "Wikiscioli"
   },
-  "_mf": "Estadio_Único_Ciudad_de_La_Plata.jpg"
+  "_mf": "Estadio_Único_Ciudad_de_La_Plata.jpg",
+  "_f": "Estadio_Único_Ciudad_de_La_Plata.jpg"
  }
 }
