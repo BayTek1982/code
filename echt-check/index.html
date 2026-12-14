@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Echt-Check</title>
+<meta name="claude:search" content="Echt-Check prüft, ob ein Bild oder Video echt ist oder mit KI erstellt wurde. Man lädt ein Foto, einen Screenshot oder ein Video hoch und bekommt eine Ampel mit Begründung aus Metadaten, Content Credentials, Fehlerebenen-Analyse und einer KI-Bildanalyse. Dunkles App-Design, ähnlich einem Faktencheck- oder Deepfake-Detektor.">
+<meta name="description" content="Echt oder KI? Bild, Screenshot oder Video prüfen: Metadaten, Content Credentials, Fehlerebenen-Analyse und KI-Blick.">
+<meta name="theme-color" content="#0a0d12">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@600;800&display=swap" rel="stylesheet">
+<style>
+/* Kompass Dark – Echt-Check. Rot = KI-Spuren, Gold = unklar, Grün = spricht für echt */
+:root{color-scheme:dark;--bg:#0a0d12;--card:#0f1620;--card2:#0b1118;--line:#1b2532;--txt:#dfe6ef;--mut:#8b97a8;
+ --grn:#1fcf8f;--red:#f0605d;--gold:#f5c542;--blue:#4c9aff;--lila:#b388ff;
+ --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;--sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.55 var(--sans);overflow-x:clip;-webkit-tap-highlight-color:transparent}
+button,input{font:inherit;color:inherit}
+a{color:var(--blue)}
+[hidden]{display:none!important}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+header{padding:22px 0 8px;display:flex;align-items:center;gap:12px}
+.logo{width:42px;height:42px;flex:none}
+h1{font:800 clamp(30px,6vw,44px)/1.05 var(--sans);margin:0;letter-spacing:-.02em}
+h1 b{color:var(--grn);font-weight:800}
+.sub{color:var(--mut);margin:4px 0 0;font-size:15px}
+h2{font:700 22px/1.2 var(--sans);margin:0 0 12px}
+h3{font:700 17px/1.3 var(--sans);margin:0 0 6px}
+
+/* Ablagefläche */
+#drop{margin:16px 0 0;border:2px dashed #2a3a50;border-radius:22px;background:radial-gradient(120% 90% at 50% 0%,#13233a 0%,var(--card) 60%);
+ min-height:min(52vh,420px);display:grid;place-items:center;text-align:center;padding:28px 18px;transition:border-color .15s,background .15s}
+#drop.over{border-color:var(--grn);background:#0f2a22}
+.scan{width:min(180px,40vw);margin:0 auto 14px;display:block}
+#drop p{margin:0 auto;max-width:440px;color:var(--mut)}
+#drop strong{display:block;color:var(--txt);font-size:20px;margin-bottom:6px}
+.btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+.btn{min-height:46px;padding:0 18px;border-radius:12px;border:1px solid var(--line);background:#162131;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--txt)}
+.btn.pri{background:var(--grn);border-color:var(--grn);color:#04140d}
+.btn:focus-visible,summary:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.btn:disabled{opacity:.55;cursor:default}
+.klein{font-size:13px;color:var(--mut)}
+
+/* Ergebnis */
+#res{margin-top:22px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:16px;align-items:start}
+@media(max-width:680px){.top{grid-template-columns:minmax(0,1fr)}}
+.media{background:#05080c;border:1px solid var(--line);border-radius:18px;overflow:hidden;position:relative}
+.media img,.media video,.media canvas{display:block;width:100%;max-height:62vh;object-fit:contain;background:#05080c}
+.tabs{display:flex;gap:6px;padding:8px;border-top:1px solid var(--line);background:var(--card2)}
+.tabs button{flex:1;min-height:40px;border-radius:9px;border:1px solid var(--line);background:none;cursor:pointer;font-size:14px;font-weight:600;color:var(--mut)}
+.tabs button[aria-pressed=true]{background:#1a2738;color:var(--txt)}
+.ampel{border-radius:18px;padding:18px;border:1px solid var(--line);background:var(--card)}
+.ampel .lamp{display:flex;gap:7px;margin-bottom:12px}
+.ampel .lamp i{width:22px;height:22px;border-radius:50%;background:#1d2734}
+.ampel[data-l=rot] .lamp i:nth-child(1){background:var(--red);box-shadow:0 0 18px var(--red)}
+.ampel[data-l=gelb] .lamp i:nth-child(2){background:var(--gold);box-shadow:0 0 18px var(--gold)}
+.ampel[data-l=gruen] .lamp i:nth-child(3){background:var(--grn);box-shadow:0 0 18px var(--grn)}
+.ampel h2{font-size:clamp(24px,4.6vw,32px);line-height:1.1;margin-bottom:8px}
+.ampel[data-l=rot] h2{color:var(--red)}.ampel[data-l=gelb] h2{color:var(--gold)}.ampel[data-l=gruen] h2{color:var(--grn)}
+.ampel p{margin:0;color:#c3ccd8}
+.datei{font:600 13px/1.4 var(--mono);color:var(--mut);margin-top:12px;overflow-wrap:anywhere}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;margin-top:16px}
+ul.befund{list-style:none;margin:0;padding:0}
+ul.befund li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;padding:11px 0;border-top:1px solid var(--line)}
+ul.befund li:first-child{border-top:0;padding-top:2px}
+.dot{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font:800 14px/1 var(--mono);color:#0a0d12}
+.dot.rot{background:var(--red)}.dot.gelb{background:var(--gold)}.dot.gruen{background:var(--grn)}.dot.grau{background:#3a4656;color:var(--txt)}
+ul.befund b{display:block}
+ul.befund span{color:var(--mut);font-size:15px}
+.meta{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px;margin-top:12px}
+.meta div{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.meta small{display:block;color:var(--mut);font-size:13px}
+.meta code{font:600 14px/1.35 var(--mono);overflow-wrap:anywhere}
+
+/* KI-Blick */
+#ki .kopf{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.urteil{display:flex;align-items:center;gap:14px;margin-top:14px}
+.balken{flex:1;height:12px;border-radius:6px;background:linear-gradient(90deg,var(--grn),var(--gold),var(--red));position:relative}
+.balken i{position:absolute;top:-6px;width:4px;height:24px;border-radius:2px;background:#fff;box-shadow:0 0 0 2px #0a0d12;transform:translateX(-2px)}
+.skala{display:flex;justify-content:space-between;font-size:13px;color:var(--mut);margin-top:6px}
+#kiText{margin:12px 0 0}
+.lade{display:inline-block;width:16px;height:16px;border:2px solid #fff4;border-top-color:#fff;border-radius:50%;animation:dreh 1s linear infinite}
+@keyframes dreh{to{transform:rotate(360deg)}}
+
+.links{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+.links a{display:block;padding:12px 14px;border-radius:12px;background:var(--card2);border:1px solid var(--line);text-decoration:none;color:var(--txt)}
+.links a b{display:block}.links a span{font-size:14px;color:var(--mut)}
+.hinweis{background:#2a2410;border:1px solid #5a4a14;color:#f3e3a8;border-radius:14px;padding:14px 16px;margin-top:16px}
+.hinweis b{color:var(--gold)}
+
+/* Anleitungen */
+section.info{margin-top:34px}
+.zwei{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+ol.schritte{margin:8px 0 0;padding-left:22px}
+ol.schritte li{margin:5px 0}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-top:10px}
+summary{cursor:pointer;padding:14px 16px;font-weight:700;min-height:44px}
+details > div{padding:0 16px 14px}
+details ul{margin:0;padding-left:20px}details li{margin:5px 0}
+footer{margin:34px 0 40px;color:var(--mut);font-size:14px;border-top:1px solid var(--line);padding-top:16px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+ <svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#0f1620" stroke="#1fcf8f" stroke-width="3"/><path d="M15 24.5l6 6 12-13" fill="none" stroke="#1fcf8f" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ <div><h1>Echt<b>-</b>Check</h1><p class="sub">Echt oder KI? Bild, Screenshot oder Video prüfen.</p></div>
+</header>
+
+<div id="drop" tabindex="-1">
+ <div>
+  <svg class="scan" viewBox="0 0 200 130" aria-hidden="true">
+   <rect x="20" y="10" width="160" height="110" rx="12" fill="#0b1118" stroke="#2a3a50" stroke-width="2"/>
+   <path d="M20 96l42-38 30 26 22-18 66 54v0H32a12 12 0 0 1-12-12z" fill="#16324a"/>
+   <circle cx="138" cy="40" r="12" fill="#f5c542"/>
+   <path d="M8 30V14a6 6 0 0 1 6-6h16M170 8h16a6 6 0 0 1 6 6v16M192 100v16a6 6 0 0 1-6 6h-16M30 122H14a6 6 0 0 1-6-6v-16" fill="none" stroke="#1fcf8f" stroke-width="4" stroke-linecap="round"/>
+   <rect x="20" y="62" width="160" height="3" fill="#1fcf8f" opacity=".85"/>
+  </svg>
+  <strong>Bild oder Video hier ablegen</strong>
+  <p>Foto, Screenshot aus Instagram, TikTok oder YouTube, oder ein Video. Die Datei bleibt auf deinem Gerät, nur für den KI-Blick wird sie an Claude geschickt.</p>
+  <div class="btns">
+   <label class="btn pri" for="datei">Datei auswählen</label>
+   <button class="btn" id="einfuegen" type="button">Einfügen</button>
+  </div>
+  <input id="datei" type="file" accept="image/*,video/*" hidden>
+  <p class="klein" style="margin-top:12px">Tipp: Screenshot kopieren und hier mit Strg+V oder „Einfügen“ einsetzen.</p>
+ </div>
+</div>
+
+<div id="link" class="hinweis" hidden></div>
+
+<div id="res" hidden>
+ <div class="top">
+  <div class="media">
+   <div id="vorschau"></div>
+   <div class="tabs" id="tabs" hidden>
+    <button type="button" data-v="bild" aria-pressed="true">Original</button>
+    <button type="button" data-v="ela" aria-pressed="false">Fehlerebenen</button>
+   </div>
+  </div>
+  <div>
+   <div class="ampel" id="ampel"><div class="lamp"><i></i><i></i><i></i></div><h2 id="urteil"></h2><p id="urteilText"></p><div class="datei" id="dateiInfo"></div></div>
+   <p class="klein" id="elaInfo" hidden style="margin:10px 4px 0">Fehlerebenen: Bereiche, die viel heller leuchten als der Rest, wurden anders gespeichert und eventuell nachträglich eingefügt oder bearbeitet. Kanten und Schrift leuchten immer etwas.</p>
+  </div>
+ </div>
+
+ <div class="card" id="ki" hidden>
+  <div class="kopf"><h2 style="margin:0">KI-Blick</h2><button class="btn pri" id="kiStart" type="button">Mit Claude prüfen</button></div>
+  <p class="klein" style="margin:8px 0 0" id="kiHilfe">Claude schaut sich das Bild genau an: Hände, Schrift, Licht, Schatten, Physik, Logos und Hinweise wie „Mit KI erstellt“. Das ist eine Einschätzung, kein Beweis.</p>
+  <div id="kiErg" hidden>
+   <div class="urteil"><b id="kiWort" style="min-width:110px"></b><div class="balken"><i id="kiZeiger"></i></div></div>
+   <div class="skala"><span>echt</span><span>unklar</span><span>KI</span></div>
+   <p id="kiText"></p>
+   <ul class="befund" id="kiListe" style="margin-top:8px"></ul>
+   <p class="klein" id="kiTipp"></p>
+  </div>
+ </div>
+
+ <div class="card">
+  <h2>Was in der Datei steckt</h2>
+  <ul class="befund" id="befund"></ul>
+  <div class="meta" id="meta"></div>
+ </div>
+
+ <div class="card">
+  <h2>Weiter prüfen</h2>
+  <div class="links">
+   <a href="https://lens.google.com/" target="_blank" rel="noopener"><b>Google Lens</b><span>Woher stammt das Bild? Ältere Fundstellen zeigen die echte Quelle.</span></a>
+   <a href="https://tineye.com/" target="_blank" rel="noopener"><b>TinEye</b><span>Rückwärtssuche, sortiert nach dem ältesten Fund.</span></a>
+   <a href="https://contentcredentials.org/verify" target="_blank" rel="noopener"><b>Content Credentials</b><span>Zeigt die Herkunftsangaben (C2PA) der Originaldatei im Detail.</span></a>
+   <a href="https://gemini.google.com/" target="_blank" rel="noopener"><b>Gemini: SynthID</b><span>Bild hochladen und fragen: „Wurde das mit Google-KI erstellt?“</span></a>
+  </div>
+  <div class="btns" style="justify-content:flex-start">
+   <button class="btn" id="kopieren" type="button">Ergebnis kopieren</button>
+   <button class="btn" id="neu" type="button">Neues Bild prüfen</button>
+  </div>
+ </div>
+</div>
+
+<section class="info">
+ <h2>So kommt ein Bild aus Instagram oder YouTube hierher</h2>
+ <div class="zwei">
+  <div class="card" style="margin:0"><h3>Android</h3>
+   <ol class="schritte">
+    <li>Echt-Check einmal im Browser öffnen und über das Menü <b>„App installieren“</b> wählen.</li>
+    <li>Beim Swipen pausieren und einen <b>Screenshot</b> machen.</li>
+    <li>In der Vorschau auf <b>Teilen</b> tippen und <b>Echt-Check</b> wählen. Die Prüfung startet sofort.</li>
+   </ol></div>
+  <div class="card" style="margin:0"><h3>iPhone</h3>
+   <ol class="schritte">
+    <li>Echt-Check in Safari öffnen, dann <b>Teilen</b> und <b>„Zum Home-Bildschirm“</b>.</li>
+    <li>Beim Swipen pausieren und einen <b>Screenshot</b> machen.</li>
+    <li>Echt-Check öffnen, <b>Datei auswählen</b> und den letzten Screenshot wählen. Oder: Screenshot-Vorschau antippen, <b>Kopieren</b> und hier <b>Einfügen</b>.</li>
+   </ol></div>
+ </div>
+ <p class="klein">Links aus Instagram, TikTok oder YouTube kann keine Web-App öffnen, weil die Plattformen das sperren. Ein Screenshot oder eine Bildschirmaufnahme funktioniert immer. Bei Videos am besten 2–3 Screenshots von verschiedenen Stellen machen.</p>
+
+ <h2 style="margin-top:26px">Worauf du selbst achten kannst</h2>
+ <details><summary>Bei Bildern</summary><div><ul>
+  <li><b>Hände und Finger:</b> zu viele, verschmolzen, unnatürlich gebogen</li>
+  <li><b>Schrift:</b> Schilder, Etiketten und Nummernschilder mit Fantasie-Buchstaben</li>
+  <li><b>Licht und Schatten:</b> Schatten in verschiedene Richtungen, Spiegelungen passen nicht</li>
+  <li><b>Details:</b> Ohrringe ungleich, Brillenbügel verschwinden, Zähne als ein Block</li>
+  <li><b>Haut und Haare:</b> wie poliert, ohne Poren, Haare verschmelzen mit dem Hintergrund</li>
+  <li><b>Hintergrund:</b> Menschen ohne Gesichter, Gebäude mit unmöglicher Perspektive</li>
+ </ul></div></details>
+ <details><summary>Bei Videos</summary><div><ul>
+  <li><b>Gegenstände</b> verformen sich, tauchen auf oder verschwinden</li>
+  <li><b>Physik:</b> Wasser, Haare, Stoff und Rauch bewegen sich seltsam</li>
+  <li><b>Gesicht:</b> Lippen passen nicht zum Ton, Blick wirkt leer, wenig Blinzeln</li>
+  <li><b>Länge:</b> viele KI-Clips dauern nur 5–10 Sekunden, mit harten Schnitten dazwischen</li>
+  <li><b>Wasserzeichen:</b> Logos wie Sora, Veo, der Gemini-Stern oder „Meta AI“, oft halb weggeschnitten</li>
+ </ul></div></details>
+ <details><summary>Bei der Quelle</summary><div><ul>
+  <li>Hinweise der Plattform: <b>„KI-Info“</b> (Instagram) oder <b>„Veränderte oder synthetische Inhalte“</b> (YouTube)</li>
+  <li>Account neu, nur ähnliche Clips, keine echten Fotos der Person?</li>
+  <li>Berichten seriöse Medien über das Ereignis? Gibt es Aufnahmen aus anderen Blickwinkeln?</li>
+  <li>Soll das Bild dich wütend oder ängstlich machen? Dann besonders genau prüfen.</li>
+ </ul></div></details>
+</section>
+
+<footer>
+ Echt-Check sucht nach Spuren. Fehlen sie, ist ein Bild noch lange nicht echt: Screenshots, WhatsApp und Instagram löschen die meisten Daten. Umgekehrt können Metadaten gefälscht sein. Das Ergebnis ist eine Hilfe, kein Beweis.
+</footer>
+</div>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const latin = b => new TextDecoder("latin1").decode(b);
+let aktuell = null, kiBilder = [], bericht = "", urls = [];
+
+/* ---------- Metadaten lesen ---------- */
+function parseTiff(t){
+  if(t.length < 8) return null;
+  const le = t[0] === 0x49;
+  const dv = new DataView(t.buffer, t.byteOffset, t.byteLength);
+  const u16 = o => dv.getUint16(o, le), u32 = o => dv.getUint32(o, le);
+  const SZ = [0,1,1,2,4,8,1,1,2,4,8,4,8];
+  function ifd(off){
+    const r = {};
+    if(off + 2 > t.length) return r;
+    const n = u16(off);
+    for(let k = 0; k < n && k < 400; k++){
+      const p = off + 2 + k*12; if(p + 12 > t.length) break;
+      const tag = u16(p), type = u16(p+2), cnt = u32(p+4), sz = (SZ[type] || 1) * cnt;
+      const vo = sz > 4 ? u32(p+8) : p + 8;
+      if(vo + Math.min(sz, 64) > t.length) continue;
+      let v;
+      if(type === 2) v = latin(t.subarray(vo, vo + Math.min(cnt, 2000))).replace(/\0+$/, "").trim();
+      else if(type === 3) v = u16(vo);
+      else if(type === 4) v = u32(vo);
+      else if(type === 5 || type === 10){ const a = u32(vo), b = u32(vo+4); v = b ? a/b : 0; }
+      else if(type === 7) v = latin(t.subarray(vo, vo + Math.min(cnt, 400)));
+      else v = t[vo];
+      r[tag] = v;
+    }
+    return r;
+  }
+  try{
+    const i0 = ifd(u32(4));
+    const ex = i0[0x8769] ? ifd(i0[0x8769]) : {};
+    return {
+      make: i0[0x010F], model: i0[0x0110], software: i0[0x0131], datum: ex[0x9003] || i0[0x0132], kuenstler: i0[0x013B], copyright: i0[0x8298],
+      beschreibung: i0[0x010E], belichtung: ex[0x829A], blende: ex[0x829D], iso: ex[0x8827], brennweite: ex[0x920A], objektiv: ex[0xA434],
+      kommentar: (ex[0x9286] || "").replace(/^(ASCII|UNICODE)\0*/, "").replace(/\0/g, "").trim(), gps: !!i0[0x8825]
+    };
+  }catch(e){ return null; }
+}
+
+async function inflate(b){
+  try{ return await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream("deflate"))).text(); }
+  catch(e){ return ""; }
+}
+
+async function leseMeta(b, typ){
+  const m = {exif:null, xmp:"", c2pa:"", texte:[], format:"", roh:""};
+  const s4 = o => latin(b.subarray(o, o+4));
+  if(b[0] === 0xFF && b[1] === 0xD8){
+    m.format = "JPEG";
+    let i = 2;
+    while(i + 4 < b.length){
+      if(b[i] !== 0xFF){ i++; continue; }
+      const mk = b[i+1];
+      if(mk === 0xFF){ i++; continue; }
+      if(mk === 0xD9 || mk === 0xDA) break;
+      if((mk >= 0xD0 && mk <= 0xD7) || mk === 0x01){ i += 2; continue; }
+      const len = (b[i+2] << 8) | b[i+3], seg = b.subarray(i+4, i+2+len);
+      if(mk === 0xE1){
+        if(latin(seg.subarray(0,6)) === "Exif\0\0") m.exif = parseTiff(seg.subarray(6));
+        else if(latin(seg.subarray(0,40)).startsWith("http://ns.adobe.com/x")) m.xmp += latin(seg);
+      }
+      if(mk === 0xEB) m.c2pa += latin(seg);
+      if(mk === 0xFE) m.texte.push(["Kommentar", latin(seg)]);
+      i += 2 + len;
+    }
+  } else if(b[0] === 0x89 && s4(1).startsWith("PNG")){
+    m.format = "PNG";
+    const dv = new DataView(b.buffer, b.byteOffset, b.byteLength);
+    let i = 8;
+    while(i + 8 <= b.length){
+      const len = dv.getUint32(i), typ4 = s4(i+4), d = b.subarray(i+8, i+8+len);
+      if(typ4 === "tEXt"){ const z = d.indexOf(0); m.texte.push([latin(d.subarray(0,z)), latin(d.subarray(z+1))]); }
+      else if(typ4 === "zTXt"){ const z = d.indexOf(0); m.texte.push([latin(d.subarray(0,z)), await inflate(d.subarray(z+2))]); }
+      else if(typ4 === "iTXt"){
+        const z = d.indexOf(0), key = latin(d.subarray(0,z)), comp = d[z+1];
+        let p = z + 3; p = d.indexOf(0, p) + 1; p = d.indexOf(0, p) + 1;
+        const body = d.subarray(p);
+        const txt = comp ? await inflate(body) : new TextDecoder().decode(body);
+        if(/xmp/i.test(key)) m.xmp += txt; else m.texte.push([key, txt]);
+      }
+      else if(typ4 === "eXIf") m.exif = parseTiff(d);
+      else if(typ4 === "caBX") m.c2pa += latin(d);
+      if(typ4 === "IEND") break;
+      i += 12 + len;
+    }
+  } else if(s4(0) === "RIFF" && s4(8) === "WEBP"){
+    m.format = "WebP";
+    const dv = new DataView(b.buffer, b.byteOffset, b.byteLength);
+    let i = 12;
+    while(i + 8 <= b.length){
+      const id = s4(i), len = dv.getUint32(i+4, true), d = b.subarray(i+8, i+8+len);
+      if(id === "EXIF") m.exif = parseTiff(latin(d.subarray(0,6)) === "Exif\0\0" ? d.subarray(6) : d);
+      else if(id === "XMP ") m.xmp += new TextDecoder().decode(d);
+      else if(id === "C2PA") m.c2pa += latin(d);
+      i += 8 + len + (len & 1);
+    }
+  } else {
+    m.format = typ.startsWith("video") ? "Video" : (typ.split("/")[1] || "unbekannt").toUpperCase();
+  }
+  // Rohsuche: Anfang und Ende der Datei (bei Videos und HEIC stecken C2PA und Angaben dort)
+  const MB = 6 * 1024 * 1024;
+  m.roh = b.length <= 2*MB ? latin(b) : latin(b.subarray(0, MB)) + latin(b.subarray(b.length - MB));
+  if(!m.c2pa && /c2pa|jumb.{0,40}c2pa/i.test(m.roh)) m.c2pa = m.roh.match(/[\s\S]{0,200}c2pa[\s\S]{0,40000}/i)?.[0] || "c2pa";
+  return m;
+}
+
+/* Bekannte KI-Erzeuger: Name, Suchmuster */
+const KI = [
+  ["OpenAI / ChatGPT / DALL·E", /openai|chatgpt|dall[·\-\s]?e/i],
+  ["Sora", /\bsora\b/i],
+  ["Midjourney", /midjourney/i],
+  ["Google KI (Gemini, Imagen, Veo)", /made with google ai|google ai|\bimagen\b|\bveo\s?\d?\b|gemini/i],
+  ["Adobe Firefly", /firefly/i],
+  ["Stable Diffusion", /stable[\s\-_]?diffusion|automatic1111|sdxl|negative prompt|steps:\s*\d+.*sampler/i],
+  ["ComfyUI", /comfyui|"class_type"/i],
+  ["Flux", /\bflux(\.1|\s?(dev|pro|schnell))\b/i],
+  ["NovelAI", /novelai/i],
+  ["Leonardo", /leonardo\.ai|leonardo ai/i],
+  ["Ideogram", /ideogram/i],
+  ["Meta AI", /meta ai|imagined with ai/i],
+  ["Grok / xAI", /\bgrok\b|\bxai\b|aurora/i],
+  ["Runway", /runwayml|\brunway\b/i],
+  ["Kling", /\bkling\b|kuaishou/i],
+  ["Hailuo / MiniMax", /hailuo|minimax/i],
+  ["Pika", /pika labs|\bpika\b/i],
+  ["Luma", /luma ?ai|dream machine/i],
+  ["Higgsfield", /higgsfield/i],
+  ["Seedream / Seedance", /seedream|seedance|bytedance/i],
+  ["Krea", /krea\.ai|\bkrea\b/i],
+  ["Microsoft Designer / Copilot", /microsoft designer|bing image creator|copilot/i],
+  ["Canva KI", /canva.{0,30}(magic|ai)/i]
+];
+const LANG = [["OpenAI / Sora", /openai/i],["Midjourney", /midjourney/i],["Google KI", /made with google ai|google ai/i],["Adobe Firefly", /firefly/i],["Runway", /runwayml/i],["Kling", /kuaishou|kling ai/i],["Hailuo / MiniMax", /hailuo|minimax/i],["Higgsfield", /higgsfield/i],["Seedance", /seedance|seedream/i]];
+const KI_GROESSEN = new Set(["1024x1024","1024x1792","1792x1024","1024x1536","1536x1024","512x512","768x768","832x1216","1216x832","896x1152","1152x896","768x1344","1344x768","640x1536","1536x640","2048x2048","1536x1536","1456x816","816x1456","1232x928","928x1232","2016x1152","1152x2016"]);
+
+function bewerte(m, info){
+  const f = []; // [farbe, titel, text]
+  const metaText = [m.xmp, m.c2pa, ...m.texte.map(t => t.join(": ")), m.exif ? Object.values(m.exif).join(" ") : ""].join("\n");
+  const istVideo = info.typ.startsWith("video");
+  let rot = 0, gruen = 0;
+
+  // 1. Content Credentials
+  const kiQuelle = /trainedalgorithmicmedia|compositewithtrainedalgorithmicmedia|algorithmicmedia/i;
+  if(m.c2pa){
+    if(kiQuelle.test(m.c2pa) || kiQuelle.test(m.xmp)){
+      f.push(["rot","Content Credentials: „mit KI erzeugt“","Die Datei trägt eine Herkunftsangabe (C2PA), in der steht, dass der Inhalt von einer KI erzeugt oder mit KI verändert wurde."]); rot += 3;
+    } else {
+      const wer = (m.c2pa.match(/(Adobe Photoshop|Lightroom|Leica|Sony|Nikon|Canon|Google Pixel|Samsung|Truepic|Microsoft|LinkedIn|TikTok)/i) || [])[1];
+      f.push(["grau","Content Credentials gefunden","Die Datei hat eine Herkunftsangabe (C2PA)" + (wer ? ", vermutlich von " + wer : "") + ". Ein KI-Vermerk ist darin nicht zu sehen. Details zeigt contentcredentials.org/verify."]);
+    }
+  } else if(kiQuelle.test(m.xmp)){
+    f.push(["rot","Metadaten: „mit KI erzeugt“","In den XMP-Daten steht der Quellentyp „trainedAlgorithmicMedia“, also ein KI-erzeugtes Bild."]); rot += 3;
+  } else {
+    f.push(["grau","Keine Content Credentials","Das ist normal, die meisten Dateien haben keine. Screenshots und Social-Media-Downloads verlieren sie immer."]);
+  }
+
+  // 2. KI-Programme in den Metadaten
+  const treffer = new Set();
+  for(const [name, re] of KI) if(re.test(metaText)) treffer.add(name);
+  for(const [name, re] of LANG) if(re.test(m.roh) && ![...treffer].some(t => t.startsWith(name.split(" ")[0]))) treffer.add(name);
+  if(treffer.size){
+    f.push(["rot","KI-Programm genannt: " + [...treffer].join(", "),"Der Name eines KI-Generators steht in der Datei. Meist hat ihn das Programm beim Erstellen eingetragen."]); rot += 2;
+  }
+  const prompt = m.texte.find(([k, v]) => v.length > 20 && (/^(parameters|prompt|workflow|dream|sd-metadata|invokeai_metadata)$/i.test(k) || (/^(Description|Comment)$/i.test(k) && /steps|sampler|seed|cfg|prompt/i.test(v))));
+  if(prompt){
+    f.push(["rot","Prompt in der Datei gefunden","Im Feld „" + prompt[0] + "“ steht eine Bildbeschreibung oder KI-Einstellungen: „" + prompt[1].slice(0, 220).replace(/\s+/g, " ") + (prompt[1].length > 220 ? "…" : "") + "“"]); rot += 2;
+  }
+
+  // 3. Kameradaten
+  const e = m.exif || {};
+  const kamera = [e.make, e.model].filter(Boolean).join(" ");
+  const aufnahme = e.belichtung || e.blende || e.iso || e.brennweite;
+  const screenshot = /screenshot/i.test(e.kommentar || "") || /screenshot/i.test(m.xmp) || /screenshot/i.test(info.name)
+    || (m.format === "PNG" && !kamera && info.h / info.w > 1.9);
+  if(kamera && aufnahme){
+    f.push(["gruen","Kameradaten vorhanden: " + kamera,"Belichtung, Blende oder ISO sind gespeichert, wie bei einem echten Foto. Achtung: Diese Daten lassen sich fälschen, sie sind nur ein Hinweis."]); gruen += 2;
+  } else if(kamera){
+    f.push(["grau","Gerät genannt: " + kamera,"Es fehlen aber typische Aufnahmewerte wie Belichtung oder ISO."]); gruen += 1;
+  } else if(screenshot){
+    f.push(["grau","Das ist ein Screenshot","Dabei gehen alle Originaldaten verloren. Hier zählt nur, was man im Bild sieht: Nutze den KI-Blick und die Rückwärtssuche."]);
+  } else {
+    f.push(["grau","Keine Kameradaten","Typisch für Downloads aus WhatsApp, Instagram oder TikTok, aber auch für KI-Bilder. Allein kein Beweis."]);
+  }
+  if(e.software && !treffer.size) f.push(["grau","Software: " + e.software,"Mit diesem Programm wurde die Datei zuletzt gespeichert oder bearbeitet."]);
+  if(/photoshop|gimp|snapseed|picsart|facetune|lightroom|canva|capcut/i.test((e.software || "") + m.xmp) && !treffer.size)
+    f.push(["gelb","Bearbeitet","Die Datei wurde mit einem Bildbearbeitungsprogramm gespeichert. Das heißt nicht KI, aber das Bild ist nicht mehr im Originalzustand."]);
+
+  // 4. Bildgröße
+  if(!istVideo && KI_GROESSEN.has(info.w + "x" + info.h) && !kamera)
+    f.push(["gelb","Typische KI-Bildgröße: " + info.w + " × " + info.h,"Viele Generatoren liefern genau dieses Format. Ein schwacher Hinweis, denn auch Zuschnitte können so groß sein."]);
+
+  // 5. Video
+  if(istVideo){
+    if(info.dauer) f.push([info.dauer <= 10.5 ? "gelb" : "grau","Länge: " + info.dauer.toFixed(1) + " Sekunden", info.dauer <= 10.5 ? "Viele KI-Videos sind 5 bis 10 Sekunden lang. Allein kein Beweis." : "Längere Videos am Stück sind für KI noch schwieriger, aber möglich."]);
+    if(/lavf|ffmpeg/i.test(m.roh)) f.push(["grau","Mit FFmpeg gespeichert","Das Video wurde umgewandelt, zum Beispiel beim Herunterladen oder Schneiden. Originaldaten sind wahrscheinlich weg."]);
+    if(/com\.apple\.quicktime\.(make|model)|iphone|samsung|google pixel/i.test(m.roh.slice(0, 2e6)) && !rot) { f.push(["gruen","Handy-Kennung im Video","Die Datei enthält Angaben eines Smartphones. Ein Hinweis auf eine echte Aufnahme, aber kein Beweis."]); gruen += 1; }
+  }
+
+  let level, titel, text;
+  if(rot >= 2){ level = "rot"; titel = "KI-Spuren gefunden"; text = "In der Datei stehen klare Hinweise auf ein KI-Programm. Das Bild oder Video wurde sehr wahrscheinlich mit KI erstellt oder verändert."; }
+  else if(gruen >= 2){ level = "gruen"; titel = "Spricht eher für echt"; text = "Die Datei sieht aus wie eine Kameraaufnahme und hat keine KI-Spuren. Ganz sicher ist das nicht: Prüfe trotzdem die Quelle."; }
+  else { level = "gelb"; titel = "Keine klaren Spuren"; text = screenshot || !kamera ? "Die Datei verrät nichts Eindeutiges. Jetzt entscheiden das Bild selbst und die Quelle: Starte den KI-Blick und mach eine Rückwärtssuche." : "Es gibt Hinweise in beide Richtungen. Starte den KI-Blick und prüfe die Quelle."; }
+  return {f, level, titel, text};
+}
+
+/* ---------- Fehlerebenen-Analyse (ELA) ---------- */
+async function ela(img){
+  const w = img.naturalWidth, h = img.naturalHeight, k = Math.min(1, 1600 / Math.max(w, h));
+  const W = Math.round(w*k), H = Math.round(h*k);
+  const c = document.createElement("canvas"); c.width = W; c.height = H;
+  const x = c.getContext("2d", {willReadFrequently: true}); x.drawImage(img, 0, 0, W, H);
+  const a = x.getImageData(0, 0, W, H);
+  const blob = await new Promise(r => c.toBlob(r, "image/jpeg", 0.9));
+  const bmp = await createImageBitmap(blob); x.drawImage(bmp, 0, 0);
+  const bd = x.getImageData(0, 0, W, H), o = x.createImageData(W, H);
+  let max = 1;
+  for(let i = 0; i < a.data.length; i += 4){
+    const d = Math.abs(a.data[i]-bd.data[i]) + Math.abs(a.data[i+1]-bd.data[i+1]) + Math.abs(a.data[i+2]-bd.data[i+2]);
+    if(d > max) max = d;
+  }
+  const s = Math.min(30, 255 / max * 1.4);
+  for(let i = 0; i < a.data.length; i += 4){
+    o.data[i] = Math.min(255, Math.abs(a.data[i]-bd.data[i]) * s);
+    o.data[i+1] = Math.min(255, Math.abs(a.data[i+1]-bd.data[i+1]) * s);
+    o.data[i+2] = Math.min(255, Math.abs(a.data[i+2]-bd.data[i+2]) * s);
+    o.data[i+3] = 255;
+  }
+  x.putImageData(o, 0, 0);
+  return c;
+}
+
+/* Bild für Claude verkleinern */
+function alsJpeg(quelle, w, h){
+  const k = Math.min(1, 1568 / Math.max(w, h));
+  const c = document.createElement("canvas"); c.width = Math.round(w*k); c.height = Math.round(h*k);
+  c.getContext("2d").drawImage(quelle, 0, 0, c.width, c.height);
+  return new Promise(r => c.toBlob(r, "image/jpeg", 0.88));
+}
+
+function ladeBild(url){ return new Promise((ok, nein) => { const i = new Image(); i.onload = () => ok(i); i.onerror = nein; i.src = url; }); }
+function ladeVideo(url){
+  return new Promise((ok, nein) => {
+    const v = document.createElement("video"); v.muted = true; v.playsInline = true; v.preload = "auto"; v.controls = true;
+    v.onloadeddata = () => ok(v); v.onerror = nein; v.src = url;
+    setTimeout(() => nein(new Error("zeit")), 15000);
+  });
+}
+async function standbilder(v){
+  const out = [], d = v.duration || 0;
+  for(const p of d ? [0.12, 0.5, 0.88] : [0]){
+    await new Promise(r => { v.onseeked = r; v.currentTime = d * p; setTimeout(r, 2500); });
+    out.push(await alsJpeg(v, v.videoWidth, v.videoHeight));
+  }
+  v.currentTime = 0;
+  return out;
+}
+
+/* ---------- Prüfen ---------- */
+async function pruefe(file){
+  if(!file) return;
+  urls.forEach(URL.revokeObjectURL); urls = [];
+  aktuell = file; kiBilder = [];
+  $("#res").hidden = false; $("#kiErg").hidden = true; $("#tabs").hidden = true; $("#elaInfo").hidden = true;
+  $("#urteil").textContent = "Prüfe …"; $("#urteilText").textContent = ""; $("#ampel").dataset.l = "";
+  $("#befund").innerHTML = ""; $("#meta").innerHTML = "";
+  $("#res").scrollIntoView({behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth", block: "start"});
+
+  const typ = file.type || "", url = URL.createObjectURL(file); urls.push(url);
+  const info = {typ, name: file.name || "", w: 0, h: 0, dauer: 0};
+  const box = $("#vorschau"); box.innerHTML = "";
+  let elaCanvas = null;
+  try{
+    if(typ.startsWith("video")){
+      const v = await ladeVideo(url); box.append(v);
+      info.w = v.videoWidth; info.h = v.videoHeight; info.dauer = v.duration;
+      kiBilder = await standbilder(v);
+    } else {
+      const img = await ladeBild(url); img.alt = "Vorschau"; box.append(img);
+      info.w = img.naturalWidth; info.h = img.naturalHeight;
+      kiBilder = [await alsJpeg(img, info.w, info.h)];
+      elaCanvas = await ela(img); elaCanvas.hidden = true; box.append(elaCanvas);
+      $("#tabs").hidden = false; $("#tabs").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === "bild"));
+    }
+  }catch(e){
+    box.innerHTML = '<p style="padding:30px;color:var(--mut);text-align:center">Vorschau nicht möglich (Format wird von diesem Browser nicht angezeigt). Die Datei wird trotzdem geprüft.</p>';
+  }
+
+  const b = new Uint8Array(await file.arrayBuffer());
+  const m = await leseMeta(b, typ);
+  const r = bewerte(m, info);
+
+  $("#ampel").dataset.l = r.level; $("#urteil").textContent = r.titel; $("#urteilText").textContent = r.text;
+  $("#dateiInfo").textContent = [info.name || "eingefügtes Bild", m.format, info.w ? info.w + " × " + info.h : "", (file.size/1048576).toFixed(2) + " MB"].filter(Boolean).join(" · ");
+  const zeichen = {rot:"!", gelb:"?", gruen:"✓", grau:"i"};
+  $("#befund").innerHTML = r.f.map(([c, t, x]) => `<li><span class="dot ${c}" aria-hidden="true">${zeichen[c]}</span><div><b>${esc(t)}</b><span>${esc(x)}</span></div></li>`).join("");
+
+  const e = m.exif || {};
+  const felder = [["Kamera", [e.make, e.model].filter(Boolean).join(" ")], ["Objektiv", e.objektiv], ["Aufnahme", e.datum], ["Software", e.software],
+    ["Belichtung", e.belichtung ? (e.belichtung < 1 ? "1/" + Math.round(1/e.belichtung) : e.belichtung) + " s" : ""], ["Blende", e.blende ? "f/" + (+e.blende).toFixed(1) : ""],
+    ["ISO", e.iso], ["Brennweite", e.brennweite ? Math.round(e.brennweite) + " mm" : ""], ["GPS", e.gps ? "vorhanden" : ""], ["Urheber", e.kuenstler || e.copyright],
+    ["Dauer", info.dauer ? info.dauer.toFixed(1) + " s" : ""]].filter(([, v]) => v !== undefined && v !== "" && v !== null);
+  $("#meta").innerHTML = felder.map(([k, v]) => `<div><small>${esc(k)}</small><code>${esc(v)}</code></div>`).join("");
+
+  bericht = `Echt-Check: ${r.titel}\n${r.text}\n\n` + r.f.map(([, t, x]) => `• ${t}: ${x}`).join("\n");
+  aktuell.kontext = r.f.map(([, t]) => t).join("; ");
+  if(elaCanvas) $("#elaInfo").hidden = true;
+  if(kiVerfuegbar && kiBilder.length){ $("#ki").hidden = false; $("#kiStart").disabled = false; $("#kiStart").textContent = "Mit Claude prüfen"; }
+}
+
+/* ---------- KI-Blick mit Claude ---------- */
+let sample = null, kiVerfuegbar = false;
+if(window.claude && typeof window.claude.use === "function"){
+  window.claude.use("sample").then(async s => {
+    if(!s) return;
+    try{ const l = await s.limits(); if(!l || !l.images) return; }catch(e){ return; }
+    sample = s; kiVerfuegbar = true;
+    if(kiBilder.length){ $("#ki").hidden = false; }
+  }).catch(() => {});
+}
+
+const URTEIL = {ki:["KI", 92], eher_ki:["Eher KI", 72], unklar:["Unklar", 50], eher_echt:["Eher echt", 28], echt:["Echt", 8]};
+async function kiBlick(){
+  if(!sample || !kiBilder.length) return;
+  const btn = $("#kiStart"); btn.disabled = true; btn.innerHTML = '<span class="lade"></span> Claude schaut …';
+  const video = (aktuell.type || "").startsWith("video");
+  const prompt = `Du bist Experte für das Erkennen von KI-generierten Bildern und Videos (Deepfakes). ${video ? "Du siehst 3 Standbilder aus einem Video (Anfang, Mitte, Ende)." : "Du siehst ein Bild, eventuell einen Screenshot aus Instagram, TikTok oder YouTube."}
+Prüfe genau: Hände und Finger, Zähne, Augen und Spiegelungen darin, Ohren, Schmuck, Brillen, Text und Schrift, Logos, Licht und Schattenrichtung, Perspektive, Logik im Hintergrund, Haut- und Haarstruktur, wiederholte Muster, Physik${video ? ", Gleichbleiben von Personen und Gegenständen zwischen den Standbildern" : ""}. Achte auch auf sichtbare Wasserzeichen von KI-Tools (z. B. Sora, Veo, Gemini-Stern, Meta AI, Kling, Hailuo) und auf Plattform-Hinweise wie „KI-Info“, „Mit KI erstellt“, „AI info“ oder „Veränderte oder synthetische Inhalte“.
+Was die Datei-Analyse schon ergab: ${aktuell.kontext || "nichts"}.
+Sei ehrlich und vorsichtig: Moderne KI-Bilder können fehlerfrei sein. Wenn du es nicht erkennen kannst, wähle "unklar". Behaupte nichts, was du nicht im Bild siehst.
+Antworte NUR mit JSON, ohne weiteren Text:
+{"urteil":"ki"|"eher_ki"|"unklar"|"eher_echt"|"echt","sicherheit":0-100,"zusammenfassung":"1-2 einfache Sätze","hinweise":[{"art":"ki"|"echt"|"neutral","text":"konkrete Beobachtung mit Stelle im Bild"}],"naechster_schritt":"ein konkreter Tipp"}
+Höchstens 6 Hinweise. Alle Texte auf Deutsch, einfach und klar.`;
+  try{
+    let j;
+    const opts = {images: kiBilder, modelTier: "complex"};
+    try{ j = await sample.json(prompt, opts); }
+    catch(e){ if(e && (e.code === "not_granted" || e.code === "rate_limited")) throw e; const t = (await sample(prompt, opts)).text; j = JSON.parse(t.match(/\{[\s\S]*\}/)[0]); }
+    const u = URTEIL[j.urteil] || URTEIL.unklar;
+    $("#kiWort").textContent = u[0] + (j.sicherheit ? " · " + Math.round(j.sicherheit) + " %" : "");
+    $("#kiZeiger").style.left = u[1] + "%";
+    $("#kiText").textContent = j.zusammenfassung || "";
+    const farbe = {ki:"rot", echt:"gruen", neutral:"grau"}, z = {ki:"!", echt:"✓", neutral:"i"};
+    $("#kiListe").innerHTML = (j.hinweise || []).slice(0, 6).map(h => `<li><span class="dot ${farbe[h.art] || "grau"}" aria-hidden="true">${z[h.art] || "i"}</span><div><span style="color:var(--txt)">${esc(h.text)}</span></div></li>`).join("");
+    $("#kiTipp").textContent = j.naechster_schritt ? "Nächster Schritt: " + j.naechster_schritt : "";
+    $("#kiErg").hidden = false;
+    bericht += `\n\nKI-Blick (Claude): ${u[0]}${j.sicherheit ? " (" + Math.round(j.sicherheit) + " %)" : ""}\n${j.zusammenfassung || ""}\n` + (j.hinweise || []).map(h => "• " + h.text).join("\n");
+    btn.textContent = "Nochmal prüfen";
+  }catch(e){
+    if(e && e.code === "not_granted"){ $("#kiHilfe").textContent = "Der KI-Blick wurde nicht erlaubt. Die Datei-Prüfung oben funktioniert trotzdem."; btn.hidden = true; }
+    else if(e && e.code === "rate_limited") $("#kiHilfe").textContent = "Gerade zu viele Anfragen. Bitte in einer Minute nochmal versuchen.";
+    else $("#kiHilfe").textContent = "Der KI-Blick hat nicht geklappt. Bitte nochmal versuchen.";
+    btn.textContent = "Nochmal versuchen";
+  }
+  btn.disabled = false;
+}
+
+/* ---------- Bedienung ---------- */
+$("#datei").addEventListener("change", e => { pruefe(e.target.files[0]); e.target.value = ""; });
+$("#kiStart").addEventListener("click", kiBlick);
+$("#neu").addEventListener("click", () => { $("#res").hidden = true; window.scrollTo({top: 0}); $("#datei").click(); });
+$("#kopieren").addEventListener("click", async e => {
+  try{ await navigator.clipboard.writeText(bericht); e.target.textContent = "Kopiert ✓"; }catch(x){ e.target.textContent = "Kopieren nicht möglich"; }
+  setTimeout(() => e.target.textContent = "Ergebnis kopieren", 1800);
+});
+$("#tabs").addEventListener("click", e => {
+  const b = e.target.closest("button"); if(!b) return;
+  const ela = b.dataset.v === "ela";
+  $("#tabs").querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b));
+  const img = $("#vorschau img"), cv = $("#vorschau canvas");
+  if(img) img.hidden = ela; if(cv) cv.hidden = !ela; $("#elaInfo").hidden = !ela;
+});
+const drop = $("#drop");
+["dragenter","dragover"].forEach(t => drop.addEventListener(t, e => { e.preventDefault(); drop.classList.add("over"); }));
+["dragleave","drop"].forEach(t => drop.addEventListener(t, e => { e.preventDefault(); drop.classList.remove("over"); }));
+drop.addEventListener("drop", e => pruefe(e.dataTransfer.files[0]));
+document.addEventListener("paste", e => {
+  const f = [...(e.clipboardData?.files || [])].find(f => /^(image|video)\//.test(f.type));
+  if(f){ e.preventDefault(); pruefe(f); }
+});
+$("#einfuegen").addEventListener("click", async () => {
+  try{
+    const items = await navigator.clipboard.read();
+    for(const it of items){
+      const t = it.types.find(t => t.startsWith("image/"));
+      if(t){ const bl = await it.getType(t); return pruefe(new File([bl], "eingefuegt." + t.split("/")[1], {type: t})); }
+    }
+    zeigeHinweis("<b>Kein Bild in der Zwischenablage.</b> Screenshot antippen, „Kopieren“ wählen und nochmal auf „Einfügen“ tippen.");
+  }catch(e){
+    zeigeHinweis("<b>Einfügen per Knopf geht hier nicht.</b> Drücke Strg+V (am Computer) oder nutze „Datei auswählen“.");
+  }
+});
+function zeigeHinweis(html){ const l = $("#link"); l.innerHTML = html; l.hidden = false; }
+
+/* Geteilte Inhalte aus dem Teilen-Menü (installierte App) */
+async function geteilt(){
+  try{ if(!location.search.includes("geteilt") || !("caches" in window)) return; }catch(e){ return; }
+  try{
+    const c = await caches.open("echt-geteilt");
+    const r = await c.match("datei");
+    const t = await c.match("text");
+    if(r){
+      const bl = await r.blob(); const name = decodeURIComponent(r.headers.get("x-name") || "geteilt");
+      await c.delete("datei"); pruefe(new File([bl], name, {type: bl.type}));
+    } else if(t){
+      const j = await t.json(); await c.delete("text");
+      const link = [j.url, j.text, j.title].filter(Boolean).join(" ");
+      const plattform = (link.match(/instagram|tiktok|youtu|facebook|threads|x\.com|twitter/i) || [""])[0];
+      zeigeHinweis(`<b>Link empfangen${plattform ? " (" + esc(plattform.replace("youtu", "YouTube")) + ")" : ""}.</b> Videos und Bilder hinter Links kann Echt-Check nicht laden, weil die Plattformen das sperren. So geht es: Pausieren, <b>Screenshot</b> machen und den Screenshot über <b>Teilen → Echt-Check</b> schicken.`);
+    }
+    history.replaceState(null, "", location.pathname);
+  }catch(e){}
+}
+geteilt();
+
+try{ if("serviceWorker" in navigator && location.protocol === "https:" && window.top === window) navigator.serviceWorker.register("sw.js").catch(() => {}); }catch(e){}
+}
+</script>
+</body>
+</html>
