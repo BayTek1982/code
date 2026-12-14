@@ -1,0 +1,51 @@
+# Baut die Webseiten-Version für stadien.kompassapps.de in den Ordner, der als Argument kommt
+import sys,shutil,pathlib,json
+from PIL import Image,ImageDraw
+SRC=pathlib.Path(__file__).parent.parent
+OUT=pathlib.Path(sys.argv[1])
+(OUT/'icons').mkdir(parents=True,exist_ok=True)
+h=open(SRC/'index.html').read()
+head='''<meta name="theme-color" content="#0a0d12">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+'''
+h=h.replace('<link rel="preconnect"',head+'<link rel="preconnect"',1)
+h=h.replace('</body>','<script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script>\n</body>',1)
+open(OUT/'index.html','w').write(h)
+if (SRC/'img').exists():
+    shutil.rmtree(OUT/'img',ignore_errors=True);shutil.copytree(SRC/'img',OUT/'img')
+def icon(n,pad=0.0):
+    S=n*4;im=Image.new('RGB',(S,S),'#0a0d12');d=ImageDraw.Draw(im)
+    m=S*(0.12+pad);d.ellipse([m,m*1.35,S-m,S-m*1.35],fill='#1b212c',outline='#4c9aff',width=int(S*.045))
+    p=S*(0.27+pad*.8);d.rectangle([p,S*.38,S-p,S*.62],fill='#2a6fdb')
+    w=int(S*.012)or 1
+    d.rectangle([p,S*.38,S-p,S*.62],outline='#eef2f7',width=w)
+    d.line([S/2,S*.38,S/2,S*.62],fill='#eef2f7',width=w)
+    r=S*.05;d.ellipse([S/2-r,S/2-r,S/2+r,S/2+r],outline='#eef2f7',width=w)
+    for x,y in [(.14,.16),(.86,.16),(.14,.84),(.86,.84)]:
+        q=S*.035;d.ellipse([S*x-q,S*y-q,S*x+q,S*y+q],fill='#f5c542')
+    im.resize((n,n),Image.LANCZOS).save(OUT/'icons'/f'icon-{n}.png')
+icon(180);icon(192);icon(512)
+im=Image.open(OUT/'icons'/'icon-512.png');bg=Image.new('RGB',(512,512),'#0a0d12');bg.paste(im.resize((400,400),Image.LANCZOS),(56,56));bg.save(OUT/'icons'/'icon-maskable-512.png')
+json.dump({"name":"Stadien der ersten Ligen","short_name":"Stadien","description":"Alle Stadien der ersten Ligen und Nationalstadien in Deutschland, der Türkei, England, Spanien, Italien und Frankreich","lang":"de","start_url":"./","scope":"./","display":"standalone","background_color":"#0a0d12","theme_color":"#0a0d12",
+ "icons":[{"src":"icons/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icons/icon-512.png","sizes":"512x512","type":"image/png"},{"src":"icons/icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]},open(OUT/'manifest.webmanifest','w'),ensure_ascii=False,indent=1)
+open(OUT/'sw.js','w').write('''// Stadien-App: eigene Dateien frisch aus dem Netz, ohne Netz aus dem Speicher; Fotos und Schriften aus dem Speicher
+const CACHE="stadien-v1";
+const FILES=["./","index.html","manifest.webmanifest","icons/icon-192.png","icons/icon-512.png"];
+self.addEventListener("install",e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())));
+self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+self.addEventListener("fetch",e=>{
+  if(e.request.method!=="GET")return;
+  const u=new URL(e.request.url);
+  const fest=(u.origin===location.origin&&u.pathname.includes("/img/"))||u.hostname==="fonts.gstatic.com"||u.hostname==="fonts.googleapis.com";
+  if(fest){e.respondWith(caches.open(CACHE).then(c=>c.match(e.request).then(hit=>hit||fetch(e.request).then(r=>{if(r.ok)c.put(e.request,r.clone());return r;}))));return;}
+  if(u.origin===location.origin){
+    e.respondWith(fetch(e.request,{cache:"no-cache"}).then(r=>{if(r.ok){const k=r.clone();caches.open(CACHE).then(c=>c.put(e.request,k));}return r;})
+      .catch(()=>caches.match(e.request,{ignoreSearch:true}).then(r=>r||caches.match("index.html"))));
+  }
+});
+''')
+open(OUT/'CNAME','w').write('stadien.kompassapps.de\n')
+open(OUT/'README.md','w').write('# Stadien der ersten Ligen\n\nhttps://stadien.kompassapps.de\n\nQuelle und Werkzeuge: Repo `code`, Ordner `stadien/`. Diese Seite wird mit `stadien/tools/web.py` erzeugt.\n\nFotos: Wikimedia Commons, Urheber und Lizenz im Steckbrief jedes Stadions.\n')
+print('web ok')
