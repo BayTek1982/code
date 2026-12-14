@@ -20,8 +20,11 @@ KZ_BAR="<div class=\"wrap\" style=\"display:flex;justify-content:space-between;a
 h=h.replace('<head>','<head>'+KZ_HEAD,1).replace('</head>',KZ_CSS+'\n</head>',1).replace('<header>','<header>'+KZ_BAR,1)
 h=h.replace('</body>','<script src="kompass-farben.js"></script>\n</body>',1)
 open(OUT/'index.html','w').write(h)
-if (SRC/'img').exists():
-    shutil.rmtree(OUT/'img',ignore_errors=True);shutil.copytree(SRC/'img',OUT/'img')
+# nur Fotos kopieren, die mit Urheber und Lizenz eingebaut sind
+shutil.rmtree(OUT/'img',ignore_errors=True);(OUT/'img').mkdir()
+_pj=pathlib.Path(__file__).parent/'photos.json'
+for _v in (json.load(open(_pj)).values() if _pj.exists() else []):
+    shutil.copy(SRC/_v[0],OUT/_v[0])
 def icon(n,pad=0.0):
     S=n*4;im=Image.new('RGB',(S,S),'#0a0d12');d=ImageDraw.Draw(im)
     m=S*(0.12+pad);d.ellipse([m,m*1.35,S-m,S-m*1.35],fill='#1b212c',outline='#4c9aff',width=int(S*.045))
