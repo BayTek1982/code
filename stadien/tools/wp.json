@@ -276,7 +276,8 @@
  },
  "El Sardinero": {
   "article": "El Sardinero",
-  "file": "Estadio_El_Sardinero.jpg"
+  "file": "Estadio_El_Sardinero.jpg",
+  "_f": "Estadio_El_Sardinero.jpg"
  },
  "Abanca-Riazor": {
   "article": "Estadio Riazor",
@@ -370,135 +371,168 @@
  },
  "Benito Stirpe": {
   "article": "Stadio Benito Stirpe",
-  "file": "Stadio_Benito_Stirpe_in_notturna.JPG"
+  "file": "Stadio_Benito_Stirpe_in_notturna.JPG",
+  "_f": "Stadio_Benito_Stirpe_in_notturna.JPG"
  },
  "U-Power Stadium": {
   "article": "Stadio Brianteo",
-  "file": "Stadio_Brianteo_2024_(cropped).jpg"
+  "file": "Stadio_Brianteo_2024_(cropped).jpg",
+  "_f": "Stadio_Brianteo_2024_(cropped).jpg"
  },
  "Parc des Princes": {
   "article": "Parc des Princes",
-  "file": "Paris_Parc_des_Princes_1.jpg"
+  "file": "Paris_Parc_des_Princes_1.jpg",
+  "_f": "Paris_Parc_des_Princes_1.jpg"
  },
  "Orange Vélodrome": {
   "article": "Stade Vélodrome",
-  "file": "Stade_Vélodrome_en_novembre_2021_(1).jpg"
+  "file": "Stade_Vélodrome_en_novembre_2021_(1).jpg",
+  "_f": "Stade_Vélodrome_en_novembre_2021_(1).jpg"
  },
  "Groupama Stadium": {
   "article": "Parc Olympique Lyonnais",
-  "file": "Olympique_lyonnais_-_Stade_rennais,_demi-finale_de_Coupe_de_France_2019.jpg"
+  "file": "Olympique_lyonnais_-_Stade_rennais,_demi-finale_de_Coupe_de_France_2019.jpg",
+  "_f": "Olympique_lyonnais_-_Stade_rennais,_demi-finale_de_Coupe_de_France_2019.jpg"
  },
  "Stade Louis-II": {
   "article": "Stade Louis II",
-  "file": "Panoramio_-_V&A_Dudush_-_stade_Louis_II.jpg"
+  "file": "Panoramio_-_V&A_Dudush_-_stade_Louis_II.jpg",
+  "_f": "Panoramio_-_V&A_Dudush_-_stade_Louis_II.jpg"
  },
  "Decathlon Arena – Stade Pierre-Mauroy": {
   "article": "Stade Pierre-Mauroy",
-  "file": "Lille_vs_PSG_2019_-_Stade_Pierre_Mauroy.jpg"
+  "file": "Lille_vs_PSG_2019_-_Stade_Pierre_Mauroy.jpg",
+  "_f": "Lille_vs_PSG_2019_-_Stade_Pierre_Mauroy.jpg"
  },
  "Stade Bollaert-Delelis": {
   "article": "Stade Bollaert-Delelis",
-  "file": "Bollaert_vu_depuis_le_terril_du_11-19.JPG"
+  "file": "Bollaert_vu_depuis_le_terril_du_11-19.JPG",
+  "_f": "Bollaert_vu_depuis_le_terril_du_11-19.JPG"
  },
  "Allianz Riviera": {
   "article": "Allianz Riviera",
-  "file": "Allianzcoupdenvoi.jpg"
+  "file": "Allianzcoupdenvoi.jpg",
+  "_f": "Allianzcoupdenvoi.jpg"
  },
  "Roazhon Park": {
   "article": "Roazhon Park",
-  "file": "Roazhon_Park_20190814.jpg"
+  "file": "Roazhon_Park_20190814.jpg",
+  "_f": "Roazhon_Park_20190814.jpg"
  },
  "Stade de la Meinau": {
   "article": "Stade de la Meinau",
-  "file": "La_Meinau_en_National.jpg"
+  "file": "La_Meinau_en_National.jpg",
+  "_f": "La_Meinau_en_National.jpg"
  },
  "Stade Francis-Le Blé": {
   "article": "Stade Francis-Le Blé",
-  "file": "Vue_panoramique_du_stade_depuis_tribune_Eurodif.jpg"
+  "file": "Vue_panoramique_du_stade_depuis_tribune_Eurodif.jpg",
+  "_f": "Vue_panoramique_du_stade_depuis_tribune_Eurodif.jpg"
  },
  "Stadium de Toulouse": {
   "article": "Stadium de Toulouse",
-  "file": "Stadium-Lory.jpg"
+  "file": "Stadium-Lory.jpg",
+  "_f": "Stadium-Lory.jpg"
  },
  "Stade de l’Abbé-Deschamps": {
   "article": "Stade de l'Abbé-Deschamps",
-  "file": "Auxerre_-_Stade_Abbé-Deschamps_(31).JPG"
+  "file": "Auxerre_-_Stade_Abbé-Deschamps_(31).JPG",
+  "_f": "Auxerre_-_Stade_Abbé-Deschamps_(31).JPG"
  },
  "Stade Raymond-Kopa": {
   "article": "Stade Raymond Kopa",
-  "file": "Stade_Jean_Bouin_Angers_2.JPG"
+  "file": "Stade_Jean_Bouin_Angers_2.JPG",
+  "_f": "Stade_Jean_Bouin_Angers_2.JPG"
  },
  "Stade Océane": {
   "article": "Stade Océane",
-  "file": "Brésil_Ghana_au_Havre.jpg"
+  "file": "Brésil_Ghana_au_Havre.jpg",
+  "_f": "Brésil_Ghana_au_Havre.jpg"
  },
  "Stade du Moustoir": {
   "article": "Stade du Moustoir",
-  "file": "Stade_du_Moustoir.jpg"
+  "file": "Stade_du_Moustoir.jpg",
+  "_f": "Stade_du_Moustoir.jpg"
  },
  "Stade Jean-Bouin": {
   "article": "Stade Jean-Bouin (Paris)",
-  "file": "Paris_Stade_Jean-Bouin_(cropped).jpg"
+  "file": "Paris_Stade_Jean-Bouin_(cropped).jpg",
+  "_f": "Paris_Stade_Jean-Bouin_(cropped).jpg"
  },
  "Stade de l’Aube": {
   "article": "Stade de l'Aube",
-  "file": "Stade_de_l'Aube.jpg"
+  "file": "Stade_de_l'Aube.jpg",
+  "_f": "Stade_de_l'Aube.jpg"
  },
  "MMArena": {
   "article": "Stade Marie-Marvingt",
-  "file": "Le_mans_fc_laval.jpg"
+  "file": "Le_mans_fc_laval.jpg",
+  "_f": "Le_mans_fc_laval.jpg"
  },
  "RAMS Park": {
   "article": "Rams Park",
-  "file": "Rams_Park_iç_görünüm_2025.jpg"
+  "file": "Rams_Park_iç_görünüm_2025.jpg",
+  "_f": "Rams_Park_iç_görünüm_2025.jpg"
  },
  "Chobani Stadyumu Fenerbahçe Şükrü Saracoğlu": {
   "article": "Şükrü Saracoğlu Stadium",
-  "file": "Sukrusaracoglu.jpg"
+  "file": "Sukrusaracoglu.jpg",
+  "_f": "Sukrusaracoglu.jpg"
  },
  "Tüpraş Stadyumu": {
   "article": "Beşiktaş Stadium",
-  "file": "Tüpraş_Stadyumu_20231011_2.jpg"
+  "file": "Tüpraş_Stadyumu_20231011_2.jpg",
+  "_f": "Tüpraş_Stadyumu_20231011_2.jpg"
  },
  "Papara Park": {
   "article": "Şenol Güneş Sports Complex",
-  "file": "Trabzonspor_vs_Karagümrük,_15.04.2022.jpg"
+  "file": "Trabzonspor_vs_Karagümrük,_15.04.2022.jpg",
+  "_f": "Trabzonspor_vs_Karagümrük,_15.04.2022.jpg"
  },
  "Başakşehir Fatih Terim Stadyumu": {
   "article": "Başakşehir Fatih Terim Stadium",
-  "file": "Greece_vs_Turkey_(0-3),_17_November_2015,_3.jpg"
+  "file": "Greece_vs_Turkey_(0-3),_17_November_2015,_3.jpg",
+  "_f": "Greece_vs_Turkey_(0-3),_17_November_2015,_3.jpg"
  },
  "Samsun 19 Mayıs Stadyumu": {
   "article": "Samsun 19 May Stadium",
-  "file": "Samsun_19_Mayıs_Stadyumu_(cropped).jpg"
+  "file": "Samsun_19_Mayıs_Stadyumu_(cropped).jpg",
+  "_f": "Samsun_19_Mayıs_Stadyumu_(cropped).jpg"
  },
  "Gürsel Aksel Stadyumu": {
   "article": "Gürsel Aksel Stadium",
-  "file": "Göztepe_Stadyumu.jpg"
+  "file": "Göztepe_Stadyumu.jpg",
+  "_f": "Göztepe_Stadyumu.jpg"
  },
  "Recep Tayyip Erdoğan Stadyumu": {
   "article": "Recep Tayyip Erdoğan Stadium",
-  "file": "Kasımpaşa_Stadyumu.jpg"
+  "file": "Kasımpaşa_Stadyumu.jpg",
+  "_f": "Kasımpaşa_Stadyumu.jpg"
  },
  "Kocaeli Stadyumu": {
   "article": "Kocaeli Stadium",
-  "file": "Kocaeli_Stadium.jpg"
+  "file": "Kocaeli_Stadium.jpg",
+  "_f": "Kocaeli_Stadium.jpg"
  },
  "Eryaman Stadyumu": {
   "article": "Eryaman Stadium",
-  "file": "Ankara_Eryaman_Stadyumu4.jpg"
+  "file": "Ankara_Eryaman_Stadyumu4.jpg",
+  "_f": "Ankara_Eryaman_Stadyumu4.jpg"
  },
  "Konya Büyükşehir Stadyumu": {
   "article": "Konya Metropolitan Municipality Stadium",
-  "file": "TORKU_ARENA_-_panoramio.jpg"
+  "file": "TORKU_ARENA_-_panoramio.jpg",
+  "_f": "TORKU_ARENA_-_panoramio.jpg"
  },
  "Alanya Oba Stadyumu": {
   "article": "Alanya Oba Stadium",
-  "file": "Bahçeşehir_Okulları_Stadyumu_–_Dış_manzara.png"
+  "file": "Bahçeşehir_Okulları_Stadyumu_–_Dış_manzara.png",
+  "_f": "Bahçeşehir_Okulları_Stadyumu_–_Dış_manzara.png"
  },
  "Gaziantep Stadyumu": {
   "article": "Gaziantep Stadium",
-  "file": "Kalyon_Arena_(Gaziantep).jpg"
+  "file": "Kalyon_Arena_(Gaziantep).jpg",
+  "_f": "Kalyon_Arena_(Gaziantep).jpg"
  },
  "Çaykur Didi Stadyumu": {
   "article": null,
@@ -506,11 +540,13 @@
  },
  "Kazım Karabekir Stadyumu": {
   "article": "Kazım Karabekir Stadium",
-  "file": "Galatasaray-FB_Skupa.jpg"
+  "file": "Galatasaray-FB_Skupa.jpg",
+  "_f": "Galatasaray-FB_Skupa.jpg"
  },
  "Diyarbakır Stadyumu": {
   "article": "Diyarbakır Stadium",
-  "file": "Diyarbekirspor-Eskisehirspor1.jpg"
+  "file": "Diyarbekirspor-Eskisehirspor1.jpg",
+  "_f": "Diyarbekirspor-Eskisehirspor1.jpg"
  },
  "Çorum Şehir Stadyumu": {
   "article": "Çorum City Stadium",
@@ -518,26 +554,32 @@
  },
  "Olympiastadion Berlin": {
   "article": "Olympiastadion (Berlin)",
-  "file": "Olympiastadion_Berlin_2015.jpg"
+  "file": "Olympiastadion_Berlin_2015.jpg",
+  "_f": "Olympiastadion_Berlin_2015.jpg"
  },
  "Olympiastadion München": {
   "article": "Olympiastadion (Munich)",
-  "file": "2022-08-21_Olympiapark_München_by_Sandro_Halank–025.jpg"
+  "file": "2022-08-21_Olympiapark_München_by_Sandro_Halank–025.jpg",
+  "_f": "2022-08-21_Olympiapark_München_by_Sandro_Halank–025.jpg"
  },
  "Atatürk Olimpiyat Stadı": {
   "article": "Atatürk Olympic Stadium",
-  "file": "Istanbul_Atatürk_Olympic_Stadium_1.jpg"
+  "file": "Istanbul_Atatürk_Olympic_Stadium_1.jpg",
+  "_f": "Istanbul_Atatürk_Olympic_Stadium_1.jpg"
  },
  "Wembley Stadium": {
   "article": "Wembley Stadium",
-  "file": "London_Wembley.jpg"
+  "file": "London_Wembley.jpg",
+  "_f": "London_Wembley.jpg"
  },
  "Estadi Olímpic Lluís Companys": {
   "article": "Estadi Olímpic Lluís Companys",
-  "file": "BCN-EstadiOlimpic-4860.jpg"
+  "file": "BCN-EstadiOlimpic-4860.jpg",
+  "_f": "BCN-EstadiOlimpic-4860.jpg"
  },
  "Stade de France": {
   "article": "Stade de France",
-  "file": "France-Islande_Stade_de_France_03.jpg"
+  "file": "France-Islande_Stade_de_France_03.jpg",
+  "_f": "France-Islande_Stade_de_France_03.jpg"
  }
 }
