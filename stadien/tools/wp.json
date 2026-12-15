@@ -2645,386 +2645,1145 @@
  },
  "Allianz Stadion": {
   "article": "Allianz Stadion",
-  "file": null
+  "file": "Vienna_allianz_stadion.jpg",
+  "_ovart": "Allianz Stadion",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Vienna_allianz_stadion.jpg/960px-Vienna_allianz_stadion.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vienna_allianz_stadion.jpg",
+   "lic": "CC BY-SA 3.0 de",
+   "art": "Arne Müseler"
+  },
+  "_mf": "Vienna_allianz_stadion.jpg",
+  "_f": "Vienna_allianz_stadion.jpg"
  },
  "Generali Arena": {
   "article": "Generali Arena (Vienna)",
-  "file": null
+  "file": "20180713_Generali_Arena_174704319.jpg",
+  "_ovart": "Generali Arena (Vienna)",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/20180713_Generali_Arena_174704319.jpg/960px-20180713_Generali_Arena_174704319.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20180713_Generali_Arena_174704319.jpg",
+   "lic": "CC BY-SA 3.0 at",
+   "art": "Ailura"
+  },
+  "_mf": "20180713_Generali_Arena_174704319.jpg",
+  "_f": "20180713_Generali_Arena_174704319.jpg"
  },
  "Merkur-Arena": {
   "article": "Liebenauer Stadium",
-  "file": null
+  "file": "UPC-Arena_Front_New.jpg",
+  "_ovart": "Liebenauer Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/UPC-Arena_Front_New.jpg/960px-UPC-Arena_Front_New.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:UPC-Arena_Front_New.jpg",
+   "lic": "CC BY 3.0",
+   "art": "Jacktd (talk)"
+  },
+  "_mf": "UPC-Arena_Front_New.jpg",
+  "_f": "UPC-Arena_Front_New.jpg"
  },
  "Raiffeisen Arena": {
   "article": "Raiffeisen Arena (Linz)",
-  "file": null
+  "file": "Raiffeisen-Arena_Linz_01.jpg",
+  "_ovart": "Raiffeisen Arena (Linz)",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Raiffeisen-Arena_Linz_01.jpg/960px-Raiffeisen-Arena_Linz_01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Raiffeisen-Arena_Linz_01.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Werner100359"
+  },
+  "_mf": "Raiffeisen-Arena_Linz_01.jpg",
+  "_f": "Raiffeisen-Arena_Linz_01.jpg"
  },
  "Stadion Schnabelholz": {
   "article": "Stadion Schnabelholz",
-  "file": null
+  "file": "CashpointArenaAltach.JPG",
+  "_ovart": "Stadion Schnabelholz",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/CashpointArenaAltach.JPG/960px-CashpointArenaAltach.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:CashpointArenaAltach.JPG",
+   "lic": "CC BY-SA 2.5",
+   "art": "böhringer friedrich"
+  },
+  "_mf": "CashpointArenaAltach.JPG",
+  "_f": "CashpointArenaAltach.JPG"
  },
  "Keine Sorgen Arena": {
   "article": "Josko Arena",
-  "file": null
+  "file": "SVR_FCB_Auswaertsfansektor.JPG",
+  "_ovart": "Josko Arena",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/ff/SVR_FCB_Auswaertsfansektor.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:SVR_FCB_Auswaertsfansektor.JPG",
+   "lic": "CC BY-SA 3.0",
+   "art": "Lobi"
+  },
+  "_mf": "SVR_FCB_Auswaertsfansektor.JPG",
+  "_f": "SVR_FCB_Auswaertsfansektor.JPG"
  },
  "Profertil Arena Hartberg": {
   "article": "Stadion Hartberg",
-  "file": null
+  "file": "TSV_Hartberg_vs_SKN_St._Pölten_(02).jpg",
+  "_ovart": "Stadion Hartberg",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/TSV_Hartberg_vs_SKN_St._P%C3%B6lten_%2802%29.jpg/960px-TSV_Hartberg_vs_SKN_St._P%C3%B6lten_%2802%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:TSV_Hartberg_vs_SKN_St._P%C3%B6lten_(02).jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "XaviYuahanda"
+  },
+  "_mf": "TSV_Hartberg_vs_SKN_St._Pölten_(02).jpg",
+  "_f": "TSV_Hartberg_vs_SKN_St._Pölten_(02).jpg"
  },
  "Lavanttal-Arena": {
   "article": "Lavanttal-Arena",
-  "file": null
+  "file": "Lavanttal_Arena.jpg",
+  "_ovart": "Lavanttal-Arena",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Lavanttal_Arena.jpg/960px-Lavanttal_Arena.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lavanttal_Arena.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Thomas.waltl"
+  },
+  "_mf": "Lavanttal_Arena.jpg",
+  "_f": "Lavanttal_Arena.jpg"
  },
  "Tivoli Stadion Tirol": {
   "article": "Tivoli Stadion Tirol",
-  "file": null
+  "file": "Innsbruck_-_Tivoli_Stadion1.jpg",
+  "_ovart": "Tivoli Stadion Tirol",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Innsbruck_-_Tivoli_Stadion1.jpg/960px-Innsbruck_-_Tivoli_Stadion1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Innsbruck_-_Tivoli_Stadion1.jpg",
+   "lic": "FAL",
+   "art": "Taxiarchos228"
+  },
+  "_mf": "Innsbruck_-_Tivoli_Stadion1.jpg",
+  "_f": "Innsbruck_-_Tivoli_Stadion1.jpg"
  },
  "Sun Minimeal Arena": {
   "article": "Reichshofstadion",
-  "file": null
+  "file": "Planet_Pure_Stadion_02.jpg",
+  "_ovart": "Reichshofstadion",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Planet_Pure_Stadion_02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Planet_Pure_Stadion_02.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "XaviYuahanda"
+  },
+  "_mf": "Planet_Pure_Stadion_02.jpg",
+  "_f": "Planet_Pure_Stadion_02.jpg"
  },
  "St. Jakob-Park": {
   "article": "St. Jakob-Park",
-  "file": null
+  "file": "StJakobParkB.JPG",
+  "_ovart": "St. Jakob-Park",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/StJakobParkB.JPG/960px-StJakobParkB.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:StJakobParkB.JPG",
+   "lic": "CC BY 3.0",
+   "art": "Sven Scharr"
+  },
+  "_mf": "StJakobParkB.JPG",
+  "_f": "StJakobParkB.JPG"
  },
  "Stadion Wankdorf": {
   "article": "Stadion Wankdorf",
-  "file": null
+  "file": "Stadedesuiss2.jpg",
+  "_ovart": "Stadion Wankdorf",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/38/Stadedesuiss2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stadedesuiss2.jpg",
+   "lic": "Public domain",
+   "art": "M.A."
+  },
+  "_mf": "Stadedesuiss2.jpg",
+  "_f": "Stadedesuiss2.jpg"
  },
  "Letzigrund": {
   "article": "Letzigrund",
-  "file": null
+  "file": "Letzigrund_2024_2.jpg",
+  "_ovart": "Letzigrund",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Letzigrund_2024_2.jpg/960px-Letzigrund_2024_2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Letzigrund_2024_2.jpg",
+   "lic": "CC BY 4.0",
+   "art": "Seasider53"
+  },
+  "_mf": "Letzigrund_2024_2.jpg",
+  "_f": "Letzigrund_2024_2.jpg"
  },
  "Stade de Genève": {
   "article": "Stade de Genève",
-  "file": null
+  "file": "Stade-de-Genève-aerial.jpg",
+  "_ovart": "Stade de Genève",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Stade-de-Gen%C3%A8ve-aerial.jpg/960px-Stade-de-Gen%C3%A8ve-aerial.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stade-de-Gen%C3%A8ve-aerial.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Alexey M."
+  },
+  "_mf": "Stade-de-Genève-aerial.jpg",
+  "_f": "Stade-de-Genève-aerial.jpg"
  },
  "Thermoplan Arena": {
   "article": "Thermoplan Arena",
-  "file": null
+  "file": "Swissporarena_luftaufnahme_cropped.jpg",
+  "_ovart": "Thermoplan Arena",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Swissporarena_luftaufnahme_cropped.jpg/960px-Swissporarena_luftaufnahme_cropped.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Swissporarena_luftaufnahme_cropped.jpg",
+   "lic": "CC0",
+   "art": "Swissporarena_luftaufnahme.jpg: Bebu derivative work: Hic et nunc (tal"
+  },
+  "_mf": "Swissporarena_luftaufnahme_cropped.jpg",
+  "_f": "Swissporarena_luftaufnahme_cropped.jpg"
  },
  "Berit Sitterstadion": {
   "article": "Sitterstadion",
-  "file": null
+  "file": "AFG_ARENA_St._Gallen_-_Erstes_Spiel_CH_-_LIE_03.jpg",
+  "_ovart": "Sitterstadion",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/AFG_ARENA_St._Gallen_-_Erstes_Spiel_CH_-_LIE_03.jpg/960px-AFG_ARENA_St._Gallen_-_Erstes_Spiel_CH_-_LIE_03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:AFG_ARENA_St._Gallen_-_Erstes_Spiel_CH_-_LIE_03.jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "Martin Kobelt"
+  },
+  "_mf": "AFG_ARENA_St._Gallen_-_Erstes_Spiel_CH_-_LIE_03.jpg",
+  "_f": "AFG_ARENA_St._Gallen_-_Erstes_Spiel_CH_-_LIE_03.jpg"
  },
  "Stade de Tourbillon": {
   "article": "Stade de Tourbillon",
-  "file": null
+  "file": "Stade_de_Tourbillon.JPG",
+  "_ovart": "Stade de Tourbillon",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Stade_de_Tourbillon.JPG/960px-Stade_de_Tourbillon.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Stade_de_Tourbillon.JPG",
+   "lic": "CC BY-SA 4.0",
+   "art": "Jamcib"
+  },
+  "_mf": "Stade_de_Tourbillon.JPG",
+  "_f": "Stade_de_Tourbillon.JPG"
  },
  "Stade de la Tuilière": {
   "article": "Stade de la Tuilière",
-  "file": null
+  "file": "Stade_de_la_Tuilière_1.jpg",
+  "_ovart": "Stade de la Tuilière",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Stade_de_la_Tuili%C3%A8re_1.jpg/960px-Stade_de_la_Tuili%C3%A8re_1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stade_de_la_Tuili%C3%A8re_1.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Christophe95"
+  },
+  "_mf": "Stade_de_la_Tuilière_1.jpg",
+  "_f": "Stade_de_la_Tuilière_1.jpg"
  },
  "Visana Stadion": {
   "article": "Stockhorn Arena",
-  "file": null
+  "file": "Stockhorn_Arena_(FC_Thun)_2.JPG",
+  "_ovart": "Stockhorn Arena",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Stockhorn_Arena_%28FC_Thun%29_2.JPG/960px-Stockhorn_Arena_%28FC_Thun%29_2.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Stockhorn_Arena_(FC_Thun)_2.JPG",
+   "lic": "CC BY-SA 3.0",
+   "art": "Rectilinium"
+  },
+  "_mf": "Stockhorn_Arena_(FC_Thun)_2.JPG",
+  "_f": "Stockhorn_Arena_(FC_Thun)_2.JPG"
  },
  "AIL Arena": {
   "article": "AIL Arena",
-  "file": null
+  "file": null,
+  "_ovart": "AIL Arena"
  },
  "Rheinpark Stadion": {
   "article": "Rheinpark Stadion",
-  "file": null
+  "file": "The_Rheinpark_Stadium_before_a_UEFA_Nations_League_match_(2022).jpg",
+  "_ovart": "Rheinpark Stadion",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/The_Rheinpark_Stadium_before_a_UEFA_Nations_League_match_%282022%29.jpg/960px-The_Rheinpark_Stadium_before_a_UEFA_Nations_League_match_%282022%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Rheinpark_Stadium_before_a_UEFA_Nations_League_match_(2022).jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Vincenzo.togni"
+  },
+  "_mf": "The_Rheinpark_Stadium_before_a_UEFA_Nations_League_match_(2022).jpg",
+  "_f": "The_Rheinpark_Stadium_before_a_UEFA_Nations_League_match_(2022).jpg"
  },
  "Celtic Park": {
   "article": "Celtic Park",
-  "file": null
+  "file": "Celtic_Park_during_an_Old_Firm_derby_between_Celtic_FC_and_Rangers_FC.jpg",
+  "_ovart": "Celtic Park",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Celtic_Park_during_an_Old_Firm_derby_between_Celtic_FC_and_Rangers_FC.jpg/960px-Celtic_Park_during_an_Old_Firm_derby_between_Celtic_FC_and_Rangers_FC.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Celtic_Park_during_an_Old_Firm_derby_between_Celtic_FC_and_Rangers_FC.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Vincenzo.togni"
+  },
+  "_mf": "Celtic_Park_during_an_Old_Firm_derby_between_Celtic_FC_and_Rangers_FC.jpg",
+  "_f": "Celtic_Park_during_an_Old_Firm_derby_between_Celtic_FC_and_Rangers_FC.jpg"
  },
  "Ibrox Stadium": {
   "article": "Ibrox Stadium",
-  "file": null
+  "file": "Ibrox_Stadium,_Rangers_FC_(cropped).jpg",
+  "_ovart": "Ibrox Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Ibrox_Stadium%2C_Rangers_FC_%28cropped%29.jpg/960px-Ibrox_Stadium%2C_Rangers_FC_%28cropped%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ibrox_Stadium,_Rangers_FC_(cropped).jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Lesterhobbes764"
+  },
+  "_mf": "Ibrox_Stadium,_Rangers_FC_(cropped).jpg",
+  "_f": "Ibrox_Stadium,_Rangers_FC_(cropped).jpg"
  },
  "Pittodrie Stadium": {
   "article": "Pittodrie Stadium",
-  "file": null
+  "file": "Drone_-_Aberdeen_FC.jpg",
+  "_ovart": "Pittodrie Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Drone_-_Aberdeen_FC.jpg/960px-Drone_-_Aberdeen_FC.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Drone_-_Aberdeen_FC.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Lewismccabe"
+  },
+  "_mf": "Drone_-_Aberdeen_FC.jpg",
+  "_f": "Drone_-_Aberdeen_FC.jpg"
  },
  "Tynecastle Park": {
   "article": "Tynecastle Park",
-  "file": null
+  "file": "Tynecastle_before_the_Sky_Sports_Cup_Final_-_53607560077.jpg",
+  "_ovart": "Tynecastle Park",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Tynecastle_before_the_Sky_Sports_Cup_Final_-_53607560077.jpg/960px-Tynecastle_before_the_Sky_Sports_Cup_Final_-_53607560077.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tynecastle_before_the_Sky_Sports_Cup_Final_-_53607560077.jpg",
+   "lic": "CC BY 2.0",
+   "art": "daniel0685"
+  },
+  "_mf": "Tynecastle_before_the_Sky_Sports_Cup_Final_-_53607560077.jpg",
+  "_f": "Tynecastle_before_the_Sky_Sports_Cup_Final_-_53607560077.jpg"
  },
  "Easter Road": {
   "article": "Easter Road",
-  "file": null
+  "file": "Easter_Road_-_Edinburgh_Derby.jpg",
+  "_ovart": "Easter Road",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Easter_Road_-_Edinburgh_Derby.jpg/960px-Easter_Road_-_Edinburgh_Derby.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Easter_Road_-_Edinburgh_Derby.jpg",
+   "lic": "CC0",
+   "art": "Pachiscool11"
+  },
+  "_mf": "Easter_Road_-_Edinburgh_Derby.jpg",
+  "_f": "Easter_Road_-_Edinburgh_Derby.jpg"
  },
  "Dens Park": {
   "article": "Dens Park",
-  "file": null
+  "file": "Dens_Park_Stadium_in_2025.jpg",
+  "_ovart": "Dens Park",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Dens_Park_Stadium_in_2025.jpg/960px-Dens_Park_Stadium_in_2025.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dens_Park_Stadium_in_2025.jpg",
+   "lic": "CC0",
+   "art": "Stuartp1213"
+  },
+  "_mf": "Dens_Park_Stadium_in_2025.jpg",
+  "_f": "Dens_Park_Stadium_in_2025.jpg"
  },
  "Tannadice Park": {
   "article": "Tannadice Park",
-  "file": null
+  "file": "East_Stand_Tannadice.jpg",
+  "_ovart": "Tannadice Park",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/38/East_Stand_Tannadice.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:East_Stand_Tannadice.jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": ""
+  },
+  "_mf": "East_Stand_Tannadice.jpg"
  },
  "Rugby Park": {
   "article": "Rugby Park",
-  "file": null
+  "file": "Rugby_Park,_Kilmarnock.jpg",
+  "_ovart": "Rugby Park",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Rugby_Park%2C_Kilmarnock.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rugby_Park,_Kilmarnock.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Martin Le Roy"
+  },
+  "_mf": "Rugby_Park,_Kilmarnock.jpg"
  },
  "Fir Park": {
   "article": "Fir Park",
-  "file": null
+  "file": "Drone-MFC-Stadium.jpg",
+  "_ovart": "Fir Park",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Drone-MFC-Stadium.jpg/960px-Drone-MFC-Stadium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Drone-MFC-Stadium.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Lewismccabe"
+  },
+  "_mf": "Drone-MFC-Stadium.jpg"
  },
  "St Mirren Park": {
   "article": "St Mirren Park",
-  "file": null
+  "file": "Greenhill_Road_-_geograph.org.uk_-_1160158.jpg",
+  "_ovart": "St Mirren Park",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Greenhill_Road_-_geograph.org.uk_-_1160158.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Greenhill_Road_-_geograph.org.uk_-_1160158.jpg",
+   "lic": "CC BY-SA 2.0",
+   "art": "Thomas Nugent"
+  },
+  "_mf": "Greenhill_Road_-_geograph.org.uk_-_1160158.jpg"
  },
  "Falkirk Stadium": {
   "article": "Falkirk Stadium",
-  "file": null
+  "file": "TheFalkirkStadium.jpg",
+  "_ovart": "Falkirk Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/TheFalkirkStadium.jpg/960px-TheFalkirkStadium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:TheFalkirkStadium.jpg",
+   "lic": "Public domain",
+   "art": "Andrew Hendo"
+  },
+  "_mf": "TheFalkirkStadium.jpg"
  },
  "McDiarmid Park": {
   "article": "McDiarmid Park",
-  "file": null
+  "file": "McDiarmid_Park.jpg",
+  "_ovart": "McDiarmid Park",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/McDiarmid_Park.jpg/960px-McDiarmid_Park.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:McDiarmid_Park.jpg",
+   "lic": "Public domain",
+   "art": "en:User:Xizor75"
+  },
+  "_mf": "McDiarmid_Park.jpg"
  },
  "Mercedes-Benz Stadium": {
   "article": "Mercedes-Benz Stadium",
-  "file": null
+  "file": "Mercedes_Benz_Stadium_time_lapse_capture_2017-08-13.jpg",
+  "_ovart": "Mercedes-Benz Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Mercedes_Benz_Stadium_time_lapse_capture_2017-08-13.jpg/960px-Mercedes_Benz_Stadium_time_lapse_capture_2017-08-13.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mercedes_Benz_Stadium_time_lapse_capture_2017-08-13.jpg",
+   "lic": "CC BY 3.0",
+   "art": "Atlanta Falcons"
+  },
+  "_mf": "Mercedes_Benz_Stadium_time_lapse_capture_2017-08-13.jpg"
  },
  "Bank of America Stadium": {
   "article": "Bank of America Stadium",
-  "file": null
+  "file": "Aerial_view_of_Bank_of_America_Stadium_in_Charlotte.jpg",
+  "_ovart": "Bank of America Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Aerial_view_of_Bank_of_America_Stadium_in_Charlotte.jpg/960px-Aerial_view_of_Bank_of_America_Stadium_in_Charlotte.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Bank_of_America_Stadium_in_Charlotte.jpg",
+   "lic": "CC BY 4.0",
+   "art": "Quintin Soloviev"
+  },
+  "_mf": "Aerial_view_of_Bank_of_America_Stadium_in_Charlotte.jpg"
  },
  "Lumen Field": {
   "article": "Lumen Field",
-  "file": null
+  "file": "2026_FIFA_World_Cup_-_Belgium_v._Egypt_in_Seattle_-_04.jpg",
+  "_ovart": "Lumen Field",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/2026_FIFA_World_Cup_-_Belgium_v._Egypt_in_Seattle_-_04.jpg/960px-2026_FIFA_World_Cup_-_Belgium_v._Egypt_in_Seattle_-_04.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2026_FIFA_World_Cup_-_Belgium_v._Egypt_in_Seattle_-_04.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "SounderBruce"
+  },
+  "_mf": "2026_FIFA_World_Cup_-_Belgium_v._Egypt_in_Seattle_-_04.jpg"
  },
  "Snapdragon Stadium": {
   "article": "Snapdragon Stadium",
-  "file": null
+  "file": "Snapdragon_Stadium_interior-Night_panorama_view_2.jpg",
+  "_ovart": "Snapdragon Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Snapdragon_Stadium_interior-Night_panorama_view_2.jpg/960px-Snapdragon_Stadium_interior-Night_panorama_view_2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Snapdragon_Stadium_interior-Night_panorama_view_2.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Spatms"
+  },
+  "_mf": "Snapdragon_Stadium_interior-Night_panorama_view_2.jpg"
  },
  "Geodis Park": {
   "article": "Geodis Park",
-  "file": null
+  "file": "Nashville_SC_vs_Portland_Timbers_by_cornfield948_(20220705094311).jpg",
+  "_ovart": "Geodis Park",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Nashville_SC_vs_Portland_Timbers_by_cornfield948_%2820220705094311%29.jpg/960px-Nashville_SC_vs_Portland_Timbers_by_cornfield948_%2820220705094311%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nashville_SC_vs_Portland_Timbers_by_cornfield948_(20220705094311).jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "cornfield948"
+  },
+  "_mf": "Nashville_SC_vs_Portland_Timbers_by_cornfield948_(20220705094311).jpg"
  },
  "Yankee Stadium": {
   "article": "Yankee Stadium",
-  "file": null
+  "file": "Yankee_Stadium_overhead_2010.jpg",
+  "_ovart": "Yankee Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Yankee_Stadium_overhead_2010.jpg/960px-Yankee_Stadium_overhead_2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Yankee_Stadium_overhead_2010.jpg",
+   "lic": "CC BY 2.0",
+   "art": "vtravelled.com"
+  },
+  "_mf": "Yankee_Stadium_overhead_2010.jpg"
  },
  "BMO Field": {
   "article": "BMO Field",
-  "file": null
+  "file": "BMO_Field_in_FIFA_World_Cup_Livery,_Toronto,_Ontario,_2026-06-27.jpg",
+  "_ovart": "BMO Field",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/BMO_Field_in_FIFA_World_Cup_Livery%2C_Toronto%2C_Ontario%2C_2026-06-27.jpg/960px-BMO_Field_in_FIFA_World_Cup_Livery%2C_Toronto%2C_Ontario%2C_2026-06-27.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BMO_Field_in_FIFA_World_Cup_Livery,_Toronto,_Ontario,_2026-06-27.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Chris Woodrich"
+  },
+  "_mf": "BMO_Field_in_FIFA_World_Cup_Livery,_Toronto,_Ontario,_2026-06-27.jpg"
  },
  "Dignity Health Sports Park": {
   "article": "Dignity Health Sports Park",
-  "file": null
+  "file": "LA_Galaxy_vs_Minnesota_United,_Dignity_Health_Sports_Park,_2024.jpg",
+  "_ovart": "Dignity Health Sports Park",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/LA_Galaxy_vs_Minnesota_United%2C_Dignity_Health_Sports_Park%2C_2024.jpg/960px-LA_Galaxy_vs_Minnesota_United%2C_Dignity_Health_Sports_Park%2C_2024.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:LA_Galaxy_vs_Minnesota_United,_Dignity_Health_Sports_Park,_2024.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Sander Valdre"
+  },
+  "_mf": "LA_Galaxy_vs_Minnesota_United,_Dignity_Health_Sports_Park,_2024.jpg"
  },
  "Nu Stadium": {
   "article": "Nu Stadium",
-  "file": null
+  "file": "Nu_Stadium_2026.jpg",
+  "_ovart": "Nu Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Nu_Stadium_2026.jpg/960px-Nu_Stadium_2026.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nu_Stadium_2026.jpg",
+   "lic": "CC0",
+   "art": "Cuban Boy"
+  },
+  "_mf": "Nu_Stadium_2026.jpg"
  },
  "TQL Stadium": {
   "article": "TQL Stadium",
-  "file": null
+  "file": "FC_Cincinnati_vs._D.C._United_at_TQL_Stadium_(20210801140432).jpg",
+  "_ovart": "TQL Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/FC_Cincinnati_vs._D.C._United_at_TQL_Stadium_%2820210801140432%29.jpg/960px-FC_Cincinnati_vs._D.C._United_at_TQL_Stadium_%2820210801140432%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_Cincinnati_vs._D.C._United_at_TQL_Stadium_(20210801140432).jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "Cornfield948"
+  },
+  "_mf": "FC_Cincinnati_vs._D.C._United_at_TQL_Stadium_(20210801140432).jpg"
  },
  "Providence Park": {
   "article": "Providence Park",
-  "file": null
+  "file": "Portland_Thorns_vs_Chicago_Red_Stars_HT_20230521.jpg",
+  "_ovart": "Providence Park",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Portland_Thorns_vs_Chicago_Red_Stars_HT_20230521.jpg/960px-Portland_Thorns_vs_Chicago_Red_Stars_HT_20230521.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Portland_Thorns_vs_Chicago_Red_Stars_HT_20230521.jpg",
+   "lic": "CC0",
+   "art": "Socccc"
+  },
+  "_mf": "Portland_Thorns_vs_Chicago_Red_Stars_HT_20230521.jpg"
  },
  "Inter&Co Stadium": {
   "article": "Inter&Co Stadium",
-  "file": null
+  "file": "Orlando_City_Stadium_(04-21-18)_1.jpg",
+  "_ovart": "Inter&Co Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Orlando_City_Stadium_%2804-21-18%29_1.jpg/960px-Orlando_City_Stadium_%2804-21-18%29_1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Orlando_City_Stadium_(04-21-18)_1.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Porsche997SBS"
+  },
+  "_mf": "Orlando_City_Stadium_(04-21-18)_1.jpg"
  },
  "Sports Illustrated Stadium": {
   "article": "Sports Illustrated Stadium",
-  "file": null
+  "file": "Red_Bull_Arena_Harrison_behind_goal.jpg",
+  "_ovart": "Sports Illustrated Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Red_Bull_Arena_Harrison_behind_goal.jpg/960px-Red_Bull_Arena_Harrison_behind_goal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Red_Bull_Arena_Harrison_behind_goal.jpg",
+   "lic": "CC BY 2.0",
+   "art": "Sam Szapucki"
+  },
+  "_mf": "Red_Bull_Arena_Harrison_behind_goal.jpg"
  },
  "Soldier Field": {
   "article": "Soldier Field",
-  "file": null
+  "file": "Soldier_Field_S.jpg",
+  "_ovart": "Soldier Field",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Soldier_Field_S.jpg/960px-Soldier_Field_S.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Soldier_Field_S.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Sea Cow"
+  },
+  "_mf": "Soldier_Field_S.jpg"
  },
  "Energizer Park": {
   "article": "Energizer Park",
-  "file": null
+  "file": "City_Park,_Saint_Louis.jpg",
+  "_ovart": "Energizer Park",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/City_Park%2C_Saint_Louis.jpg/960px-City_Park%2C_Saint_Louis.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:City_Park,_Saint_Louis.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Bluefiredragon09"
+  },
+  "_mf": "City_Park,_Saint_Louis.jpg"
  },
  "BC Place": {
   "article": "BC Place",
-  "file": null
+  "file": "BC_Place_-_Canada_vs_Qatar.jpg",
+  "_ovart": "BC Place",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/BC_Place_-_Canada_vs_Qatar.jpg/960px-BC_Place_-_Canada_vs_Qatar.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BC_Place_-_Canada_vs_Qatar.jpg",
+   "lic": "CC0",
+   "art": "Aeacad"
+  },
+  "_mf": "BC_Place_-_Canada_vs_Qatar.jpg"
  },
  "Shell Energy Stadium": {
   "article": "Shell Energy Stadium",
-  "file": null
+  "file": "PNC_Stadium_Skyline_View.jpg",
+  "_ovart": "Shell Energy Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/PNC_Stadium_Skyline_View.jpg/960px-PNC_Stadium_Skyline_View.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PNC_Stadium_Skyline_View.jpg",
+   "lic": "GFDL",
+   "art": "Paul Duron / Houtexusa at English Wikipedia"
+  },
+  "_mf": "PNC_Stadium_Skyline_View.jpg"
  },
  "BMO Stadium": {
   "article": "BMO Stadium",
-  "file": null
+  "file": "BMO_Stadium_(Los_Angeles).jpg",
+  "_ovart": "BMO Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/BMO_Stadium_%28Los_Angeles%29.jpg/960px-BMO_Stadium_%28Los_Angeles%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BMO_Stadium_(Los_Angeles).jpg",
+   "lic": "CC BY 4.0",
+   "art": "Quintin Soloviev"
+  },
+  "_mf": "BMO_Stadium_(Los_Angeles).jpg"
  },
  "Q2 Stadium": {
   "article": "Q2 Stadium",
-  "file": null
+  "file": "Austin_FC_Stadium_vs._Columbus_Crew.jpg",
+  "_ovart": "Q2 Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Austin_FC_Stadium_vs._Columbus_Crew.jpg/960px-Austin_FC_Stadium_vs._Columbus_Crew.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Austin_FC_Stadium_vs._Columbus_Crew.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Daniel Ziegler"
+  },
+  "_mf": "Austin_FC_Stadium_vs._Columbus_Crew.jpg"
  },
  "Toyota Stadium": {
   "article": "Toyota Stadium (Texas)",
-  "file": null
+  "file": "Toyota_Stadium.jpeg",
+  "_ovart": "Toyota Stadium (Texas)",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Toyota_Stadium.jpeg/960px-Toyota_Stadium.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Toyota_Stadium.jpeg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Flavius Constantine"
+  },
+  "_mf": "Toyota_Stadium.jpeg"
  },
  "America First Field": {
   "article": "America First Field",
-  "file": null
+  "file": "Rio_Tinto_Stadium_home_of_Real_Salt_Lake_is_located_in_Sandy,_UT.JPG",
+  "_ovart": "America First Field",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/29/Rio_Tinto_Stadium_home_of_Real_Salt_Lake_is_located_in_Sandy%2C_UT.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Rio_Tinto_Stadium_home_of_Real_Salt_Lake_is_located_in_Sandy,_UT.JPG",
+   "lic": "CC BY-SA 4.0",
+   "art": "BuffaloJay1"
+  },
+  "_mf": "Rio_Tinto_Stadium_home_of_Real_Salt_Lake_is_located_in_Sandy,_UT.JPG"
  },
  "ScottsMiracle-Gro Field": {
   "article": "ScottsMiracle-Gro Field",
-  "file": null
+  "file": "Lower.com_Field_Interior_July_3_2021.jpg",
+  "_ovart": "ScottsMiracle-Gro Field",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Lower.com_Field_Interior_July_3_2021.jpg/960px-Lower.com_Field_Interior_July_3_2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Lower.com_Field_Interior_July_3_2021.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Nova Crystallis"
+  },
+  "_mf": "Lower.com_Field_Interior_July_3_2021.jpg"
  },
  "Audi Field": {
   "article": "Audi Field",
-  "file": null
+  "file": "Turner_Construction_AUDI_Field_Home_of_DC_United_Soccer_Team_Looking_SW.jpg",
+  "_ovart": "Audi Field",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Turner_Construction_AUDI_Field_Home_of_DC_United_Soccer_Team_Looking_SW.jpg/960px-Turner_Construction_AUDI_Field_Home_of_DC_United_Soccer_Team_Looking_SW.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Turner_Construction_AUDI_Field_Home_of_DC_United_Soccer_Team_Looking_SW.jpg",
+   "lic": "CC0",
+   "art": "Duane Lempke"
+  },
+  "_mf": "Turner_Construction_AUDI_Field_Home_of_DC_United_Soccer_Team_Looking_SW.jpg"
  },
  "Gillette Stadium": {
   "article": "Gillette Stadium",
-  "file": null
+  "file": "Gillette_Stadium_(Top_View).jpg",
+  "_ovart": "Gillette Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Gillette_Stadium_%28Top_View%29.jpg/960px-Gillette_Stadium_%28Top_View%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gillette_Stadium_(Top_View).jpg",
+   "lic": "CC BY 2.0",
+   "art": "Art N."
+  },
+  "_mf": "Gillette_Stadium_(Top_View).jpg"
  },
  "Saputo Stadium": {
   "article": "Saputo Stadium",
-  "file": null
+  "file": "Saputo_Stadium_Interior.jpg",
+  "_ovart": "Saputo Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/21/Saputo_Stadium_Interior.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Saputo_Stadium_Interior.jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "refmichel"
+  },
+  "_mf": "Saputo_Stadium_Interior.jpg"
  },
  "Allianz Field": {
   "article": "Allianz Field",
-  "file": null
+  "file": "Allianz_Field_-_MNUFC_Minnesota_United_st._Paul_Minnesota_MLS_(40636734693).jpg",
+  "_ovart": "Allianz Field",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Allianz_Field_-_MNUFC_Minnesota_United_st._Paul_Minnesota_MLS_%2840636734693%29.jpg/960px-Allianz_Field_-_MNUFC_Minnesota_United_st._Paul_Minnesota_MLS_%2840636734693%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Allianz_Field_-_MNUFC_Minnesota_United_st._Paul_Minnesota_MLS_(40636734693).jpg",
+   "lic": "CC BY 2.0",
+   "art": "Andy Witchger"
+  },
+  "_mf": "Allianz_Field_-_MNUFC_Minnesota_United_st._Paul_Minnesota_MLS_(40636734693).jpg"
  },
  "Subaru Park": {
   "article": "Subaru Park",
-  "file": null
+  "file": "Philadelphia_Union_versus_Chicago_Fire_at_Subaru_Park_8-13-2022.jpeg",
+  "_ovart": "Subaru Park",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Philadelphia_Union_versus_Chicago_Fire_at_Subaru_Park_8-13-2022.jpeg/960px-Philadelphia_Union_versus_Chicago_Fire_at_Subaru_Park_8-13-2022.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Philadelphia_Union_versus_Chicago_Fire_at_Subaru_Park_8-13-2022.jpeg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Dough4872"
+  },
+  "_mf": "Philadelphia_Union_versus_Chicago_Fire_at_Subaru_Park_8-13-2022.jpeg"
  },
  "Sporting Park": {
   "article": "Sporting Park",
-  "file": null
+  "file": "Children's_Mercy_Park_Aerial.jpg",
+  "_ovart": "Sporting Park",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Children%27s_Mercy_Park_Aerial.jpg/960px-Children%27s_Mercy_Park_Aerial.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Children%27s_Mercy_Park_Aerial.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Lectrician2"
+  },
+  "_mf": "Children's_Mercy_Park_Aerial.jpg"
  },
  "Dick's Sporting Goods Park": {
   "article": "Dick's Sporting Goods Park",
-  "file": null
+  "file": "Dicks'_Sporting_Goods_Park_Interior.jpg",
+  "_ovart": "Dick's Sporting Goods Park",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Dicks%27_Sporting_Goods_Park_Interior.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dicks%27_Sporting_Goods_Park_Interior.jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "cornfield948"
+  },
+  "_mf": "Dicks'_Sporting_Goods_Park_Interior.jpg"
  },
  "PayPal Park": {
   "article": "PayPal Park",
-  "file": null
+  "file": "PayPal_Park_pregame_(Apr_1,_2023).jpg",
+  "_ovart": "PayPal Park",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/PayPal_Park_pregame_%28Apr_1%2C_2023%29.jpg/960px-PayPal_Park_pregame_%28Apr_1%2C_2023%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PayPal_Park_pregame_(Apr_1,_2023).jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "goonerabroad"
+  },
+  "_mf": "PayPal_Park_pregame_(Apr_1,_2023).jpg"
  },
  "King Abdullah Sports City": {
   "article": "King Abdullah Sports City Stadium",
-  "file": null
+  "file": "Jawhara_Stadium.jpg",
+  "_ovart": "King Abdullah Sports City Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Jawhara_Stadium.jpg/960px-Jawhara_Stadium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jawhara_Stadium.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "saudipics"
+  },
+  "_mf": "Jawhara_Stadium.jpg"
  },
  "Al-Awwal Park": {
   "article": "King Saud University Stadium",
-  "file": null
+  "file": "Entire_King_Saud_University_Stadium.jpg",
+  "_ovart": "King Saud University Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Entire_King_Saud_University_Stadium.jpg/960px-Entire_King_Saud_University_Stadium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Entire_King_Saud_University_Stadium.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Alina.chiorean"
+  },
+  "_mf": "Entire_King_Saud_University_Stadium.jpg"
  },
  "Kingdom Arena": {
   "article": "Kingdom Arena",
-  "file": null
+  "file": "Kingdom_Arena_during_Al_Hilal_vs_Al_Ahli.jpg",
+  "_ovart": "Kingdom Arena",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Kingdom_Arena_during_Al_Hilal_vs_Al_Ahli.jpg/960px-Kingdom_Arena_during_Al_Hilal_vs_Al_Ahli.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kingdom_Arena_during_Al_Hilal_vs_Al_Ahli.jpg",
+   "lic": "CC0",
+   "art": "بندر الساري"
+  },
+  "_mf": "Kingdom_Arena_during_Al_Hilal_vs_Al_Ahli.jpg"
  },
  "SHG Arena": {
   "article": "Al-Shabab Club Stadium",
-  "file": null
+  "file": null,
+  "_ovart": "Al-Shabab Club Stadium"
  },
  "EGO Stadium": {
   "article": "Al-Ettifaq Club Stadium",
-  "file": null
+  "file": null,
+  "_ovart": "Al-Ettifaq Club Stadium"
  },
  "Prince Mohamed bin Fahd Stadium": {
   "article": "Prince Mohamed bin Fahd Stadium",
-  "file": null
+  "file": "Mohammed_Bin_Fahd_Stadium,_Dammam,_Saudi_Arabia.jpg",
+  "_ovart": "Prince Mohamed bin Fahd Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Mohammed_Bin_Fahd_Stadium%2C_Dammam%2C_Saudi_Arabia.jpg/960px-Mohammed_Bin_Fahd_Stadium%2C_Dammam%2C_Saudi_Arabia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mohammed_Bin_Fahd_Stadium,_Dammam,_Saudi_Arabia.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "على المزارقه"
+  },
+  "_mf": "Mohammed_Bin_Fahd_Stadium,_Dammam,_Saudi_Arabia.jpg"
  },
  "Majmaah Sports City Stadium": {
   "article": "Majmaah Sports City Stadium",
-  "file": null
+  "file": "Prince_Salman_Bin_Abdulaziz_Sport_City_Stadium_2010.jpg",
+  "_ovart": "Majmaah Sports City Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Prince_Salman_Bin_Abdulaziz_Sport_City_Stadium_2010.jpg/960px-Prince_Salman_Bin_Abdulaziz_Sport_City_Stadium_2010.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Prince_Salman_Bin_Abdulaziz_Sport_City_Stadium_2010.jpg",
+   "lic": "CC BY 2.0",
+   "art": "Suliman Al-Kurishan from Unaizah , Saudi Arabia"
+  },
+  "_mf": "Prince_Salman_Bin_Abdulaziz_Sport_City_Stadium_2010.jpg"
  },
  "Al-Hazem Club Stadium": {
   "article": "Al-Hazem Club Stadium",
-  "file": null
+  "file": "Al-Hazm_Club_Stadium.JPG",
+  "_ovart": "Al-Hazem Club Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Al-Hazm_Club_Stadium.JPG/960px-Al-Hazm_Club_Stadium.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Al-Hazm_Club_Stadium.JPG",
+   "lic": "CC BY-SA 3.0",
+   "art": "Abodi009"
+  },
+  "_mf": "Al-Hazm_Club_Stadium.JPG"
  },
  "King Abdullah Sports City Buraidah": {
   "article": "King Abdullah Sport City Stadium (Buraidah)",
-  "file": null
+  "file": null,
+  "_ovart": "King Abdullah Sport City Stadium (Buraidah)"
  },
  "Damac Club Stadium": {
   "article": "Prince Sultan bin Abdul Aziz Stadium",
-  "file": null
+  "file": null,
+  "_ovart": "Prince Sultan bin Abdul Aziz Stadium"
  },
  "King Khalid Sport City Stadium": {
   "article": "King Khalid Sport City Stadium",
-  "file": null
+  "file": "1_King_Khalid_stadium.jpg",
+  "_ovart": "King Khalid Sport City Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/1_King_Khalid_stadium.jpg/960px-1_King_Khalid_stadium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:1_King_Khalid_stadium.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Slayym"
+  },
+  "_mf": "1_King_Khalid_stadium.jpg"
  },
  "Nissan Stadium": {
   "article": "Nissan Stadium (Yokohama)",
-  "file": null
+  "file": "Nissan_International_Stadium_Yokohama.jpg",
+  "_ovart": "Nissan Stadium (Yokohama)",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Nissan_International_Stadium_Yokohama.jpg/960px-Nissan_International_Stadium_Yokohama.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nissan_International_Stadium_Yokohama.jpg",
+   "lic": "CC BY-SA 3.0 de",
+   "art": "Arne Müseler"
+  },
+  "_mf": "Nissan_International_Stadium_Yokohama.jpg"
  },
  "Saitama Stadium 2002": {
   "article": "Saitama Stadium 2002",
-  "file": null
+  "file": "Saitama_Stadium_200113b13.jpg",
+  "_ovart": "Saitama Stadium 2002",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Saitama_Stadium_200113b13.jpg/960px-Saitama_Stadium_200113b13.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Saitama_Stadium_200113b13.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "江戸村のとくぞう"
+  },
+  "_mf": "Saitama_Stadium_200113b13.jpg"
  },
  "Ajinomoto Stadium": {
   "article": "Ajinomoto Stadium",
-  "file": null
+  "file": "Ajinomoto_Stadium_2018-13.jpg",
+  "_ovart": "Ajinomoto Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Ajinomoto_Stadium_2018-13.jpg/960px-Ajinomoto_Stadium_2018-13.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ajinomoto_Stadium_2018-13.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "江戸村のとくぞう"
+  },
+  "_mf": "Ajinomoto_Stadium_2018-13.jpg"
  },
  "Panasonic Stadium Suita": {
   "article": "Suita City Football Stadium",
-  "file": null
+  "file": "Municipal_Suita_Stadium.JPG",
+  "_ovart": "Suita City Football Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Municipal_Suita_Stadium.JPG/960px-Municipal_Suita_Stadium.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Municipal_Suita_Stadium.JPG",
+   "lic": "CC0",
+   "art": "Waka77"
+  },
+  "_mf": "Municipal_Suita_Stadium.JPG"
  },
  "Mercari Stadium": {
   "article": "Kashima Soccer Stadium",
-  "file": null
+  "file": "Kashima_Soccer_Stadium_1.jpg",
+  "_ovart": "Kashima Soccer Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Kashima_Soccer_Stadium_1.jpg/960px-Kashima_Soccer_Stadium_1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kashima_Soccer_Stadium_1.jpg",
+   "lic": "CC BY-SA 2.0",
+   "art": "TAKA@P.P.R.S"
+  },
+  "_mf": "Kashima_Soccer_Stadium_1.jpg"
  },
  "Edion Peace Wing Hiroshima": {
   "article": "Edion Peace Wing Hiroshima",
-  "file": null
+  "file": "Edion-PeaceWing-Hiroshima-from-Sorazaya-Bridge.jpg",
+  "_ovart": "Edion Peace Wing Hiroshima",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Edion-PeaceWing-Hiroshima-from-Sorazaya-Bridge.jpg/960px-Edion-PeaceWing-Hiroshima-from-Sorazaya-Bridge.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Edion-PeaceWing-Hiroshima-from-Sorazaya-Bridge.jpg",
+   "lic": "CC0",
+   "art": "Bsx"
+  },
+  "_mf": "Edion-PeaceWing-Hiroshima-from-Sorazaya-Bridge.jpg"
  },
  "Noevir Stadium Kobe": {
   "article": "Noevir Stadium Kobe",
-  "file": null
+  "file": "Inside_View_of_Kobe_Wing_Stadium.jpg",
+  "_ovart": "Noevir Stadium Kobe",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Inside_View_of_Kobe_Wing_Stadium.jpg/960px-Inside_View_of_Kobe_Wing_Stadium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Inside_View_of_Kobe_Wing_Stadium.jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "yuk"
+  },
+  "_mf": "Inside_View_of_Kobe_Wing_Stadium.jpg"
  },
  "Uvance Todoroki Stadium": {
   "article": "Uvance Todoroki Stadium by Fujitsu",
-  "file": null
+  "file": "Todoroki_15031401.JPG",
+  "_ovart": "Uvance Todoroki Stadium by Fujitsu",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Todoroki_15031401.JPG/960px-Todoroki_15031401.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Todoroki_15031401.JPG",
+   "lic": "CC0",
+   "art": "Waka77"
+  },
+  "_mf": "Todoroki_15031401.JPG"
  },
  "Yodoko Sakura Stadium": {
   "article": "Yodoko Sakura Stadium",
-  "file": null
+  "file": "NagaiBallField220226.jpg",
+  "_ovart": "Yodoko Sakura Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/NagaiBallField220226.jpg/960px-NagaiBallField220226.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:NagaiBallField220226.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Kanko3131"
+  },
+  "_mf": "NagaiBallField220226.jpg"
  },
  "Best Denki Stadium": {
   "article": "Best Denki Stadium",
-  "file": null
+  "file": "レベルファイブスタジアム3.JPG",
+  "_ovart": "Best Denki Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/%E3%83%AC%E3%83%99%E3%83%AB%E3%83%95%E3%82%A1%E3%82%A4%E3%83%96%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A03.JPG/960px-%E3%83%AC%E3%83%99%E3%83%AB%E3%83%95%E3%82%A1%E3%82%A4%E3%83%96%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A03.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:%E3%83%AC%E3%83%99%E3%83%AB%E3%83%95%E3%82%A1%E3%82%A4%E3%83%96%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%A2%E3%83%A03.JPG",
+   "lic": "CC0",
+   "art": "Dɐ"
+  },
+  "_mf": "レベルファイブスタジアム3.JPG"
  },
  "Sanga Stadium by Kyocera": {
   "article": "Sanga Stadium by Kyocera",
-  "file": null
+  "file": "Sanga_stadium_by_kyocera05.jpg",
+  "_ovart": "Sanga Stadium by Kyocera",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Sanga_stadium_by_kyocera05.jpg/960px-Sanga_stadium_by_kyocera05.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sanga_stadium_by_kyocera05.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Kanko3131"
+  },
+  "_mf": "Sanga_stadium_by_kyocera05.jpg"
  },
  "Peace Stadium Connected by SoftBank": {
   "article": "Peace Stadium Connected by SoftBank",
-  "file": null
+  "file": "PEACE_STADIUM_20241209.jpg",
+  "_ovart": "Peace Stadium Connected by SoftBank",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/PEACE_STADIUM_20241209.jpg/960px-PEACE_STADIUM_20241209.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:PEACE_STADIUM_20241209.jpg",
+   "lic": "CC BY 4.0",
+   "art": "Marine-Blue"
+  },
+  "_mf": "PEACE_STADIUM_20241209.jpg"
  },
  "IAI Stadium Nihondaira": {
   "article": "IAI Stadium Nihondaira",
-  "file": null
+  "file": "Nihondaira_stadium20090412.jpg",
+  "_ovart": "IAI Stadium Nihondaira",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Nihondaira_stadium20090412.jpg/960px-Nihondaira_stadium20090412.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nihondaira_stadium20090412.jpg",
+   "lic": "Public domain",
+   "art": "Waka77"
+  },
+  "_mf": "Nihondaira_stadium20090412.jpg"
  },
  "Fukuda Denshi Arena": {
   "article": "Fukuda Denshi Arena",
-  "file": null
+  "file": "Fukuda_Denshi_Arena_(2008).jpg",
+  "_ovart": "Fukuda Denshi Arena",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Fukuda_Denshi_Arena_%282008%29.jpg/960px-Fukuda_Denshi_Arena_%282008%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fukuda_Denshi_Arena_(2008).jpg",
+   "lic": "CC BY 2.0",
+   "art": "yoppy from Kawasaki, Kanagawa, Japan"
+  },
+  "_mf": "Fukuda_Denshi_Arena_(2008).jpg"
  },
  "Mito Shinkin Bank Stadium": {
   "article": "Mito Shinkin Bank Stadium",
-  "file": null
+  "file": "Kasamatsu_Stadium.JPG",
+  "_ovart": "Mito Shinkin Bank Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Kasamatsu_Stadium.JPG/960px-Kasamatsu_Stadium.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Kasamatsu_Stadium.JPG",
+   "lic": "CC BY-SA 3.0",
+   "art": "Smoove K at English Wikipedia"
+  },
+  "_mf": "Kasamatsu_Stadium.JPG"
  },
  "JFE Harenokuni Stadium": {
   "article": "JFE Harenokuni Stadium",
-  "file": null
+  "file": "Momotaro_Stadium_01.jpg",
+  "_ovart": "JFE Harenokuni Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Momotaro_Stadium_01.jpg/960px-Momotaro_Stadium_01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Momotaro_Stadium_01.jpg",
+   "lic": "Public domain",
+   "art": "Kanko3131"
+  },
+  "_mf": "Momotaro_Stadium_01.jpg"
  },
  "Machida GION Stadium": {
   "article": "Machida GION Stadium",
-  "file": null
+  "file": "Machida-Gion_20211003.jpg",
+  "_ovart": "Machida GION Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Machida-Gion_20211003.jpg/960px-Machida-Gion_20211003.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Machida-Gion_20211003.jpg",
+   "lic": "CC0",
+   "art": "TSUBAME98"
+  },
+  "_mf": "Machida-Gion_20211003.jpg"
  },
  "Sankyo Frontier Kashiwa Stadium": {
   "article": "Sankyo Frontier Kashiwa Stadium",
-  "file": null
+  "file": "Kashiwa20120311-1.JPG",
+  "_ovart": "Sankyo Frontier Kashiwa Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Kashiwa20120311-1.JPG/960px-Kashiwa20120311-1.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Kashiwa20120311-1.JPG",
+   "lic": "CC0",
+   "art": "Waka77"
+  },
+  "_mf": "Kashiwa20120311-1.JPG"
  },
  "Ernst-Happel-Stadion": {
   "article": "Ernst-Happel-Stadion",
-  "file": null
+  "file": "Ernst-happel-stadion_vienna.jpg",
+  "_ovart": "Ernst-Happel-Stadion",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Ernst-happel-stadion_vienna.jpg/960px-Ernst-happel-stadion_vienna.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ernst-happel-stadion_vienna.jpg",
+   "lic": "CC BY-SA 3.0 de",
+   "art": "Arne Müseler"
+  },
+  "_mf": "Ernst-happel-stadion_vienna.jpg"
  },
  "Hampden Park": {
   "article": "Hampden Park",
-  "file": null
+  "file": "Hampden_Park_Stadium_-_geograph.org.uk_-_7932300.jpg",
+  "_ovart": "Hampden Park",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Hampden_Park_Stadium_-_geograph.org.uk_-_7932300.jpg/960px-Hampden_Park_Stadium_-_geograph.org.uk_-_7932300.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hampden_Park_Stadium_-_geograph.org.uk_-_7932300.jpg",
+   "lic": "CC BY-SA 2.0",
+   "art": "Thomas Nugent"
+  },
+  "_mf": "Hampden_Park_Stadium_-_geograph.org.uk_-_7932300.jpg"
  },
  "King Fahd International Stadium": {
   "article": "King Fahd International Stadium",
-  "file": null
+  "file": "King_Fahd_Int._Stadium-_Opening_Arabian_Gulf_Cup_2014.jpg",
+  "_ovart": "King Fahd International Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/en/thumb/b/bd/King_Fahd_Int._Stadium-_Opening_Arabian_Gulf_Cup_2014.jpg/960px-King_Fahd_Int._Stadium-_Opening_Arabian_Gulf_Cup_2014.jpg",
+   "page": "https://en.wikipedia.org/wiki/File:King_Fahd_Int._Stadium-_Opening_Arabian_Gulf_Cup_2014.jpg",
+   "lic": "CC-BY-SA-4.0",
+   "art": "على المزارقه"
+  },
+  "_mf": "King_Fahd_Int._Stadium-_Opening_Arabian_Gulf_Cup_2014.jpg"
  },
  "Japan National Stadium": {
   "article": "Japan National Stadium",
-  "file": null
+  "file": "Japan_National_Stadium_C-gate_on_2021_July_28.jpg",
+  "_ovart": "Japan National Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Japan_National_Stadium_C-gate_on_2021_July_28.jpg/960px-Japan_National_Stadium_C-gate_on_2021_July_28.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Japan_National_Stadium_C-gate_on_2021_July_28.jpg",
+   "lic": "CC0",
+   "art": "Syced"
+  },
+  "_mf": "Japan_National_Stadium_C-gate_on_2021_July_28.jpg"
  }
 }
