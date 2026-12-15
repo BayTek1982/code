@@ -933,7 +933,7 @@
   "article": "Lerkendal Stadion"
  },
  "Brann Stadion": {
-  "article": "SK Brann"
+  "article": "Brann Stadion"
  },
  "Intility Arena": {
   "article": "Intility Arena"
@@ -942,10 +942,10 @@
   "article": "Viking Stadion"
  },
  "Sparebanken Norge Arena": {
-  "article": "Sparebanken Norge"
+  "article": "Sør Arena"
  },
  "Fredrikstad Stadion": {
-  "article": "Fredrikstad FK"
+  "article": "Fredrikstad Stadion"
  },
  "Aker Stadion": {
   "article": "Aker Stadion"
@@ -963,7 +963,7 @@
   "article": "Briskeby Stadion"
  },
  "Sarpsborg Stadion": {
-  "article": "Sarpsborg 08 FF"
+  "article": "Sarpsborg Stadion"
  },
  "Romssa Arena": {
   "article": "Romssa Arena"
@@ -1023,13 +1023,13 @@
   "article": "Gwangju World Cup Stadium"
  },
  "Bucheon Stadium": {
-  "article": "Bucheon"
+  "article": "Bucheon Stadium"
  },
  "Jeju World Cup Stadium": {
   "article": "Jeju World Cup Stadium"
  },
  "Gimcheon Stadium": {
-  "article": "Gimcheon"
+  "article": "Gimcheon Stadium"
  },
  "Gangneung Stadium": {
   "article": "Gangneung Stadium"
@@ -1041,10 +1041,10 @@
   "article": "Pohang Steel Yard"
  },
  "Anyang Stadium": {
-  "article": "Anyang, Gyeonggi"
+  "article": "Anyang Stadium"
  },
  "Shanghai Stadium": {
-  "article": "Shanghai"
+  "article": "Shanghai Stadium"
  },
  "Workers' Stadium": {
   "article": "Workers' Stadium"
@@ -1090,5 +1090,23 @@
  },
  "Qingdao West Coast University City Sports Center": {
   "article": "Qingdao West Coast University City Sports Center"
+ },
+ "Stadion Miroslava Valenty": {
+  "article": "Městský fotbalový stadion Miroslava Valenty"
+ },
+ "Ullevaal Stadion": {
+  "article": "Ullevaal Stadion"
+ },
+ "Strawberry Arena": {
+  "article": "Strawberry Arena"
+ },
+ "Eleda Stadion": {
+  "article": "Eleda Stadion"
+ },
+ "Bravida Arena": {
+  "article": "Bravida Arena"
+ },
+ "Beijing National Stadium": {
+  "article": "Beijing National Stadium"
  }
 }
