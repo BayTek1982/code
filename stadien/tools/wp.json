@@ -4247,17 +4247,8 @@
   "_f": "Panorama_view_over_Odense_Stadion.jpg"
  },
  "Ceres Park Vejlby": {
-  "article": "Vejlby Stadium",
-  "file": "Vejlby_Stadium_Clear_Skies.jpg",
-  "_ovart": "Vejlby Stadium",
-  "meta": {
-   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Vejlby_Stadium_Clear_Skies.jpg/960px-Vejlby_Stadium_Clear_Skies.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Vejlby_Stadium_Clear_Skies.jpg",
-   "lic": "CC BY-SA 4.0",
-   "art": "Bocanegra"
-  },
-  "_mf": "Vejlby_Stadium_Clear_Skies.jpg",
-  "_f": "Vejlby_Stadium_Clear_Skies.jpg"
+  "article": null,
+  "file": null
  },
  "MCH Arena": {
   "article": "MCH Arena",
@@ -4308,7 +4299,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Stempelquist"
   },
-  "_mf": "Lyngby-BK_v_Vendsyssel-FF_00.jpg"
+  "_mf": "Lyngby-BK_v_Vendsyssel-FF_00.jpg",
+  "_f": "Lyngby-BK_v_Vendsyssel-FF_00.jpg"
  },
  "Sydbank Park": {
   "article": "Haderslev Football Stadium",
@@ -4320,7 +4312,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "EUpdates"
   },
-  "_mf": "Sydbank_park_september_2018.jpg"
+  "_mf": "Sydbank_park_september_2018.jpg",
+  "_f": "Sydbank_park_september_2018.jpg"
  },
  "JYSK Park": {
   "article": "JYSK Park",
@@ -4332,7 +4325,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "T-Stone"
   },
-  "_mf": "JYSK_Park_Silkeborg-_inside.jpg"
+  "_mf": "JYSK_Park_Silkeborg-_inside.jpg",
+  "_f": "JYSK_Park_Silkeborg-_inside.jpg"
  },
  "Energi Viborg Arena": {
   "article": "Viborg Stadium",
@@ -4344,7 +4338,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Quinntropy"
   },
-  "_mf": "Energi_Viborg_Arena_20250808-2.jpg"
+  "_mf": "Energi_Viborg_Arena_20250808-2.jpg",
+  "_f": "Energi_Viborg_Arena_20250808-2.jpg"
  },
  "Right to Dream Park": {
   "article": "Right to Dream Park",
@@ -4356,7 +4351,8 @@
    "lic": "CC BY 3.0",
    "art": "Валерий Дед"
   },
-  "_mf": "Farum_Farum_Park_1.jpg"
+  "_mf": "Farum_Farum_Park_1.jpg",
+  "_f": "Farum_Farum_Park_1.jpg"
  },
  "Enea Stadion": {
   "article": "Poznań Stadium",
@@ -4368,7 +4364,8 @@
    "lic": "CC BY-SA 3.0",
    "art": "Carte"
   },
-  "_mf": "Stadion_Miejski_Poznan,_2011-08-23.jpg"
+  "_mf": "Stadion_Miejski_Poznan,_2011-08-23.jpg",
+  "_f": "Stadion_Miejski_Poznan,_2011-08-23.jpg"
  },
  "Tarczyński Arena": {
   "article": "Wrocław Stadium",
@@ -4380,7 +4377,8 @@
    "lic": "CC BY-SA 3.0 de",
    "art": "Arne Müseler"
   },
-  "_mf": "Wroclaw_Munincipal_Stadium_2019_(cropped).jpg"
+  "_mf": "Wroclaw_Munincipal_Stadium_2019_(cropped).jpg",
+  "_f": "Wroclaw_Munincipal_Stadium_2019_(cropped).jpg"
  },
  "Ernest-Pohl-Stadion": {
   "article": "Arena Zabrze",
@@ -4392,7 +4390,8 @@
    "lic": "CC BY 4.0",
    "art": "Paweł Legend"
   },
-  "_mf": "Stadion_im._Ernesta_Pohla_w_Zabrzu_(2026).jpg"
+  "_mf": "Stadion_im._Ernesta_Pohla_w_Zabrzu_(2026).jpg",
+  "_f": "Stadion_im._Ernesta_Pohla_w_Zabrzu_(2026).jpg"
  },
  "Chorten Arena": {
   "article": "Stadion Miejski (Białystok)",
@@ -4404,7 +4403,8 @@
    "lic": "CC0",
    "art": "Rakoon"
   },
-  "_mf": "20240602_123013_June_2024_in_Białystok.jpg"
+  "_mf": "20240602_123013_June_2024_in_Białystok.jpg",
+  "_f": "20240602_123013_June_2024_in_Białystok.jpg"
  },
  "Florian-Krygier-Stadion": {
   "article": "Stadion Miejski im. Floriana Krygiera",
@@ -4416,7 +4416,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Kapitel"
   },
-  "_mf": "Szczecin_Stadion_Miejski_dron_(1).jpg"
+  "_mf": "Szczecin_Stadion_Miejski_dron_(1).jpg",
+  "_f": "Szczecin_Stadion_Miejski_dron_(1).jpg"
  },
  "Widzew-Stadion": {
   "article": "Widzew Łódź Stadium",
@@ -4428,7 +4429,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Stevenlodz"
   },
-  "_mf": "Stadion_Widzewa_29-07-2017.jpg"
+  "_mf": "Stadion_Widzewa_29-07-2017.jpg",
+  "_f": "Stadion_Widzewa_29-07-2017.jpg"
  },
  "KGHM Zagłębie Arena": {
   "article": "Lubin Stadium",
@@ -4440,7 +4442,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Flyrecord"
   },
-  "_mf": "Lubin-Dialog-Arena-FlyRecord-2.jpg"
+  "_mf": "Lubin-Dialog-Arena-FlyRecord-2.jpg",
+  "_f": "Lubin-Dialog-Arena-FlyRecord-2.jpg"
  },
  "Motor Lublin Arena": {
   "article": "Arena Lublin",
@@ -4452,7 +4455,8 @@
    "lic": "CC BY 3.0",
    "art": "Adrian Tarnowski"
   },
-  "_mf": "Arena_Lublin_z_lotu_ptaka.jpg"
+  "_mf": "Arena_Lublin_z_lotu_ptaka.jpg",
+  "_f": "Arena_Lublin_z_lotu_ptaka.jpg"
  },
  "Exbud Arena": {
   "article": "Stadion Miejski (Kielce)",
@@ -4464,7 +4468,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Paweł Cieśla Staszek_Szybki_Jest"
   },
-  "_mf": "Stadion_MOSiR_Kielce_Staszek_20060401.jpg"
+  "_mf": "Stadion_MOSiR_Kielce_Staszek_20060401.jpg",
+  "_f": "Stadion_MOSiR_Kielce_Staszek_20060401.jpg"
  },
  "Arena Katowice": {
   "article": "Arena Katowice",
@@ -4476,7 +4481,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Marek Mróz"
   },
-  "_mf": "2025-04_Katowice_stadion_Arena_Katowice_(46).jpg"
+  "_mf": "2025-04_Katowice_stadion_Arena_Katowice_(46).jpg",
+  "_f": "2025-04_Katowice_stadion_Arena_Katowice_(46).jpg"
  },
  "Józef-Piłsudski-Stadion": {
   "article": "Józef Piłsudski Cracovia Stadium",
@@ -4488,7 +4494,8 @@
    "lic": "CC BY-SA 2.0",
    "art": "Thom R."
   },
-  "_mf": "Stade_Józef_Piłsudski.jpg"
+  "_mf": "Stade_Józef_Piłsudski.jpg",
+  "_f": "Stade_Józef_Piłsudski.jpg"
  },
  "Kazimierz-Górski-Stadion": {
   "article": "Kazimierz Górski Stadium",
@@ -4500,7 +4507,8 @@
    "lic": "CC0",
    "art": "WikipedyjniAK"
   },
-  "_mf": "Orlen_Stadion_2025.jpg"
+  "_mf": "Orlen_Stadion_2025.jpg",
+  "_f": "Orlen_Stadion_2025.jpg"
  },
  "Piotr-Wieczorek-Stadion": {
   "article": "Piotr Wieczorek Municipal Stadium",
@@ -4512,7 +4520,8 @@
    "lic": "CC BY-SA 3.0 pl",
    "art": "Adrian Grycuk"
   },
-  "_mf": "Stadion_Piasta_Gliwice_05.JPG"
+  "_mf": "Stadion_Piasta_Gliwice_05.JPG",
+  "_f": "Stadion_Piasta_Gliwice_05.JPG"
  },
  "Miejski Stadion Piłkarski Raków": {
   "article": "Miejski Stadion Piłkarski Raków",
@@ -4524,7 +4533,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Carl92"
   },
-  "_mf": "Stadion_Raków_otwarcie.jpg"
+  "_mf": "Stadion_Raków_otwarcie.jpg",
+  "_f": "Stadion_Raków_otwarcie.jpg"
  },
  "Arena Lwiw": {
   "article": "Arena Lviv",
@@ -4536,7 +4546,8 @@
    "lic": "CC-BY-3.0",
    "art": "Валерий Дед"
   },
-  "_mf": "Lviv_Arena_Lviv_15.jpg"
+  "_mf": "Lviv_Arena_Lviv_15.jpg",
+  "_f": "Lviv_Arena_Lviv_15.jpg"
  },
  "Stadion Tschornomorez": {
   "article": "Chornomorets Stadium",
@@ -4548,7 +4559,8 @@
    "lic": "CC BY 3.0",
    "art": "V&A Dudush"
   },
-  "_mf": "Odesa_Chornomorets_Stadium_4.jpg"
+  "_mf": "Odesa_Chornomorets_Stadium_4.jpg",
+  "_f": "Odesa_Chornomorets_Stadium_4.jpg"
  },
  "Stadion Ukrajina": {
   "article": "Ukraina Stadium",
@@ -4560,7 +4572,8 @@
    "lic": "CC BY 3.0",
    "art": "V&A Dudush"
   },
-  "_mf": "Lviv_Ukraina_Stadium12.jpg"
+  "_mf": "Lviv_Ukraina_Stadium12.jpg",
+  "_f": "Lviv_Ukraina_Stadium12.jpg"
  },
  "Stadion Bukowyna": {
   "article": "Bukovyna Stadium",
@@ -4572,7 +4585,8 @@
    "lic": "CC BY 4.0",
    "art": "ФК Карпати Львів"
   },
-  "_mf": "Bukovyna_Stadium_15.jpg"
+  "_mf": "Bukovyna_Stadium_15.jpg",
+  "_f": "Bukovyna_Stadium_15.jpg"
  },
  "Tscherkassy Arena": {
   "article": "Cherkasy Arena",
@@ -4584,7 +4598,8 @@
    "lic": "CC BY 3.0",
    "art": "V&A Dudush"
   },
-  "_mf": "Cherkasy_Central_Stadium2.jpg"
+  "_mf": "Cherkasy_Central_Stadium2.jpg",
+  "_f": "Cherkasy_Central_Stadium2.jpg"
  },
  "Stadion Awanhard": {
   "article": "Avanhard Stadium (Rivne)",
@@ -4596,7 +4611,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Рівненська обласна державна адміністрація"
   },
-  "_mf": "Стадіон_«Авангард»_у_Рівному.jpg"
+  "_mf": "Стадіон_«Авангард»_у_Рівному.jpg",
+  "_f": "Стадіон_«Авангард»_у_Рівному.jpg"
  },
  "Obolon Arena": {
   "article": "Obolon Arena",
@@ -4608,7 +4624,8 @@
    "lic": "CC BY 3.0",
    "art": "V&A Dudush"
   },
-  "_mf": "Kyiv_Obolon_Arena_1.jpg"
+  "_mf": "Kyiv_Obolon_Arena_1.jpg",
+  "_f": "Kyiv_Obolon_Arena_1.jpg"
  },
  "Stadion Kolos": {
   "article": "Kolos Stadium",
@@ -4625,7 +4642,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Динамо-фан"
   },
-  "_mf": "Arena_Livyi_Bereh.jpg"
+  "_mf": "Arena_Livyi_Bereh.jpg",
+  "_f": "Arena_Livyi_Bereh.jpg"
  },
  "Stadion Hirnyk": {
   "article": "Hirnyk Stadium (Kryvyi Rih)",
@@ -4637,7 +4655,8 @@
    "lic": "CC BY 4.0",
    "art": "Friend"
   },
-  "_mf": "Стадіон_Гірник_(Кривий_Ріг)_2026-0.jpg"
+  "_mf": "Стадіон_Гірник_(Кривий_Ріг)_2026-0.jpg",
+  "_f": "Стадіон_Гірник_(Кривий_Ріг)_2026-0.jpg"
  },
  "Tonkotschejew-Stadion": {
   "article": "Tonkocheyev Stadium",
@@ -4649,7 +4668,8 @@
    "lic": "CC BY 4.0",
    "art": "Хмельницька районна державна адміністрація"
   },
-  "_mf": "Kamianets-Podilskyi_Tonkocheiev_Stadium_1.jpg"
+  "_mf": "Kamianets-Podilskyi_Tonkocheiev_Stadium_1.jpg",
+  "_f": "Kamianets-Podilskyi_Tonkocheiev_Stadium_1.jpg"
  },
  "Henryk-Reyman-Stadion": {
   "article": "Henryk Reyman Stadium",
@@ -4661,7 +4681,8 @@
    "lic": "CC BY 2.0",
    "art": "Piotr Drabik"
   },
-  "_mf": "Nowy_stadion_Wisły_Kraków.jpg"
+  "_mf": "Nowy_stadion_Wisły_Kraków.jpg",
+  "_f": "Nowy_stadion_Wisły_Kraków.jpg"
  },
  "Stadion Wojska Polskiego": {
   "article": "Polish Army Stadium",
@@ -4673,7 +4694,8 @@
    "lic": "CC BY 3.0",
    "art": "Валерий Дед"
   },
-  "_mf": "Warsaw_Polish_Army_Stadium_3.jpg"
+  "_mf": "Warsaw_Polish_Army_Stadium_3.jpg",
+  "_f": "Warsaw_Polish_Army_Stadium_3.jpg"
  },
  "Stadion der Brüder Czachor": {
   "article": "Czachor Brothers Stadium",
@@ -4685,7 +4707,8 @@
    "lic": "CC0",
    "art": "UserPL123"
   },
-  "_mf": "Stadion_Radomiaka.jpg"
+  "_mf": "Stadion_Radomiaka.jpg",
+  "_f": "Stadion_Radomiaka.jpg"
  },
  "PGE Narodowy": {
   "article": "National Stadium (Warsaw)",
@@ -4697,7 +4720,8 @@
    "lic": "CC BY-SA 3.0 de",
    "art": "Arne Müseler"
   },
-  "_mf": "National_Stadium_Warsaw_aerial_view_2.jpg"
+  "_mf": "National_Stadium_Warsaw_aerial_view_2.jpg",
+  "_f": "National_Stadium_Warsaw_aerial_view_2.jpg"
  },
  "Lobanowskyj-Dynamo-Stadion": {
   "article": "Valeriy Lobanovskyi Dynamo Stadium",
@@ -4709,7 +4733,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "KyivMax"
   },
-  "_mf": "Стадіон_\"ДИНАМО\"_ім.Лобановського.jpg"
+  "_mf": "Стадіон_\"ДИНАМО\"_ім.Лобановського.jpg",
+  "_f": "Стадіон_\"ДИНАМО\"_ім.Лобановського.jpg"
  },
  "Zentralstadion Schytomyr": {
   "article": "Central Stadium (Zhytomyr)",
@@ -4721,7 +4746,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Vovik-zt"
   },
-  "_mf": "210328_вул._Фещенка-Чопівського,_18_Центральний_міський_стадіон_«Полісся»_(Житомир).jpg"
+  "_mf": "210328_вул._Фещенка-Чопівського,_18_Центральний_міський_стадіон_«Полісся»_(Житомир).jpg",
+  "_f": "210328_вул._Фещенка-Чопівського,_18_Центральний_міський_стадіон_«Полісся»_(Житомир).jpg"
  },
  "NSK Olimpijskyj": {
   "article": "NSC Olimpiyskiy Stadium",
