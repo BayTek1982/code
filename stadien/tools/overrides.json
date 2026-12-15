@@ -516,7 +516,7 @@
   "article": "Q2 Stadium"
  },
  "Toyota Stadium": {
-  "article": "Toyota Stadium (Texas)"
+  "article": "Toyota Stadium"
  },
  "America First Field": {
   "article": "America First Field"
@@ -646,5 +646,11 @@
  },
  "Japan National Stadium": {
   "article": "Japan National Stadium"
+ },
+ "Red Bull Arena Salzburg": {
+  "article": "Red Bull Arena (Salzburg)"
+ },
+ "Toyota Stadium Frisco": {
+  "article": "Toyota Stadium (Texas)"
  }
 }

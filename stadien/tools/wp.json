@@ -2996,7 +2996,8 @@
    "lic": "CC BY-SA 3.0",
    "art": ""
   },
-  "_mf": "East_Stand_Tannadice.jpg"
+  "_mf": "East_Stand_Tannadice.jpg",
+  "_f": "East_Stand_Tannadice.jpg"
  },
  "Rugby Park": {
   "article": "Rugby Park",
@@ -3287,16 +3288,8 @@
   "_mf": "Austin_FC_Stadium_vs._Columbus_Crew.jpg"
  },
  "Toyota Stadium": {
-  "article": "Toyota Stadium (Texas)",
-  "file": "Toyota_Stadium.jpeg",
-  "_ovart": "Toyota Stadium (Texas)",
-  "meta": {
-   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Toyota_Stadium.jpeg/960px-Toyota_Stadium.jpeg",
-   "page": "https://commons.wikimedia.org/wiki/File:Toyota_Stadium.jpeg",
-   "lic": "CC BY-SA 4.0",
-   "art": "Flavius Constantine"
-  },
-  "_mf": "Toyota_Stadium.jpeg"
+  "article": "Toyota Stadium",
+  "file": null
  },
  "America First Field": {
   "article": "America First Field",
@@ -3785,5 +3778,13 @@
    "art": "Syced"
   },
   "_mf": "Japan_National_Stadium_C-gate_on_2021_July_28.jpg"
+ },
+ "Red Bull Arena Salzburg": {
+  "article": "Red Bull Arena (Salzburg)",
+  "file": null
+ },
+ "Toyota Stadium Frisco": {
+  "article": "Toyota Stadium (Texas)",
+  "file": null
  }
 }
