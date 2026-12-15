@@ -3009,7 +3009,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Martin Le Roy"
   },
-  "_mf": "Rugby_Park,_Kilmarnock.jpg"
+  "_mf": "Rugby_Park,_Kilmarnock.jpg",
+  "_f": "Rugby_Park,_Kilmarnock.jpg"
  },
  "Fir Park": {
   "article": "Fir Park",
@@ -3021,7 +3022,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Lewismccabe"
   },
-  "_mf": "Drone-MFC-Stadium.jpg"
+  "_mf": "Drone-MFC-Stadium.jpg",
+  "_f": "Drone-MFC-Stadium.jpg"
  },
  "St Mirren Park": {
   "article": "St Mirren Park",
@@ -3033,7 +3035,8 @@
    "lic": "CC BY-SA 2.0",
    "art": "Thomas Nugent"
   },
-  "_mf": "Greenhill_Road_-_geograph.org.uk_-_1160158.jpg"
+  "_mf": "Greenhill_Road_-_geograph.org.uk_-_1160158.jpg",
+  "_f": "Greenhill_Road_-_geograph.org.uk_-_1160158.jpg"
  },
  "Falkirk Stadium": {
   "article": "Falkirk Stadium",
@@ -3045,19 +3048,12 @@
    "lic": "Public domain",
    "art": "Andrew Hendo"
   },
-  "_mf": "TheFalkirkStadium.jpg"
+  "_mf": "TheFalkirkStadium.jpg",
+  "_f": "TheFalkirkStadium.jpg"
  },
  "McDiarmid Park": {
-  "article": "McDiarmid Park",
-  "file": "McDiarmid_Park.jpg",
-  "_ovart": "McDiarmid Park",
-  "meta": {
-   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/McDiarmid_Park.jpg/960px-McDiarmid_Park.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:McDiarmid_Park.jpg",
-   "lic": "Public domain",
-   "art": "en:User:Xizor75"
-  },
-  "_mf": "McDiarmid_Park.jpg"
+  "article": null,
+  "file": null
  },
  "Mercedes-Benz Stadium": {
   "article": "Mercedes-Benz Stadium",
@@ -3069,7 +3065,8 @@
    "lic": "CC BY 3.0",
    "art": "Atlanta Falcons"
   },
-  "_mf": "Mercedes_Benz_Stadium_time_lapse_capture_2017-08-13.jpg"
+  "_mf": "Mercedes_Benz_Stadium_time_lapse_capture_2017-08-13.jpg",
+  "_f": "Mercedes_Benz_Stadium_time_lapse_capture_2017-08-13.jpg"
  },
  "Bank of America Stadium": {
   "article": "Bank of America Stadium",
@@ -3081,7 +3078,8 @@
    "lic": "CC BY 4.0",
    "art": "Quintin Soloviev"
   },
-  "_mf": "Aerial_view_of_Bank_of_America_Stadium_in_Charlotte.jpg"
+  "_mf": "Aerial_view_of_Bank_of_America_Stadium_in_Charlotte.jpg",
+  "_f": "Aerial_view_of_Bank_of_America_Stadium_in_Charlotte.jpg"
  },
  "Lumen Field": {
   "article": "Lumen Field",
@@ -3093,7 +3091,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "SounderBruce"
   },
-  "_mf": "2026_FIFA_World_Cup_-_Belgium_v._Egypt_in_Seattle_-_04.jpg"
+  "_mf": "2026_FIFA_World_Cup_-_Belgium_v._Egypt_in_Seattle_-_04.jpg",
+  "_f": "2026_FIFA_World_Cup_-_Belgium_v._Egypt_in_Seattle_-_04.jpg"
  },
  "Snapdragon Stadium": {
   "article": "Snapdragon Stadium",
@@ -3105,7 +3104,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Spatms"
   },
-  "_mf": "Snapdragon_Stadium_interior-Night_panorama_view_2.jpg"
+  "_mf": "Snapdragon_Stadium_interior-Night_panorama_view_2.jpg",
+  "_f": "Snapdragon_Stadium_interior-Night_panorama_view_2.jpg"
  },
  "Geodis Park": {
   "article": "Geodis Park",
@@ -3117,7 +3117,8 @@
    "lic": "CC BY-SA 3.0",
    "art": "cornfield948"
   },
-  "_mf": "Nashville_SC_vs_Portland_Timbers_by_cornfield948_(20220705094311).jpg"
+  "_mf": "Nashville_SC_vs_Portland_Timbers_by_cornfield948_(20220705094311).jpg",
+  "_f": "Nashville_SC_vs_Portland_Timbers_by_cornfield948_(20220705094311).jpg"
  },
  "Yankee Stadium": {
   "article": "Yankee Stadium",
@@ -3129,7 +3130,8 @@
    "lic": "CC BY 2.0",
    "art": "vtravelled.com"
   },
-  "_mf": "Yankee_Stadium_overhead_2010.jpg"
+  "_mf": "Yankee_Stadium_overhead_2010.jpg",
+  "_f": "Yankee_Stadium_overhead_2010.jpg"
  },
  "BMO Field": {
   "article": "BMO Field",
@@ -3141,7 +3143,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Chris Woodrich"
   },
-  "_mf": "BMO_Field_in_FIFA_World_Cup_Livery,_Toronto,_Ontario,_2026-06-27.jpg"
+  "_mf": "BMO_Field_in_FIFA_World_Cup_Livery,_Toronto,_Ontario,_2026-06-27.jpg",
+  "_f": "BMO_Field_in_FIFA_World_Cup_Livery,_Toronto,_Ontario,_2026-06-27.jpg"
  },
  "Dignity Health Sports Park": {
   "article": "Dignity Health Sports Park",
@@ -3153,7 +3156,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Sander Valdre"
   },
-  "_mf": "LA_Galaxy_vs_Minnesota_United,_Dignity_Health_Sports_Park,_2024.jpg"
+  "_mf": "LA_Galaxy_vs_Minnesota_United,_Dignity_Health_Sports_Park,_2024.jpg",
+  "_f": "LA_Galaxy_vs_Minnesota_United,_Dignity_Health_Sports_Park,_2024.jpg"
  },
  "Nu Stadium": {
   "article": "Nu Stadium",
@@ -3165,7 +3169,8 @@
    "lic": "CC0",
    "art": "Cuban Boy"
   },
-  "_mf": "Nu_Stadium_2026.jpg"
+  "_mf": "Nu_Stadium_2026.jpg",
+  "_f": "Nu_Stadium_2026.jpg"
  },
  "TQL Stadium": {
   "article": "TQL Stadium",
@@ -3177,7 +3182,8 @@
    "lic": "CC BY-SA 3.0",
    "art": "Cornfield948"
   },
-  "_mf": "FC_Cincinnati_vs._D.C._United_at_TQL_Stadium_(20210801140432).jpg"
+  "_mf": "FC_Cincinnati_vs._D.C._United_at_TQL_Stadium_(20210801140432).jpg",
+  "_f": "FC_Cincinnati_vs._D.C._United_at_TQL_Stadium_(20210801140432).jpg"
  },
  "Providence Park": {
   "article": "Providence Park",
@@ -3189,7 +3195,8 @@
    "lic": "CC0",
    "art": "Socccc"
   },
-  "_mf": "Portland_Thorns_vs_Chicago_Red_Stars_HT_20230521.jpg"
+  "_mf": "Portland_Thorns_vs_Chicago_Red_Stars_HT_20230521.jpg",
+  "_f": "Portland_Thorns_vs_Chicago_Red_Stars_HT_20230521.jpg"
  },
  "Inter&Co Stadium": {
   "article": "Inter&Co Stadium",
@@ -3201,7 +3208,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Porsche997SBS"
   },
-  "_mf": "Orlando_City_Stadium_(04-21-18)_1.jpg"
+  "_mf": "Orlando_City_Stadium_(04-21-18)_1.jpg",
+  "_f": "Orlando_City_Stadium_(04-21-18)_1.jpg"
  },
  "Sports Illustrated Stadium": {
   "article": "Sports Illustrated Stadium",
@@ -3213,7 +3221,8 @@
    "lic": "CC BY 2.0",
    "art": "Sam Szapucki"
   },
-  "_mf": "Red_Bull_Arena_Harrison_behind_goal.jpg"
+  "_mf": "Red_Bull_Arena_Harrison_behind_goal.jpg",
+  "_f": "Red_Bull_Arena_Harrison_behind_goal.jpg"
  },
  "Soldier Field": {
   "article": "Soldier Field",
@@ -3225,7 +3234,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Sea Cow"
   },
-  "_mf": "Soldier_Field_S.jpg"
+  "_mf": "Soldier_Field_S.jpg",
+  "_f": "Soldier_Field_S.jpg"
  },
  "Energizer Park": {
   "article": "Energizer Park",
@@ -3237,7 +3247,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Bluefiredragon09"
   },
-  "_mf": "City_Park,_Saint_Louis.jpg"
+  "_mf": "City_Park,_Saint_Louis.jpg",
+  "_f": "City_Park,_Saint_Louis.jpg"
  },
  "BC Place": {
   "article": "BC Place",
@@ -3249,7 +3260,8 @@
    "lic": "CC0",
    "art": "Aeacad"
   },
-  "_mf": "BC_Place_-_Canada_vs_Qatar.jpg"
+  "_mf": "BC_Place_-_Canada_vs_Qatar.jpg",
+  "_f": "BC_Place_-_Canada_vs_Qatar.jpg"
  },
  "Shell Energy Stadium": {
   "article": "Shell Energy Stadium",
@@ -3261,7 +3273,8 @@
    "lic": "GFDL",
    "art": "Paul Duron / Houtexusa at English Wikipedia"
   },
-  "_mf": "PNC_Stadium_Skyline_View.jpg"
+  "_mf": "PNC_Stadium_Skyline_View.jpg",
+  "_f": "PNC_Stadium_Skyline_View.jpg"
  },
  "BMO Stadium": {
   "article": "BMO Stadium",
@@ -3273,7 +3286,8 @@
    "lic": "CC BY 4.0",
    "art": "Quintin Soloviev"
   },
-  "_mf": "BMO_Stadium_(Los_Angeles).jpg"
+  "_mf": "BMO_Stadium_(Los_Angeles).jpg",
+  "_f": "BMO_Stadium_(Los_Angeles).jpg"
  },
  "Q2 Stadium": {
   "article": "Q2 Stadium",
@@ -3285,11 +3299,13 @@
    "lic": "CC BY-SA 4.0",
    "art": "Daniel Ziegler"
   },
-  "_mf": "Austin_FC_Stadium_vs._Columbus_Crew.jpg"
+  "_mf": "Austin_FC_Stadium_vs._Columbus_Crew.jpg",
+  "_f": "Austin_FC_Stadium_vs._Columbus_Crew.jpg"
  },
  "Toyota Stadium": {
   "article": "Toyota Stadium",
-  "file": null
+  "file": null,
+  "_ovart": "Toyota Stadium"
  },
  "America First Field": {
   "article": "America First Field",
@@ -3301,7 +3317,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "BuffaloJay1"
   },
-  "_mf": "Rio_Tinto_Stadium_home_of_Real_Salt_Lake_is_located_in_Sandy,_UT.JPG"
+  "_mf": "Rio_Tinto_Stadium_home_of_Real_Salt_Lake_is_located_in_Sandy,_UT.JPG",
+  "_f": "Rio_Tinto_Stadium_home_of_Real_Salt_Lake_is_located_in_Sandy,_UT.JPG"
  },
  "ScottsMiracle-Gro Field": {
   "article": "ScottsMiracle-Gro Field",
@@ -3313,7 +3330,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Nova Crystallis"
   },
-  "_mf": "Lower.com_Field_Interior_July_3_2021.jpg"
+  "_mf": "Lower.com_Field_Interior_July_3_2021.jpg",
+  "_f": "Lower.com_Field_Interior_July_3_2021.jpg"
  },
  "Audi Field": {
   "article": "Audi Field",
@@ -3325,7 +3343,8 @@
    "lic": "CC0",
    "art": "Duane Lempke"
   },
-  "_mf": "Turner_Construction_AUDI_Field_Home_of_DC_United_Soccer_Team_Looking_SW.jpg"
+  "_mf": "Turner_Construction_AUDI_Field_Home_of_DC_United_Soccer_Team_Looking_SW.jpg",
+  "_f": "Turner_Construction_AUDI_Field_Home_of_DC_United_Soccer_Team_Looking_SW.jpg"
  },
  "Gillette Stadium": {
   "article": "Gillette Stadium",
@@ -3781,10 +3800,26 @@
  },
  "Red Bull Arena Salzburg": {
   "article": "Red Bull Arena (Salzburg)",
-  "file": null
+  "file": "FC_RBS_gegen_Celtic_Glasgow_01.jpg",
+  "_ovart": "Red Bull Arena (Salzburg)",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/FC_RBS_gegen_Celtic_Glasgow_01.jpg/960px-FC_RBS_gegen_Celtic_Glasgow_01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FC_RBS_gegen_Celtic_Glasgow_01.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Werner100359"
+  },
+  "_mf": "FC_RBS_gegen_Celtic_Glasgow_01.jpg"
  },
  "Toyota Stadium Frisco": {
   "article": "Toyota Stadium (Texas)",
-  "file": null
+  "file": "Toyota_Stadium.jpeg",
+  "_ovart": "Toyota Stadium (Texas)",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Toyota_Stadium.jpeg/960px-Toyota_Stadium.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Toyota_Stadium.jpeg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Flavius Constantine"
+  },
+  "_mf": "Toyota_Stadium.jpeg"
  }
 }
