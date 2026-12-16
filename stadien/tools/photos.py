@@ -67,6 +67,7 @@ for name,v in wp.items():
         for fn in os.listdir(DST):
             if fn.startswith(slug):os.remove(f'{DST}/{fn}')
         tu=m['thumb']
+        if '/wikipedia/commons/' not in tu: print('skip',name,'nicht-frei',flush=True); continue
         if '/thumb/' not in tu:
             a,b=tu.split('/wikipedia/commons/');tu=f"{a}/wikipedia/commons/thumb/{b}/960px-{b.rsplit('/',1)[1]}"
         try: data=get(tu,tries=int(os.environ.get('WIKI_TRIES','20')))

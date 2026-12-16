@@ -5761,7 +5761,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "WeWeWe12345"
   },
-  "_mf": "Bravida_Arena_(2018).jpg"
+  "_mf": "Bravida_Arena_(2018).jpg",
+  "_f": "Bravida_Arena_(2018).jpg"
  },
  "Beijing National Stadium": {
   "article": "Beijing National Stadium",
@@ -5779,22 +5780,54 @@
  "Rajko-Mitić-Stadion": {
   "article": "Rajko Mitić Stadium",
   "file": "Zvezda_stadion.jpg",
-  "_ovart": "Rajko Mitić Stadium"
+  "_ovart": "Rajko Mitić Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Zvezda_stadion.jpg/960px-Zvezda_stadion.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Zvezda_stadion.jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "Isimic"
+  },
+  "_mf": "Zvezda_stadion.jpg",
+  "_f": "Zvezda_stadion.jpg"
  },
  "Partizan-Stadion": {
   "article": "Partizan Stadium",
   "file": "844543_stadion-fk-partizan-jna-02_fxl.jpg",
-  "_ovart": "Partizan Stadium"
+  "_ovart": "Partizan Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/844543_stadion-fk-partizan-jna-02_fxl.jpg/960px-844543_stadion-fk-partizan-jna-02_fxl.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:844543_stadion-fk-partizan-jna-02_fxl.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Петар Бојовић"
+  },
+  "_mf": "844543_stadion-fk-partizan-jna-02_fxl.jpg",
+  "_f": "844543_stadion-fk-partizan-jna-02_fxl.jpg"
  },
  "Čukarički-Stadion": {
   "article": "Čukarički Stadium",
   "file": "View_on_Čukarički_Stadium_from_northwest_corner_during_winter.jpg",
-  "_ovart": "Čukarički Stadium"
+  "_ovart": "Čukarički Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/View_on_%C4%8Cukari%C4%8Dki_Stadium_from_northwest_corner_during_winter.jpg/960px-View_on_%C4%8Cukari%C4%8Dki_Stadium_from_northwest_corner_during_winter.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:View_on_%C4%8Cukari%C4%8Dki_Stadium_from_northwest_corner_during_winter.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "AirWolf"
+  },
+  "_mf": "View_on_Čukarički_Stadium_from_northwest_corner_during_winter.jpg",
+  "_f": "View_on_Čukarički_Stadium_from_northwest_corner_during_winter.jpg"
  },
  "Lagator-Stadion": {
   "article": "Lagator Stadium",
   "file": "Wide_angle_view_of_Lagator_Stadium.jpg",
-  "_ovart": "Lagator Stadium"
+  "_ovart": "Lagator Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Wide_angle_view_of_Lagator_Stadium.jpg/960px-Wide_angle_view_of_Lagator_Stadium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wide_angle_view_of_Lagator_Stadium.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "AirWolf"
+  },
+  "_mf": "Wide_angle_view_of_Lagator_Stadium.jpg",
+  "_f": "Wide_angle_view_of_Lagator_Stadium.jpg"
  },
  "Mačva-Stadion": {
   "article": "FK Mačva Stadium",
@@ -5808,27 +5841,81 @@
  },
  "Stadtstadion Novi Pazar": {
   "article": "Novi Pazar City Stadium",
-  "file": null
+  "file": "Novi_Pazar_Stadium_02.jpg",
+  "_ovart": "Novi Pazar City Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Novi_Pazar_Stadium_02.jpg/960px-Novi_Pazar_Stadium_02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Novi_Pazar_Stadium_02.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Nikolina Šepić"
+  },
+  "_mf": "Novi_Pazar_Stadium_02.jpg",
+  "_f": "Novi_Pazar_Stadium_02.jpg"
  },
  "Čika-Dača-Stadion": {
   "article": "Čika Dača Stadium",
-  "file": null
+  "file": "FK-Šumadija-Radnicki-1923.jpg",
+  "_ovart": "Čika Dača Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/75/FK-%C5%A0umadija-Radnicki-1923.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FK-%C5%A0umadija-Radnicki-1923.jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "Струјајое"
+  },
+  "_mf": "FK-Šumadija-Radnicki-1923.jpg",
+  "_f": "FK-Šumadija-Radnicki-1923.jpg"
  },
  "Čair-Stadion": {
   "article": "Čair Stadium",
-  "file": null
+  "file": "Čair_Stadium_panorama.jpg",
+  "_ovart": "Čair Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/%C4%8Cair_Stadium_panorama.jpg/960px-%C4%8Cair_Stadium_panorama.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C4%8Cair_Stadium_panorama.jpg",
+   "lic": "CC0",
+   "art": "w:User:Number 57"
+  },
+  "_mf": "Čair_Stadium_panorama.jpg",
+  "_f": "Čair_Stadium_panorama.jpg"
  },
  "Stadtstadion Surdulica": {
   "article": "Surdulica City Stadium",
-  "file": null
+  "file": "StadionSurdulica.jpg",
+  "_ovart": "Surdulica City Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/95/StadionSurdulica.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:StadionSurdulica.jpg",
+   "lic": "Public domain",
+   "art": ""
+  },
+  "_mf": "StadionSurdulica.jpg",
+  "_f": "StadionSurdulica.jpg"
  },
  "Karađorđe-Stadion": {
   "article": "Karađorđe Stadium",
-  "file": null
+  "file": "Stadion_FK_\"Karađorđe\"_u_Novom_Sadu.jpg",
+  "_ovart": "Karađorđe Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Stadion_FK_%22Kara%C4%91or%C4%91e%22_u_Novom_Sadu.jpg/960px-Stadion_FK_%22Kara%C4%91or%C4%91e%22_u_Novom_Sadu.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stadion_FK_%22Kara%C4%91or%C4%91e%22_u_Novom_Sadu.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Jeca22"
+  },
+  "_mf": "Stadion_FK_\"Karađorđe\"_u_Novom_Sadu.jpg",
+  "_f": "Stadion_FK_\"Karađorđe\"_u_Novom_Sadu.jpg"
  },
  "Stadion Zemun": {
   "article": "Zemun Stadium",
-  "file": null
+  "file": "View_on_the_football_pitch_of_Zemun_Stadium_from_the_northwestern_corner.jpg",
+  "_ovart": "Zemun Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/View_on_the_football_pitch_of_Zemun_Stadium_from_the_northwestern_corner.jpg/960px-View_on_the_football_pitch_of_Zemun_Stadium_from_the_northwestern_corner.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:View_on_the_football_pitch_of_Zemun_Stadium_from_the_northwestern_corner.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "AirWolf"
+  },
+  "_mf": "View_on_the_football_pitch_of_Zemun_Stadium_from_the_northwestern_corner.jpg",
+  "_f": "View_on_the_football_pitch_of_Zemun_Stadium_from_the_northwestern_corner.jpg"
  },
  "SC-Mladost-Stadion": {
   "article": null,
@@ -5836,451 +5923,1306 @@
  },
  "Arena Națională": {
   "article": "Arena Națională",
-  "file": null
+  "file": "Arena-bukareszt.jpg",
+  "_ovart": "Arena Națională",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Arena-bukareszt.jpg/960px-Arena-bukareszt.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arena-bukareszt.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Nowy Styl Group"
+  },
+  "_mf": "Arena-bukareszt.jpg",
+  "_f": "Arena-bukareszt.jpg"
  },
  "Stadionul Dr. Constantin Rădulescu": {
   "article": "Dr. Constantin Rădulescu Stadium",
-  "file": null
+  "file": "Cluj-Napoca_Stadionul_Dr._Constantin_Rădulescu_1.jpg",
+  "_ovart": "Dr. Constantin Rădulescu Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Cluj-Napoca_Stadionul_Dr._Constantin_R%C4%83dulescu_1.jpg/960px-Cluj-Napoca_Stadionul_Dr._Constantin_R%C4%83dulescu_1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cluj-Napoca_Stadionul_Dr._Constantin_R%C4%83dulescu_1.jpg",
+   "lic": "CC BY 3.0",
+   "art": "Валерий Дед"
+  },
+  "_mf": "Cluj-Napoca_Stadionul_Dr._Constantin_Rădulescu_1.jpg",
+  "_f": "Cluj-Napoca_Stadionul_Dr._Constantin_Rădulescu_1.jpg"
  },
  "Cluj Arena": {
   "article": "Cluj Arena",
-  "file": null
+  "file": "Cluj-Napoca_Cluj_Arena_1.jpg",
+  "_ovart": "Cluj Arena",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Cluj-Napoca_Cluj_Arena_1.jpg/960px-Cluj-Napoca_Cluj_Arena_1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cluj-Napoca_Cluj_Arena_1.jpg",
+   "lic": "CC BY 3.0",
+   "art": "Валерий Дед"
+  },
+  "_mf": "Cluj-Napoca_Cluj_Arena_1.jpg",
+  "_f": "Cluj-Napoca_Cluj_Arena_1.jpg"
  },
  "Stadionul Ion Oblemenco": {
   "article": "Ion Oblemenco Stadium",
-  "file": null
+  "file": "Choreography_in_the_Stadionul_Ion_Oblemenco.jpg",
+  "_ovart": "Ion Oblemenco Stadium",
+  "_fb": 1,
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/de/Choreography_in_the_Stadionul_Ion_Oblemenco.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Choreography_in_the_Stadionul_Ion_Oblemenco.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Luceafarul lumii esti tu"
+  },
+  "_mf": "Choreography_in_the_Stadionul_Ion_Oblemenco.jpg"
  },
  "Superbet Arena-Giulești": {
   "article": "Rapid-Giulești Stadium",
-  "file": null
+  "file": "Romania_bucharest_Rapid-Giulești_Stadium.jpg",
+  "_ovart": "Rapid-Giulești Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Romania_bucharest_Rapid-Giule%C8%99ti_Stadium.jpg/960px-Romania_bucharest_Rapid-Giule%C8%99ti_Stadium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Romania_bucharest_Rapid-Giule%C8%99ti_Stadium.jpg",
+   "lic": "CC BY-SA 3.0 de",
+   "art": "Arne Müseler"
+  },
+  "_mf": "Romania_bucharest_Rapid-Giulești_Stadium.jpg",
+  "_f": "Romania_bucharest_Rapid-Giulești_Stadium.jpg"
  },
  "Stadionul Ilie Oană": {
   "article": "Ilie Oană Stadium",
-  "file": null
+  "file": "Ploiești_Stadionul_Ilie_Oană_2.jpg",
+  "_ovart": "Ilie Oană Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Ploie%C8%99ti_Stadionul_Ilie_Oan%C4%83_2.jpg/960px-Ploie%C8%99ti_Stadionul_Ilie_Oan%C4%83_2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ploie%C8%99ti_Stadionul_Ilie_Oan%C4%83_2.jpg",
+   "lic": "CC BY 3.0",
+   "art": "Валерий Дед"
+  },
+  "_mf": "Ploiești_Stadionul_Ilie_Oană_2.jpg",
+  "_f": "Ploiești_Stadionul_Ilie_Oană_2.jpg"
  },
  "Stadionul Francisc von Neuman": {
   "article": "Francisc von Neuman Stadium",
-  "file": null
+  "file": null,
+  "_ovart": "Francisc von Neuman Stadium",
+  "_fb": 1
  },
  "Sepsi Arena": {
   "article": "Sepsi Arena Stadium",
-  "file": null
+  "file": "Sepsi_Arena_-_November_2023.jpg",
+  "_ovart": "Sepsi Arena Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Sepsi_Arena_-_November_2023.jpg/960px-Sepsi_Arena_-_November_2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sepsi_Arena_-_November_2023.jpg",
+   "lic": "Public domain",
+   "art": "@8Dodo8"
+  },
+  "_mf": "Sepsi_Arena_-_November_2023.jpg",
+  "_f": "Sepsi_Arena_-_November_2023.jpg"
  },
  "Stadionul Oțelul": {
   "article": "Oțelul Stadium",
-  "file": null
+  "file": "Otelul_Stadium.jpg",
+  "_ovart": "Oțelul Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Otelul_Stadium.jpg/960px-Otelul_Stadium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Otelul_Stadium.jpg",
+   "lic": "Public domain",
+   "art": "Mihai alex03 at Romanian Wikipedia"
+  },
+  "_mf": "Otelul_Stadium.jpg",
+  "_f": "Otelul_Stadium.jpg"
  },
  "Stadionul Anghel Iordănescu": {
   "article": "Anghel Iordănescu Stadium",
-  "file": null
+  "file": "Anghel_Iordanescu_Stadium.jpg",
+  "_ovart": "Anghel Iordănescu Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Anghel_Iordanescu_Stadium.jpg/960px-Anghel_Iordanescu_Stadium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Anghel_Iordanescu_Stadium.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Becalipleaca"
+  },
+  "_mf": "Anghel_Iordanescu_Stadium.jpg",
+  "_f": "Anghel_Iordanescu_Stadium.jpg"
  },
  "Stadionul Orășenesc Mioveni": {
   "article": "Orășenesc Stadium (Mioveni)",
-  "file": null
+  "file": "Stadionul_Orășănesc_Mioveni.jpg",
+  "_ovart": "Orășenesc Stadium (Mioveni)",
+  "_fb": 1,
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/en/9/90/Stadionul_Or%C4%83%C8%99%C4%83nesc_Mioveni.jpg",
+   "page": "https://en.wikipedia.org/wiki/File:Stadionul_Or%C4%83%C8%99%C4%83nesc_Mioveni.jpg",
+   "lic": "Fair use",
+   "art": "Mihail Oprescu"
+  },
+  "_mf": "Stadionul_Orășănesc_Mioveni.jpg"
  },
  "Stadionul Petre Libardi": {
   "article": "Petre Libardi Stadium",
-  "file": null
+  "file": "Stadionul_Petre_Libardi.jpg",
+  "_ovart": "Petre Libardi Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Stadionul_Petre_Libardi.jpg/960px-Stadionul_Petre_Libardi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stadionul_Petre_Libardi.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Rhinen"
+  },
+  "_mf": "Stadionul_Petre_Libardi.jpg"
  },
  "Groupama Aréna": {
   "article": "Groupama Aréna",
-  "file": null
+  "file": "Groupama_Aréna,_légi_fotó.jpg",
+  "_ovart": "Groupama Aréna",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/53/Groupama_Ar%C3%A9na%2C_l%C3%A9gi_fot%C3%B3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Groupama_Ar%C3%A9na,_l%C3%A9gi_fot%C3%B3.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Civertan"
+  },
+  "_mf": "Groupama_Aréna,_légi_fotó.jpg"
  },
  "Nagyerdei Stadion": {
   "article": "Nagyerdei Stadion",
-  "file": null
+  "file": "NagyerdeiStadionFotoThalerTamas3.jpg",
+  "_ovart": "Nagyerdei Stadion",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/NagyerdeiStadionFotoThalerTamas3.jpg/960px-NagyerdeiStadionFotoThalerTamas3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:NagyerdeiStadionFotoThalerTamas3.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Thaler Tamas"
+  },
+  "_mf": "NagyerdeiStadionFotoThalerTamas3.jpg"
  },
  "ETO Park": {
   "article": "ETO Park",
-  "file": null
+  "file": "Győr_2015,_ETO_Park_complex,_1309_dji_0725.jpg",
+  "_ovart": "ETO Park",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/02/Gy%C5%91r_2015%2C_ETO_Park_complex%2C_1309_dji_0725.jpg/960px-Gy%C5%91r_2015%2C_ETO_Park_complex%2C_1309_dji_0725.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gy%C5%91r_2015,_ETO_Park_complex,_1309_dji_0725.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "GMester"
+  },
+  "_mf": "Győr_2015,_ETO_Park_complex,_1309_dji_0725.jpg"
  },
  "Bozsik Aréna": {
   "article": "Bozsik Aréna",
-  "file": null
+  "file": "Bozsik_Stadion.jpg",
+  "_ovart": "Bozsik Aréna",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Bozsik_Stadion.jpg/960px-Bozsik_Stadion.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bozsik_Stadion.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Salome mi"
+  },
+  "_mf": "Bozsik_Stadion.jpg"
  },
  "Várkerti Stadion": {
   "article": "Várkerti Stadion",
-  "file": null
+  "file": "Varkerti_stadion_1.jpg",
+  "_ovart": "Várkerti Stadion",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Varkerti_stadion_1.jpg/960px-Varkerti_stadion_1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Varkerti_stadion_1.jpg",
+   "lic": "CC0",
+   "art": "RuthStevens"
+  },
+  "_mf": "Varkerti_stadion_1.jpg"
  },
  "Hidegkuti Nándor Stadion": {
   "article": "Hidegkuti Nándor Stadion",
-  "file": null
+  "file": "MTK_stadion_-_légi_fotó.jpg",
+  "_ovart": "Hidegkuti Nándor Stadion",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d2/MTK_stadion_-_l%C3%A9gi_fot%C3%B3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MTK_stadion_-_l%C3%A9gi_fot%C3%B3.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Civertan"
+  },
+  "_mf": "MTK_stadion_-_légi_fotó.jpg"
  },
  "Városi Stadion Nyíregyháza": {
   "article": "Városi Stadion (Nyíregyháza)",
-  "file": null
+  "file": "Nyíregyházi_stadion.jpg",
+  "_ovart": "Városi Stadion (Nyíregyháza)",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Ny%C3%ADregyh%C3%A1zi_stadion.jpg/960px-Ny%C3%ADregyh%C3%A1zi_stadion.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ny%C3%ADregyh%C3%A1zi_stadion.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Rakeck"
+  },
+  "_mf": "Nyíregyházi_stadion.jpg"
  },
  "Fehérvári úti Stadion": {
   "article": "Fehérvári úti Stadion",
-  "file": null
+  "file": "Fehérvári_úti_Stadion_(2018).jpg",
+  "_ovart": "Fehérvári úti Stadion",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Feh%C3%A9rv%C3%A1ri_%C3%BAti_Stadion_%282018%29.jpg/960px-Feh%C3%A9rv%C3%A1ri_%C3%BAti_Stadion_%282018%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Feh%C3%A9rv%C3%A1ri_%C3%BAti_Stadion_(2018).jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "RuthStevens"
+  },
+  "_mf": "Fehérvári_úti_Stadion_(2018).jpg"
  },
  "Pancho Aréna": {
   "article": "Pancho Aréna",
-  "file": null
+  "file": "Pancho_Arena,_Felcsut;_Ungarn.jpg",
+  "_ovart": "Pancho Aréna",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Pancho_Arena%2C_Felcsut%3B_Ungarn.jpg/960px-Pancho_Arena%2C_Felcsut%3B_Ungarn.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pancho_Arena,_Felcsut;_Ungarn.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Schrödischröd"
+  },
+  "_mf": "Pancho_Arena,_Felcsut;_Ungarn.jpg"
  },
  "Szusza Ferenc Stadion": {
   "article": "Szusza Ferenc Stadion",
-  "file": null
+  "file": "Szuszastadion.jpg",
+  "_ovart": "Szusza Ferenc Stadion",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Szuszastadion.jpg/960px-Szuszastadion.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Szuszastadion.jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "Gabute at English Wikipedia"
+  },
+  "_mf": "Szuszastadion.jpg"
  },
  "Illovszky Rudolf Stadion": {
   "article": "Illovszky Rudolf Stadion",
-  "file": null
+  "file": "Illovszky_Rudolf_Stadion_(2019).jpg",
+  "_ovart": "Illovszky Rudolf Stadion",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Illovszky_Rudolf_Stadion_%282019%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Illovszky_Rudolf_Stadion_(2019).jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "RuthStevens"
+  },
+  "_mf": "Illovszky_Rudolf_Stadion_(2019).jpg"
  },
  "ZTE Aréna": {
   "article": "ZTE Arena",
-  "file": null
+  "file": "Nyugati_lelátó_ZTE_stadion.jpg",
+  "_ovart": "ZTE Arena",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Nyugati_lel%C3%A1t%C3%B3_ZTE_stadion.jpg/960px-Nyugati_lel%C3%A1t%C3%B3_ZTE_stadion.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nyugati_lel%C3%A1t%C3%B3_ZTE_stadion.jpg",
+   "lic": "CC BY 3.0",
+   "art": "Pilgab"
+  },
+  "_mf": "Nyugati_lelátó_ZTE_stadion.jpg"
  },
  "Estadio Nemesio Camacho El Campín": {
   "article": "Estadio El Campín",
-  "file": null
+  "file": "BOG_El_Campin.jpg",
+  "_ovart": "Estadio El Campín",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/BOG_El_Campin.jpg/960px-BOG_El_Campin.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:BOG_El_Campin.jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "Felipe Restrepo Acosta"
+  },
+  "_mf": "BOG_El_Campin.jpg"
  },
  "Estadio Atanasio Girardot": {
   "article": "Estadio Atanasio Girardot",
-  "file": null
+  "file": "Atanasio_Girardot-Atlético_Nacional-Fortaleza.jpg",
+  "_ovart": "Estadio Atanasio Girardot",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Atanasio_Girardot-Atl%C3%A9tico_Nacional-Fortaleza.jpg/960px-Atanasio_Girardot-Atl%C3%A9tico_Nacional-Fortaleza.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Atanasio_Girardot-Atl%C3%A9tico_Nacional-Fortaleza.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "User34790"
+  },
+  "_mf": "Atanasio_Girardot-Atlético_Nacional-Fortaleza.jpg"
  },
  "Estadio Metropolitano Roberto Meléndez": {
   "article": "Estadio Metropolitano Roberto Meléndez",
-  "file": null
+  "file": "HXhYbdSWwAAk5iV.jpg",
+  "_ovart": "Estadio Metropolitano Roberto Meléndez",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/HXhYbdSWwAAk5iV.jpg/960px-HXhYbdSWwAAk5iV.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:HXhYbdSWwAAk5iV.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Daniel bhqz"
+  },
+  "_mf": "HXhYbdSWwAAk5iV.jpg"
  },
  "Estadio Olímpico Pascual Guerrero": {
   "article": "Estadio Olímpico Pascual Guerrero",
-  "file": null
+  "file": "Pascual_Guerrero_Stadium.jpg",
+  "_ovart": "Estadio Olímpico Pascual Guerrero",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Pascual_Guerrero_Stadium.jpg/960px-Pascual_Guerrero_Stadium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pascual_Guerrero_Stadium.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Johannes Bud"
+  },
+  "_mf": "Pascual_Guerrero_Stadium.jpg"
  },
  "Estadio Deportivo Cali": {
   "article": "Estadio Deportivo Cali",
-  "file": null
+  "file": "Estadio_Deportivo_Cali1.jpg",
+  "_ovart": "Estadio Deportivo Cali",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Estadio_Deportivo_Cali1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Deportivo_Cali1.jpg",
+   "lic": "CC BY 2.0",
+   "art": "Koriman"
+  },
+  "_mf": "Estadio_Deportivo_Cali1.jpg"
  },
  "Estadio Américo Montanini": {
   "article": "Estadio Américo Montanini",
-  "file": null
+  "file": "Estadio_Alfonso_López,_Tribuna_Occidental.jpg",
+  "_ovart": "Estadio Américo Montanini",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Estadio_Alfonso_L%C3%B3pez%2C_Tribuna_Occidental.jpg/960px-Estadio_Alfonso_L%C3%B3pez%2C_Tribuna_Occidental.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Alfonso_L%C3%B3pez,_Tribuna_Occidental.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Nikolaiky"
+  },
+  "_mf": "Estadio_Alfonso_López,_Tribuna_Occidental.jpg"
  },
  "Estadio Manuel Murillo Toro": {
   "article": "Estadio Manuel Murillo Toro",
-  "file": null
+  "file": null,
+  "_ovart": "Estadio Manuel Murillo Toro",
+  "_fb": 1
  },
  "Estadio Hernán Ramírez Villegas": {
   "article": "Estadio Hernán Ramírez Villegas",
-  "file": null
+  "file": "Q_079.JPG",
+  "_ovart": "Estadio Hernán Ramírez Villegas",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Q_079.JPG/960px-Q_079.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Q_079.JPG",
+   "lic": "CC0",
+   "art": "Sebastian Betancourt"
+  },
+  "_mf": "Q_079.JPG"
  },
  "Estadio Palogrande": {
   "article": "Estadio Palogrande",
-  "file": null
+  "file": "Estadio_Palogrande_CRC_-_ESP_2011.jpg",
+  "_ovart": "Estadio Palogrande",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Estadio_Palogrande_CRC_-_ESP_2011.jpg/960px-Estadio_Palogrande_CRC_-_ESP_2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Palogrande_CRC_-_ESP_2011.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "David Camelo"
+  },
+  "_mf": "Estadio_Palogrande_CRC_-_ESP_2011.jpg"
  },
  "Estadio General Santander": {
   "article": "Estadio General Santander",
-  "file": null
+  "file": "Fortinmotilon2.jpg",
+  "_ovart": "Estadio General Santander",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/34/Fortinmotilon2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fortinmotilon2.jpg",
+   "lic": "CC BY 3.0",
+   "art": "Scoelho86"
+  },
+  "_mf": "Fortinmotilon2.jpg"
  },
  "Estadio Departamental Libertad": {
   "article": "Estadio Departamental Libertad",
-  "file": null
+  "file": "Estadio_Departamental_Libertad.jpg",
+  "_ovart": "Estadio Departamental Libertad",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Estadio_Departamental_Libertad.jpg/960px-Estadio_Departamental_Libertad.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Departamental_Libertad.jpg",
+   "lic": "CC BY 4.0",
+   "art": "Rey del Norte"
+  },
+  "_mf": "Estadio_Departamental_Libertad.jpg"
  },
  "Estadio La Independencia": {
   "article": "Estadio La Independencia",
-  "file": null
+  "file": "Estadio_La_Independencia.jpg",
+  "_ovart": "Estadio La Independencia",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Estadio_La_Independencia.jpg/960px-Estadio_La_Independencia.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_La_Independencia.jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "Tagheuher"
+  },
+  "_mf": "Estadio_La_Independencia.jpg"
  },
  "Estadio Metropolitano de Techo": {
   "article": "Estadio Metropolitano de Techo",
-  "file": null
+  "file": "EstadioTecho2015.JPG",
+  "_ovart": "Estadio Metropolitano de Techo",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/EstadioTecho2015.JPG/960px-EstadioTecho2015.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:EstadioTecho2015.JPG",
+   "lic": "CC BY-SA 4.0",
+   "art": "Scoelho86"
+  },
+  "_mf": "EstadioTecho2015.JPG"
  },
  "Estadio Armando Maestre Pavajeau": {
   "article": "Estadio Armando Maestre Pavajeau",
-  "file": null
+  "file": "Estadio_Armando_Maestre_Pavajeau.jpg",
+  "_ovart": "Estadio Armando Maestre Pavajeau",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Estadio_Armando_Maestre_Pavajeau.jpg/960px-Estadio_Armando_Maestre_Pavajeau.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Armando_Maestre_Pavajeau.jpg",
+   "lic": "CC0",
+   "art": "Jojabrama"
+  },
+  "_mf": "Estadio_Armando_Maestre_Pavajeau.jpg"
  },
  "Estadio Jaraguay": {
   "article": "Estadio Jaraguay",
-  "file": null
+  "file": "Estadio_Jaraguay_de_Montería.jpg",
+  "_ovart": "Estadio Jaraguay",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Estadio_Jaraguay_de_Monter%C3%ADa.jpg/960px-Estadio_Jaraguay_de_Monter%C3%ADa.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Jaraguay_de_Monter%C3%ADa.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Luischanel"
+  },
+  "_mf": "Estadio_Jaraguay_de_Montería.jpg"
  },
  "Estadio Bello Horizonte – Rey Pelé": {
   "article": "Estadio Bello Horizonte",
-  "file": null
+  "file": "Estadio_de_Villavicencio.jpg",
+  "_ovart": "Estadio Bello Horizonte",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Estadio_de_Villavicencio.jpg/960px-Estadio_de_Villavicencio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_de_Villavicencio.jpg",
+   "lic": "CC BY 4.0",
+   "art": "Mantequilloso8976"
+  },
+  "_mf": "Estadio_de_Villavicencio.jpg"
  },
  "Estadio Cincuentenario": {
   "article": "Estadio Cincuentenario (Medellín)",
-  "file": null
+  "file": null,
+  "_ovart": "Estadio Cincuentenario (Medellín)",
+  "_fb": 1
  },
  "Estadio Campeón del Siglo": {
   "article": "Estadio Campeón del Siglo",
-  "file": null
+  "file": "Estadio_Campeón_del_Siglo_setiembre_2021.jpg",
+  "_ovart": "Estadio Campeón del Siglo",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Estadio_Campe%C3%B3n_del_Siglo_setiembre_2021.jpg/960px-Estadio_Campe%C3%B3n_del_Siglo_setiembre_2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Campe%C3%B3n_del_Siglo_setiembre_2021.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "NicoCDS"
+  },
+  "_mf": "Estadio_Campeón_del_Siglo_setiembre_2021.jpg"
  },
  "Gran Parque Central": {
   "article": "Estadio Gran Parque Central",
-  "file": null
+  "file": "GPC_por_dentro_2021.jpg",
+  "_ovart": "Estadio Gran Parque Central",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/GPC_por_dentro_2021.jpg/960px-GPC_por_dentro_2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:GPC_por_dentro_2021.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "ChinoChino96"
+  },
+  "_mf": "GPC_por_dentro_2021.jpg"
  },
  "Estadio Luis Franzini": {
   "article": "Estadio Luis Franzini",
-  "file": null
+  "file": "Estadio_Luis_Franzini.jpg",
+  "_ovart": "Estadio Luis Franzini",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/29/Estadio_Luis_Franzini.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Luis_Franzini.jpg",
+   "lic": "CC0",
+   "art": "Gcanibe"
+  },
+  "_mf": "Estadio_Luis_Franzini.jpg"
  },
  "Estadio Jardines del Hipódromo": {
   "article": "Jardines del Hipódromo María Mincheff de Lazaroff Stadium",
-  "file": null
+  "file": "Estadio_Jardines_del_Hipódromo_Maria_Mincheff_de_Lazarof.jpg",
+  "_ovart": "Jardines del Hipódromo María Mincheff de Lazaroff Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Estadio_Jardines_del_Hip%C3%B3dromo_Maria_Mincheff_de_Lazarof.jpg/960px-Estadio_Jardines_del_Hip%C3%B3dromo_Maria_Mincheff_de_Lazarof.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Jardines_del_Hip%C3%B3dromo_Maria_Mincheff_de_Lazarof.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "SebaZX"
+  },
+  "_mf": "Estadio_Jardines_del_Hipódromo_Maria_Mincheff_de_Lazarof.jpg"
  },
  "Estadio Luis Tróccoli": {
   "article": "Estadio Luis Tróccoli",
-  "file": null
+  "file": "Estadio_Luis_Troccoli.jpg",
+  "_ovart": "Estadio Luis Tróccoli",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/70/Estadio_Luis_Troccoli.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Luis_Troccoli.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "SebaZX"
+  },
+  "_mf": "Estadio_Luis_Troccoli.jpg"
  },
  "Estadio Charrúa": {
   "article": "Estadio Charrúa",
-  "file": null
+  "file": "Estadio-charrua-montevideo-2017.jpg",
+  "_ovart": "Estadio Charrúa",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/36/Estadio-charrua-montevideo-2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio-charrua-montevideo-2017.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Agustinbasso"
+  },
+  "_mf": "Estadio-charrua-montevideo-2017.jpg"
  },
  "Parque Alfredo Víctor Viera": {
   "article": "Estadio Alfredo Victor Viera",
-  "file": null
+  "file": "Estádio_do_Montevideo_Wanderers.JPG",
+  "_ovart": "Estadio Alfredo Victor Viera",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Est%C3%A1dio_do_Montevideo_Wanderers.JPG/960px-Est%C3%A1dio_do_Montevideo_Wanderers.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_do_Montevideo_Wanderers.JPG",
+   "lic": "Public domain",
+   "art": "Georgez"
+  },
+  "_mf": "Estádio_do_Montevideo_Wanderers.JPG"
  },
  "Parque Palermo": {
   "article": "Parque Palermo",
-  "file": null
+  "file": "Estadio_Parque_Palermo.jpg",
+  "_ovart": "Parque Palermo",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Estadio_Parque_Palermo.jpg/960px-Estadio_Parque_Palermo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Parque_Palermo.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Oleg Abarnikov"
+  },
+  "_mf": "Estadio_Parque_Palermo.jpg"
  },
  "Estadio Abraham Paladino": {
   "article": "Estadio Abraham Paladino",
-  "file": null
+  "file": "Stade_Centenario_4.jpg",
+  "_ovart": "Estadio Abraham Paladino",
+  "_fb": 1,
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Stade_Centenario_4.jpg/960px-Stade_Centenario_4.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stade_Centenario_4.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Alacoolwiki"
+  },
+  "_mf": "Stade_Centenario_4.jpg"
  },
  "Estadio Osvaldo Roberto": {
   "article": "Estadio Osvaldo Roberto",
-  "file": null
+  "file": "Stade_Centenario_4.jpg",
+  "_ovart": "Estadio Osvaldo Roberto",
+  "_fb": 1,
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Stade_Centenario_4.jpg/960px-Stade_Centenario_4.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stade_Centenario_4.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Alacoolwiki"
+  },
+  "_mf": "Stade_Centenario_4.jpg"
  },
  "Estadio Domingo Burgueño Miguel": {
   "article": "Estadio Domingo Burgueño",
-  "file": null
+  "file": "River_Plate_Montevideo_Libertadores_2016.jpg",
+  "_ovart": "Estadio Domingo Burgueño",
+  "_fb": 1,
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/River_Plate_Montevideo_Libertadores_2016.jpg/960px-River_Plate_Montevideo_Libertadores_2016.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:River_Plate_Montevideo_Libertadores_2016.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "VH1982"
+  },
+  "_mf": "River_Plate_Montevideo_Libertadores_2016.jpg"
  },
  "Parque Artigas": {
   "article": "Estadio Parque Artigas Las Piedras",
-  "file": null
+  "file": "Estadio_de_Juventud_de_Las_Piedras.jpg",
+  "_ovart": "Estadio Parque Artigas Las Piedras",
+  "_fb": 1,
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Estadio_de_Juventud_de_Las_Piedras.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_de_Juventud_de_Las_Piedras.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Leopedrepelu"
+  },
+  "_mf": "Estadio_de_Juventud_de_Las_Piedras.jpg"
  },
  "Estadio Campeones Olímpicos": {
   "article": "Estadio Campeones Olímpicos",
-  "file": null
+  "file": null,
+  "_ovart": "Estadio Campeones Olímpicos",
+  "_fb": 1
  },
  "Estadio Antonio Ubilla": {
   "article": "Estadio Arquitecto Antonio Eleuterio Ubilla",
-  "file": null
+  "file": "Estadio_Ubilla_-AP.jpg",
+  "_ovart": "Estadio Arquitecto Antonio Eleuterio Ubilla",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Estadio_Ubilla_-AP.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Ubilla_-AP.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Elalearachan"
+  },
+  "_mf": "Estadio_Ubilla_-AP.jpg"
  },
  "Estadio Centenario": {
   "article": "Estadio Centenario",
-  "file": null
+  "file": "Estadio_Centenario_2021.jpg",
+  "_ovart": "Estadio Centenario",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Estadio_Centenario_2021.jpg/960px-Estadio_Centenario_2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Centenario_2021.jpg",
+   "lic": "CC BY-SA 2.0",
+   "art": "Marcelo Campi"
+  },
+  "_mf": "Estadio_Centenario_2021.jpg"
  },
  "AAMI Park": {
   "article": "Melbourne Rectangular Stadium",
-  "file": null
+  "file": "2015_A-League_Grand_Final_AAMI_Park_panorama_(cropped).jpg",
+  "_ovart": "Melbourne Rectangular Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/2015_A-League_Grand_Final_AAMI_Park_panorama_%28cropped%29.jpg/960px-2015_A-League_Grand_Final_AAMI_Park_panorama_%28cropped%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2015_A-League_Grand_Final_AAMI_Park_panorama_(cropped).jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "Paladisious"
+  },
+  "_mf": "2015_A-League_Grand_Final_AAMI_Park_panorama_(cropped).jpg"
  },
  "CommBank Stadium": {
   "article": "Western Sydney Stadium",
-  "file": null
+  "file": "2022_Aus_Cup_Final_-_Stadium_view.jpg",
+  "_ovart": "Western Sydney Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/2022_Aus_Cup_Final_-_Stadium_view.jpg/960px-2022_Aus_Cup_Final_-_Stadium_view.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022_Aus_Cup_Final_-_Stadium_view.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Storm machine"
+  },
+  "_mf": "2022_Aus_Cup_Final_-_Stadium_view.jpg"
  },
  "Suncorp Stadium": {
   "article": "Lang Park",
-  "file": null
+  "file": "Suncorp_Stadium,_April_2024_(Reds_v_Blues).jpg",
+  "_ovart": "Lang Park",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Suncorp_Stadium%2C_April_2024_%28Reds_v_Blues%29.jpg/960px-Suncorp_Stadium%2C_April_2024_%28Reds_v_Blues%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Suncorp_Stadium,_April_2024_(Reds_v_Blues).jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "MarioBayo"
+  },
+  "_mf": "Suncorp_Stadium,_April_2024_(Reds_v_Blues).jpg"
  },
  "Coopers Stadium": {
   "article": "Hindmarsh Stadium",
-  "file": null
+  "file": "Adelaide_United_FC_vs._Sydney_FC_at_Hindmarsh_Stadium_-_April_2023.JPG",
+  "_ovart": "Hindmarsh Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Adelaide_United_FC_vs._Sydney_FC_at_Hindmarsh_Stadium_-_April_2023.JPG/960px-Adelaide_United_FC_vs._Sydney_FC_at_Hindmarsh_Stadium_-_April_2023.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Adelaide_United_FC_vs._Sydney_FC_at_Hindmarsh_Stadium_-_April_2023.JPG",
+   "lic": "CC BY 4.0",
+   "art": "Normangerman"
+  },
+  "_mf": "Adelaide_United_FC_vs._Sydney_FC_at_Hindmarsh_Stadium_-_April_2023.JPG"
  },
  "HBF Park": {
   "article": "Perth Rectangular Stadium",
-  "file": null
+  "file": "Perth_Oval_Panorama_January_2017.jpg",
+  "_ovart": "Perth Rectangular Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Perth_Oval_Panorama_January_2017.jpg/960px-Perth_Oval_Panorama_January_2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Perth_Oval_Panorama_January_2017.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Paladisious"
+  },
+  "_mf": "Perth_Oval_Panorama_January_2017.jpg"
  },
  "McDonald Jones Stadium": {
   "article": "Newcastle International Sports Centre",
-  "file": null
+  "file": "Hunter_Stadium_Day_(cropped).JPG",
+  "_ovart": "Newcastle International Sports Centre",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Hunter_Stadium_Day_%28cropped%29.JPG/960px-Hunter_Stadium_Day_%28cropped%29.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Hunter_Stadium_Day_(cropped).JPG",
+   "lic": "CC BY-SA 4.0",
+   "art": "Holdenman05"
+  },
+  "_mf": "Hunter_Stadium_Day_(cropped).JPG"
  },
  "Polytec Stadium": {
   "article": "Central Coast Stadium",
-  "file": null
+  "file": "Bluetongue_CC_Stadium.jpg",
+  "_ovart": "Central Coast Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Bluetongue_CC_Stadium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bluetongue_CC_Stadium.jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "Unknown (Ownership of copyright Central Coast Mariners Football Club)"
+  },
+  "_mf": "Bluetongue_CC_Stadium.jpg"
  },
  "Campbelltown Sports Stadium": {
   "article": "Campbelltown Sports Stadium",
-  "file": null
+  "file": "Campbelltown_Sports_Stadium.jpg",
+  "_ovart": "Campbelltown Sports Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Campbelltown_Sports_Stadium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Campbelltown_Sports_Stadium.jpg",
+   "lic": "CC BY 2.0",
+   "art": "Campbelltown City Council"
+  },
+  "_mf": "Campbelltown_Sports_Stadium.jpg"
  },
  "Hnry Stadium": {
   "article": "Wellington Regional Stadium",
-  "file": null
+  "file": "All_Whites_v_Peru_11_November_2017.jpg",
+  "_ovart": "Wellington Regional Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/All_Whites_v_Peru_11_November_2017.jpg/960px-All_Whites_v_Peru_11_November_2017.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:All_Whites_v_Peru_11_November_2017.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "NZ Footballs Conscience"
+  },
+  "_mf": "All_Whites_v_Peru_11_November_2017.jpg"
  },
  "Go Media Stadium": {
   "article": "Mount Smart Stadium",
-  "file": null
+  "file": "EricssonStadium00.jpg",
+  "_ovart": "Mount Smart Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f1/EricssonStadium00.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:EricssonStadium00.jpg",
+   "lic": "Public domain",
+   "art": ""
+  },
+  "_mf": "EricssonStadium00.jpg"
  },
  "Stadium Australia": {
   "article": "Stadium Australia",
-  "file": null
+  "file": "2022_NRLGF_stadium.jpg",
+  "_ovart": "Stadium Australia",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/2022_NRLGF_stadium.jpg/960px-2022_NRLGF_stadium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2022_NRLGF_stadium.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Storm machine"
+  },
+  "_mf": "2022_NRLGF_stadium.jpg"
  },
  "Stade Prince Moulay Abdellah": {
   "article": "Prince Moulay Abdellah Stadium",
-  "file": null
+  "file": "Moulay_Abdellah_Stadium.jpg",
+  "_ovart": "Prince Moulay Abdellah Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Moulay_Abdellah_Stadium.jpg/960px-Moulay_Abdellah_Stadium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moulay_Abdellah_Stadium.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Reda benkhadra"
+  },
+  "_mf": "Moulay_Abdellah_Stadium.jpg"
  },
  "Stade Mohammed V": {
   "article": "Mohammed V Stadium",
-  "file": null
+  "file": "Mohammed_V_stadium.jpg",
+  "_ovart": "Mohammed V Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Mohammed_V_stadium.jpg/960px-Mohammed_V_stadium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mohammed_V_stadium.jpg",
+   "lic": "CC0",
+   "art": "DRONE PROD-CINE MAROC"
+  },
+  "_mf": "Mohammed_V_stadium.jpg"
  },
  "Stade Adrar": {
   "article": "Adrar Stadium",
-  "file": null
+  "file": "Adrar_Stadium_Agadir,_FIFA_CWC_2013.jpg",
+  "_ovart": "Adrar Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Adrar_Stadium_Agadir%2C_FIFA_CWC_2013.jpg/960px-Adrar_Stadium_Agadir%2C_FIFA_CWC_2013.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Adrar_Stadium_Agadir,_FIFA_CWC_2013.jpg",
+   "lic": "CC0",
+   "art": "Cltjames"
+  },
+  "_mf": "Adrar_Stadium_Agadir,_FIFA_CWC_2013.jpg"
  },
  "Stade Moulay Hassan": {
   "article": "Moulay Hassan Stadium",
-  "file": null
+  "file": "Moulay_El_Hassan_stadium.jpg",
+  "_ovart": "Moulay Hassan Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Moulay_El_Hassan_stadium.jpg/960px-Moulay_El_Hassan_stadium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Moulay_El_Hassan_stadium.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "RACHID BAYA"
+  },
+  "_mf": "Moulay_El_Hassan_stadium.jpg"
  },
  "Stade Al Medina": {
   "article": "Al Medina Stadium",
-  "file": null
+  "file": "Al_Barid_Stadium_(Nov_25).jpg",
+  "_ovart": "Al Medina Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Al_Barid_Stadium_%28Nov_25%29.jpg/960px-Al_Barid_Stadium_%28Nov_25%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Al_Barid_Stadium_(Nov_25).jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Reda benkhadra"
+  },
+  "_mf": "Al_Barid_Stadium_(Nov_25).jpg"
  },
  "Stade El Abdi": {
   "article": "Ben M'Hamed El Abdi Stadium",
-  "file": null
+  "file": null,
+  "_ovart": "Ben M'Hamed El Abdi Stadium",
+  "_fb": 1
  },
  "Stade El Harti": {
   "article": "El Harti Stadium",
-  "file": null
+  "file": "Marrakech_El_Harti_Stadium.jpg",
+  "_ovart": "El Harti Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Marrakech_El_Harti_Stadium.jpg/960px-Marrakech_El_Harti_Stadium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Marrakech_El_Harti_Stadium.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Alan Price"
+  },
+  "_mf": "Marrakech_El_Harti_Stadium.jpg"
  },
  "Stade Saniat Rmel": {
   "article": "Saniat Rmel Stadium",
-  "file": null
+  "file": null,
+  "_ovart": "Saniat Rmel Stadium",
+  "_fb": 1
  },
  "Stade Ahmed Choukri": {
   "article": "Ahmed Choukri Stadium",
-  "file": null
+  "file": null,
+  "_ovart": "Ahmed Choukri Stadium",
+  "_fb": 1
  },
  "Cairo International Stadium": {
   "article": "Cairo International Stadium",
-  "file": null
+  "file": "Panorma_Cairo_Stadium.jpg",
+  "_ovart": "Cairo International Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Panorma_Cairo_Stadium.jpg/960px-Panorma_Cairo_Stadium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Panorma_Cairo_Stadium.jpg",
+   "lic": "Public domain",
+   "art": "w:User:Crosskimo"
+  },
+  "_mf": "Panorma_Cairo_Stadium.jpg"
  },
  "Borg El Arab Stadium": {
   "article": "Borg El Arab Stadium",
-  "file": null
+  "file": "Borgelarabstadium2009.jpg",
+  "_ovart": "Borg El Arab Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d1/Borgelarabstadium2009.jpg/960px-Borgelarabstadium2009.jpg",
+   "page": "https://en.wikipedia.org/wiki/File:Borgelarabstadium2009.jpg",
+   "lic": "CC-BY-SA-3.0",
+   "art": "khaledattalla"
+  },
+  "_mf": "Borgelarabstadium2009.jpg"
  },
  "Alexandria Stadium": {
   "article": "Alexandria Stadium",
-  "file": null
+  "file": "GD-EG-Alex-Stade002.JPG",
+  "_ovart": "Alexandria Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/GD-EG-Alex-Stade002.JPG/960px-GD-EG-Alex-Stade002.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:GD-EG-Alex-Stade002.JPG",
+   "lic": "CC BY-SA 2.5",
+   "art": ""
+  },
+  "_mf": "GD-EG-Alex-Stade002.JPG"
  },
  "Osman Ahmed Osman Stadium": {
   "article": "Osman Ahmed Osman Stadium",
-  "file": null
+  "file": "Osman_Ahmad_Osman_Stadium.jpg",
+  "_ovart": "Osman Ahmed Osman Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Osman_Ahmad_Osman_Stadium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Osman_Ahmad_Osman_Stadium.jpg",
+   "lic": "Public domain",
+   "art": "User:Crosskimo"
+  },
+  "_mf": "Osman_Ahmad_Osman_Stadium.jpg"
  },
  "Petrosport Stadium": {
   "article": "Petrosport Stadium",
-  "file": null
+  "file": "Petro_Sport_Stadium_Cairo_2018.jpg",
+  "_ovart": "Petrosport Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Petro_Sport_Stadium_Cairo_2018.jpg/960px-Petro_Sport_Stadium_Cairo_2018.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Petro_Sport_Stadium_Cairo_2018.jpg",
+   "lic": "Public domain",
+   "art": "Crosskimo at English Wikipedia"
+  },
+  "_mf": "Petro_Sport_Stadium_Cairo_2018.jpg"
  },
  "30 June Stadium": {
   "article": "30 June Stadium",
-  "file": null
+  "file": "30_June_Stadium_Cairo.jpg",
+  "_ovart": "30 June Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/30_June_Stadium_Cairo.jpg/960px-30_June_Stadium_Cairo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:30_June_Stadium_Cairo.jpg",
+   "lic": "Public domain",
+   "art": "Crosskimo at English Wikipedia"
+  },
+  "_mf": "30_June_Stadium_Cairo.jpg"
  },
  "Gehaz El Reyada Stadium": {
   "article": "Gehaz El Reyada Stadium",
-  "file": null
+  "file": "Cairo_International_Stadium.jpg",
+  "_ovart": "Gehaz El Reyada Stadium",
+  "_fb": 1,
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Cairo_International_Stadium.jpg/960px-Cairo_International_Stadium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cairo_International_Stadium.jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "The original uploader was Realman208 at English Wikipedia."
+  },
+  "_mf": "Cairo_International_Stadium.jpg"
  },
  "Cairo Military Academy Stadium": {
   "article": "Cairo Military Academy Stadium",
-  "file": null
+  "file": "Cairo_military_academy_stadium_2022.jpg",
+  "_ovart": "Cairo Military Academy Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Cairo_military_academy_stadium_2022.jpg/960px-Cairo_military_academy_stadium_2022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cairo_military_academy_stadium_2022.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Crosskimo"
+  },
+  "_mf": "Cairo_military_academy_stadium_2022.jpg"
  },
  "Suez Canal Stadium": {
   "article": "Suez Canal Stadium",
-  "file": null
+  "file": "Cairo_International_Stadium.jpg",
+  "_ovart": "Suez Canal Stadium",
+  "_fb": 1,
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Cairo_International_Stadium.jpg/960px-Cairo_International_Stadium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cairo_International_Stadium.jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "The original uploader was Realman208 at English Wikipedia."
+  },
+  "_mf": "Cairo_International_Stadium.jpg"
  },
  "Suez Stadium": {
   "article": "Suez Stadium",
-  "file": null
+  "file": "Suez_Stadium.jpg",
+  "_ovart": "Suez Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/db/Suez_Stadium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Suez_Stadium.jpg",
+   "lic": "Public domain",
+   "art": "Crosskimo at English Wikipedia"
+  },
+  "_mf": "Suez_Stadium.jpg"
  },
  "Ghazl El Mahalla Stadium": {
   "article": "Ghazl El Mahalla Stadium",
-  "file": null
+  "file": "Mahalla_weaving_company_-Egypt_1950s.jpg",
+  "_ovart": "Ghazl El Mahalla Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Mahalla_weaving_company_-Egypt_1950s.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mahalla_weaving_company_-Egypt_1950s.jpg",
+   "lic": "Public domain",
+   "art": "Unknown authorUnknown author"
+  },
+  "_mf": "Mahalla_weaving_company_-Egypt_1950s.jpg"
  },
  "Khaled Bichara Stadium": {
   "article": "Khaled Bichara Stadium",
-  "file": null
+  "file": "Cairo_International_Stadium.jpg",
+  "_ovart": "Khaled Bichara Stadium",
+  "_fb": 1,
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Cairo_International_Stadium.jpg/960px-Cairo_International_Stadium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cairo_International_Stadium.jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "The original uploader was Realman208 at English Wikipedia."
+  },
+  "_mf": "Cairo_International_Stadium.jpg"
  },
  "Asyut University Stadium": {
   "article": "Asiut University Stadium",
-  "file": null
+  "file": "Cairo_International_Stadium.jpg",
+  "_ovart": "Asiut University Stadium",
+  "_fb": 1,
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Cairo_International_Stadium.jpg/960px-Cairo_International_Stadium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cairo_International_Stadium.jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "The original uploader was Realman208 at English Wikipedia."
+  },
+  "_mf": "Cairo_International_Stadium.jpg"
  },
  "Puskás Aréna": {
   "article": "Puskás Aréna",
-  "file": null
+  "file": "Puskás_Aréna_01.jpg",
+  "_ovart": "Puskás Aréna",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Pusk%C3%A1s_Ar%C3%A9na_01.jpg/960px-Pusk%C3%A1s_Ar%C3%A9na_01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Pusk%C3%A1s_Ar%C3%A9na_01.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "OD Pictures"
+  },
+  "_mf": "Puskás_Aréna_01.jpg"
  },
  "Allianz Stadium Sydney": {
   "article": "Sydney Football Stadium",
-  "file": null
+  "file": null,
+  "_ovart": "Sydney Football Stadium",
+  "_fb": 1
  },
  "Melbourne Cricket Ground": {
   "article": "Melbourne Cricket Ground",
-  "file": null
+  "file": "2017_AFL_Grand_Final_panorama_during_national_anthem.jpg",
+  "_ovart": "Melbourne Cricket Ground",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/2017_AFL_Grand_Final_panorama_during_national_anthem.jpg/960px-2017_AFL_Grand_Final_panorama_during_national_anthem.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:2017_AFL_Grand_Final_panorama_during_national_anthem.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Flickerd"
+  },
+  "_mf": "2017_AFL_Grand_Final_panorama_during_national_anthem.jpg"
  },
  "Grand Stade de Tanger": {
   "article": "Ibn Batouta Stadium",
-  "file": null
+  "file": "Tangier_Stadium.jpg",
+  "_ovart": "Ibn Batouta Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Tangier_Stadium.jpg/960px-Tangier_Stadium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tangier_Stadium.jpg",
+   "lic": "CC0",
+   "art": "Ymax2016"
+  },
+  "_mf": "Tangier_Stadium.jpg"
  },
  "Stade de Fès": {
   "article": "Fez Stadium",
-  "file": null
+  "file": "Complexe_sportif_de_Fès.jpg",
+  "_ovart": "Fez Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Complexe_sportif_de_F%C3%A8s.jpg/960px-Complexe_sportif_de_F%C3%A8s.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Complexe_sportif_de_F%C3%A8s.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "KSKB1935"
+  },
+  "_mf": "Complexe_sportif_de_Fès.jpg"
  },
  "Stade d’Honneur Meknès": {
   "article": "Honneur Stadium",
-  "file": null
+  "file": "Stade_d'honneur.jpg",
+  "_ovart": "Honneur Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Stade_d%27honneur.jpg/960px-Stade_d%27honneur.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Stade_d%27honneur.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Houari bakh"
+  },
+  "_mf": "Stade_d'honneur.jpg"
  },
  "Stade Municipal de Berkane": {
   "article": "Berkane Municipal Stadium",
-  "file": null
+  "file": null,
+  "_ovart": "Berkane Municipal Stadium",
+  "_fb": 1
  },
  "New Administrative Capital Stadium": {
   "article": "New Administrative Capital Stadium",
-  "file": null
+  "file": "New_Administrative_Capital_Stadium.jpg",
+  "_ovart": "New Administrative Capital Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/New_Administrative_Capital_Stadium.jpg/960px-New_Administrative_Capital_Stadium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:New_Administrative_Capital_Stadium.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Crosskimo"
+  },
+  "_mf": "New_Administrative_Capital_Stadium.jpg"
  },
  "Stadionul Municipal Botoșani": {
   "article": "Municipal Stadium (Botoșani)",
-  "file": null
+  "file": null,
+  "_ovart": "Municipal Stadium (Botoșani)",
+  "_fb": 1
  },
  "Estadio Nacional Julio Martínez Prádanos": {
   "article": "Estadio Nacional Julio Martínez Prádanos",
-  "file": null
+  "file": "Inicio_del_partido_Chile_-_Uruguay,_Copa_América_Chile_2015.jpg",
+  "_ovart": "Estadio Nacional Julio Martínez Prádanos",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Inicio_del_partido_Chile_-_Uruguay%2C_Copa_Am%C3%A9rica_Chile_2015.jpg/960px-Inicio_del_partido_Chile_-_Uruguay%2C_Copa_Am%C3%A9rica_Chile_2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Inicio_del_partido_Chile_-_Uruguay,_Copa_Am%C3%A9rica_Chile_2015.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Abbagliati"
+  },
+  "_mf": "Inicio_del_partido_Chile_-_Uruguay,_Copa_América_Chile_2015.jpg"
  },
  "Estadio Monumental David Arellano": {
   "article": "Estadio Monumental David Arellano",
-  "file": null
+  "file": "Estadio_Monumental_2009.jpg",
+  "_ovart": "Estadio Monumental David Arellano",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Estadio_Monumental_2009.jpg/960px-Estadio_Monumental_2009.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Monumental_2009.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Carlos yo"
+  },
+  "_mf": "Estadio_Monumental_2009.jpg"
  },
  "Claro Arena": {
   "article": "Claro Arena",
-  "file": null
+  "file": "Vista_Aérea_del_Claro_Arena_(San_Carlos_de_Apoquindo).jpg",
+  "_ovart": "Claro Arena",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Vista_A%C3%A9rea_del_Claro_Arena_%28San_Carlos_de_Apoquindo%29.jpg/960px-Vista_A%C3%A9rea_del_Claro_Arena_%28San_Carlos_de_Apoquindo%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vista_A%C3%A9rea_del_Claro_Arena_(San_Carlos_de_Apoquindo).jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Beto Comunicaciones"
+  },
+  "_mf": "Vista_Aérea_del_Claro_Arena_(San_Carlos_de_Apoquindo).jpg"
  },
  "Estadio Bicentenario de La Florida": {
   "article": "Estadio Bicentenario de La Florida",
-  "file": null
+  "file": "Estadio_Bicentenario_de_La_Florida.jpg",
+  "_ovart": "Estadio Bicentenario de La Florida",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Estadio_Bicentenario_de_La_Florida.jpg/960px-Estadio_Bicentenario_de_La_Florida.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Bicentenario_de_La_Florida.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Corsario CL"
+  },
+  "_mf": "Estadio_Bicentenario_de_La_Florida.jpg"
  },
  "Estadio Municipal de La Cisterna": {
   "article": "Estadio Municipal de La Cisterna",
-  "file": null
+  "file": "Estadio_Municipal_de_La_Cisterna_Palestino_v_Deportes_Copiapó_20230730_01.jpg",
+  "_ovart": "Estadio Municipal de La Cisterna",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Estadio_Municipal_de_La_Cisterna_Palestino_v_Deportes_Copiap%C3%B3_20230730_01.jpg/960px-Estadio_Municipal_de_La_Cisterna_Palestino_v_Deportes_Copiap%C3%B3_20230730_01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Municipal_de_La_Cisterna_Palestino_v_Deportes_Copiap%C3%B3_20230730_01.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Carlos yo"
+  },
+  "_mf": "Estadio_Municipal_de_La_Cisterna_Palestino_v_Deportes_Copiapó_20230730_01.jpg"
  },
  "Estadio Sausalito": {
   "article": "Estadio Sausalito",
-  "file": null
+  "file": "Everton_-_Cobreloa,_23-08-2015_-_Estadio_Sausalito.JPG",
+  "_ovart": "Estadio Sausalito",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Everton_-_Cobreloa%2C_23-08-2015_-_Estadio_Sausalito.JPG/960px-Everton_-_Cobreloa%2C_23-08-2015_-_Estadio_Sausalito.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Everton_-_Cobreloa,_23-08-2015_-_Estadio_Sausalito.JPG",
+   "lic": "CC BY-SA 4.0",
+   "art": "Carlos yo"
+  },
+  "_mf": "Everton_-_Cobreloa,_23-08-2015_-_Estadio_Sausalito.JPG"
  },
  "Estadio Ester Roa Rebolledo": {
   "article": "Estadio Ester Roa",
-  "file": null
+  "file": "Estadio_Ester_Roa_Rebolledo.JPG",
+  "_ovart": "Estadio Ester Roa",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Estadio_Ester_Roa_Rebolledo.JPG/960px-Estadio_Ester_Roa_Rebolledo.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Ester_Roa_Rebolledo.JPG",
+   "lic": "CC BY-SA 4.0",
+   "art": "Daniblue21"
+  },
+  "_mf": "Estadio_Ester_Roa_Rebolledo.JPG"
  },
  "Estadio Huachipato-CAP Acero": {
   "article": "Estadio Huachipato-CAP Acero",
-  "file": null
+  "file": "Colosseo_2020.jpg",
+  "_ovart": "Estadio Huachipato-CAP Acero",
+  "_fb": 1,
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/960px-Colosseo_2020.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "FeaturedPics"
+  },
+  "_mf": "Colosseo_2020.jpg"
  },
  "Estadio Francisco Sánchez Rumoroso": {
   "article": "Estadio Francisco Sánchez Rumoroso",
-  "file": null
+  "file": "EstadioFranciscoSánchezRumoroso.jpg",
+  "_ovart": "Estadio Francisco Sánchez Rumoroso",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/EstadioFranciscoS%C3%A1nchezRumoroso.jpg/960px-EstadioFranciscoS%C3%A1nchezRumoroso.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:EstadioFranciscoS%C3%A1nchezRumoroso.jpg",
+   "lic": "CC BY-SA 2.0",
+   "art": "dbravosilva from Coquimbo, Chile"
+  },
+  "_mf": "EstadioFranciscoSánchezRumoroso.jpg"
  },
  "Estadio La Portada": {
   "article": "Estadio La Portada",
-  "file": null
+  "file": "Portada_2015_6.jpg",
+  "_ovart": "Estadio La Portada",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Portada_2015_6.jpg/960px-Portada_2015_6.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Portada_2015_6.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Cakitarika"
+  },
+  "_mf": "Portada_2015_6.jpg"
  },
  "Estadio Nelson Oyarzún Arenas": {
   "article": "Estadio Nelson Oyarzún",
-  "file": null
+  "file": "Estadio_Nelson_Oyarzún_de_Chillán.jpg",
+  "_ovart": "Estadio Nelson Oyarzún",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Estadio_Nelson_Oyarz%C3%BAn_de_Chill%C3%A1n.jpg/960px-Estadio_Nelson_Oyarz%C3%BAn_de_Chill%C3%A1n.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Nelson_Oyarz%C3%BAn_de_Chill%C3%A1n.jpg",
+   "lic": "CC BY-SA 2.0",
+   "art": "https://www.flickr.com/people/37008794@N03 Mi Planeta Personal"
+  },
+  "_mf": "Estadio_Nelson_Oyarzún_de_Chillán.jpg"
  },
  "Estadio El Cobre": {
   "article": "Estadio El Cobre",
-  "file": null
+  "file": "Fotoestadio.jpg",
+  "_ovart": "Estadio El Cobre",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Fotoestadio.jpg/960px-Fotoestadio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fotoestadio.jpg",
+   "lic": "Public domain",
+   "art": "Cristián D."
+  },
+  "_mf": "Fotoestadio.jpg"
  },
  "Estadio Nicolás Chahuán Nazar": {
   "article": "Estadio Municipal Nicolás Chahuán Nazar",
-  "file": null
+  "file": "Unión_La_Calera_-_Colo-Colo_20190506_34.jpg",
+  "_ovart": "Estadio Municipal Nicolás Chahuán Nazar",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Uni%C3%B3n_La_Calera_-_Colo-Colo_20190506_34.jpg/960px-Uni%C3%B3n_La_Calera_-_Colo-Colo_20190506_34.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Uni%C3%B3n_La_Calera_-_Colo-Colo_20190506_34.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Carlos Figueroa Rojas"
+  },
+  "_mf": "Unión_La_Calera_-_Colo-Colo_20190506_34.jpg"
  },
  "Estadio El Teniente": {
   "article": "Estadio El Teniente",
-  "file": null
+  "file": "20250830_Estadio_Codelco_El_Teniente_2.jpg",
+  "_ovart": "Estadio El Teniente",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/20250830_Estadio_Codelco_El_Teniente_2.jpg/960px-20250830_Estadio_Codelco_El_Teniente_2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:20250830_Estadio_Codelco_El_Teniente_2.jpg",
+   "lic": "CC BY 4.0",
+   "art": "Aeveraal"
+  },
+  "_mf": "20250830_Estadio_Codelco_El_Teniente_2.jpg"
  },
  "Sportzentrum FSS": {
   "article": null,
