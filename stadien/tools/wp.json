@@ -4833,17 +4833,8 @@
   "_f": "Istra_1961_vs._Dinamo,_Aldo_Drosina.JPG"
  },
  "Stadion Varteks": {
-  "article": "Stadion Varteks",
-  "file": "Dvorana_Dražen_Petrović.jpg",
-  "_ovart": "Stadion Varteks",
-  "meta": {
-   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Dvorana_Dra%C5%BEen_Petrovi%C4%87.jpg/960px-Dvorana_Dra%C5%BEen_Petrovi%C4%87.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Dvorana_Dra%C5%BEen_Petrovi%C4%87.jpg",
-   "lic": "CC BY-SA 4.0",
-   "art": "Suradnik13"
-  },
-  "_mf": "Dvorana_Dražen_Petrović.jpg",
-  "_f": "Dvorana_Dražen_Petrović.jpg"
+  "article": null,
+  "file": null
  },
  "Stadion Rujevica": {
   "article": "Stadion Rujevica",
@@ -4859,16 +4850,8 @@
   "_f": "Rujevica_stadium,_Rijeka,_Croatia.jpg"
  },
  "Gradski stadion Velika Gorica": {
-  "article": "Gradski stadion Velika Gorica",
-  "file": "Dvorana_Dražen_Petrović.jpg",
-  "_ovart": "Gradski stadion Velika Gorica",
-  "meta": {
-   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Dvorana_Dra%C5%BEen_Petrovi%C4%87.jpg/960px-Dvorana_Dra%C5%BEen_Petrovi%C4%87.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Dvorana_Dra%C5%BEen_Petrovi%C4%87.jpg",
-   "lic": "CC BY-SA 4.0",
-   "art": "Suradnik13"
-  },
-  "_mf": "Dvorana_Dražen_Petrović.jpg"
+  "article": null,
+  "file": null
  },
  "Stadion Ivan Kušek-Apaš": {
   "article": "Gradski stadion (Koprivnica)",
@@ -4880,7 +4863,8 @@
    "lic": "CC BY-SA 3.0",
    "art": "Frane Lovošević"
   },
-  "_mf": "Stadion_Slaven_Belupa_-_panoramio.jpg"
+  "_mf": "Stadion_Slaven_Belupa_-_panoramio.jpg",
+  "_f": "Stadion_Slaven_Belupa_-_panoramio.jpg"
  },
  "Fortuna Arena": {
   "article": "Fortuna Arena",
@@ -4904,7 +4888,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Interhofer"
   },
-  "_mf": "Stadion_Sparty_na_Letné_(srpen_2020).jpg"
+  "_mf": "Stadion_Sparty_na_Letné_(srpen_2020).jpg",
+  "_f": "Stadion_Sparty_na_Letné_(srpen_2020).jpg"
  },
  "Na Stínadlech": {
   "article": "Na Stínadlech",
@@ -4916,7 +4901,8 @@
    "lic": "Public domain",
    "art": "Pan Hyde"
   },
-  "_mf": "Stadion_Na_Stínadlech_(uvnitř).jpg"
+  "_mf": "Stadion_Na_Stínadlech_(uvnitř).jpg",
+  "_f": "Stadion_Na_Stínadlech_(uvnitř).jpg"
  },
  "Městský stadion Ostrava": {
   "article": "Městský stadion (Ostrava)",
@@ -4928,7 +4914,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Jenis"
   },
-  "_mf": "Ostrava-Vítkovice_stadium.jpg"
+  "_mf": "Ostrava-Vítkovice_stadium.jpg",
+  "_f": "Ostrava-Vítkovice_stadium.jpg"
  },
  "Andrův stadion": {
   "article": "Andrův stadion",
@@ -4940,7 +4927,8 @@
    "lic": "CC BY 3.0",
    "art": "Michal Maňas"
   },
-  "_mf": "Andruv_stadion.jpg"
+  "_mf": "Andruv_stadion.jpg",
+  "_f": "Andruv_stadion.jpg"
  },
  "Doosan Arena": {
   "article": "Doosan Arena",
@@ -4964,7 +4952,8 @@
    "lic": "CC BY-SA 3.0",
    "art": "Jiří Sedláček - Frettie"
   },
-  "_mf": "Srbská_stadium_overview_in_Brno,_Brno-city_District.jpg"
+  "_mf": "Srbská_stadium_overview_in_Brno,_Brno-city_District.jpg",
+  "_f": "Srbská_stadium_overview_in_Brno,_Brno-city_District.jpg"
  },
  "Stadion u Nisy": {
   "article": "Stadion u Nisy",
@@ -4976,7 +4965,8 @@
    "lic": "CC BY-SA 3.0",
    "art": "Adam Fogl"
   },
-  "_mf": "Liberec,_stadion_U_Nisy.JPG"
+  "_mf": "Liberec,_stadion_U_Nisy.JPG",
+  "_f": "Liberec,_stadion_U_Nisy.JPG"
  },
  "Malšovická aréna": {
   "article": "Malšovická aréna",
@@ -4994,7 +4984,8 @@
    "lic": "CC BY 4.0",
    "art": "El Loko"
   },
-  "_mf": "Ďolíček_view_from_sektor_b.jpg"
+  "_mf": "Ďolíček_view_from_sektor_b.jpg",
+  "_f": "Ďolíček_view_from_sektor_b.jpg"
  },
  "Letná Zlín": {
   "article": "Letná Stadion (Zlín)",
@@ -5006,7 +4997,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Palickap"
   },
-  "_mf": "Zlín,_stadion_Letná,_tribuna_jih.jpg"
+  "_mf": "Zlín,_stadion_Letná,_tribuna_jih.jpg",
+  "_f": "Zlín,_stadion_Letná,_tribuna_jih.jpg"
  },
  "Stadion Střelnice": {
   "article": "Stadion Střelnice",
@@ -5030,7 +5022,8 @@
    "lic": "CC BY 4.0",
    "art": "EL Loko"
   },
-  "_mf": "Městský_stadion_Mladá_Boleslav_DSC_6649.jpg"
+  "_mf": "Městský_stadion_Mladá_Boleslav_DSC_6649.jpg",
+  "_f": "Městský_stadion_Mladá_Boleslav_DSC_6649.jpg"
  },
  "CFIG Arena": {
   "article": "CFIG Arena",
@@ -5054,7 +5047,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Ssu"
   },
-  "_mf": "Lerkendal_stadion,_2021.jpg"
+  "_mf": "Lerkendal_stadion,_2021.jpg",
+  "_f": "Lerkendal_stadion,_2021.jpg"
  },
  "Brann Stadion": {
   "article": "Brann Stadion",
@@ -5066,7 +5060,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Marius Vassnes"
   },
-  "_mf": "Brann_stadion,_Bergen.jpg"
+  "_mf": "Brann_stadion,_Bergen.jpg",
+  "_f": "Brann_stadion,_Bergen.jpg"
  },
  "Intility Arena": {
   "article": "Intility Arena",
@@ -5078,7 +5073,8 @@
    "lic": "CC BY-SA 3.0",
    "art": "Kjetil Ree"
   },
-  "_mf": "Intility_Arena_(bilde05)_(8._september_2018).jpg"
+  "_mf": "Intility_Arena_(bilde05)_(8._september_2018).jpg",
+  "_f": "Intility_Arena_(bilde05)_(8._september_2018).jpg"
  },
  "Lyse Arena": {
   "article": "Viking Stadion",
@@ -5090,7 +5086,8 @@
    "lic": "CC BY-SA 2.5",
    "art": "J. Ådnanes"
   },
-  "_mf": "Btd_viking_stadion_lr.jpg"
+  "_mf": "Btd_viking_stadion_lr.jpg",
+  "_f": "Btd_viking_stadion_lr.jpg"
  },
  "Sparebanken Norge Arena": {
   "article": "Sør Arena",
@@ -5102,7 +5099,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Havstad112"
   },
-  "_mf": "Sør-Arena-1.jpg"
+  "_mf": "Sør-Arena-1.jpg",
+  "_f": "Sør-Arena-1.jpg"
  },
  "Fredrikstad Stadion": {
   "article": "Fredrikstad Stadion",
@@ -5114,7 +5112,8 @@
    "lic": "CC BY-SA 3.0",
    "art": "Arnemann at English Wikipedia"
   },
-  "_mf": "Fredrikstad_stadion.jpg"
+  "_mf": "Fredrikstad_stadion.jpg",
+  "_f": "Fredrikstad_stadion.jpg"
  },
  "Aker Stadion": {
   "article": "Aker Stadion",
@@ -5126,7 +5125,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Olaf Meister"
   },
-  "_mf": "Aker_Stadion_2017.jpg"
+  "_mf": "Aker_Stadion_2017.jpg",
+  "_f": "Aker_Stadion_2017.jpg"
  },
  "Color Line Stadion": {
   "article": "Color Line Stadion",
@@ -5138,7 +5138,8 @@
    "lic": "CC BY 2.0",
    "art": ""
   },
-  "_mf": "Color_Line_stadion.jpg"
+  "_mf": "Color_Line_stadion.jpg",
+  "_f": "Color_Line_stadion.jpg"
  },
  "Åråsen Stadion": {
   "article": "Åråsen Stadion",
@@ -5162,7 +5163,8 @@
    "lic": "CC BY-SA 2.5",
    "art": "Røed"
   },
-  "_mf": "Aspmyra_stadion.jpg"
+  "_mf": "Aspmyra_stadion.jpg",
+  "_f": "Aspmyra_stadion.jpg"
  },
  "Briskeby Stadion": {
   "article": "Briskeby Stadion",
@@ -5198,7 +5200,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Diego Delso"
   },
-  "_mf": "Estadio_Alfheim,_Tromsø,_Noruega,_2019-09-04,_DD_32.jpg"
+  "_mf": "Estadio_Alfheim,_Tromsø,_Noruega,_2019-09-04,_DD_32.jpg",
+  "_f": "Estadio_Alfheim,_Tromsø,_Noruega,_2019-09-04,_DD_32.jpg"
  },
  "Jotun Arena": {
   "article": "Sandefjord Arena",
@@ -5228,7 +5231,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Arild Vågen"
   },
-  "_mf": "Tele2_Arena_September_2014_14_(cropped_2).jpg"
+  "_mf": "Tele2_Arena_September_2014_14_(cropped_2).jpg",
+  "_f": "Tele2_Arena_September_2014_14_(cropped_2).jpg"
  },
  "Gamla Ullevi": {
   "article": "Gamla Ullevi",
@@ -5240,7 +5244,8 @@
    "lic": "CC BY-SA 3.0",
    "art": "Averater"
   },
-  "_mf": "Aerial_photo_of_Gamla_Ullevi_Gothenburg_2013-10-27.jpg"
+  "_mf": "Aerial_photo_of_Gamla_Ullevi_Gothenburg_2013-10-27.jpg",
+  "_f": "Aerial_photo_of_Gamla_Ullevi_Gothenburg_2013-10-27.jpg"
  },
  "Borås Arena": {
   "article": "Borås Arena",
@@ -5252,7 +5257,8 @@
    "lic": "CC BY-SA 3.0",
    "art": "Adrian Pierre Pihl Spahiu"
   },
-  "_mf": "Borasarena.JPG"
+  "_mf": "Borasarena.JPG",
+  "_f": "Borasarena.JPG"
  },
  "Guldfågeln Arena": {
   "article": "Guldfågeln Arena",
@@ -5270,7 +5276,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Timmietovenaar"
   },
-  "_mf": "Örjans_Vall_Halmstads_BK_IMG_20230804_150150.jpg"
+  "_mf": "Örjans_Vall_Halmstads_BK_IMG_20230804_150150.jpg",
+  "_f": "Örjans_Vall_Halmstads_BK_IMG_20230804_150150.jpg"
  },
  "Studenternas IP": {
   "article": "Studenternas IP",
@@ -5282,7 +5289,8 @@
    "lic": "Public domain",
    "art": "Tompen0000"
   },
-  "_mf": "Bandyfinal2010_hammarby_celebration.jpg"
+  "_mf": "Bandyfinal2010_hammarby_celebration.jpg",
+  "_f": "Bandyfinal2010_hammarby_celebration.jpg"
  },
  "Hitachi Energy Arena": {
   "article": "Hitachi Energy Arena",
@@ -5294,7 +5302,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Toro1968"
   },
-  "_mf": "HEAVSKEIF.jpg"
+  "_mf": "HEAVSKEIF.jpg",
+  "_f": "HEAVSKEIF.jpg"
  },
  "Strandvallen": {
   "article": "Strandvallen",
@@ -5318,7 +5327,8 @@
    "lic": "CC BY-SA 3.0",
    "art": ""
   },
-  "_mf": "Stora_Valla_sommaren_2005.JPG"
+  "_mf": "Stora_Valla_sommaren_2005.JPG",
+  "_f": "Stora_Valla_sommaren_2005.JPG"
  },
  "Grimsta IP": {
   "article": "Grimsta IP",
@@ -5330,7 +5340,8 @@
    "lic": "CC BY-SA 3.0",
    "art": "Holger Motzkau"
   },
-  "_mf": "IF_Brommapojkarna-Malmö_FF_-_2014-07-06_18-21-36_(6464).jpg"
+  "_mf": "IF_Brommapojkarna-Malmö_FF_-_2014-07-06_18-21-36_(6464).jpg",
+  "_f": "IF_Brommapojkarna-Malmö_FF_-_2014-07-06_18-21-36_(6464).jpg"
  },
  "Seoul World Cup Stadium": {
   "article": "Seoul World Cup Stadium",
@@ -5342,7 +5353,8 @@
    "lic": "CC BY 2.0",
    "art": "Photo and Share CC"
   },
-  "_mf": "AFC_Champions_League_Final_1st_leg.jpg"
+  "_mf": "AFC_Champions_League_Final_1st_leg.jpg",
+  "_f": "AFC_Champions_League_Final_1st_leg.jpg"
  },
  "Munsu Football Stadium": {
   "article": "Ulsan Munsu Football Stadium",
@@ -5354,7 +5366,8 @@
    "lic": "CC BY-SA 3.0",
    "art": "Darksy07"
   },
-  "_mf": "Munsu_20121110_204310_5.jpg"
+  "_mf": "Munsu_20121110_204310_5.jpg",
+  "_f": "Munsu_20121110_204310_5.jpg"
  },
  "Jeonju World Cup Stadium": {
   "article": "Jeonju World Cup Stadium",
@@ -5366,7 +5379,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Paladisious"
   },
-  "_mf": "Jeonju_World_Cup_Stadium_2016.jpg"
+  "_mf": "Jeonju_World_Cup_Stadium_2016.jpg",
+  "_f": "Jeonju_World_Cup_Stadium_2016.jpg"
  },
  "Daejeon World Cup Stadium": {
   "article": "Daejeon World Cup Stadium",
@@ -5390,7 +5404,8 @@
    "lic": "CC BY 2.0",
    "art": "Michael Howe-Ely"
   },
-  "_mf": "Gwangju_World_Cup_Stadium.jpg"
+  "_mf": "Gwangju_World_Cup_Stadium.jpg",
+  "_f": "Gwangju_World_Cup_Stadium.jpg"
  },
  "Bucheon Stadium": {
   "article": "Bucheon Stadium",
@@ -5402,7 +5417,8 @@
    "lic": "Public domain",
    "art": "WAKA77"
   },
-  "_mf": "Bucheonstadium3.JPG"
+  "_mf": "Bucheonstadium3.JPG",
+  "_f": "Bucheonstadium3.JPG"
  },
  "Jeju World Cup Stadium": {
   "article": "Jeju World Cup Stadium",
@@ -5414,7 +5430,8 @@
    "lic": "CC BY-SA 3.0",
    "art": "dokaspar"
   },
-  "_mf": "Jeju_World_Cup_Stadium,_Jeju_Island.jpg"
+  "_mf": "Jeju_World_Cup_Stadium,_Jeju_Island.jpg",
+  "_f": "Jeju_World_Cup_Stadium,_Jeju_Island.jpg"
  },
  "Gimcheon Stadium": {
   "article": "Gimcheon Stadium",
@@ -5432,7 +5449,8 @@
    "lic": "CC BY-SA 3.0 de",
    "art": "Arne Müseler"
   },
-  "_mf": "Gangneung_Stadium.jpg"
+  "_mf": "Gangneung_Stadium.jpg",
+  "_f": "Gangneung_Stadium.jpg"
  },
  "Incheon Football Stadium": {
   "article": "Incheon Football Stadium",
@@ -5444,7 +5462,8 @@
    "lic": "CC0",
    "art": "Waka77"
   },
-  "_mf": "Incheon_Soccer_Stadium_2.JPG"
+  "_mf": "Incheon_Soccer_Stadium_2.JPG",
+  "_f": "Incheon_Soccer_Stadium_2.JPG"
  },
  "Pohang Steel Yard": {
   "article": "Pohang Steel Yard",
@@ -5456,7 +5475,8 @@
    "lic": "Public domain",
    "art": "WAKA77 This photo was taken with Canon Digital IXUS 860 IS"
   },
-  "_mf": "Pohang080413_1.jpg"
+  "_mf": "Pohang080413_1.jpg",
+  "_f": "Pohang080413_1.jpg"
  },
  "Anyang Stadium": {
   "article": "Anyang Stadium",
@@ -5468,7 +5488,8 @@
    "lic": "CC BY 4.0",
    "art": "고려"
   },
-  "_mf": "Anyang_Stadium.jpg"
+  "_mf": "Anyang_Stadium.jpg",
+  "_f": "Anyang_Stadium.jpg"
  },
  "Shanghai Stadium": {
   "article": "Shanghai Stadium",
@@ -5480,7 +5501,8 @@
    "lic": "CC0",
    "art": "IDontHaveSkype"
   },
-  "_mf": "Shanghai_Stadium_2024-08-22.jpg"
+  "_mf": "Shanghai_Stadium_2024-08-22.jpg",
+  "_f": "Shanghai_Stadium_2024-08-22.jpg"
  },
  "Workers' Stadium": {
   "article": "Workers' Stadium",
@@ -5492,7 +5514,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Edwardguo"
   },
-  "_mf": "Workers'_Stadium_from_the_Western_Stands.jpg"
+  "_mf": "Workers'_Stadium_from_the_Western_Stands.jpg",
+  "_f": "Workers'_Stadium_from_the_Western_Stands.jpg"
  },
  "Dalian Suoyuwan Football Stadium": {
   "article": "Dalian Suoyuwan Football Stadium",
@@ -5516,7 +5539,8 @@
    "lic": "CC0",
    "art": "IDontHaveSkype"
   },
-  "_mf": "Longxing_Football_Stadium_2025-06-10_(2).jpg"
+  "_mf": "Longxing_Football_Stadium_2025-06-10_(2).jpg",
+  "_f": "Longxing_Football_Stadium_2025-06-10_(2).jpg"
  },
  "Jinan Olympic Sports Center Stadium": {
   "article": "Jinan Olympic Sports Center Stadium",
@@ -5528,7 +5552,8 @@
    "lic": "CC0",
    "art": "IDontHaveSkype"
   },
-  "_mf": "Jinan_Olympic_Sports_Center_Stadium_2024-08-13.jpg"
+  "_mf": "Jinan_Olympic_Sports_Center_Stadium_2024-08-13.jpg",
+  "_f": "Jinan_Olympic_Sports_Center_Stadium_2024-08-13.jpg"
  },
  "Wuhan Sports Center Stadium": {
   "article": "Wuhan Sports Center Stadium",
@@ -5540,7 +5565,8 @@
    "lic": "CC BY-SA 3.0",
    "art": "Doraemon.tvb"
   },
-  "_mf": "Wuhan_Sport_Centre_01.jpg"
+  "_mf": "Wuhan_Sport_Centre_01.jpg",
+  "_f": "Wuhan_Sport_Centre_01.jpg"
  },
  "Tianjin Olympic Centre Stadium": {
   "article": "Tianjin Olympic Centre",
@@ -5552,7 +5578,8 @@
    "lic": "CC BY 2.0",
    "art": "Bill Benson from Tianjin, China"
   },
-  "_mf": "Tianjin_Olympic_Center_Stadium.jpg"
+  "_mf": "Tianjin_Olympic_Center_Stadium.jpg",
+  "_f": "Tianjin_Olympic_Center_Stadium.jpg"
  },
  "Huanglong Sports Center Stadium": {
   "article": "Huanglong Sports Center",
@@ -5564,7 +5591,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Damingsama"
   },
-  "_mf": "Huanglong_Sports_Center_Stadium,_Feb_2025.jpg"
+  "_mf": "Huanglong_Sports_Center_Stadium,_Feb_2025.jpg",
+  "_f": "Huanglong_Sports_Center_Stadium,_Feb_2025.jpg"
  },
  "Phoenix Hill Football Stadium": {
   "article": "Phoenix Hill Football Stadium",
@@ -5576,7 +5604,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "IDontHaveSkype"
   },
-  "_mf": "Phoenix_Hill_Sports_Park_Football_Stadium_in_Chengdu,_Sichuan,_China.jpg"
+  "_mf": "Phoenix_Hill_Sports_Park_Football_Stadium_in_Chengdu,_Sichuan,_China.jpg",
+  "_f": "Phoenix_Hill_Sports_Park_Football_Stadium_in_Chengdu,_Sichuan,_China.jpg"
  },
  "Qingdao Youth Football Stadium": {
   "article": "Qingdao Youth Football Stadium",
@@ -5588,7 +5617,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "K.Y.K.Z.K."
   },
-  "_mf": "Youth_Stadium's_interior_view.jpg"
+  "_mf": "Youth_Stadium's_interior_view.jpg",
+  "_f": "Youth_Stadium's_interior_view.jpg"
  },
  "Shenzhen Sports Center Stadium": {
   "article": "Shenzhen Sports Center Stadium",
@@ -5600,7 +5630,8 @@
    "lic": "CC0",
    "art": "DatunEast"
   },
-  "_mf": "Shenzhen_Sports_Center_Stadium_from_Inside.jpg"
+  "_mf": "Shenzhen_Sports_Center_Stadium_from_Inside.jpg",
+  "_f": "Shenzhen_Sports_Center_Stadium_from_Inside.jpg"
  },
  "Tiexi Stadium": {
   "article": "Tiexi Stadium",
@@ -5612,7 +5643,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "N509FZ"
   },
-  "_mf": "Shenyang_Tiexi_Stadium_(20240503163627).jpg"
+  "_mf": "Shenyang_Tiexi_Stadium_(20240503163627).jpg",
+  "_f": "Shenyang_Tiexi_Stadium_(20240503163627).jpg"
  },
  "Pudong Football Stadium": {
   "article": "Pudong Football Stadium",
@@ -5642,7 +5674,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Windmemories"
   },
-  "_mf": "20220818_Hanghai_Stadium_01.jpg"
+  "_mf": "20220818_Hanghai_Stadium_01.jpg",
+  "_f": "20220818_Hanghai_Stadium_01.jpg"
  },
  "Qingdao West Coast University City Sports Center": {
   "article": "Qingdao West Coast University City Sports Center",
@@ -5654,7 +5687,8 @@
    "lic": "CC0",
    "art": "IDontHaveSkype"
   },
-  "_mf": "Qingdao_West_Coast_vs_Beijing_Guoan_20240811.jpg"
+  "_mf": "Qingdao_West_Coast_vs_Beijing_Guoan_20240811.jpg",
+  "_f": "Qingdao_West_Coast_vs_Beijing_Guoan_20240811.jpg"
  },
  "Stadion Miroslava Valenty": {
   "article": "Městský fotbalový stadion Miroslava Valenty",
@@ -5666,7 +5700,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Palickap"
   },
-  "_mf": "Uherské_Hradiště,_1._FC_Slovácko-Lokomotiv_Plovdiv_(2).jpg"
+  "_mf": "Uherské_Hradiště,_1._FC_Slovácko-Lokomotiv_Plovdiv_(2).jpg",
+  "_f": "Uherské_Hradiště,_1._FC_Slovácko-Lokomotiv_Plovdiv_(2).jpg"
  },
  "Ullevaal Stadion": {
   "article": "Ullevaal Stadion",
@@ -5678,7 +5713,8 @@
    "lic": "CC BY 4.0",
    "art": "Quintin Soloviev"
   },
-  "_mf": "Ullevaal_Stadion,_the_Norway_national_football_team_home_stadium_in_Oslo.jpg"
+  "_mf": "Ullevaal_Stadion,_the_Norway_national_football_team_home_stadium_in_Oslo.jpg",
+  "_f": "Ullevaal_Stadion,_the_Norway_national_football_team_home_stadium_in_Oslo.jpg"
  },
  "Strawberry Arena": {
   "article": "Strawberry Arena",
@@ -5702,7 +5738,8 @@
    "lic": "CC BY-SA 3.0 de",
    "art": "Arne Müseler"
   },
-  "_mf": "Sweden_malmö_eleda_stadion_nya_stadion.jpg"
+  "_mf": "Sweden_malmö_eleda_stadion_nya_stadion.jpg",
+  "_f": "Sweden_malmö_eleda_stadion_nya_stadion.jpg"
  },
  "Bravida Arena": {
   "article": "Bravida Arena",
@@ -5726,6 +5763,7 @@
    "lic": "CC BY-SA 3.0",
    "art": "CEphoto, Uwe Aranas"
   },
-  "_mf": "Beijing_China_Beijing-National-Stadium-01.jpg"
+  "_mf": "Beijing_China_Beijing-National-Stadium-01.jpg",
+  "_f": "Beijing_China_Beijing-National-Stadium-01.jpg"
  }
 }
