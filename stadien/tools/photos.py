@@ -12,8 +12,8 @@ def get(u,tries=20):
         try: return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=60).read()
         except urllib.error.HTTPError as e:
             if e.code==429:
-                ra=e.headers.get('Retry-After','1')
-                time.sleep(max(int(ra) if ra.isdigit() else 1,min(5*(t+1),60))); continue
+                ra=e.headers.get('Retry-After','1');print('429',ra,u[-50:],flush=True)
+                time.sleep(min(max(int(ra) if ra.isdigit() else 1,5*(t+1)),60)); continue
             raise
     raise Exception('429')
 def api(host,**p):
@@ -29,12 +29,12 @@ for name,v in wp.items():
         v['article']=o['article'];v['_ovart']=o['article']
         d=api('en.wikipedia.org',action='query',titles=o['article'],prop='pageimages',piprop='name',pilicense='free',redirects=1)
         v['file']=(d['query']['pages'][0]).get('pageimage')
-    if v.get('article') and not (o and o.get('file')) and (not v.get('file') or BAD.search(v['file'])):
+    if v.get('article') and not v.get('_fb') and not (o and o.get('file')) and (not v.get('file') or BAD.search(v['file'])):
         d=api('en.wikipedia.org',action='query',titles=v['article'],prop='images',imlimit=50,redirects=1)
         ims=[i['title'][5:] for i in d['query']['pages'][0].get('images',[]) if i['title'].lower().endswith(('.jpg','.jpeg'))]
         ims=[i for i in ims if not BAD.search(i)]
         v['file']=ims[0].replace(' ','_') if ims else None
-        print('fallback',name,'->',v['file'],flush=True)
+        v['_fb']=1;print('fallback',name,'->',v['file'],flush=True)
         json.dump(wp,open(S+'/wp.json','w'),ensure_ascii=False,indent=1)
         time.sleep(1)
 # Lizenz & URL
@@ -66,7 +66,10 @@ for name,v in wp.items():
     if not os.path.exists(path) or v.get('_f',f)!=f:
         for fn in os.listdir(DST):
             if fn.startswith(slug):os.remove(f'{DST}/{fn}')
-        try: data=get(m['thumb'],tries=int(os.environ.get('WIKI_TRIES','20')))
+        tu=m['thumb']
+        if '/thumb/' not in tu:
+            a,b=tu.split('/wikipedia/commons/');tu=f"{a}/wikipedia/commons/thumb/{b}/960px-{b.rsplit('/',1)[1]}"
+        try: data=get(tu,tries=int(os.environ.get('WIKI_TRIES','20')))
         except Exception as e: print('skip',name,e,flush=True); continue
         open(path,'wb').write(data);time.sleep(float(os.environ.get('WIKI_PAUSE','1.5')));print('dl',slug,flush=True)
         v['_f']=f;json.dump(wp,open(S+'/wp.json','w'),ensure_ascii=False,indent=1)

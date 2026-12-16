@@ -1313,7 +1313,8 @@
  },
  "Çorum Şehir Stadyumu": {
   "article": "Çorum City Stadium",
-  "file": null
+  "file": null,
+  "_fb": 1
  },
  "Olympiastadion Berlin": {
   "article": "Olympiastadion (Berlin)",
@@ -1715,12 +1716,14 @@
  "Estádio Comendador Joaquim de Almeida Freitas": {
   "article": "Estádio Comendador Joaquim de Almeida Freitas",
   "file": null,
-  "_ovart": "Estádio Comendador Joaquim de Almeida Freitas"
+  "_ovart": "Estádio Comendador Joaquim de Almeida Freitas",
+  "_fb": 1
  },
  "Estádio dos Arcos": {
   "article": "Estádio dos Arcos",
   "file": null,
-  "_ovart": "Estádio dos Arcos"
+  "_ovart": "Estádio dos Arcos",
+  "_fb": 1
  },
  "Estádio António Coimbra da Mota": {
   "article": "Estádio António Coimbra da Mota",
@@ -1764,7 +1767,8 @@
  "Estádio de São Miguel": {
   "article": "Estádio de São Miguel",
   "file": null,
-  "_ovart": "Estádio de São Miguel"
+  "_ovart": "Estádio de São Miguel",
+  "_fb": 1
  },
  "Estádio da Madeira": {
   "article": "Estádio da Madeira",
@@ -1795,7 +1799,8 @@
  "Complexo Desportivo FC Alverca": {
   "article": "Complexo Desportivo FC Alverca",
   "file": null,
-  "_ovart": "Complexo Desportivo FC Alverca"
+  "_ovart": "Complexo Desportivo FC Alverca",
+  "_fb": 1
  },
  "Estádio do Marítimo": {
   "article": "Estádio do Marítimo",
@@ -1826,12 +1831,14 @@
  "Estádio Nacional": {
   "article": "Estádio Nacional (Portugal)",
   "file": null,
-  "_ovart": "Estádio Nacional (Portugal)"
+  "_ovart": "Estádio Nacional (Portugal)",
+  "_fb": 1
  },
  "Jan Breydel Stadion": {
   "article": "Jan Breydel Stadium",
   "file": null,
-  "_ovart": "Jan Breydel Stadium"
+  "_ovart": "Jan Breydel Stadium",
+  "_fb": 1
  },
  "Lotto Park": {
   "article": "Constant Vanden Stock Stadium",
@@ -2438,7 +2445,8 @@
  "Estadio Julio César Villagra": {
   "article": "Estadio Julio César Villagra",
   "file": null,
-  "_ovart": "Estadio Julio César Villagra"
+  "_ovart": "Estadio Julio César Villagra",
+  "_fb": 1
  },
  "Estadio Marcelo Bielsa": {
   "article": "Estadio Marcelo Bielsa",
@@ -2521,7 +2529,8 @@
  "Estadio Juan Domingo Perón": {
   "article": "Estadio Juan Domingo Perón (Córdoba)",
   "file": null,
-  "_ovart": "Estadio Juan Domingo Perón (Córdoba)"
+  "_ovart": "Estadio Juan Domingo Perón (Córdoba)",
+  "_fb": 1
  },
  "Estadio José Dellagiovanna": {
   "article": "Estadio José Dellagiovanna",
@@ -2604,22 +2613,26 @@
  "Estadio Eva Perón": {
   "article": "Estadio Eva Perón (Junín)",
   "file": null,
-  "_ovart": "Estadio Eva Perón (Junín)"
+  "_ovart": "Estadio Eva Perón (Junín)",
+  "_fb": 1
  },
  "Estadio Norberto Tomaghello": {
   "article": "Estadio Norberto Tito Tomaghello",
   "file": null,
-  "_ovart": "Estadio Norberto Tito Tomaghello"
+  "_ovart": "Estadio Norberto Tito Tomaghello",
+  "_fb": 1
  },
  "Estadio Ciudad de Río Cuarto": {
   "article": "Estadio Antonio Candini",
   "file": null,
-  "_ovart": "Estadio Antonio Candini"
+  "_ovart": "Estadio Antonio Candini",
+  "_fb": 1
  },
  "Estadio Víctor Legrotaglie": {
   "article": "Estadio Víctor Antonio Legrotaglie",
   "file": null,
-  "_ovart": "Estadio Víctor Antonio Legrotaglie"
+  "_ovart": "Estadio Víctor Antonio Legrotaglie",
+  "_fb": 1
  },
  "Estadio Claudio Chiqui Tapia": {
   "article": null,
@@ -2628,7 +2641,8 @@
  "Estadio Guillermo Laza": {
   "article": "Estadio Guillermo Laza",
   "file": null,
-  "_ovart": "Estadio Guillermo Laza"
+  "_ovart": "Estadio Guillermo Laza",
+  "_fb": 1
  },
  "Estadio Único Diego Armando Maradona": {
   "article": "Estadio Único Diego Armando Maradona",
@@ -2893,7 +2907,8 @@
  "AIL Arena": {
   "article": "AIL Arena",
   "file": null,
-  "_ovart": "AIL Arena"
+  "_ovart": "AIL Arena",
+  "_fb": 1
  },
  "Rheinpark Stadion": {
   "article": "Rheinpark Stadion",
@@ -3305,7 +3320,8 @@
  "Toyota Stadium": {
   "article": "Toyota Stadium",
   "file": null,
-  "_ovart": "Toyota Stadium"
+  "_ovart": "Toyota Stadium",
+  "_fb": 1
  },
  "America First Field": {
   "article": "America First Field",
@@ -3479,12 +3495,14 @@
  "SHG Arena": {
   "article": "Al-Shabab Club Stadium",
   "file": null,
-  "_ovart": "Al-Shabab Club Stadium"
+  "_ovart": "Al-Shabab Club Stadium",
+  "_fb": 1
  },
  "EGO Stadium": {
   "article": "Al-Ettifaq Club Stadium",
   "file": null,
-  "_ovart": "Al-Ettifaq Club Stadium"
+  "_ovart": "Al-Ettifaq Club Stadium",
+  "_fb": 1
  },
  "Prince Mohamed bin Fahd Stadium": {
   "article": "Prince Mohamed bin Fahd Stadium",
@@ -3528,12 +3546,14 @@
  "King Abdullah Sports City Buraidah": {
   "article": "King Abdullah Sport City Stadium (Buraidah)",
   "file": null,
-  "_ovart": "King Abdullah Sport City Stadium (Buraidah)"
+  "_ovart": "King Abdullah Sport City Stadium (Buraidah)",
+  "_fb": 1
  },
  "Damac Club Stadium": {
   "article": "Prince Sultan bin Abdul Aziz Stadium",
   "file": null,
-  "_ovart": "Prince Sultan bin Abdul Aziz Stadium"
+  "_ovart": "Prince Sultan bin Abdul Aziz Stadium",
+  "_fb": 1
  },
  "King Khalid Sport City Stadium": {
   "article": "King Khalid Sport City Stadium",
@@ -4040,7 +4060,8 @@
  "Estadio Olímpico Benito Juárez": {
   "article": "Estadio Olímpico Benito Juárez",
   "file": null,
-  "_ovart": "Estadio Olímpico Benito Juárez"
+  "_ovart": "Estadio Olímpico Benito Juárez",
+  "_fb": 1
  },
  "Olympiastadion Athen": {
   "article": "Olympic Stadium (Athens)",
@@ -4156,7 +4177,8 @@
    "lic": "CC BY-SA 2.0 de",
    "art": "The original uploader was Galis at German Wikipedia."
   },
-  "_mf": "Apostolos_Nikolaidis_Gate_13-14.JPG"
+  "_mf": "Apostolos_Nikolaidis_Gate_13-14.JPG",
+  "_f": "Apostolos_Nikolaidis_Gate_13-14.JPG"
  },
  "Peristeri-Stadion": {
   "article": "Peristeri Stadium",
@@ -4200,12 +4222,14 @@
  "Levadia Municipal Stadium": {
   "article": "Levadia Municipal Stadium",
   "file": null,
-  "_ovart": "Levadia Municipal Stadium"
+  "_ovart": "Levadia Municipal Stadium",
+  "_fb": 1
  },
  "Kalamata Municipal Stadium": {
   "article": "Kalamata Municipal Stadium",
   "file": null,
-  "_ovart": "Kalamata Municipal Stadium"
+  "_ovart": "Kalamata Municipal Stadium",
+  "_fb": 1
  },
  "Parken": {
   "article": "Parken Stadium",
@@ -4630,7 +4654,8 @@
  "Stadion Kolos": {
   "article": "Kolos Stadium",
   "file": null,
-  "_ovart": "Kolos Stadium"
+  "_ovart": "Kolos Stadium",
+  "_fb": 1
  },
  "Arena Lywyj Bereh": {
   "article": "Arena Livyi Bereh",
@@ -4752,7 +4777,8 @@
  "NSK Olimpijskyj": {
   "article": "NSC Olimpiyskiy Stadium",
   "file": null,
-  "_ovart": "NSC Olimpiyskiy Stadium"
+  "_ovart": "NSC Olimpiyskiy Stadium",
+  "_fb": 1
  },
  "Stadion Poljud": {
   "article": "Stadion Poljud",
@@ -4764,7 +4790,8 @@
    "lic": "CC BY 4.0",
    "art": "Quintin Soloviev"
   },
-  "_mf": "Aerial_view_of_Poljud_Stadium_in_2024.jpg"
+  "_mf": "Aerial_view_of_Poljud_Stadium_in_2024.jpg",
+  "_f": "Aerial_view_of_Poljud_Stadium_in_2024.jpg"
  },
  "Stadion Maksimir": {
   "article": "Stadion Maksimir",
@@ -4776,7 +4803,8 @@
    "lic": "CC BY-SA 3.0",
    "art": "Suradnik13"
   },
-  "_mf": "Stadion_Maksimir_areal.jpg"
+  "_mf": "Stadion_Maksimir_areal.jpg",
+  "_f": "Stadion_Maksimir_areal.jpg"
  },
  "Opus Arena": {
   "article": "Opus Arena",
@@ -4788,7 +4816,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Koreanovsky"
   },
-  "_mf": "Opus_Arena_Osijek_2025.jpg"
+  "_mf": "Opus_Arena_Osijek_2025.jpg",
+  "_f": "Opus_Arena_Osijek_2025.jpg"
  },
  "Stadion Aldo Drosina": {
   "article": "Stadion Aldo Drosina",
@@ -4800,7 +4829,8 @@
    "lic": "CC0",
    "art": "El-Diablo"
   },
-  "_mf": "Istra_1961_vs._Dinamo,_Aldo_Drosina.JPG"
+  "_mf": "Istra_1961_vs._Dinamo,_Aldo_Drosina.JPG",
+  "_f": "Istra_1961_vs._Dinamo,_Aldo_Drosina.JPG"
  },
  "Stadion Varteks": {
   "article": "Stadion Varteks",
@@ -4812,7 +4842,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Suradnik13"
   },
-  "_mf": "Dvorana_Dražen_Petrović.jpg"
+  "_mf": "Dvorana_Dražen_Petrović.jpg",
+  "_f": "Dvorana_Dražen_Petrović.jpg"
  },
  "Stadion Rujevica": {
   "article": "Stadion Rujevica",
@@ -4824,7 +4855,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Драган Јањушевић"
   },
-  "_mf": "Rujevica_stadium,_Rijeka,_Croatia.jpg"
+  "_mf": "Rujevica_stadium,_Rijeka,_Croatia.jpg",
+  "_f": "Rujevica_stadium,_Rijeka,_Croatia.jpg"
  },
  "Gradski stadion Velika Gorica": {
   "article": "Gradski stadion Velika Gorica",
@@ -4949,7 +4981,8 @@
  "Malšovická aréna": {
   "article": "Malšovická aréna",
   "file": null,
-  "_ovart": "Malšovická aréna"
+  "_ovart": "Malšovická aréna",
+  "_fb": 1
  },
  "Ďolíček": {
   "article": "Ďolíček",
@@ -5170,17 +5203,20 @@
  "Jotun Arena": {
   "article": "Sandefjord Arena",
   "file": null,
-  "_ovart": "Sandefjord Arena"
+  "_ovart": "Sandefjord Arena",
+  "_fb": 1
  },
  "Nordmøre Stadion": {
   "article": "Kristiansund Stadion",
   "file": null,
-  "_ovart": "Kristiansund Stadion"
+  "_ovart": "Kristiansund Stadion",
+  "_fb": 1
  },
  "KFUM Arena": {
   "article": "KFUM Arena",
   "file": null,
-  "_ovart": "KFUM Arena"
+  "_ovart": "KFUM Arena",
+  "_fb": 1
  },
  "3Arena": {
   "article": "3Arena (Stockholm)",
@@ -5221,7 +5257,8 @@
  "Guldfågeln Arena": {
   "article": "Guldfågeln Arena",
   "file": null,
-  "_ovart": "Guldfågeln Arena"
+  "_ovart": "Guldfågeln Arena",
+  "_fb": 1
  },
  "Örjans Vall": {
   "article": "Örjans Vall",
@@ -5382,7 +5419,8 @@
  "Gimcheon Stadium": {
   "article": "Gimcheon Stadium",
   "file": null,
-  "_ovart": "Gimcheon Stadium"
+  "_ovart": "Gimcheon Stadium",
+  "_fb": 1
  },
  "Gangneung Stadium": {
   "article": "Gangneung Stadium",
@@ -5591,7 +5629,8 @@
  "Yuxi Plateau Sports Center Stadium": {
   "article": "Yuxi Plateau Sports Center Stadium",
   "file": null,
-  "_ovart": "Yuxi Plateau Sports Center Stadium"
+  "_ovart": "Yuxi Plateau Sports Center Stadium",
+  "_fb": 1
  },
  "Hanghai Stadium": {
   "article": "Hanghai Stadium",
