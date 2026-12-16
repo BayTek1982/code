@@ -1459,5 +1459,551 @@
  },
  "Estadio El Teniente": {
   "article": "Estadio El Teniente"
+ },
+ "Teddy-Stadion": {
+  "article": "Teddy Stadium"
+ },
+ "Bloomfield-Stadion": {
+  "article": "Bloomfield Stadium"
+ },
+ "Sammy-Ofer-Stadion": {
+  "article": "Sammy Ofer Stadium"
+ },
+ "Turner-Stadion": {
+  "article": "Turner Stadium"
+ },
+ "HaMoshava-Stadion": {
+  "article": "HaMoshava Stadium"
+ },
+ "Netanya-Stadion": {
+  "article": "Netanya Stadium"
+ },
+ "Doha-Stadion": {
+  "article": "Doha Stadium"
+ },
+ "Rehovot-Stadion": {
+  "article": "Rehovot"
+ },
+ "Barel-Stadion": {
+  "article": "Green Stadium, Nof HaGalil"
+ },
+ "Huvepharma Arena": {
+  "article": "Huvepharma Arena"
+ },
+ "Stadion Georgi Asparuchow": {
+  "article": "Georgi Asparuhov Stadium"
+ },
+ "Stadion Lokomotive Sofia": {
+  "article": "FC Lokomotiv Sofia"
+ },
+ "Stadion Aleksandar Schalamanow": {
+  "article": "Stadion Aleksandar Shalamanov"
+ },
+ "Stadion Bistriza": {
+  "article": "Bistritsa, Sofia"
+ },
+ "Stadion Christo Botew": {
+  "article": "Hristo Botev Stadium (Plovdiv)"
+ },
+ "Stadion Christo Bonew": {
+  "article": "Stadion Hristo Bonev"
+ },
+ "Stadion Christo Botew (Wraza)": {
+  "article": "Stadion Hristo Botev (Vratsa)"
+ },
+ "Stadion Ticha": {
+  "article": "Stadion Ticha"
+ },
+ "Stadion Spartak Warna": {
+  "article": "FC Spartak Varna"
+ },
+ "Arena Arda": {
+  "article": "Arena Arda"
+ },
+ "Tehelné pole": {
+  "article": "Tehelné pole"
+ },
+ "Štadión Antona Malatinského": {
+  "article": "Anton Malatinský Stadium"
+ },
+ "DAC Aréna": {
+  "article": "MOL Aréna"
+ },
+ "Košická futbalová aréna": {
+  "article": "Košická futbalová aréna"
+ },
+ "Štadión pod Dubňom": {
+  "article": "Štadión pod Dubňom"
+ },
+ "Štadión Sihoť": {
+  "article": "Štadión Sihoť"
+ },
+ "Národný atletický štadión": {
+  "article": "Národný Atletický Štadión"
+ },
+ "Mestský štadión Komárno": {
+  "article": "Mestský štadión Komárno"
+ },
+ "ZELPO Aréna": {
+  "article": "ZELPO Aréna"
+ },
+ "Štadión pod Čebraťom": {
+  "article": "Štadión pod Čebraťom"
+ },
+ "Mestský štadión Skalica": {
+  "article": "Mestský štadión Skalica"
+ },
+ "Bolt Arena": {
+  "article": "Bolt Arena"
+ },
+ "Markku.fi Areena": {
+  "article": "Oulunkylä Football Stadium"
+ },
+ "Veritas Stadion": {
+  "article": "Veritas Stadion"
+ },
+ "Tammelan Stadion": {
+  "article": "Tammelan Stadion"
+ },
+ "Väre Areena": {
+  "article": "Kuopio Football Stadium"
+ },
+ "OmaSP Stadion": {
+  "article": "OmaSP Stadion"
+ },
+ "Hietalahti-Stadion": {
+  "article": "Hietalahti Stadium"
+ },
+ "Raatti-Stadion": {
+  "article": "Raatti Stadium"
+ },
+ "Project Liv Arena": {
+  "article": "Project Liv Arena"
+ },
+ "Wiklöf Holding Arena": {
+  "article": "Wiklöf Holding Arena"
+ },
+ "Tallaght Stadium": {
+  "article": "Tallaght Stadium"
+ },
+ "Dalymount Park": {
+  "article": "Dalymount Park"
+ },
+ "Tolka Park": {
+  "article": "Tolka Park"
+ },
+ "Richmond Park": {
+  "article": "Richmond Park (football ground)"
+ },
+ "Ryan McBride Brandywell Stadium": {
+  "article": "Ryan McBride Brandywell Stadium"
+ },
+ "Oriel Park": {
+  "article": "Oriel Park"
+ },
+ "Sullivan and Lambe Park": {
+  "article": "United Park"
+ },
+ "Eamonn Deacy Park": {
+  "article": "Eamonn Deacy Park"
+ },
+ "The Showgrounds": {
+  "article": "The Showgrounds, Sligo"
+ },
+ "Regional Sports Centre": {
+  "article": "Waterford Regional Sports Centre"
+ },
+ "Aviva Stadium": {
+  "article": "Aviva Stadium"
+ },
+ "Park Hall": {
+  "article": "Park Hall (Oswestry)"
+ },
+ "Cae-y-Castell": {
+  "article": "Cae-y-Castell"
+ },
+ "Jenner Park": {
+  "article": "Jenner Park Stadium"
+ },
+ "The Oval": {
+  "article": "The Oval, Caernarfon"
+ },
+ "Llanelian Road": {
+  "article": "Llanelian Road"
+ },
+ "Bridge Meadow": {
+  "article": "Bridge Meadow Stadium"
+ },
+ "The Airfield": {
+  "article": "The Airfield"
+ },
+ "Maesdu Park": {
+  "article": "Maesdu Park"
+ },
+ "Cardiff City Stadium": {
+  "article": "Cardiff City Stadium"
+ },
+ "Víkingsvöllur": {
+  "article": "Víkingsvöllur"
+ },
+ "Meistaravellir": {
+  "article": "KR-völlur"
+ },
+ "Hlíðarendi": {
+  "article": "Hlíðarendi (stadium)"
+ },
+ "Lambhagavöllur": {
+  "article": "Lambhagavöllur"
+ },
+ "Kópavogsvöllur": {
+  "article": "Kópavogsvöllur"
+ },
+ "Kaplakriki": {
+  "article": "Kaplakriki"
+ },
+ "Samsung völlurinn": {
+  "article": "Stjörnuvöllur"
+ },
+ "Akranesvöllur": {
+  "article": "Akranesvöllur"
+ },
+ "Keflavíkurvöllur": {
+  "article": "Keflavíkurvöllur"
+ },
+ "Greifavöllurinn": {
+  "article": "KA-Völlur"
+ },
+ "Þórsvöllur": {
+  "article": "Þórsvöllur"
+ },
+ "Hásteinsvöllur": {
+  "article": "Hásteinsvöllur"
+ },
+ "Estadio Monumental (Lima)": {
+  "article": "Estadio Monumental \"U\""
+ },
+ "Estadio Alejandro Villanueva": {
+  "article": "Alejandro Villanueva Stadium"
+ },
+ "Estadio Alberto Gallardo": {
+  "article": "Estadio Alberto Gallardo"
+ },
+ "Estadio Miguel Grau": {
+  "article": "Estadio Miguel Grau (Callao)"
+ },
+ "Estadio Virgen de Chapi": {
+  "article": "Estadio Monumental Virgen de Chapi"
+ },
+ "Estadio Campeones del 36": {
+  "article": "Estadio Campeones del 36"
+ },
+ "Estadio Héroes de San Ramón": {
+  "article": "Estadio Héroes de San Ramón"
+ },
+ "Estadio Unión Tarma": {
+  "article": "Estadio Unión Tarma"
+ },
+ "Estadio Juan Maldonado Gamarra": {
+  "article": "Estadio Juan Maldonado Gamarra"
+ },
+ "Estadio 25 de Noviembre": {
+  "article": "Estadio 25 de Noviembre"
+ },
+ "Complejo Juan Pablo II": {
+  "article": "Estadio Complejo Juan Pablo II"
+ },
+ "Estadio Huancayo": {
+  "article": "Estadio Huancayo"
+ },
+ "FNB Stadium": {
+  "article": "FNB Stadium"
+ },
+ "Orlando Stadium": {
+  "article": "Orlando Stadium"
+ },
+ "Loftus Versfeld Stadium": {
+  "article": "Loftus Versfeld Stadium"
+ },
+ "Moses Mabhida Stadium": {
+  "article": "Moses Mabhida Stadium"
+ },
+ "Mbombela Stadium": {
+  "article": "Mbombela Stadium"
+ },
+ "Peter Mokaba Stadium": {
+  "article": "Peter Mokaba Stadium"
+ },
+ "Old Peter Mokaba Stadium": {
+  "article": "Old Peter Mokaba Stadium"
+ },
+ "Buffalo City Stadium": {
+  "article": "Buffalo City Stadium"
+ },
+ "Chatsworth Stadium": {
+  "article": "Chatsworth Stadium"
+ },
+ "King Zwelithini Stadium": {
+  "article": "King Zwelithini Stadium"
+ },
+ "Dr. Petrus Molemela Stadium": {
+  "article": "Dr. Petrus Molemela Stadium"
+ },
+ "Danie Craven Stadium": {
+  "article": "Danie Craven Stadium"
+ },
+ "Nelson Mandela Bay Stadium": {
+  "article": "Nelson Mandela Bay Stadium"
+ },
+ "Stade Hammadi Agrebi": {
+  "article": "Hammadi Agrebi Stadium"
+ },
+ "Stade Taïeb Mhiri": {
+  "article": "Taieb Mhiri Stadium"
+ },
+ "Stade 15 Octobre": {
+  "article": "15 October Stadium"
+ },
+ "Stade Mustapha Ben Jannet": {
+  "article": "Mustapha Ben Jannet Stadium"
+ },
+ "Stade Hédi Enneifer": {
+  "article": "Hédi Enneifer Stadium"
+ },
+ "Stade Chedly Zouiten": {
+  "article": "Chedly Zouiten Stadium"
+ },
+ "Stade Bou Kornine": {
+  "article": "Bou Kornine Stadium"
+ },
+ "Stade Abdelaziz Chtioui": {
+  "article": "Abdelaziz Chtioui Stadium"
+ },
+ "Stade Bouali Lahouar": {
+  "article": "Bou Ali Lahouar Stadium"
+ },
+ "Stade Abdessalam Kazouz": {
+  "article": "Abdessalam Kazouz Stadium"
+ },
+ "Stade Boujemaa Kmiti": {
+  "article": "Boujemaa Kmiti Stadium"
+ },
+ "Stade du 5 Juillet": {
+  "article": "Stade du 5 Juillet"
+ },
+ "Stade Nelson Mandela": {
+  "article": "Nelson Mandela Stadium"
+ },
+ "Stade Ali La Pointe": {
+  "article": "Ali La Pointe Stadium"
+ },
+ "Stade Hocine Aït Ahmed": {
+  "article": "Hocine Aït Ahmed Stadium"
+ },
+ "Stade Miloud Hadefi": {
+  "article": "Miloud Hadefi Stadium"
+ },
+ "Stade du 8 Mai 1945": {
+  "article": "8 May 1945 Stadium"
+ },
+ "Stade Chahid Hamlaoui": {
+  "article": "Chahid Hamlaoui Stadium"
+ },
+ "Stade Mohamed Boumezrag": {
+  "article": "Mohamed Boumezrag Stadium"
+ },
+ "Stade du 20 Août 1955 (Algier)": {
+  "article": "20 August 1955 Stadium (Algiers)"
+ },
+ "Stade du 20 Août 1955 (Béchar)": {
+  "article": "20 August 1955 Stadium (Béchar)"
+ },
+ "Stade Omar Oucief": {
+  "article": "Omar Oucief Stadium"
+ },
+ "Stade Omar Benrabah": {
+  "article": "Omar Benrabah Stadium"
+ },
+ "Stade des Martyrs Akbou": {
+  "article": "Martyrs Stadium (Akbou)"
+ },
+ "Stade Bouhafs Chabi": {
+  "article": "Bouhafs Chabi Stadium"
+ },
+ "Stade Amar Hamam": {
+  "article": "Amar Hamam Stadium"
+ },
+ "Ahmad bin Ali Stadium": {
+  "article": "Ahmad bin Ali Stadium"
+ },
+ "Jassim bin Hamad Stadium": {
+  "article": "Jassim bin Hamad Stadium"
+ },
+ "Thani bin Jassim Stadium": {
+  "article": "Thani bin Jassim Stadium"
+ },
+ "Abdullah bin Khalifa Stadium": {
+  "article": "Abdullah bin Khalifa Stadium"
+ },
+ "Grand Hamad Stadium": {
+  "article": "Grand Hamad Stadium"
+ },
+ "Hamad bin Khalifa Stadium": {
+  "article": "Hamad bin Khalifa Stadium"
+ },
+ "Suheim bin Hamad Stadium": {
+  "article": "Suheim bin Hamad Stadium"
+ },
+ "Saoud bin Abdulrahman Stadium": {
+  "article": "Saoud bin Abdulrahman Stadium"
+ },
+ "Lusail Stadium": {
+  "article": "Lusail Stadium"
+ },
+ "Mohammed bin Zayed Stadium": {
+  "article": "Mohammed bin Zayed Stadium"
+ },
+ "Hazza bin Zayed Stadium": {
+  "article": "Hazza bin Zayed Stadium"
+ },
+ "Al Nahyan Stadium": {
+  "article": "Al Nahyan Stadium"
+ },
+ "Al Maktoum Stadium": {
+  "article": "Al Maktoum Stadium"
+ },
+ "Zabeel Stadium": {
+  "article": "Zabeel Stadium"
+ },
+ "Rashid Stadium": {
+  "article": "Rashid Stadium"
+ },
+ "Sharjah Stadium": {
+  "article": "Sharjah Stadium"
+ },
+ "Hamdan Bin Rashid Stadium": {
+  "article": "Hamdan Bin Rashid Stadium"
+ },
+ "Ittihad Kalba Stadium": {
+  "article": "Ittihad Kalba Stadium"
+ },
+ "Saqr bin Mohammed Al Qasimi Stadium": {
+  "article": "Saqr bin Mohammed Al Qasimi Stadium"
+ },
+ "Azadi-Stadion": {
+  "article": "Azadi Stadium"
+ },
+ "Naghsh-e-Jahan-Stadion": {
+  "article": "Naghsh-e-Jahan Stadium"
+ },
+ "Yadegar-e-Emam-Stadion": {
+  "article": "Yadegar-e Emam Stadium (Tabriz)"
+ },
+ "Pars-Stadion": {
+  "article": "Pars Shiraz Stadium"
+ },
+ "Foolad Arena": {
+  "article": "Foolad Arena"
+ },
+ "Fooladshahr-Stadion": {
+  "article": "Fooladshahr Stadium"
+ },
+ "Takhti-Stadion Abadan": {
+  "article": "Takhti Stadium (Abadan)"
+ },
+ "Ghadir-Stadion": {
+  "article": "Ghadir Stadium"
+ },
+ "Imam-Khomeini-Stadion": {
+  "article": "Imam Khomeini Stadium"
+ },
+ "Shahid-Nassiri-Stadion": {
+  "article": "Shahid Nassiri Stadium"
+ },
+ "Shahid-Soleimani-Stadion": {
+  "article": "Shahid Qasem Soleimani Stadium (Sirjan)"
+ },
+ "Takhti-Stadion Khorramabad": {
+  "article": "Takhti Stadium (Khorramabad)"
+ },
+ "Sirous-Ghayeghran-Stadion": {
+  "article": "Sirous Ghayeghran Stadium"
+ },
+ "Vatani-Stadion": {
+  "article": "Vatani Stadium"
+ },
+ "Shohadaye-Shahr-e-Qods-Stadion": {
+  "article": "Shohada-ye Shahr-e Qods Stadium"
+ },
+ "Sardar-Azadegan-Stadion": {
+  "article": "Sardar Azadegan Stadium"
+ },
+ "Salt Lake Stadium": {
+  "article": "Salt Lake Stadium"
+ },
+ "Jawaharlal Nehru Stadium (Delhi)": {
+  "article": "Jawaharlal Nehru Stadium, Delhi"
+ },
+ "Jawaharlal Nehru Stadium (Kochi)": {
+  "article": "Jawaharlal Nehru Stadium (Kochi)"
+ },
+ "Marina Arena": {
+  "article": "Jawaharlal Nehru Stadium (Chennai)"
+ },
+ "Sree Kanteerava Stadium": {
+  "article": "Sree Kanteerava Stadium"
+ },
+ "Fatorda Stadium": {
+  "article": "Jawaharlal Nehru Stadium (Margao)"
+ },
+ "Mumbai Football Arena": {
+  "article": "Mumbai Football Arena"
+ },
+ "Indira Gandhi Athletic Stadium": {
+  "article": "Indira Gandhi Athletic Stadium"
+ },
+ "Kalinga Stadium": {
+  "article": "Kalinga Stadium"
+ },
+ "Shree Shiv Chhatrapati Sports Complex": {
+  "article": "Shree Shiv Chhatrapati Sports Complex"
+ },
+ "Estadio Lucio Fariña Fernández": {
+  "article": "Estadio Municipal Lucio Fariña Fernández"
+ },
+ "Nationalstadion Wassil Lewski": {
+  "article": "Vasil Levski National Stadium"
+ },
+ "Lahden stadion": {
+  "article": "Lahti Stadium"
+ },
+ "Olympiastadion Helsinki": {
+  "article": "Helsinki Olympic Stadium"
+ },
+ "Croke Park": {
+  "article": "Croke Park"
+ },
+ "Principality Stadium": {
+  "article": "Millennium Stadium"
+ },
+ "Laugardalsvöllur": {
+  "article": "Laugardalsvöllur"
+ },
+ "Estadio Nacional del Perú": {
+  "article": "Estadio Nacional (Lima)"
+ },
+ "Cape Town Stadium": {
+  "article": "Cape Town Stadium"
+ },
+ "Khalifa International Stadium": {
+  "article": "Khalifa International Stadium"
+ },
+ "Zayed Sports City Stadium": {
+  "article": "Zayed Sports City Stadium"
+ },
+ "Estadio Inca Garcilaso de la Vega": {
+  "article": "Estadio Inca Garcilaso de la Vega"
+ },
+ "Stade Olympique de Sousse": {
+  "article": "Stade Olympique de Sousse"
  }
 }
