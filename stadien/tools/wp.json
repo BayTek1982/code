@@ -5778,23 +5778,29 @@
  },
  "Rajko-Mitić-Stadion": {
   "article": "Rajko Mitić Stadium",
-  "file": null
+  "file": "Zvezda_stadion.jpg",
+  "_ovart": "Rajko Mitić Stadium"
  },
  "Partizan-Stadion": {
   "article": "Partizan Stadium",
-  "file": null
+  "file": "844543_stadion-fk-partizan-jna-02_fxl.jpg",
+  "_ovart": "Partizan Stadium"
  },
  "Čukarički-Stadion": {
   "article": "Čukarički Stadium",
-  "file": null
+  "file": "View_on_Čukarički_Stadium_from_northwest_corner_during_winter.jpg",
+  "_ovart": "Čukarički Stadium"
  },
  "Lagator-Stadion": {
   "article": "Lagator Stadium",
-  "file": null
+  "file": "Wide_angle_view_of_Lagator_Stadium.jpg",
+  "_ovart": "Lagator Stadium"
  },
  "Mačva-Stadion": {
   "article": "FK Mačva Stadium",
-  "file": null
+  "file": null,
+  "_ovart": "FK Mačva Stadium",
+  "_fb": 1
  },
  "SRC Mr Radoš Milovanović": {
   "article": null,
