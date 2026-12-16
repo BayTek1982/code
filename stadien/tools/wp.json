@@ -6532,18 +6532,8 @@
   "file": null
  },
  "Estadio Osvaldo Roberto": {
-  "article": "Estadio Osvaldo Roberto",
-  "file": "Stade_Centenario_4.jpg",
-  "_ovart": "Estadio Osvaldo Roberto",
-  "_fb": 1,
-  "meta": {
-   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Stade_Centenario_4.jpg/960px-Stade_Centenario_4.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Stade_Centenario_4.jpg",
-   "lic": "CC BY-SA 4.0",
-   "art": "Alacoolwiki"
-  },
-  "_mf": "Stade_Centenario_4.jpg",
-  "_f": "Stade_Centenario_4.jpg"
+  "article": null,
+  "file": null
  },
  "Estadio Domingo Burgueño Miguel": {
   "article": "Estadio Domingo Burgueño",
@@ -7853,17 +7843,8 @@
   "_f": "Oriel_Park_Main_Stand_Match_Night_01.jpg"
  },
  "Sullivan and Lambe Park": {
-  "article": "United Park",
-  "file": "United_Park-Sullivan_and_Lambe_Park,_Drogheda_-_geograph.org.uk_-_8086415.jpg",
-  "_ovart": "United Park",
-  "meta": {
-   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/United_Park-Sullivan_and_Lambe_Park%2C_Drogheda_-_geograph.org.uk_-_8086415.jpg/960px-United_Park-Sullivan_and_Lambe_Park%2C_Drogheda_-_geograph.org.uk_-_8086415.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:United_Park-Sullivan_and_Lambe_Park,_Drogheda_-_geograph.org.uk_-_8086415.jpg",
-   "lic": "CC BY-SA 2.0",
-   "art": "AK"
-  },
-  "_mf": "United_Park-Sullivan_and_Lambe_Park,_Drogheda_-_geograph.org.uk_-_8086415.jpg",
-  "_f": "United_Park-Sullivan_and_Lambe_Park,_Drogheda_-_geograph.org.uk_-_8086415.jpg"
+  "article": null,
+  "file": null
  },
  "Eamonn Deacy Park": {
   "article": "Eamonn Deacy Park",
@@ -8992,7 +8973,8 @@
    "lic": "CC BY 4.0",
    "art": "Morteza Jaberian"
   },
-  "_mf": "Foolad-Sepahan_20190315_05.jpg"
+  "_mf": "Foolad-Sepahan_20190315_05.jpg",
+  "_f": "Foolad-Sepahan_20190315_05.jpg"
  },
  "Fooladshahr-Stadion": {
   "article": "Fooladshahr Stadium",
@@ -9248,7 +9230,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Carlos yo"
   },
-  "_mf": "Estadio_Lucio_Fariña_Fernández.jpg"
+  "_mf": "Estadio_Lucio_Fariña_Fernández.jpg",
+  "_f": "Estadio_Lucio_Fariña_Fernández.jpg"
  },
  "Nationalstadion Wassil Lewski": {
   "article": "Vasil Levski National Stadium",
@@ -9260,7 +9243,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "JukoFF"
   },
-  "_mf": "Vasil_Levski_National_Stadium_2022.jpg"
+  "_mf": "Vasil_Levski_National_Stadium_2022.jpg",
+  "_f": "Vasil_Levski_National_Stadium_2022.jpg"
  },
  "Lahden stadion": {
   "article": "Lahti Stadium",
@@ -9272,7 +9256,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "kallerna"
   },
-  "_mf": "Lahti_Stadium_2021.jpg"
+  "_mf": "Lahti_Stadium_2021.jpg",
+  "_f": "Lahti_Stadium_2021.jpg"
  },
  "Olympiastadion Helsinki": {
   "article": "Helsinki Olympic Stadium",
@@ -9284,7 +9269,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Joneikifi"
   },
-  "_mf": "Olympiastadion_2_2020-08-12.jpg"
+  "_mf": "Olympiastadion_2_2020-08-12.jpg",
+  "_f": "Olympiastadion_2_2020-08-12.jpg"
  },
  "Croke Park": {
   "article": "Croke Park",
@@ -9296,7 +9282,8 @@
    "lic": "Public domain",
    "art": "Photograph by John H. Nolan; original uploader was Hetch at en.wikiped"
   },
-  "_mf": "Croke_Park_from_the_Hill_-_2004_All-Ireland_Football_Championship_Final.jpg"
+  "_mf": "Croke_Park_from_the_Hill_-_2004_All-Ireland_Football_Championship_Final.jpg",
+  "_f": "Croke_Park_from_the_Hill_-_2004_All-Ireland_Football_Championship_Final.jpg"
  },
  "Principality Stadium": {
   "article": "Millennium Stadium",
@@ -9308,7 +9295,8 @@
    "lic": "CC BY 2.0",
    "art": "Clint Budd from About 15 miles North of Swansea, Wales"
   },
-  "_mf": "Principality_Stadium_May_3,_2016.jpg"
+  "_mf": "Principality_Stadium_May_3,_2016.jpg",
+  "_f": "Principality_Stadium_May_3,_2016.jpg"
  },
  "Laugardalsvöllur": {
   "article": "Laugardalsvöllur",
@@ -9320,7 +9308,8 @@
    "lic": "CC BY 4.0",
    "art": "Quintin Soloviev"
   },
-  "_mf": "Laugardalsvöllur,_Iceland's_national_football_stadium.jpg"
+  "_mf": "Laugardalsvöllur,_Iceland's_national_football_stadium.jpg",
+  "_f": "Laugardalsvöllur,_Iceland's_national_football_stadium.jpg"
  },
  "Estadio Nacional del Perú": {
   "article": "Estadio Nacional (Lima)",
@@ -9332,7 +9321,8 @@
    "lic": "CC BY 2.0",
    "art": "Ministerio de Defensa del Perú"
   },
-  "_mf": "Vista_aérea_del_estadio_nacional_del_Perú_(2021).jpg"
+  "_mf": "Vista_aérea_del_estadio_nacional_del_Perú_(2021).jpg",
+  "_f": "Vista_aérea_del_estadio_nacional_del_Perú_(2021).jpg"
  },
  "Cape Town Stadium": {
   "article": "Cape Town Stadium",
@@ -9368,7 +9358,8 @@
    "lic": "CC BY 3.0",
    "art": "Валерий Дед"
   },
-  "_mf": "Abu_Dhabi_Zayed_Sports_City_Stadium_1.jpg"
+  "_mf": "Abu_Dhabi_Zayed_Sports_City_Stadium_1.jpg",
+  "_f": "Abu_Dhabi_Zayed_Sports_City_Stadium_1.jpg"
  },
  "Stadtstadion Russe": {
   "article": null,
@@ -9414,7 +9405,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Abderrahmen Mhenni"
   },
-  "_mf": "Stade_olympique_de_Sousse,_vue_panoramique,_1_Mars_2025.jpg"
+  "_mf": "Stade_olympique_de_Sousse,_vue_panoramique,_1_Mars_2025.jpg",
+  "_f": "Stade_olympique_de_Sousse,_vue_panoramique,_1_Mars_2025.jpg"
  },
  "Stade Municipal de Métlaoui": {
   "article": null,
@@ -9442,7 +9434,8 @@
    "lic": "CC BY 2.0",
    "art": "George M. Groutas from Dali, Nicosia, Cyprus"
   },
-  "_mf": "APOEL_-_real_madrid_(6879935408).jpg"
+  "_mf": "APOEL_-_real_madrid_(6879935408).jpg",
+  "_f": "APOEL_-_real_madrid_(6879935408).jpg"
  },
  "Alphamega Stadium": {
   "article": "Alphamega Stadium",
@@ -9454,7 +9447,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Walmaul"
   },
-  "_mf": "Alphamega_Stadium_Limassol_Westfront.jpg"
+  "_mf": "Alphamega_Stadium_Limassol_Westfront.jpg",
+  "_f": "Alphamega_Stadium_Limassol_Westfront.jpg"
  },
  "AEK Arena": {
   "article": "AEK Arena – Georgios Karapatakis",
@@ -9466,7 +9460,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Vincenzo.togni"
   },
-  "_mf": "The_AEK_Arena_in_Larnaca_in_summer_2021.jpg"
+  "_mf": "The_AEK_Arena_in_Larnaca_in_summer_2021.jpg",
+  "_f": "The_AEK_Arena_in_Larnaca_in_summer_2021.jpg"
  },
  "Antonis-Papadopoulos-Stadion": {
   "article": "Antonis Papadopoulos Stadium",
@@ -9478,7 +9473,8 @@
    "lic": "CC BY-SA 3.0",
    "art": "An. Antoniou"
   },
-  "_mf": "A@a_Anorthosis_stadium_\"Antonis_Papadopoulos\"_Larnaca_Cyprus_-_panoramio_(1).jpg"
+  "_mf": "A@a_Anorthosis_stadium_\"Antonis_Papadopoulos\"_Larnaca_Cyprus_-_panoramio_(1).jpg",
+  "_f": "A@a_Anorthosis_stadium_\"Antonis_Papadopoulos\"_Larnaca_Cyprus_-_panoramio_(1).jpg"
  },
  "Ammochostos-Epistrofi-Stadion": {
   "article": "Ammochostos Epistrofi Stadium",
@@ -9490,7 +9486,8 @@
    "lic": "CC BY-SA 3.0",
    "art": "Nea Salamis Famagusta FC"
   },
-  "_mf": "Ammochostosstadiumnew4.jpg"
+  "_mf": "Ammochostosstadiumnew4.jpg",
+  "_f": "Ammochostosstadiumnew4.jpg"
  },
  "Tsirion-Stadion": {
   "article": "Tsirion Stadium",
@@ -9520,7 +9517,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "SArtem14"
   },
-  "_mf": "Pafos_FC_-_Aris_Limassol_FC_25.02.2022.jpg"
+  "_mf": "Pafos_FC_-_Aris_Limassol_FC_25.02.2022.jpg",
+  "_f": "Pafos_FC_-_Aris_Limassol_FC_25.02.2022.jpg"
  },
  "Stadion Stožice": {
   "article": "Stožice Stadium",
@@ -9532,7 +9530,8 @@
    "lic": "CC BY-SA 2.0",
    "art": "The Stadium Guide"
   },
-  "_mf": "Stožice_(31523159192).jpg"
+  "_mf": "Stožice_(31523159192).jpg",
+  "_f": "Stožice_(31523159192).jpg"
  },
  "Ljudski vrt": {
   "article": "Ljudski vrt",
@@ -9580,7 +9579,8 @@
    "lic": "CC0",
    "art": "Ratipok"
   },
-  "_mf": "Mura_v_Domzale_2012.jpg"
+  "_mf": "Mura_v_Domzale_2012.jpg",
+  "_f": "Mura_v_Domzale_2012.jpg"
  },
  "Asim-Ferhatović-Hase-Stadion": {
   "article": "Koševo City Stadium",
@@ -9616,7 +9616,8 @@
    "lic": "CC BY-SA 3.0",
    "art": "Mostarac"
   },
-  "_mf": "Stadion_HŠK_Zrinjski.JPG"
+  "_mf": "Stadion_HŠK_Zrinjski.JPG",
+  "_f": "Stadion_HŠK_Zrinjski.JPG"
  },
  "Stadion Rođeni": {
   "article": "Stadion Rođeni",
@@ -9628,7 +9629,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Housefrommars"
   },
-  "_mf": "Stadion_Rodjeni.jpg"
+  "_mf": "Stadion_Rodjeni.jpg",
+  "_f": "Stadion_Rodjeni.jpg"
  },
  "Stadtstadion Banja Luka": {
   "article": "Banja Luka City Stadium",
@@ -9682,7 +9684,8 @@
    "lic": "CC BY-SA 3.0",
    "art": "Eiland"
   },
-  "_mf": "Krupa_na_vrbasu_16.01.11_004_(cropped).jpg"
+  "_mf": "Krupa_na_vrbasu_16.01.11_004_(cropped).jpg",
+  "_f": "Krupa_na_vrbasu_16.01.11_004_(cropped).jpg"
  },
  "Sportpark Domžale": {
   "article": "Domžale Sports Park",
@@ -9722,7 +9725,8 @@
    "lic": "FAL",
    "art": "A.Savin"
   },
-  "_mf": "Spb_06-2017_img40_Krestovsky_Stadium_(cropped).jpg"
+  "_mf": "Spb_06-2017_img40_Krestovsky_Stadium_(cropped).jpg",
+  "_f": "Spb_06-2017_img40_Krestovsky_Stadium_(cropped).jpg"
  },
  "Lukoil Arena": {
   "article": "Lukoil Arena",
@@ -9734,7 +9738,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Brateevsky"
   },
-  "_mf": "Стадион_«Лукойл_Арена»_в_Москве_(08.01.2024)_01.jpg"
+  "_mf": "Стадион_«Лукойл_Арена»_в_Москве_(08.01.2024)_01.jpg",
+  "_f": "Стадион_«Лукойл_Арена»_в_Москве_(08.01.2024)_01.jpg"
  },
  "Ak-Bars-Arena": {
   "article": "Kazan Arena",
@@ -9759,7 +9764,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "JukoFF"
   },
-  "_mf": "2018_FIFA_World_Cup_Group_D_march_Iceland_-_Croatia_15.jpg"
+  "_mf": "2018_FIFA_World_Cup_Group_D_march_Iceland_-_Croatia_15.jpg",
+  "_f": "2018_FIFA_World_Cup_Group_D_march_Iceland_-_Croatia_15.jpg"
  },
  "Anschi Arena": {
   "article": "Anzhi Arena",
@@ -9783,7 +9789,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Satory2001"
   },
-  "_mf": "Sweden-England.jpg"
+  "_mf": "Sweden-England.jpg",
+  "_f": "Sweden-England.jpg"
  },
  "Ozon Arena": {
   "article": "Krasnodar Stadium",
@@ -9795,7 +9802,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Andrey Butko"
   },
-  "_mf": "2024-04-10._Краснодар._Парк_Галицкого_DSC_9662.jpg"
+  "_mf": "2024-04-10._Краснодар._Парк_Галицкого_DSC_9662.jpg",
+  "_f": "2024-04-10._Краснодар._Парк_Галицкого_DSC_9662.jpg"
  },
  "Achmat Arena": {
   "article": "Akhmat-Arena",
@@ -9807,7 +9815,8 @@
    "lic": "CC BY-SA 3.0",
    "art": "Джалвади Малаев"
   },
-  "_mf": "Спорткомрлекс_им._А,А_-_Х_Кадырова.jpg"
+  "_mf": "Спорткомрлекс_им._А,А_-_Х_Кадырова.jpg",
+  "_f": "Спорткомрлекс_им._А,А_-_Х_Кадырова.jpg"
  },
  "VEB Arena": {
   "article": "VEB Arena",
@@ -9819,7 +9828,8 @@
    "lic": "CC BY 4.0",
    "art": "mos.ru"
   },
-  "_mf": "Arena_CSKA.jpg"
+  "_mf": "Arena_CSKA.jpg",
+  "_f": "Arena_CSKA.jpg"
  },
  "RZD Arena": {
   "article": "RZD Arena",
@@ -9831,7 +9841,8 @@
    "lic": "GFDL 1.2",
    "art": "Marina Lystseva"
   },
-  "_mf": "Lokomotiv_Stadium.jpg"
+  "_mf": "Lokomotiv_Stadium.jpg",
+  "_f": "Lokomotiv_Stadium.jpg"
  },
  "Arena Chimki": {
   "article": "Arena Khimki",
@@ -9843,20 +9854,12 @@
    "lic": "CC BY-SA 3.0",
    "art": "Антон Зайцев"
   },
-  "_mf": "Arena_Khimki_(Khimki_-_Dinamo,_26.02.2022).jpg"
+  "_mf": "Arena_Khimki_(Khimki_-_Dinamo,_26.02.2022).jpg",
+  "_f": "Arena_Khimki_(Khimki_-_Dinamo,_26.02.2022).jpg"
  },
  "Fakel-Stadion": {
-  "article": "Fakel Stadium",
-  "file": "Moscow_Hippodrome.JPG",
-  "_ovart": "Fakel Stadium",
-  "_fb": 1,
-  "meta": {
-   "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Moscow_Hippodrome.JPG",
-   "page": "https://commons.wikimedia.org/wiki/File:Moscow_Hippodrome.JPG",
-   "lic": "CC BY-SA 2.5",
-   "art": "User:Simm"
-  },
-  "_mf": "Moscow_Hippodrome.JPG"
+  "article": null,
+  "file": null
  },
  "Rostec Arena": {
   "article": "Kaliningrad Stadium",
@@ -9868,7 +9871,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Dmitry Rozhkov"
   },
-  "_mf": "Kaliningrad_stadium_-_2018-04-07.jpg"
+  "_mf": "Kaliningrad_stadium_-_2018-04-07.jpg",
+  "_f": "Kaliningrad_stadium_-_2018-04-07.jpg"
  },
  "VTB Arena": {
   "article": "VTB Arena",
@@ -9880,6 +9884,7 @@
    "lic": "CC BY 4.0",
    "art": "mos.ru"
   },
-  "_mf": "VTB_Arena8.jpg"
+  "_mf": "VTB_Arena8.jpg",
+  "_f": "VTB_Arena8.jpg"
  }
 }
