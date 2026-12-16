@@ -461,7 +461,8 @@ D.forEach(s=>s.nat=isN(s.lg)||NAT.has(s.name));
 const inL=(s,k)=>s.lg===k||(isN(k)&&s.nat&&L[s.lg].ck===L[k].ck);
 const clubsOf=a=>a.filter(s=>!isN(s.lg));
 const rankIn={};C.forEach(c=>c.leagues.filter(l=>!isN(l.k)).forEach(l=>D.filter(s=>s.lg===l.k).sort((a,b)=>b.cap-a.cap).forEach((s,i,a)=>rankIn[s.id]=[i+1,a.length])));
-const img=(s,cls)=>P[s.name]?`<img src="${esc(P[s.name][0])}" alt="${esc(s.name)}" loading="lazy" decoding="async">`:'';
+const isrc=u=>u.startsWith('pk/')?`data-pk="${esc(u)}"`:`src="${esc(u)}"`;
+const img=(s,cls)=>P[s.name]?`<img ${isrc(P[s.name][0])} alt="${esc(s.name)}" loading="lazy" decoding="async">`:'';
 
 $('#nums').innerHTML=[[D.length,'Stadien'],[nClubs(clubsOf(D)),'Vereine'],[C.length,'Länder'],[fmt(D.reduce((a,s)=>a+s.cap,0)),'Plätze']]
   .map(([v,l])=>`<div>${v}<span>${l}</span></div>`).join('');
@@ -549,7 +550,7 @@ function ranks(){
 const dlg=$('#dlg');let cur=null;
 function show(s){
   cur=s;const p=P[s.name],x=X[s.name]||['',''],[rk,of]=rankIn[s.id]||[0,0];
-  $('#dimg').innerHTML=p?`<img src="${esc(p[0])}" alt="${esc(s.name)}"><small>Foto: ${esc(p[1]||'unbekannt')} · ${esc(p[2])} · <a href="${esc(p[3])}" target="_blank" rel="noopener">Quelle</a></small>`:'';
+  $('#dimg').innerHTML=p?`<img ${isrc(p[0])} alt="${esc(s.name)}"><small>Foto: ${esc(p[1]||'unbekannt')} · ${esc(p[2])} · <a href="${esc(p[3])}" target="_blank" rel="noopener">Quelle</a></small>`:'';
   $('#dimg').hidden=!p;
   $('#dt').textContent=s.name;
   $('#ds').textContent=s.club+' · '+s.city+', '+L[s.lg].c;
