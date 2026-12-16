@@ -1102,5 +1102,374 @@
  },
  "Beijing National Stadium": {
   "article": "Beijing National Stadium"
+ },
+ "Rajko-Mitić-Stadion": {
+  "article": "Rajko Mitić Stadium"
+ },
+ "Partizan-Stadion": {
+  "article": "Partizan Stadium"
+ },
+ "Čukarički-Stadion": {
+  "article": "Čukarički Stadium"
+ },
+ "Lagator-Stadion": {
+  "article": "Lagator Stadium"
+ },
+ "Mačva-Stadion": {
+  "article": "FK Mačva Stadium"
+ },
+ "Stadtstadion Novi Pazar": {
+  "article": "Novi Pazar City Stadium"
+ },
+ "Čika-Dača-Stadion": {
+  "article": "Čika Dača Stadium"
+ },
+ "Čair-Stadion": {
+  "article": "Čair Stadium"
+ },
+ "Stadtstadion Surdulica": {
+  "article": "Surdulica City Stadium"
+ },
+ "Karađorđe-Stadion": {
+  "article": "Karađorđe Stadium"
+ },
+ "Stadion Zemun": {
+  "article": "Zemun Stadium"
+ },
+ "Arena Națională": {
+  "article": "Arena Națională"
+ },
+ "Stadionul Dr. Constantin Rădulescu": {
+  "article": "Dr. Constantin Rădulescu Stadium"
+ },
+ "Cluj Arena": {
+  "article": "Cluj Arena"
+ },
+ "Stadionul Ion Oblemenco": {
+  "article": "Ion Oblemenco Stadium"
+ },
+ "Superbet Arena-Giulești": {
+  "article": "Rapid-Giulești Stadium"
+ },
+ "Stadionul Ilie Oană": {
+  "article": "Ilie Oană Stadium"
+ },
+ "Stadionul Francisc von Neuman": {
+  "article": "Francisc von Neuman Stadium"
+ },
+ "Sepsi Arena": {
+  "article": "Sepsi Arena Stadium"
+ },
+ "Stadionul Oțelul": {
+  "article": "Oțelul Stadium"
+ },
+ "Stadionul Anghel Iordănescu": {
+  "article": "Anghel Iordănescu Stadium"
+ },
+ "Stadionul Orășenesc Mioveni": {
+  "article": "Orășenesc Stadium (Mioveni)"
+ },
+ "Stadionul Petre Libardi": {
+  "article": "Petre Libardi Stadium"
+ },
+ "Groupama Aréna": {
+  "article": "Groupama Aréna"
+ },
+ "Nagyerdei Stadion": {
+  "article": "Nagyerdei Stadion"
+ },
+ "ETO Park": {
+  "article": "ETO Park"
+ },
+ "Bozsik Aréna": {
+  "article": "Bozsik Aréna"
+ },
+ "Várkerti Stadion": {
+  "article": "Várkerti Stadion"
+ },
+ "Hidegkuti Nándor Stadion": {
+  "article": "Hidegkuti Nándor Stadion"
+ },
+ "Városi Stadion Nyíregyháza": {
+  "article": "Városi Stadion (Nyíregyháza)"
+ },
+ "Fehérvári úti Stadion": {
+  "article": "Fehérvári úti Stadion"
+ },
+ "Pancho Aréna": {
+  "article": "Pancho Aréna"
+ },
+ "Szusza Ferenc Stadion": {
+  "article": "Szusza Ferenc Stadion"
+ },
+ "Illovszky Rudolf Stadion": {
+  "article": "Illovszky Rudolf Stadion"
+ },
+ "ZTE Aréna": {
+  "article": "ZTE Arena"
+ },
+ "Estadio Nemesio Camacho El Campín": {
+  "article": "Estadio El Campín"
+ },
+ "Estadio Atanasio Girardot": {
+  "article": "Estadio Atanasio Girardot"
+ },
+ "Estadio Metropolitano Roberto Meléndez": {
+  "article": "Estadio Metropolitano Roberto Meléndez"
+ },
+ "Estadio Olímpico Pascual Guerrero": {
+  "article": "Estadio Olímpico Pascual Guerrero"
+ },
+ "Estadio Deportivo Cali": {
+  "article": "Estadio Deportivo Cali"
+ },
+ "Estadio Américo Montanini": {
+  "article": "Estadio Américo Montanini"
+ },
+ "Estadio Manuel Murillo Toro": {
+  "article": "Estadio Manuel Murillo Toro"
+ },
+ "Estadio Hernán Ramírez Villegas": {
+  "article": "Estadio Hernán Ramírez Villegas"
+ },
+ "Estadio Palogrande": {
+  "article": "Estadio Palogrande"
+ },
+ "Estadio General Santander": {
+  "article": "Estadio General Santander"
+ },
+ "Estadio Departamental Libertad": {
+  "article": "Estadio Departamental Libertad"
+ },
+ "Estadio La Independencia": {
+  "article": "Estadio La Independencia"
+ },
+ "Estadio Metropolitano de Techo": {
+  "article": "Estadio Metropolitano de Techo"
+ },
+ "Estadio Armando Maestre Pavajeau": {
+  "article": "Estadio Armando Maestre Pavajeau"
+ },
+ "Estadio Jaraguay": {
+  "article": "Estadio Jaraguay"
+ },
+ "Estadio Bello Horizonte – Rey Pelé": {
+  "article": "Estadio Bello Horizonte"
+ },
+ "Estadio Cincuentenario": {
+  "article": "Estadio Cincuentenario (Medellín)"
+ },
+ "Estadio Campeón del Siglo": {
+  "article": "Estadio Campeón del Siglo"
+ },
+ "Gran Parque Central": {
+  "article": "Estadio Gran Parque Central"
+ },
+ "Estadio Luis Franzini": {
+  "article": "Estadio Luis Franzini"
+ },
+ "Estadio Jardines del Hipódromo": {
+  "article": "Jardines del Hipódromo María Mincheff de Lazaroff Stadium"
+ },
+ "Estadio Luis Tróccoli": {
+  "article": "Estadio Luis Tróccoli"
+ },
+ "Estadio Charrúa": {
+  "article": "Estadio Charrúa"
+ },
+ "Parque Alfredo Víctor Viera": {
+  "article": "Estadio Alfredo Victor Viera"
+ },
+ "Parque Palermo": {
+  "article": "Parque Palermo"
+ },
+ "Estadio Abraham Paladino": {
+  "article": "Estadio Abraham Paladino"
+ },
+ "Estadio Osvaldo Roberto": {
+  "article": "Estadio Osvaldo Roberto"
+ },
+ "Estadio Domingo Burgueño Miguel": {
+  "article": "Estadio Domingo Burgueño"
+ },
+ "Parque Artigas": {
+  "article": "Estadio Parque Artigas Las Piedras"
+ },
+ "Estadio Campeones Olímpicos": {
+  "article": "Estadio Campeones Olímpicos"
+ },
+ "Estadio Antonio Ubilla": {
+  "article": "Estadio Arquitecto Antonio Eleuterio Ubilla"
+ },
+ "Estadio Centenario": {
+  "article": "Estadio Centenario"
+ },
+ "AAMI Park": {
+  "article": "Melbourne Rectangular Stadium"
+ },
+ "CommBank Stadium": {
+  "article": "Western Sydney Stadium"
+ },
+ "Suncorp Stadium": {
+  "article": "Lang Park"
+ },
+ "Coopers Stadium": {
+  "article": "Hindmarsh Stadium"
+ },
+ "HBF Park": {
+  "article": "Perth Rectangular Stadium"
+ },
+ "McDonald Jones Stadium": {
+  "article": "Newcastle International Sports Centre"
+ },
+ "Polytec Stadium": {
+  "article": "Central Coast Stadium"
+ },
+ "Campbelltown Sports Stadium": {
+  "article": "Campbelltown Sports Stadium"
+ },
+ "Hnry Stadium": {
+  "article": "Wellington Regional Stadium"
+ },
+ "Go Media Stadium": {
+  "article": "Mount Smart Stadium"
+ },
+ "Stadium Australia": {
+  "article": "Stadium Australia"
+ },
+ "Stade Prince Moulay Abdellah": {
+  "article": "Prince Moulay Abdellah Stadium"
+ },
+ "Stade Mohammed V": {
+  "article": "Mohammed V Stadium"
+ },
+ "Stade Adrar": {
+  "article": "Adrar Stadium"
+ },
+ "Stade Moulay Hassan": {
+  "article": "Moulay Hassan Stadium"
+ },
+ "Stade Al Medina": {
+  "article": "Al Medina Stadium"
+ },
+ "Stade El Abdi": {
+  "article": "Ben M'Hamed El Abdi Stadium"
+ },
+ "Stade El Harti": {
+  "article": "El Harti Stadium"
+ },
+ "Stade Saniat Rmel": {
+  "article": "Saniat Rmel Stadium"
+ },
+ "Stade Ahmed Choukri": {
+  "article": "Ahmed Choukri Stadium"
+ },
+ "Cairo International Stadium": {
+  "article": "Cairo International Stadium"
+ },
+ "Borg El Arab Stadium": {
+  "article": "Borg El Arab Stadium"
+ },
+ "Alexandria Stadium": {
+  "article": "Alexandria Stadium"
+ },
+ "Osman Ahmed Osman Stadium": {
+  "article": "Osman Ahmed Osman Stadium"
+ },
+ "Petrosport Stadium": {
+  "article": "Petrosport Stadium"
+ },
+ "30 June Stadium": {
+  "article": "30 June Stadium"
+ },
+ "Gehaz El Reyada Stadium": {
+  "article": "Gehaz El Reyada Stadium"
+ },
+ "Cairo Military Academy Stadium": {
+  "article": "Cairo Military Academy Stadium"
+ },
+ "Suez Canal Stadium": {
+  "article": "Suez Canal Stadium"
+ },
+ "Suez Stadium": {
+  "article": "Suez Stadium"
+ },
+ "Ghazl El Mahalla Stadium": {
+  "article": "Ghazl El Mahalla Stadium"
+ },
+ "Khaled Bichara Stadium": {
+  "article": "Khaled Bichara Stadium"
+ },
+ "Asyut University Stadium": {
+  "article": "Asiut University Stadium"
+ },
+ "Puskás Aréna": {
+  "article": "Puskás Aréna"
+ },
+ "Allianz Stadium Sydney": {
+  "article": "Sydney Football Stadium"
+ },
+ "Melbourne Cricket Ground": {
+  "article": "Melbourne Cricket Ground"
+ },
+ "Grand Stade de Tanger": {
+  "article": "Ibn Batouta Stadium"
+ },
+ "Stade de Fès": {
+  "article": "Fez Stadium"
+ },
+ "Stade d’Honneur Meknès": {
+  "article": "Honneur Stadium"
+ },
+ "Stade Municipal de Berkane": {
+  "article": "Berkane Municipal Stadium"
+ },
+ "New Administrative Capital Stadium": {
+  "article": "New Administrative Capital Stadium"
+ },
+ "Stadionul Municipal Botoșani": {
+  "article": "Municipal Stadium (Botoșani)"
+ },
+ "Estadio Nacional Julio Martínez Prádanos": {
+  "article": "Estadio Nacional Julio Martínez Prádanos"
+ },
+ "Estadio Monumental David Arellano": {
+  "article": "Estadio Monumental David Arellano"
+ },
+ "Claro Arena": {
+  "article": "Claro Arena"
+ },
+ "Estadio Bicentenario de La Florida": {
+  "article": "Estadio Bicentenario de La Florida"
+ },
+ "Estadio Municipal de La Cisterna": {
+  "article": "Estadio Municipal de La Cisterna"
+ },
+ "Estadio Sausalito": {
+  "article": "Estadio Sausalito"
+ },
+ "Estadio Ester Roa Rebolledo": {
+  "article": "Estadio Ester Roa"
+ },
+ "Estadio Huachipato-CAP Acero": {
+  "article": "Estadio Huachipato-CAP Acero"
+ },
+ "Estadio Francisco Sánchez Rumoroso": {
+  "article": "Estadio Francisco Sánchez Rumoroso"
+ },
+ "Estadio La Portada": {
+  "article": "Estadio La Portada"
+ },
+ "Estadio Nelson Oyarzún Arenas": {
+  "article": "Estadio Nelson Oyarzún"
+ },
+ "Estadio El Cobre": {
+  "article": "Estadio El Cobre"
+ },
+ "Estadio Nicolás Chahuán Nazar": {
+  "article": "Estadio Municipal Nicolás Chahuán Nazar"
+ },
+ "Estadio El Teniente": {
+  "article": "Estadio El Teniente"
  }
 }
