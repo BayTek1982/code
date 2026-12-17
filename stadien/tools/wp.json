@@ -10185,7 +10185,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Robslpy"
   },
-  "_mf": "Sector_este_del_estadio_Juan_C._Pettengill.jpg"
+  "_mf": "Sector_este_del_estadio_Juan_C._Pettengill.jpg",
+  "_f": "Sector_este_del_estadio_Juan_C._Pettengill.jpg"
  },
  "Estadio Martín Torres": {
   "article": "Estadio Martín Torres",
@@ -10410,7 +10411,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Charly102689"
   },
-  "_mf": "Estadioolimpicopatria.jpg"
+  "_mf": "Estadioolimpicopatria.jpg",
+  "_f": "Estadioolimpicopatria.jpg"
  },
  "Estadio Víctor Agustín Ugarte": {
   "article": "Estadio Víctor Agustín Ugarte",
@@ -10447,7 +10449,8 @@
    "lic": "Copyrighted free use",
    "art": "Pudt"
   },
-  "_mf": "Ayutthaya_Province_Stadion.jpg"
+  "_mf": "Ayutthaya_Province_Stadion.jpg",
+  "_f": "Ayutthaya_Province_Stadion.jpg"
  },
  "True BG Stadium": {
   "article": "True BG Stadium",
@@ -10510,7 +10513,8 @@
    "lic": "Copyrighted free use",
    "art": "Pudt"
   },
-  "_mf": "Pattani_Province_Stadium.jpg"
+  "_mf": "Pattani_Province_Stadium.jpg",
+  "_f": "Pattani_Province_Stadium.jpg"
  },
  "PAT Stadium": {
   "article": "PAT Stadium",
@@ -10526,16 +10530,8 @@
   "_f": "Thai_Port_Stadium_2016.jpg"
  },
  "Sam Ao Stadium": {
-  "article": "Sam Ao Stadium",
-  "file": "Sam-Ao_Plate.jpg",
-  "_ovart": "Sam Ao Stadium",
-  "meta": {
-   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Sam-Ao_Plate.jpg/960px-Sam-Ao_Plate.jpg",
-   "page": "https://commons.wikimedia.org/wiki/File:Sam-Ao_Plate.jpg",
-   "lic": "CC BY-SA 4.0",
-   "art": "AizaNova"
-  },
-  "_mf": "Sam-Ao_Plate.jpg"
+  "article": null,
+  "file": null
  },
  "Sisaket Provincial Stadium": {
   "article": "Sisaket Provincial Stadium",
@@ -10547,7 +10543,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Taradon.t"
   },
-  "_mf": "Sisaket_Provincial_Stadium.jpg"
+  "_mf": "Sisaket_Provincial_Stadium.jpg",
+  "_f": "Sisaket_Provincial_Stadium.jpg"
  },
  "Dragon Solar Park": {
   "article": "Dragon Solar Park",
@@ -10634,7 +10631,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Wira rhea"
   },
-  "_mf": "Stadion_Dipta.jpg"
+  "_mf": "Stadion_Dipta.jpg",
+  "_f": "Stadion_Dipta.jpg"
  },
  "Sumpah-Pemuda-Stadion": {
   "article": "Sumpah Pemuda Stadium (Bandar Lampung)",
@@ -10710,7 +10708,8 @@
    "lic": "Public domain",
    "art": "Surabaya City Government"
   },
-  "_mf": "Gelora_Bung_Tomo_renovated.jpg"
+  "_mf": "Gelora_Bung_Tomo_renovated.jpg",
+  "_f": "Gelora_Bung_Tomo_renovated.jpg"
  },
  "Gelora-Bandung-Lautan-Api-Stadion": {
   "article": "Gelora Bandung Lautan Api Stadium",
@@ -10791,7 +10790,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Okkisafire"
   },
-  "_mf": "Maguwoharjo_Stadium,_Yogyakarta,_Indonesia.jpg"
+  "_mf": "Maguwoharjo_Stadium,_Yogyakarta,_Indonesia.jpg",
+  "_f": "Maguwoharjo_Stadium,_Yogyakarta,_Indonesia.jpg"
  },
  "Gelora-Bung-Karno-Stadion": {
   "article": "Gelora Bung Karno Stadium",
@@ -10827,7 +10827,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "BeesottedBee4"
   },
-  "_mf": "Section_203_ATCO_Field.jpg"
+  "_mf": "Section_203_ATCO_Field.jpg",
+  "_f": "Section_203_ATCO_Field.jpg"
  },
  "Hamilton Stadium": {
   "article": "Hamilton Stadium (Ontario)",
