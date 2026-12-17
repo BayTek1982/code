@@ -6061,7 +6061,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Rhinen"
   },
-  "_mf": "Stadionul_Petre_Libardi.jpg"
+  "_mf": "Stadionul_Petre_Libardi.jpg",
+  "_f": "Stadionul_Petre_Libardi.jpg"
  },
  "Groupama Aréna": {
   "article": "Groupama Aréna",
@@ -6099,7 +6100,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "GMester"
   },
-  "_mf": "Győr_2015,_ETO_Park_complex,_1309_dji_0725.jpg"
+  "_mf": "Győr_2015,_ETO_Park_complex,_1309_dji_0725.jpg",
+  "_f": "Győr_2015,_ETO_Park_complex,_1309_dji_0725.jpg"
  },
  "Bozsik Aréna": {
   "article": "Bozsik Aréna",
@@ -7875,7 +7877,8 @@
    "lic": "CC0",
    "art": "Sheila1988"
   },
-  "_mf": "Sligo_Rovers_grounds_entrance.jpg"
+  "_mf": "Sligo_Rovers_grounds_entrance.jpg",
+  "_f": "Sligo_Rovers_grounds_entrance.jpg"
  },
  "Regional Sports Centre": {
   "article": "Waterford Regional Sports Centre",
@@ -9499,16 +9502,8 @@
   "_f": "Ammochostosstadiumnew4.jpg"
  },
  "Tsirion-Stadion": {
-  "article": "Tsirion Stadium",
-  "file": "Tsirion_Stadium_01.JPG",
-  "_ovart": "Tsirion Stadium",
-  "meta": {
-   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Tsirion_Stadium_01.JPG/960px-Tsirion_Stadium_01.JPG",
-   "page": "https://commons.wikimedia.org/wiki/File:Tsirion_Stadium_01.JPG",
-   "lic": "CC BY-SA 3.0",
-   "art": "Xaris333"
-  },
-  "_mf": "Tsirion_Stadium_01.JPG"
+  "article": null,
+  "file": null
  },
  "Katokopia-Stadion": {
   "article": "Katokopia Stadium",
@@ -9577,7 +9572,8 @@
    "lic": "CC BY-SA 4.0",
    "art": "Snowflake91"
   },
-  "_mf": "Bonifika_Stadium_Koper_May_2019-2.jpg"
+  "_mf": "Bonifika_Stadium_Koper_May_2019-2.jpg",
+  "_f": "Bonifika_Stadium_Koper_May_2019-2.jpg"
  },
  "Stadion Fazanerija": {
   "article": "Fazanerija City Stadium",
@@ -9653,7 +9649,8 @@
    "lic": "CC BY-SA 3.0",
    "art": "NektarBL"
   },
-  "_mf": "Gradski_stadion_Banja_Luka,_Septembre_2012.jpg"
+  "_mf": "Gradski_stadion_Banja_Luka,_Septembre_2012.jpg",
+  "_f": "Gradski_stadion_Banja_Luka,_Septembre_2012.jpg"
  },
  "Stadion Pecara": {
   "article": "Stadion Pecara",
@@ -9665,7 +9662,8 @@
    "lic": "CC BY 3.0",
    "art": "Anto (talk) 19:29, 10 July 2009 (UTC)"
   },
-  "_mf": "Pecara-Široki-stadion01019.JPG"
+  "_mf": "Pecara-Široki-stadion01019.JPG",
+  "_f": "Pecara-Široki-stadion01019.JPG"
  },
  "Stadion Bilino Polje": {
   "article": "Bilino Polje Stadium",
@@ -9762,7 +9760,8 @@
    "lic": "CC BY-SA 3.0",
    "art": "Kazaneer"
   },
-  "_mf": "Kazan_Arena_(Kazan,_RUS).jpg"
+  "_mf": "Kazan_Arena_(Kazan,_RUS).jpg",
+  "_f": "Kazan_Arena_(Kazan,_RUS).jpg"
  },
  "Rostow Arena": {
   "article": "Rostov Arena",
@@ -9788,7 +9787,8 @@
    "lic": "CC BY-SA 3.0",
    "art": "Maqivi"
   },
-  "_mf": "Anzhi-Arena-2014_(2).jpg"
+  "_mf": "Anzhi-Arena-2014_(2).jpg",
+  "_f": "Anzhi-Arena-2014_(2).jpg"
  },
  "Solidarnost Samara Arena": {
   "article": "Samara Arena",
