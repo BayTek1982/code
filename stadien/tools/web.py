@@ -38,7 +38,7 @@ def icon(n,pad=0.0):
     im.resize((n,n),Image.LANCZOS).save(OUT/'icons'/f'icon-{n}.png')
 icon(180);icon(192);icon(512)
 im=Image.open(OUT/'icons'/'icon-512.png');bg=Image.new('RGB',(512,512),'#0a0d12');bg.paste(im.resize((400,400),Image.LANCZOS),(56,56));bg.save(OUT/'icons'/'icon-maskable-512.png')
-json.dump({"name":"Stadien der ersten Ligen","short_name":"Stadien","description":"Alle Stadien der ersten Ligen und Nationalstadien in Deutschland, der Türkei, England, Spanien, Italien und Frankreich","lang":"de","start_url":"./","scope":"./","display":"standalone","background_color":"#0a0d12","theme_color":"#0a0d12",
+json.dump({"name":"Weltstadien","short_name":"Weltstadien","description":"Stadien der Fußballligen und Nationalstadien aus 78 Ländern weltweit","lang":"de","start_url":"./","scope":"./","display":"standalone","background_color":"#0a0d12","theme_color":"#0a0d12",
  "icons":[{"src":"icons/icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icons/icon-512.png","sizes":"512x512","type":"image/png"},{"src":"icons/icon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]},open(OUT/'manifest.webmanifest','w'),ensure_ascii=False,indent=1)
 open(OUT/'sw.js','w').write('''// Stadien-App: eigene Dateien frisch aus dem Netz, ohne Netz aus dem Speicher; Fotos und Schriften aus dem Speicher
 const CACHE="stadien-v3";
@@ -57,5 +57,5 @@ self.addEventListener("fetch",e=>{
 });
 ''')
 open(OUT/'CNAME','w').write('stadien.kompassapps.de\n')
-open(OUT/'README.md','w').write('# Stadien der ersten Ligen\n\nhttps://stadien.kompassapps.de\n\nQuelle und Werkzeuge: Repo `code`, Ordner `stadien/`. Diese Seite wird mit `stadien/tools/web.py` erzeugt.\n\nFotos: Wikimedia Commons, Urheber und Lizenz im Steckbrief jedes Stadions.\n')
+open(OUT/'README.md','w').write('# Weltstadien\n\nhttps://stadien.kompassapps.de\n\nQuelle und Werkzeuge: Repo `code`, Ordner `stadien/`. Diese Seite wird mit `stadien/tools/web.py` erzeugt.\n\nFotos: Wikimedia Commons, Urheber und Lizenz im Steckbrief jedes Stadions.\n')
 print('web ok')
