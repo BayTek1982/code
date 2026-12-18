@@ -258,7 +258,7 @@ footer{padding:26px 0 40px;color:var(--mut);font-size:14px;border-top:1px solid 
   <div class="wrap hero">
     <div>
       <h1>Weltstadien</h1>
-      <p>Alle Spielstätten der ersten und zweiten Ligen in 78 Ländern auf fünf Kontinenten – Saison 2026/27 – dazu die großen National- und Staatsstadien. Nach Land und Liga sortiert, mit Steckbrief zu jedem Stadion.</p>
+      <p>Alle Spielstätten der ersten Ligen in 78 Ländern auf fünf Kontinenten – in den sechs großen Fußballländern auch der zweiten Ligen – Saison 2026/27, dazu die großen National- und Staatsstadien. Nach Land und Liga sortiert, mit Steckbrief zu jedem Stadion.</p>
       <div class="nums" id="nums"></div>
     </div>
     <div class="mosaic" id="mosaic"></div>
@@ -328,12 +328,12 @@ footer{padding:26px 0 40px;color:var(--mut);font-size:14px;border-top:1px solid 
 {
 // Länder in gewünschter Reihenfolge, darunter die Ligen als Unterordner
 const C=[
-{k:'de',n:'Deutschland',leagues:[{k:'de',n:'Bundesliga'},{k:'de-n',n:'Nationalstadien'}]},
-{k:'tr',n:'Türkei',leagues:[{k:'tr',n:'Süper Lig'},{k:'tr-n',n:'Nationalstadien'}]},
-{k:'en',n:'England',leagues:[{k:'en',n:'Premier League'},{k:'en-n',n:'Nationalstadien'}]},
-{k:'es',n:'Spanien',leagues:[{k:'es',n:'LaLiga'},{k:'es-n',n:'Nationalstadien'}]},
-{k:'it',n:'Italien',leagues:[{k:'it',n:'Serie A'},{k:'it-n',n:'Nationalstadien'}]},
-{k:'fr',n:'Frankreich',leagues:[{k:'fr',n:'Ligue 1'},{k:'fr-n',n:'Nationalstadien'}]},
+{k:'de',n:'Deutschland',leagues:[{k:'de',n:'Bundesliga'},{k:'de2',n:'2. Bundesliga',t:2},{k:'de-n',n:'Nationalstadien'}]},
+{k:'tr',n:'Türkei',leagues:[{k:'tr',n:'Süper Lig'},{k:'tr2',n:'1. Lig',t:2},{k:'tr-n',n:'Nationalstadien'}]},
+{k:'en',n:'England',leagues:[{k:'en',n:'Premier League'},{k:'en2',n:'Championship',t:2},{k:'en-n',n:'Nationalstadien'}]},
+{k:'es',n:'Spanien',leagues:[{k:'es',n:'LaLiga'},{k:'es2',n:'Segunda División',t:2},{k:'es-n',n:'Nationalstadien'}]},
+{k:'it',n:'Italien',leagues:[{k:'it',n:'Serie A'},{k:'it2',n:'Serie B',t:2},{k:'it-n',n:'Nationalstadien'}]},
+{k:'fr',n:'Frankreich',leagues:[{k:'fr',n:'Ligue 1'},{k:'fr2',n:'Ligue 2',t:2},{k:'fr-n',n:'Nationalstadien'}]},
 {k:'nl',n:'Niederlande',leagues:[{k:'nl',n:'Eredivisie'},{k:'nl-n',n:'Nationalstadien'}]},
 {k:'pt',n:'Portugal',leagues:[{k:'pt',n:'Liga Portugal'},{k:'pt-n',n:'Nationalstadien'}]},
 {k:'be',n:'Belgien',leagues:[{k:'be',n:'Pro League'},{k:'be-n',n:'Nationalstadien'}]},
@@ -406,7 +406,7 @@ const C=[
 {k:'uz',n:'Usbekistan',leagues:[{k:'uz',n:'Super League'}]},
 {k:'my',n:'Malaysia',leagues:[{k:'my',n:'Super League'},{k:'my-n',n:'Nationalstadien'}]},
 {k:'ru',n:'Russland',leagues:[{k:'ru',n:'Premjer-Liga'},{k:'ru-n',n:'Nationalstadien'}]}];
-const L={};C.forEach(c=>c.leagues.forEach(l=>L[l.k]={n:l.n,c:c.n,ck:c.k}));
+const L={};C.forEach(c=>c.leagues.forEach(l=>L[l.k]={n:l.n,c:c.n,ck:c.k,t:l.t||0}));
 const isN=k=>k.endsWith('-n');
 // Stadien eines Ligavereins, die zugleich National- oder Staatsstadion sind
 const NAT=new Set(['Windsor Park','Boris-Paitschadse-Stadion','Tofiq-Bahramov-Stadion','Darius-und-Girėnas-Stadion','A. Le Coq Arena','Toše-Proeski-Arena','Estadio Tiburcio Carías Andino','Estadio Rommel Fernández','Estadio Hernando Siles','Estadio Defensores del Chaco','Estadio Olímpico Atahualpa','Luzhniki-Stadion','Stadio Olimpico','Estadio de La Cartuja','Johan Cruijff ArenA','De Kuip','Maracanã','Estadio Monumental','Estadio Azteca','Olympiastadion Athen','Parken','Stadion Maksimir','Strawberry Arena','Seoul World Cup Stadium','Rajko-Mitić-Stadion','Arena Națională','Estadio Metropolitano Roberto Meléndez','Estadio Nacional Julio Martínez Prádanos','Stade Prince Moulay Abdellah','Cairo International Stadium','Nationalstadion Wassil Lewski','Tehelné pole','Stade Hammadi Agrebi','Stade du 5 Juillet','Azadi-Stadion','Salt Lake Stadium','FNB Stadium','GSP-Stadion','Stadion Stožice','Stadion Bilino Polje']);
@@ -1543,6 +1543,128 @@ const D=[
 ['my','Star City','Tuanku-Syed-Putra-Stadion','Kangar',20000,0,0,''],
 ['my','Terengganu FC','Sultan-Mizan-Zainal-Abidin-Stadion','Kuala Nerus',50000,0,0,''],
 ['my-n','Nationalmannschaft','Bukit-Jalil-Nationalstadion','Kuala Lumpur',87411,1998,0,'Größtes Stadion Südostasiens; gebaut für die Commonwealth Games 1998.'],
+['de2','Hertha BSC','Olympiastadion Berlin','Berlin',74649,1936,0,''],
+['de2','Arminia Bielefeld','Schüco-Arena','Bielefeld',27332,1926,0,''],
+['de2','VfL Bochum','Vonovia Ruhrstadion','Bochum',26000,1911,0,''],
+['de2','Eintracht Braunschweig','Eintracht-Stadion','Braunschweig',23325,1923,0,''],
+['de2','Energie Cottbus','LEAG Energie Stadion','Cottbus',22528,1930,0,''],
+['de2','SV Darmstadt 98','Merck-Stadion am Böllenfalltor','Darmstadt',17650,1921,0,'Eines der traditionsreichsten Stadien Deutschlands.'],
+['de2','Dynamo Dresden','Rudolf-Harbig-Stadion','Dresden',32249,1923,0,''],
+['de2','Greuther Fürth','Sportpark Ronhof Thomas Sommer','Fürth',16626,1910,0,''],
+['de2','Hannover 96','Heinz von Heiden Arena','Hannover',49000,1954,0,'Früher Niedersachsenstadion, Spielort der WM 2006.'],
+['de2','1. FC Heidenheim','Voith-Arena','Heidenheim',15000,2008,0,''],
+['de2','1. FC Kaiserslautern','Fritz-Walter-Stadion','Kaiserslautern',49327,1920,0,'Der „Betze“ auf dem Betzenberg.'],
+['de2','Karlsruher SC','BBBank Wildpark','Karlsruhe',34302,1955,0,''],
+['de2','Holstein Kiel','Holstein-Stadion','Kiel',15034,1911,0,''],
+['de2','1. FC Magdeburg','Avnet Arena','Magdeburg',30098,2006,0,''],
+['de2','1. FC Nürnberg','Max-Morlock-Stadion','Nürnberg',49923,1928,0,'Spielort der WM 2006.'],
+['de2','VfL Osnabrück','Stadion an der Bremer Brücke','Osnabrück',15741,1931,0,''],
+['de2','FC St. Pauli','Millerntor-Stadion','Hamburg',29546,1963,0,'Mitten im Kiez am Hamburger Heiligengeistfeld.'],
+['de2','VfL Wolfsburg','Volkswagen Arena','Wolfsburg',30000,2002,0,''],
+['en2','Birmingham City','St Andrew’s','Birmingham',29409,1906,0,''],
+['en2','Blackburn Rovers','Ewood Park','Blackburn',31367,1882,0,''],
+['en2','Bolton Wanderers','Toughsheet Community Stadium','Horwich',28723,1997,0,'Früher Reebok Stadium.'],
+['en2','Bristol City','Ashton Gate','Bristol',26462,1904,0,''],
+['en2','Burnley','Turf Moor','Burnley',21990,1883,0,'Eines der ältesten Stadien Englands.'],
+['en2','Cardiff City','Cardiff City Stadium','Cardiff',33280,2009,0,''],
+['en2','Charlton Athletic','The Valley','London',27111,1919,0,''],
+['en2','Derby County','Pride Park Stadium','Derby',33597,1997,0,''],
+['en2','Lincoln City','Sincil Bank','Lincoln',11400,1895,0,''],
+['en2','Middlesbrough','Riverside Stadium','Middlesbrough',34742,1995,0,''],
+['en2','Millwall','The Den','London',20146,1993,0,''],
+['en2','Norwich City','Carrow Road','Norwich',27359,1935,0,''],
+['en2','Portsmouth','Fratton Park','Portsmouth',20867,1899,0,''],
+['en2','Preston North End','Deepdale','Preston',23408,1875,0,'Das älteste durchgehend von einem Profiklub genutzte Stadion der Welt.'],
+['en2','Queens Park Rangers','Loftus Road','London',18439,1904,0,''],
+['en2','Sheffield United','Bramall Lane','Sheffield',32050,1855,0,'Ältestes Stadion der Welt, in dem noch Profifußball gespielt wird.'],
+['en2','Southampton','St Mary’s Stadium','Southampton',32384,2001,0,''],
+['en2','Stoke City','bet365 Stadium','Stoke-on-Trent',30089,1997,0,''],
+['en2','Swansea City','Swansea.com Stadium','Swansea',21088,2005,0,''],
+['en2','Watford','Vicarage Road','Watford',22200,1922,0,''],
+['en2','West Bromwich Albion','The Hawthorns','West Bromwich',26850,1900,0,''],
+['en2','West Ham United','London Stadium','London',62500,2011,0,'Ehemaliges Olympiastadion der Spiele 2012.'],
+['en2','Wolverhampton Wanderers','Molineux Stadium','Wolverhampton',31750,1889,0,''],
+['en2','Wrexham','Racecourse Ground','Wrexham',10771,1864,0,'Ältestes Länderspiel-Stadion der Welt.'],
+['es2','Albacete','Estadio Carlos Belmonte','Albacete',17524,1960,0,''],
+['es2','UD Almería','UD Almería Stadium','Almería',15000,2004,0,''],
+['es2','FC Andorra','Nou Estadi Encamp','Encamp',5108,0,0,'Der Klub aus Andorra spielt in der spanischen Liga.'],
+['es2','Burgos CF','Estadio El Plantío','Burgos',12194,1965,0,''],
+['es2','Cádiz CF','JP Financial Estadio','Cádiz',20724,1955,0,'Früher Nuevo Mirandilla.'],
+['es2','CD Castellón','Estadio SkyFi Castàlia','Castellón de la Plana',15500,0,0,''],
+['es2','Celta Fortuna','Abanca Balaídos','Vigo',24870,1928,0,''],
+['es2','AD Ceuta','Estadio Alfonso Murube','Ceuta',6500,0,0,''],
+['es2','Córdoba CF','Estadio Nuevo Arcángel','Córdoba',20989,1993,0,''],
+['es2','SD Eibar','Estadio Municipal de Ipurua','Eibar',8164,1947,0,''],
+['es2','CD Eldense','Estadio Pepico Amat','Elda',5776,0,0,''],
+['es2','Girona FC','Estadio Municipal de Montilivi','Girona',14624,1970,0,''],
+['es2','Granada CF','Estadio Nuevo Los Cármenes','Granada',19189,1995,0,''],
+['es2','UD Las Palmas','Estadio Gran Canaria','Las Palmas',32392,2003,0,''],
+['es2','CD Leganés','Estadio Ontime Butarque','Leganés',14422,1998,0,''],
+['es2','RCD Mallorca','Estadi Mallorca Son Moix','Palma',23142,1999,0,''],
+['es2','Real Oviedo','Estadio Carlos Tartiere','Oviedo',30500,2000,0,''],
+['es2','Real Sociedad B','Estadio Zubieta','San Sebastián',4000,0,0,''],
+['es2','CE Sabadell','Nova Creu Alta','Sabadell',11908,1967,0,''],
+['es2','Sporting Gijón','Estadio El Molinón','Gijón',29371,1908,0,'Offiziell Estadio El Molinón-Enrique Castro „Quini“.'],
+['es2','CD Tenerife','Estadio Heliodoro Rodríguez López','Santa Cruz de Tenerife',22824,1925,0,''],
+['es2','Real Valladolid','Estadio José Zorrilla','Valladolid',27618,1982,0,''],
+['it2','SS Arezzo','Stadio Città di Arezzo','Arezzo',13128,1961,0,''],
+['it2','Ascoli Calcio','Stadio Cino e Lillo Del Duca','Ascoli Piceno',12461,1962,0,''],
+['it2','US Avellino','Stadio Partenio-Adriano Lombardi','Avellino',26000,1973,0,''],
+['it2','Benevento Calcio','Stadio Ciro Vigorito','Benevento',16867,1979,0,''],
+['it2','Carrarese','Stadio dei Marmi','Carrara',4194,1935,0,''],
+['it2','US Catanzaro','Stadio Nicola Ceravolo','Catanzaro',14650,1919,0,''],
+['it2','Cesena FC','Stadio Dino Manuzzi','Cesena',20194,1957,0,''],
+['it2','US Cremonese','Stadio Giovanni Zini','Cremona',20641,1919,0,''],
+['it2','Empoli FC','Stadio Carlo Castellani','Empoli',16284,1965,0,''],
+['it2','Hellas Verona','Stadio Marcantonio Bentegodi','Verona',39211,1963,0,'Spielort der WM 1990.'],
+['it2','Juve Stabia','Stadio Romeo Menti (Castellammare)','Castellammare di Stabia',7642,1985,0,''],
+['it2','Mantova','Stadio Danilo Martelli','Mantua',14884,1964,0,''],
+['it2','Modena FC','Stadio Alberto Braglia','Modena',21151,1936,0,''],
+['it2','Padova Calcio','Stadio Euganeo','Padua',32420,1994,0,''],
+['it2','Palermo FC','Stadio Renzo Barbera','Palermo',36365,1932,0,'Spielort der WM 1990.'],
+['it2','Pisa SC','Arena Garibaldi','Pisa',12508,1919,0,''],
+['it2','UC Sampdoria','Luigi Ferraris','Genua',33205,1911,0,'Teilt sich das Stadion mit dem FC Genua.'],
+['it2','FC Südtirol','Stadio Marco Druso','Bozen',5539,0,0,''],
+['it2','LR Vicenza','Stadio Romeo Menti (Vicenza)','Vicenza',12000,1935,0,''],
+['it2','Virtus Entella','Stadio Comunale Chiavari','Chiavari',5535,0,0,''],
+['fr2','FC Annecy','Parc des Sports Annecy','Annecy',15660,0,0,''],
+['fr2','US Boulogne','Stade de la Libération','Boulogne-sur-Mer',9534,0,0,''],
+['fr2','Clermont Foot','Stade Gabriel-Montpied','Clermont-Ferrand',11980,1995,0,''],
+['fr2','Dijon FCO','Stade Gaston-Gérard','Dijon',15995,1934,0,''],
+['fr2','USL Dunkerque','Stade Marcel-Tribut','Dünkirchen',4933,0,0,''],
+['fr2','Grenoble Foot 38','Stade des Alpes','Grenoble',20068,2008,0,''],
+['fr2','EA Guingamp','Stade de Roudourou','Guingamp',18378,1990,0,''],
+['fr2','Stade Lavallois','Stade Francis-Le Basser','Laval',18607,0,0,''],
+['fr2','FC Metz','Stade Saint-Symphorien','Longeville-lès-Metz',28786,1923,0,''],
+['fr2','Montpellier HSC','Stade de la Mosson','Montpellier',32900,1972,0,''],
+['fr2','AS Nancy-Lorraine','Stade Marcel-Picot','Tomblaine',20087,1926,0,''],
+['fr2','FC Nantes','Stade de la Beaujoire','Nantes',35322,1984,0,'Spielort der EM 1984 und der WM 1998.'],
+['fr2','Pau FC','Nouste Camp','Pau',4031,0,0,''],
+['fr2','Red Star FC','Stade Bauer','Saint-Ouen',10000,1909,0,''],
+['fr2','Stade Reims','Stade Auguste-Delaune','Reims',21029,1935,0,''],
+['fr2','Rodez AF','Stade Paul-Lignon','Rodez',6761,0,0,''],
+['fr2','AS Saint-Étienne','Stade Geoffroy-Guichard','Saint-Étienne',41965,1931,0,'Der „Chaudron“ – Spielort der EM 2016.'],
+['fr2','FC Sochaux-Montbéliard','Stade Auguste-Bonal','Montbéliard',20005,1934,0,''],
+['tr2','Antalyaspor','Antalya Stadyumu','Antalya',29307,0,0,''],
+['tr2','Bandırmaspor','17 Eylül Stadyumu','Bandırma',12725,0,0,''],
+['tr2','Batman Petrolspor','Batman Stadyumu','Batman',15000,0,0,''],
+['tr2','Bodrumspor','Bodrum İlçe Stadyumu','Bodrum',3925,0,0,''],
+['tr2','Boluspor','Bolu Atatürk Stadyumu','Bolu',8456,0,0,''],
+['tr2','Bursaspor','Bursa Büyükşehir Stadyumu','Bursa',43361,2015,0,'Das „Krokodil“-Stadion (Timsah Arena).'],
+['tr2','Esenler Erokspor','Esenler Stadyumu','Istanbul',5296,0,0,''],
+['tr2','Fatih Karagümrük','Atatürk Olimpiyat Stadı','Istanbul',77563,2002,0,'Größtes Stadion der Türkei.'],
+['tr2','Iğdırspor','Iğdır Şehir Stadyumu','Iğdır',2700,0,0,''],
+['tr2','İstanbulspor','Necmi Kadıoğlu Stadyumu','Istanbul',7500,0,0,''],
+['tr2','Kayserispor','Kadir Has Stadyumu','Kayseri',32856,2009,0,''],
+['tr2','Keçiörengücü','Ankara Aktepe Stadyumu','Ankara',4883,0,0,''],
+['tr2','Manisa FK','Manisa 19 Mayıs Stadyumu','Manisa',16066,0,0,''],
+['tr2','Mardin 1969','21 Kasım Stadyumu','Mardin',5700,0,0,''],
+['tr2','Muğlaspor','Muğla Atatürk Stadyumu','Muğla',7755,0,0,''],
+['tr2','Pendikspor','Pendik Stadyumu','Istanbul',2500,0,0,''],
+['tr2','Sarıyer','Yusuf Ziya Öniş Stadyumu','Istanbul',4100,0,0,''],
+['tr2','Sivasspor','Yeni Sivas 4 Eylül Stadyumu','Sivas',27734,2016,0,''],
+['tr2','Ümraniyespor','Ümraniye Belediyesi Şehir Stadyumu','Istanbul',3513,0,0,''],
+['tr2','Vanspor','Van Atatürk Stadyumu','Van',5885,0,0,''],
 ].map(([lg,club,name,city,cap,year,isNew,note],i)=>({id:lg+i,lg,club,name,city,cap,year,isNew:!!isNew,note}));
 
 // Spitzname und Großereignisse
@@ -1635,11 +1757,11 @@ let rankAll=false;try{rankAll=localStorage.getItem('stadien-rang')==='1'}catch(e
 const setRank=v=>{rankAll=v;try{localStorage.setItem('stadien-rang',v?'1':'0')}catch(e){}};
 const ranked=()=>sel==='all'&&rankAll;
 try{sel=localStorage.getItem('stadien-auswahl')||'all'}catch(e){}
-if(!/^(all|c:[a-z]{2,3}|l:[a-z]{2,3}(-n)?)$/.test(sel)||(sel!=='all'&&!L[sel.slice(2)]&&!C.some(c=>c.k===sel.slice(2))))sel='all';
+if(!/^(all|c:[a-z]{2,3}|l:[a-z]{2,3}[0-9]?(-n)?)$/.test(sel)||(sel!=='all'&&!L[sel.slice(2)]&&!C.some(c=>c.k===sel.slice(2))))sel='all';
 const MAX=Math.max(...D.map(s=>s.cap));
 const nClubs=a=>a.reduce((x,s)=>x+s.club.split(' · ').length,0);
 D.forEach(s=>s.nat=isN(s.lg)||NAT.has(s.name));
-const inL=(s,k)=>s.lg===k||(isN(k)&&s.nat&&L[s.lg].ck===L[k].ck);
+const inL=(s,k)=>s.lg===k||(isN(k)&&s.nat&&!L[s.lg].t&&L[s.lg].ck===L[k].ck);
 const clubsOf=a=>a.filter(s=>!isN(s.lg));
 const rankIn={};C.forEach(c=>c.leagues.filter(l=>!isN(l.k)).forEach(l=>D.filter(s=>s.lg===l.k).sort((a,b)=>b.cap-a.cap).forEach((s,i,a)=>rankIn[s.id]=[i+1,a.length])));
 const isrc=u=>u.startsWith('pk/')?`data-pk="${esc(u)}"`:`src="${esc(u)}"`;

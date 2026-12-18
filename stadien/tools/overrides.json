@@ -2357,9 +2357,6 @@
  "Clandeboye Park": {
   "article": "Clandeboye Park"
  },
- "Loughshore Hotel Arena": {
-  "article": "2018–19 NIFL Premiership"
- },
  "Solitude": {
   "article": "Solitude (football ground)"
  },
@@ -2420,10 +2417,811 @@
  "Tovuz-Stadion": {
   "article": "Turan Tovuz"
  },
- "Olympiastadion Baku": {
-  "article": "List of stadiums by capacity"
- },
  "Gargždai-Stadion": {
   "article": "Gargždai"
+ },
+ "Aukštaitija-Stadion": {
+  "article": "Aukštaitija Stadium"
+ },
+ "Loughshore Hotel Arena": {
+  "article": "Loughshore Hotel Arena"
+ },
+ "The Showgrounds Limavady": {
+  "article": "The Showgrounds Limavady"
+ },
+ "Wostok-Stadion": {
+  "article": "Wostok  Stadium"
+ },
+ "Zentralstadion Aqtöbe": {
+  "article": "Zentralstadion Aqtöbe"
+ },
+ "Munaischy-Stadion": {
+  "article": "Munaischy  Stadium"
+ },
+ "Zhastar-Stadion": {
+  "article": "Zhastar  Stadium"
+ },
+ "Spartak-Stadion Semei": {
+  "article": "Spartak  Stadium Semei"
+ },
+ "Zentralstadion Pawlodar": {
+  "article": "Zentralstadion Pawlodar"
+ },
+ "Gani-Muratbajew-Stadion": {
+  "article": "Gani Muratbajew  Stadium"
+ },
+ "Karasai-Stadion": {
+  "article": "Karasai  Stadium"
+ },
+ "Torpedo-Stadion Kökschetau": {
+  "article": "Torpedo  Stadium Kökschetau"
+ },
+ "Zentralstadion Qostanai": {
+  "article": "Zentralstadion Qostanai"
+ },
+ "Metallurg-Stadion Schesqasghan": {
+  "article": "Metallurg  Stadium Schesqasghan"
+ },
+ "Samat-Suiumbajew-Stadion": {
+  "article": "Samat Suiumbajew  Stadium"
+ },
+ "Boris-Paitschadse-Stadion": {
+  "article": "Boris Paitschadse  Stadium"
+ },
+ "David-Petriaschwili-Arena": {
+  "article": "David Petriaschwili Arena"
+ },
+ "Micheil-Meschi-Stadion": {
+  "article": "Micheil Meschi  Stadium"
+ },
+ "26.-Mai-Stadion Zqaltubo": {
+  "article": "26. Mai  Stadium Zqaltubo"
+ },
+ "Micheil-Meschi-Stadion 2": {
+  "article": "Micheil Meschi  Stadium 2"
+ },
+ "Ramas-Schengelia-Stadion": {
+  "article": "Ramas Schengelia  Stadium"
+ },
+ "Heydar-Aliyev-Stadion Imischli": {
+  "article": "Heydar Aliyev  Stadium Imischli"
+ },
+ "Gandscha-Stadion": {
+  "article": "Gandscha  Stadium"
+ },
+ "Schamachi-Stadion": {
+  "article": "Schamachi  Stadium"
+ },
+ "Zirə-Sportkomplex": {
+  "article": "Zirə Sportkomplex"
+ },
+ "Olympiastadion Baku": {
+  "article": "Baku Olympic Stadium"
+ },
+ "Telšiai-Stadion": {
+  "article": "Telšiai  Stadium"
+ },
+ "Raudondvaris-Stadion": {
+  "article": "Raudondvaris  Stadium"
+ },
+ "Darius-und-Girėnas-Stadion": {
+  "article": "S. Darius and S. Girėnas Stadium"
+ },
+ "LFF-Stadion": {
+  "article": "LFF  Stadium"
+ },
+ "Savivaldybė-Stadion Šiauliai": {
+  "article": "Savivaldybė  Stadium Šiauliai"
+ },
+ "Marijampolė Football Arena": {
+  "article": "Marijampolė Football Arena"
+ },
+ "Transinvest-Stadion": {
+  "article": "Transinvest  Stadium"
+ },
+ "A. Le Coq Arena": {
+  "article": "A. Le Coq Arena"
+ },
+ "Laagri-Stadion": {
+  "article": "Laagri  Stadium"
+ },
+ "Kuressaare Linnastaadion": {
+  "article": "Kuressaare Linnastaadion"
+ },
+ "Narva Kalev-Fama-Stadion": {
+  "article": "Narva Kalev Fama  Stadium"
+ },
+ "Hiiu-Stadion": {
+  "article": "Hiiu  Stadium"
+ },
+ "Männiku-Stadion": {
+  "article": "Männiku  Stadium"
+ },
+ "Paide Kunstmuruväljak": {
+  "article": "Paide Kunstmuruväljak"
+ },
+ "Tartu Tamme-Stadion": {
+  "article": "Tartu Tamme  Stadium"
+ },
+ "Pärnu Rannastaadion": {
+  "article": "Pärnu Rannastaadion"
+ },
+ "Elbasan Arena": {
+  "article": "Elbasan Arena"
+ },
+ "Egnatia Arena": {
+  "article": "Egnatia Arena"
+ },
+ "Laçi-Stadion": {
+  "article": "Laçi  Stadium"
+ },
+ "Arena e Demave": {
+  "article": "Arena e Demave"
+ },
+ "Skënderbeu-Stadion": {
+  "article": "Skënderbeu  Stadium"
+ },
+ "Niko-Dovana-Stadion": {
+  "article": "Niko Dovana  Stadium"
+ },
+ "Selman-Stërmasi-Stadion": {
+  "article": "Selman Stërmasi  Stadium"
+ },
+ "Loro-Boriçi-Stadion": {
+  "article": "Loro Boriçi  Stadium"
+ },
+ "Vora-Stadion": {
+  "article": "Vora  Stadium"
+ },
+ "Air Albania Stadium": {
+  "article": "Air Albania Stadium"
+ },
+ "Stadtstadion Gostivar": {
+  "article": "Stadtstadion Gostivar"
+ },
+ "Stadtstadion Štip": {
+  "article": "Stadtstadion Štip"
+ },
+ "Livada-Stadion": {
+  "article": "Livada  Stadium"
+ },
+ "Sileks-Stadion": {
+  "article": "Sileks  Stadium"
+ },
+ "Kumanovo-Stadion": {
+  "article": "Kumanovo  Stadium"
+ },
+ "Gradska-Plaža-Stadion": {
+  "article": "Gradska Plaža  Stadium"
+ },
+ "Stadtstadion Kavadarci": {
+  "article": "Stadtstadion Kavadarci"
+ },
+ "Toše-Proeski-Arena": {
+  "article": "Toše Proeski Arena"
+ },
+ "Umuahia Township Stadium": {
+  "article": "Umuahia Township Stadium"
+ },
+ "Sani-Abacha-Stadion": {
+  "article": "Sani Abacha  Stadium"
+ },
+ "Samson-Siasia-Stadion": {
+  "article": "Samson Siasia  Stadium"
+ },
+ "Samuel-Ogbemudia-Stadion": {
+  "article": "Samuel Ogbemudia  Stadium"
+ },
+ "El-Kanemi-Stadion": {
+  "article": "El Kanemi  Stadium"
+ },
+ "Nnamdi-Azikiwe-Stadion": {
+  "article": "Nnamdi Azikiwe  Stadium"
+ },
+ "Enyimba International Stadium": {
+  "article": "Enyimba International Stadium"
+ },
+ "Onikan-Stadion": {
+  "article": "Onikan  Stadium"
+ },
+ "Muhammadu-Dikko-Stadion": {
+  "article": "Muhammadu Dikko  Stadium"
+ },
+ "Dan-Anyiam-Stadion": {
+  "article": "Dan Anyiam  Stadium"
+ },
+ "Kwara State Stadium": {
+  "article": "Kwara State Stadium"
+ },
+ "Lafia Township Stadium": {
+  "article": "Lafia Township Stadium"
+ },
+ "Bako-Kontagora-Stadion": {
+  "article": "Bako Kontagora  Stadium"
+ },
+ "New Jos Stadium": {
+  "article": "New Jos Stadium"
+ },
+ "Remo-Stars-Stadion": {
+  "article": "Remo Stars  Stadium"
+ },
+ "Adokiye-Amiesimaka-Stadion": {
+  "article": "Adokiye Amiesimaka  Stadium"
+ },
+ "Lekan-Salami-Stadion": {
+  "article": "Lekan Salami  Stadium"
+ },
+ "Ozoro-Stadion": {
+  "article": "Ozoro  Stadium"
+ },
+ "Abubakar-Tafawa-Balewa-Stadion": {
+  "article": "Abubakar Tafawa Balewa  Stadium"
+ },
+ "Estadio Alejandro Morera Soto": {
+  "article": "Estadio Alejandro Morera Soto"
+ },
+ "Estadio Fello Meza": {
+  "article": "Estadio Fello Meza"
+ },
+ "Estadio Eladio Rosabal Cordero": {
+  "article": "Estadio Eladio Rosabal Cordero"
+ },
+ "Estadio Colleya Fonseca": {
+  "article": "Estadio Colleya Fonseca"
+ },
+ "Estadio Edgardo Baltodano": {
+  "article": "Estadio Edgardo Baltodano"
+ },
+ "Estadio Municipal Pérez Zeledón": {
+  "article": "Estadio Municipal Pérez Zeledón"
+ },
+ "Estadio Lito Pérez": {
+  "article": "Estadio Lito Pérez"
+ },
+ "Estadio Carlos Ugalde Álvarez": {
+  "article": "Estadio Carlos Ugalde Álvarez"
+ },
+ "Estadio Ricardo Saprissa": {
+  "article": "Estadio Ricardo Saprissa"
+ },
+ "Estadio Ernesto Rohrmoser": {
+  "article": "Estadio Ernesto Rohrmoser"
+ },
+ "Estadio Nacional de Costa Rica": {
+  "article": "Estadio Nacional de Costa Rica"
+ },
+ "Estadio Carlos Miranda": {
+  "article": "Estadio Carlos Miranda"
+ },
+ "Estadio Yankel Rosenthal": {
+  "article": "Estadio Yankel Rosenthal"
+ },
+ "Estadio Tiburcio Carías Andino": {
+  "article": "Estadio Tiburcio Carías Andino"
+ },
+ "Estadio Juan Ramón Brevé Vargas": {
+  "article": "Estadio Juan Ramón Brevé Vargas"
+ },
+ "Estadio Nilmo Edwards": {
+  "article": "Estadio Nilmo Edwards"
+ },
+ "Estadio Francisco Morazán": {
+  "article": "Estadio Francisco Morazán"
+ },
+ "Estadio Francisco Martínez Durón": {
+  "article": "Estadio Francisco Martínez Durón"
+ },
+ "Estadio Emilio Williams Agasse": {
+  "article": "Estadio Emilio Williams Agasse"
+ },
+ "Estadio Rommel Fernández": {
+  "article": "Estadio Rommel Fernández"
+ },
+ "Estadio Rafael Rodríguez": {
+  "article": "Estadio Rafael Rodríguez"
+ },
+ "Estadio Armando Dely Valdés": {
+  "article": "Estadio Armando Dely Valdés"
+ },
+ "Estadio Universidad Latina Penonomé": {
+  "article": "Estadio Universidad Latina Penonomé"
+ },
+ "Estadio Agustín Sánchez": {
+  "article": "Estadio Agustín Sánchez"
+ },
+ "Estadio Javier Cruz": {
+  "article": "Estadio Javier Cruz"
+ },
+ "Estadio de Los Andes": {
+  "article": "Estadio de Los Andes"
+ },
+ "Estadio Los Milagros de Chitré": {
+  "article": "Estadio Los Milagros de Chitré"
+ },
+ "Al-Nasiriya International Stadium": {
+  "article": "Al Nasiriya International Stadium"
+ },
+ "Al-Zawraa-Stadion": {
+  "article": "Al Zawraa  Stadium"
+ },
+ "Sharar-Haidar-Stadion": {
+  "article": "Sharar Haidar  Stadium"
+ },
+ "Al-Jolan-Stadion": {
+  "article": "Al Jolan  Stadium"
+ },
+ "Al-Minaa Olympic Stadium": {
+  "article": "Al Minaa Olympic Stadium"
+ },
+ "Duhok-Stadion": {
+  "article": "Duhok  Stadium"
+ },
+ "Al-Najaf International Stadium": {
+  "article": "Al Najaf International Stadium"
+ },
+ "Al-Shaab-Stadion": {
+  "article": "Al Shaab  Stadium"
+ },
+ "Al-Shorta-Stadion": {
+  "article": "Al Shorta  Stadium"
+ },
+ "Al-Madina-Stadion": {
+  "article": "Al Madina  Stadium"
+ },
+ "Diyala-Stadion": {
+  "article": "Diyala  Stadium"
+ },
+ "Franso-Hariri-Stadion": {
+  "article": "Franso Hariri  Stadium"
+ },
+ "Maysan Olympic Stadium": {
+  "article": "Maysan Olympic Stadium"
+ },
+ "Newroz-Stadion": {
+  "article": "Newroz  Stadium"
+ },
+ "Zakho International Stadium": {
+  "article": "Zakho International Stadium"
+ },
+ "Basra International Stadium": {
+  "article": "Basra International Stadium"
+ },
+ "Bobur-Stadion": {
+  "article": "Bobur  Stadium"
+ },
+ "Bunyodkor-Stadion": {
+  "article": "Bunyodkor  Stadium"
+ },
+ "Buxoro-Stadion": {
+  "article": "Buxoro  Stadium"
+ },
+ "Dinamo-Stadion Samarkand": {
+  "article": "Dinamo  Stadium Samarkand"
+ },
+ "Bahrom-Vafoev-Stadion": {
+  "article": "Bahrom Vafoev  Stadium"
+ },
+ "Qarshi-Stadion": {
+  "article": "Qarshi  Stadium"
+ },
+ "Navbahor-Stadion": {
+  "article": "Navbahor  Stadium"
+ },
+ "Istiqlol-Stadion Fargʻona": {
+  "article": "Istiqlol  Stadium Fargʻona"
+ },
+ "Olympic-Stadion Olmaliq": {
+  "article": "Olympic  Stadium Olmaliq"
+ },
+ "Paxtakor-Stadion": {
+  "article": "Paxtakor  Stadium"
+ },
+ "Yoshlar-Stadion Zarafshon": {
+  "article": "Yoshlar  Stadium Zarafshon"
+ },
+ "Kokand-Stadion": {
+  "article": "Kokand  Stadium"
+ },
+ "Sogdiana-Stadion": {
+  "article": "Sogdiana  Stadium"
+ },
+ "Surkhon-Stadion": {
+  "article": "Surkhon  Stadium"
+ },
+ "Lokomotiv-Stadion Taschkent": {
+  "article": "Lokomotiv  Stadium Tashkent"
+ },
+ "Xorazm-Stadion": {
+  "article": "Xorazm  Stadium"
+ },
+ "Hassanal-Bolkiah-Nationalstadion": {
+  "article": "Hassanal Bolkiah Nationalstadion"
+ },
+ "Sultan Ibrahim Stadium": {
+  "article": "Sultan Ibrahim Stadium"
+ },
+ "Sultan-Muhammad-IV-Stadion": {
+  "article": "Sultan Muhammad IV  Stadium"
+ },
+ "Kuala-Lumpur-Stadion": {
+  "article": "Kuala Lumpur  Stadium"
+ },
+ "Taha Ariffin Stadium": {
+  "article": "Taha Ariffin Stadium"
+ },
+ "Hang-Jebat-Stadion": {
+  "article": "Hang Jebat  Stadium"
+ },
+ "Tuanku-Abdul-Rahman-Stadion": {
+  "article": "Tuanku Abdul Rahman  Stadium"
+ },
+ "Penang City Stadium": {
+  "article": "Penang City Stadium"
+ },
+ "Likas-Stadion": {
+  "article": "Likas  Stadium"
+ },
+ "MBPJ-Stadion": {
+  "article": "MBPJ  Stadium"
+ },
+ "Tuanku-Syed-Putra-Stadion": {
+  "article": "Tuanku Syed Putra  Stadium"
+ },
+ "Sultan-Mizan-Zainal-Abidin-Stadion": {
+  "article": "Sultan Mizan Zainal Abidin  Stadium"
+ },
+ "Bukit-Jalil-Nationalstadion": {
+  "article": "Bukit Jalil Nationalstadion"
+ },
+ "Schüco-Arena": {
+  "article": "SchücoArena"
+ },
+ "Vonovia Ruhrstadion": {
+  "article": "Ruhrstadion"
+ },
+ "Eintracht-Stadion": {
+  "article": "Eintracht  Stadium"
+ },
+ "LEAG Energie Stadion": {
+  "article": "Stadion der Freundschaft (Cottbus)"
+ },
+ "Merck-Stadion am Böllenfalltor": {
+  "article": "Stadion am Böllenfalltor"
+ },
+ "Rudolf-Harbig-Stadion": {
+  "article": "Rudolf Harbig  Stadium"
+ },
+ "Sportpark Ronhof Thomas Sommer": {
+  "article": "Sportpark Ronhof Thomas Sommer"
+ },
+ "Heinz von Heiden Arena": {
+  "article": "HDI-Arena"
+ },
+ "Voith-Arena": {
+  "article": "Voith Arena"
+ },
+ "Fritz-Walter-Stadion": {
+  "article": "Fritz Walter  Stadium"
+ },
+ "BBBank Wildpark": {
+  "article": "Wildparkstadion (Karlsruhe)"
+ },
+ "Holstein-Stadion": {
+  "article": "Holstein  Stadium"
+ },
+ "Avnet Arena": {
+  "article": "MDCC-Arena"
+ },
+ "Max-Morlock-Stadion": {
+  "article": "Max Morlock  Stadium"
+ },
+ "Stadion an der Bremer Brücke": {
+  "article": " Stadium an der Bremer Brücke"
+ },
+ "Millerntor-Stadion": {
+  "article": "Millerntor  Stadium"
+ },
+ "Volkswagen Arena": {
+  "article": "Volkswagen Arena"
+ },
+ "St Andrew’s": {
+  "article": "St Andrew's (stadium)"
+ },
+ "Ewood Park": {
+  "article": "Ewood Park"
+ },
+ "Toughsheet Community Stadium": {
+  "article": "Toughsheet Community Stadium"
+ },
+ "Ashton Gate": {
+  "article": "Ashton Gate Stadium"
+ },
+ "Turf Moor": {
+  "article": "Turf Moor"
+ },
+ "The Valley": {
+  "article": "The Valley (London)"
+ },
+ "Pride Park Stadium": {
+  "article": "Pride Park Stadium"
+ },
+ "Sincil Bank": {
+  "article": "Sincil Bank Stadium"
+ },
+ "Riverside Stadium": {
+  "article": "Riverside Stadium"
+ },
+ "The Den": {
+  "article": "The Den (stadium)"
+ },
+ "Carrow Road": {
+  "article": "Carrow Road"
+ },
+ "Fratton Park": {
+  "article": "Fratton Park"
+ },
+ "Deepdale": {
+  "article": "Deepdale (stadium)"
+ },
+ "Loftus Road": {
+  "article": "Loftus Road"
+ },
+ "Bramall Lane": {
+  "article": "Bramall Lane"
+ },
+ "St Mary’s Stadium": {
+  "article": "St Mary's Stadium"
+ },
+ "bet365 Stadium": {
+  "article": "bet365 Stadium"
+ },
+ "Swansea.com Stadium": {
+  "article": "Swansea.com Stadium"
+ },
+ "Vicarage Road": {
+  "article": "Vicarage Road"
+ },
+ "The Hawthorns": {
+  "article": "The Hawthorns"
+ },
+ "London Stadium": {
+  "article": "London Stadium"
+ },
+ "Molineux Stadium": {
+  "article": "Molineux Stadium"
+ },
+ "Racecourse Ground": {
+  "article": "Racecourse Ground"
+ },
+ "Estadio Carlos Belmonte": {
+  "article": "Estadio Carlos Belmonte"
+ },
+ "UD Almería Stadium": {
+  "article": "UD Almería Stadium"
+ },
+ "Nou Estadi Encamp": {
+  "article": "Nou Estadi Encamp"
+ },
+ "Estadio El Plantío": {
+  "article": "Estadio El Plantío"
+ },
+ "JP Financial Estadio": {
+  "article": "JP Financial Estadio"
+ },
+ "Estadio SkyFi Castàlia": {
+  "article": "Estadio SkyFi Castàlia"
+ },
+ "Estadio Alfonso Murube": {
+  "article": "Estadio Alfonso Murube"
+ },
+ "Estadio Nuevo Arcángel": {
+  "article": "Estadio Nuevo Arcángel"
+ },
+ "Estadio Municipal de Ipurua": {
+  "article": "Estadio Municipal de Ipurua"
+ },
+ "Estadio Pepico Amat": {
+  "article": "Estadio Pepico Amat"
+ },
+ "Estadio Municipal de Montilivi": {
+  "article": "Estadio Municipal de Montilivi"
+ },
+ "Estadio Nuevo Los Cármenes": {
+  "article": "Estadio Nuevo Los Cármenes"
+ },
+ "Estadio Gran Canaria": {
+  "article": "Estadio Gran Canaria"
+ },
+ "Estadio Ontime Butarque": {
+  "article": "Estadio Ontime Butarque"
+ },
+ "Estadi Mallorca Son Moix": {
+  "article": "Estadi Mallorca Son Moix"
+ },
+ "Estadio Carlos Tartiere": {
+  "article": "Estadio Carlos Tartiere"
+ },
+ "Estadio Zubieta": {
+  "article": "Estadio Zubieta"
+ },
+ "Nova Creu Alta": {
+  "article": "Nova Creu Alta"
+ },
+ "Estadio El Molinón": {
+  "article": "Estadio El Molinón"
+ },
+ "Estadio Heliodoro Rodríguez López": {
+  "article": "Estadio Heliodoro Rodríguez López"
+ },
+ "Estadio José Zorrilla": {
+  "article": "Estadio José Zorrilla"
+ },
+ "Stadio Città di Arezzo": {
+  "article": "Stadio Città di Arezzo"
+ },
+ "Stadio Cino e Lillo Del Duca": {
+  "article": "Stadio Cino e Lillo Del Duca"
+ },
+ "Stadio Partenio-Adriano Lombardi": {
+  "article": "Stadio Partenio Adriano Lombardi"
+ },
+ "Stadio Ciro Vigorito": {
+  "article": "Stadio Ciro Vigorito"
+ },
+ "Stadio dei Marmi": {
+  "article": "Stadio dei Marmi"
+ },
+ "Stadio Nicola Ceravolo": {
+  "article": "Stadio Nicola Ceravolo"
+ },
+ "Stadio Dino Manuzzi": {
+  "article": "Stadio Dino Manuzzi"
+ },
+ "Stadio Giovanni Zini": {
+  "article": "Stadio Giovanni Zini"
+ },
+ "Stadio Carlo Castellani": {
+  "article": "Stadio Carlo Castellani"
+ },
+ "Stadio Marcantonio Bentegodi": {
+  "article": "Stadio Marcantonio Bentegodi"
+ },
+ "Stadio Romeo Menti (Castellammare)": {
+  "article": "Stadio Romeo Menti (Castellammare di Stabia)"
+ },
+ "Stadio Danilo Martelli": {
+  "article": "Stadio Danilo Martelli"
+ },
+ "Stadio Alberto Braglia": {
+  "article": "Stadio Alberto Braglia"
+ },
+ "Stadio Euganeo": {
+  "article": "Stadio Euganeo"
+ },
+ "Stadio Renzo Barbera": {
+  "article": "Stadio Renzo Barbera"
+ },
+ "Arena Garibaldi": {
+  "article": "Arena Garibaldi – Stadio Romeo Anconetani"
+ },
+ "Stadio Marco Druso": {
+  "article": "Stadio Marco Druso"
+ },
+ "Stadio Romeo Menti (Vicenza)": {
+  "article": "Stadio Romeo Menti (Vicenza)"
+ },
+ "Stadio Comunale Chiavari": {
+  "article": "Stadio Comunale Chiavari"
+ },
+ "Parc des Sports Annecy": {
+  "article": "Parc des Sports (Annecy)"
+ },
+ "Stade de la Libération": {
+  "article": "Stade de la Libération"
+ },
+ "Stade Gabriel-Montpied": {
+  "article": "Stade Gabriel Montpied"
+ },
+ "Stade Gaston-Gérard": {
+  "article": "Stade Gaston-Gérard"
+ },
+ "Stade Marcel-Tribut": {
+  "article": "Stade Marcel Tribut"
+ },
+ "Stade des Alpes": {
+  "article": "Stade des Alpes"
+ },
+ "Stade de Roudourou": {
+  "article": "Stade de Roudourou"
+ },
+ "Stade Francis-Le Basser": {
+  "article": "Stade Francis Le Basser"
+ },
+ "Stade Saint-Symphorien": {
+  "article": "Stade Saint Symphorien"
+ },
+ "Stade de la Mosson": {
+  "article": "Stade de la Mosson"
+ },
+ "Stade Marcel-Picot": {
+  "article": "Stade Marcel Picot"
+ },
+ "Stade de la Beaujoire": {
+  "article": "Stade de la Beaujoire"
+ },
+ "Nouste Camp": {
+  "article": "Nouste Camp"
+ },
+ "Stade Bauer": {
+  "article": "Stade Bauer"
+ },
+ "Stade Auguste-Delaune": {
+  "article": "Stade Auguste Delaune"
+ },
+ "Stade Paul-Lignon": {
+  "article": "Stade Paul Lignon"
+ },
+ "Stade Geoffroy-Guichard": {
+  "article": "Stade Geoffroy Guichard"
+ },
+ "Stade Auguste-Bonal": {
+  "article": "Stade Auguste Bonal"
+ },
+ "Antalya Stadyumu": {
+  "article": "Antalya Stadium"
+ },
+ "17 Eylül Stadyumu": {
+  "article": "17 Eylül Stadium"
+ },
+ "Batman Stadyumu": {
+  "article": "Batman Stadium"
+ },
+ "Bodrum İlçe Stadyumu": {
+  "article": "Bodrum İlçe Stadium"
+ },
+ "Bolu Atatürk Stadyumu": {
+  "article": "Bolu Atatürk Stadium"
+ },
+ "Bursa Büyükşehir Stadyumu": {
+  "article": "Bursa Metropolitan Stadium"
+ },
+ "Esenler Stadyumu": {
+  "article": "Esenler Stadium"
+ },
+ "Iğdır Şehir Stadyumu": {
+  "article": "Iğdır Şehir Stadium"
+ },
+ "Necmi Kadıoğlu Stadyumu": {
+  "article": "Necmi Kadıoğlu Stadium"
+ },
+ "Kadir Has Stadyumu": {
+  "article": "Kadir Has Stadium"
+ },
+ "Ankara Aktepe Stadyumu": {
+  "article": "Ankara Aktepe Stadium"
+ },
+ "Manisa 19 Mayıs Stadyumu": {
+  "article": "Manisa 19 Mayıs Stadium"
+ },
+ "21 Kasım Stadyumu": {
+  "article": "21 Kasım Stadium"
+ },
+ "Muğla Atatürk Stadyumu": {
+  "article": "Muğla Atatürk Stadium"
+ },
+ "Pendik Stadyumu": {
+  "article": "Pendik Stadium"
+ },
+ "Yusuf Ziya Öniş Stadyumu": {
+  "article": "Yusuf Ziya Öniş Stadium"
+ },
+ "Yeni Sivas 4 Eylül Stadyumu": {
+  "article": "Yeni Sivas 4 Eylül Stadium"
+ },
+ "Ümraniye Belediyesi Şehir Stadyumu": {
+  "article": "Ümraniye Belediyesi Şehir Stadium"
+ },
+ "Van Atatürk Stadyumu": {
+  "article": "Van Atatürk Stadium"
  }
 }

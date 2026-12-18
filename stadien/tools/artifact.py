@@ -6,7 +6,7 @@ R = S.parent
 out = pathlib.Path(sys.argv[1]); (out/'pk').mkdir(parents=True, exist_ok=True)
 for f in (out/'pk').glob('*'): f.unlink()
 P = json.load(open(S/'photos.json'))
-rows = re.findall(r"^\['([a-z]+)(?:-n)?','(?:[^'\\]|\\.)*','((?:[^'\\]|\\.)*)'", open(S/'data.js').read(), re.M)
+rows = re.findall(r"^\['([a-z]+)[0-9]?(?:-n)?','(?:[^'\\]|\\.)*','((?:[^'\\]|\\.)*)'", open(S/'data.js').read(), re.M)
 order, seen = [], set()
 for cc, name in rows:
     name = name.replace("\\'", "'")

@@ -258,7 +258,7 @@ footer{padding:26px 0 40px;color:var(--mut);font-size:14px;border-top:1px solid 
   <div class="wrap hero">
     <div>
       <h1>Weltstadien</h1>
-      <p>Alle Spielstätten der ersten und zweiten Ligen in 78 Ländern auf fünf Kontinenten – Saison 2026/27 – dazu die großen National- und Staatsstadien. Nach Land und Liga sortiert, mit Steckbrief zu jedem Stadion.</p>
+      <p>Alle Spielstätten der ersten Ligen in 78 Ländern auf fünf Kontinenten – in den sechs großen Fußballländern auch der zweiten Ligen – Saison 2026/27, dazu die großen National- und Staatsstadien. Nach Land und Liga sortiert, mit Steckbrief zu jedem Stadion.</p>
       <div class="nums" id="nums"></div>
     </div>
     <div class="mosaic" id="mosaic"></div>
@@ -328,12 +328,12 @@ footer{padding:26px 0 40px;color:var(--mut);font-size:14px;border-top:1px solid 
 {
 // Länder in gewünschter Reihenfolge, darunter die Ligen als Unterordner
 const C=[
-{k:'de',n:'Deutschland',leagues:[{k:'de',n:'Bundesliga'},{k:'de-n',n:'Nationalstadien'}]},
-{k:'tr',n:'Türkei',leagues:[{k:'tr',n:'Süper Lig'},{k:'tr-n',n:'Nationalstadien'}]},
-{k:'en',n:'England',leagues:[{k:'en',n:'Premier League'},{k:'en-n',n:'Nationalstadien'}]},
-{k:'es',n:'Spanien',leagues:[{k:'es',n:'LaLiga'},{k:'es-n',n:'Nationalstadien'}]},
-{k:'it',n:'Italien',leagues:[{k:'it',n:'Serie A'},{k:'it-n',n:'Nationalstadien'}]},
-{k:'fr',n:'Frankreich',leagues:[{k:'fr',n:'Ligue 1'},{k:'fr-n',n:'Nationalstadien'}]},
+{k:'de',n:'Deutschland',leagues:[{k:'de',n:'Bundesliga'},{k:'de2',n:'2. Bundesliga',t:2},{k:'de-n',n:'Nationalstadien'}]},
+{k:'tr',n:'Türkei',leagues:[{k:'tr',n:'Süper Lig'},{k:'tr2',n:'1. Lig',t:2},{k:'tr-n',n:'Nationalstadien'}]},
+{k:'en',n:'England',leagues:[{k:'en',n:'Premier League'},{k:'en2',n:'Championship',t:2},{k:'en-n',n:'Nationalstadien'}]},
+{k:'es',n:'Spanien',leagues:[{k:'es',n:'LaLiga'},{k:'es2',n:'Segunda División',t:2},{k:'es-n',n:'Nationalstadien'}]},
+{k:'it',n:'Italien',leagues:[{k:'it',n:'Serie A'},{k:'it2',n:'Serie B',t:2},{k:'it-n',n:'Nationalstadien'}]},
+{k:'fr',n:'Frankreich',leagues:[{k:'fr',n:'Ligue 1'},{k:'fr2',n:'Ligue 2',t:2},{k:'fr-n',n:'Nationalstadien'}]},
 {k:'nl',n:'Niederlande',leagues:[{k:'nl',n:'Eredivisie'},{k:'nl-n',n:'Nationalstadien'}]},
 {k:'pt',n:'Portugal',leagues:[{k:'pt',n:'Liga Portugal'},{k:'pt-n',n:'Nationalstadien'}]},
 {k:'be',n:'Belgien',leagues:[{k:'be',n:'Pro League'},{k:'be-n',n:'Nationalstadien'}]},
@@ -406,7 +406,7 @@ const C=[
 {k:'uz',n:'Usbekistan',leagues:[{k:'uz',n:'Super League'}]},
 {k:'my',n:'Malaysia',leagues:[{k:'my',n:'Super League'},{k:'my-n',n:'Nationalstadien'}]},
 {k:'ru',n:'Russland',leagues:[{k:'ru',n:'Premjer-Liga'},{k:'ru-n',n:'Nationalstadien'}]}];
-const L={};C.forEach(c=>c.leagues.forEach(l=>L[l.k]={n:l.n,c:c.n,ck:c.k}));
+const L={};C.forEach(c=>c.leagues.forEach(l=>L[l.k]={n:l.n,c:c.n,ck:c.k,t:l.t||0}));
 const isN=k=>k.endsWith('-n');
 // Stadien eines Ligavereins, die zugleich National- oder Staatsstadion sind
 const NAT=new Set(['Windsor Park','Boris-Paitschadse-Stadion','Tofiq-Bahramov-Stadion','Darius-und-Girėnas-Stadion','A. Le Coq Arena','Toše-Proeski-Arena','Estadio Tiburcio Carías Andino','Estadio Rommel Fernández','Estadio Hernando Siles','Estadio Defensores del Chaco','Estadio Olímpico Atahualpa','Luzhniki-Stadion','Stadio Olimpico','Estadio de La Cartuja','Johan Cruijff ArenA','De Kuip','Maracanã','Estadio Monumental','Estadio Azteca','Olympiastadion Athen','Parken','Stadion Maksimir','Strawberry Arena','Seoul World Cup Stadium','Rajko-Mitić-Stadion','Arena Națională','Estadio Metropolitano Roberto Meléndez','Estadio Nacional Julio Martínez Prádanos','Stade Prince Moulay Abdellah','Cairo International Stadium','Nationalstadion Wassil Lewski','Tehelné pole','Stade Hammadi Agrebi','Stade du 5 Juillet','Azadi-Stadion','Salt Lake Stadium','FNB Stadium','GSP-Stadion','Stadion Stožice','Stadion Bilino Polje']);
@@ -504,11 +504,11 @@ let rankAll=false;try{rankAll=localStorage.getItem('stadien-rang')==='1'}catch(e
 const setRank=v=>{rankAll=v;try{localStorage.setItem('stadien-rang',v?'1':'0')}catch(e){}};
 const ranked=()=>sel==='all'&&rankAll;
 try{sel=localStorage.getItem('stadien-auswahl')||'all'}catch(e){}
-if(!/^(all|c:[a-z]{2,3}|l:[a-z]{2,3}(-n)?)$/.test(sel)||(sel!=='all'&&!L[sel.slice(2)]&&!C.some(c=>c.k===sel.slice(2))))sel='all';
+if(!/^(all|c:[a-z]{2,3}|l:[a-z]{2,3}[0-9]?(-n)?)$/.test(sel)||(sel!=='all'&&!L[sel.slice(2)]&&!C.some(c=>c.k===sel.slice(2))))sel='all';
 const MAX=Math.max(...D.map(s=>s.cap));
 const nClubs=a=>a.reduce((x,s)=>x+s.club.split(' · ').length,0);
 D.forEach(s=>s.nat=isN(s.lg)||NAT.has(s.name));
-const inL=(s,k)=>s.lg===k||(isN(k)&&s.nat&&L[s.lg].ck===L[k].ck);
+const inL=(s,k)=>s.lg===k||(isN(k)&&s.nat&&!L[s.lg].t&&L[s.lg].ck===L[k].ck);
 const clubsOf=a=>a.filter(s=>!isN(s.lg));
 const rankIn={};C.forEach(c=>c.leagues.filter(l=>!isN(l.k)).forEach(l=>D.filter(s=>s.lg===l.k).sort((a,b)=>b.cap-a.cap).forEach((s,i,a)=>rankIn[s.id]=[i+1,a.length])));
 const isrc=u=>u.startsWith('pk/')?`data-pk="${esc(u)}"`:`src="${esc(u)}"`;
