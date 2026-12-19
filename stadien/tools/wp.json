@@ -3908,7 +3908,15 @@
  },
  "Estadio Jalisco": {
   "article": "Estadio Jalisco",
-  "file": null
+  "file": "Estadio_Jalisco_06022022.jpg",
+  "_ovart": "Estadio Jalisco",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Estadio_Jalisco_06022022.jpg/960px-Estadio_Jalisco_06022022.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Jalisco_06022022.jpg",
+   "lic": "CC0",
+   "art": "Alejan98"
+  },
+  "_mf": "Estadio_Jalisco_06022022.jpg"
  },
  "Estadio BBVA": {
   "article": "Estadio BBVA",
@@ -14084,7 +14092,8 @@
    "lic": "Public domain",
    "art": "Töröl"
   },
-  "_mf": "Schuetzenwiese.jpg"
+  "_mf": "Schuetzenwiese.jpg",
+  "_f": "Schuetzenwiese.jpg"
  },
  "Stade de la Maladière": {
   "article": "Stade de la Maladière",
@@ -14171,7 +14180,8 @@
    "lic": "CC BY 2.0",
    "art": "daniel0685"
   },
-  "_mf": "Almondvale_Stadium,_Livingston.jpg"
+  "_mf": "Almondvale_Stadium,_Livingston.jpg",
+  "_f": "Almondvale_Stadium,_Livingston.jpg"
  },
  "Firhill Stadium": {
   "article": "Firhill Stadium",
@@ -14269,7 +14279,8 @@
    "lic": "CC BY-SA 3.0",
    "art": "Lars Schmidt"
   },
-  "_mf": "Monjasa_Park_20111021.jpg"
+  "_mf": "Monjasa_Park_20111021.jpg",
+  "_f": "Monjasa_Park_20111021.jpg"
  },
  "Helsingør Stadion": {
   "article": "Helsingør  Stadium",
@@ -14465,7 +14476,8 @@
    "lic": "CC BY-SA 3.0",
    "art": "OHVChris75"
   },
-  "_mf": "Nadderud_stadion-main_stand.jpg"
+  "_mf": "Nadderud_stadion-main_stand.jpg",
+  "_f": "Nadderud_stadion-main_stand.jpg"
  },
  "Strømmen Stadion": {
   "article": "Strømmen  Stadium",
@@ -14503,7 +14515,8 @@
    "lic": "CC BY 3.0",
    "art": "Helsingborgs Stad / Stefan Siwersson"
   },
-  "_mf": "Olympia_Helsingborg_flygbild.jpg"
+  "_mf": "Olympia_Helsingborg_flygbild.jpg",
+  "_f": "Olympia_Helsingborg_flygbild.jpg"
  },
  "Idrottsparken Norrköping": {
   "article": "Östgötaporten",
@@ -14977,514 +14990,1361 @@
  },
  "Arena Independência": {
   "article": "Arena Independência",
-  "file": null
+  "file": "Arena_Independência_-_Atlético_x_Fluminense.jpg",
+  "_ovart": "Arena Independência",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Arena_Independ%C3%AAncia_-_Atl%C3%A9tico_x_Fluminense.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arena_Independ%C3%AAncia_-_Atl%C3%A9tico_x_Fluminense.jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "Higor Douglas"
+  },
+  "_mf": "Arena_Independência_-_Atlético_x_Fluminense.jpg",
+  "_f": "Arena_Independência_-_Atlético_x_Fluminense.jpg"
  },
  "Arena Sicredi": {
   "article": "Arena Sicredi",
-  "file": null
+  "file": null,
+  "_ovart": "Arena Sicredi",
+  "_fb": 1
  },
  "Estádio Antônio Accioly": {
   "article": "Estádio Antônio Accioly",
-  "file": null
+  "file": "Antonio_accioly_novo.jpg",
+  "_ovart": "Estádio Antônio Accioly",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Antonio_accioly_novo.jpg/960px-Antonio_accioly_novo.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Antonio_accioly_novo.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Dragão News"
+  },
+  "_mf": "Antonio_accioly_novo.jpg",
+  "_f": "Antonio_accioly_novo.jpg"
  },
  "Ressacada": {
   "article": "Estádio Ressacada",
-  "file": null
+  "file": null,
+  "_ovart": "Estádio Ressacada",
+  "_fb": 1
  },
  "Estádio Santa Cruz": {
   "article": "Estádio Santa Cruz",
-  "file": null
+  "file": "Estadio_santacruz.JPG",
+  "_ovart": "Estádio Santa Cruz",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Estadio_santacruz.JPG/960px-Estadio_santacruz.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_santacruz.JPG",
+   "lic": "CC BY-SA 3.0",
+   "art": "Duskien"
+  },
+  "_mf": "Estadio_santacruz.JPG",
+  "_f": "Estadio_santacruz.JPG"
  },
  "Arena Castelão": {
   "article": "Arena Castelão",
-  "file": null
+  "file": "Fortaleza_Arena_on_March_2014..jpg",
+  "_ovart": "Arena Castelão",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Fortaleza_Arena_on_March_2014..jpg/960px-Fortaleza_Arena_on_March_2014..jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Fortaleza_Arena_on_March_2014..jpg",
+   "lic": "CC BY 3.0 br",
+   "art": "Brazilian Government"
+  },
+  "_mf": "Fortaleza_Arena_on_March_2014..jpg",
+  "_f": "Fortaleza_Arena_on_March_2014..jpg"
  },
  "Estádio Rei Pelé": {
   "article": "Estádio Rei Pelé",
-  "file": null
+  "file": "Rei_Pelé.jpg",
+  "_ovart": "Estádio Rei Pelé",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Rei_Pel%C3%A9.jpg/960px-Rei_Pel%C3%A9.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rei_Pel%C3%A9.jpg",
+   "lic": "CC BY 2.0",
+   "art": "José Oliveira"
+  },
+  "_mf": "Rei_Pelé.jpg",
+  "_f": "Rei_Pelé.jpg"
  },
  "Estádio Heriberto Hülse": {
   "article": "Estádio Heriberto Hülse",
-  "file": null
+  "file": "Heriberto_Hulse_lotado_-_panoramio.jpg",
+  "_ovart": "Estádio Heriberto Hülse",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Heriberto_Hulse_lotado_-_panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Heriberto_Hulse_lotado_-_panoramio.jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "Douglas Zanette"
+  },
+  "_mf": "Heriberto_Hulse_lotado_-_panoramio.jpg",
+  "_f": "Heriberto_Hulse_lotado_-_panoramio.jpg"
  },
  "Arena Pantanal": {
   "article": "Arena Pantanal",
-  "file": null
+  "file": "Arena_Pantanal.jpg",
+  "_ovart": "Arena Pantanal",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Arena_Pantanal.jpg/960px-Arena_Pantanal.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Arena_Pantanal.jpg",
+   "lic": "CC BY-SA 3.0 de",
+   "art": "Arne Müseler"
+  },
+  "_mf": "Arena_Pantanal.jpg",
+  "_f": "Arena_Pantanal.jpg"
  },
  "Estádio da Serrinha": {
   "article": "Estádio da Serrinha",
-  "file": null
+  "file": "Estádio_Haile_Pinheiro_(Serrinha)_em_2020.jpg",
+  "_ovart": "Estádio da Serrinha",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Est%C3%A1dio_Haile_Pinheiro_%28Serrinha%29_em_2020.jpg/960px-Est%C3%A1dio_Haile_Pinheiro_%28Serrinha%29_em_2020.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Haile_Pinheiro_(Serrinha)_em_2020.jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "Boaventuravinicius"
+  },
+  "_mf": "Estádio_Haile_Pinheiro_(Serrinha)_em_2020.jpg",
+  "_f": "Estádio_Haile_Pinheiro_(Serrinha)_em_2020.jpg"
  },
  "Estádio Alfredo Jaconi": {
   "article": "Estádio Alfredo Jaconi",
-  "file": null
+  "file": "EstadioAlfredoJaconi22.jpg",
+  "_ovart": "Estádio Alfredo Jaconi",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/EstadioAlfredoJaconi22.jpg/960px-EstadioAlfredoJaconi22.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:EstadioAlfredoJaconi22.jpg",
+   "lic": "Public domain",
+   "art": "Tetraktys"
+  },
+  "_mf": "EstadioAlfredoJaconi22.jpg",
+  "_f": "EstadioAlfredoJaconi22.jpg"
  },
  "Estádio do Café": {
   "article": "Estádio do Café",
-  "file": null
+  "file": "Estádio_Municipal_Jacy_Scaff_-_Estádio_do_Café.jpg",
+  "_ovart": "Estádio do Café",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Est%C3%A1dio_Municipal_Jacy_Scaff_-_Est%C3%A1dio_do_Caf%C3%A9.jpg/960px-Est%C3%A1dio_Municipal_Jacy_Scaff_-_Est%C3%A1dio_do_Caf%C3%A9.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Municipal_Jacy_Scaff_-_Est%C3%A1dio_do_Caf%C3%A9.jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "Luxxem"
+  },
+  "_mf": "Estádio_Municipal_Jacy_Scaff_-_Estádio_do_Café.jpg",
+  "_f": "Estádio_Municipal_Jacy_Scaff_-_Estádio_do_Café.jpg"
  },
  "Estádio dos Aflitos": {
   "article": "Estádio dos Aflitos",
-  "file": null
+  "file": "Nauticoaflitos.jpg",
+  "_ovart": "Estádio dos Aflitos",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Nauticoaflitos.jpg/960px-Nauticoaflitos.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nauticoaflitos.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Csl100"
+  },
+  "_mf": "Nauticoaflitos.jpg",
+  "_f": "Nauticoaflitos.jpg"
  },
  "Estádio Doutor Jorge Ismael de Biasi": {
   "article": "Estádio Doutor Jorge Ismael de Biasi",
-  "file": null
+  "file": "Estádio_Dr._Jorge_Ismael_de_Biasi.jpg",
+  "_ovart": "Estádio Doutor Jorge Ismael de Biasi",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Est%C3%A1dio_Dr._Jorge_Ismael_de_Biasi.jpg/960px-Est%C3%A1dio_Dr._Jorge_Ismael_de_Biasi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_Dr._Jorge_Ismael_de_Biasi.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Renandrade15"
+  },
+  "_mf": "Estádio_Dr._Jorge_Ismael_de_Biasi.jpg",
+  "_f": "Estádio_Dr._Jorge_Ismael_de_Biasi.jpg"
  },
  "Estádio Germano Krüger": {
   "article": "Estádio Germano Krüger",
-  "file": null
+  "file": "Germano_Krüger_3.jpg",
+  "_ovart": "Estádio Germano Krüger",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Germano_Kr%C3%BCger_3.jpg/960px-Germano_Kr%C3%BCger_3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Germano_Kr%C3%BCger_3.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Lelemr04"
+  },
+  "_mf": "Germano_Krüger_3.jpg",
+  "_f": "Germano_Krüger_3.jpg"
  },
  "Estádio Moisés Lucarelli": {
-  "article": "Estádio Moisés Lucarelli",
+  "article": null,
   "file": null
  },
  "Estádio 1º de Maio": {
-  "article": "Estádio 1º de Maio",
+  "article": null,
   "file": null
  },
  "Ilha do Retiro": {
   "article": "Estádio Adelmar da Costa Carvalho",
-  "file": null
+  "file": "Estádio_da_Ilha_do_Retiro_Lotada.jpg",
+  "_ovart": "Estádio Adelmar da Costa Carvalho",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Est%C3%A1dio_da_Ilha_do_Retiro_Lotada.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_da_Ilha_do_Retiro_Lotada.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Jobosco"
+  },
+  "_mf": "Estádio_da_Ilha_do_Retiro_Lotada.jpg",
+  "_f": "Estádio_da_Ilha_do_Retiro_Lotada.jpg"
  },
  "Estádio Onésio Brasileiro Alvarenga": {
   "article": "Estádio Onésio Brasileiro Alvarenga",
-  "file": null
+  "file": "Estádio_OBA_(cropped).jpg",
+  "_ovart": "Estádio Onésio Brasileiro Alvarenga",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Est%C3%A1dio_OBA_%28cropped%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Est%C3%A1dio_OBA_(cropped).jpg",
+   "lic": "CC BY 3.0",
+   "art": "Record TV Goiás"
+  },
+  "_mf": "Estádio_OBA_(cropped).jpg",
+  "_f": "Estádio_OBA_(cropped).jpg"
  },
  "Estadio La Quema": {
   "article": "Estadio La Quema",
-  "file": null
+  "file": null,
+  "_ovart": "Estadio La Quema",
+  "_fb": 1
  },
  "Estadio Ofelia Rosenzuaig": {
   "article": "Estadio Ofelia Rosenzuaig",
-  "file": null
+  "file": null,
+  "_ovart": "Estadio Ofelia Rosenzuaig",
+  "_fb": 1
  },
  "Estadio Islas Malvinas": {
   "article": "Estadio Islas Malvinas",
-  "file": null
+  "file": "Albo_Panorama2.jpg",
+  "_ovart": "Estadio Islas Malvinas",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Albo_Panorama2.jpg/960px-Albo_Panorama2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Albo_Panorama2.jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "Albouser"
+  },
+  "_mf": "Albo_Panorama2.jpg",
+  "_f": "Albo_Panorama2.jpg"
  },
  "Estadio Tres de Febrero": {
   "article": "Estadio Tres de Febrero",
-  "file": null
+  "file": null,
+  "_ovart": "Estadio Tres de Febrero",
+  "_fb": 1
  },
  "Estadio Fragata Presidente Sarmiento": {
   "article": "Estadio Fragata Presidente Sarmiento",
-  "file": null
+  "file": "Estadio_Fragata_Sarmiento_vista_desde_la_tribuna_lateral.jpg",
+  "_ovart": "Estadio Fragata Presidente Sarmiento",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Estadio_Fragata_Sarmiento_vista_desde_la_tribuna_lateral.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Fragata_Sarmiento_vista_desde_la_tribuna_lateral.jpg",
+   "lic": "Public domain",
+   "art": "AleAscenso"
+  },
+  "_mf": "Estadio_Fragata_Sarmiento_vista_desde_la_tribuna_lateral.jpg",
+  "_f": "Estadio_Fragata_Sarmiento_vista_desde_la_tribuna_lateral.jpg"
  },
  "Estadio Don León Kolbowski": {
   "article": "Estadio Don León Kolbowski",
-  "file": null
+  "file": "Estadio_Don_León_Kolbowsky_(Club_Atlético_Atlanta).jpg",
+  "_ovart": "Estadio Don León Kolbowski",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Estadio_Don_Le%C3%B3n_Kolbowsky_%28Club_Atl%C3%A9tico_Atlanta%29.jpg/960px-Estadio_Don_Le%C3%B3n_Kolbowsky_%28Club_Atl%C3%A9tico_Atlanta%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Don_Le%C3%B3n_Kolbowsky_(Club_Atl%C3%A9tico_Atlanta).jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Ulises Icardi"
+  },
+  "_mf": "Estadio_Don_León_Kolbowsky_(Club_Atlético_Atlanta).jpg",
+  "_f": "Estadio_Don_León_Kolbowsky_(Club_Atlético_Atlanta).jpg"
  },
  "Estadio Nuevo Monumental": {
   "article": "Estadio Nuevo Monumental",
-  "file": null
+  "file": "Estadio_Nuevo_Monumental.jpg",
+  "_ovart": "Estadio Nuevo Monumental",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Estadio_Nuevo_Monumental.jpg/960px-Estadio_Nuevo_Monumental.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Nuevo_Monumental.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Focojoaco"
+  },
+  "_mf": "Estadio_Nuevo_Monumental.jpg"
  },
  "Estadio Padre Ernesto Martearena": {
   "article": "Estadio Padre Ernesto Martearena",
-  "file": null
+  "file": "Estadio_Padre_Ernestro_Martearena_de_Salta.jpg",
+  "_ovart": "Estadio Padre Ernesto Martearena",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/92/Estadio_Padre_Ernestro_Martearena_de_Salta.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Padre_Ernestro_Martearena_de_Salta.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Mmatus"
+  },
+  "_mf": "Estadio_Padre_Ernestro_Martearena_de_Salta.jpg",
+  "_f": "Estadio_Padre_Ernestro_Martearena_de_Salta.jpg"
  },
  "Estadio Chacarita Juniors": {
   "article": "Estadio Chacarita Juniors",
-  "file": null
+  "file": "Chacarita_estadio_tribuna_oficial.jpg",
+  "_ovart": "Estadio Chacarita Juniors",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/33/Chacarita_estadio_tribuna_oficial.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Chacarita_estadio_tribuna_oficial.jpg",
+   "lic": "Public domain",
+   "art": "Unknown authorUnknown author"
+  },
+  "_mf": "Chacarita_estadio_tribuna_oficial.jpg",
+  "_f": "Chacarita_estadio_tribuna_oficial.jpg"
  },
  "Estadio Juan Alberto García": {
   "article": "Estadio Juan Alberto García",
-  "file": null
+  "file": null,
+  "_ovart": "Estadio Juan Alberto García",
+  "_fb": 1
  },
  "Estadio Municipal Eva Perón": {
   "article": "Estadio Municipal Eva Perón",
-  "file": null
+  "file": null,
+  "_ovart": "Estadio Municipal Eva Perón",
+  "_fb": 1
  },
  "Estadio Libertarios Unidos": {
   "article": "Estadio Libertarios Unidos",
-  "file": null
+  "file": null,
+  "_ovart": "Estadio Libertarios Unidos",
+  "_fb": 1
  },
  "Estadio Brigadier Estanislao López": {
   "article": "Estadio Brigadier Estanislao López",
-  "file": null
+  "file": "Estadio_Brigadier_General_Estanislao_López_-_Colón_de_Santa_Fe.jpg",
+  "_ovart": "Estadio Brigadier Estanislao López",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Estadio_Brigadier_General_Estanislao_L%C3%B3pez_-_Col%C3%B3n_de_Santa_Fe.jpg/960px-Estadio_Brigadier_General_Estanislao_L%C3%B3pez_-_Col%C3%B3n_de_Santa_Fe.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Brigadier_General_Estanislao_L%C3%B3pez_-_Col%C3%B3n_de_Santa_Fe.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "HighViewDrone"
+  },
+  "_mf": "Estadio_Brigadier_General_Estanislao_López_-_Colón_de_Santa_Fe.jpg",
+  "_f": "Estadio_Brigadier_General_Estanislao_López_-_Colón_de_Santa_Fe.jpg"
  },
  "Estadio Juan Pasquale": {
-  "article": "Estadio Juan Pasquale",
+  "article": null,
   "file": null
  },
  "Estadio Abel Sastre": {
   "article": "Estadio Abel Sastre",
-  "file": null
+  "file": null,
+  "_ovart": "Estadio Abel Sastre",
+  "_fb": 1
  },
  "Estadio Omar Higinio Sperdutti": {
   "article": "Estadio Omar Higinio Sperdutti",
-  "file": null
+  "file": null,
+  "_ovart": "Estadio Omar Higinio Sperdutti",
+  "_fb": 1
  },
  "Estadio Nuevo Francisco Urbano": {
   "article": "Estadio Nuevo Francisco Urbano",
-  "file": null
+  "file": "Vista_del_estadio_desde_Platea_Ferrante.jpg",
+  "_ovart": "Estadio Nuevo Francisco Urbano",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Vista_del_estadio_desde_Platea_Ferrante.jpg/960px-Vista_del_estadio_desde_Platea_Ferrante.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Vista_del_estadio_desde_Platea_Ferrante.jpg",
+   "lic": "CC BY 4.0",
+   "art": "MatiCarri"
+  },
+  "_mf": "Vista_del_estadio_desde_Platea_Ferrante.jpg",
+  "_f": "Vista_del_estadio_desde_Platea_Ferrante.jpg"
  },
  "Estadio Ciudad de Caseros": {
   "article": "Estadio Ciudad de Caseros",
-  "file": null
+  "file": "Estadio_Ciudad_de_Caseros_(Club_Estudiantes_de_Buenos_Aires).jpg",
+  "_ovart": "Estadio Ciudad de Caseros",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Estadio_Ciudad_de_Caseros_%28Club_Estudiantes_de_Buenos_Aires%29.jpg/960px-Estadio_Ciudad_de_Caseros_%28Club_Estudiantes_de_Buenos_Aires%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Ciudad_de_Caseros_(Club_Estudiantes_de_Buenos_Aires).jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Ulises Icardi"
+  },
+  "_mf": "Estadio_Ciudad_de_Caseros_(Club_Estudiantes_de_Buenos_Aires).jpg",
+  "_f": "Estadio_Ciudad_de_Caseros_(Club_Estudiantes_de_Buenos_Aires).jpg"
  },
  "Estadio Ciudad de Libertad": {
   "article": "Estadio Ciudad de Libertad",
-  "file": null
+  "file": null,
+  "_ovart": "Estadio Ciudad de Libertad",
+  "_fb": 1
  },
  "Estadio Ricardo Etcheverri": {
   "article": "Estadio Ricardo Etcheverri",
-  "file": null
+  "file": null,
+  "_ovart": "Estadio Ricardo Etcheverri",
+  "_fb": 1
  },
  "Estadio 23 de Agosto": {
   "article": "Estadio 23 de Agosto",
-  "file": null
+  "file": "Estadio_23_de_agosto_(07).jpg",
+  "_ovart": "Estadio 23 de Agosto",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Estadio_23_de_agosto_%2807%29.jpg/960px-Estadio_23_de_agosto_%2807%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_23_de_agosto_(07).jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "jmmuguerza"
+  },
+  "_mf": "Estadio_23_de_agosto_(07).jpg",
+  "_f": "Estadio_23_de_agosto_(07).jpg"
  },
  "Estadio Gigante del Norte": {
   "article": "Estadio Gigante del Norte",
-  "file": null
+  "file": "Estadio_gigante_del_norte_2011.jpg",
+  "_ovart": "Estadio Gigante del Norte",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Estadio_gigante_del_norte_2011.jpg/960px-Estadio_gigante_del_norte_2011.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_gigante_del_norte_2011.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Dr.Haus"
+  },
+  "_mf": "Estadio_gigante_del_norte_2011.jpg",
+  "_f": "Estadio_gigante_del_norte_2011.jpg"
  },
  "Estadio Feliciano Gambarte": {
   "article": "Estadio Feliciano Gambarte",
-  "file": null
+  "file": "Gambarte_2021_-1-_(09.04.2021).jpg",
+  "_ovart": "Estadio Feliciano Gambarte",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Gambarte_2021_-1-_%2809.04.2021%29.jpg/960px-Gambarte_2021_-1-_%2809.04.2021%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gambarte_2021_-1-_(09.04.2021).jpg",
+   "lic": "CC BY 4.0",
+   "art": "Feliciano 1921"
+  },
+  "_mf": "Gambarte_2021_-1-_(09.04.2021).jpg",
+  "_f": "Gambarte_2021_-1-_(09.04.2021).jpg"
  },
  "Estadio Arturo Miranda": {
   "article": "Estadio Arturo Miranda",
-  "file": null
+  "file": null,
+  "_ovart": "Estadio Arturo Miranda",
+  "_fb": 1
  },
  "Estadio Eduardo Gallardón": {
-  "article": "Estadio Eduardo Gallardón",
+  "article": null,
   "file": null
  },
  "Estadio José y Antonio Castiglione": {
   "article": "Estadio José y Antonio Castiglione",
-  "file": null
+  "file": null,
+  "_ovart": "Estadio José y Antonio Castiglione",
+  "_fb": 1
  },
  "Estadio Nueva Chicago": {
   "article": "Estadio Nueva Chicago",
-  "file": null
+  "file": "Tribuna_que_da_al_barrio_Los_Perales.jpg",
+  "_ovart": "Estadio Nueva Chicago",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Tribuna_que_da_al_barrio_Los_Perales.jpg/960px-Tribuna_que_da_al_barrio_Los_Perales.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tribuna_que_da_al_barrio_Los_Perales.jpg",
+   "lic": "Public domain",
+   "art": "Herjherrera"
+  },
+  "_mf": "Tribuna_que_da_al_barrio_Los_Perales.jpg",
+  "_f": "Tribuna_que_da_al_barrio_Los_Perales.jpg"
  },
  "Estadio Presbítero Bartolomé Grella": {
-  "article": "Estadio Presbítero Bartolomé Grella",
+  "article": null,
   "file": null
  },
  "Estadio Centenario (Quilmes)": {
   "article": "Estadio Centenario (Quilmes)",
-  "file": null
+  "file": null,
+  "_ovart": "Estadio Centenario (Quilmes)",
+  "_fb": 1
  },
  "Estadio Miguel Sancho": {
-  "article": "Estadio Miguel Sancho",
+  "article": null,
   "file": null
  },
  "Estadio Ingeniero Hilario Sánchez": {
   "article": "Estadio Ingeniero Hilario Sánchez",
-  "file": null
+  "file": "Cabecera_Norte.jpg",
+  "_ovart": "Estadio Ingeniero Hilario Sánchez",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Cabecera_Norte.jpg/960px-Cabecera_Norte.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cabecera_Norte.jpg",
+   "lic": "CC0",
+   "art": "Dfcs"
+  },
+  "_mf": "Cabecera_Norte.jpg",
+  "_f": "Cabecera_Norte.jpg"
  },
  "Estadio La Ciudadela": {
   "article": "Estadio La Ciudadela",
-  "file": null
+  "file": "Estadio_La_Ciudadela_02.jpg",
+  "_ovart": "Estadio La Ciudadela",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Estadio_La_Ciudadela_02.jpg/960px-Estadio_La_Ciudadela_02.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_La_Ciudadela_02.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Jmmuguerza"
+  },
+  "_mf": "Estadio_La_Ciudadela_02.jpg",
+  "_f": "Estadio_La_Ciudadela_02.jpg"
  },
  "Estadio Malvinas Argentinas (San Miguel)": {
   "article": "Estadio Malvinas Argentinas (San Miguel)",
-  "file": null
+  "file": null,
+  "_ovart": "Estadio Malvinas Argentinas (San Miguel)",
+  "_fb": 1
  },
  "Estadio Osvaldo Baletto": {
   "article": "Estadio Osvaldo Baletto",
-  "file": null
+  "file": null,
+  "_ovart": "Estadio Osvaldo Baletto",
+  "_fb": 1
  },
  "Estadio Alfredo Beranger": {
   "article": "Estadio Alfredo Beranger",
-  "file": null
+  "file": "Estadio_Alfredo_Beranger.jpg",
+  "_ovart": "Estadio Alfredo Beranger",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Estadio_Alfredo_Beranger.jpg/960px-Estadio_Alfredo_Beranger.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Alfredo_Beranger.jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "Nahuelgasolero2012"
+  },
+  "_mf": "Estadio_Alfredo_Beranger.jpg",
+  "_f": "Estadio_Alfredo_Beranger.jpg"
  },
  "Estadio 20 de Octubre": {
   "article": "Estadio 20 de Octubre",
-  "file": null
+  "file": null,
+  "_ovart": "Estadio 20 de Octubre",
+  "_fb": 1
  },
  "Denka Big Swan Stadium": {
   "article": "Denka Big Swan Stadium",
-  "file": null
+  "file": "Bigswan080628.JPG",
+  "_ovart": "Denka Big Swan Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Bigswan080628.JPG/960px-Bigswan080628.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Bigswan080628.JPG",
+   "lic": "Public domain",
+   "art": "WAKA77"
+  },
+  "_mf": "Bigswan080628.JPG"
  },
  "Soyu Stadium": {
-  "article": "Soyu Stadium",
+  "article": null,
   "file": null
  },
  "ASICS Satoyama Stadium": {
   "article": "ASICS Satoyama Stadium",
-  "file": null
+  "file": "Wikiupload_170704.jpg",
+  "_ovart": "ASICS Satoyama Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Wikiupload_170704.jpg/960px-Wikiupload_170704.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Wikiupload_170704.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "アレックス"
+  },
+  "_mf": "Wikiupload_170704.jpg",
+  "_f": "Wikiupload_170704.jpg"
  },
  "Fujieda Soccer Stadium": {
   "article": "Fujieda Soccer Stadium",
-  "file": null
+  "file": "Fujieda_football_Stadium1.JPG",
+  "_ovart": "Fujieda Soccer Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Fujieda_football_Stadium1.JPG/960px-Fujieda_football_Stadium1.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Fujieda_football_Stadium1.JPG",
+   "lic": "Public domain",
+   "art": "Waka77"
+  },
+  "_mf": "Fujieda_football_Stadium1.JPG",
+  "_f": "Fujieda_football_Stadium1.JPG"
  },
  "Sapporo Dome": {
   "article": "Sapporo Dome",
-  "file": null
+  "file": "Sapporo_Dome_001.jpeg",
+  "_ovart": "Sapporo Dome",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Sapporo_Dome_001.jpeg/960px-Sapporo_Dome_001.jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:Sapporo_Dome_001.jpeg",
+   "lic": "CC BY 3.0",
+   "art": "Yumemi.K"
+  },
+  "_mf": "Sapporo_Dome_001.jpeg",
+  "_f": "Sapporo_Dome_001.jpeg"
  },
  "Hawaiians Stadium Iwaki": {
-  "article": "Hawaiians Stadium Iwaki",
+  "article": null,
   "file": null
  },
  "Yamaha Stadium": {
   "article": "Yamaha Stadium",
-  "file": null
+  "file": "Yamahastafium05161.JPG",
+  "_ovart": "Yamaha Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Yamahastafium05161.JPG/960px-Yamahastafium05161.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Yamahastafium05161.JPG",
+   "lic": "Public domain",
+   "art": "WAKA77"
+  },
+  "_mf": "Yamahastafium05161.JPG",
+  "_f": "Yamahastafium05161.JPG"
  },
  "Toyama Athletic Stadium": {
   "article": "Toyama Athletic Stadium",
-  "file": null
+  "file": "Toyamasogo1.jpg",
+  "_ovart": "Toyama Athletic Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Toyamasogo1.jpg/960px-Toyamasogo1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Toyamasogo1.jpg",
+   "lic": "Public domain",
+   "art": "Waka77"
+  },
+  "_mf": "Toyamasogo1.jpg",
+  "_f": "Toyamasogo1.jpg"
  },
  "ND Soft Stadium": {
   "article": "ND Soft Stadium",
-  "file": null
+  "file": "NDsoftstadium20090628.JPG",
+  "_ovart": "ND Soft Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/NDsoftstadium20090628.JPG/960px-NDsoftstadium20090628.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:NDsoftstadium20090628.JPG",
+   "lic": "Public domain",
+   "art": "Waka77"
+  },
+  "_mf": "NDsoftstadium20090628.JPG",
+  "_f": "NDsoftstadium20090628.JPG"
  },
  "Crasus Dome Oita": {
   "article": "Crasus Dome Oita",
-  "file": null
+  "file": "Ōita_Stadium_2023-03.jpg",
+  "_ovart": "Crasus Dome Oita",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/%C5%8Cita_Stadium_2023-03.jpg/960px-%C5%8Cita_Stadium_2023-03.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%8Cita_Stadium_2023-03.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "KENNPEZU"
+  },
+  "_mf": "Ōita_Stadium_2023-03.jpg",
+  "_f": "Ōita_Stadium_2023-03.jpg"
  },
  "NACK5 Stadium Omiya": {
   "article": "NACK5 Stadium Omiya",
-  "file": null
+  "file": "Ōmiya_Park_Soccer_Stadium,_R1068484.jpg",
+  "_ovart": "NACK5 Stadium Omiya",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/%C5%8Cmiya_Park_Soccer_Stadium%2C_R1068484.jpg/960px-%C5%8Cmiya_Park_Soccer_Stadium%2C_R1068484.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%8Cmiya_Park_Soccer_Stadium,_R1068484.jpg",
+   "lic": "CC BY 2.0",
+   "art": "yoppy from Kawasaki, Kanagawa, Japan"
+  },
+  "_mf": "Ōmiya_Park_Soccer_Stadium,_R1068484.jpg",
+  "_f": "Ōmiya_Park_Soccer_Stadium,_R1068484.jpg"
  },
  "Ekimae Real Estate Stadium": {
   "article": "Ekimae Real Estate Stadium",
-  "file": null
+  "file": "Tosu_Stadium_20110508.JPG",
+  "_ovart": "Ekimae Real Estate Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Tosu_Stadium_20110508.JPG/960px-Tosu_Stadium_20110508.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Tosu_Stadium_20110508.JPG",
+   "lic": "CC0",
+   "art": "Waka77 This photo was taken with Canon Digital IXUS 300 HS"
+  },
+  "_mf": "Tosu_Stadium_20110508.JPG",
+  "_f": "Tosu_Stadium_20110508.JPG"
  },
  "Lemon Gas Stadium Hiratsuka": {
   "article": "Lemon Gas Stadium Hiratsuka",
-  "file": null
+  "file": "Hiratsukakyogijo1.jpg",
+  "_ovart": "Lemon Gas Stadium Hiratsuka",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Hiratsukakyogijo1.jpg/960px-Hiratsukakyogijo1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Hiratsukakyogijo1.jpg",
+   "lic": "Public domain",
+   "art": "Waka77"
+  },
+  "_mf": "Hiratsukakyogijo1.jpg",
+  "_f": "Hiratsukakyogijo1.jpg"
  },
  "Ichigo Miyazaki Shintomi Football Stadium": {
   "article": "Ichigo Miyazaki Shintomi Football Stadium",
-  "file": null
+  "file": "UNILEVER_STADIUM_SHINTOMI2.JPG",
+  "_ovart": "Ichigo Miyazaki Shintomi Football Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/UNILEVER_STADIUM_SHINTOMI2.JPG/960px-UNILEVER_STADIUM_SHINTOMI2.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:UNILEVER_STADIUM_SHINTOMI2.JPG",
+   "lic": "CC0",
+   "art": "Waka77"
+  },
+  "_mf": "UNILEVER_STADIUM_SHINTOMI2.JPG",
+  "_f": "UNILEVER_STADIUM_SHINTOMI2.JPG"
  },
  "City Football Station": {
   "article": "City Football Station",
-  "file": null
+  "file": "City_Football_Station-5.JPG",
+  "_ovart": "City Football Station",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/City_Football_Station-5.JPG/960px-City_Football_Station-5.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:City_Football_Station-5.JPG",
+   "lic": "CC0",
+   "art": "Waka77"
+  },
+  "_mf": "City_Football_Station-5.JPG",
+  "_f": "City_Football_Station-5.JPG"
  },
  "Pocari Sweat Stadium": {
   "article": "Pocari Sweat Stadium",
-  "file": null
+  "file": "Naruto_Athletic_1.JPG",
+  "_ovart": "Pocari Sweat Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Naruto_Athletic_1.JPG/960px-Naruto_Athletic_1.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Naruto_Athletic_1.JPG",
+   "lic": "Public domain",
+   "art": "Waka77"
+  },
+  "_mf": "Naruto_Athletic_1.JPG",
+  "_f": "Naruto_Athletic_1.JPG"
  },
  "Prifoods Stadium": {
   "article": "Prifoods Stadium",
-  "file": null
+  "file": "Hachinoher-taga_stadium4.JPG",
+  "_ovart": "Prifoods Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Hachinoher-taga_stadium4.JPG/960px-Hachinoher-taga_stadium4.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Hachinoher-taga_stadium4.JPG",
+   "lic": "Public domain",
+   "art": "Waka77"
+  },
+  "_mf": "Hachinoher-taga_stadium4.JPG",
+  "_f": "Hachinoher-taga_stadium4.JPG"
  },
  "Yurtec Stadium Sendai": {
   "article": "Yurtec Stadium Sendai",
-  "file": null
+  "file": "Sendaistadium2.JPG",
+  "_ovart": "Yurtec Stadium Sendai",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Sendaistadium2.JPG/960px-Sendaistadium2.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Sendaistadium2.JPG",
+   "lic": "Public domain",
+   "art": "WAKA77"
+  },
+  "_mf": "Sendaistadium2.JPG"
  },
  "JIT Recycle Ink Stadium": {
   "article": "JIT Recycle Ink Stadium",
-  "file": null
+  "file": "01kose3.jpg",
+  "_ovart": "JIT Recycle Ink Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/19/01kose3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:01kose3.jpg",
+   "lic": "Public domain",
+   "art": "Waka77"
+  },
+  "_mf": "01kose3.jpg",
+  "_f": "01kose3.jpg"
  },
  "NHK Spring Mitsuzawa Football Stadium": {
   "article": "NHK Spring Mitsuzawa Football Stadium",
-  "file": null
+  "file": "Mitsuzawa1.jpg",
+  "_ovart": "NHK Spring Mitsuzawa Football Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Mitsuzawa1.jpg/960px-Mitsuzawa1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mitsuzawa1.jpg",
+   "lic": "Public domain",
+   "art": "Waka77"
+  },
+  "_mf": "Mitsuzawa1.jpg",
+  "_f": "Mitsuzawa1.jpg"
  },
  "Ansan Wa~ Stadium": {
   "article": "Ansan Wa~ Stadium",
-  "file": null
+  "file": "Ansan_Wa_stadium3.JPG",
+  "_ovart": "Ansan Wa~ Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Ansan_Wa_stadium3.JPG/960px-Ansan_Wa_stadium3.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Ansan_Wa_stadium3.JPG",
+   "lic": "Public domain",
+   "art": "WAKA77"
+  },
+  "_mf": "Ansan_Wa_stadium3.JPG",
+  "_f": "Ansan_Wa_stadium3.JPG"
  },
  "Busan Gudeok Stadium": {
   "article": "Busan Gudeok Stadium",
-  "file": null
+  "file": "Gudeok_Stadium_3.JPG",
+  "_ovart": "Busan Gudeok Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Gudeok_Stadium_3.JPG/960px-Gudeok_Stadium_3.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Gudeok_Stadium_3.JPG",
+   "lic": "Public domain",
+   "art": "WAKA77"
+  },
+  "_mf": "Gudeok_Stadium_3.JPG"
  },
  "Cheonan Stadium": {
   "article": "Cheonan Stadium",
-  "file": null
+  "file": "Cheonan_Stadium.JPG",
+  "_ovart": "Cheonan Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Cheonan_Stadium.JPG/960px-Cheonan_Stadium.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Cheonan_Stadium.JPG",
+   "lic": "CC0",
+   "art": "Waka77"
+  },
+  "_mf": "Cheonan_Stadium.JPG",
+  "_f": "Cheonan_Stadium.JPG"
  },
  "Cheongju Stadium": {
   "article": "Cheongju Stadium",
-  "file": null
+  "file": null,
+  "_ovart": "Cheongju Stadium",
+  "_fb": 1
  },
  "Yi Sun-sin Stadium": {
   "article": "Yi Sun-sin Stadium",
-  "file": null
+  "file": "Yi_Sun-sin_Stadium.JPG",
+  "_ovart": "Yi Sun-sin Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Yi_Sun-sin_Stadium.JPG/960px-Yi_Sun-sin_Stadium.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Yi_Sun-sin_Stadium.JPG",
+   "lic": "CC0",
+   "art": "Waka77"
+  },
+  "_mf": "Yi_Sun-sin_Stadium.JPG",
+  "_f": "Yi_Sun-sin_Stadium.JPG"
  },
  "Daegu iM Bank Park": {
   "article": "Daegu Stadium",
-  "file": null
+  "file": "Daegu.Stadium.original.2167.jpg",
+  "_ovart": "Daegu Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Daegu.Stadium.original.2167.jpg/960px-Daegu.Stadium.original.2167.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Daegu.Stadium.original.2167.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Oscarwong55"
+  },
+  "_mf": "Daegu.Stadium.original.2167.jpg",
+  "_f": "Daegu.Stadium.original.2167.jpg"
  },
  "Gimhae Sports Complex": {
   "article": "Gimhae Sports Complex",
-  "file": null
+  "file": null,
+  "_ovart": "Gimhae Sports Complex",
+  "_fb": 1
  },
  "Gimpo Solteo Football Stadium": {
   "article": "Gimpo Solteo Football Stadium",
-  "file": null
+  "file": null,
+  "_ovart": "Gimpo Solteo Football Stadium",
+  "_fb": 1
  },
  "Changwon Football Center": {
   "article": "Changwon Football Center",
-  "file": null
+  "file": "Changwon_Soccer_Center_2.JPG",
+  "_ovart": "Changwon Football Center",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Changwon_Soccer_Center_2.JPG/960px-Changwon_Soccer_Center_2.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Changwon_Soccer_Center_2.JPG",
+   "lic": "CC0",
+   "art": "Waka77"
+  },
+  "_mf": "Changwon_Soccer_Center_2.JPG",
+  "_f": "Changwon_Soccer_Center_2.JPG"
  },
  "Hwaseong Stadium": {
-  "article": "Hwaseong Stadium",
+  "article": null,
   "file": null
  },
  "Gwangyang Stadium": {
   "article": "Gwangyang Stadium",
-  "file": null
+  "file": "Gwangyangstadium1.jpg",
+  "_ovart": "Gwangyang Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Gwangyangstadium1.jpg/960px-Gwangyangstadium1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Gwangyangstadium1.jpg",
+   "lic": "Public domain",
+   "art": "WAKA77"
+  },
+  "_mf": "Gwangyangstadium1.jpg",
+  "_f": "Gwangyangstadium1.jpg"
  },
  "Paju Stadium": {
   "article": "Paju Stadium",
-  "file": null
+  "file": null,
+  "_ovart": "Paju Stadium",
+  "_fb": 1
  },
  "Tancheon Stadium": {
   "article": "Tancheon Stadium",
-  "file": null
+  "file": "Tanchon20100223_1.JPG",
+  "_ovart": "Tancheon Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Tanchon20100223_1.JPG/960px-Tanchon20100223_1.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Tanchon20100223_1.JPG",
+   "lic": "Public domain",
+   "art": "Waka77"
+  },
+  "_mf": "Tanchon20100223_1.JPG",
+  "_f": "Tanchon20100223_1.JPG"
  },
  "Mokdong Stadium": {
   "article": "Mokdong Stadium",
-  "file": null
+  "file": "Mokdong_Stadium3.JPG",
+  "_ovart": "Mokdong Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Mokdong_Stadium3.JPG/960px-Mokdong_Stadium3.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Mokdong_Stadium3.JPG",
+   "lic": "Public domain",
+   "art": "WAKA77"
+  },
+  "_mf": "Mokdong_Stadium3.JPG",
+  "_f": "Mokdong_Stadium3.JPG"
  },
  "Suwon Sports Complex": {
   "article": "Suwon Sports Complex",
-  "file": null
+  "file": "Suwon_Sports_Complex.JPG",
+  "_ovart": "Suwon Sports Complex",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/en/thumb/6/6b/Suwon_Sports_Complex.JPG/960px-Suwon_Sports_Complex.JPG",
+   "page": "https://en.wikipedia.org/wiki/File:Suwon_Sports_Complex.JPG",
+   "lic": "CC0",
+   "art": "c:User:Waka77"
+  },
+  "_mf": "Suwon_Sports_Complex.JPG"
  },
  "Suwon World Cup Stadium": {
   "article": "Suwon World Cup Stadium",
-  "file": null
+  "file": "First_thing_we_did_in_Korea.jpg",
+  "_ovart": "Suwon World Cup Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/First_thing_we_did_in_Korea.jpg/960px-First_thing_we_did_in_Korea.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:First_thing_we_did_in_Korea.jpg",
+   "lic": "CC BY 2.0",
+   "art": "strikeael"
+  },
+  "_mf": "First_thing_we_did_in_Korea.jpg",
+  "_f": "First_thing_we_did_in_Korea.jpg"
  },
  "Yongin Mireu Stadium": {
   "article": "Yongin Mireu Stadium",
-  "file": null
+  "file": "YonginMireuStadium-Government.jpg",
+  "_ovart": "Yongin Mireu Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/en/thumb/7/77/YonginMireuStadium-Government.jpg/960px-YonginMireuStadium-Government.jpg",
+   "page": "https://en.wikipedia.org/wiki/File:YonginMireuStadium-Government.jpg",
+   "lic": "KOGL Type 1",
+   "art": "Government of Yongin Special City"
+  },
+  "_mf": "YonginMireuStadium-Government.jpg"
  },
  "Estadio Francisco Zarco": {
   "article": "Estadio Francisco Zarco",
-  "file": null
+  "file": "Estadiofzarco.jpg",
+  "_ovart": "Estadio Francisco Zarco",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Estadiofzarco.jpg/960px-Estadiofzarco.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadiofzarco.jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "Alex28x"
+  },
+  "_mf": "Estadiofzarco.jpg",
+  "_f": "Estadiofzarco.jpg"
  },
  "Estadio Tecnológico de Oaxaca": {
   "article": "Estadio Tecnológico de Oaxaca",
-  "file": null
+  "file": "Estadio_Tecnologico_de_Oaxaca.jpg",
+  "_ovart": "Estadio Tecnológico de Oaxaca",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/20/Estadio_Tecnologico_de_Oaxaca.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Tecnologico_de_Oaxaca.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Derobinap"
+  },
+  "_mf": "Estadio_Tecnologico_de_Oaxaca.jpg",
+  "_f": "Estadio_Tecnologico_de_Oaxaca.jpg"
  },
  "Estadio Guaycura": {
   "article": "Estadio Guaycura",
-  "file": null
+  "file": "EstadioGuaycuraMX.jpg",
+  "_ovart": "Estadio Guaycura",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/8d/EstadioGuaycuraMX.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:EstadioGuaycuraMX.jpg",
+   "lic": "CC0",
+   "art": "Deportemx"
+  },
+  "_mf": "EstadioGuaycuraMX.jpg",
+  "_f": "EstadioGuaycuraMX.jpg"
  },
  "Estadio Morelos": {
   "article": "Estadio Morelos",
-  "file": null
+  "file": "Estadio_Morelos.jpg",
+  "_ovart": "Estadio Morelos",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Estadio_Morelos.jpg/960px-Estadio_Morelos.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Morelos.jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "Jessicatena"
+  },
+  "_mf": "Estadio_Morelos.jpg",
+  "_f": "Estadio_Morelos.jpg"
  },
  "Estadio Andrés Quintana Roo": {
   "article": "Estadio Andrés Quintana Roo",
-  "file": null
+  "file": "Estadio_Quintana_Roo_(Main_Stand).jpg",
+  "_ovart": "Estadio Andrés Quintana Roo",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Estadio_Quintana_Roo_%28Main_Stand%29.jpg/960px-Estadio_Quintana_Roo_%28Main_Stand%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Quintana_Roo_(Main_Stand).jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "Jonesy702 (talk)"
+  },
+  "_mf": "Estadio_Quintana_Roo_(Main_Stand).jpg",
+  "_f": "Estadio_Quintana_Roo_(Main_Stand).jpg"
  },
  "Estadio Marte R. Gómez": {
   "article": "Estadio Marte R. Gómez",
-  "file": null
+  "file": "Club_correcaminos.jpg",
+  "_ovart": "Estadio Marte R. Gómez",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Club_correcaminos.jpg/960px-Club_correcaminos.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Club_correcaminos.jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "Jose ismael mv"
+  },
+  "_mf": "Club_correcaminos.jpg",
+  "_f": "Club_correcaminos.jpg"
  },
  "Estadio Refundación": {
   "article": "Estadio Refundación",
-  "file": null
+  "file": "Inside_of_Estadio_10_de_Diciembre.jpg",
+  "_ovart": "Estadio Refundación",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/44/Inside_of_Estadio_10_de_Diciembre.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Inside_of_Estadio_10_de_Diciembre.jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "Shawnnielsen"
+  },
+  "_mf": "Inside_of_Estadio_10_de_Diciembre.jpg",
+  "_f": "Inside_of_Estadio_10_de_Diciembre.jpg"
  },
  "Estadio El Encanto": {
   "article": "Estadio El Encanto",
-  "file": null
+  "file": "Mazatlan-Estadio.jpg",
+  "_ovart": "Estadio El Encanto",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Mazatlan-Estadio.jpg/960px-Mazatlan-Estadio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mazatlan-Estadio.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Joseaispuro24"
+  },
+  "_mf": "Mazatlan-Estadio.jpg",
+  "_f": "Mazatlan-Estadio.jpg"
  },
  "Estadio Tamaulipas": {
   "article": "Estadio Tamaulipas",
-  "file": null
+  "file": "Estadiotamaulipas.JPG",
+  "_ovart": "Estadio Tamaulipas",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Estadiotamaulipas.JPG/960px-Estadiotamaulipas.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadiotamaulipas.JPG",
+   "lic": "CC BY-SA 4.0",
+   "art": "Chivaforever"
+  },
+  "_mf": "Estadiotamaulipas.JPG",
+  "_f": "Estadiotamaulipas.JPG"
  },
  "Estadio Carlos Vega Villalba": {
   "article": "Estadio Carlos Vega Villalba",
-  "file": null
+  "file": "EstadioCarlosVillalbaZacatecas.jpg",
+  "_ovart": "Estadio Carlos Vega Villalba",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/EstadioCarlosVillalbaZacatecas.jpg/960px-EstadioCarlosVillalbaZacatecas.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:EstadioCarlosVillalbaZacatecas.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Dan18-12-96"
+  },
+  "_mf": "EstadioCarlosVillalbaZacatecas.jpg",
+  "_f": "EstadioCarlosVillalbaZacatecas.jpg"
  },
  "Estadio Luis Pirata Fuente": {
   "article": "Estadio Luis \"Pirata\" Fuente",
-  "file": null
+  "file": "Estadio-Luis-Pirata-Fuente.jpg",
+  "_ovart": "Estadio Luis \"Pirata\" Fuente",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Estadio-Luis-Pirata-Fuente.jpg/960px-Estadio-Luis-Pirata-Fuente.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio-Luis-Pirata-Fuente.jpg",
+   "lic": "CC0",
+   "art": "Deportemx"
+  },
+  "_mf": "Estadio-Luis-Pirata-Fuente.jpg",
+  "_f": "Estadio-Luis-Pirata-Fuente.jpg"
  },
  "Estadio Gregorio Tepa Gómez": {
   "article": "Estadio Gregorio \"Tepa\" Gómez",
-  "file": null
+  "file": "Estadio_Tepa_Gómez.jpg",
+  "_ovart": "Estadio Gregorio \"Tepa\" Gómez",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/29/Estadio_Tepa_G%C3%B3mez.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Tepa_G%C3%B3mez.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "anonimo"
+  },
+  "_mf": "Estadio_Tepa_Gómez.jpg",
+  "_f": "Estadio_Tepa_Gómez.jpg"
  },
  "Estadio Tlahuicole": {
   "article": "Estadio Tlahuicole",
-  "file": null
+  "file": "Tlahuicole.jpg",
+  "_ovart": "Estadio Tlahuicole",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Tlahuicole.jpg/960px-Tlahuicole.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Tlahuicole.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Arnoldstein"
+  },
+  "_mf": "Tlahuicole.jpg",
+  "_f": "Tlahuicole.jpg"
  },
  "Estadio Carlos Iturralde": {
   "article": "Estadio Carlos Iturralde",
-  "file": null
+  "file": "Estadio_Carlos_Iturralde_Rivero.jpg",
+  "_ovart": "Estadio Carlos Iturralde",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Estadio_Carlos_Iturralde_Rivero.jpg/960px-Estadio_Carlos_Iturralde_Rivero.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Estadio_Carlos_Iturralde_Rivero.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Andresperezrioslagunero"
+  },
+  "_mf": "Estadio_Carlos_Iturralde_Rivero.jpg",
+  "_f": "Estadio_Carlos_Iturralde_Rivero.jpg"
  },
  "Protective Stadium": {
   "article": "Protective Stadium",
-  "file": null
+  "file": "Protective_Stadium.jpg",
+  "_ovart": "Protective Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Protective_Stadium.jpg/960px-Protective_Stadium.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Protective_Stadium.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": ""
+  },
+  "_mf": "Protective_Stadium.jpg",
+  "_f": "Protective_Stadium.jpg"
  },
  "Patriots Point Soccer Stadium": {
   "article": "Patriots Point (Charleston, South Carolina)",
-  "file": null
+  "file": null,
+  "_ovart": "Patriots Point (Charleston, South Carolina)",
+  "_fb": 1
  },
  "Keyworth Stadium": {
   "article": "Keyworth Stadium",
-  "file": null
+  "file": "Detroit_City_FC_v._San_Antonio_FC_2023_11_(Keyworth_Stadium).jpg",
+  "_ovart": "Keyworth Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Detroit_City_FC_v._San_Antonio_FC_2023_11_%28Keyworth_Stadium%29.jpg/960px-Detroit_City_FC_v._San_Antonio_FC_2023_11_%28Keyworth_Stadium%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Detroit_City_FC_v._San_Antonio_FC_2023_11_(Keyworth_Stadium).jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Michael Barera"
+  },
+  "_mf": "Detroit_City_FC_v._San_Antonio_FC_2023_11_(Keyworth_Stadium).jpg",
+  "_f": "Detroit_City_FC_v._San_Antonio_FC_2023_11_(Keyworth_Stadium).jpg"
  },
  "Trinity Health Stadium": {
   "article": "Trinity Health Stadium",
-  "file": null
+  "file": "HFDvPGH_2021-05-15_-_Dillon_Stadium_(51181684581).jpg",
+  "_ovart": "Trinity Health Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/HFDvPGH_2021-05-15_-_Dillon_Stadium_%2851181684581%29.jpg/960px-HFDvPGH_2021-05-15_-_Dillon_Stadium_%2851181684581%29.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:HFDvPGH_2021-05-15_-_Dillon_Stadium_(51181684581).jpg",
+   "lic": "CC BY 2.0",
+   "art": "Hayden Schiff from Cincinnati, USA"
+  },
+  "_mf": "HFDvPGH_2021-05-15_-_Dillon_Stadium_(51181684581).jpg",
+  "_f": "HFDvPGH_2021-05-15_-_Dillon_Stadium_(51181684581).jpg"
  },
  "Carroll Stadium": {
   "article": "Carroll Stadium",
-  "file": null
+  "file": "Micheal_A_Carroll_Track_^_Soccer_Stadium_-_panoramio.jpg",
+  "_ovart": "Carroll Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Micheal_A_Carroll_Track_%5E_Soccer_Stadium_-_panoramio.jpg/960px-Micheal_A_Carroll_Track_%5E_Soccer_Stadium_-_panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Micheal_A_Carroll_Track_%5E_Soccer_Stadium_-_panoramio.jpg",
+   "lic": "CC BY 3.0",
+   "art": "Bohao Zhao"
+  },
+  "_mf": "Micheal_A_Carroll_Track_^_Soccer_Stadium_-_panoramio.jpg",
+  "_f": "Micheal_A_Carroll_Track_^_Soccer_Stadium_-_panoramio.jpg"
  },
  "Segra Field": {
   "article": "Segra Field",
-  "file": null
+  "file": "Segra_Field_pre-match_18_May_2021.jpg",
+  "_ovart": "Segra Field",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Segra_Field_pre-match_18_May_2021.jpg/960px-Segra_Field_pre-match_18_May_2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Segra_Field_pre-match_18_May_2021.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "The Neon Narwhal"
+  },
+  "_mf": "Segra_Field_pre-match_18_May_2021.jpg",
+  "_f": "Segra_Field_pre-match_18_May_2021.jpg"
  },
  "Lynn Family Stadium": {
   "article": "Lynn Family Stadium",
-  "file": null
+  "file": "Louisville_City_match_at_Lynn_Family_Stadium_2023.jpg",
+  "_ovart": "Lynn Family Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Louisville_City_match_at_Lynn_Family_Stadium_2023.jpg/960px-Louisville_City_match_at_Lynn_Family_Stadium_2023.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Louisville_City_match_at_Lynn_Family_Stadium_2023.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Bpluke01"
+  },
+  "_mf": "Louisville_City_match_at_Lynn_Family_Stadium_2023.jpg",
+  "_f": "Louisville_City_match_at_Lynn_Family_Stadium_2023.jpg"
  },
  "Pitbull Stadium": {
   "article": "Pitbull Stadium",
-  "file": null
+  "file": "FIU_Stadium,_October_13,_2012.jpg",
+  "_ovart": "Pitbull Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/FIU_Stadium%2C_October_13%2C_2012.jpg/960px-FIU_Stadium%2C_October_13%2C_2012.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:FIU_Stadium,_October_13,_2012.jpg",
+   "lic": "CC BY-SA 3.0",
+   "art": "Evill72"
+  },
+  "_mf": "FIU_Stadium,_October_13,_2012.jpg",
+  "_f": "FIU_Stadium,_October_13,_2012.jpg"
  },
  "Highmark Stadium Pittsburgh": {
   "article": "Highmark Stadium (Pittsburgh)",
-  "file": null
+  "file": null,
+  "_ovart": "Highmark Stadium (Pittsburgh)",
+  "_fb": 1
  },
  "Centreville Bank Stadium": {
   "article": "Centreville Bank Stadium",
-  "file": null
+  "file": "The_Stadium_at_Tidewater_Landing,_Pawtucket,_Rhode_Island.jpg",
+  "_ovart": "Centreville Bank Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/The_Stadium_at_Tidewater_Landing%2C_Pawtucket%2C_Rhode_Island.jpg/960px-The_Stadium_at_Tidewater_Landing%2C_Pawtucket%2C_Rhode_Island.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Stadium_at_Tidewater_Landing,_Pawtucket,_Rhode_Island.jpg",
+   "lic": "CC BY 4.0",
+   "art": "Quintin Soloviev"
+  },
+  "_mf": "The_Stadium_at_Tidewater_Landing,_Pawtucket,_Rhode_Island.jpg",
+  "_f": "The_Stadium_at_Tidewater_Landing,_Pawtucket,_Rhode_Island.jpg"
  },
  "Hodges Stadium": {
   "article": "Hodges Stadium",
-  "file": null
+  "file": "Hodges_Stadium_at_night.JPG",
+  "_ovart": "Hodges Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Hodges_Stadium_at_night.JPG/960px-Hodges_Stadium_at_night.JPG",
+   "page": "https://commons.wikimedia.org/wiki/File:Hodges_Stadium_at_night.JPG",
+   "lic": "CC BY-SA 3.0",
+   "art": "The222 (talk)"
+  },
+  "_mf": "Hodges_Stadium_at_night.JPG",
+  "_f": "Hodges_Stadium_at_night.JPG"
  },
  "Al Lang Stadium": {
   "article": "Al Lang Stadium",
-  "file": null
+  "file": "Rowdies_Soccer_Config_2015.jpg",
+  "_ovart": "Al Lang Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Rowdies_Soccer_Config_2015.jpg/960px-Rowdies_Soccer_Config_2015.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Rowdies_Soccer_Config_2015.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Franksgiving"
+  },
+  "_mf": "Rowdies_Soccer_Config_2015.jpg",
+  "_f": "Rowdies_Soccer_Config_2015.jpg"
  },
  "Weidner Field": {
   "article": "Weidner Field",
-  "file": null
+  "file": "Weidner_Field_from_Sierra_Madre.jpg",
+  "_ovart": "Weidner Field",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Weidner_Field_from_Sierra_Madre.jpg/960px-Weidner_Field_from_Sierra_Madre.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Weidner_Field_from_Sierra_Madre.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Nragain"
+  },
+  "_mf": "Weidner_Field_from_Sierra_Madre.jpg"
  },
  "Southwest University Park": {
   "article": "Southwest University Park",
-  "file": null
+  "file": "Southwest_University_Park.jpg",
+  "_ovart": "Southwest University Park",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/30/Southwest_University_Park.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Southwest_University_Park.jpg",
+   "lic": "CC BY 2.0",
+   "art": "Visit El Paso"
+  },
+  "_mf": "Southwest_University_Park.jpg"
  },
  "Lexington SC Stadium": {
   "article": "Lexington SC Stadium",
-  "file": null
+  "file": null,
+  "_ovart": "Lexington SC Stadium",
+  "_fb": 1
  },
  "Cardinale Stadium": {
   "article": "Cardinale Stadium",
-  "file": null
+  "file": "Cardinale_Stadium_2025-05-24.jpg",
+  "_ovart": "Cardinale Stadium",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Cardinale_Stadium_2025-05-24.jpg/960px-Cardinale_Stadium_2025-05-24.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cardinale_Stadium_2025-05-24.jpg",
+   "lic": "CC BY 4.0",
+   "art": "Bpluke01"
+  },
+  "_mf": "Cardinale_Stadium_2025-05-24.jpg",
+  "_f": "Cardinale_Stadium_2025-05-24.jpg"
  },
  "Isotopes Park": {
-  "article": "Isotopes Park",
+  "article": null,
   "file": null
  },
  "Championship Soccer Stadium": {
   "article": "Championship Stadium",
-  "file": null
+  "file": null,
+  "_ovart": "Championship Stadium",
+  "_fb": 1
  },
  "Phoenix Rising Stadium": {
   "article": "Phoenix Rising Stadium",
-  "file": null
+  "file": null,
+  "_ovart": "Phoenix Rising Stadium",
+  "_fb": 1
  },
  "Heart Health Park": {
   "article": "Heart Health Park",
-  "file": null
+  "file": "Bonney_Field_2015-05-20.jpg",
+  "_ovart": "Heart Health Park",
+  "meta": {
+   "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Bonney_Field_2015-05-20.jpg/960px-Bonney_Field_2015-05-20.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Bonney_Field_2015-05-20.jpg",
+   "lic": "CC BY-SA 4.0",
+   "art": "Splitfire1000"
+  },
+  "_mf": "Bonney_Field_2015-05-20.jpg",
+  "_f": "Bonney_Field_2015-05-20.jpg"
  },
  "Toyota Field": {
-  "article": "Toyota Field",
+  "article": null,
   "file": null
  },
  "ONEOK Field": {
-  "article": "ONEOK Field",
+  "article": null,
   "file": null
  }
 }
