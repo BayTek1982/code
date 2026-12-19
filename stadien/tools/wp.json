@@ -3907,7 +3907,7 @@
   "_f": "Estadio_Olímpico_Universitario_-_2026_-_04.jpg"
  },
  "Estadio Jalisco": {
-  "article": null,
+  "article": "Estadio Jalisco",
   "file": null
  },
  "Estadio BBVA": {
@@ -14974,5 +14974,517 @@
   "file": null,
   "_ovart": "Zakynthos Municipal Stadium",
   "_fb": 1
+ },
+ "Arena Independência": {
+  "article": "Arena Independência",
+  "file": null
+ },
+ "Arena Sicredi": {
+  "article": "Arena Sicredi",
+  "file": null
+ },
+ "Estádio Antônio Accioly": {
+  "article": "Estádio Antônio Accioly",
+  "file": null
+ },
+ "Ressacada": {
+  "article": "Estádio Ressacada",
+  "file": null
+ },
+ "Estádio Santa Cruz": {
+  "article": "Estádio Santa Cruz",
+  "file": null
+ },
+ "Arena Castelão": {
+  "article": "Arena Castelão",
+  "file": null
+ },
+ "Estádio Rei Pelé": {
+  "article": "Estádio Rei Pelé",
+  "file": null
+ },
+ "Estádio Heriberto Hülse": {
+  "article": "Estádio Heriberto Hülse",
+  "file": null
+ },
+ "Arena Pantanal": {
+  "article": "Arena Pantanal",
+  "file": null
+ },
+ "Estádio da Serrinha": {
+  "article": "Estádio da Serrinha",
+  "file": null
+ },
+ "Estádio Alfredo Jaconi": {
+  "article": "Estádio Alfredo Jaconi",
+  "file": null
+ },
+ "Estádio do Café": {
+  "article": "Estádio do Café",
+  "file": null
+ },
+ "Estádio dos Aflitos": {
+  "article": "Estádio dos Aflitos",
+  "file": null
+ },
+ "Estádio Doutor Jorge Ismael de Biasi": {
+  "article": "Estádio Doutor Jorge Ismael de Biasi",
+  "file": null
+ },
+ "Estádio Germano Krüger": {
+  "article": "Estádio Germano Krüger",
+  "file": null
+ },
+ "Estádio Moisés Lucarelli": {
+  "article": "Estádio Moisés Lucarelli",
+  "file": null
+ },
+ "Estádio 1º de Maio": {
+  "article": "Estádio 1º de Maio",
+  "file": null
+ },
+ "Ilha do Retiro": {
+  "article": "Estádio Adelmar da Costa Carvalho",
+  "file": null
+ },
+ "Estádio Onésio Brasileiro Alvarenga": {
+  "article": "Estádio Onésio Brasileiro Alvarenga",
+  "file": null
+ },
+ "Estadio La Quema": {
+  "article": "Estadio La Quema",
+  "file": null
+ },
+ "Estadio Ofelia Rosenzuaig": {
+  "article": "Estadio Ofelia Rosenzuaig",
+  "file": null
+ },
+ "Estadio Islas Malvinas": {
+  "article": "Estadio Islas Malvinas",
+  "file": null
+ },
+ "Estadio Tres de Febrero": {
+  "article": "Estadio Tres de Febrero",
+  "file": null
+ },
+ "Estadio Fragata Presidente Sarmiento": {
+  "article": "Estadio Fragata Presidente Sarmiento",
+  "file": null
+ },
+ "Estadio Don León Kolbowski": {
+  "article": "Estadio Don León Kolbowski",
+  "file": null
+ },
+ "Estadio Nuevo Monumental": {
+  "article": "Estadio Nuevo Monumental",
+  "file": null
+ },
+ "Estadio Padre Ernesto Martearena": {
+  "article": "Estadio Padre Ernesto Martearena",
+  "file": null
+ },
+ "Estadio Chacarita Juniors": {
+  "article": "Estadio Chacarita Juniors",
+  "file": null
+ },
+ "Estadio Juan Alberto García": {
+  "article": "Estadio Juan Alberto García",
+  "file": null
+ },
+ "Estadio Municipal Eva Perón": {
+  "article": "Estadio Municipal Eva Perón",
+  "file": null
+ },
+ "Estadio Libertarios Unidos": {
+  "article": "Estadio Libertarios Unidos",
+  "file": null
+ },
+ "Estadio Brigadier Estanislao López": {
+  "article": "Estadio Brigadier Estanislao López",
+  "file": null
+ },
+ "Estadio Juan Pasquale": {
+  "article": "Estadio Juan Pasquale",
+  "file": null
+ },
+ "Estadio Abel Sastre": {
+  "article": "Estadio Abel Sastre",
+  "file": null
+ },
+ "Estadio Omar Higinio Sperdutti": {
+  "article": "Estadio Omar Higinio Sperdutti",
+  "file": null
+ },
+ "Estadio Nuevo Francisco Urbano": {
+  "article": "Estadio Nuevo Francisco Urbano",
+  "file": null
+ },
+ "Estadio Ciudad de Caseros": {
+  "article": "Estadio Ciudad de Caseros",
+  "file": null
+ },
+ "Estadio Ciudad de Libertad": {
+  "article": "Estadio Ciudad de Libertad",
+  "file": null
+ },
+ "Estadio Ricardo Etcheverri": {
+  "article": "Estadio Ricardo Etcheverri",
+  "file": null
+ },
+ "Estadio 23 de Agosto": {
+  "article": "Estadio 23 de Agosto",
+  "file": null
+ },
+ "Estadio Gigante del Norte": {
+  "article": "Estadio Gigante del Norte",
+  "file": null
+ },
+ "Estadio Feliciano Gambarte": {
+  "article": "Estadio Feliciano Gambarte",
+  "file": null
+ },
+ "Estadio Arturo Miranda": {
+  "article": "Estadio Arturo Miranda",
+  "file": null
+ },
+ "Estadio Eduardo Gallardón": {
+  "article": "Estadio Eduardo Gallardón",
+  "file": null
+ },
+ "Estadio José y Antonio Castiglione": {
+  "article": "Estadio José y Antonio Castiglione",
+  "file": null
+ },
+ "Estadio Nueva Chicago": {
+  "article": "Estadio Nueva Chicago",
+  "file": null
+ },
+ "Estadio Presbítero Bartolomé Grella": {
+  "article": "Estadio Presbítero Bartolomé Grella",
+  "file": null
+ },
+ "Estadio Centenario (Quilmes)": {
+  "article": "Estadio Centenario (Quilmes)",
+  "file": null
+ },
+ "Estadio Miguel Sancho": {
+  "article": "Estadio Miguel Sancho",
+  "file": null
+ },
+ "Estadio Ingeniero Hilario Sánchez": {
+  "article": "Estadio Ingeniero Hilario Sánchez",
+  "file": null
+ },
+ "Estadio La Ciudadela": {
+  "article": "Estadio La Ciudadela",
+  "file": null
+ },
+ "Estadio Malvinas Argentinas (San Miguel)": {
+  "article": "Estadio Malvinas Argentinas (San Miguel)",
+  "file": null
+ },
+ "Estadio Osvaldo Baletto": {
+  "article": "Estadio Osvaldo Baletto",
+  "file": null
+ },
+ "Estadio Alfredo Beranger": {
+  "article": "Estadio Alfredo Beranger",
+  "file": null
+ },
+ "Estadio 20 de Octubre": {
+  "article": "Estadio 20 de Octubre",
+  "file": null
+ },
+ "Denka Big Swan Stadium": {
+  "article": "Denka Big Swan Stadium",
+  "file": null
+ },
+ "Soyu Stadium": {
+  "article": "Soyu Stadium",
+  "file": null
+ },
+ "ASICS Satoyama Stadium": {
+  "article": "ASICS Satoyama Stadium",
+  "file": null
+ },
+ "Fujieda Soccer Stadium": {
+  "article": "Fujieda Soccer Stadium",
+  "file": null
+ },
+ "Sapporo Dome": {
+  "article": "Sapporo Dome",
+  "file": null
+ },
+ "Hawaiians Stadium Iwaki": {
+  "article": "Hawaiians Stadium Iwaki",
+  "file": null
+ },
+ "Yamaha Stadium": {
+  "article": "Yamaha Stadium",
+  "file": null
+ },
+ "Toyama Athletic Stadium": {
+  "article": "Toyama Athletic Stadium",
+  "file": null
+ },
+ "ND Soft Stadium": {
+  "article": "ND Soft Stadium",
+  "file": null
+ },
+ "Crasus Dome Oita": {
+  "article": "Crasus Dome Oita",
+  "file": null
+ },
+ "NACK5 Stadium Omiya": {
+  "article": "NACK5 Stadium Omiya",
+  "file": null
+ },
+ "Ekimae Real Estate Stadium": {
+  "article": "Ekimae Real Estate Stadium",
+  "file": null
+ },
+ "Lemon Gas Stadium Hiratsuka": {
+  "article": "Lemon Gas Stadium Hiratsuka",
+  "file": null
+ },
+ "Ichigo Miyazaki Shintomi Football Stadium": {
+  "article": "Ichigo Miyazaki Shintomi Football Stadium",
+  "file": null
+ },
+ "City Football Station": {
+  "article": "City Football Station",
+  "file": null
+ },
+ "Pocari Sweat Stadium": {
+  "article": "Pocari Sweat Stadium",
+  "file": null
+ },
+ "Prifoods Stadium": {
+  "article": "Prifoods Stadium",
+  "file": null
+ },
+ "Yurtec Stadium Sendai": {
+  "article": "Yurtec Stadium Sendai",
+  "file": null
+ },
+ "JIT Recycle Ink Stadium": {
+  "article": "JIT Recycle Ink Stadium",
+  "file": null
+ },
+ "NHK Spring Mitsuzawa Football Stadium": {
+  "article": "NHK Spring Mitsuzawa Football Stadium",
+  "file": null
+ },
+ "Ansan Wa~ Stadium": {
+  "article": "Ansan Wa~ Stadium",
+  "file": null
+ },
+ "Busan Gudeok Stadium": {
+  "article": "Busan Gudeok Stadium",
+  "file": null
+ },
+ "Cheonan Stadium": {
+  "article": "Cheonan Stadium",
+  "file": null
+ },
+ "Cheongju Stadium": {
+  "article": "Cheongju Stadium",
+  "file": null
+ },
+ "Yi Sun-sin Stadium": {
+  "article": "Yi Sun-sin Stadium",
+  "file": null
+ },
+ "Daegu iM Bank Park": {
+  "article": "Daegu Stadium",
+  "file": null
+ },
+ "Gimhae Sports Complex": {
+  "article": "Gimhae Sports Complex",
+  "file": null
+ },
+ "Gimpo Solteo Football Stadium": {
+  "article": "Gimpo Solteo Football Stadium",
+  "file": null
+ },
+ "Changwon Football Center": {
+  "article": "Changwon Football Center",
+  "file": null
+ },
+ "Hwaseong Stadium": {
+  "article": "Hwaseong Stadium",
+  "file": null
+ },
+ "Gwangyang Stadium": {
+  "article": "Gwangyang Stadium",
+  "file": null
+ },
+ "Paju Stadium": {
+  "article": "Paju Stadium",
+  "file": null
+ },
+ "Tancheon Stadium": {
+  "article": "Tancheon Stadium",
+  "file": null
+ },
+ "Mokdong Stadium": {
+  "article": "Mokdong Stadium",
+  "file": null
+ },
+ "Suwon Sports Complex": {
+  "article": "Suwon Sports Complex",
+  "file": null
+ },
+ "Suwon World Cup Stadium": {
+  "article": "Suwon World Cup Stadium",
+  "file": null
+ },
+ "Yongin Mireu Stadium": {
+  "article": "Yongin Mireu Stadium",
+  "file": null
+ },
+ "Estadio Francisco Zarco": {
+  "article": "Estadio Francisco Zarco",
+  "file": null
+ },
+ "Estadio Tecnológico de Oaxaca": {
+  "article": "Estadio Tecnológico de Oaxaca",
+  "file": null
+ },
+ "Estadio Guaycura": {
+  "article": "Estadio Guaycura",
+  "file": null
+ },
+ "Estadio Morelos": {
+  "article": "Estadio Morelos",
+  "file": null
+ },
+ "Estadio Andrés Quintana Roo": {
+  "article": "Estadio Andrés Quintana Roo",
+  "file": null
+ },
+ "Estadio Marte R. Gómez": {
+  "article": "Estadio Marte R. Gómez",
+  "file": null
+ },
+ "Estadio Refundación": {
+  "article": "Estadio Refundación",
+  "file": null
+ },
+ "Estadio El Encanto": {
+  "article": "Estadio El Encanto",
+  "file": null
+ },
+ "Estadio Tamaulipas": {
+  "article": "Estadio Tamaulipas",
+  "file": null
+ },
+ "Estadio Carlos Vega Villalba": {
+  "article": "Estadio Carlos Vega Villalba",
+  "file": null
+ },
+ "Estadio Luis Pirata Fuente": {
+  "article": "Estadio Luis \"Pirata\" Fuente",
+  "file": null
+ },
+ "Estadio Gregorio Tepa Gómez": {
+  "article": "Estadio Gregorio \"Tepa\" Gómez",
+  "file": null
+ },
+ "Estadio Tlahuicole": {
+  "article": "Estadio Tlahuicole",
+  "file": null
+ },
+ "Estadio Carlos Iturralde": {
+  "article": "Estadio Carlos Iturralde",
+  "file": null
+ },
+ "Protective Stadium": {
+  "article": "Protective Stadium",
+  "file": null
+ },
+ "Patriots Point Soccer Stadium": {
+  "article": "Patriots Point (Charleston, South Carolina)",
+  "file": null
+ },
+ "Keyworth Stadium": {
+  "article": "Keyworth Stadium",
+  "file": null
+ },
+ "Trinity Health Stadium": {
+  "article": "Trinity Health Stadium",
+  "file": null
+ },
+ "Carroll Stadium": {
+  "article": "Carroll Stadium",
+  "file": null
+ },
+ "Segra Field": {
+  "article": "Segra Field",
+  "file": null
+ },
+ "Lynn Family Stadium": {
+  "article": "Lynn Family Stadium",
+  "file": null
+ },
+ "Pitbull Stadium": {
+  "article": "Pitbull Stadium",
+  "file": null
+ },
+ "Highmark Stadium Pittsburgh": {
+  "article": "Highmark Stadium (Pittsburgh)",
+  "file": null
+ },
+ "Centreville Bank Stadium": {
+  "article": "Centreville Bank Stadium",
+  "file": null
+ },
+ "Hodges Stadium": {
+  "article": "Hodges Stadium",
+  "file": null
+ },
+ "Al Lang Stadium": {
+  "article": "Al Lang Stadium",
+  "file": null
+ },
+ "Weidner Field": {
+  "article": "Weidner Field",
+  "file": null
+ },
+ "Southwest University Park": {
+  "article": "Southwest University Park",
+  "file": null
+ },
+ "Lexington SC Stadium": {
+  "article": "Lexington SC Stadium",
+  "file": null
+ },
+ "Cardinale Stadium": {
+  "article": "Cardinale Stadium",
+  "file": null
+ },
+ "Isotopes Park": {
+  "article": "Isotopes Park",
+  "file": null
+ },
+ "Championship Soccer Stadium": {
+  "article": "Championship Stadium",
+  "file": null
+ },
+ "Phoenix Rising Stadium": {
+  "article": "Phoenix Rising Stadium",
+  "file": null
+ },
+ "Heart Health Park": {
+  "article": "Heart Health Park",
+  "file": null
+ },
+ "Toyota Field": {
+  "article": "Toyota Field",
+  "file": null
+ },
+ "ONEOK Field": {
+  "article": "ONEOK Field",
+  "file": null
  }
 }
