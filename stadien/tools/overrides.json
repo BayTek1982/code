@@ -3166,5 +3166,458 @@
  },
  "Van Atatürk Stadyumu": {
   "article": "Van Atatürk Stadium"
+ },
+ "Yanmar Stadion": {
+  "article": "Yanmar  Stadium"
+ },
+ "Stadion De Vijverberg": {
+  "article": " Stadium De Vijverberg"
+ },
+ "Stadion De Vliert": {
+  "article": " Stadium De Vliert"
+ },
+ "M-Scores Stadion": {
+  "article": "M Scores  Stadium"
+ },
+ "Jan Louwers Stadion": {
+  "article": "Jan Louwers  Stadium"
+ },
+ "De Oude Meerdijk": {
+  "article": "De Oude Meerdijk"
+ },
+ "GS Staalwerken Stadion": {
+  "article": "GS Staalwerken  Stadium"
+ },
+ "Asito Stadion": {
+  "article": "Asito  Stadium"
+ },
+ "Stadion De Geusselt": {
+  "article": " Stadium De Geusselt"
+ },
+ "Rat Verlegh Stadion": {
+  "article": "Rat Verlegh Stadion"
+ },
+ "Mandemakers Stadion": {
+  "article": "Mandemakers  Stadium"
+ },
+ "Parkstad Limburg Stadion": {
+  "article": "Parkstad Limburg Stadion"
+ },
+ "Frans Heesenstadion": {
+  "article": "Frans Heesenstadion"
+ },
+ "GelreDome": {
+  "article": "GelreDome"
+ },
+ "Kras Stadion": {
+  "article": "Kras  Stadium"
+ },
+ "Covebo Stadion – De Koel": {
+  "article": "Covebo  Stadium – De Koel"
+ },
+ "Estádio Cidade de Coimbra": {
+  "article": "Estádio Cidade de Coimbra"
+ },
+ "Estádio do Clube Desportivo das Aves": {
+  "article": "Estádio do Clube Desportivo das Aves"
+ },
+ "Estádio Municipal de Amarante": {
+  "article": "Estádio Municipal de Amarante"
+ },
+ "Estádio Municipal Engenheiro Manuel Branco Teixeira": {
+  "article": "Estádio Municipal Engenheiro Manuel Branco Teixeira"
+ },
+ "Estádio de São Luís": {
+  "article": "Estádio de São Luís"
+ },
+ "Estádio Marcolino de Castro": {
+  "article": "Estádio Marcolino de Castro"
+ },
+ "Estádio Dr. Machado de Matos": {
+  "article": "Estádio Dr. Machado de Matos"
+ },
+ "Estádio do Mar": {
+  "article": "Estádio do Mar"
+ },
+ "Estádio do Lusitânia de Lourosa": {
+  "article": "Estádio do Lusitânia de Lourosa"
+ },
+ "Estádio Municipal 25 de Abril": {
+  "article": "Estádio Municipal 25 de Abril"
+ },
+ "Estádio Municipal de Portimão": {
+  "article": "Estádio Municipal de Portimão"
+ },
+ "Estádio João Cardoso": {
+  "article": "Estádio João Cardoso"
+ },
+ "Estádio Manuel Marques": {
+  "article": "Estádio Manuel Marques"
+ },
+ "Estádio Dr. Magalhães Pessoa": {
+  "article": "Estádio Dr. Magalhães Pessoa"
+ },
+ "Estádio do FC Vizela": {
+  "article": "Estádio do FC Vizela"
+ },
+ "Datenpol Arena": {
+  "article": "Datenpol Arena"
+ },
+ "Wörthersee Stadion": {
+  "article": "Wörthersee Stadion"
+ },
+ "Reichshofstadion": {
+  "article": "Reichshofstadion"
+ },
+ "Max-Aicher-Stadion": {
+  "article": "Max Aicher  Stadium"
+ },
+ "Naturarena Hohe Warte": {
+  "article": "Naturarena Hohe Warte"
+ },
+ "FAC-Platz": {
+  "article": "FAC Platz"
+ },
+ "Huber-Arena Wels": {
+  "article": "Huber Arena Wels"
+ },
+ "Franz-Fekete-Stadion": {
+  "article": "Franz Fekete  Stadium"
+ },
+ "EM-Stadion Wals-Siezenheim": {
+  "article": "EM  Stadium Wals Siezenheim"
+ },
+ "NV Arena": {
+  "article": "NV Arena"
+ },
+ "Ertl-Glas-Stadion": {
+  "article": "Ertl Glas  Stadium"
+ },
+ "ImmoAgentur Stadion": {
+  "article": "ImmoAgentur  Stadium"
+ },
+ "Stadion Brügglifeld": {
+  "article": "Stadion Brügglifeld"
+ },
+ "Stade de la Fontenette": {
+  "article": "Stade de la Fontenette"
+ },
+ "Stadion Kleinfeld": {
+  "article": " Stadium Kleinfeld"
+ },
+ "Stade Olympique de la Pontaise": {
+  "article": "Stade Olympique de la Pontaise"
+ },
+ "Stadion Grünfeld": {
+  "article": " Stadium Grünfeld"
+ },
+ "Stade de Colovray": {
+  "article": "Stade de Colovray"
+ },
+ "Lidl Arena": {
+  "article": "Lidl Arena"
+ },
+ "Stadion Schützenwiese": {
+  "article": "Stadion Schützenwiese"
+ },
+ "Stade de la Maladière": {
+  "article": "Stade de la Maladière"
+ },
+ "Stade Municipal Yverdon": {
+  "article": "Stade Municipal Yverdon"
+ },
+ "Gayfield Park": {
+  "article": "Gayfield Park"
+ },
+ "Somerset Park": {
+  "article": "Somerset Park"
+ },
+ "East End Park": {
+  "article": "East End Park"
+ },
+ "Cappielow": {
+  "article": "Cappielow Park"
+ },
+ "Caledonian Stadium": {
+  "article": "Caledonian Stadium"
+ },
+ "Almondvale Stadium": {
+  "article": "Almondvale Stadium"
+ },
+ "Firhill Stadium": {
+  "article": "Firhill Stadium"
+ },
+ "Lesser Hampden": {
+  "article": "Lesser Hampden"
+ },
+ "Stark’s Park": {
+  "article": "Stark's Park"
+ },
+ "Ochilview Park": {
+  "article": "Ochilview Park"
+ },
+ "Aalborg Portland Park": {
+  "article": "Aalborg Portland Park"
+ },
+ "Riisvangen Stadion": {
+  "article": "Riisvangen  Stadium"
+ },
+ "Gladsaxe Stadion": {
+  "article": "Gladsaxe Stadion"
+ },
+ "Blue Water Arena": {
+  "article": "Blue Water Arena"
+ },
+ "Monjasa Park": {
+  "article": "Monjasa Park"
+ },
+ "Helsingør Stadion": {
+  "article": "Helsingør  Stadium"
+ },
+ "DS Arena": {
+  "article": "DS Arena"
+ },
+ "Hvidovre Stadion": {
+  "article": "Hvidovre  Stadium"
+ },
+ "Autocentralen Park": {
+  "article": "Autocentralen Park"
+ },
+ "Capelli Sport Stadion": {
+  "article": "Capelli Sport  Stadium"
+ },
+ "Vejle Stadion": {
+  "article": "Vejle  Stadium"
+ },
+ "Hjørring Stadion": {
+  "article": "Hjørring  Stadium"
+ },
+ "Bryne Stadion": {
+  "article": "Bryne Stadion"
+ },
+ "XL-BYGG Sørvest Arena": {
+  "article": "XL BYGG Sørvest Arena"
+ },
+ "Haugesund Sparebank Arena": {
+  "article": "Haugesund Sparebank Arena"
+ },
+ "Høddvoll": {
+  "article": "Høddvoll"
+ },
+ "Gjemselund Stadion": {
+  "article": "Gjemselund  Stadium"
+ },
+ "Bislett Stadion": {
+  "article": "Bislett Stadium"
+ },
+ "Melløs Stadion": {
+  "article": "Melløs  Stadium"
+ },
+ "Skagerak Arena": {
+  "article": "Skagerak Arena"
+ },
+ "EXTRA Arena": {
+  "article": "EXTRA Arena"
+ },
+ "Nammo Stadion": {
+  "article": "Nammo  Stadium"
+ },
+ "Øster Hus Arena": {
+  "article": "Øster Hus Arena"
+ },
+ "Fosshaugane Campus": {
+  "article": "Fosshaugane Campus"
+ },
+ "Nadderud Stadion": {
+  "article": "Nadderud  Stadium"
+ },
+ "Strømmen Stadion": {
+  "article": "Strømmen  Stadium"
+ },
+ "Marienlyst Stadion": {
+  "article": "Marienlyst  Stadium"
+ },
+ "Åsane Arena": {
+  "article": "Åsane Arena"
+ },
+ "Falcon Alkoholfri Arena": {
+  "article": "Falcon Alkoholfri Arena"
+ },
+ "Idrottsparken Sundsvall": {
+  "article": "Idrottsparken (Sundsvall)"
+ },
+ "Olympia": {
+  "article": "Olympia (Helsingborg)"
+ },
+ "Idrottsparken Norrköping": {
+  "article": "Östgötaporten"
+ },
+ "Finnvedsvallen": {
+  "article": "Finnvedsvallen"
+ },
+ "Borlänge Energi Arena": {
+  "article": "Borlänge Energi Arena"
+ },
+ "Rimnersvallen": {
+  "article": "Rimnersvallen"
+ },
+ "Landskrona IP": {
+  "article": "Landskrona IP"
+ },
+ "Skarsjövallen": {
+  "article": "Skarsjövallen"
+ },
+ "Södertälje Fotbollsarena": {
+  "article": "Södertälje Fotbollsarena"
+ },
+ "Jernvallen": {
+  "article": "Jernvallen"
+ },
+ "Påskbergsvallen": {
+  "article": "Påskbergsvallen"
+ },
+ "Behrn Arena": {
+  "article": "Behrn Arena"
+ },
+ "Spiris Arena": {
+  "article": "Spiris Arena"
+ },
+ "Jämtkraft Arena": {
+  "article": "Jämtkraft Arena"
+ },
+ "GOSiR-Stadion Gdynia": {
+  "article": "GOSiR  Stadium Gdynia"
+ },
+ "Bruk-Bet-Stadion": {
+  "article": "Bruk Bet  Stadium"
+ },
+ "GOS-Stadion Głogów": {
+  "article": "GOS  Stadium Głogów"
+ },
+ "Polsat Plus Arena Gdańsk": {
+  "article": "Polsat Plus Arena Gdańsk"
+ },
+ "Stadion Władysława Króla": {
+  "article": "Stadion Miejski Łódzkiego Klubu Sportowego"
+ },
+ "Stadion Orła Białego": {
+  "article": "Stadion Miejski w Legnicy"
+ },
+ "Itaka Arena": {
+  "article": "Itaka Arena"
+ },
+ "BBOSiR-Stadion Bielsko-Biała": {
+  "article": "BBOSiR  Stadium Bielsko Biała"
+ },
+ "ROSRRiT-Stadion Siedlce": {
+  "article": "ROSRRiT  Stadium Siedlce"
+ },
+ "Stadion Polonii Bytom": {
+  "article": " Stadium Polonii Bytom"
+ },
+ "Stadion Kazimierza Sosnkowskiego": {
+  "article": " Stadium Kazimierza Sosnkowskiego"
+ },
+ "Stadion Puszczy Niepołomice": {
+  "article": " Stadium Puszczy Niepołomice"
+ },
+ "Schlesisches Stadion": {
+  "article": "Silesian Stadium"
+ },
+ "Stadion Grzegorza Laty": {
+  "article": "Stadion Miejski w Mielcu"
+ },
+ "Stadion Stali Rzeszów": {
+  "article": " Stadium Stali Rzeszów"
+ },
+ "Stadtstadion Skierniewice": {
+  "article": "Stadtstadion Skierniewice"
+ },
+ "Ogródek by TedGifted.com": {
+  "article": "Ogródek by TedGifted.com"
+ },
+ "Městský stadion Karviná": {
+  "article": "Městský stadion Karviná"
+ },
+ "Stadion Juliska": {
+  "article": "Stadion Juliska"
+ },
+ "Stadion v Kvapilově ulici": {
+  "article": " Stadium v Kvapilově ulici"
+ },
+ "Městský stadion Ústí nad Labem": {
+  "article": "Městský stadion Ústí nad Labem"
+ },
+ "Na Litavce": {
+  "article": "Na Litavce"
+ },
+ "Stadion v Městských sadech": {
+  "article": " Stadium v Městských sadech"
+ },
+ "FK-Viktoria-Stadion": {
+  "article": "FK Viktoria  Stadium"
+ },
+ "Stadion Kollárova ulice": {
+  "article": " Stadium Kollárova ulice"
+ },
+ "Stadion Jožky Silného": {
+  "article": " Stadium Jožky Silného"
+ },
+ "Stadion Za Místním nádražím": {
+  "article": " Stadium Za Místním nádražím"
+ },
+ "Stadion v Jiráskově ulici": {
+  "article": " Stadium v Jiráskově ulici"
+ },
+ "Stadion Františka Kloze": {
+  "article": " Stadium Františka Kloze"
+ },
+ "Městský stadion u Ploučnice": {
+  "article": "Městský stadion u Ploučnice"
+ },
+ "Stadion Rudolfa Labaje": {
+  "article": " Stadium Rudolfa Labaje"
+ },
+ "AEL FC Arena": {
+  "article": "AEL FC Arena"
+ },
+ "Karditsa Municipal Stadium": {
+  "article": "Karditsa Municipal Stadium"
+ },
+ "Kalamaria Stadium": {
+  "article": "Kalamaria Stadium"
+ },
+ "Theodoros-Kolokotronis-Stadion Tripoli": {
+  "article": "Theodoros Kolokotronis  Stadium Tripoli"
+ },
+ "Grigoris-Lamprakis-Stadion": {
+  "article": "Grigoris Lamprakis  Stadium"
+ },
+ "Ermoupoli Municipal Stadium": {
+  "article": "Ermoupoli Municipal Stadium"
+ },
+ "Municipal Stadium of Markopoulo": {
+  "article": "Municipal Stadium of Markopoulo"
+ },
+ "Chrysoupoli Municipal Stadium": {
+  "article": "Chrysoupoli Municipal Stadium"
+ },
+ "Pantelis-Magoulas-Stadion": {
+  "article": "Pantelis Magoulas  Stadium"
+ },
+ "Nea-Smyrni-Stadion": {
+  "article": "Nea Smyrni Stadium"
+ },
+ "Serres Municipal Stadium": {
+  "article": "Serres Municipal Stadium"
+ },
+ "Komotini Municipal Stadium": {
+  "article": "Komotini Municipal Stadium"
+ },
+ "Pyrgos Municipal Stadium": {
+  "article": "Pyrgos Municipal Stadium"
+ },
+ "Zakynthos Municipal Stadium": {
+  "article": "Zakynthos Municipal Stadium"
  }
 }
