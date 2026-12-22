@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kompass Verkehr</title>
+<meta name="description" content="Aktuelle Staus, Sperrungen und Baustellen auf deutschen Autobahnen.">
+<style>
+:root{color-scheme:dark;--bg:#0b0f14;--card:#131a22;--card2:#1a232d;--line:#27333f;--ink:#e8eef4;--dim:#9aa9b8;--land:#18222c;--coast:#354553;
+--stau:#ff6b5e;--unfall:#ffb020;--sperr:#c79bff;--bau:#4fb3ff;--info:#8fa3b5;--ok:#3ddc97}
+:root[data-theme=light]{color-scheme:light;--bg:#f3f5f7;--card:#fff;--card2:#e9edf1;--line:#d3dae1;--ink:#121a22;--dim:#53626f;--land:#fff;--coast:#a9b6c2;
+--stau:#c9281b;--unfall:#965a00;--sperr:#7439c4;--bau:#0a66b0;--info:#53626f;--ok:#0b7a4b}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,.num,.road{font-family:ui-monospace,"JetBrains Mono","SF Mono",Menlo,Consolas,monospace;margin:0;line-height:1.15}
+h1{font-size:22px}h2{font-size:18px}
+button,select{font:inherit;color:inherit;background:var(--card2);border:1px solid var(--line);border-radius:12px;min-height:44px;padding:0 14px;cursor:pointer}
+button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid var(--bau);outline-offset:2px}
+.wrap{max-width:1240px;margin:auto;padding:16px}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.dim{color:var(--dim);font-size:14px}
+.bar{height:4px;margin:12px 0;border-radius:4px;overflow:hidden;background:var(--card2)}
+.bar i{display:block;height:100%;width:0;background:var(--ok);transition:width .2s}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px}
+.tile .num{display:block;font-size:clamp(20px,5.6vw,38px);font-weight:700;white-space:nowrap}
+.main{display:grid;gap:16px}
+.map{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px}
+.map svg{display:block;width:100%;height:min(44vh,420px)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;justify-content:center;font-size:13px;color:var(--dim)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;background:var(--c)}
+.land{fill:var(--land);stroke:var(--coast);stroke-width:1.5}
+.city{fill:var(--dim);font-size:15px}
+.ln{fill:none;stroke:var(--c);stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.dot{fill:var(--c);stroke:var(--bg);stroke-width:2;cursor:pointer}
+.dot.on{stroke:var(--ink);stroke-width:4}
+.stau{--c:var(--stau)}.unfall{--c:var(--unfall)}.sperr{--c:var(--sperr)}.bau{--c:var(--bau)}.info{--c:var(--info)}
+.ctl{margin-bottom:12px}
+#list{display:grid;gap:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;scroll-margin:16px}
+details.on{border-color:var(--ink)}
+summary{list-style:none;cursor:pointer;padding:14px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 12px;align-items:start}
+summary::-webkit-details-marker{display:none}
+.road{background:var(--c);color:var(--bg);border-radius:8px;padding:5px 8px;font-weight:700;font-size:15px}
+.t{font-weight:600;overflow-wrap:anywhere}
+.k{color:var(--c);font-size:14px;font-weight:600}
+.d{font-size:20px;font-weight:700;color:var(--c);white-space:nowrap}
+.body{padding:0 14px 14px;font-size:15px;overflow-wrap:anywhere}
+.body p{margin:0 0 8px}
+a{color:var(--bau)}
+.msg{background:var(--card);border:1px dashed var(--line);border-radius:16px;padding:20px}
+.warn{color:var(--unfall);font-size:14px;margin:8px 0}
+footer{margin-top:24px}
+@media(min-width:860px){.main{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start}.map{position:sticky;top:16px}.map svg{height:min(72vh,680px)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div><h1>Kompass Verkehr</h1><div class="dim" id="stand" role="status">Lade Daten …</div></div>
+  <div class="row"><button id="reload">Aktualisieren</button><button id="theme"></button></div>
+</header>
+<div class="bar"><i id="prog"></i></div>
+<div class="row">
+  <label for="road" class="dim">Ansicht</label>
+  <select id="road"><option value="">Ganz Deutschland</option></select>
+  <button id="fav" aria-pressed="false" hidden>☆ Merken</button>
+  <span class="row" id="favs"></span>
+</div>
+<div class="warn" id="err" role="alert" hidden></div>
+<section class="tiles" id="tiles" aria-label="Überblick"></section>
+<div class="main">
+  <section class="map" aria-label="Karte">
+    <svg id="map" viewBox="-10 -10 605 810" role="img" aria-label="Deutschlandkarte mit den Meldungen aus der Liste"></svg>
+    <div class="legend"><span class="stau"><i></i>Stau</span><span class="unfall"><i></i>Unfall</span><span class="sperr"><i></i>Sperrung</span><span class="bau"><i></i>Baustelle</span><span class="info"><i></i>Sonstiges</span></div>
+  </section>
+  <section aria-label="Meldungen">
+    <div class="row ctl" id="kinds"></div>
+    <div class="row ctl" id="roadctl" hidden>
+      <select id="dir" aria-label="Fahrtrichtung"></select>
+      <button id="plan" aria-pressed="false">Auch geplante</button>
+    </div>
+    <div id="list"></div>
+  </section>
+</div>
+<footer class="dim">Daten: Autobahn GmbH des Bundes, nur Autobahnen. Alle Angaben ohne Gewähr. Bitte nicht während der Fahrt bedienen.</footer>
+</div>
+<script>
+{
+const API='https://verkehr.autobahn.de/o/autobahn/', EVERY=5*60e3;
+const LAND=[[[13.82,48.77],[13.78,48.72],[13.82,48.7],[13.8,48.6],[13.72,48.52],[13.62,48.57],[13.46,48.57],[13.44,48.43],[13.4,48.38],[13.28,48.31],[13.03,48.26],[12.86,48.2],[12.74,48.11],[12.75,48.07],[12.99,47.85],[12.89,47.72],[13.02,47.71],[13.07,47.66],[13.03,47.54],[13.04,47.49],[13,47.47],[12.93,47.47],[12.78,47.55],[12.79,47.6],[12.81,47.61],[12.75,47.65],[12.76,47.67],[12.65,47.68],[12.5,47.63],[12.43,47.69],[12.24,47.68],[12.24,47.73],[12.18,47.71],[12.21,47.64],[12.17,47.6],[11.94,47.61],[11.82,47.57],[11.62,47.59],[11.55,47.51],[11.41,47.51],[11.37,47.47],[11.39,47.44],[11.24,47.39],[11.19,47.43],[11.08,47.39],[10.98,47.39],[10.96,47.43],[10.85,47.49],[10.89,47.52],[10.87,47.53],[10.76,47.51],[10.61,47.56],[10.48,47.53],[10.45,47.55],[10.46,47.58],[10.43,47.58],[10.42,47.49],[10.45,47.46],[10.43,47.4],[10.31,47.3],[10.16,47.27],[10.21,47.37],[10.08,47.36],[10.05,47.41],[10.08,47.43],[10.02,47.49],[9.98,47.48],[9.95,47.54],[9.83,47.53],[9.77,47.59],[9.7,47.53],[9.61,47.52],[9.18,47.67],[8.88,47.66],[8.8,47.72],[8.72,47.69],[8.71,47.76],[8.65,47.79],[8.62,47.76],[8.58,47.8],[8.46,47.76],[8.39,47.69],[8.39,47.67],[8.46,47.64],[8.61,47.66],[8.57,47.59],[8.49,47.62],[8.45,47.58],[8.35,47.58],[8.23,47.62],[8.04,47.56],[7.91,47.56],[7.9,47.59],[7.82,47.59],[7.77,47.56],[7.61,47.56],[7.66,47.6],[7.59,47.58],[7.51,47.71],[7.54,47.73],[7.53,47.78],[7.56,47.88],[7.62,47.97],[7.58,48.05],[7.58,48.11],[7.69,48.25],[7.7,48.31],[7.75,48.34],[7.74,48.41],[7.77,48.49],[7.81,48.52],[7.81,48.61],[7.96,48.72],[7.97,48.76],[8.09,48.81],[8.2,48.96],[7.93,49.04],[7.63,49.04],[7.51,49.09],[7.48,49.15],[7.41,49.17],[7.27,49.1],[7.09,49.14],[7.04,49.11],[7.01,49.18],[6.91,49.21],[6.83,49.21],[6.82,49.15],[6.71,49.16],[6.7,49.21],[6.68,49.21],[6.64,49.27],[6.56,49.33],[6.58,49.36],[6.51,49.43],[6.4,49.47],[6.35,49.46],[6.36,49.58],[6.42,49.67],[6.49,49.7],[6.5,49.8],[6.3,49.84],[6.16,49.94],[6.1,50.05],[6.12,50.16],[6.17,50.18],[6.15,50.21],[6.37,50.33],[6.34,50.37],[6.34,50.48],[6.21,50.49],[6.17,50.52],[6.16,50.54],[6.25,50.61],[6.16,50.62],[6.08,50.71],[6.01,50.71],[5.97,50.79],[6.06,50.85],[6.06,50.91],[6,50.93],[6,50.97],[5.87,50.97],[5.85,51.04],[5.94,51.03],[6.15,51.15],[6.13,51.16],[6.16,51.18],[6.06,51.17],[6.06,51.21],[6.21,51.39],[6.19,51.51],[6.09,51.6],[6.1,51.64],[6.03,51.66],[6.01,51.72],[5.94,51.73],[5.96,51.78],[5.93,51.82],[6.08,51.85],[6.16,51.84],[6.09,51.89],[6.13,51.9],[6.35,51.82],[6.38,51.83],[6.38,51.86],[6.46,51.85],[6.74,51.91],[6.81,51.97],[6.68,52.03],[6.68,52.06],[6.83,52.11],[7.03,52.24],[7.01,52.29],[7.05,52.37],[6.98,52.45],[6.9,52.43],[6.74,52.45],[6.69,52.47],[6.67,52.54],[6.74,52.56],[6.71,52.58],[6.7,52.62],[6.74,52.64],[7.02,52.63],[7.06,52.82],[7.18,52.97],[7.19,53.24],[7.27,53.32],[7.37,53.3],[7.3,53.33],[7.08,53.34],[7.02,53.38],[7.05,53.51],[7.14,53.54],[7.09,53.59],[7.23,53.67],[7.95,53.72],[8.03,53.71],[8.05,53.64],[8.17,53.55],[8.16,53.53],[8.06,53.5],[8.08,53.47],[8.21,53.41],[8.26,53.41],[8.31,53.47],[8.32,53.51],[8.29,53.53],[8.23,53.53],[8.27,53.61],[8.33,53.62],[8.39,53.58],[8.55,53.54],[8.49,53.49],[8.51,53.36],[8.5,53.47],[8.57,53.55],[8.48,53.68],[8.59,53.87],[8.67,53.89],[8.86,53.83],[9.21,53.87],[9.28,53.86],[9.58,53.59],[9.83,53.54],[9.55,53.63],[9.53,53.71],[9.44,53.75],[9.39,53.83],[9.22,53.89],[8.98,53.9],[8.92,53.94],[8.83,54.04],[9,54.03],[9.02,54.1],[8.98,54.15],[8.86,54.12],[8.81,54.18],[8.84,54.26],[8.92,54.27],[8.96,54.32],[8.68,54.27],[8.62,54.29],[8.6,54.34],[8.7,54.36],[8.63,54.37],[8.65,54.41],[8.89,54.42],[9.01,54.47],[9.01,54.51],[8.89,54.6],[8.83,54.6],[8.85,54.62],[8.82,54.67],[8.69,54.74],[8.64,54.84],[8.66,54.9],[8.83,54.91],[9.2,54.85],[9.24,54.8],[9.45,54.81],[9.58,54.87],[9.58,54.83],[9.74,54.81],[9.82,54.76],[9.89,54.77],[9.89,54.79],[9.95,54.78],[10.02,54.7],[9.93,54.67],[10.04,54.67],[10.03,54.56],[9.97,54.51],[9.84,54.48],[10.14,54.49],[10.2,54.46],[10.18,54.45],[10.19,54.4],[10.14,54.37],[10.14,54.32],[10.23,54.42],[10.32,54.44],[10.73,54.31],[10.94,54.38],[11.14,54.39],[11.07,54.36],[11.09,54.28],[11.07,54.18],[10.89,54.1],[10.81,54.1],[10.75,54.05],[10.78,54.01],[10.87,54],[10.9,53.96],[11.18,54.02],[11.24,53.98],[11.26,53.94],[11.33,53.96],[11.46,53.91],[11.52,54.04],[11.57,54.04],[11.69,54.15],[12.09,54.19],[12.09,54.11],[12.12,54.1],[12.09,54.15],[12.14,54.18],[12.11,54.18],[12.34,54.3],[12.53,54.49],[12.59,54.45],[12.92,54.43],[12.62,54.42],[12.58,54.41],[12.59,54.39],[12.53,54.37],[12.44,54.39],[12.43,54.35],[12.4,54.35],[12.36,54.31],[12.37,54.27],[12.41,54.25],[12.46,54.26],[12.42,54.28],[12.56,54.36],[12.54,54.37],[12.62,54.37],[12.71,54.41],[12.68,54.37],[12.71,54.4],[12.85,54.36],[13.01,54.44],[13.1,54.37],[13.08,54.35],[13.11,54.28],[13.29,54.23],[13.35,54.18],[13.32,54.17],[13.4,54.17],[13.38,54.15],[13.42,54.15],[13.48,54.09],[13.51,54.1],[13.48,54.12],[13.71,54.17],[13.7,54.15],[13.81,54.1],[13.75,54.04],[13.91,53.93],[13.82,53.88],[13.82,53.85],[14.04,53.75],[14.27,53.75],[14.21,53.71],[14.27,53.7],[14.3,53.51],[14.36,53.44],[14.4,53.28],[14.44,53.25],[14.38,53.19],[14.39,53.13],[14.34,53.05],[14.14,52.96],[14.16,52.9],[14.12,52.85],[14.38,52.74],[14.43,52.69],[14.64,52.58],[14.61,52.52],[14.63,52.5],[14.54,52.42],[14.55,52.38],[14.59,52.29],[14.71,52.24],[14.69,52.12],[14.76,52.08],[14.7,52],[14.69,51.91],[14.6,51.84],[14.59,51.8],[14.64,51.77],[14.65,51.72],[14.73,51.66],[14.74,51.61],[14.71,51.53],[14.96,51.43],[14.96,51.33],[15.02,51.27],[14.98,51.12],[14.78,50.81],[14.61,50.85],[14.63,50.92],[14.55,50.91],[14.57,50.98],[14.48,51.04],[14.4,51.01],[14.29,51.04],[14.24,50.98],[14.38,50.92],[14.35,50.88],[14.23,50.88],[14.03,50.8],[13.89,50.78],[13.88,50.74],[13.83,50.72],[13.56,50.71],[13.45,50.6],[13.37,50.63],[13.29,50.57],[13.23,50.58],[13.16,50.5],[13.01,50.49],[13,50.43],[12.95,50.4],[12.82,50.44],[12.69,50.39],[12.51,50.39],[12.34,50.26],[12.3,50.16],[12.23,50.24],[12.24,50.25],[12.18,50.27],[12.17,50.3],[12.08,50.32],[12.11,50.28],[12.08,50.24],[12.18,50.17],[12.19,50.1],[12.25,50.04],[12.45,49.98],[12.46,49.93],[12.52,49.91],[12.45,49.78],[12.38,49.74],[12.5,49.67],[12.5,49.62],[12.62,49.51],[12.65,49.43],[12.78,49.33],[12.89,49.34],[13,49.3],[13.18,49.12],[13.3,49.09],[13.37,49.04],[13.4,48.98],[13.46,48.95],[13.52,48.97],[13.61,48.95],[13.62,48.91],[13.73,48.87],[13.82,48.77]],[[14.21,53.94],[14.18,53.91],[14.2,53.88],[13.84,53.85],[13.82,53.86],[13.93,53.9],[13.91,54],[13.97,53.99],[13.96,53.94],[13.99,53.96],[14.05,53.94],[14.05,54],[13.94,54.07],[13.89,54.01],[13.85,54],[13.86,54.05],[13.78,54.02],[13.82,54.1],[13.75,54.15],[13.82,54.17],[13.85,54.12],[14.02,54.06],[14.21,53.94]],[[11.37,53.98],[11.43,54.02],[11.5,54.02],[11.46,53.96],[11.45,54],[11.42,53.97],[11.37,53.98]],[[11.26,54.48],[11.31,54.41],[11.11,54.41],[11.1,54.45],[11.01,54.46],[11.03,54.51],[11.12,54.54],[11.26,54.48]],[[13.7,54.39],[13.76,54.35],[13.72,54.28],[13.69,54.28],[13.71,54.3],[13.65,54.3],[13.71,54.33],[13.62,54.32],[13.69,54.35],[13.5,54.35],[13.36,54.27],[13.35,54.25],[13.42,54.27],[13.41,54.23],[13.31,54.25],[13.34,54.28],[13.27,54.26],[13.2,54.3],[13.15,54.29],[13.18,54.31],[13.12,54.34],[13.15,54.38],[13.27,54.39],[13.21,54.43],[13.16,54.43],[13.27,54.48],[13.14,54.54],[13.24,54.56],[13.3,54.52],[13.3,54.55],[13.37,54.59],[13.35,54.52],[13.38,54.53],[13.38,54.57],[13.43,54.49],[13.51,54.49],[13.5,54.56],[13.52,54.57],[13.44,54.56],[13.37,54.61],[13.25,54.57],[13.29,54.64],[13.22,54.63],[13.23,54.65],[13.39,54.69],[13.44,54.68],[13.38,54.64],[13.43,54.59],[13.67,54.57],[13.68,54.54],[13.57,54.47],[13.61,54.41],[13.7,54.39]],[[8.36,54.95],[8.35,54.91],[8.39,54.89],[8.65,54.89],[8.34,54.88],[8.3,54.86],[8.29,54.74],[8.3,54.91],[8.38,55.03],[8.42,55.07],[8.46,55.05],[8.39,55.04],[8.43,55.03],[8.36,54.99],[8.36,54.95]]];
+const CITIES=[['Hamburg',10,53.55],['Berlin',13.4,52.52],['Köln',6.96,50.94],['Frankfurt',8.68,50.11],['München',11.58,48.14],['Stuttgart',9.18,48.78],['Leipzig',12.37,51.34],['Hannover',9.73,52.37]];
+const KIND={stau:'Stau',unfall:'Unfall',sperr:'Sperrung',bau:'Baustelle',info:'Sonstiges'}, PL={stau:'Staus',unfall:'Unfälle',sperr:'Sperrungen',bau:'Baustellen',info:'Sonstiges'};
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const store={get(k,d){try{return JSON.parse(localStorage.getItem('verkehr.'+k))??d}catch{return d}},set(k,v){try{localStorage.setItem('verkehr.'+k,JSON.stringify(v))}catch{}}};
+
+let roads=[], items=[], road=store.get('road',''), favs=store.get('favs',[]), kind='', dir='', plan=false, sel='', missing=[], loadedAt=0, ctrl=null;
+const open=new Set();
+
+/* ---------- Daten ---------- */
+async function get(path,signal){
+  const r=await fetch(API+path,{signal:AbortSignal.any?AbortSignal.any([signal,AbortSignal.timeout(20000)]):signal});
+  if(!r.ok) throw new Error('HTTP '+r.status);
+  return r.json();
+}
+function norm(x,service,rd){
+  // „seit …, 09:46“ steht in der Quelle in UTC und widerspricht der Zeile „Beginn“ – deshalb entfernen
+  const desc=(x.description||[]).map(s=>String(s).trim().replace(/, seit \d\d\.\d\d\.\d{4}, \d\d:\d\d/,''));
+  const text=desc.join('\n'), delay=Number(x.delayTimeValue)||0;
+  let k='info';
+  if(service==='roadworks') k='bau';
+  else if(service==='closure'||x.isBlocked==='true') k='sperr';
+  else if(/unfall/i.test(text)) k='unfall';
+  else if(delay||x.abnormalTrafficType) k='stau';
+  const title=String(x.title||'').replace(/^A\d+[a-z]?\s*\|\s*/,'');
+  const geo=(x.geometry?.type==='LineString'?[x.geometry.coordinates]:x.geometry?.type==='MultiLineString'?x.geometry.coordinates:[]);
+  const events=desc.filter(s=>s.startsWith('- ')&&!/Reisezeitverlust|Durchschnitts/.test(s)).map(s=>s.slice(2));
+  return {id:x.identifier,road:rd,k,title,dir:String(x.subtitle||'').trim().replace(/\s*->\s*/g,' → '),desc,delay,speed:Number(x.averageSpeed)||0,
+    trend:/\((abnehmend|zunehmend)\)/.exec(text)?.[1]||'',future:x.future===true,geo,lat:+x.coordinate?.lat,lon:+x.coordinate?.long,events};
+}
+async function load(){
+  ctrl?.abort(); const c=ctrl=new AbortController(), forRoad=road;
+  $('reload').disabled=true; $('err').hidden=true; $('prog').style.width='3%';
+  try{
+    if(!roads.length){ roads=(await get('',c.signal)).roads.map(r=>r.trim()); fillRoads(); }
+    const jobs=forRoad?['warning','closure','roadworks'].map(s=>[forRoad,s]):roads.map(r=>[r,'warning']);
+    const out=[], bad=[]; let done=0, next=0;
+    await Promise.all(Array.from({length:8},async()=>{
+      while(next<jobs.length){
+        const [r,s]=jobs[next++];
+        try{ for(const x of (await get(encodeURIComponent(r)+'/services/'+s,c.signal))[s]||[]) out.push(norm(x,s,r)); }
+        catch(e){ if(c.signal.aborted) throw e; bad.push(forRoad?({warning:'Warnungen',closure:'Sperrungen',roadworks:'Baustellen'})[s]:r); }
+        if(c===ctrl) $('prog').style.width=100*++done/jobs.length+'%';
+      }
+    }));
+    if(bad.length===jobs.length) throw new Error('keine Antwort');
+    items=[...new Map(out.map(x=>[x.id,x])).values()];
+    loadedAt=Date.now(); missing=bad;
+    if(bad.length){ $('err').textContent='Unvollständig, keine Antwort für: '+bad.join(', '); $('err').hidden=false; }
+  }catch(e){
+    if(c!==ctrl) return;
+    $('err').textContent='Die Verkehrsdaten konnten nicht geladen werden ('+e.message+'). '+(loadedAt?'Angezeigt wird der letzte Stand.':'Bitte Internetverbindung prüfen und „Aktualisieren“ antippen.');
+    $('err').hidden=false;
+  }
+  if(c!==ctrl) return;
+  $('reload').disabled=false; $('prog').style.width='0'; render();
+}
+
+/* ---------- Anzeige ---------- */
+const X=l=>(l-5.8)*62.66, Y=b=>(55.1-b)*100;
+const path=p=>p.map((q,i)=>(i?'L':'M')+X(+q[0]).toFixed(1)+' '+Y(+q[1]).toFixed(1)).join('');
+const time=m=>m>=60?Math.floor(m/60)+' h '+m%60+' min':m+' min';
+const plain=()=>items.filter(x=>plan||!x.future);
+function shown(){
+  return plain().filter(x=>(!kind||x.k===kind)&&(!dir||x.dir===dir))
+    .sort((a,b)=>b.delay-a.delay||a.future-b.future||Object.keys(KIND).indexOf(a.k)-Object.keys(KIND).indexOf(b.k)||a.road.localeCompare(b.road,'de',{numeric:true}));
+}
+function fillRoads(){
+  $('road').innerHTML='<option value="">Ganz Deutschland</option>'+roads.map(r=>`<option>${esc(r)}</option>`).join('');
+  if(!roads.includes(road)) road=''; $('road').value=road;
+}
+function render(){
+  const all=plain(), list=shown(), slow=all.filter(x=>x.delay), max=Math.max(0,...slow.map(x=>x.delay));
+  $('stand').textContent=loadedAt?'Stand '+new Date(loadedAt).toLocaleTimeString('de-DE',{hour:'2-digit',minute:'2-digit'})+' Uhr':'Keine Daten geladen';
+  $('fav').hidden=!road; const isF=favs.includes(road);
+  $('fav').textContent=isF?'★ Gemerkt':'☆ Merken'; $('fav').setAttribute('aria-pressed',isF);
+  $('favs').innerHTML=favs.map(r=>`<button data-r="${esc(r)}" aria-pressed="${r===road}">${esc(r)}</button>`).join('');
+  const n=k=>all.filter(x=>x.k===k).length;
+  const num=(s,v)=>missing.includes(s)?'–':v; // Teilabfrage ausgefallen: Zahl unbekannt, nicht 0
+  const tiles=road?[[num('Warnungen',n('stau')+n('unfall')),'Staus und Unfälle'],[num('Sperrungen',n('sperr')),'Sperrungen'],[num('Baustellen',n('bau')),'Baustellen']]
+                  :[[all.length,'Meldungen'],[slow.length,'mit Zeitverlust'],[max?time(max):'–','größter Zeitverlust']];
+  $('tiles').innerHTML=loadedAt?tiles.map(t=>`<div class="tile"><span class="num">${t[0]}</span><span class="dim">${t[1]}</span></div>`).join(''):'';
+  $('kinds').innerHTML=[['','Alle',all.length],...Object.keys(KIND).map(k=>[k,PL[k],n(k)])].filter(t=>!t[0]||t[2]||t[0]===kind)
+    .map(t=>`<button data-k="${t[0]}" aria-pressed="${kind===t[0]}">${t[1]} ${t[2]}</button>`).join('');
+  $('roadctl').hidden=!road; $('plan').setAttribute('aria-pressed',plan);
+  const dirs=[...new Set(items.filter(x=>x.dir.includes('→')).map(x=>x.dir))].sort();
+  if(dir&&!dirs.includes(dir)) dirs.push(dir);
+  $('dir').innerHTML='<option value="">Beide Richtungen</option>'+dirs.map(d=>`<option${d===dir?' selected':''}>${esc(d)}</option>`).join('');
+  $('list').innerHTML=list.map(card).join('')||(loadedAt?`<div class="msg">Keine Meldungen${kind||dir?' für diese Auswahl':road?' auf der '+esc(road):''}.</div>`:'');
+  drawMap(list);
+}
+function card(x){
+  const label=KIND[x.k]+(x.future?' (geplant)':'');
+  const extra=[...x.events.filter(e=>e.toLowerCase()!==KIND[x.k].toLowerCase()),x.speed?'Ø '+x.speed+' km/h':''].filter(Boolean).join(', ');
+  const named=x.title&&x.title!=='Verkehrsmeldung'||!x.dir;
+  const pos=isFinite(x.lat)&&isFinite(x.lon);
+  return `<details class="${x.k}${x.id===sel?' on':''}" data-id="${esc(x.id)}"${open.has(x.id)?' open':''}><summary>
+<span class="road">${esc(x.road)}</span><span><span class="t">${esc(named?x.title:x.dir)}</span><br>${named?`<span class="dim">${esc(x.dir)}</span><br>`:''}<span class="k">${label}</span>${extra?` <span class="dim">${esc(extra)}</span>`:''}</span>
+<span class="d num">${x.delay?'+'+time(x.delay):''}${x.trend?`<span class="dim" style="display:block;font-weight:400;font-size:13px">${x.trend}</span>`:''}</span></summary>
+<div class="body">${x.desc.join('\n').split(/\n\s*\n/).filter(s=>s.trim()).map(p=>`<p>${esc(p.trim()).replace(/\n/g,'<br>')}</p>`).join('')}
+${pos?`<a target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=${x.lat},${x.lon}">In Google Maps öffnen</a>`:''}</div></details>`;
+}
+function drawMap(list){
+  const pts=list.filter(x=>isFinite(x.lat)&&isFinite(x.lon)).reverse();
+  $('map').innerHTML=`<path class="land" d="${LAND.map(p=>path(p)+'Z').join('')}"/>`
+   +pts.map(x=>x.geo.map(g=>`<path class="ln ${x.k}" d="${path(g)}"/>`).join('')).join('')
+   +CITIES.map(c=>`<circle cx="${X(c[1])}" cy="${Y(c[2])}" r="2.5" fill="var(--dim)"/><text class="city" x="${X(c[1])+6}" y="${Y(c[2])+5}">${c[0]}</text>`).join('')
+   +pts.map(x=>`<circle class="dot ${x.k}${x.id===sel?' on':''}" data-id="${esc(x.id)}" cx="${X(x.lon).toFixed(1)}" cy="${Y(x.lat).toFixed(1)}" r="${road&&x.k==='bau'?6:Math.min(18,8+x.delay/4)}"><title>${esc(x.road+' '+x.title)}</title></circle>`).join('');
+}
+function mark(id){
+  sel=id;
+  document.querySelectorAll('[data-id]').forEach(e=>e.classList.toggle('on',e.dataset.id===id));
+}
+
+/* ---------- Bedienung ---------- */
+function go(r){ if(r===road) return; road=r; store.set('road',r); $('road').value=r; items=[]; missing=[]; loadedAt=0; kind=dir=sel=''; open.clear(); render(); $('stand').textContent='Lade Daten …'; load(); }
+$('road').onchange=e=>go(e.target.value);
+$('favs').onclick=e=>{const b=e.target.closest('button'); if(b) go(b.dataset.r===road?'':b.dataset.r)};
+$('fav').onclick=()=>{favs=favs.includes(road)?favs.filter(r=>r!==road):[...favs,road]; store.set('favs',favs); render()};
+$('kinds').onclick=e=>{const b=e.target.closest('button'); if(b){kind=b.dataset.k; render()}};
+$('dir').onchange=e=>{dir=e.target.value; render()};
+$('plan').onclick=()=>{plan=!plan; render()};
+$('reload').onclick=load;
+$('list').addEventListener('toggle',e=>{const id=e.target.dataset?.id; if(!id) return; if(e.target.open) open.add(id); else open.delete(id)},true);
+$('list').addEventListener('click',e=>{if(e.target.closest('summary')) mark(e.target.closest('details').dataset.id)});
+$('map').onclick=e=>{const id=e.target.dataset?.id; if(!id) return; mark(id);
+  const d=[...$('list').children].find(x=>x.dataset.id===id); if(d){d.open=true; d.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}};
+
+const MODES={dark:'☾ Dunkel',light:'☀ Hell',auto:'◐ Auto'}, sys=matchMedia('(prefers-color-scheme:light)');
+let mode=store.get('theme','dark'); if(!MODES[mode]) mode='dark';
+function theme(){ document.documentElement.dataset.theme=mode==='auto'?(sys.matches?'light':'dark'):mode; $('theme').textContent=MODES[mode]; $('theme').setAttribute('aria-label','Farbschema: '+MODES[mode].slice(2)); }
+$('theme').onclick=()=>{const m=Object.keys(MODES); mode=m[(m.indexOf(mode)+1)%3]; store.set('theme',mode); theme()};
+sys.addEventListener('change',theme); theme();
+
+// Alle 5 Minuten neu laden, aber nur solange die Seite sichtbar ist
+const tick=()=>{ if(!document.hidden&&loadedAt&&!$('reload').disabled&&Date.now()-loadedAt>=EVERY) load(); };
+setInterval(tick,20000); document.addEventListener('visibilitychange',tick);
+load();
+}
+</script>
+</body>
+</html>
