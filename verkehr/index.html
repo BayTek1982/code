@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kompass Verkehr</title>
 <meta name="description" content="Aktuelle Staus, Sperrungen und Baustellen auf deutschen Autobahnen.">
+<meta name="theme-color" content="#0b0f14">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-180.png">
 <style>
 :root{color-scheme:dark;--bg:#0b0f14;--card:#131a22;--card2:#1a232d;--line:#27333f;--ink:#e8eef4;--dim:#9aa9b8;--land:#18222c;--coast:#354553;
 --stau:#ff6b5e;--unfall:#ffb020;--sperr:#c79bff;--bau:#4fb3ff;--info:#8fa3b5;--ok:#3ddc97}
@@ -232,6 +236,7 @@ sys.addEventListener('change',theme); theme();
 const tick=()=>{ if(!document.hidden&&loadedAt&&!$('reload').disabled&&Date.now()-loadedAt>=EVERY) load(); };
 setInterval(tick,20000); document.addEventListener('visibilitychange',tick);
 load();
+if(location.protocol==='https:'||location.hostname==='localhost') navigator.serviceWorker?.register('sw.js').catch(()=>{});
 }
 </script>
 </body>

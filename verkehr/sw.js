@@ -1,0 +1,15 @@
+// Nur die App selbst wird für den Offline-Start gespeichert. Verkehrsdaten kommen immer frisch aus dem Netz.
+const CACHE = 'verkehr-1', FILES = ['./', 'manifest.json', 'icon-192.png', 'icon-512.png'];
+self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES))); });
+self.addEventListener('activate', e => e.waitUntil((async () => {
+  for (const k of await caches.keys()) if (k !== CACHE) await caches.delete(k);
+  await self.clients.claim();
+})()));
+self.addEventListener('fetch', e => {
+  if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;
+  e.respondWith((async () => {
+    const c = await caches.open(CACHE);
+    try { const r = await fetch(e.request); if (r.ok) c.put(e.request, r.clone()); return r; }
+    catch { return (await c.match(e.request, {ignoreSearch: true})) || Response.error(); }
+  })());
+});
