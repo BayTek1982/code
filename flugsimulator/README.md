@@ -33,20 +33,29 @@ Außerdem wählbar: **Ganzer Flug** (Start bis Landung, ca. 8 Minuten) oder **Nu
 
 Die Landschaft wird beim Start berechnet (Gelände, Felder, Wälder, Orte, Straßen) – es werden keine Bilddateien geladen.
 Im Menü lässt sich die Grafik umstellen: **Automatisch**, **Hoch**, **Mittel**, **Niedrig**.
-Auf Handys wählt „Automatisch“ die mittlere Stufe; läuft es nicht flüssig, wird zusätzlich die Auflösung verringert.
+Auf Handys wählt „Automatisch“ die mittlere Stufe; läuft es nicht flüssig, werden Auflösung und Baumdichte von selbst verringert.
+
+## Realismus
+
+- **Flugverhalten:** Bodeneffekt, Schubumkehr und Störklappen nach der Landung, Heckaufsetzer bei zu viel Nase, Klappenschaden und Bruch bei viel zu hoher Fahrt, Zusammenstoß mit Häusern.
+- **Instrumente:** Flugvektor, Fahrttrend, Marken für V1/VR/V2/VREF, schattierte Geländekarte.
+- **Ansagen:** „80 knots“, „V one“, „Rotate“, Höhen im Anflug, „Minimum“, „Retard“ (ohne englische Stimme auf Deutsch).
+- **Wetter:** Regentropfen auf der Scheibe mit Scheibenwischer, nasse Bahn, Landescheinwerfer, beleuchtete Fenster.
+- Alle Namen von Orten und Fluggesellschaften sind erfunden.
 
 ## Steuerung
 
 | Taste | Funktion |
 |---|---|
+| Q / E | im Cockpit nach links / rechts schauen (halten) |
 | ↓ / ↑ | Steuerhorn ziehen (steigen) / drücken (sinken) |
 | ← / → | nach links / rechts rollen |
 | W / S | Schub erhöhen / verringern |
 | A / D | Seitenruder (am Boden: lenken) |
 | G | Fahrwerk |
 | F / R | Landeklappen aus- / einfahren |
-| Leertaste | Radbremsen |
-| V | Ansicht Cockpit / außen |
+| Leertaste | Bremsen, nach der Landung mit Schubumkehr |
+| V | Ansicht Cockpit / außen / Vorbeiflug |
 | 1 / 2 | Feuerlöscher Triebwerk 1 / 2 |
 | I | Triebwerk neu starten |
 | X | Fahrwerk-Notausfahren |

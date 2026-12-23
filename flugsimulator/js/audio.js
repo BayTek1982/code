@@ -386,7 +386,7 @@
       set(this.cabin.frequency, st.ext ? 15000 : 2600, 0.12);
       // Warnungen gehen vor: Umgebungsgeräusche kurz leiser
       const aw = st.warn, loud = aw.stall || aw.pullUp || aw.gear || aw.overspeed || st.masterWarn || ((ac.eng[0].fire || ac.eng[1].fire) && st.bell !== false);
-      set(this.amb.gain, (st.ext ? 1.15 : 1) * (loud ? 0.6 : 1), 0.12);
+      set(this.amb.gain, (st.ext ? clamp(48 / Math.max(28, st.dist || 34), 0.1, 1.5) : 1) * (loud ? 0.6 : 1), 0.12);
       set(this.aircon.gain.gain, st.ext || !(ac.sys.elec || ac.sys.emerPower) ? 0 : 0.035, 0.3);
       // Stoß über die Mittellinien-Lichter und Betonfugen
       if (ac.onGround && ac.gs > 6 && (ac.surface === 'runway' || ac.surface === 'paved')) {

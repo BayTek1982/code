@@ -427,7 +427,7 @@
       };
       const tU = {
         tMacro: { value: this.macroTex }, tClass: { value: this.classTex }, tDetail: { value: GFX.tex.detail }, tGrass: { value: GFX.tex.grass }, tWave: { value: GFX.tex.wave },
-        uWorld: { value: SIZE },
+        uWorld: { value: SIZE }, uClsL: { value: GFX.q.cls },
       };
       const mat = GFX.lambert({ color: 0xffffff }, 'terrain', (sh) => {
         Object.assign(sh.uniforms, tU, this.cloudU);
@@ -437,7 +437,7 @@
 varying vec3 vWPos;
 varying vec3 vWNor;
 uniform sampler2D tMacro; uniform sampler2D tClass; uniform sampler2D tDetail; uniform sampler2D tGrass; uniform sampler2D tWave; uniform sampler2D tCloudMap;
-uniform float uWorld; uniform vec2 uCloudOff; uniform float uCloudWorld; uniform float uCloudAmt;`)
+uniform float uWorld; uniform float uClsL; uniform vec2 uCloudOff; uniform float uCloudWorld; uniform float uCloudAmt;`)
           .replace('#include <map_fragment>', `
   vec2 uvM = vWPos.xz / uWorld + 0.5;
   vec4 cls = texture2D(tClass, uvM);
@@ -450,9 +450,10 @@ uniform float uWorld; uniform vec2 uCloudOff; uniform float uCloudWorld; uniform
   vec3 dC = texture2D(tDetail, vWPos.xz / 617.0).rgb;
   float mott = mix(1.0, 0.74 + 0.52 * dC.g, 0.5) * mix(1.0, 0.76 + 0.48 * dB.g, midW * 0.55) * mix(1.0, 0.56 + 0.88 * (dA.g * 0.62 + dA.r * 0.38), nearW * 0.8);
   float canopy = mix(1.0, 0.72 + 0.56 * dC.g, 0.5) * mix(1.0, 0.5 + 1.0 * dB.b, midW * 0.8) * mix(1.0, 0.55 + 0.9 * dA.b, nearW * 0.8);
-  float fAng = cls.b * 3.14159;
+  // Furchenrichtung ohne Zwischenwerte lesen (sonst entstehen Ringe zwischen zwei Feldern)
+  float fAng = texture2D(tClass, (floor(uvM * uClsL) + 0.5) / uClsL).b * 3.14159;
   float furrow = sin(dot(vWPos.xz, vec2(cos(fAng), sin(fAng))) * 1.963);
-  alb *= mix(mott, canopy, cls.r) * (1.0 + cls.g * nearW * 0.09 * furrow);
+  alb *= mix(mott, canopy, cls.r) * (1.0 + cls.g * (1.0 - smoothstep(50.0, 230.0, tDist)) * 0.11 * furrow);
   alb = mix(alb, alb * vec3(1.16, 1.05, 0.74), clamp((dC.g - 0.42) * 1.5, 0.0, 1.0) * (1.0 - cls.r) * 0.55);
   // Halme: zwei Größen, zur Ferne ausgeblendet
   float gW = (1.0 - smoothstep(25.0, 260.0, tDist)) * (1.0 - cls.r * 0.6);

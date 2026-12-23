@@ -1238,7 +1238,7 @@
       this.airports.forEach((ap, ai) => {
         ap.gates.forEach((gp, gi) => {
           if ((ai + gi) % 3 === 1) return;
-          const m = make();
+          const m = make(ai + gi);
           m.position.set(gp.x, ap.elev + FS.Aircraft.GEAR_H, gp.z);
           m.rotation.y = -(ap.hdg + (Math.PI / 2) * ap.side);
           this.scene.add(m);

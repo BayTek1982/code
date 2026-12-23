@@ -29,7 +29,7 @@
       sunAz: 262, sunEl: 7, zen: [0.05, 0.062, 0.082], hor: [0.215, 0.232, 0.255], haze: [0.22, 0.12, 0.05], ground: [0.115, 0.125, 0.14],
       sunCol: [6, 3.6, 1.8], fog: 2.5e-4, fogH: 2600, overcast: 1, exposure: 1.1,
       sunLight: [0.78, 0.84, 1], sunInt: 0.5, hemiSky: [0.56, 0.62, 0.72], hemiGnd: [0.2, 0.2, 0.19], hemiInt: 0.95,
-      clouds: 110, cBase: 1100, cR: [1100, 2500], cLit: [0.36, 0.385, 0.42], cDark: [0.105, 0.118, 0.138], cirrus: 1, cirCol: [0.18, 0.195, 0.22],
+      clouds: 110, cBase: 1480, cR: [1100, 2300], cLit: [0.36, 0.385, 0.42], cDark: [0.105, 0.118, 0.138], cirrus: 1, cirCol: [0.18, 0.195, 0.22],
       shadows: 0, waterAmb: 0.4, lights: 1, night: 1,
       windDir: 75, windSpd: 10, turb: 2.0, rain: 1, lightning: true,
     },

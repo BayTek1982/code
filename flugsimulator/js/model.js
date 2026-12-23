@@ -62,7 +62,14 @@
   }
 
   /* ---------- Texturen ---------- */
-  function fuselageTex() {
+  // erfundene Fluggesellschaften: die eigene Maschine und zwei für das Vorfeld
+  const LIVERY = [
+    { name: 'KOMPASS AIR', reg: 'D-AKOM', main: '#17407e', acc: '#35b6e6' },
+    { name: 'ALPENWIND', reg: 'D-ALPW', main: '#9b1c22', acc: '#e9b23c' },
+    { name: 'NORDLICHT', reg: 'D-ANOL', main: '#0f5a52', acc: '#7ed0a8' },
+  ];
+  function fuselageTex(L) {
+    L = L || LIVERY[0];
     const W = 2048, H = 512, c = mkCanvas(W, H), g = c.getContext('2d');
     const PX = W / 27.3, PY = H / 9.11; // Pixel je Meter: längs / um den Rumpf
     g.fillStyle = '#f1f3f5';
@@ -76,21 +83,21 @@
       g.fillRect(0, y0, W, y1 - y0);
     }
     // blaues Heck, das zum Leitwerk hochschwingt
-    g.fillStyle = '#17407e';
+    g.fillStyle = L.main;
     g.beginPath();
     g.moveTo(19.6 * PX, 0); g.lineTo(23.4 * PX, H * 0.5); g.lineTo(19.6 * PX, H); g.lineTo(W, H); g.lineTo(W, 0);
     g.closePath();
     g.fill();
-    g.strokeStyle = '#35b6e6';
+    g.strokeStyle = L.acc;
     g.lineWidth = 9;
     g.beginPath();
     g.moveTo(19.25 * PX, 0); g.lineTo(23.05 * PX, H * 0.5); g.lineTo(19.25 * PX, H);
     g.stroke();
     // Zierlinie
     for (const y of [0.196 * H, 0.804 * H]) {
-      g.fillStyle = '#17407e';
+      g.fillStyle = L.main;
       g.fillRect(2.2 * PX, y - 5, 17.6 * PX, 10);
-      g.fillStyle = '#35b6e6';
+      g.fillStyle = L.acc;
       g.fillRect(2.2 * PX, y + (y < H / 2 ? -9 : 6), 17.6 * PX, 3);
     }
     // Fenster und Türen
@@ -121,27 +128,27 @@
     pane(1.5, 2.6, 0.335, 0.398, 0.004);
     pane(1.5, 2.6, 0.602, 0.665, 0.004);
     // Schriftzug (rechte Seite um 180° gedreht, damit er von außen richtig lesbar ist)
-    g.fillStyle = '#17407e';
+    g.fillStyle = L.main;
     g.font = 'bold 44px Arial, Helvetica, sans-serif';
     g.textBaseline = 'middle';
     g.textAlign = 'left';
-    g.fillText('KOMPASS AIR', 5.2 * PX, 0.655 * H);
+    g.fillText(L.name, 5.2 * PX, 0.655 * H);
     g.font = 'bold 20px Arial, Helvetica, sans-serif';
     g.fillStyle = '#f1f3f5';
-    g.fillText('D-AKOM', 21.6 * PX, 0.69 * H);
+    g.fillText(L.reg, 21.6 * PX, 0.69 * H);
     g.save();
     g.translate(9.6 * PX, 0.345 * H);
     g.rotate(Math.PI);
-    g.fillStyle = '#17407e';
+    g.fillStyle = L.main;
     g.font = 'bold 44px Arial, Helvetica, sans-serif';
-    g.fillText('KOMPASS AIR', 0, 0);
+    g.fillText(L.name, 0, 0);
     g.restore();
     g.save();
     g.translate(22.9 * PX, 0.31 * H);
     g.rotate(Math.PI);
     g.font = 'bold 20px Arial, Helvetica, sans-serif';
     g.fillStyle = '#f1f3f5';
-    g.fillText('D-AKOM', 0, 0);
+    g.fillText(L.reg, 0, 0);
     g.restore();
     // Blechstöße
     g.fillStyle = 'rgba(40,50,60,0.08)';
@@ -210,8 +217,15 @@
     return MAT;
   }
 
-  function makeAircraft() {
-    const M = materials();
+  function makeAircraft(liv) {
+    let M = materials();
+    if (liv) {
+      const body = M.body.clone(), blue = M.blue.clone();
+      body.map = fuselageTex(LIVERY[liv]);
+      blue.color.set(LIVERY[liv].main);
+      for (const m of [body, blue]) GFX.patch(m, 'ac');
+      M = Object.assign({}, M, { body, blue });
+    }
     const g = new THREE.Group();
     const parts = { legs: [], flaps: [], fans: [], wheels: [] };
     const add = (geo, mat, x, y, z) => {
@@ -346,6 +360,35 @@
     return g;
   }
 
+  /** alle Teile eines Modells je Material zu einer Form verschmelzen (viel weniger Zeichenaufrufe) */
+  function mergeByMaterial(root) {
+    root.updateMatrixWorld(true);
+    const map = new Map();
+    root.traverse((o) => {
+      if (!o.isMesh) return;
+      if (!map.has(o.material)) map.set(o.material, { pos: [], nor: [], uv: [], idx: [] });
+      const B = map.get(o.material), g = o.geometry, P = g.attributes.position, N = g.attributes.normal, T = g.attributes.uv, base = B.pos.length / 3;
+      const v = new THREE.Vector3(), nm = new THREE.Matrix3().getNormalMatrix(o.matrixWorld);
+      for (let i = 0; i < P.count; i++) {
+        v.fromBufferAttribute(P, i).applyMatrix4(o.matrixWorld);
+        B.pos.push(v.x, v.y, v.z);
+        v.fromBufferAttribute(N, i).applyMatrix3(nm).normalize();
+        B.nor.push(v.x, v.y, v.z);
+        B.uv.push(T ? T.getX(i) : 0, T ? T.getY(i) : 0);
+      }
+      if (g.index) for (let i = 0; i < g.index.count; i++) B.idx.push(g.index.getX(i) + base);
+      else for (let i = 0; i < P.count; i++) B.idx.push(i + base);
+    });
+    return [...map].map(([mat, B]) => {
+      const g = new THREE.BufferGeometry();
+      g.setAttribute('position', new THREE.Float32BufferAttribute(B.pos, 3));
+      g.setAttribute('normal', new THREE.Float32BufferAttribute(B.nor, 3));
+      g.setAttribute('uv', new THREE.Float32BufferAttribute(B.uv, 2));
+      g.setIndex(B.idx);
+      return [g, mat];
+    });
+  }
+
   const Model = {
     group: null, smoke: [], emitT: 0, t: 0,
 
@@ -397,8 +440,29 @@
     },
 
     /** abgestellte Maschine (teilt Formen und Lack mit dem eigenen Flugzeug) */
-    makeParked() {
-      return makeAircraft();
+    makeParked(k) {
+      const n = GFX.quality === 'low' ? 0 : k % 3;
+      this.parkedCache = this.parkedCache || {};
+      const src = this.parkedCache[n] || (this.parkedCache[n] = mergeByMaterial(makeAircraft(n)));
+      const g = new THREE.Group();
+      for (const [geo, mat] of src) g.add(new THREE.Mesh(geo, mat));
+      return g;
+    },
+
+    /** Aufprall: Feuerball und Rauchsäule, im Wasser eine Fontäne */
+    explode(ac, water) {
+      this.wreck = true;
+      this.smoke.forEach((s, i) => {
+        const fire = !water && i % 5 < 2, a = Math.random() * 6.283, v = 3 + Math.random() * (fire ? 13 : 10);
+        s.age = fire ? 0 : -Math.random() * 0.45;
+        s.life = fire ? 0.7 + Math.random() * 1.1 : 2.6 + Math.random() * 3.2;
+        s.small = fire ? 0.62 : 1.15;
+        s.op = fire ? 0.95 : 0.85;
+        s.sp.material.color.set(water ? 0xe6eef2 : fire ? (i % 2 ? 0xffb347 : 0xff6a1c) : i % 3 ? 0x1d1b1a : 0x4a4038);
+        s.sp.material.blending = fire ? THREE.AdditiveBlending : THREE.NormalBlending;
+        s.sp.position.copy(ac.pos).add(this._v.set((Math.random() - 0.5) * 12, Math.random() * 3, (Math.random() - 0.5) * 12));
+        s.vel.set(Math.cos(a) * v + ac.vel.x * 0.14, (water ? 9 : fire ? 6 : 5) + Math.random() * (water ? 12 : 9), Math.sin(a) * v + ac.vel.z * 0.14);
+      });
     },
 
     /** Reifenqualm beim Aufsetzen */
@@ -412,12 +476,15 @@
           s.sp.position.copy(this._v.set(sx, -2.2, 1 + Math.random() * 2).applyQuaternion(ac.quat).add(ac.pos));
           s.vel.set(ac.vel.x * 0.12 + (Math.random() - 0.5) * 4, 0.6 + Math.random() * 1.6, ac.vel.z * 0.12 + (Math.random() - 0.5) * 4);
           s.sp.material.color.set(0xb9bcbe);
+          s.sp.material.blending = THREE.NormalBlending;
+          s.op = 0.42;
           s.small = 0.42;
         }
       }
     },
 
     hideSmoke() {
+      this.wreck = false;
       for (const s of this.smoke) {
         s.age = 99;
         s.sp.visible = false;
@@ -436,7 +503,7 @@
         if (!l.userData.s) l.userData.s = l.scale.x;
         l.scale.setScalar(l.userData.s * lk);
       }
-      g.visible = visible;
+      g.visible = visible && !this.wreck;
       g.position.copy(ac.pos);
       g.quaternion.copy(ac.quat);
       for (let j = 0; j < 3; j++) {
@@ -477,7 +544,9 @@
           const s = this.smoke.find((q) => q.age >= q.life);
           if (s) {
             s.age = 0;
-            s.small = 0;
+            s.small = 1;
+            s.op = 0.75;
+            s.sp.material.blending = THREE.NormalBlending;
             s.life = 1.6 + Math.random() * 1.2;
             s.sp.position.copy(this._v.copy(P.engPos[i]).applyQuaternion(ac.quat).add(ac.pos));
             s.vel.set(wind.x + (Math.random() - 0.5) * 3, 2 + Math.random() * 3, wind.z + (Math.random() - 0.5) * 3);
@@ -496,7 +565,7 @@
         s.sp.position.addScaledVector(s.vel, dt);
         const k = (3 + t * 22) * (s.small || 1);
         s.sp.scale.set(k, k, 1);
-        s.sp.material.opacity = (1 - t) * (s.small ? 0.42 : 0.75);
+        s.sp.material.opacity = (1 - t) * (s.op || 0.75) * (t < 0 ? 0 : 1);
       }
     },
   };
@@ -687,6 +756,7 @@
       post(B0, B1, 0.07, 0.07);
       post(mir(S0), mir(B0), 0.05, 0.05);
       post(mir(A1), mir(B1), 0.05, 0.05);
+      post(mir(B0), mir(B1), 0.07, 0.07);
       // Haltegriff am linken Pfosten, Schrauben
       const lerp3 = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
       const screwG = new THREE.CylinderGeometry(0.0055, 0.0055, 0.004, 8);
@@ -747,11 +817,19 @@
       wall(1.75, 0.9, -0.965, -0.79, 0.03, 0, Math.PI / 2); // Seitenwand unter dem Fenster
       wall(1.75, 0.9, 2 * CL + 0.965, -0.79, 0.03, 0, Math.PI / 2);
       wall(1.6, 0.45, -0.84, 0.5, 0.55, 0, Math.PI / 2);
+      // Seitenwände hinter den Fenstern, Verkleidung neben dem Instrumententräger
+      wall(1.1, 1.7, -0.93, 0.1, 0.8, 0, Math.PI / 2);
+      wall(1.1, 1.7, 2 * CL + 0.93, 0.1, 0.8, 0, Math.PI / 2);
+      wall(1.6, 0.45, 2 * CL + 0.84, 0.5, 0.55, 0, Math.PI / 2);
+      for (const s of [-1, 1]) {
+        const f = add(new THREE.Mesh(new THREE.BoxGeometry(0.12, 0.62, 0.62), mPanel));
+        f.position.set(CL + s * 1.42, Y0 - 0.36, -0.62);
+      }
       wall(3.6, 2.2, CL, -0.2, 1.3, 0, 0); // Rückwand
       wall(3.6, 2.8, CL, -1.1, 0.1, Math.PI / 2, 0, mDark); // Boden
       // Scheibenwischer: Arm und Wischblatt
       this.wipers = [];
-      const gl = [[A0, C0, C1, A1], [C0, mir(A0), mir(A1), C1], [B0, S0, A1, B1]];
+      const gl = [[A0, C0, C1, A1], [C0, mir(A0), mir(A1), C1], [B0, S0, A1, B1], [mir(S0), mir(B0), mir(B1), mir(A1)]];
       for (const [bx, dir] of [[-0.02, 1], [2 * CL + 0.02, -1]]) {
         const piv = new THREE.Group();
         piv.position.set(bx, Y0 + 0.02, -1.035);
@@ -854,7 +932,7 @@ void main() {
         const nrm = ux.clone().cross(p3.clone().sub(p0)).normalize(), uy = nrm.clone().cross(ux).normalize();
         const M = [], pv = v3(k === 0 ? [-0.02, Y0 + 0.02, -1.02] : [2 * CL + 0.02, Y0 + 0.02, -1.02]).sub(p0);
         for (const p of [p0, p1, p2, p3]) { const d = p.clone().sub(p0); M.push(d.dot(ux), d.dot(uy)); }
-        const piv = k === 2 ? [0, 0, 0] : [pv.dot(ux), Math.max(0.01, pv.dot(uy)), k === 0 ? 1 : -1];
+        const piv = k > 1 ? [0, 0, 0] : [pv.dot(ux), Math.max(0.01, pv.dot(uy)), k === 0 ? 1 : -1];
         const geo = new THREE.BufferGeometry();
         geo.setAttribute('position', new THREE.Float32BufferAttribute([].concat(...Q), 3));
         geo.setAttribute('uv', new THREE.Float32BufferAttribute([0, 0, 1, 0, 1, 1, 0, 1], 2));

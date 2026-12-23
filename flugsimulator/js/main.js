@@ -30,8 +30,9 @@
     ['A / D', 'Seitenruder links / rechts (am Boden: lenken)'],
     ['G', 'Fahrwerk ein-/ausfahren'],
     ['F / R', 'Landeklappen aus- / einfahren'],
-    ['Leertaste', 'Radbremsen (halten)'],
-    ['V', 'Ansicht: Cockpit / Außen'],
+    ['Leertaste', 'Bremsen (halten) – nach der Landung mit Schubumkehr'],
+    ['Q / E', 'im Cockpit nach links / rechts schauen (halten)'],
+    ['V', 'Ansicht: Cockpit / Außen / Vorbeiflug'],
     ['1 / 2', 'Feuerlöscher Triebwerk 1 / 2'],
     ['I', 'Triebwerk neu starten'],
     ['X', 'Fahrwerk-Notausfahren'],
@@ -40,13 +41,24 @@
     ['P · M · H', 'Pause · Ton · Hilfe'],
   ].map((k) => '<kbd>' + k[0] + '</kbd><span>' + k[1] + '</span>').join('');
 
+  const KEYS_TOUCH = [
+    ['Fenster', 'mit dem Finger ziehen = Steuerhorn: nach unten steigen, nach oben sinken, seitlich Kurve'],
+    ['SCHUB', 'Hebel nach oben = mehr Schub'],
+    ['◄ RUDER ►', 'Seitenruder, am Boden lenken'],
+    ['BREMSE', 'halten – nach der Landung mit Schubumkehr'],
+    ['KLAPPEN', 'zum Starten Stufe 1, zum Landen stufenweise bis VOLL'],
+    ['FEUER 1/2', 'Triebwerk löschen, wenn der Knopf leuchtet'],
+    ['ANSICHT', 'Cockpit / Außen / Vorbeiflug'],
+  ].map((k) => '<kbd>' + k[0] + '</kbd><span>' + k[1] + '</span>').join('');
+
   /* ---------- Zustand ---------- */
   const app = $('app'), view = $('view');
   let renderer, scene, camera, ac;
   let state = 'menu'; // menu | fly | ending | result
   let paused = false, helpOpen = false;
   let selDiff = 'easy', selScen = 'full', invert = false;
-  let extView = false;
+  let extView = false, flyBy = false, look = 0;
+  const fb = { p: new THREE.Vector3(), set: false, side: 1 };
   let frameNo = 0, last = 0;
   let m = null; // Mission
   const touch = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
@@ -84,7 +96,7 @@
       bar.style.width = pct + '%';
     });
     Model.build(scene);
-    World.addParked(() => Model.makeParked());
+    World.addParked((k) => Model.makeParked(k));
     Cockpit.build(renderer);
     ac = new Aircraft(World);
     Panel.init($('pfd'), $('nd'), $('eicas'));
@@ -176,7 +188,8 @@
     document.querySelectorAll('#scenRow button').forEach((x) => x.classList.toggle('sel', x.dataset.scen === selScen));
   }
   function keysHtml() {
-    const h = invert ? KEYS_HTML.replace('↓ / ↑', '↑ / ↓') : KEYS_HTML;
+    let h = invert ? KEYS_HTML.replace('↓ / ↑', '↑ / ↓') : KEYS_HTML;
+    if (touch) h = invert ? KEYS_TOUCH.replace('nach unten steigen, nach oben sinken', 'nach oben steigen, nach unten sinken') : KEYS_TOUCH;
     $('keysMenu').innerHTML = h;
     $('keysHelp').innerHTML = h;
   }
@@ -356,8 +369,16 @@
     $('bSound').textContent = Snd.muted ? 'TON AUS' : 'TON AN';
   }
   function toggleView() {
-    extView = !extView;
+    // Reihenfolge: Cockpit -> Außen -> Vorbeiflug -> Cockpit
+    if (!extView) {
+      extView = true;
+      flyBy = false;
+    } else if (!flyBy) {
+      flyBy = true;
+      fb.set = false;
+    } else extView = flyBy = false;
     app.classList.toggle('ext', extView);
+    if (extView && flyBy) return;
     if (extView) camPos.copy(ac.pos).add(tmpV.set(-Math.sin(ac.hdg) * 34, 9, Math.cos(ac.hdg) * 34));
   }
   function setPaused(p) {
@@ -501,7 +522,8 @@
       ac.time = 0;
     }
     if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
-    extView = false;
+    extView = flyBy = false;
+    look = 0;
     paused = false;
     helpOpen = false;
     shakeImp = 0;
@@ -548,9 +570,17 @@
     if (kind === 'crash') {
       Snd.play(ac.crash.cause === 'water' ? 'splash' : 'explosion');
       if (ac.crash.cause === 'water') Snd.play('bang');
-      flashRed = 1;
+      flashRed = 0.75;
       shakeImp = 3;
-      m.endT = 2.3;
+      m.endT = 3.4;
+      // Außenansicht der Unfallstelle
+      Model.explode(ac, ac.crash.cause === 'water');
+      extView = true;
+      flyBy = false;
+      app.classList.add('ext');
+      const fx = Math.sin(ac.hdg), fz = -Math.cos(ac.hdg);
+      camPos.set(ac.pos.x - fx * 62 - fz * 34, ac.pos.y + 16, ac.pos.z - fz * 62 + fx * 34);
+      camPos.y = Math.max(camPos.y, Math.max(0, World.heightAt(camPos.x, camPos.z)) + 6);
     } else if (kind === 'ditch') {
       Snd.play('splash');
       shakeImp = 1.5;
@@ -1136,7 +1166,7 @@
 
   /* ---------- Kamera ---------- */
   function updateCamera(dt) {
-    setCamMode(state !== 'menu' && !extView ? 'cockpit' : 'free');
+    setCamMode(state === 'menu' ? 'free' : !extView ? 'cockpit' : flyBy ? 'fly' : 'free');
     shakeQ.identity();
     if (state === 'menu') {
       // langsame Kamerafahrt um das eigene Flugzeug auf der Startbahn
@@ -1151,7 +1181,28 @@
     if (ac.stallWarn && !ac.onGround) sh += 0.006;
     sh += clamp(ac.gust.length() * 0.0005, 0, 0.004);
     if (ac.eng[0].fire || ac.eng[1].fire) sh += 0.0012;
-    if (extView) {
+    if (ac.crash) {
+      camera.position.copy(camPos);
+      camera.lookAt(ac.pos.x, ac.pos.y + 5, ac.pos.z);
+    } else if (extView && flyBy) {
+      // feste Kamera vor dem Flugzeug, die es beim Vorbeiflug verfolgt
+      const d = fb.set ? fb.p.distanceTo(ac.pos) : 1e9, sp = ac.gs;
+      tmpV.copy(ac.pos).sub(fb.p);
+      const gone = fb.set && tmpV.x * ac.vel.x + tmpV.z * ac.vel.z > 0 && d > 90 + sp * 3.2;
+      if (!fb.set || gone || d > 900) {
+        const l = Math.max(1, sp), fx = sp > 5 ? ac.vel.x / l : Math.sin(ac.hdg), fz = sp > 5 ? ac.vel.z / l : -Math.cos(ac.hdg);
+        const ahead = 34 + sp * 3.6, off = ac.ra < 60 ? 38 : 26 + Math.random() * 22;
+        fb.side = -fb.side;
+        fb.p.set(ac.pos.x + fx * ahead - fz * off * fb.side, ac.pos.y + ac.vel.y * 3.4 + (ac.ra < 60 ? 0 : (Math.random() - 0.35) * 22), ac.pos.z + fz * ahead + fx * off * fb.side);
+        const gh = Math.max(0, World.heightAt(fb.p.x, fb.p.z)) + 2.6;
+        if (ac.ra < 60 || fb.p.y < gh) fb.p.y = Math.max(gh, ac.ra < 60 ? gh : fb.p.y);
+        fb.set = true;
+      }
+      camera.position.copy(fb.p);
+      camera.lookAt(ac.pos.x, ac.pos.y + 0.6, ac.pos.z);
+      camera.fov = clamp(2 * Math.atan(21 / Math.max(20, fb.p.distanceTo(ac.pos))) * DEG, 7, 48);
+      camera.updateProjectionMatrix();
+    } else if (extView) {
       const fx = Math.sin(ac.hdg), fz = -Math.cos(ac.hdg);
       tmpV.set(ac.pos.x - fx * 34, ac.pos.y + 8.5, ac.pos.z - fz * 34);
       const gh = Math.max(0, World.heightAt(tmpV.x, tmpV.z)) + 2.5;
@@ -1162,12 +1213,16 @@
     } else {
       tmpV.set(-0.45, 0.8, -10.2).applyQuaternion(ac.quat);
       camera.position.copy(ac.pos).add(tmpV);
-      camera.quaternion.copy(ac.quat);
+      const want = state === 'fly' && !paused ? (keys.q ? 1 : 0) - (keys.e ? 1 : 0) : 0;
+      look += ((want > 0 ? 1.02 : want * 0.72) - look) * Math.min(1, dt * 7);
+      if (Math.abs(look) < 0.002) look = 0;
+      camera.quaternion.copy(ac.quat).multiply(shakeQ.setFromAxisAngle(tmpV.set(0, 1, 0), look));
     }
     if (sh > 0) {
       tmpE.set((Math.random() - 0.5) * sh, (Math.random() - 0.5) * sh * 0.6, (Math.random() - 0.5) * sh * 0.8);
-      shakeQ.setFromEuler(tmpE);
-      camera.quaternion.multiply(shakeQ);
+      tmpQ.setFromEuler(tmpE);
+      camera.quaternion.multiply(tmpQ);
+      shakeQ.multiply(tmpQ);
     }
   }
 
@@ -1207,6 +1262,7 @@
       slowT += dt;
       if (slowT > 2.5 && pixelRatio > 0.75) {
         pixelRatio = pixelRatio > 1.5 ? 1.5 : pixelRatio > 1 ? 1 : 0.75;
+        if (World.forest) World.forest.R = Math.max(450, World.forest.R * 0.82); // auch weniger Bäume
         slowT = 0;
         resize();
       }
@@ -1246,8 +1302,8 @@
     // Blitz / roter Einschlag
     const fl = $('flash');
     if (flashRed > 0) {
-      flashRed = Math.max(0, flashRed - dt * 0.55);
-      fl.style.background = '#ff3b1f';
+      flashRed = Math.max(0, flashRed - dt * 1.6);
+      fl.style.background = '#ffd9a8';
       fl.style.opacity = Math.min(0.85, flashRed);
     } else if (World.flash > 0 && state !== 'menu') {
       fl.style.background = '#eaf2ff';
@@ -1267,7 +1323,7 @@
         $('thrFill').style.height = t * 100 + '%';
         $('thrVal').textContent = Math.round(t * 100) + '%';
       }
-      Snd.update(dt, { ac, warn: Warn.w, masterWarn: m.masterWarn, bell: !m.bellAck, rainOn: World.weather.rain > 0, ext: extView });
+      Snd.update(dt, { ac, warn: Warn.w, masterWarn: m.masterWarn, bell: !m.bellAck, rainOn: World.weather.rain > 0, ext: extView, dist: extView ? camera.position.distanceTo(ac.pos) : 0 });
     }
     if (inFlight) drawFx(paused ? 0 : dt);
   }
@@ -1295,7 +1351,7 @@
       if (state === 'fly') {
         m.msgs = Failures.messages(ac, Warn.w);
         updateHud(dt);
-        Snd.update(dt, { ac, warn: Warn.w, masterWarn: m.masterWarn, bell: !m.bellAck, rainOn: World.weather.rain > 0, ext: extView });
+        Snd.update(dt, { ac, warn: Warn.w, masterWarn: m.masterWarn, bell: !m.bellAck, rainOn: World.weather.rain > 0, ext: extView, dist: extView ? camera.position.distanceTo(ac.pos) : 0 });
       }
       return state;
     },

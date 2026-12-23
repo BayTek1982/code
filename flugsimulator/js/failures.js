@@ -139,7 +139,7 @@
       len += Math.hypot(d.thr.x - px, d.thr.z - pz);
       const both = ac.eng[0].running && ac.eng[1].running;
       const est = len / (both ? 88 : 78) + 90;
-      const budget = Math.max(diff === 'hard' ? 230 : 320, est * (diff === 'hard' ? 1.3 : 1.7));
+      const budget = Math.max(diff === 'hard' ? 230 : 320, est * (diff === 'hard' ? 1.2 : 1.4));
       ac.sys.fuelLeak = Math.max(1.5, ac.fuel / budget - 0.6);
       return {
         id: 'fuel', level: 'caut', fx: 'caution', name: 'Treibstoffleck',
