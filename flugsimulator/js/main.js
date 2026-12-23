@@ -90,10 +90,18 @@
     renderer.setPixelRatio(pixelRatio);
     scene = new THREE.Scene();
     camera = new THREE.PerspectiveCamera(50, 2, 2.5, 95000);
-    const bar = $('loadBar'), txt = $('loadTxt');
+    const bar = $('loadBar'), txt = $('loadTxt'), pctEl = $('loadPct');
+    const TIPS = touch
+      ? ['Tippe bei der Landung zweimal auf ANSICHT – dann siehst du deinen Vorbeiflug.', 'Zwei weiße und zwei rote Lichter neben der Bahn: Dein Anflug ist genau richtig.', 'Halte dein Handy quer, dann siehst du mehr vom Himmel.']
+      : ['Drücke bei der Landung zweimal V – dann siehst du deinen Vorbeiflug.', 'Halte Q oder E, um im Cockpit zur Seite zu schauen.', 'Zwei weiße und zwei rote Lichter neben der Bahn: Dein Anflug ist genau richtig.'];
+    $('loadTip').textContent = 'Tipp: ' + TIPS[Math.floor(Math.random() * TIPS.length)];
+    // kurz auf das Startbild warten, damit nicht erst eine leere Fläche erscheint
+    const img = $('loadImg');
+    if (img && img.decode) await Promise.race([img.decode().catch(() => {}), new Promise((r) => setTimeout(r, 1200))]);
     await World.build(scene, renderer, (t, pct) => {
       txt.textContent = t;
-      bar.style.width = pct + '%';
+      pctEl.textContent = pct + ' %';
+      bar.style.transform = 'scaleX(' + pct / 100 + ')';
     });
     Model.build(scene);
     World.addParked((k) => Model.makeParked(k));
@@ -114,8 +122,15 @@
     resize();
     window.addEventListener('resize', resize);
     window.addEventListener('orientationchange', () => setTimeout(resize, 200));
-    $('loader').classList.add('hidden');
     ready = true;
+    // erst ein paar Bilder zeichnen (Shader werden dabei fertig), dann weich überblenden
+    let k = 0;
+    const fade = () => {
+      if (++k < 4) return requestAnimationFrame(fade);
+      $('loader').classList.add('out');
+      setTimeout(() => $('loader').classList.add('hidden'), 750);
+    };
+    requestAnimationFrame(fade);
     requestAnimationFrame(frame);
   }
 
@@ -129,7 +144,7 @@
     baseFov = clamp(2 * Math.atan(Math.tan((96 * RAD) / 2) / camera.aspect) * DEG, 36, 50);
     viewShift = clamp((camera.aspect - 1.25) / 1.2, 0, 1) * 0.1;
     camMode = '';
-    setCamMode(state !== 'menu' && !extView ? 'cockpit' : 'free');
+    setCamMode(state === 'menu' ? 'menu' : !extView ? 'cockpit' : 'free');
     const fx = $('fx');
     fx.width = w;
     fx.height = h;
@@ -148,6 +163,8 @@
     } else {
       camera.clearViewOffset();
       camera.fov = baseFov;
+      // Menü auf breiten Bildschirmen links: Flugzeug in die freie rechte Hälfte rücken
+      if (mode === 'menu' && viewW >= 900 && viewW / viewH >= 1.3) camera.setViewOffset(viewW, viewH, -viewW * 0.23, 0, viewW, viewH);
     }
     camera.updateProjectionMatrix();
     // Cockpit-Kamera: gleiche Optik, aber sehr kurze Nah-Ebene
@@ -211,8 +228,10 @@
     document.querySelectorAll('#gfxRow button').forEach((b) => b.addEventListener('click', () => {
       if (b.dataset.gfx === GFX.chosen) return;
       GFX.setQuality(b.dataset.gfx);
-      $('loader').classList.remove('hidden');
+      $('loader').classList.remove('hidden', 'out');
       $('loadTxt').textContent = 'Grafik wird umgestellt …';
+      $('loadPct').textContent = '';
+      $('loadBar').style.transform = 'scaleX(0)';
       setTimeout(() => {
         try {
           location.reload();
@@ -1166,12 +1185,12 @@
 
   /* ---------- Kamera ---------- */
   function updateCamera(dt) {
-    setCamMode(state === 'menu' ? 'free' : !extView ? 'cockpit' : flyBy ? 'fly' : 'free');
+    setCamMode(state === 'menu' ? 'menu' : !extView ? 'cockpit' : flyBy ? 'fly' : 'free');
     shakeQ.identity();
     if (state === 'menu') {
       // langsame Kamerafahrt um das eigene Flugzeug auf der Startbahn
       menuAng += dt * 0.05;
-      const r = 46 + Math.sin(menuAng * 0.6) * 12;
+      const r = 47 + Math.sin(menuAng * 0.6) * 9;
       camera.position.set(ac.pos.x + Math.cos(menuAng) * r, ac.pos.y + 5 + Math.sin(menuAng * 0.8) * 3.5, ac.pos.z + Math.sin(menuAng) * r);
       camera.lookAt(ac.pos.x, ac.pos.y + 1, ac.pos.z);
       return;

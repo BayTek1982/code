@@ -116,7 +116,18 @@
     return h;
   }
 
-  const tick = () => new Promise((r) => setTimeout(r, 0));
+  // ein Bild zeichnen lassen, damit der Ladebalken wirklich weiterläuft (im Hintergrund-Tab trotzdem weiter)
+  const tick = () => new Promise((r) => {
+    let done = false;
+    const go = () => {
+      if (!done) {
+        done = true;
+        setTimeout(r, 0);
+      }
+    };
+    requestAnimationFrame(go);
+    setTimeout(go, 80);
+  });
 
   const World = {
     SIZE, HALF, RW_MESH_W, N: 0, CELL: 0, airports, TOWNS, LAKES,

@@ -238,7 +238,7 @@
       if (y < 32 || y > 198) continue;
       g.fillStyle = '#0b0f14';
       g.fillRect(9, y - 5.5, 19, 11);
-      txt(g, b.t, 10, y + 0.5, 9, b.c || COL.cyan, 'left', FONT, '800');
+      txt(g, b.t, 10, y + 0.5, 9, b.c || COL.cyan, 'left', FONT, '700');
       g.fillStyle = b.c || COL.cyan;
       g.fillRect(29, y - 0.8, 10, 1.6);
     }
@@ -330,7 +330,7 @@
       g.stroke();
       if (dd % 10 === 0) {
         const lab = dd === 0 ? 'N' : dd === 90 ? 'O' : dd === 180 ? 'S' : dd === 270 ? 'W' : U.pad(dd / 10, 2);
-        if (dd % 90 === 0) txt(g, lab, x, 226, 13, COL.cyan, 'center', FONT, '800');
+        if (dd % 90 === 0) txt(g, lab, x, 226, 13, COL.cyan, 'center', FONT, '700');
         else txt(g, lab, x, 226, 10.5, '#cfd8e0', 'center', MONO);
       }
     }
@@ -362,7 +362,7 @@
       g.fillStyle = color;
       rr(g, cx - 58, 136, 116, 24, 4);
       g.fill();
-      txt(g, s, cx, 148.5, 14, '#fff', 'center', FONT, '800');
+      txt(g, s, cx, 148.5, 14, '#fff', 'center', FONT, '700');
     };
     if (st.warn.pullUp) big('HOCHZIEHEN!', COL.r);
     else if (st.warn.stall) big('ÜBERZOGEN!', COL.r);
@@ -495,7 +495,7 @@
       g.stroke();
       if (d % 30 === 0) {
         const lab = d === 0 ? 'N' : d === 90 ? 'O' : d === 180 ? 'S' : d === 270 ? 'W' : String(d / 10);
-        if (d % 90 === 0) txt(g, lab, cx + Math.cos(a) * (R + 15 * s), cy + Math.sin(a) * (R + 15 * s), 12 * s, COL.cyan, 'center', FONT, '800');
+        if (d % 90 === 0) txt(g, lab, cx + Math.cos(a) * (R + 15 * s), cy + Math.sin(a) * (R + 15 * s), 12 * s, COL.cyan, 'center', FONT, '700');
         else txt(g, lab, cx + Math.cos(a) * (R + 15 * s), cy + Math.sin(a) * (R + 15 * s), 10 * s, '#cfd8e0', 'center', MONO);
       }
     }
@@ -636,7 +636,7 @@
       g.fillStyle = sc;
       rr(g, x - 22, y - r - 11, 44, 13, 3);
       g.fill();
-      txt(g, state, x, y - r - 4, 9, '#000', 'center', FONT, '800');
+      txt(g, state, x, y - r - 4, 9, '#000', 'center', FONT, '700');
     }
     txt(g, 'EGT ' + Math.round(e.egt) + '°', x, y + r + 16, 9, e.egt > 900 ? COL.r : '#aab6c2', 'center', MONO);
   }
