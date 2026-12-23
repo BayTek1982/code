@@ -27,7 +27,7 @@
  },
  quiz:[
   {q:'Welche Schale der Erde ist die dünnste?',a:'Die Erdkruste',o:['Der Erdmantel','Der äußere Kern','Der innere Kern'],e:'Die Kruste ist nur 5 bis 70 km dick – die anderen Schalen sind Tausende Kilometer dick.'},
-  {q:'Woraus besteht der äußere Kern?',a:'Aus flüssigem Eisen und Nickel',o:['Aus Eis','Aus festem Granit','Aus Luft'],e:'Der äußere Kern ist flüssig und besteht vor allem aus Eisen und Nickel.'},
+  {q:'Woraus besteht der äußere Kern?',a:'Aus flüssigem Eisen und Nickel',o:['Aus festem Granit und Basalt','Aus gefrorenem Wasser und Gas','Aus zähem Gestein und Sand'],e:'Der äußere Kern ist flüssig und besteht vor allem aus Eisen und Nickel.'},
   {q:'Warum ist der innere Kern fest, obwohl er so heiß ist?',a:'Wegen des riesigen Drucks',o:['Weil er kalt ist','Weil er aus Eis besteht','Weil er hohl ist'],e:'Der enorme Druck der darüberliegenden Schichten hält das Eisen fest.'},
   {q:'Wie weit ist es ungefähr bis zum Erdmittelpunkt?',a:'6.371 km',o:['637 km','63.710 km','12 km'],e:'Der mittlere Erdradius beträgt rund 6.371 km.'}
  ]
@@ -70,8 +70,8 @@
  },
  quiz:[
   {q:'Wie schnell bewegen sich Erdplatten ungefähr?',a:'Wenige Zentimeter pro Jahr',o:['Mehrere Meter pro Tag','Einige Kilometer pro Jahr','Gar nicht'],e:'Erdplatten wandern etwa so schnell, wie Fingernägel wachsen: wenige Zentimeter pro Jahr.'},
-  {q:'Was treibt die Platten an?',a:'Strömungen im heißen Erdmantel',o:['Der Wind','Die Gezeiten','Der Mond'],e:'Wärme aus dem Erdinneren erzeugt Strömungen im Mantel, die die Platten mitziehen.'},
-  {q:'Was passiert, wo zwei Platten auseinanderdriften?',a:'Magma steigt auf und bildet neuen Meeresboden',o:['Ein Gebirge faltet sich auf','Eine Platte taucht ab','Es passiert nichts'],e:'Am Mittelatlantischen Rücken entsteht so ständig neuer Ozeanboden.'},
+  {q:'Was treibt die Platten an?',a:'Strömungen im heißen Erdmantel',o:['Die Wellen und Gezeiten im Meer','Starke Winde in der Atmosphäre','Die Anziehungskraft des Mondes'],e:'Wärme aus dem Erdinneren erzeugt Strömungen im Mantel, die die Platten mitziehen.'},
+  {q:'Was passiert, wo zwei Platten auseinanderdriften?',a:'Magma steigt auf und bildet neuen Meeresboden',o:['Die Gesteinsschichten falten sich zu einem Gebirge','Eine Platte taucht unter die andere Platte ab','Das Meer trocknet aus und wird zur Wüste'],e:'Am Mittelatlantischen Rücken entsteht so ständig neuer Ozeanboden.'},
   {q:'Wie hieß der Superkontinent, zu dem alle Kontinente einst gehörten?',a:'Pangäa',o:['Atlantis','Eurasien','Gondwana-Land'],e:'Vor rund 250 Millionen Jahren bildeten alle Kontinente zusammen Pangäa.'}
  ]
 },
@@ -109,8 +109,8 @@
  quiz:[
   {q:'Wie heißt Magma, sobald es an der Erdoberfläche austritt?',a:'Lava',o:['Asche','Bims','Granit'],e:'Unter der Erde heißt es Magma, an der Oberfläche Lava.'},
   {q:'Wie heißt der Kanal, durch den Magma aufsteigt?',a:'Schlot',o:['Krater','Kamin der Erde','Magmakammer'],e:'Durch den Schlot steigt das Magma von der Magmakammer zum Krater.'},
-  {q:'Warum leben viele Menschen trotz der Gefahr an Vulkanen?',a:'Der Boden ist durch Vulkanasche sehr fruchtbar',o:['Dort ist es immer kühl','Dort gibt es keine Erdbeben','Dort regnet es nie'],e:'Vulkanische Böden sind reich an Mineralstoffen und sehr fruchtbar.'},
-  {q:'Wie entsteht ein Schichtvulkan?',a:'Lava und Asche lagern sich nach vielen Ausbrüchen in Schichten ab',o:['Durch Wind und Sand','Durch einen Meteoriten','Durch Gletscher'],e:'Jeder Ausbruch legt eine neue Schicht auf – der Berg wächst.'}
+  {q:'Warum leben viele Menschen trotz der Gefahr an Vulkanen?',a:'Der Boden ist durch Vulkanasche sehr fruchtbar',o:['An Vulkanen gibt es niemals starke Erdbeben','Das Klima ist dort das ganze Jahr über kühl','Vulkane brechen nur ein einziges Mal aus'],e:'Vulkanische Böden sind reich an Mineralstoffen und sehr fruchtbar.'},
+  {q:'Wie entsteht ein Schichtvulkan?',a:'Lava und Asche lagern sich Schicht für Schicht ab',o:['Wind weht über viele Jahre Sand zu einem hohen Berg auf','Zwei Platten schieben alte Meeresschichten zusammen','Ein Gletscher schiebt Gestein und Geröll zu einem Wall'],e:'Jeder Ausbruch legt eine neue Schicht auf – der Berg wächst.'}
  ]
 },
 {id:'erdbeben',area:'erde',title:'Erdbeben und Tsunami',short:'Warum die Erde bebt und wie ein Tsunami entsteht.',
@@ -142,7 +142,7 @@
    [[150,1],[200,1],[250,1]].forEach(([x])=>{c.fillStyle=C.ink;c.fillRect(x-10+shake,top-20,20,20);path(c,[[x-13+shake,top-20],[x+shake,top-31],[x+13+shake,top-20]],null,0,true,C.red)});
    const sg=seg(S(3),0,.8);if(S(3)>0){c.save();c.globalAlpha=seg(S(3),0,.15);rr(c,20,12,360,70,10);c.fillStyle=C.card;c.fill();c.strokeStyle=C.line;c.stroke();c.restore();
     const pts=fn(x=>{const u=(x-30)/340;const amp=u<.3?2:u<.4?6:u<.6?28*Math.exp(-(((u-.5)/.07)**2))+4:3;return 47+amp*Math.sin(x*1.3)},30,30+340*sg,200);path(c,pts,C.red,1.5)}
-   pill(c,200,96,'+1 Magnitude ≈ 32 × Energie',C.ac,C,seg(S(3),.6,.75),11);
+   pill(c,200,150,'+1 Magnitude ≈ 32 × Energie',C.ac,C,seg(S(3),.6,.75),11);
   } else {
    const p=S(4);c.fillStyle='#5b4636';path(c,[[0,260],[300,250],[340,170],[400,150],[400,300],[0,300]],null,0,true,'#7a6450');
    const sea=x=>x<340;const wx=40+300*seg(p,.15,.9),wh=10+60*seg(p,.5,.95);
@@ -157,7 +157,7 @@
   {q:'Wie heißt der Punkt an der Oberfläche genau über dem Erdbebenherd?',a:'Epizentrum',o:['Hypozentrum','Krater','Magmakammer'],e:'Das Epizentrum liegt senkrecht über dem Herd (Hypozentrum).'},
   {q:'Womit zeichnet man Erdbebenwellen auf?',a:'Mit einem Seismografen',o:['Mit einem Barometer','Mit einem Kompass','Mit einem Thermometer'],e:'Der Seismograf misst und zeichnet die Erschütterungen auf.'},
   {q:'Ein Beben hat Magnitude 7, ein anderes 6. Wie viel mehr Energie setzt das stärkere ungefähr frei?',a:'Etwa 32-mal so viel',o:['Doppelt so viel','Genauso viel','1.000-mal so viel'],e:'Jede Stufe auf der Magnitudenskala bedeutet etwa 32-mal mehr Energie.'},
-  {q:'Was solltest du an der Küste nach einem starken Erdbeben tun?',a:'Sofort höher gelegene Orte aufsuchen',o:['Ans Wasser gehen und schauen','Im Keller warten','Schwimmen gehen'],e:'Ein Tsunami kann wenige Minuten nach dem Beben die Küste erreichen.'}
+  {q:'Was solltest du an der Küste nach einem starken Erdbeben tun?',a:'Sofort höher gelegene Orte aufsuchen',o:['Am Strand auf die nächste Welle warten','Im Keller eines Hauses Schutz suchen','Mit einem Boot aufs Meer hinausfahren'],e:'Ein Tsunami kann wenige Minuten nach dem Beben die Küste erreichen.'}
  ]
 },
 {id:'gebirge',area:'erde',title:'Wie Gebirge entstehen',short:'Wenn Platten zusammenstoßen, falten sich Berge auf.',
@@ -166,7 +166,7 @@
   {t:'Zwei Erdplatten bewegen sich aufeinander zu und drücken die Gesteinsschichten von beiden Seiten zusammen.',d:7500},
   {t:'Die Schichten werfen sich auf wie ein Teppich, den man zusammenschiebt: Es entstehen Falten. So wächst ein Faltengebirge.',d:8500},
   {t:'So sind die Alpen entstanden: Die Afrikanische Platte schiebt sich gegen die Eurasische Platte. Darum findet man hoch in den Alpen versteinerte Meerestiere.',d:9500},
-  {t:'Gleichzeitig tragen Wind, Wasser und Eis die Berge ab. Diese Abtragung heißt Erosion. Ohne Druck von unten würden Gebirge mit der Zeit flacher.',d:9000}
+  {t:'Gleichzeitig tragen Wind, Wasser und Eis die Berge ab. Diese Abtragung heißt Erosion. Schieben die Platten nicht weiter nach, werden Gebirge mit der Zeit flacher.',d:9000}
  ],
  merk:'Druck von der Seite + Schichten aus dem Meer = Faltengebirge.',
  info:{was:'Ein Faltengebirge entsteht, wenn Gesteinsschichten durch Plattenbewegung zusammengeschoben und aufgefaltet werden.',
@@ -193,9 +193,9 @@
   pill(c,200,24,'Erosion: Wind · Wasser · Eis',C.blue,C,seg(S(4),.3,.45),11);
  },
  quiz:[
-  {q:'Wie entsteht ein Faltengebirge?',a:'Gesteinsschichten werden durch Plattenbewegung zusammengeschoben',o:['Durch einen Vulkanausbruch','Durch Gletscher, die Steine aufhäufen','Durch Wind, der Sand aufweht'],e:'Der Druck von der Seite faltet die Schichten auf.'},
-  {q:'Warum findet man hoch in den Alpen versteinerte Meerestiere?',a:'Die Gesteine entstanden einst im Meer und wurden aufgefaltet',o:['Vögel haben sie dorthin getragen','Früher reichte das Meer bis zum Gipfel','Touristen haben sie verloren'],e:'Die Schichten lagerten sich im Meer ab und wurden später zu Bergen gefaltet.'},
+  {q:'Wie entsteht ein Faltengebirge?',a:'Platten schieben Gesteinsschichten zusammen',o:['Lava und Asche türmen sich nach vielen Ausbrüchen auf','Gletscher schieben über lange Zeit große Steine zusammen','Wind weht über Millionen Jahre Sand zu Bergen auf'],e:'Der Druck von der Seite faltet die Schichten auf.'},
+  {q:'Warum findet man hoch in den Alpen versteinerte Meerestiere?',a:'Die Gesteine entstanden im Meer und wurden aufgefaltet',o:['Das Meer reichte in der Eiszeit bis zu den Gipfeln hinauf','Vögel haben die Tiere vom Meer in die Berge getragen','Gletscher haben die Tiere von der Nordsee mitgebracht'],e:'Die Schichten lagerten sich im Meer ab und wurden später zu Bergen gefaltet.'},
   {q:'Welche beiden Platten haben die Alpen aufgefaltet?',a:'Afrikanische und Eurasische Platte',o:['Pazifische und Nordamerikanische Platte','Indische und Australische Platte','Antarktische und Südamerikanische Platte'],e:'Afrika schiebt sich nach Norden gegen Eurasien.'},
-  {q:'Was bedeutet Erosion?',a:'Abtragung von Gestein durch Wind, Wasser und Eis',o:['Anheben von Gebirgen','Ausbruch eines Vulkans','Entstehung von Meeresboden'],e:'Erosion trägt Gestein ab – Berge werden flacher.'}
+  {q:'Was bedeutet Erosion?',a:'Abtragung von Gestein durch Wind, Wasser und Eis',o:['Auffaltung von Gestein durch zwei Erdplatten','Aufstieg von Magma durch den Schlot eines Vulkans','Entstehung von neuem Boden tief im Meer'],e:'Erosion trägt Gestein ab – Berge werden flacher.'}
  ]
 }

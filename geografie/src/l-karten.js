@@ -74,7 +74,7 @@
   {q:'Wo steht die Sonne bei uns mittags?',a:'Im Süden',o:['Im Norden','Im Osten','Im Westen'],e:'Auf der Nordhalbkugel steht die Sonne mittags im Süden.'},
   {q:'Welche Himmelsrichtung liegt zwischen Süden und Westen?',a:'Südwesten',o:['Nordwesten','Südosten','Nordosten'],e:'Zwischen Süden und Westen liegt Südwesten (SW).'},
   {q:'Wohin zeigt die rote Spitze der Kompassnadel?',a:'Nach Norden',o:['Nach Süden','Nach Osten','Dorthin, wo du hinschaust'],e:'Die Nadel ist ein Magnet; ihre rote Spitze zeigt nach Norden.'},
-  {q:'Was bedeutet „eine Karte einnorden“?',a:'Die Karte so drehen, dass ihr Norden mit dem echten Norden übereinstimmt',o:['Die Karte nach oben halten','Den Nordpol auf der Karte suchen','Die Karte zusammenfalten'],e:'Beim Einnorden drehst du die Karte, bis ihr Nordpfeil in dieselbe Richtung zeigt wie die Kompassnadel.'},
+  {q:'Was bedeutet „eine Karte einnorden“?',a:'Die Karte drehen, bis ihr Norden zum echten Norden zeigt',o:['Die Karte so falten, dass nur noch der nördliche Teil zu sehen ist','Auf der Karte den Nordpol suchen und mit einem Stift markieren','Die Karte so drehen, dass die Schrift gut zu lesen ist'],e:'Beim Einnorden drehst du die Karte, bis ihr Nordpfeil in dieselbe Richtung zeigt wie die Kompassnadel.'},
   {q:'Du gehst nach Norden und drehst dich nach rechts. Wohin gehst du jetzt?',a:'Nach Osten',o:['Nach Westen','Nach Süden','Nach Nordwesten'],e:'Im Uhrzeigersinn folgt auf Norden der Osten – rechts von Norden liegt Osten.'},
   {q:'Du schaust nach Osten. Was liegt hinter dir?',a:'Westen',o:['Süden','Norden','Nordosten'],e:'Osten und Westen liegen sich genau gegenüber.'},
   {q:'Auf der Südhalbkugel steht die Sonne mittags im …',a:'Norden',o:['Süden','Osten','Westen'],e:'Südlich des Äquators steht die Mittagssonne im Norden.'}
@@ -114,14 +114,14 @@
   pill(c,cx,cy-r-16,'Nordpol 90° N',C.ink,C,seg(S(2),.55,.7),11);
   pill(c,cx,cy+r+16,'Südpol 90° S',C.ink,C,seg(S(2),.55,.7)*(1-seg(S(3),.3,.4)),11);
   pill(c,cx,cy+r+16,'Nullmeridian 0° · Greenwich',C.gold,C,seg(S(3),.4,.55),11);
-  if(mer>0){c.save();c.globalAlpha=mer;[30,60].forEach(d=>{const x=r*Math.sin(d*Math.PI/180);txt(c,cx+x,cy+22,d+'°O',C.teal,C,10);txt(c,cx-x,cy+22,d+'°W',C.teal,C,10)});c.restore()}
+  if(mer>0){c.save();c.globalAlpha=mer;[30,60].forEach(d=>{const x=r*Math.sin(d*Math.PI/180);tag(c,cx+x,cy+22,d+'°O',C.teal,C);tag(c,cx-x,cy+22,d+'°W',C.teal,C)});c.restore()}
   const e5=seg(S(4),0,.4);
-  if(e5>0){arrow(c,cx+40,cy-r-16,cx+40+110*e5,cy-r-16,C.teal,3,9);arrow(c,cx-40,cy-r-16,cx-40-110*e5,cy-r-16,C.teal,3,9)}
+  if(e5>0){arrow(c,cx+66,cy-r-16,cx+66+100*e5,cy-r-16,C.teal,3,9);arrow(c,cx-66,cy-r-16,cx-66-100*e5,cy-r-16,C.teal,3,9)}
   pill(c,345,62,'Osten bis 180°',C.teal,C,seg(S(4),.35,.5),11);pill(c,55,62,'Westen bis 180°',C.teal,C,seg(S(4),.35,.5),11);
  },
  quiz:[
   {q:'Wie heißt der Breitenkreis 0°?',a:'Äquator',o:['Nullmeridian','Wendekreis','Polarkreis'],e:'Der Äquator ist der Breitenkreis 0° und teilt die Erde in Nord- und Südhalbkugel.'},
-  {q:'Durch welchen Ort verläuft der Nullmeridian?',a:'Greenwich bei London',o:['Berlin','Paris','New York'],e:'Der Nullmeridian (0° Länge) führt durch die Sternwarte von Greenwich bei London.'},
+  {q:'Durch welchen Ort verläuft der Nullmeridian?',a:'Greenwich bei London',o:['Potsdam bei Berlin','Versailles bei Paris','Brooklyn in New York'],e:'Der Nullmeridian (0° Länge) führt durch die Sternwarte von Greenwich bei London.'},
   {q:'Wie viel Grad Breite hat der Nordpol?',a:'90° N',o:['180° N','0°','45° N'],e:'Die Breite zählt vom Äquator (0°) bis zu den Polen (90°).'},
   {q:'Welche Linien werden zu den Polen hin immer kürzer?',a:'Die Breitenkreise',o:['Die Längenkreise','Beide gleich','Keine'],e:'Breitenkreise werden zu den Polen kürzer; alle Längenkreise sind gleich lang.'},
   {q:'Bis zu wie viel Grad zählt man die Länge nach Osten?',a:'180°',o:['90°','360°','60°'],e:'Vom Nullmeridian zählt man 180° nach Osten und 180° nach Westen.'}
@@ -146,7 +146,7 @@
   for(let l=-10;l<=20;l+=5){path(c,[[X(l),30],[X(l),250]],C.line,1);txt(c,X(l),266,Math.abs(l)+'°'+(l<0?'W':l>0?'O':''),C.mut,C,10)}
   for(let b=35;b<=60;b+=5){path(c,[[60,Y(b)],[370,Y(b)]],C.line,1);txt(c,32,Y(b),b+'°N',C.mut,C,10)}
   const cities=[['Berlin',13.4,52.5],['Rom',12.5,41.9],['Madrid',-3.7,40.4],['London',-0.1,51.5],['Paris',2.35,48.85]];
-  cities.forEach(([n,l,b])=>{circle(c,X(l),Y(b),4,n==='Berlin'?C.red:C.ink);txt(c,X(l)+7,Y(b)-9,n,C.ink,C,11,'left',600)});
+  cities.forEach(([n,l,b])=>{circle(c,X(l),Y(b),4,n==='Berlin'?C.red:C.ink);if(n==='London')txt(c,X(l)-8,Y(b)+5,n,C.ink,C,11,'right',600);else if(n==='Rom')txt(c,X(l)-13,Y(b)+1,n,C.ink,C,11,'right',600);else txt(c,X(l)+7,Y(b)-9,n,C.ink,C,11,'left',600)});
   c.restore();
   const bx=X(13.4),by=Y(52.5),s1=seg(S(1),0,.5),s2=seg(S(2),0,.5);
   if(s1>0){circle(c,bx,by,9*s1,null,C.red,2);dashed(c,[[bx,by],[bx-(bx-60)*s1,by]],C.red,2)}
@@ -156,12 +156,12 @@
   pill(c,215,15,'Berlin: 52,5° N · 13,4° O',C.red,C,seg(S(3),0,.15)*(1-seg(S(4),0,.15)),11);
   const rx=X(12.5),ry=Y(41.9),s3=seg(S(3),.25,.6);
   if(s3>0){arrow(c,bx,by+10,bx+(rx-bx)*s3,by+10+(ry-by-20)*s3,C.gold,2.5,9);circle(c,rx,ry,9,null,C.gold,2)}
-  pill(c,195,214,'Rom: 41,9° N · 12,5° O',C.gold,C,seg(S(3),.55,.7),11);
+  pill(c,178,226,'Rom: 41,9° N · 12,5° O',C.gold,C,seg(S(3),.55,.7),11);
   pill(c,215,15,'52,5° = 52° 30′ (1° = 60′)',C.ac,C,seg(S(4),.1,.3),11);
  },
  quiz:[
   {q:'Was gibt man bei Koordinaten zuerst an?',a:'Die Breite',o:['Die Länge','Die Höhe','Die Zeitzone'],e:'Erst die Breite (N/S), dann die Länge (O/W).'},
-  {q:'Rom liegt bei 41,9° N, 12,5° O, Berlin bei 52,5° N, 13,4° O. In welcher Richtung liegt Rom von Berlin aus?',a:'Fast genau im Süden',o:['Im Osten','Im Westen','Im Norden'],e:'Die Länge ist fast gleich, die Breite kleiner – also liegt Rom südlich.'},
+  {q:'Rom liegt bei 41,9° N, 12,5° O, Berlin bei 52,5° N, 13,4° O. In welcher Richtung liegt Rom von Berlin aus?',a:'Fast genau im Süden',o:['Fast genau im Osten','Fast genau im Westen','Fast genau im Norden'],e:'Die Länge ist fast gleich, die Breite kleiner – also liegt Rom südlich.'},
   {q:'Wie schreibt man 52,5° in Grad und Minuten?',a:'52° 30′',o:['52° 50′','52° 5′','5° 25′'],e:'1° hat 60 Minuten. 0,5° sind also 30 Minuten.'},
   {q:'Welche Stadt liegt fast genau auf dem Nullmeridian?',a:'London',o:['Berlin','Rom','Madrid'],e:'Der Nullmeridian läuft durch Greenwich, einen Stadtteil von London.'}
  ],
@@ -196,30 +196,30 @@
    txt(c,A[0],A[1]+18,'A',C.ink,C,13);txt(c,B[0],B[1]+18,'B',C.ink,C,13);
    c.restore();
    pill(c,200,20,'Maßstab 1 : 25.000',C.ac,C,seg(S(0),.4,.55));
-   const sb=seg(S(1),0,.4);if(sb>0){c.save();c.globalAlpha=sb;for(let i=0;i<4;i++){c.fillStyle=i%2?C.card:C.ink;c.fillRect(85+i*55,252,55,8)}c.strokeStyle=C.ink;c.strokeRect(85,252,220,8);
-    ['0','250 m','500 m','750 m','1 km'].forEach((t,i)=>txt(c,85+i*55,276,t,C.mut,C,10));c.restore()}
+   const sb=seg(S(1),0,.4);if(sb>0){c.save();c.globalAlpha=sb;for(let i=0;i<4;i++){c.fillStyle=i%2?C.card:C.ink;c.fillRect(50+i*55,252,55,8)}c.strokeStyle=C.ink;c.strokeRect(50,252,220,8);
+    ['0','250 m','500 m','750 m','1 km'].forEach((t,i)=>txt(c,50+i*55,276,t,C.mut,C,10));c.restore()}
    pill(c,355,256,'1 cm ≙ 250 m',C.ac,C,seg(S(1),.4,.55),10);
-   const ru=seg(S(2),0,.5);if(ru>0){const y=182;c.save();rr(c,82,y-2,236*1,20,3);c.globalAlpha=.85*ru;c.fillStyle=C.gold;c.fill();c.globalAlpha=ru;
+   const ru=seg(S(2),0,.5);if(ru>0){const y=182;c.save();rr(c,82,y-2,236*1,20,3);c.globalAlpha=.9*ru;c.fillStyle='#e2ad35';c.fill();c.globalAlpha=ru;
     for(let i=0;i<=40;i++){const x=90+i*5.5;if(x>90+220*ru)break;path(c,[[x,y-2],[x,y+(i%10===0?10:i%5===0?7:4)]],'#3a2a00',1)}
     for(let i=0;i<=4;i++)if(i*55<=220*ru)txt(c,90+i*55,y+13,String(i),'#3a2a00',C,9);c.restore()}
-   pill(c,200,120,'4 cm',C.gold,C,seg(S(2),.5,.65));
-   pill(c,200,120,'4 cm × 25.000 = 100.000 cm = 1 km',C.ac,C,seg(S(3),0,.2),11);
-   pill(c,200,92,'100.000 cm ÷ 100 = 1.000 m',C.mut,C,seg(S(3),.35,.5),10);
+   pill(c,200,120,'4 cm',C.gold,C,seg(S(2),.5,.65)*(1-seg(S(3),0,.12)));
+   pill(c,200,68,'4 cm × 25.000 = 100.000 cm',C.ac,C,seg(S(3),.1,.25),11);
+   pill(c,200,96,'= 1.000 m = 1 km',C.ac,C,seg(S(3),.4,.55),11);
   } else {
    const a=seg(S(4),0,.3),b=seg(S(4),.3,.6);
    c.save();c.globalAlpha=a;rr(c,20,40,170,170,12);c.fillStyle=C.card2;c.fill();c.strokeStyle=C.line;c.stroke();
    c.fillStyle=C.ink;c.fillRect(70,105,60,45);path(c,[[60,105],[100,75],[140,105]],null,0,true,C.red);
    c.fillStyle=C.card2;c.fillRect(95,128,12,22);c.fillRect(78,115,12,10);c.fillRect(112,115,12,10);
    c.globalAlpha=a*.6;circle(c,45,175,14,C.green);circle(c,160,170,16,C.green);c.globalAlpha=a;path(c,[[20,190],[190,190]],C.mut,6);c.restore();
-   pill(c,105,228,'1 : 5.000',C.ac,C,a);pill(c,105,256,'großer Maßstab',C.ink,C,a,10);pill(c,105,280,'kleine Fläche, viele Details',C.mut,C,a,10);
+   pill(c,105,226,'1 : 5.000',C.ac,C,a);pill(c,105,251,'großer Maßstab',C.ink,C,a,10);txt(c,105,273,'kleine Fläche,',C.mut,C,11,'center',700,a);txt(c,105,288,'viele Einzelheiten',C.mut,C,11,'center',700,a);
    c.save();c.globalAlpha=b;rr(c,210,40,170,170,12);c.fillStyle=C.card2;c.fill();c.strokeStyle=C.line;c.stroke();
    c.strokeStyle=C.blue;c.lineWidth=2;c.beginPath();c.moveTo(215,180);c.bezierCurveTo(260,150,300,190,375,90);c.stroke();
    [[240,80],[300,70],[330,140],[260,130],[350,180],[230,190],[290,110]].forEach(([x,y])=>circle(c,x,y,3,C.ink));path(c,[[240,80],[300,70],[330,140]],C.mut,1);c.restore();
-   pill(c,295,228,'1 : 1.000.000',C.ac,C,b);pill(c,295,256,'kleiner Maßstab',C.ink,C,b,10);pill(c,295,280,'große Fläche, wenig Details',C.mut,C,b,10);
+   pill(c,295,226,'1 : 1.000.000',C.ac,C,b);pill(c,295,251,'kleiner Maßstab',C.ink,C,b,10);txt(c,295,273,'große Fläche,',C.mut,C,11,'center',700,b);txt(c,295,288,'wenig Einzelheiten',C.mut,C,11,'center',700,b);
   }
  },
  quiz:[
-  {q:'Was bedeutet der Maßstab 1 : 50.000?',a:'1 cm auf der Karte sind 500 m in Wirklichkeit',o:['1 cm sind 50 m','1 cm sind 5 km','1 m sind 50 km'],e:'50.000 cm = 500 m.'},
+  {q:'Was bedeutet der Maßstab 1 : 50.000?',a:'1 cm auf der Karte sind 500 m in Wirklichkeit',o:['1 cm auf der Karte sind 50 m in Wirklichkeit','1 cm auf der Karte sind 5 km in Wirklichkeit','1 cm auf der Karte sind 50 km in Wirklichkeit'],e:'50.000 cm = 500 m.'},
   {q:'Welche Karte zeigt mehr Einzelheiten?',a:'Eine Karte im Maßstab 1 : 5.000',o:['Eine Karte im Maßstab 1 : 1.000.000','Beide gleich viele','Das hängt vom Papier ab'],e:'Je kleiner die Maßstabszahl, desto größer der Maßstab – und desto mehr Einzelheiten.'},
   {q:'Wie viele Zentimeter hat ein Kilometer?',a:'100.000 cm',o:['1.000 cm','10.000 cm','1.000.000 cm'],e:'1 km = 1.000 m und 1 m = 100 cm, also 100.000 cm.'}
  ],
@@ -246,7 +246,7 @@
   const a=seg(S(0),0,.5);
   if(a>0){const pts=fn(x=>Yp(h(x)),20,20+360*a,90);c.save();path(c,[[20,285],...pts,[pts[pts.length-1][0],285]],null,0,true,C.green+'44');path(c,pts,C.green,3);c.restore();path(c,[[20,285],[380,285]],C.mut,1.5)}
   const lv=[100,200,300,400],cut=seg(S(1),0,.5);
-  lv.forEach((L,i)=>{const y=Yp(L);if(cut>0){dashed(c,[[20,y],[20+360*cut,y]],C.ac,1.2);txt(c,8,y,String(L),C.mut,C,9,'left')}});
+  lv.forEach((L,i)=>{const y=Yp(L);if(cut>0){dashed(c,[[36,y],[36+344*cut,y]],C.ac,1.2);txt(c,8,y,String(L),C.mut,C,9,'left')}});
   const top=seg(S(2),0,.6);
   lv.forEach((L,i)=>{const q=Math.sqrt(1-L/450),xl=150-90*q,xr=150+190*q,cx=(xl+xr)/2,rx=(xr-xl)/2,ry=rx*.38,y=Yp(L);
    const t=seg(S(2),i*.12,i*.12+.35);if(t>0){c.save();c.globalAlpha=t;dashed(c,[[xl,y],[xl,80]],C.mut,1);dashed(c,[[xr,y],[xr,80]],C.mut,1);
@@ -261,13 +261,13 @@
   {q:'Was verbindet eine Höhenlinie?',a:'Alle Punkte, die gleich hoch liegen',o:['Alle Gipfel eines Gebirges','Alle Orte mit gleichem Klima','Flüsse und Seen'],e:'Eine Höhenlinie verbindet Punkte gleicher Höhe über dem Meeresspiegel.'},
   {q:'Die Höhenlinien liegen sehr eng beieinander. Was bedeutet das?',a:'Der Hang ist steil',o:['Der Hang ist flach','Dort ist ein See','Dort ist ein Tal'],e:'Eng = steil, weit = flach.'},
   {q:'Ein Berg hat Höhenlinien bei 100, 200, 300 und 400 m. Wie hoch ist der Gipfel mindestens?',a:'Über 400 m',o:['Genau 100 m','Unter 300 m','1.000 m'],e:'Der Gipfel liegt innerhalb der 400-m-Linie, also höher als 400 m.'},
-  {q:'Was bedeutet „ü. NN“ hinter einer Höhenangabe?',a:'Über dem Meeresspiegel (Normalnull)',o:['Über dem Nachbarort','Über der Nordsee-Insel','Über dem Nullmeridian'],e:'NN heißt Normalnull – die Höhe wird ab dem mittleren Meeresspiegel gemessen.'}
+  {q:'Was bedeutet „ü. NHN“ hinter einer Höhenangabe?',a:'Über dem mittleren Meeresspiegel',o:['Über dem nächsten Nachbarort','Über dem Boden der Nordsee','Über dem Nullmeridian (0° Länge)'],e:'NHN heißt Normalhöhennull – das entspricht ungefähr dem mittleren Meeresspiegel. Früher schrieb man „ü. NN“ (Normalnull).'}
  ]
 },
 {id:'zeitzonen',area:'karten',title:'Zeitzonen: Warum es in New York früher ist',short:'Die Erde dreht sich – darum hat jeder Ort seine eigene Uhrzeit.',
  steps:[
   {t:'Die Erde dreht sich in 24 Stunden einmal um sich selbst. Die Seite zur Sonne hat Tag, die andere Nacht. Wir schauen von oben auf den Nordpol.',d:8500},
-  {t:'360° geteilt durch 24 Stunden ergibt 15°. Alle 15° Länge geht die Sonne eine Stunde später auf. So entstehen 24 Zeitzonen.',d:9000},
+  {t:'360° geteilt durch 24 Stunden ergibt 15°. Alle 15° weiter nach Westen geht die Sonne eine Stunde später auf. So entstehen 24 Zeitzonen.',d:9000},
   {t:'Orte weiter im Osten sehen die Sonne früher. Ist in Berlin Mittag, geht in New York gerade erst die Sonne auf.',d:8500},
   {t:'Berlin hat die Mitteleuropäische Zeit (MEZ = UTC + 1), New York UTC − 5. Das sind 6 Stunden Unterschied: 12 Uhr in Berlin ist 6 Uhr in New York.',d:10000},
   {t:'Gegenüber vom Nullmeridian liegt bei etwa 180° die Datumsgrenze. Wer sie nach Westen überquert, springt einen Tag vor.',d:9000}
@@ -310,4 +310,43 @@
  gen(){const cs=[['London',-1],['Moskau',2],['Dubai',3],['Tokio',8],['New York',-6],['Los Angeles',-9]];const[n,d]=pick(cs),h=rnd(6,20),f=x=>((x%24)+24)%24+' Uhr';
   const a=f(h+d),o=[...new Set([f(h-d),f(h+d+1),f(h+d-1),f(h+d+2)])].filter(x=>x!==a).slice(0,3);
   return{q:`In Berlin ist es ${h} Uhr (Winterzeit). Wie spät ist es in ${n}?`,a,o,e:`${n} liegt ${Math.abs(d)} Stunde${Math.abs(d)>1?'n':''} ${d>0?'vor':'hinter'} Berlin: ${h} ${d>0?'+':'−'} ${Math.abs(d)} = ${a}.`}}
+},
+{id:'kontinente',area:'karten',title:'Kontinente und Ozeane',short:'Sieben Kontinente, fünf Ozeane – der Blick auf die ganze Erde.',
+ steps:[
+  {t:'Die Erde ist ein blauer Planet: Rund 71 Prozent der Oberfläche sind Wasser, nur 29 Prozent sind Land.',d:8000},
+  {t:'Die großen Landmassen heißen Kontinente. Meist zählt man sieben: Europa, Asien, Afrika, Nordamerika, Südamerika, Australien mit Ozeanien und die Antarktis.',d:9500},
+  {t:'Asien ist mit Abstand der größte Kontinent, danach folgt Afrika. Europa ist der zweitkleinste, Australien der kleinste Kontinent.',d:9000},
+  {t:'Europa und Asien hängen zusammen. Als Grenze gelten unter anderem das Uralgebirge und der Bosporus bei Istanbul. Beide zusammen nennt man Eurasien.',d:9500},
+  {t:'Zwischen den Kontinenten liegen fünf Ozeane: Pazifik, Atlantik, Indischer Ozean, Südpolarmeer und Nordpolarmeer. Der Pazifik ist größer als alle Kontinente zusammen.',d:10000}
+ ],
+ merk:'7 Kontinente, 5 Ozeane. Größter Kontinent: Asien. Größter Ozean: Pazifik.',
+ info:{was:'Kontinente (Erdteile) sind die großen zusammenhängenden Landmassen der Erde. Ozeane sind die großen Weltmeere dazwischen.',
+  wie:'Suche zuerst Afrika in der Mitte der Karte. Nördlich davon liegt Europa, östlich Asien, westlich über dem Atlantik liegen Nord- und Südamerika.',
+  bed:'Wer die Kontinente kennt, kann Länder, Klimazonen und Nachrichten aus aller Welt schnell einordnen.',
+  tipp:'Auf flachen Weltkarten wirken Gebiete nahe den Polen zu groß. In Wirklichkeit ist Afrika rund 14-mal so groß wie Grönland.'},
+ draw(c,S,C,step){
+  const s=1.08,cx=200,cy=140,X=l=>cx+l*s,Y=b=>cy-b*s,o=seg(S(0),0,.3);
+  c.save();c.globalAlpha=o;c.fillStyle='#1d4ed8';rr(c,4,36,392,204,10);c.fill();c.restore();
+  const ord=['eu','as','af','na','sa','oz','an'];
+  const oz=step===4?seg(S(4),0,.2):0;
+  c.save();c.globalAlpha=o*(1-.55*oz);
+  welt(c,cx,cy,s,k=>{if(step===0)return'#4d9a5a';if(step===1)return S(1)>ord.indexOf(k)*.11?KONT[k][1]:'#4d9a5a';
+   if(step===2)return k==='as'||(k==='af'&&S(2)>.3)||(k==='eu'&&S(2)>.5)||(k==='oz'&&S(2)>.65)?KONT[k][1]:'#64748b';
+   if(step===3)return k==='eu'||k==='as'?KONT[k][1]:'#64748b';return KONT[k][1]},'#0f172a');c.restore();
+  if(step===0){const p=seg(S(0),.4,.8);c.fillStyle='#1d4ed8';c.fillRect(40,258,320*.71*p,24);c.fillStyle='#4d9a5a';c.fillRect(40+320*.71*p,258,320*.29*p,24);
+   if(p>.95){txt(c,40+113,271,'71 % Wasser','#ffffff',C,12);txt(c,40+274,271,'29 % Land','#ffffff',C,12)}pill(c,200,20,'Der blaue Planet',C.blue,C,seg(S(0),.15,.3),12)}
+  const L={eu:[8,73,'Europa'],as:[92,42,'Asien'],af:[20,4,'Afrika'],na:[-102,46,'Nordamerika'],sa:[-112,-18,'Südamerika'],oz:[134,-50,'Australien'],an:[0,-80,'Antarktis']};
+  if(step===1){ord.forEach((k,i)=>{const[l,b,n]=L[k];pill(c,X(l),Y(b),n,C.ink,C,seg(S(1),i*.11,i*.11+.1),11)});pill(c,200,262,'7 Kontinente',C.ac,C,seg(S(1),.8,.9),13)}
+  if(step===2){pill(c,X(92),Y(42),'1. Asien',C.ink,C,seg(S(2),.1,.2),12);pill(c,X(20),Y(4),'2. Afrika',C.ink,C,seg(S(2),.3,.4),12);pill(c,X(8),Y(73),'6. Europa',C.ink,C,seg(S(2),.5,.6),12);pill(c,X(134),Y(-50),'7. Australien',C.ink,C,seg(S(2),.65,.75),12);pill(c,200,262,'Rangfolge nach Fläche',C.mut,C,seg(S(2),.1,.2),11)}
+  if(step===3){const u=seg(S(3),.25,.6);if(u>0)path(c,[[X(60),Y(69)],[X(60),Y(69-18*u)]],'#ffffff',4);if(S(3)>.5)circle(c,X(29),Y(41),5,'#ffffff','#0f172a',1.5);
+   pill(c,X(10),Y(75),'Europa',C.blue,C,seg(S(3),.05,.2),12);pill(c,X(110),Y(42),'Asien',C.red,C,seg(S(3),.05,.2),12);pill(c,X(92),Y(75),'Ural',C.ink,C,seg(S(3),.35,.5),11);pill(c,X(-18),Y(30),'Bosporus',C.ink,C,seg(S(3),.5,.65),11);if(S(3)>.55)path(c,[[X(8),Y(34)],[X(26),Y(40)]],'#ffffff',1.5);pill(c,200,262,'Europa + Asien = Eurasien',C.ac,C,seg(S(3),.7,.85),12)}
+  if(step===4){[['Pazifik',-140,2],['Atlantik',-32,24],['Indischer Ozean',76,-24],['Südpolarmeer',-10,-62],['Nordpolarmeer',0,84]].forEach(([n,l,b],i)=>pill(c,X(l),Y(b),n,C.blue,C,seg(S(4),.1+i*.13,.22+i*.13),11));pill(c,200,262,'5 Ozeane',C.ac,C,seg(S(4),.8,.9),13)}
+ },
+ quiz:[
+  {q:'Welcher Kontinent ist der größte?',a:'Asien',o:['Afrika','Nordamerika','Europa'],e:'Asien ist mit rund 44 Millionen km² der größte Kontinent, danach folgt Afrika mit rund 30 Millionen km².'},
+  {q:'Welcher Ozean ist der größte?',a:'Der Pazifik',o:['Der Atlantik','Der Indische Ozean','Das Nordpolarmeer'],e:'Der Pazifik ist größer als alle Kontinente zusammen.'},
+  {q:'Wie viel Prozent der Erdoberfläche sind ungefähr Wasser?',a:'Etwa 71 Prozent',o:['Etwa 29 Prozent','Etwa 50 Prozent','Etwa 90 Prozent'],e:'Rund 71 Prozent sind Wasser, 29 Prozent sind Land.'},
+  {q:'Welches Gebirge gilt als Grenze zwischen Europa und Asien?',a:'Der Ural',o:['Die Alpen','Der Himalaya','Die Anden'],e:'Der Ural verläuft in Russland von Norden nach Süden.'},
+  {q:'Welcher Ozean liegt zwischen Europa und Nordamerika?',a:'Der Atlantik',o:['Der Pazifik','Der Indische Ozean','Das Südpolarmeer'],e:'Der Atlantik trennt Europa und Afrika von Nord- und Südamerika.'}
+ ]
 }

@@ -1,6 +1,6 @@
 # Plan: Kompass Geografie
 
-Kurzname: `geo` (später geo.kompassapps.de). 5 Bereiche, 26 Lektionen.
+Kurzname: `geo` (später geo.kompassapps.de). 5 Bereiche, 29 Lektionen.
 Zeichnungsarten: **K** = Karte/Draufsicht · **G** = Globus/Kugel · **Q** = Querschnitt · **D** = Diagramm · **Z** = Kreislauf
 
 ## 1 · Karten & Orientierung 🧭 (Blau)
@@ -10,6 +10,7 @@ Zeichnungsarten: **K** = Karte/Draufsicht · **G** = Globus/Kugel · **Q** = Que
 4. Der Maßstab: Strecken berechnen (K)
 5. Höhenlinien lesen (K + Q)
 6. Zeitzonen: Warum es in New York früher ist (G)
+27. Kontinente und Ozeane (K)
 
 ## 2 · Planet Erde 🌋 (Orange)
 7. Der Schalenbau der Erde (Q)
@@ -31,6 +32,7 @@ Zeichnungsarten: **K** = Karte/Draufsicht · **G** = Globus/Kugel · **Q** = Que
 19. Ebbe und Flut (G)
 20. Wüsten: Wie sie entstehen (Q)
 21. Der tropische Regenwald: Stockwerkbau (Q)
+28. Deutschlands Landschaften (K + Q)
 
 ## 5 · Mensch & Raum 🏙 (Gold)
 22. Die Bevölkerungspyramide (D)
@@ -38,6 +40,7 @@ Zeichnungsarten: **K** = Karte/Draufsicht · **G** = Globus/Kugel · **Q** = Que
 24. Landwirtschaft in verschiedenen Klimazonen (K)
 25. Der Treibhauseffekt (Q)
 26. Nachhaltigkeit: Der ökologische Fußabdruck (D)
+29. Globalisierung: Die Reise eines T-Shirts (K)
 
 ## Quiz
-10 Zufallsfragen je Durchgang: Bilderfragen, Wissensfragen, Rechenaufgaben (Maßstab, Zeitzonen, Klimadiagramm).
+10 Zufallsfragen je Durchgang (alles oder je Bereich), 3 je Lektion: Bilderfragen, Wissensfragen, Rechenaufgaben (Maßstab, Zeitzonen, Klimadiagramm).

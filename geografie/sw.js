@@ -1,6 +1,6 @@
 // Kompass Geografie – Offline-Speicher. Bei jeder neuen Version VERSION erhöhen.
-const VERSION='geo-v8';
-const CORE=['./','index.html','manifest.json','icon-192.png','icon-512.png'];
+const VERSION='geo-v9';
+const CORE=['./','index.html','manifest.json','icon-192.png','icon-512.png','kompass-farben.js','fonts/inter.woff2','fonts/jetbrainsmono.woff2'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(VERSION).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k!==VERSION).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;

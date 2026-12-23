@@ -52,7 +52,7 @@
   const xt=40+220*seg(S(0),.1,.9);
   if(xt>45){const top=fn(x=>ys(x)-22*Math.min(1,(xt-x)/40),20,xt,40),bot=fn(ys,xt,20,20);path(c,[...top,...bot],'#93c5fd',1.5,true,'#dbeafe')}
   if(S(0)>0&&step===0){for(let i=0;i<12;i++){const t=(S(0)*2+i/12)%1;txt(c,20+(i*29)%140,10+t*60,'❄',C.ink,C,10)}}
-  pill(c,150,24,'Schnee → Firn → Eis',C.blue,C,seg(S(0),.4,.55)*(1-seg(S(2),0,.15)),11);
+  pill(c,290,30,'Schnee → Firn → Eis',C.blue,C,seg(S(0),.4,.55)*(1-seg(S(2),0,.15)),11);
   if(step>=1){const f=seg(S(1),0,.3);for(let i=0;i<4;i++){const t=((step===1?S(1):1)*2+i/4)%1,x=40+(xt-60)*t;c.save();c.globalAlpha=f;arrow(c,x,ys(x)-11,x+18,ys(x+18)-11,C.blue,2,6);c.restore()}}
   pill(c,120,150,'fließt talabwärts',C.blue,C,seg(S(1),.3,.45),11);
   const b=seg(S(2),0,.3);if(b>0){const m=seg(S(2),.3,.8);c.save();c.globalAlpha=b;rr(c,252,18,132,96,10);c.fillStyle=C.card2;c.fill();c.strokeStyle=C.line;c.stroke();
@@ -68,8 +68,8 @@
  quiz:[
   {q:'Welche Talform hinterlässt ein Gletscher?',a:'Ein U-Tal',o:['Ein V-Tal','Ein Delta','Einen Krater'],e:'Der Gletscher schleift das Tal breit aus – es entsteht ein U-Tal.'},
   {q:'Wie heißt der Wall aus Gestein, den ein Gletscher an seinem Ende hinterlässt?',a:'Moräne',o:['Mäander','Düne','Deich'],e:'Das mitgeführte Gestein bleibt als Moräne liegen.'},
-  {q:'Was sind Findlinge?',a:'Große Felsbrocken, die Gletscher in der Eiszeit mitgebracht haben',o:['Verlorene Wanderer','Vulkanbomben','Meteoriten'],e:'Findlinge wurden vom Eis aus Skandinavien bis nach Norddeutschland transportiert.'},
-  {q:'Wie entsteht Gletschereis?',a:'Schnee wird über viele Jahre zusammengepresst',o:['Meerwasser gefriert im Winter','Regen gefriert an Felsen','Es kommt aus dem Erdinneren'],e:'Aus Schnee wird Firn und schließlich festes Gletschereis.'}
+  {q:'Was sind Findlinge?',a:'Große Felsbrocken, die Gletscher mitgebracht haben',o:['Glühende Gesteinsbrocken, die ein Vulkan ausgeworfen hat','Steine aus dem Weltall, die auf der Erde eingeschlagen sind','Felsen, die das Meer bei Sturm an Land gespült hat'],e:'Findlinge wurden vom Eis aus Skandinavien bis nach Norddeutschland transportiert.'},
+  {q:'Wie entsteht Gletschereis?',a:'Schnee wird über viele Jahre zusammengepresst',o:['Meerwasser gefriert im Winter an der Küste','Regen gefriert in einer Nacht an den Felsen','Grundwasser steigt auf und gefriert im Tal'],e:'Aus Schnee wird Firn und schließlich festes Gletschereis.'}
  ]
 },
 {id:'gezeiten',area:'land',title:'Ebbe und Flut',short:'Warum das Meer zweimal am Tag kommt und geht.',
@@ -112,7 +112,7 @@
  },
  quiz:[
   {q:'Wie oft gibt es an der Nordsee ungefähr Hochwasser?',a:'Zweimal am Tag',o:['Einmal am Tag','Einmal in der Woche','Nur bei Sturm'],e:'Etwa alle 12 Stunden und 25 Minuten kommt das Hochwasser – also rund zweimal täglich.'},
-  {q:'Was verursacht hauptsächlich die Gezeiten?',a:'Die Anziehungskraft des Mondes',o:['Der Wind','Schiffe','Regen'],e:'Vor allem der Mond zieht das Wasser an und erzeugt die Flutberge.'},
+  {q:'Was verursacht hauptsächlich die Gezeiten?',a:'Die Anziehungskraft des Mondes',o:['Der starke Wind über dem Meer','Die Strömungen im Erdmantel','Die Wärme des Meerwassers'],e:'Vor allem der Mond zieht das Wasser an und erzeugt die Flutberge.'},
   {q:'Wann ist der Tidenhub besonders groß (Springflut)?',a:'Wenn Sonne, Erde und Mond in einer Linie stehen',o:['Wenn der Mond nicht zu sehen ist, weil Wolken da sind','Wenn Sonne und Mond im rechten Winkel stehen','Immer im Sommer'],e:'Bei Neumond und Vollmond verstärken sich die Kräfte von Sonne und Mond.'},
   {q:'Wie heißt das Fallen des Wassers?',a:'Ebbe',o:['Flut','Brandung','Strömung'],e:'Steigendes Wasser = Flut, fallendes Wasser = Ebbe.'}
  ]
@@ -133,7 +133,7 @@
  draw(c,S,C,step){
   const fade=step===4?1-.6*seg(S(4),0,.2):1;
   c.fillStyle='#7a6450';c.fillRect(20,250,360,30);
-  txt(c,200,272,'Äquator',C.ink,C,10);txt(c,335,272,'≈ 23° N',C.mut,C,10);txt(c,65,272,'≈ 23° S',C.mut,C,10);
+  txt(c,200,266,'Äquator','#ffffff',C,12);txt(c,335,266,'≈ 23° N','#ffffff',C,12);txt(c,65,266,'≈ 23° S','#ffffff',C,12);
   c.save();c.globalAlpha=fade;
   const r=seg(S(0),0,.5);if(r>0){[185,200,215].forEach(x=>arrow(c,x,240,x,240-150*r,C.red,2.5,8))}
   const t=seg(S(0),.3,.6);if(t>0){cloud(c,200,92,20,'#cbd5e1',t);if(step===0)for(let i=0;i<8;i++){const q=(S(0)*4+i/8)%1;path(c,[[175+i*7,112+q*40],[173+i*7,118+q*40]],'#60a5fa',1.6)}}
@@ -179,7 +179,7 @@
   const kr=seg(S(3),0,.5);if(kr>0){[90,150,210,270,330,375].forEach((x,i)=>{const hh=(30+(i%3)*4)*kr;c.fillStyle='#4a3a2c';c.fillRect(x-3,Y(hh),6,hh*3.75)});
    for(let x=70;x<=390;x+=26)circle(c,x,Y(33*kr)-4*Math.sin(x),20*kr,'#166534')}
   const u=seg(S(4),0,.45);if(u>0)[[120,58],[300,55]].forEach(([x,m])=>{const hh=m*u;c.fillStyle='#4a3a2c';c.fillRect(x-4,Y(hh),8,(hh-33)*3.75+4);c.beginPath();c.ellipse(x,Y(hh),34*u,14*u,0,0,Math.PI*2);c.fillStyle='#15803d';c.fill()});
-  const li=seg(S(3),.6,.8);if(li>0){c.save();c.globalAlpha=li;arrow(c,385,30,385,250,C.gold,2,8);c.restore();txt(c,372,40,'100 %',C.gold,C,9,'right');txt(c,372,240,'1 %',C.gold,C,9,'right')}
+  const li=seg(S(3),.6,.8);if(li>0){c.save();c.globalAlpha=li;arrow(c,385,30,385,250,C.gold,2,8);c.restore();tag(c,376,44,'100 %',C.gold,C,11,'right');tag(c,376,232,'1 %',C.gold,C,11,'right')}
   pill(c,300,30,'≈ 25 °C · fast täglich Regen',C.ac,C,seg(S(0),.3,.45)*(1-seg(S(3),.4,.6)),10);
   pill(c,250,252,'Krautschicht · 1–2 % Licht',C.green,C,seg(S(1),.4,.55),10);
   pill(c,300,205,'Strauchschicht bis 15 m',C.green,C,seg(S(2),.4,.55),10);
@@ -187,9 +187,53 @@
   pill(c,210,40,'Urwaldriesen bis 60 m',C.green,C,seg(S(4),.35,.5),10);pill(c,220,288,'Boden: nährstoffarm',C.gold,C,seg(S(4),.6,.75),10);
  },
  quiz:[
-  {q:'Wie viel Sonnenlicht erreicht ungefähr den Boden des Regenwaldes?',a:'Etwa 1 bis 2 Prozent',o:['Etwa 50 Prozent','Etwa 90 Prozent','Gar nichts'],e:'Das dichte Kronendach schluckt fast das ganze Licht.'},
+  {q:'Wie viel Sonnenlicht erreicht ungefähr den Boden des Regenwaldes?',a:'Etwa 1 bis 2 Prozent',o:['Etwa 20 bis 30 Prozent','Etwa 50 bis 60 Prozent','Etwa 80 bis 90 Prozent'],e:'Das dichte Kronendach schluckt fast das ganze Licht.'},
   {q:'In welchem Stockwerk leben die meisten Tiere des Regenwaldes?',a:'Im Kronendach',o:['In der Krautschicht','Im Boden','In den Flüssen'],e:'Im Kronendach gibt es Licht, Blüten und Früchte – hier leben die meisten Tierarten.'},
-  {q:'Warum ist der Boden nach einer Rodung schnell unfruchtbar?',a:'Die Nährstoffe stecken in den Pflanzen, nicht im Boden',o:['Weil es dort nie regnet','Weil der Boden zu kalt ist','Weil Tiere den Boden fressen'],e:'Der Regenwaldboden ist nährstoffarm – mit den Pflanzen verschwinden die Nährstoffe.'},
+  {q:'Warum ist der Boden nach einer Rodung schnell unfruchtbar?',a:'Die Nährstoffe steckten in den Pflanzen',o:['Nach der Rodung regnet es dort viele Jahre nicht mehr','Der Boden wird ohne Bäume sofort viel zu kalt','Die Tiere fressen alle Samen und Wurzeln im Boden'],e:'Der Regenwaldboden ist nährstoffarm – mit den Pflanzen verschwinden die Nährstoffe.'},
   {q:'Wie hoch können Urwaldriesen werden?',a:'Etwa 60 m',o:['Etwa 10 m','Etwa 200 m','Etwa 3 m'],e:'Einzelne Baumriesen überragen das Kronendach und erreichen rund 60 m.'}
+ ]
+},
+{id:'deutschland',area:'land',title:'Deutschlands Landschaften',short:'Vier Großlandschaften von der Küste bis zu den Alpen.',
+ steps:[
+  {t:'Deutschland steigt von Norden nach Süden an. Man unterscheidet vier Großlandschaften: Norddeutsches Tiefland, Mittelgebirge, Alpenvorland und Alpen.',d:9500},
+  {t:'Ganz im Norden liegt das Norddeutsche Tiefland mit den Küsten von Nordsee und Ostsee. Es ist flach und wurde von Gletschern der Eiszeit geformt.',d:9500},
+  {t:'Südlich davon folgen die Mittelgebirge, zum Beispiel Harz, Eifel, Rhön und Schwarzwald. Sie sind sehr alt und durch Erosion abgerundet.',d:9500},
+  {t:'Das Alpenvorland liegt zwischen der Donau und den Alpen: ein hügeliges Land mit vielen Seen, zum Beispiel dem Chiemsee.',d:9000},
+  {t:'Ganz im Süden liegen die Alpen, ein junges Hochgebirge mit steilen Gipfeln. Der höchste Berg Deutschlands ist die Zugspitze mit 2.962 m.',d:9500}
+ ],
+ merk:'Von Nord nach Süd: Tiefland – Mittelgebirge – Alpenvorland – Alpen.',
+ info:{was:'Großlandschaften sind große Gebiete mit ähnlicher Höhe und Oberflächenform. Deutschland hat vier davon.',
+  wie:'Auf einer Karte mit Höhenfarben ist das Tiefland grün, die Mittelgebirge sind gelb bis braun und die Alpen dunkelbraun.',
+  bed:'Die Landschaft bestimmt, wo Landwirtschaft, Tourismus, Windkraft oder Wintersport möglich sind.',
+  tipp:'Der höchste Berg der deutschen Mittelgebirge ist der Feldberg im Schwarzwald mit 1.493 m. Die Grenzen in der Animation sind vereinfacht.'},
+ draw(c,S,C,step){
+  const o=seg(S(0),0,.25),COL=['#4d9a3f','#c79a3a','#8fae4a','#8a5a34'],N=['Tiefland','Mittelgebirge','Alpenvorland','Alpen'];
+  const hot=k=>step===0?seg(S(0),.25+k*.15,.4+k*.15):step===k+1?1:.28;
+  c.save();c.globalAlpha=o;const{X,Y}=deutschland(c,14,20,29);c.fillStyle=C.card2;c.fill();c.save();deutschland(c,14,20,29);c.clip();
+  // vereinfachte Grenzen: Breite links → rechts
+  for(let k=0;k<4;k++){c.globalAlpha=o*hot(k);glBand(c,X,Y,k,COL[k])}
+  c.restore();c.globalAlpha=o;deutschland(c,14,20,29);c.strokeStyle=C.mut;c.lineWidth=1.5;c.stroke();c.restore();
+  const pt=(l,b,n,k,dx=0,al='left')=>{const v=step===k?seg(S(k),.25,.4):0;if(v<=0)return;c.save();c.globalAlpha=v;circle(c,X(l),Y(b),3.5,C.ink,C.card,1);c.restore();tag(c,X(l)+(al==='left'?8:-8),Y(b)+dx,n,C.ink,C,11,al,v)};
+  pt(8.6,54.0,'Nordsee',1,-14,'right');pt(12.3,54.25,'Ostsee',1,-10);pt(10,53.55,'Hamburg',1);pt(13.4,52.5,'Berlin',1,0,'right');
+  pt(10.6,51.8,'Harz',2);pt(6.9,50.3,'Eifel',2);pt(10,50.5,'Rhön',2);pt(8,47.9,'Schwarzwald',2,-10);
+  pt(12.45,47.88,'Chiemsee',3);pt(11.57,48.14,'München',3,-14,'right');pt(10.98,47.42,'Zugspitze',4,-14);
+  // Profil Nord → Süd
+  const x0=216,x1=392,by=214,h=u=>u<.36?3+1.5*Math.sin(u*40):u<.68?6+30*Math.abs(Math.sin((u-.36)*29.4))**.7:u<.84?16+3*Math.sin(u*50):16+92*Math.sin(Math.min(1,(u-.84)/.12)*Math.PI/2)*(.72+.28*Math.abs(Math.sin(u*70)));
+  const p=seg(S(0),.2,.8),Bd=[0,.36,.68,.84,1];
+  for(let k=0;k<4;k++){const a=Bd[k],b=Math.min(Bd[k+1],p);if(b<=a)continue;c.save();c.globalAlpha=step===0?1:step===k+1?1:.3;
+   path(c,[[x0+(x1-x0)*a,by],...fn(u=>by-h(u),a,b,40).map(([u,y])=>[x0+(x1-x0)*u,y]),[x0+(x1-x0)*b,by]],null,0,true,COL[k]);c.restore()}
+  path(c,[[x0,by],[x1,by]],C.mut,1.5);txt(c,x0,by+14,'Nord',C.mut,C,11,'left',700,o);txt(c,x1,by+14,'Süd',C.mut,C,11,'right',700,o);
+  if(step===0)N.forEach((n,k)=>{const v=seg(S(0),.3+k*.15,.42+k*.15);pill(c,312,28+k*26,n,C.ink,C,v,11);c.save();c.globalAlpha=v;circle(c,240,28+k*26,7,COL[k]);c.restore()});
+  else pill(c,304,40,N[step-1],C.ac,C,1,13);
+  const T=['','flach · 0 bis 200 m','rund · bis 1.500 m','Hügel · 400 bis 800 m','steil · bis 2.962 m'];
+  if(step)pill(c,304,70,T[step],C.mut,C,seg(S(step),.4,.55),11);
+  pill(c,300,262,'Norden tief → Süden hoch',C.ac,C,step===0?seg(S(0),.85,.95):0,11);
+ },
+ quiz:[
+  {q:'Welche Großlandschaft liegt ganz im Norden Deutschlands?',a:'Das Norddeutsche Tiefland',o:['Das süddeutsche Alpenvorland','Die deutschen Mittelgebirge','Die Alpen'],e:'Das Norddeutsche Tiefland reicht bis an die Küsten von Nordsee und Ostsee.'},
+  {q:'Wie heißt der höchste Berg Deutschlands?',a:'Zugspitze',o:['Brocken','Feldberg','Watzmann'],e:'Die Zugspitze in den Alpen ist 2.962 m hoch.'},
+  {q:'Warum sind die Mittelgebirge rund und nicht spitz?',a:'Sie sind sehr alt und wurden durch Erosion abgetragen',o:['Sie sind noch jung und wachsen erst seit kurzer Zeit','Sie bestehen aus Sand, den der Wind aufgeweht hat','Menschen haben die Gipfel für Straßen abgetragen'],e:'Wind, Wasser und Eis haben die Gipfel über viele Millionen Jahre abgerundet.'},
+  {q:'Welches Gebirge gehört zu den deutschen Mittelgebirgen?',a:'Der Harz',o:['Der Ural','Die Pyrenäen','Die Karpaten'],e:'Der Harz mit dem Brocken (1.141 m) ist ein Mittelgebirge.'},
+  {q:'Zwischen welchen beiden liegt das Alpenvorland?',a:'Zwischen Donau und Alpen',o:['Zwischen Nordsee und Elbe','Zwischen Harz und Ostsee','Zwischen Rhein und Eifel'],e:'Das Alpenvorland ist das hügelige Gebiet südlich der Donau.'}
  ]
 }

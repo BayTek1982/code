@@ -1,26 +1,36 @@
 <!DOCTYPE html>
 <html lang="de" data-theme="dark">
-<head><script>/* Zurück zur Kompass-Startseite nur zeigen, wenn man von dort kommt (geteilte Links bleiben eigenständig) */(function(){var h=document.documentElement;try{var k="kompassVonStart";if(/^https:\/\/start\.kompassapps\.de/.test(document.referrer))sessionStorage.setItem(k,"1");if(sessionStorage.getItem(k)!=="1")h.classList.add("ohne-start")}catch(e){h.classList.add("ohne-start")}})();</script><style>.ohne-start a[href^="https://start.kompassapps.de"]{display:none!important}</style>
+<head><script>/* Zurück zur Kompass-Startseite nur zeigen, wenn man von dort kommt (geteilte Links bleiben eigenständig) */(function(){var h=document.documentElement;try{var k="kompassVonStart";if(/^https:\/\/start\.kompassapps\.de/.test(document.referrer))sessionStorage.setItem(k,"1");if(sessionStorage.getItem(k)!=="1")h.classList.add("ohne-start")}catch(e){h.classList.add("ohne-start")}})();</script><style>.ohne-start a[href^="https://start.kompassapps.de"]:not(.ds){display:none!important}</style>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kompass Geografie</title>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Kompass Geografie">
+<meta property="og:description" content="Geografie verstehen – Schritt für Schritt: kleine Lern-Videos zu Karten, Erde, Klima, Landschaften und Menschen.">
+<meta property="og:url" content="https://geographie.kompassapps.de/">
+<meta property="og:image" content="https://geographie.kompassapps.de/vorschau.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0a0e16">
 <meta name="description" content="Geografie verstehen – Schritt für Schritt: kleine Lern-Videos zu Karten, Erde, Klima, Landschaften und Menschen.">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>
+/* Schriften liegen auf der eigenen Seite (keine Verbindung zu Google) */
+@font-face{font-family:Inter;font-weight:400 700;font-display:swap;src:url(fonts/inter.woff2) format('woff2')}
+@font-face{font-family:'JetBrains Mono';font-weight:500 700;font-display:swap;src:url(fonts/jetbrainsmono.woff2) format('woff2')}
 /* VOICE: ruhig, klar, für Schüler – Kompass Dark (Terminal-/Fintech-Look)
    IDEA: ein Kompass-Instrument; jede Lektion ist ein kleines Video
    PICTURE: Canvas-Animation pro Lektion, groß oben
    COLOUR+TYPE: tiefes Blau-Schwarz, eine Akzentfarbe pro Bereich; JetBrains Mono Überschriften, Inter Text
    LAYOUT: Handy zuerst, Bento-Kacheln; ab 900px Seitenleiste mit Suche */
 :root{--bg:#0a0e16;--bg2:#0f1520;--card:#131a27;--card2:#1a2334;--line:#26324a;--ink:#e8eef8;--mut:#8b98ae;
---blue:#4da3ff;--orange:#ff8a3d;--teal:#2dd4bf;--green:#4ade80;--gold:#f5c542;--red:#ff5d6c;--mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;color-scheme:dark}
+--blue:#4da3ff;--orange:#ff8a3d;--teal:#2dd4bf;--green:#4ade80;--gold:#f5c542;--red:#ff5d6c;--mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;--onac:#06101c;color-scheme:dark}
 :root[data-theme=light]{--bg:#f3f5f9;--bg2:#e9edf4;--card:#ffffff;--card2:#eef2f8;--line:#d3dbe8;--ink:#0f1726;--mut:#5a6880;
---blue:#1f6fd1;--orange:#d9621a;--teal:#0f9488;--green:#16a34a;--gold:#b7860b;--red:#dc2f45;color-scheme:light}
+--blue:#1a5fb8;--orange:#b0470a;--teal:#0b6e65;--green:#0f7034;--gold:#825b00;--red:#c21d34;--onac:#ffffff;color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:clip}
@@ -67,11 +77,11 @@ h1{font-size:clamp(26px,5vw,38px);line-height:1.08;margin:6px 0 6px;text-wrap:ba
 .stage{position:relative;aspect-ratio:4/3;max-height:62vh;margin:0 auto;background:radial-gradient(circle at 50% 45%,var(--card2),var(--bg2))}
 .stage canvas{position:absolute;inset:0;width:100%;height:100%}
 .ctrl{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 12px;border-top:1px solid var(--line)}
-.ctrl button{border:1px solid var(--line);background:var(--card2);border-radius:10px;min-width:44px;min-height:44px;padding:0 10px}
-.ctrl input[type=range]{flex:1 1 140px;accent-color:var(--ac);height:44px}
+.ctrl>button{border:1px solid var(--line);background:var(--card2);border-radius:10px;min-width:44px;min-height:44px;padding:0 10px}
+.ctrl input[type=range]{flex:1 1 90px;accent-color:var(--ac);height:44px}
 .steps{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 12px}
 .steps button{border:1px solid var(--line);background:var(--card2);border-radius:999px;min-width:40px;min-height:40px;font:600 13px var(--mono)}
-.steps button.on{background:var(--ac);color:#06101c;border-color:var(--ac)}
+.steps button.on{background:var(--ac);color:var(--onac);border-color:var(--ac)}
 .steptext{padding:14px 16px;border-top:1px solid var(--line)}
 .steptext small{font:700 12px var(--mono);color:var(--ac)}
 .steptext p{margin:4px 0 0;font-size:17px;max-width:68ch}
@@ -93,9 +103,33 @@ h1{font-size:clamp(26px,5vw,38px);line-height:1.08;margin:6px 0 6px;text-wrap:ba
 .opts button.no{border-color:var(--red);background:color-mix(in srgb,var(--red) 18%,var(--card2))}
 .fb{margin-top:12px;padding:12px 14px;border-radius:12px;background:var(--card2)}
 .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.btn{border:1px solid var(--ac,var(--blue));background:var(--ac,var(--blue));color:#06101c;font-weight:600;border-radius:12px;min-height:46px;padding:8px 16px}
+.btn{border:1px solid var(--ac,var(--blue));background:var(--ac,var(--blue));color:var(--onac);font-weight:600;border-radius:12px;min-height:46px;padding:8px 16px}
 .btn.ghost{background:transparent;color:var(--ink)}
 .big{font:700 clamp(40px,10vw,64px) var(--mono);color:var(--ac)}
+#sp button{min-width:38px;padding:6px 6px}
+.fin{display:none;flex-wrap:wrap;gap:8px;padding:12px;border-top:1px solid var(--line);background:color-mix(in srgb,var(--ac) 10%,var(--card))}
+.fin.an{display:flex}.fin .btn{flex:1 1 150px}
+.fuss{margin-top:28px;padding-top:14px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;color:var(--mut);font-size:14px}
+.fuss a,.fuss button{color:var(--mut);background:none;border:0;padding:8px 0;text-decoration:underline;text-underline-offset:3px;font-size:14px}
+.zurquiz{margin-left:8px;border-color:var(--red)}
+/* Handy hochkant: Video bis an den Rand, damit die Schrift größer wird */
+@media(max-width:520px){.player{margin-left:calc(-1*max(4vw,14px));margin-right:calc(-1*max(4vw,14px));border-radius:0;border-left:0;border-right:0}
+.ctrl{gap:6px}#sp{padding:2px}#sp button{min-width:34px;padding:6px 3px;font-size:13px}}
+/* Vollbild (auch ohne Vollbild-Funktion des Browsers) und Handy quer */
+body.voll{overflow:hidden}
+.player.voll{position:fixed;inset:0;z-index:50;max-width:none;margin:0;border:0;border-radius:0;display:flex;flex-direction:column;overflow:auto;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+.player.voll .stage{flex:1 1 auto;aspect-ratio:auto;max-height:none;width:100%;min-height:200px}
+.player.voll .steptext p{max-width:none}
+@media(orientation:landscape) and (max-height:520px){
+ header{position:static}
+ .player{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto auto 1fr;max-width:none}
+ .player .stage{grid-row:1/-1;height:min(calc(100vh - 16px),calc(56vw*.75));aspect-ratio:4/3;max-height:none;margin:0;align-self:start}
+ .player .ctrl{border-top:0;border-left:1px solid var(--line)}.player .steps,.player .steptext,.player .fin{border-left:1px solid var(--line)}
+ .player .steps{padding-top:2px}.steps button{min-width:36px;min-height:36px}
+ .steptext{padding:10px 12px}.steptext p{font-size:16px;line-height:1.45}
+ .lk{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px}.lk .kicker{margin:0!important}.lk h1{font-size:20px;margin:0;flex-basis:100%}
+ main{padding-top:10px}
+ .player.voll{display:grid;overflow:auto}.player.voll{grid-template-columns:min(64vw,calc(100vh*4/3)) minmax(0,1fr)}.player.voll .stage{width:100%;height:100vh;height:100dvh;min-height:0;position:sticky;top:0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 <style id="kz-zurueck-css">.kz-zurueck{display:inline-flex;align-items:center;gap:4px;flex:0 0 auto;font:700 13px/1 "JetBrains Mono",ui-monospace,Consolas,monospace;color:inherit;text-decoration:none;border:1px solid color-mix(in srgb,currentColor 25%,transparent);border-radius:10px;padding:8px 12px;margin-right:10px;background:color-mix(in srgb,currentColor 6%,transparent);white-space:nowrap}.kz-zurueck:hover{border-color:color-mix(in srgb,currentColor 50%,transparent)}@media (max-width:460px){.kz-zurueck .kzt{display:none}.kz-zurueck{padding:8px 11px;margin-right:6px}}.kz-zurueck.frei{position:fixed;left:10px;top:calc(10px + env(safe-area-inset-top));z-index:9999;background:color-mix(in srgb,Canvas 85%,transparent);backdrop-filter:blur(8px)}</style>
@@ -103,9 +137,6 @@ h1{font-size:clamp(26px,5vw,38px);line-height:1.08;margin:6px 0 6px;text-wrap:ba
 <body>
 <header><a class="kz-zurueck" href="https://start.kompassapps.de" aria-label="Zurück zur Startseite">‹<span class="kzt"> Zurück</span></a>
   <a class="logo" href="#"><span>🧭</span><span>KOMPASS <b>GEOGRAFIE</b></span></a>
-  <div class="seg" id="theme" role="group" aria-label="Farbschema">
-    <button data-m="dark" aria-label="Dunkel">☾<span class="tw"> Dunkel</span></button><button data-m="light" aria-label="Hell">☀<span class="tw"> Hell</span></button><button data-m="auto" aria-label="Auto">◐<span class="tw"> Auto</span></button>
-  </div>
 </header>
 <div class="wrap">
   <aside id="side"><input id="search" type="search" placeholder="Lektion suchen …" aria-label="Lektion suchen"><div id="sidelist"></div></aside>
@@ -127,8 +158,11 @@ const W=400,H=300;
 const ease=x=>x<=0?0:x>=1?1:1-(1-x)**3;
 const seg=(p,a,b)=>ease((p-a)/(b-a));
 function rr(c,x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath()}
-function pill(c,x,y,txt,col,C,al=1,size=12){if(al<=0)return;c.save();c.globalAlpha*=al;c.font=`700 ${size}px ${C.mono}`;
- const w=c.measureText(txt).width+16,h=size+11;x=Math.max(w/2+4,Math.min(W-w/2-4,x));
+/* Schilder werden gesammelt und zuletzt gemalt: So läuft nie eine Linie durch die Schrift */
+let PQ=null;
+function pill(c,x,y,txt,col,C,al=1,size=12){if(al<=0)return;if(PQ){PQ.push([c.globalAlpha*al,c,x,y,txt,col,C,1,size]);return}
+ size=Math.max(size,11.5);c.save();c.globalAlpha*=al;c.font=`700 ${size}px ${C.mono}`;
+ const w=c.measureText(txt).width+16,h=size+11;x=Math.max(w/2+3,Math.min(W-w/2-3,x));y=Math.max(h/2+2,Math.min(H-h/2-2,y));
  rr(c,x-w/2,y-h/2,w,h,h/2);c.fillStyle=C.card;c.fill();c.lineWidth=1.5;c.strokeStyle=col;c.stroke();
  c.fillStyle=col;c.textAlign='center';c.textBaseline='middle';c.fillText(txt,x,y+1);c.restore()}
 function arrow(c,x1,y1,x2,y2,col,w=3,head=10){const a=Math.atan2(y2-y1,x2-x1),l=Math.hypot(x2-x1,y2-y1);if(l<1)return;
@@ -136,10 +170,13 @@ function arrow(c,x1,y1,x2,y2,col,w=3,head=10){const a=Math.atan2(y2-y1,x2-x1),l=
  c.lineTo(x2-Math.cos(a)*head*.6,y2-Math.sin(a)*head*.6);c.stroke();c.beginPath();c.moveTo(x2,y2);
  c.lineTo(x2-head*Math.cos(a-.45),y2-head*Math.sin(a-.45));c.lineTo(x2-head*Math.cos(a+.45),y2-head*Math.sin(a+.45));c.closePath();c.fill();c.restore()}
 function circle(c,x,y,r,fill,stroke,lw=2){c.beginPath();c.arc(x,y,r,0,Math.PI*2);if(fill){c.fillStyle=fill;c.fill()}if(stroke){c.lineWidth=lw;c.strokeStyle=stroke;c.stroke()}}
-function sun(c,x,y,r,C,al=1){c.save();c.globalAlpha*=al;c.strokeStyle=C.gold;c.lineWidth=2;
+function sun(c,x,y,r,C,al=1){c.save();c.globalAlpha*=al;c.strokeStyle='#f0ae00';c.lineWidth=2;
  for(let i=0;i<8;i++){const a=i*Math.PI/4;c.beginPath();c.moveTo(x+Math.cos(a)*(r+3),y+Math.sin(a)*(r+3));c.lineTo(x+Math.cos(a)*(r+8),y+Math.sin(a)*(r+8));c.stroke()}
- circle(c,x,y,r,C.gold);c.restore()}
-function txt(c,x,y,s,col,C,size=12,align='center',w=700){c.save();c.fillStyle=col;c.font=`${w} ${size}px ${C.mono}`;c.textAlign=align;c.textBaseline='middle';c.fillText(s,x,y);c.restore()}
+ circle(c,x,y,r,'#f5b700');c.restore()}
+function txt(c,x,y,s,col,C,size=12,align='center',w=700,al=1){if(al<=0)return;size=Math.max(size,10.5);c.save();c.globalAlpha*=al;c.fillStyle=col;c.font=`${w} ${size}px ${C.mono}`;c.textAlign=align;c.textBaseline='middle';c.fillText(s,x,y);c.restore()}
+/* Text mit kleinem Hintergrund – für Beschriftungen auf Linien */
+function tag(c,x,y,s,col,C,size=11,align='center',al=1){if(al<=0)return;c.save();c.globalAlpha*=al;c.font=`700 ${size}px ${C.mono}`;const w=c.measureText(s).width,l=align==='left'?x:align==='right'?x-w:x-w/2;
+ rr(c,l-3,y-size/2-2,w+6,size+4,4);c.fillStyle=C.card;c.fill();c.restore();txt(c,x,y,s,col,C,size,align,700,al)}
 function emo(c,x,y,s,size=22,al=1){if(al<=0)return;c.save();c.globalAlpha*=al;c.font=`${size}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`;c.textAlign='center';c.textBaseline='middle';c.fillText(s,x,y);c.restore()}
 function path(c,pts,col,w=2,close=false,fill=null){if(pts.length<2)return;c.beginPath();c.moveTo(pts[0][0],pts[0][1]);for(const p of pts.slice(1))c.lineTo(p[0],p[1]);if(close)c.closePath();if(fill){c.fillStyle=fill;c.fill()}if(col){c.strokeStyle=col;c.lineWidth=w;c.lineJoin='round';c.lineCap='round';c.stroke()}}
 function fn(f,x0,x1,n=60){const a=[];for(let i=0;i<=n;i++){const x=x0+(x1-x0)*i/n;a.push([x,f(x)])}return a}
@@ -152,6 +189,19 @@ function needle(c,x,y,len,ang,C){c.save();c.translate(x,y);c.rotate(ang);
  c.beginPath();c.moveTo(0,-len);c.lineTo(len*.16,0);c.lineTo(-len*.16,0);c.closePath();c.fillStyle=C.red;c.fill();
  c.beginPath();c.moveTo(0,len);c.lineTo(len*.16,0);c.lineTo(-len*.16,0);c.closePath();c.fillStyle=C.mut;c.fill();
  circle(c,0,0,len*.09,C.ink);c.restore()}
+
+/* Kartendaten: Natural Earth (gemeinfrei), vereinfacht. Zahlenpaare Länge, Breite */
+const WELT={"af":[[-18,15,-13,8,-8,4,4,6,6,4,9,5,9,4,9,-1,12,-5,14,-11,12,-18,14,-22,15,-27,18,-32,18,-34,20,-35,28,-33,32,-29,33,-26,35,-24,35,-20,41,-15,39,-6,40,-4,40,-3,49,5,51,12,45,10,43,12,43,12,37,19,37,22,33,29,32,30,34,28,35,30,34,31,29,31,22,33,19,30,10,34,11,37,10,37,1,37,-2,35,-6,36,-9,33,-10,30,-13,28,-16,24,-17,21,-16,17],[43,-22,44,-25,47,-25,50,-16,50,-13,49,-12,48,-15,44,-16,44,-20]],"as":[[-180,65,-179,66,-173,64,-173,65,-170,66,-172,67,-175,67,-174,66,-180,69],[26,39,28,37,36,37,34,31,35,28,42,17,43,13,55,17,60,22,57,24,56,26,54,24,52,24,52,26,51,25,48,29,48,30,49,30,53,27,56,27,57,26,61,25,66,25,70,21,73,21,74,16,78,8,80,10,80,16,86,20,87,21,91,23,94,18,94,16,97,17,99,11,98,8,100,6,101,3,104,1,104,2,103,5,99,9,100,13,105,10,105,9,109,12,109,15,106,20,109,22,110,20,111,21,116,23,122,28,122,32,119,35,122,37,120,37,118,39,122,41,121,40,121,39,125,40,125,38,127,37,126,37,126,34,129,35,129,37,128,40,132,43,135,43,138,46,141,52,140,54,135,55,142,59,155,59,154,60,157,61,159,62,160,61,164,63,164,61,156,57,157,51,162,55,163,58,162,58,164,60,170,60,174,62,179,62,177,65,180,65,180,69,170,70,171,69,170,69,168,70,161,69,159,71,140,73,139,72,140,71,132,72,131,71,127,74,123,74,123,73,109,74,114,76,104,78,101,76,87,75,86,74,87,74,81,74,81,72,78,72,76,72,76,71,75,73,73,71,74,71,74,70,75,68,72,66,71,66,74,68,72,71,73,73,69,73,67,71,67,69,69,69,69,68,60,70,61,69,60,68,60,51,51,52,49,50,48,50,46,48,49,46,53,47,53,45,50,45,53,43,53,41,54,42,55,41,53,40,54,39,54,37,49,38,49,39,50,40,49,42,47,41,40,44,42,42,40,41,34,42],[60,75,68,77,60,76],[80,8,80,6,82,8,80,10],[91,80,100,79,100,80,96,81],[95,5,103,-4,106,-6,106,-3,102,2,97,5],[99,78,105,78,103,79],[105,-7,116,-8,111,-6,106,-6],[109,0,110,-3,116,-4,118,1,119,1,117,3,118,4,119,5,117,7,113,3,110,2],[119,-3,119,-5,120,-6,121,-3,123,-6,123,-5,122,-2,122,-2,123,-1,121,-1,120,0,124,0,125,1,121,1],[120,16,121,14,124,13,124,14,122,14,122,18,121,19],[122,7,124,8,125,6,125,7,126,6,127,7,125,10],[129,33,131,31,132,33,131,34,135,35,136,33,140,35,141,37,142,40,141,41,140,41,139,38,137,37,136,36,133,35],[131,-1,134,-2,132,-3,133,-4,134,-4,138,-5,139,-7,138,-8,141,-9,141,-3,137,-2,135,-3,134,-1],[137,75,139,75,145,76,139,76],[140,43,140,42,142,43,143,42,146,43,145,44,145,44,142,46,141,43],[142,52,142,46,144,46,143,48,143,49,145,49,143,54]],"eu":[[-24,66,-22,65,-24,65,-22,64,-23,64,-19,63,-14,65,-15,66],[-10,52,-7,52,-6,55,-7,55,-10,54],[-10,39,-9,37,-5,36,-2,37,0,39,1,41,3,42,3,43,9,44,15,40,16,38,17,40,18,40,13,44,13,46,20,42,19,40,22,37,23,36,23,37,24,38,23,40,28,42,29,45,31,47,33,46,32,45,34,44,36,45,35,46,39,47,37,45,48,41,49,42,47,45,49,46,46,48,48,50,49,50,51,52,60,51,60,68,54,69,46,67,46,67,47,68,46,68,43,69,45,67,44,66,42,66,40,65,37,65,37,64,35,64,35,66,33,67,40,66,41,67,40,68,31,70,30,70,31,70,28,71,25,71,19,70,6,63,5,62,6,59,8,58,10,59,13,55,16,56,17,59,19,60,17,61,18,63,24,66,25,65,22,63,21,61,23,60,29,60,23,59,24,58,24,57,22,57,21,55,20,54,11,54,10,55,11,56,11,58,9,57,8,54,5,53,1,50,-2,50,-2,49,-5,49,-1,46,-1,44,-9,43],[-6,57,-6,55,-3,54,-5,52,-3,51,-6,50,-3,51,1,51,2,53,-3,56,-2,58,-4,58,-3,59,-5,59],[10,80,16,77,19,79,22,79,17,80],[17,80,23,79,27,80],[51,72,54,71,58,71,55,72,60,75,60,76,56,75]],"na":[[-168,66,-165,64,-161,65,-162,64,-161,64,-165,63,-166,61,-162,60,-162,59,-157,59,-158,58,-165,54,-158,56,-151,61,-152,59,-147,61,-134,58,-128,52,-127,51,-123,49,-123,47,-125,48,-124,40,-121,35,-117,33,-114,29,-115,28,-110,23,-109,23,-115,30,-115,32,-114,32,-106,23,-105,19,-98,16,-95,16,-91,14,-87,13,-86,10,-81,7,-79,9,-78,7,-77,9,-80,10,-82,9,-84,11,-83,15,-85,16,-89,16,-88,18,-87,22,-90,21,-91,19,-96,19,-98,22,-97,28,-94,30,-90,29,-89,30,-84,30,-80,25,-81,31,-76,36,-77,38,-76,39,-76,37,-76,39,-75,39,-74,41,-72,41,-74,41,-70,42,-71,43,-67,45,-64,45,-66,44,-65,44,-60,46,-61,47,-62,46,-64,46,-65,48,-64,49,-65,49,-71,47,-66,50,-60,50,-56,52,-57,55,-62,56,-65,60,-68,58,-69,59,-70,61,-74,62,-78,62,-77,60,-79,59,-77,57,-80,55,-79,53,-80,51,-82,53,-82,55,-92,57,-93,59,-95,59,-94,61,-91,64,-87,65,-86,67,-81,67,-81,69,-86,70,-87,67,-88,69,-89,69,-91,68,-93,71,-95,72,-96,70,-94,69,-96,67,-96,68,-98,69,-101,68,-108,69,-109,68,-108,68,-109,67,-128,70,-137,69,-157,71,-167,68,-162,66],[-128,51,-126,49,-124,49],[-126,72,-123,71,-120,71,-116,73,-117,74,-125,74,-124,74],[-123,76,-116,77,-116,78,-119,78],[-119,72,-116,71,-118,71,-112,70,-117,70,-113,69,-102,69,-103,70,-101,70,-108,73,-108,73,-108,72,-110,73,-115,73],[-118,75,-112,75,-114,75,-112,74,-106,75,-106,76,-108,76,-110,77,-110,76,-109,75,-115,76],[-103,76,-100,75,-98,76,-98,77],[-102,73,-98,71,-97,72,-97,73,-98,73,-97,73,-100,74,-102,73,-100,73],[-97,77,-88,74,-80,75,-80,75,-81,76],[-97,80,-93,79,-94,79,-93,78,-86,79,-92,81],[-96,73,-94,72,-91,74,-95,74],[-92,82,-88,81,-82,80,-87,80,-85,79,-88,78,-85,78,-88,78,-88,77,-89,76,-81,76,-76,78,-76,79,-77,79,-71,80,-62,83,-79,83],[-90,72,-89,70,-79,70,-73,68,-73,67,-74,65,-78,65,-79,65,-78,64,-75,65,-66,62,-69,64,-66,63,-65,63,-68,66,-64,65,-62,67,-69,69,-67,69,-69,71,-78,73,-81,72,-82,74,-86,73,-87,73,-86,74,-88,74],[-87,64,-81,63,-80,64,-82,64,-86,66],[-85,22,-82,23,-79,22,-77,20,-78,20,-74,20,-81,23],[-74,18,-71,18,-69,18,-69,19,-73,20,-72,19],[-73,78,-67,77,-71,77,-69,76,-59,76,-55,73,-56,72,-51,71,-54,71,-55,70,-51,70,-54,67,-52,64,-48,61,-45,60,-43,60,-43,63,-40,65,-22,70,-26,70,-26,71,-24,70,-22,71,-22,71,-25,72,-22,72,-24,73,-19,74,-21,75,-20,75,-20,76,-22,77,-18,77,-20,79,-18,80,-20,80,-13,82,-23,81,-22,82,-23,82,-32,82,-21,83,-39,84,-47,83,-45,82,-50,82,-63,82,-68,80,-66,79],[-59,48,-55,47,-54,48,-53,47,-53,49,-57,50,-56,52]],"sa":[[-81,-5,-76,-15,-70,-18,-71,-32,-74,-37,-74,-43,-73,-42,-73,-44,-74,-44,-76,-47,-74,-47,-76,-49,-75,-52,-71,-54,-68,-52,-69,-51,-66,-48,-66,-47,-68,-46,-67,-46,-63,-43,-65,-41,-63,-41,-62,-39,-59,-39,-57,-37,-58,-34,-56,-35,-54,-34,-49,-29,-48,-25,-41,-22,-39,-14,-35,-9,-35,-5,-40,-3,-45,-3,-45,-2,-48,-1,-49,-1,-49,0,-51,0,-50,2,-51,4,-54,6,-57,6,-62,10,-62,11,-68,11,-70,12,-72,9,-71,12,-75,11,-77,9,-77,4,-80,1,-81,-2,-80,-3],[-75,-53,-69,-55,-65,-55,-69,-53,-71,-54]],"oz":[[113,-26,116,-32,115,-34,117,-35,131,-31,134,-33,136,-35,138,-33,137,-35,138,-34,138,-36,141,-38,144,-39,145,-38,146,-39,150,-37,154,-28,151,-22,146,-19,145,-15,144,-15,143,-11,140,-18,135,-15,136,-12,132,-11,133,-12,131,-13,130,-15,126,-14,121,-20,114,-23,114,-22,113,-24,114,-26],[141,-3,141,-9,143,-9,145,-8,148,-10,151,-10,147,-7,148,-6],[145,-41,146,-44,148,-42,148,-41],[167,-46,169,-47,171,-46,174,-41,173,-40],[173,-35,175,-37,174,-40,175,-40,175,-41,177,-40,179,-38,176,-38]],"an":[[-180,-85,-174,-85],[-165,-85,-151,-85,-143,-85],[-158,-77,-158,-78,-155,-79,-146,-80,-157,-81,-153,-82,-154,-84,-143,-85,180,-85,169,-84,160,-81,162,-79,167,-79,165,-78,164,-76,169,-74,171,-72,149,-68,145,-67,137,-67,135,-65,135,-66,120,-67,114,-66,106,-67,103,-66,100,-67,96,-67,88,-66,74,-70,70,-72,68,-72,69,-71,68,-70,70,-69,69,-68,61,-68,55,-66,39,-70,34,-69,27,-70,12,-70,11,-71,8,-70,0,-72,-10,-71,-16,-73,-16,-74,-18,-75,-36,-78,-36,-79,-30,-79,-29,-80,-58,-83,-78,-79,-78,-78,-74,-78,-77,-77,-71,-77,-61,-74,-62,-71,-66,-68,-62,-66,-62,-65,-58,-63,-68,-67,-69,-70,-67,-72,-75,-74,-104,-73,-101,-75,-112,-75,-114,-74,-145,-75,-146,-75,-146,-76,-151,-77],[-75,-72,-69,-72,-69,-71,-71,-69,-72,-71],[-66,-80,-60,-81,-61,-80],[-54,-81,-43,-80,-45,-78,-49,-78]]};
+const DE=[[9.52,47.52,9.18,47.67,8.88,47.66,8.57,47.78,8.4,47.69,8.56,47.62,8.43,47.59,7.57,47.61,7.53,47.67,7.62,48.16,7.84,48.64,8.14,48.89,8.13,48.97,7.61,49.06,7.45,49.15,7.04,49.11,6.89,49.21,6.73,49.16,6.54,49.4,6.35,49.45,6.49,49.8,6.26,49.87,6.11,50.09,6.18,50.23,6.36,50.32,6.34,50.45,6.18,50.52,6.24,50.6,5.99,50.75,6.05,50.91,5.86,51.03,6.13,51.15,6.08,51.22,6.19,51.41,6.19,51.49,5.95,51.8,6.17,51.88,6.36,51.82,6.74,51.91,6.8,51.98,6.72,52.08,6.98,52.21,7.04,52.38,6.69,52.53,6.75,52.63,7.01,52.63,7.18,52.97,7.2,53.28,7.05,53.38,7.21,53.66,8.01,53.69,8.17,53.54,8.11,53.47,8.25,53.45,8.33,53.61,8.49,53.51,8.49,53.39,8.53,53.78,8.62,53.88,9.21,53.86,9.59,53.6,9.78,53.55,9.63,53.6,9.31,53.86,8.98,53.93,8.9,54,8.91,54.26,8.65,54.29,8.65,54.4,8.95,54.47,8.96,54.54,8.68,54.79,8.67,54.9,9.25,54.81,9.74,54.83,10.02,54.67,10.03,54.58,9.87,54.47,10.14,54.49,10.21,54.41,10.36,54.44,10.73,54.32,11.01,54.38,11.06,54.28,11.01,54.18,10.81,54.08,10.86,54.01,11.4,53.95,11.8,54.14,12.11,54.17,12.58,54.47,13.03,54.41,13.15,54.28,13.45,54.14,13.73,54.15,13.87,53.85,14.26,53.73,14.41,53.22,14.13,52.88,14.62,52.53,14.55,52.36,14.75,52.08,14.6,51.83,14.74,51.63,14.73,51.52,14.91,51.46,15.02,51.25,14.77,50.82,14.61,50.86,14.55,50.99,14.32,51.04,14.25,51,14.37,50.9,13.56,50.7,13.44,50.6,13.02,50.49,12.94,50.41,12.55,50.39,12.28,50.18,12.09,50.3,12.21,50.1,12.51,49.9,12.39,49.74,12.68,49.41,12.92,49.33,13.4,48.98,13.55,48.96,13.82,48.77,13.73,48.54,13.49,48.58,13.38,48.36,12.76,48.11,12.95,47.89,12.9,47.72,13.06,47.66,13.02,47.48,12.81,47.54,12.77,47.64,12.68,47.67,12.48,47.64,12.21,47.72,12.18,47.62,11.72,47.58,11.04,47.39,10.87,47.52,10.44,47.55,10.37,47.37,10.18,47.28,10.2,47.36,10.07,47.39,9.97,47.5,9.75,47.58],[13.71,54.38,13.71,54.28,13.48,54.34,13.37,54.25,13.16,54.37,13.18,54.54,13.23,54.58,13.24,54.64,13.42,54.7,13.66,54.56,13.58,54.46],[14.21,53.95,14.21,53.87,13.93,53.88,13.92,54,13.83,54.06,13.83,54.13]];
+const KONT={na:['Nordamerika','#f97316'],sa:['Südamerika','#22a34a'],eu:['Europa','#3b82f6'],af:['Afrika','#eab308'],as:['Asien','#ef4444'],oz:['Australien/Ozeanien','#a855f7'],an:['Antarktis','#94a3b8']};
+/* Weltkarte (Plattkarte): Mitte cx/cy, s = Pixel je Grad */
+function welt(c,cx,cy,s,fill,stroke){for(const k in WELT){const f=fill(k);if(!f)continue;c.beginPath();for(const r of WELT[k]){for(let i=0;i<r.length;i+=2){const x=cx+r[i]*s,y=cy-r[i+1]*s;i?c.lineTo(x,y):c.moveTo(x,y)}c.closePath()}
+ c.fillStyle=f;c.fill();if(stroke){c.strokeStyle=stroke;c.lineWidth=.7;c.stroke()}}}
+/* Umriss von Deutschland als Pfad; liefert Umrechnung Länge/Breite → Bild */
+function deutschland(c,x0,y0,s){const X=l=>x0+(l-5.8)*s*.63,Y=b=>y0+(55.1-b)*s;c.beginPath();for(const r of DE){for(let i=0;i<r.length;i+=2)i?c.lineTo(X(r[i]),Y(r[i+1])):c.moveTo(X(r[i]),Y(r[i+1]));c.closePath()}return{X,Y}}
+/* Vereinfachte Grenzen der Großlandschaften von Nord nach Süd [Länge, Breite] */
+const GL=[[[5,56],[15.6,56]],[[5,51.6],[7.2,51.4],[8.7,52.2],[10.3,52.05],[11.4,51.75],[12.6,51.1],[15.6,51.1]],[[5,47.3],[8.5,47.55],[9.1,48.2],[12,48.85],[15.6,49]],[[5,47],[9.5,47.5],[10.2,47.7],[11.3,47.76],[13.2,47.92],[15.6,47.95]],[[5,46],[15.6,46]]];
+const glBand=(c,X,Y,k,col)=>path(c,[...GL[k],...GL[k+1].slice().reverse()].map(([l,b])=>[X(l),Y(b)]),null,0,true,col);
 
 /* ---------- Lektionen (einzige Quelle für App, Shorts und Stimme) ---------- */
 const LESSONS=[
@@ -231,7 +281,7 @@ const LESSONS=[
   {q:'Wo steht die Sonne bei uns mittags?',a:'Im Süden',o:['Im Norden','Im Osten','Im Westen'],e:'Auf der Nordhalbkugel steht die Sonne mittags im Süden.'},
   {q:'Welche Himmelsrichtung liegt zwischen Süden und Westen?',a:'Südwesten',o:['Nordwesten','Südosten','Nordosten'],e:'Zwischen Süden und Westen liegt Südwesten (SW).'},
   {q:'Wohin zeigt die rote Spitze der Kompassnadel?',a:'Nach Norden',o:['Nach Süden','Nach Osten','Dorthin, wo du hinschaust'],e:'Die Nadel ist ein Magnet; ihre rote Spitze zeigt nach Norden.'},
-  {q:'Was bedeutet „eine Karte einnorden“?',a:'Die Karte so drehen, dass ihr Norden mit dem echten Norden übereinstimmt',o:['Die Karte nach oben halten','Den Nordpol auf der Karte suchen','Die Karte zusammenfalten'],e:'Beim Einnorden drehst du die Karte, bis ihr Nordpfeil in dieselbe Richtung zeigt wie die Kompassnadel.'},
+  {q:'Was bedeutet „eine Karte einnorden“?',a:'Die Karte drehen, bis ihr Norden zum echten Norden zeigt',o:['Die Karte so falten, dass nur noch der nördliche Teil zu sehen ist','Auf der Karte den Nordpol suchen und mit einem Stift markieren','Die Karte so drehen, dass die Schrift gut zu lesen ist'],e:'Beim Einnorden drehst du die Karte, bis ihr Nordpfeil in dieselbe Richtung zeigt wie die Kompassnadel.'},
   {q:'Du gehst nach Norden und drehst dich nach rechts. Wohin gehst du jetzt?',a:'Nach Osten',o:['Nach Westen','Nach Süden','Nach Nordwesten'],e:'Im Uhrzeigersinn folgt auf Norden der Osten – rechts von Norden liegt Osten.'},
   {q:'Du schaust nach Osten. Was liegt hinter dir?',a:'Westen',o:['Süden','Norden','Nordosten'],e:'Osten und Westen liegen sich genau gegenüber.'},
   {q:'Auf der Südhalbkugel steht die Sonne mittags im …',a:'Norden',o:['Süden','Osten','Westen'],e:'Südlich des Äquators steht die Mittagssonne im Norden.'}
@@ -271,14 +321,14 @@ const LESSONS=[
   pill(c,cx,cy-r-16,'Nordpol 90° N',C.ink,C,seg(S(2),.55,.7),11);
   pill(c,cx,cy+r+16,'Südpol 90° S',C.ink,C,seg(S(2),.55,.7)*(1-seg(S(3),.3,.4)),11);
   pill(c,cx,cy+r+16,'Nullmeridian 0° · Greenwich',C.gold,C,seg(S(3),.4,.55),11);
-  if(mer>0){c.save();c.globalAlpha=mer;[30,60].forEach(d=>{const x=r*Math.sin(d*Math.PI/180);txt(c,cx+x,cy+22,d+'°O',C.teal,C,10);txt(c,cx-x,cy+22,d+'°W',C.teal,C,10)});c.restore()}
+  if(mer>0){c.save();c.globalAlpha=mer;[30,60].forEach(d=>{const x=r*Math.sin(d*Math.PI/180);tag(c,cx+x,cy+22,d+'°O',C.teal,C);tag(c,cx-x,cy+22,d+'°W',C.teal,C)});c.restore()}
   const e5=seg(S(4),0,.4);
-  if(e5>0){arrow(c,cx+40,cy-r-16,cx+40+110*e5,cy-r-16,C.teal,3,9);arrow(c,cx-40,cy-r-16,cx-40-110*e5,cy-r-16,C.teal,3,9)}
+  if(e5>0){arrow(c,cx+66,cy-r-16,cx+66+100*e5,cy-r-16,C.teal,3,9);arrow(c,cx-66,cy-r-16,cx-66-100*e5,cy-r-16,C.teal,3,9)}
   pill(c,345,62,'Osten bis 180°',C.teal,C,seg(S(4),.35,.5),11);pill(c,55,62,'Westen bis 180°',C.teal,C,seg(S(4),.35,.5),11);
  },
  quiz:[
   {q:'Wie heißt der Breitenkreis 0°?',a:'Äquator',o:['Nullmeridian','Wendekreis','Polarkreis'],e:'Der Äquator ist der Breitenkreis 0° und teilt die Erde in Nord- und Südhalbkugel.'},
-  {q:'Durch welchen Ort verläuft der Nullmeridian?',a:'Greenwich bei London',o:['Berlin','Paris','New York'],e:'Der Nullmeridian (0° Länge) führt durch die Sternwarte von Greenwich bei London.'},
+  {q:'Durch welchen Ort verläuft der Nullmeridian?',a:'Greenwich bei London',o:['Potsdam bei Berlin','Versailles bei Paris','Brooklyn in New York'],e:'Der Nullmeridian (0° Länge) führt durch die Sternwarte von Greenwich bei London.'},
   {q:'Wie viel Grad Breite hat der Nordpol?',a:'90° N',o:['180° N','0°','45° N'],e:'Die Breite zählt vom Äquator (0°) bis zu den Polen (90°).'},
   {q:'Welche Linien werden zu den Polen hin immer kürzer?',a:'Die Breitenkreise',o:['Die Längenkreise','Beide gleich','Keine'],e:'Breitenkreise werden zu den Polen kürzer; alle Längenkreise sind gleich lang.'},
   {q:'Bis zu wie viel Grad zählt man die Länge nach Osten?',a:'180°',o:['90°','360°','60°'],e:'Vom Nullmeridian zählt man 180° nach Osten und 180° nach Westen.'}
@@ -303,7 +353,7 @@ const LESSONS=[
   for(let l=-10;l<=20;l+=5){path(c,[[X(l),30],[X(l),250]],C.line,1);txt(c,X(l),266,Math.abs(l)+'°'+(l<0?'W':l>0?'O':''),C.mut,C,10)}
   for(let b=35;b<=60;b+=5){path(c,[[60,Y(b)],[370,Y(b)]],C.line,1);txt(c,32,Y(b),b+'°N',C.mut,C,10)}
   const cities=[['Berlin',13.4,52.5],['Rom',12.5,41.9],['Madrid',-3.7,40.4],['London',-0.1,51.5],['Paris',2.35,48.85]];
-  cities.forEach(([n,l,b])=>{circle(c,X(l),Y(b),4,n==='Berlin'?C.red:C.ink);txt(c,X(l)+7,Y(b)-9,n,C.ink,C,11,'left',600)});
+  cities.forEach(([n,l,b])=>{circle(c,X(l),Y(b),4,n==='Berlin'?C.red:C.ink);if(n==='London')txt(c,X(l)-8,Y(b)+5,n,C.ink,C,11,'right',600);else if(n==='Rom')txt(c,X(l)-13,Y(b)+1,n,C.ink,C,11,'right',600);else txt(c,X(l)+7,Y(b)-9,n,C.ink,C,11,'left',600)});
   c.restore();
   const bx=X(13.4),by=Y(52.5),s1=seg(S(1),0,.5),s2=seg(S(2),0,.5);
   if(s1>0){circle(c,bx,by,9*s1,null,C.red,2);dashed(c,[[bx,by],[bx-(bx-60)*s1,by]],C.red,2)}
@@ -313,12 +363,12 @@ const LESSONS=[
   pill(c,215,15,'Berlin: 52,5° N · 13,4° O',C.red,C,seg(S(3),0,.15)*(1-seg(S(4),0,.15)),11);
   const rx=X(12.5),ry=Y(41.9),s3=seg(S(3),.25,.6);
   if(s3>0){arrow(c,bx,by+10,bx+(rx-bx)*s3,by+10+(ry-by-20)*s3,C.gold,2.5,9);circle(c,rx,ry,9,null,C.gold,2)}
-  pill(c,195,214,'Rom: 41,9° N · 12,5° O',C.gold,C,seg(S(3),.55,.7),11);
+  pill(c,178,226,'Rom: 41,9° N · 12,5° O',C.gold,C,seg(S(3),.55,.7),11);
   pill(c,215,15,'52,5° = 52° 30′ (1° = 60′)',C.ac,C,seg(S(4),.1,.3),11);
  },
  quiz:[
   {q:'Was gibt man bei Koordinaten zuerst an?',a:'Die Breite',o:['Die Länge','Die Höhe','Die Zeitzone'],e:'Erst die Breite (N/S), dann die Länge (O/W).'},
-  {q:'Rom liegt bei 41,9° N, 12,5° O, Berlin bei 52,5° N, 13,4° O. In welcher Richtung liegt Rom von Berlin aus?',a:'Fast genau im Süden',o:['Im Osten','Im Westen','Im Norden'],e:'Die Länge ist fast gleich, die Breite kleiner – also liegt Rom südlich.'},
+  {q:'Rom liegt bei 41,9° N, 12,5° O, Berlin bei 52,5° N, 13,4° O. In welcher Richtung liegt Rom von Berlin aus?',a:'Fast genau im Süden',o:['Fast genau im Osten','Fast genau im Westen','Fast genau im Norden'],e:'Die Länge ist fast gleich, die Breite kleiner – also liegt Rom südlich.'},
   {q:'Wie schreibt man 52,5° in Grad und Minuten?',a:'52° 30′',o:['52° 50′','52° 5′','5° 25′'],e:'1° hat 60 Minuten. 0,5° sind also 30 Minuten.'},
   {q:'Welche Stadt liegt fast genau auf dem Nullmeridian?',a:'London',o:['Berlin','Rom','Madrid'],e:'Der Nullmeridian läuft durch Greenwich, einen Stadtteil von London.'}
  ],
@@ -353,30 +403,30 @@ const LESSONS=[
    txt(c,A[0],A[1]+18,'A',C.ink,C,13);txt(c,B[0],B[1]+18,'B',C.ink,C,13);
    c.restore();
    pill(c,200,20,'Maßstab 1 : 25.000',C.ac,C,seg(S(0),.4,.55));
-   const sb=seg(S(1),0,.4);if(sb>0){c.save();c.globalAlpha=sb;for(let i=0;i<4;i++){c.fillStyle=i%2?C.card:C.ink;c.fillRect(85+i*55,252,55,8)}c.strokeStyle=C.ink;c.strokeRect(85,252,220,8);
-    ['0','250 m','500 m','750 m','1 km'].forEach((t,i)=>txt(c,85+i*55,276,t,C.mut,C,10));c.restore()}
+   const sb=seg(S(1),0,.4);if(sb>0){c.save();c.globalAlpha=sb;for(let i=0;i<4;i++){c.fillStyle=i%2?C.card:C.ink;c.fillRect(50+i*55,252,55,8)}c.strokeStyle=C.ink;c.strokeRect(50,252,220,8);
+    ['0','250 m','500 m','750 m','1 km'].forEach((t,i)=>txt(c,50+i*55,276,t,C.mut,C,10));c.restore()}
    pill(c,355,256,'1 cm ≙ 250 m',C.ac,C,seg(S(1),.4,.55),10);
-   const ru=seg(S(2),0,.5);if(ru>0){const y=182;c.save();rr(c,82,y-2,236*1,20,3);c.globalAlpha=.85*ru;c.fillStyle=C.gold;c.fill();c.globalAlpha=ru;
+   const ru=seg(S(2),0,.5);if(ru>0){const y=182;c.save();rr(c,82,y-2,236*1,20,3);c.globalAlpha=.9*ru;c.fillStyle='#e2ad35';c.fill();c.globalAlpha=ru;
     for(let i=0;i<=40;i++){const x=90+i*5.5;if(x>90+220*ru)break;path(c,[[x,y-2],[x,y+(i%10===0?10:i%5===0?7:4)]],'#3a2a00',1)}
     for(let i=0;i<=4;i++)if(i*55<=220*ru)txt(c,90+i*55,y+13,String(i),'#3a2a00',C,9);c.restore()}
-   pill(c,200,120,'4 cm',C.gold,C,seg(S(2),.5,.65));
-   pill(c,200,120,'4 cm × 25.000 = 100.000 cm = 1 km',C.ac,C,seg(S(3),0,.2),11);
-   pill(c,200,92,'100.000 cm ÷ 100 = 1.000 m',C.mut,C,seg(S(3),.35,.5),10);
+   pill(c,200,120,'4 cm',C.gold,C,seg(S(2),.5,.65)*(1-seg(S(3),0,.12)));
+   pill(c,200,68,'4 cm × 25.000 = 100.000 cm',C.ac,C,seg(S(3),.1,.25),11);
+   pill(c,200,96,'= 1.000 m = 1 km',C.ac,C,seg(S(3),.4,.55),11);
   } else {
    const a=seg(S(4),0,.3),b=seg(S(4),.3,.6);
    c.save();c.globalAlpha=a;rr(c,20,40,170,170,12);c.fillStyle=C.card2;c.fill();c.strokeStyle=C.line;c.stroke();
    c.fillStyle=C.ink;c.fillRect(70,105,60,45);path(c,[[60,105],[100,75],[140,105]],null,0,true,C.red);
    c.fillStyle=C.card2;c.fillRect(95,128,12,22);c.fillRect(78,115,12,10);c.fillRect(112,115,12,10);
    c.globalAlpha=a*.6;circle(c,45,175,14,C.green);circle(c,160,170,16,C.green);c.globalAlpha=a;path(c,[[20,190],[190,190]],C.mut,6);c.restore();
-   pill(c,105,228,'1 : 5.000',C.ac,C,a);pill(c,105,256,'großer Maßstab',C.ink,C,a,10);pill(c,105,280,'kleine Fläche, viele Details',C.mut,C,a,10);
+   pill(c,105,226,'1 : 5.000',C.ac,C,a);pill(c,105,251,'großer Maßstab',C.ink,C,a,10);txt(c,105,273,'kleine Fläche,',C.mut,C,11,'center',700,a);txt(c,105,288,'viele Einzelheiten',C.mut,C,11,'center',700,a);
    c.save();c.globalAlpha=b;rr(c,210,40,170,170,12);c.fillStyle=C.card2;c.fill();c.strokeStyle=C.line;c.stroke();
    c.strokeStyle=C.blue;c.lineWidth=2;c.beginPath();c.moveTo(215,180);c.bezierCurveTo(260,150,300,190,375,90);c.stroke();
    [[240,80],[300,70],[330,140],[260,130],[350,180],[230,190],[290,110]].forEach(([x,y])=>circle(c,x,y,3,C.ink));path(c,[[240,80],[300,70],[330,140]],C.mut,1);c.restore();
-   pill(c,295,228,'1 : 1.000.000',C.ac,C,b);pill(c,295,256,'kleiner Maßstab',C.ink,C,b,10);pill(c,295,280,'große Fläche, wenig Details',C.mut,C,b,10);
+   pill(c,295,226,'1 : 1.000.000',C.ac,C,b);pill(c,295,251,'kleiner Maßstab',C.ink,C,b,10);txt(c,295,273,'große Fläche,',C.mut,C,11,'center',700,b);txt(c,295,288,'wenig Einzelheiten',C.mut,C,11,'center',700,b);
   }
  },
  quiz:[
-  {q:'Was bedeutet der Maßstab 1 : 50.000?',a:'1 cm auf der Karte sind 500 m in Wirklichkeit',o:['1 cm sind 50 m','1 cm sind 5 km','1 m sind 50 km'],e:'50.000 cm = 500 m.'},
+  {q:'Was bedeutet der Maßstab 1 : 50.000?',a:'1 cm auf der Karte sind 500 m in Wirklichkeit',o:['1 cm auf der Karte sind 50 m in Wirklichkeit','1 cm auf der Karte sind 5 km in Wirklichkeit','1 cm auf der Karte sind 50 km in Wirklichkeit'],e:'50.000 cm = 500 m.'},
   {q:'Welche Karte zeigt mehr Einzelheiten?',a:'Eine Karte im Maßstab 1 : 5.000',o:['Eine Karte im Maßstab 1 : 1.000.000','Beide gleich viele','Das hängt vom Papier ab'],e:'Je kleiner die Maßstabszahl, desto größer der Maßstab – und desto mehr Einzelheiten.'},
   {q:'Wie viele Zentimeter hat ein Kilometer?',a:'100.000 cm',o:['1.000 cm','10.000 cm','1.000.000 cm'],e:'1 km = 1.000 m und 1 m = 100 cm, also 100.000 cm.'}
  ],
@@ -403,7 +453,7 @@ const LESSONS=[
   const a=seg(S(0),0,.5);
   if(a>0){const pts=fn(x=>Yp(h(x)),20,20+360*a,90);c.save();path(c,[[20,285],...pts,[pts[pts.length-1][0],285]],null,0,true,C.green+'44');path(c,pts,C.green,3);c.restore();path(c,[[20,285],[380,285]],C.mut,1.5)}
   const lv=[100,200,300,400],cut=seg(S(1),0,.5);
-  lv.forEach((L,i)=>{const y=Yp(L);if(cut>0){dashed(c,[[20,y],[20+360*cut,y]],C.ac,1.2);txt(c,8,y,String(L),C.mut,C,9,'left')}});
+  lv.forEach((L,i)=>{const y=Yp(L);if(cut>0){dashed(c,[[36,y],[36+344*cut,y]],C.ac,1.2);txt(c,8,y,String(L),C.mut,C,9,'left')}});
   const top=seg(S(2),0,.6);
   lv.forEach((L,i)=>{const q=Math.sqrt(1-L/450),xl=150-90*q,xr=150+190*q,cx=(xl+xr)/2,rx=(xr-xl)/2,ry=rx*.38,y=Yp(L);
    const t=seg(S(2),i*.12,i*.12+.35);if(t>0){c.save();c.globalAlpha=t;dashed(c,[[xl,y],[xl,80]],C.mut,1);dashed(c,[[xr,y],[xr,80]],C.mut,1);
@@ -418,13 +468,13 @@ const LESSONS=[
   {q:'Was verbindet eine Höhenlinie?',a:'Alle Punkte, die gleich hoch liegen',o:['Alle Gipfel eines Gebirges','Alle Orte mit gleichem Klima','Flüsse und Seen'],e:'Eine Höhenlinie verbindet Punkte gleicher Höhe über dem Meeresspiegel.'},
   {q:'Die Höhenlinien liegen sehr eng beieinander. Was bedeutet das?',a:'Der Hang ist steil',o:['Der Hang ist flach','Dort ist ein See','Dort ist ein Tal'],e:'Eng = steil, weit = flach.'},
   {q:'Ein Berg hat Höhenlinien bei 100, 200, 300 und 400 m. Wie hoch ist der Gipfel mindestens?',a:'Über 400 m',o:['Genau 100 m','Unter 300 m','1.000 m'],e:'Der Gipfel liegt innerhalb der 400-m-Linie, also höher als 400 m.'},
-  {q:'Was bedeutet „ü. NN“ hinter einer Höhenangabe?',a:'Über dem Meeresspiegel (Normalnull)',o:['Über dem Nachbarort','Über der Nordsee-Insel','Über dem Nullmeridian'],e:'NN heißt Normalnull – die Höhe wird ab dem mittleren Meeresspiegel gemessen.'}
+  {q:'Was bedeutet „ü. NHN“ hinter einer Höhenangabe?',a:'Über dem mittleren Meeresspiegel',o:['Über dem nächsten Nachbarort','Über dem Boden der Nordsee','Über dem Nullmeridian (0° Länge)'],e:'NHN heißt Normalhöhennull – das entspricht ungefähr dem mittleren Meeresspiegel. Früher schrieb man „ü. NN“ (Normalnull).'}
  ]
 },
 {id:'zeitzonen',area:'karten',title:'Zeitzonen: Warum es in New York früher ist',short:'Die Erde dreht sich – darum hat jeder Ort seine eigene Uhrzeit.',
  steps:[
   {t:'Die Erde dreht sich in 24 Stunden einmal um sich selbst. Die Seite zur Sonne hat Tag, die andere Nacht. Wir schauen von oben auf den Nordpol.',d:8500},
-  {t:'360° geteilt durch 24 Stunden ergibt 15°. Alle 15° Länge geht die Sonne eine Stunde später auf. So entstehen 24 Zeitzonen.',d:9000},
+  {t:'360° geteilt durch 24 Stunden ergibt 15°. Alle 15° weiter nach Westen geht die Sonne eine Stunde später auf. So entstehen 24 Zeitzonen.',d:9000},
   {t:'Orte weiter im Osten sehen die Sonne früher. Ist in Berlin Mittag, geht in New York gerade erst die Sonne auf.',d:8500},
   {t:'Berlin hat die Mitteleuropäische Zeit (MEZ = UTC + 1), New York UTC − 5. Das sind 6 Stunden Unterschied: 12 Uhr in Berlin ist 6 Uhr in New York.',d:10000},
   {t:'Gegenüber vom Nullmeridian liegt bei etwa 180° die Datumsgrenze. Wer sie nach Westen überquert, springt einen Tag vor.',d:9000}
@@ -468,6 +518,45 @@ const LESSONS=[
   const a=f(h+d),o=[...new Set([f(h-d),f(h+d+1),f(h+d-1),f(h+d+2)])].filter(x=>x!==a).slice(0,3);
   return{q:`In Berlin ist es ${h} Uhr (Winterzeit). Wie spät ist es in ${n}?`,a,o,e:`${n} liegt ${Math.abs(d)} Stunde${Math.abs(d)>1?'n':''} ${d>0?'vor':'hinter'} Berlin: ${h} ${d>0?'+':'−'} ${Math.abs(d)} = ${a}.`}}
 },
+{id:'kontinente',area:'karten',title:'Kontinente und Ozeane',short:'Sieben Kontinente, fünf Ozeane – der Blick auf die ganze Erde.',
+ steps:[
+  {t:'Die Erde ist ein blauer Planet: Rund 71 Prozent der Oberfläche sind Wasser, nur 29 Prozent sind Land.',d:8000},
+  {t:'Die großen Landmassen heißen Kontinente. Meist zählt man sieben: Europa, Asien, Afrika, Nordamerika, Südamerika, Australien mit Ozeanien und die Antarktis.',d:9500},
+  {t:'Asien ist mit Abstand der größte Kontinent, danach folgt Afrika. Europa ist der zweitkleinste, Australien der kleinste Kontinent.',d:9000},
+  {t:'Europa und Asien hängen zusammen. Als Grenze gelten unter anderem das Uralgebirge und der Bosporus bei Istanbul. Beide zusammen nennt man Eurasien.',d:9500},
+  {t:'Zwischen den Kontinenten liegen fünf Ozeane: Pazifik, Atlantik, Indischer Ozean, Südpolarmeer und Nordpolarmeer. Der Pazifik ist größer als alle Kontinente zusammen.',d:10000}
+ ],
+ merk:'7 Kontinente, 5 Ozeane. Größter Kontinent: Asien. Größter Ozean: Pazifik.',
+ info:{was:'Kontinente (Erdteile) sind die großen zusammenhängenden Landmassen der Erde. Ozeane sind die großen Weltmeere dazwischen.',
+  wie:'Suche zuerst Afrika in der Mitte der Karte. Nördlich davon liegt Europa, östlich Asien, westlich über dem Atlantik liegen Nord- und Südamerika.',
+  bed:'Wer die Kontinente kennt, kann Länder, Klimazonen und Nachrichten aus aller Welt schnell einordnen.',
+  tipp:'Auf flachen Weltkarten wirken Gebiete nahe den Polen zu groß. In Wirklichkeit ist Afrika rund 14-mal so groß wie Grönland.'},
+ draw(c,S,C,step){
+  const s=1.08,cx=200,cy=140,X=l=>cx+l*s,Y=b=>cy-b*s,o=seg(S(0),0,.3);
+  c.save();c.globalAlpha=o;c.fillStyle='#1d4ed8';rr(c,4,36,392,204,10);c.fill();c.restore();
+  const ord=['eu','as','af','na','sa','oz','an'];
+  const oz=step===4?seg(S(4),0,.2):0;
+  c.save();c.globalAlpha=o*(1-.55*oz);
+  welt(c,cx,cy,s,k=>{if(step===0)return'#4d9a5a';if(step===1)return S(1)>ord.indexOf(k)*.11?KONT[k][1]:'#4d9a5a';
+   if(step===2)return k==='as'||(k==='af'&&S(2)>.3)||(k==='eu'&&S(2)>.5)||(k==='oz'&&S(2)>.65)?KONT[k][1]:'#64748b';
+   if(step===3)return k==='eu'||k==='as'?KONT[k][1]:'#64748b';return KONT[k][1]},'#0f172a');c.restore();
+  if(step===0){const p=seg(S(0),.4,.8);c.fillStyle='#1d4ed8';c.fillRect(40,258,320*.71*p,24);c.fillStyle='#4d9a5a';c.fillRect(40+320*.71*p,258,320*.29*p,24);
+   if(p>.95){txt(c,40+113,271,'71 % Wasser','#ffffff',C,12);txt(c,40+274,271,'29 % Land','#ffffff',C,12)}pill(c,200,20,'Der blaue Planet',C.blue,C,seg(S(0),.15,.3),12)}
+  const L={eu:[8,73,'Europa'],as:[92,42,'Asien'],af:[20,4,'Afrika'],na:[-102,46,'Nordamerika'],sa:[-112,-18,'Südamerika'],oz:[134,-50,'Australien'],an:[0,-80,'Antarktis']};
+  if(step===1){ord.forEach((k,i)=>{const[l,b,n]=L[k];pill(c,X(l),Y(b),n,C.ink,C,seg(S(1),i*.11,i*.11+.1),11)});pill(c,200,262,'7 Kontinente',C.ac,C,seg(S(1),.8,.9),13)}
+  if(step===2){pill(c,X(92),Y(42),'1. Asien',C.ink,C,seg(S(2),.1,.2),12);pill(c,X(20),Y(4),'2. Afrika',C.ink,C,seg(S(2),.3,.4),12);pill(c,X(8),Y(73),'6. Europa',C.ink,C,seg(S(2),.5,.6),12);pill(c,X(134),Y(-50),'7. Australien',C.ink,C,seg(S(2),.65,.75),12);pill(c,200,262,'Rangfolge nach Fläche',C.mut,C,seg(S(2),.1,.2),11)}
+  if(step===3){const u=seg(S(3),.25,.6);if(u>0)path(c,[[X(60),Y(69)],[X(60),Y(69-18*u)]],'#ffffff',4);if(S(3)>.5)circle(c,X(29),Y(41),5,'#ffffff','#0f172a',1.5);
+   pill(c,X(10),Y(75),'Europa',C.blue,C,seg(S(3),.05,.2),12);pill(c,X(110),Y(42),'Asien',C.red,C,seg(S(3),.05,.2),12);pill(c,X(92),Y(75),'Ural',C.ink,C,seg(S(3),.35,.5),11);pill(c,X(-18),Y(30),'Bosporus',C.ink,C,seg(S(3),.5,.65),11);if(S(3)>.55)path(c,[[X(8),Y(34)],[X(26),Y(40)]],'#ffffff',1.5);pill(c,200,262,'Europa + Asien = Eurasien',C.ac,C,seg(S(3),.7,.85),12)}
+  if(step===4){[['Pazifik',-140,2],['Atlantik',-32,24],['Indischer Ozean',76,-24],['Südpolarmeer',-10,-62],['Nordpolarmeer',0,84]].forEach(([n,l,b],i)=>pill(c,X(l),Y(b),n,C.blue,C,seg(S(4),.1+i*.13,.22+i*.13),11));pill(c,200,262,'5 Ozeane',C.ac,C,seg(S(4),.8,.9),13)}
+ },
+ quiz:[
+  {q:'Welcher Kontinent ist der größte?',a:'Asien',o:['Afrika','Nordamerika','Europa'],e:'Asien ist mit rund 44 Millionen km² der größte Kontinent, danach folgt Afrika mit rund 30 Millionen km².'},
+  {q:'Welcher Ozean ist der größte?',a:'Der Pazifik',o:['Der Atlantik','Der Indische Ozean','Das Nordpolarmeer'],e:'Der Pazifik ist größer als alle Kontinente zusammen.'},
+  {q:'Wie viel Prozent der Erdoberfläche sind ungefähr Wasser?',a:'Etwa 71 Prozent',o:['Etwa 29 Prozent','Etwa 50 Prozent','Etwa 90 Prozent'],e:'Rund 71 Prozent sind Wasser, 29 Prozent sind Land.'},
+  {q:'Welches Gebirge gilt als Grenze zwischen Europa und Asien?',a:'Der Ural',o:['Die Alpen','Der Himalaya','Die Anden'],e:'Der Ural verläuft in Russland von Norden nach Süden.'},
+  {q:'Welcher Ozean liegt zwischen Europa und Nordamerika?',a:'Der Atlantik',o:['Der Pazifik','Der Indische Ozean','Das Südpolarmeer'],e:'Der Atlantik trennt Europa und Afrika von Nord- und Südamerika.'}
+ ]
+},
 /* Bereich 2: Planet Erde */
 {id:'schalenbau',area:'erde',title:'Der Schalenbau der Erde',short:'Kruste, Mantel, Kern – ein Blick ins Innere der Erde.',
  steps:[
@@ -497,7 +586,7 @@ const LESSONS=[
  },
  quiz:[
   {q:'Welche Schale der Erde ist die dünnste?',a:'Die Erdkruste',o:['Der Erdmantel','Der äußere Kern','Der innere Kern'],e:'Die Kruste ist nur 5 bis 70 km dick – die anderen Schalen sind Tausende Kilometer dick.'},
-  {q:'Woraus besteht der äußere Kern?',a:'Aus flüssigem Eisen und Nickel',o:['Aus Eis','Aus festem Granit','Aus Luft'],e:'Der äußere Kern ist flüssig und besteht vor allem aus Eisen und Nickel.'},
+  {q:'Woraus besteht der äußere Kern?',a:'Aus flüssigem Eisen und Nickel',o:['Aus festem Granit und Basalt','Aus gefrorenem Wasser und Gas','Aus zähem Gestein und Sand'],e:'Der äußere Kern ist flüssig und besteht vor allem aus Eisen und Nickel.'},
   {q:'Warum ist der innere Kern fest, obwohl er so heiß ist?',a:'Wegen des riesigen Drucks',o:['Weil er kalt ist','Weil er aus Eis besteht','Weil er hohl ist'],e:'Der enorme Druck der darüberliegenden Schichten hält das Eisen fest.'},
   {q:'Wie weit ist es ungefähr bis zum Erdmittelpunkt?',a:'6.371 km',o:['637 km','63.710 km','12 km'],e:'Der mittlere Erdradius beträgt rund 6.371 km.'}
  ]
@@ -540,8 +629,8 @@ const LESSONS=[
  },
  quiz:[
   {q:'Wie schnell bewegen sich Erdplatten ungefähr?',a:'Wenige Zentimeter pro Jahr',o:['Mehrere Meter pro Tag','Einige Kilometer pro Jahr','Gar nicht'],e:'Erdplatten wandern etwa so schnell, wie Fingernägel wachsen: wenige Zentimeter pro Jahr.'},
-  {q:'Was treibt die Platten an?',a:'Strömungen im heißen Erdmantel',o:['Der Wind','Die Gezeiten','Der Mond'],e:'Wärme aus dem Erdinneren erzeugt Strömungen im Mantel, die die Platten mitziehen.'},
-  {q:'Was passiert, wo zwei Platten auseinanderdriften?',a:'Magma steigt auf und bildet neuen Meeresboden',o:['Ein Gebirge faltet sich auf','Eine Platte taucht ab','Es passiert nichts'],e:'Am Mittelatlantischen Rücken entsteht so ständig neuer Ozeanboden.'},
+  {q:'Was treibt die Platten an?',a:'Strömungen im heißen Erdmantel',o:['Die Wellen und Gezeiten im Meer','Starke Winde in der Atmosphäre','Die Anziehungskraft des Mondes'],e:'Wärme aus dem Erdinneren erzeugt Strömungen im Mantel, die die Platten mitziehen.'},
+  {q:'Was passiert, wo zwei Platten auseinanderdriften?',a:'Magma steigt auf und bildet neuen Meeresboden',o:['Die Gesteinsschichten falten sich zu einem Gebirge','Eine Platte taucht unter die andere Platte ab','Das Meer trocknet aus und wird zur Wüste'],e:'Am Mittelatlantischen Rücken entsteht so ständig neuer Ozeanboden.'},
   {q:'Wie hieß der Superkontinent, zu dem alle Kontinente einst gehörten?',a:'Pangäa',o:['Atlantis','Eurasien','Gondwana-Land'],e:'Vor rund 250 Millionen Jahren bildeten alle Kontinente zusammen Pangäa.'}
  ]
 },
@@ -579,8 +668,8 @@ const LESSONS=[
  quiz:[
   {q:'Wie heißt Magma, sobald es an der Erdoberfläche austritt?',a:'Lava',o:['Asche','Bims','Granit'],e:'Unter der Erde heißt es Magma, an der Oberfläche Lava.'},
   {q:'Wie heißt der Kanal, durch den Magma aufsteigt?',a:'Schlot',o:['Krater','Kamin der Erde','Magmakammer'],e:'Durch den Schlot steigt das Magma von der Magmakammer zum Krater.'},
-  {q:'Warum leben viele Menschen trotz der Gefahr an Vulkanen?',a:'Der Boden ist durch Vulkanasche sehr fruchtbar',o:['Dort ist es immer kühl','Dort gibt es keine Erdbeben','Dort regnet es nie'],e:'Vulkanische Böden sind reich an Mineralstoffen und sehr fruchtbar.'},
-  {q:'Wie entsteht ein Schichtvulkan?',a:'Lava und Asche lagern sich nach vielen Ausbrüchen in Schichten ab',o:['Durch Wind und Sand','Durch einen Meteoriten','Durch Gletscher'],e:'Jeder Ausbruch legt eine neue Schicht auf – der Berg wächst.'}
+  {q:'Warum leben viele Menschen trotz der Gefahr an Vulkanen?',a:'Der Boden ist durch Vulkanasche sehr fruchtbar',o:['An Vulkanen gibt es niemals starke Erdbeben','Das Klima ist dort das ganze Jahr über kühl','Vulkane brechen nur ein einziges Mal aus'],e:'Vulkanische Böden sind reich an Mineralstoffen und sehr fruchtbar.'},
+  {q:'Wie entsteht ein Schichtvulkan?',a:'Lava und Asche lagern sich Schicht für Schicht ab',o:['Wind weht über viele Jahre Sand zu einem hohen Berg auf','Zwei Platten schieben alte Meeresschichten zusammen','Ein Gletscher schiebt Gestein und Geröll zu einem Wall'],e:'Jeder Ausbruch legt eine neue Schicht auf – der Berg wächst.'}
  ]
 },
 {id:'erdbeben',area:'erde',title:'Erdbeben und Tsunami',short:'Warum die Erde bebt und wie ein Tsunami entsteht.',
@@ -612,7 +701,7 @@ const LESSONS=[
    [[150,1],[200,1],[250,1]].forEach(([x])=>{c.fillStyle=C.ink;c.fillRect(x-10+shake,top-20,20,20);path(c,[[x-13+shake,top-20],[x+shake,top-31],[x+13+shake,top-20]],null,0,true,C.red)});
    const sg=seg(S(3),0,.8);if(S(3)>0){c.save();c.globalAlpha=seg(S(3),0,.15);rr(c,20,12,360,70,10);c.fillStyle=C.card;c.fill();c.strokeStyle=C.line;c.stroke();c.restore();
     const pts=fn(x=>{const u=(x-30)/340;const amp=u<.3?2:u<.4?6:u<.6?28*Math.exp(-(((u-.5)/.07)**2))+4:3;return 47+amp*Math.sin(x*1.3)},30,30+340*sg,200);path(c,pts,C.red,1.5)}
-   pill(c,200,96,'+1 Magnitude ≈ 32 × Energie',C.ac,C,seg(S(3),.6,.75),11);
+   pill(c,200,150,'+1 Magnitude ≈ 32 × Energie',C.ac,C,seg(S(3),.6,.75),11);
   } else {
    const p=S(4);c.fillStyle='#5b4636';path(c,[[0,260],[300,250],[340,170],[400,150],[400,300],[0,300]],null,0,true,'#7a6450');
    const sea=x=>x<340;const wx=40+300*seg(p,.15,.9),wh=10+60*seg(p,.5,.95);
@@ -627,7 +716,7 @@ const LESSONS=[
   {q:'Wie heißt der Punkt an der Oberfläche genau über dem Erdbebenherd?',a:'Epizentrum',o:['Hypozentrum','Krater','Magmakammer'],e:'Das Epizentrum liegt senkrecht über dem Herd (Hypozentrum).'},
   {q:'Womit zeichnet man Erdbebenwellen auf?',a:'Mit einem Seismografen',o:['Mit einem Barometer','Mit einem Kompass','Mit einem Thermometer'],e:'Der Seismograf misst und zeichnet die Erschütterungen auf.'},
   {q:'Ein Beben hat Magnitude 7, ein anderes 6. Wie viel mehr Energie setzt das stärkere ungefähr frei?',a:'Etwa 32-mal so viel',o:['Doppelt so viel','Genauso viel','1.000-mal so viel'],e:'Jede Stufe auf der Magnitudenskala bedeutet etwa 32-mal mehr Energie.'},
-  {q:'Was solltest du an der Küste nach einem starken Erdbeben tun?',a:'Sofort höher gelegene Orte aufsuchen',o:['Ans Wasser gehen und schauen','Im Keller warten','Schwimmen gehen'],e:'Ein Tsunami kann wenige Minuten nach dem Beben die Küste erreichen.'}
+  {q:'Was solltest du an der Küste nach einem starken Erdbeben tun?',a:'Sofort höher gelegene Orte aufsuchen',o:['Am Strand auf die nächste Welle warten','Im Keller eines Hauses Schutz suchen','Mit einem Boot aufs Meer hinausfahren'],e:'Ein Tsunami kann wenige Minuten nach dem Beben die Küste erreichen.'}
  ]
 },
 {id:'gebirge',area:'erde',title:'Wie Gebirge entstehen',short:'Wenn Platten zusammenstoßen, falten sich Berge auf.',
@@ -636,7 +725,7 @@ const LESSONS=[
   {t:'Zwei Erdplatten bewegen sich aufeinander zu und drücken die Gesteinsschichten von beiden Seiten zusammen.',d:7500},
   {t:'Die Schichten werfen sich auf wie ein Teppich, den man zusammenschiebt: Es entstehen Falten. So wächst ein Faltengebirge.',d:8500},
   {t:'So sind die Alpen entstanden: Die Afrikanische Platte schiebt sich gegen die Eurasische Platte. Darum findet man hoch in den Alpen versteinerte Meerestiere.',d:9500},
-  {t:'Gleichzeitig tragen Wind, Wasser und Eis die Berge ab. Diese Abtragung heißt Erosion. Ohne Druck von unten würden Gebirge mit der Zeit flacher.',d:9000}
+  {t:'Gleichzeitig tragen Wind, Wasser und Eis die Berge ab. Diese Abtragung heißt Erosion. Schieben die Platten nicht weiter nach, werden Gebirge mit der Zeit flacher.',d:9000}
  ],
  merk:'Druck von der Seite + Schichten aus dem Meer = Faltengebirge.',
  info:{was:'Ein Faltengebirge entsteht, wenn Gesteinsschichten durch Plattenbewegung zusammengeschoben und aufgefaltet werden.',
@@ -663,10 +752,10 @@ const LESSONS=[
   pill(c,200,24,'Erosion: Wind · Wasser · Eis',C.blue,C,seg(S(4),.3,.45),11);
  },
  quiz:[
-  {q:'Wie entsteht ein Faltengebirge?',a:'Gesteinsschichten werden durch Plattenbewegung zusammengeschoben',o:['Durch einen Vulkanausbruch','Durch Gletscher, die Steine aufhäufen','Durch Wind, der Sand aufweht'],e:'Der Druck von der Seite faltet die Schichten auf.'},
-  {q:'Warum findet man hoch in den Alpen versteinerte Meerestiere?',a:'Die Gesteine entstanden einst im Meer und wurden aufgefaltet',o:['Vögel haben sie dorthin getragen','Früher reichte das Meer bis zum Gipfel','Touristen haben sie verloren'],e:'Die Schichten lagerten sich im Meer ab und wurden später zu Bergen gefaltet.'},
+  {q:'Wie entsteht ein Faltengebirge?',a:'Platten schieben Gesteinsschichten zusammen',o:['Lava und Asche türmen sich nach vielen Ausbrüchen auf','Gletscher schieben über lange Zeit große Steine zusammen','Wind weht über Millionen Jahre Sand zu Bergen auf'],e:'Der Druck von der Seite faltet die Schichten auf.'},
+  {q:'Warum findet man hoch in den Alpen versteinerte Meerestiere?',a:'Die Gesteine entstanden im Meer und wurden aufgefaltet',o:['Das Meer reichte in der Eiszeit bis zu den Gipfeln hinauf','Vögel haben die Tiere vom Meer in die Berge getragen','Gletscher haben die Tiere von der Nordsee mitgebracht'],e:'Die Schichten lagerten sich im Meer ab und wurden später zu Bergen gefaltet.'},
   {q:'Welche beiden Platten haben die Alpen aufgefaltet?',a:'Afrikanische und Eurasische Platte',o:['Pazifische und Nordamerikanische Platte','Indische und Australische Platte','Antarktische und Südamerikanische Platte'],e:'Afrika schiebt sich nach Norden gegen Eurasien.'},
-  {q:'Was bedeutet Erosion?',a:'Abtragung von Gestein durch Wind, Wasser und Eis',o:['Anheben von Gebirgen','Ausbruch eines Vulkans','Entstehung von Meeresboden'],e:'Erosion trägt Gestein ab – Berge werden flacher.'}
+  {q:'Was bedeutet Erosion?',a:'Abtragung von Gestein durch Wind, Wasser und Eis',o:['Auffaltung von Gestein durch zwei Erdplatten','Aufstieg von Magma durch den Schlot eines Vulkans','Entstehung von neuem Boden tief im Meer'],e:'Erosion trägt Gestein ab – Berge werden flacher.'}
  ]
 },
 /* Bereich 3: Klima & Wetter */
@@ -684,18 +773,19 @@ const LESSONS=[
   bed:'Die Jahreszeiten bestimmen, wann Pflanzen wachsen, wann geerntet wird und wie Tiere leben.',
   tipp:'Im Januar ist die Erde der Sonne sogar am nächsten – und trotzdem ist bei uns Winter. Der Abstand ist also nicht der Grund.'},
  draw(c,S,C,step){
-  const cx=200,cy=150,P=t=>[cx+150*Math.cos(t),cy+60*Math.sin(t)];
+  const cx=200,cy=150,P=t=>[cx+150*Math.cos(t),cy-60*Math.sin(t)]; // von Norden gesehen: gegen den Uhrzeigersinn
   const o=seg(S(0),0,.2);c.save();c.globalAlpha=o;c.setLineDash([4,6]);c.beginPath();c.ellipse(cx,cy,150,60,0,0,Math.PI*2);c.strokeStyle=C.mut;c.lineWidth=1.5;c.stroke();c.restore();
   sun(c,cx,cy,24,C,o);
   const earth=(t,al=1)=>{if(al<=0)return;const[x,y]=P(t),ts=Math.atan2(cy-y,cx-x);c.save();c.globalAlpha*=al;circle(c,x,y,18,'#2563eb');
    c.beginPath();c.arc(x,y,18,ts+Math.PI/2,ts+Math.PI*1.5);c.closePath();c.fillStyle='rgba(0,0,0,.5)';c.fill();
    const ax=-.4,ay=-.92;path(c,[[x-ax*26,y-ay*26],[x+ax*26,y+ay*26]],C.ink,2);circle(c,x+ax*26,y+ay*26,3,C.red);
    path(c,[[x-.92*18,y+.4*18],[x+.92*18,y-.4*18]],'#93c5fd',1.2);c.restore()};
+  if(step===0||step===2||step===3)for(const t of [.8,2.35,3.95,5.5]){const[x,y]=P(t),[u,v]=P(t+.12);c.save();c.globalAlpha=o*.9;arrow(c,x,y,u,v,C.mut,2,8);c.restore()}
   if(step===0){const t=seg(S(0),.2,.95)*Math.PI*2;earth(t,o);pill(c,cx,24,'Erdachse 23,5° geneigt',C.ac,C,seg(S(0),.3,.45),11)}
   if(step===1){earth(0);pill(c,345,82,'21. Juni',C.gold,C,seg(S(1),.1,.25),11);pill(c,340,220,'Sommer bei uns',C.red,C,seg(S(1),.3,.45),11);
    const r=seg(S(1),.1,.4);if(r>0)for(let i=-1;i<=1;i++)arrow(c,cx+30,cy+i*8,cx+30+90*r,cy+i*8,C.gold,1.5,6)}
   if(step===2){const t=seg(S(2),0,.4)*Math.PI;earth(t);pill(c,60,82,'21. Dezember',C.gold,C,seg(S(2),.4,.55),11);pill(c,62,220,'Winter bei uns',C.blue,C,seg(S(2),.5,.65),11)}
-  if(step===3){const a=seg(S(3),0,.3);earth(Math.PI*1.5,a);earth(Math.PI*.5,a);pill(c,300,92,'März',C.gold,C,seg(S(3),.2,.35),11);pill(c,300,212,'September',C.gold,C,seg(S(3),.3,.45),11);
+  if(step===3){const a=seg(S(3),0,.3);earth(Math.PI*1.5,a);earth(Math.PI*.5,a);pill(c,285,68,'September',C.gold,C,seg(S(3),.3,.45),11);pill(c,275,234,'März',C.gold,C,seg(S(3),.2,.35),11);
    pill(c,cx,24,'Tag und Nacht gleich lang',C.ac,C,seg(S(3),.5,.65),11)}
   if(step===4){earth(0);earth(Math.PI);pill(c,345,82,'Juni',C.gold,C,1,11);pill(c,60,82,'Dezember',C.gold,C,1,11);
    pill(c,330,222,'Australien: Winter',C.blue,C,seg(S(4),.2,.35),10);pill(c,70,222,'Australien: Sommer',C.red,C,seg(S(4),.4,.55),10);
@@ -712,7 +802,7 @@ const LESSONS=[
  steps:[
   {t:'Die Sonne erwärmt die Erde ungleich. Am Äquator treffen ihre Strahlen steil auf, an den Polen sehr flach. Flache Strahlen verteilen sich auf eine größere Fläche – dort wird es weniger warm.',d:10000},
   {t:'Rund um den Äquator liegen die Tropen. Hier ist es das ganze Jahr heiß, oft auch feucht – es gibt keine Jahreszeiten wie bei uns.',d:8500},
-  {t:'Danach folgen die Subtropen: heiße, trockene Sommer und milde Winter. Hier liegen viele Wüsten und das Mittelmeer.',d:8500},
+  {t:'Danach folgen die Subtropen: heiße Sommer und milde Winter. Hier liegen viele Wüsten und das Mittelmeer. Am Mittelmeer sind die Sommer trocken, in Ostasien dagegen feucht.',d:8500},
   {t:'In der gemäßigten Zone gibt es vier deutliche Jahreszeiten. Hier liegt auch Deutschland.',d:7500},
   {t:'Rund um die Pole liegt die kalte Zone (Polarzone): lange, eisige Winter und kurze, kühle Sommer.',d:7500}
  ],
@@ -734,15 +824,15 @@ const LESSONS=[
   pill(c,70,cy+30,'steil → viel Wärme',C.red,C,ry*seg(S(0),.5,.6),10);pill(c,70,Y(70)-6,'flach → wenig Wärme',C.blue,C,ry*seg(S(0),.65,.75),10);
   const L=[[12,126],[32,92],[50,64],[75,36]];
   Z.forEach(([lo,hi,col,n,k],i)=>{const v=seg(S(k),.3,.5);if(v<=0)return;const lat=L[i][0],py=L[i][1],gx=cx-r*Math.cos(lat*Math.PI/180)+6,gy=Y(lat);
-   c.save();c.globalAlpha=v;path(c,[[118,py],[gx,gy]],col,1.5);c.restore();pill(c,64,py,n,col,C,v,10)});
+   c.save();c.globalAlpha=v;path(c,[[64+(n.length*6.9+16)/2,py],[gx,gy]],col,2.5);c.restore();pill(c,64,py,n,C.ink,C,v,10)});
   const d=seg(S(3),.5,.7);if(d>0){circle(c,cx+18,Y(51),4,C.ink);pill(c,350,Y(51)-10,'Deutschland',C.ink,C,d,10)}
   txt(c,cx+r+8,cy,'0°',C.mut,C,10,'left');
  },
  quiz:[
   {q:'In welcher Klimazone liegt Deutschland?',a:'In der gemäßigten Zone',o:['In den Tropen','In den Subtropen','In der kalten Zone'],e:'Deutschland liegt in der gemäßigten Zone mit vier Jahreszeiten.'},
-  {q:'Warum ist es an den Polen kälter als am Äquator?',a:'Die Sonnenstrahlen treffen flach auf und verteilen sich auf eine größere Fläche',o:['Die Pole sind weiter von der Sonne entfernt','Dort gibt es mehr Wolken','Der Mond verdeckt die Sonne'],e:'Flache Strahlen verteilen die gleiche Energie auf eine größere Fläche.'},
+  {q:'Warum ist es an den Polen kälter als am Äquator?',a:'Die Sonnenstrahlen treffen dort viel flacher auf',o:['Die Pole sind viel weiter von der Sonne entfernt als der Äquator','Über den Polen hängen das ganze Jahr besonders dichte Wolken','Der Mond verdeckt an den Polen die meiste Zeit die Sonne'],e:'Flache Strahlen verteilen die gleiche Energie auf eine größere Fläche.'},
   {q:'Wo ist es das ganze Jahr heiß und es gibt keine Jahreszeiten wie bei uns?',a:'In den Tropen',o:['In der gemäßigten Zone','In der kalten Zone','In den Subtropen'],e:'In den Tropen um den Äquator ist es ganzjährig heiß.'},
-  {q:'In welcher Zone liegen das Mittelmeer und viele große Wüsten?',a:'In den Subtropen',o:['In den Tropen','In der kalten Zone','In der gemäßigten Zone'],e:'Die Subtropen haben heiße, trockene Sommer – hier liegen z. B. die Sahara und das Mittelmeer.'}
+  {q:'In welcher Zone liegen das Mittelmeer und viele große Wüsten?',a:'In den Subtropen',o:['In den Tropen','In der kalten Zone','In der gemäßigten Zone'],e:'Die Subtropen haben heiße Sommer und milde Winter – hier liegen z. B. das Mittelmeer und große Teile der Sahara.'}
  ]
 },
 {id:'klimadiagramm',area:'klima',title:'Ein Klimadiagramm lesen',short:'Temperatur und Niederschlag eines Ortes auf einen Blick.',
@@ -763,18 +853,18 @@ const LESSONS=[
   const X=i=>62+i*25,Y=t=>250-(t+10)*4.2;
   const a=seg(S(0),0,.4);c.save();c.globalAlpha=a;path(c,[[50,Y(-10)],[350,Y(-10)]],C.mut,1.5);path(c,[[50,Y(40)],[50,Y(-10)]],C.red,1.5);path(c,[[350,Y(40)],[350,Y(-10)]],C.blue,1.5);
   for(let t=-10;t<=40;t+=10){txt(c,44,Y(t),String(t),C.red,C,10,'right');if(t>=0)txt(c,356,Y(t),String(t*2),C.blue,C,10,'left');path(c,[[50,Y(t)],[350,Y(t)]],C.line,.8)}
-  'JFMAMJJASOND'.split('').forEach((m,i)=>txt(c,X(i),262,m,C.mut,C,10));txt(c,30,28,'°C',C.red,C,10);txt(c,368,28,'mm',C.blue,C,10);c.restore();
+  'JFMAMJJASOND'.split('').forEach((m,i)=>txt(c,X(i),262,m,C.mut,C,10));txt(c,30,23,'°C',C.red,C,11);txt(c,368,23,'mm',C.blue,C,11);c.restore();
   const b=seg(S(2),0,.7);N.forEach((n,i)=>{const v=seg(b,i/12,i/12+.2);if(v<=0)return;const h=(n/2)*4.2*v;c.fillStyle='rgba(37,99,235,.75)';c.fillRect(X(i)-7,Y(0)-h,14,h)});
   const r=seg(S(1),0,.7);if(r>0){const n=Math.max(1,Math.ceil(11*r));const pts=T.slice(0,n+1).map((t,i)=>[X(i),Y(t)]);path(c,pts,C.red,3);pts.forEach(p=>circle(c,p[0],p[1],2.5,C.red))}
-  pill(c,X(6),Y(19)-18,'Juli · 19 °C',C.red,C,seg(S(1),.7,.85),10);
+  pill(c,X(6),Y(19)-18,'Juli · 19 °C',C.red,C,seg(S(1),.6,.75)*(1-seg(S(2),0,.12)),10);
   pill(c,200,16,'Berlin · 52° N · 9,9 °C · 551 mm',C.ink,C,seg(S(3),0,.25),11);
   pill(c,200,40,'10 °C ≙ 20 mm',C.ac,C,seg(S(4),.1,.25),10);pill(c,200,64,'Säulen über der Linie → humid',C.blue,C,seg(S(4),.45,.6),10);
  },
  quiz:[
-  {q:'Was zeigt die rote Linie in einem Klimadiagramm?',a:'Die durchschnittliche Temperatur',o:['Den Niederschlag','Die Sonnenstunden','Die Windstärke'],e:'Rote Linie = Temperatur in °C, blaue Säulen = Niederschlag in mm.'},
-  {q:'Was bedeutet 1 mm Niederschlag?',a:'1 Liter Wasser auf einem Quadratmeter',o:['1 Tropfen pro Tag','1 Liter pro Haus','1 cm Schnee'],e:'1 mm Niederschlag = 1 Liter pro Quadratmeter.'},
+  {q:'Was zeigt die rote Linie in einem Klimadiagramm?',a:'Die durchschnittliche Temperatur',o:['Den Niederschlag im Monat','Die Zahl der Sonnenstunden','Die mittlere Windstärke'],e:'Rote Linie = Temperatur in °C, blaue Säulen = Niederschlag in mm.'},
+  {q:'Was bedeutet 1 mm Niederschlag?',a:'1 Liter Wasser auf einem Quadratmeter',o:['1 Liter Wasser auf einem ganzen Hausdach','1 Zentimeter Schnee auf einer Wiese','1 Tropfen Wasser auf einem Quadratmeter'],e:'1 mm Niederschlag = 1 Liter pro Quadratmeter.'},
   {q:'In einem Monat liegt die Temperaturlinie über den Niederschlagssäulen. Wie nennt man diesen Monat?',a:'Arid (trocken)',o:['Humid (feucht)','Tropisch','Polar'],e:'Liegt die Temperaturkurve über den Säulen, verdunstet mehr Wasser als fällt – der Monat ist arid.'},
-  {q:'Das Klimadiagramm zeigt Kairo (Ägypten). Wie ist das Klima dort?',a:'Heiß und das ganze Jahr trocken',o:['Kalt und feucht','Mild und sehr regnerisch','Eisig mit viel Schnee'],e:'Die Temperatur ist hoch, fast kein Niederschlag – alle Monate sind arid. Kairo liegt in der Wüste.',
+  {q:'Das Klimadiagramm zeigt Kairo (Ägypten). Wie ist das Klima dort?',a:'Heiß und das ganze Jahr trocken',o:['Kalt und das ganze Jahr feucht','Mild und im Sommer sehr nass','Eisig und im Winter viel Schnee'],e:'Die Temperatur ist hoch, fast kein Niederschlag – alle Monate sind arid. Kairo liegt in der Wüste.',
    pic:(c,C)=>{const T=[14,15,18,22,25,27,28,28,26,23,19,15],N=[5,4,3,1,0,0,0,0,0,1,3,6],X=i=>30+i*13,Y=t=>170-(t+10)*2.8;
     path(c,[[24,170],[184,170]],C.mut,1);for(let t=0;t<=40;t+=10){path(c,[[24,Y(t)],[184,Y(t)]],C.line,.6);txt(c,18,Y(t),String(t),C.red,C,8,'right')}
     N.forEach((n,i)=>{const h=n/2*2.8;c.fillStyle='rgba(37,99,235,.8)';c.fillRect(X(i)-4,Y(0)-h,8,h)});path(c,T.map((t,i)=>[X(i),Y(t)]),C.red,2.5);
@@ -815,7 +905,7 @@ const LESSONS=[
  },
  quiz:[
   {q:'Wie heißt es, wenn Wasser durch Wärme zu Wasserdampf wird?',a:'Verdunstung',o:['Kondensation','Niederschlag','Versickerung'],e:'Bei der Verdunstung wird flüssiges Wasser zu unsichtbarem Wasserdampf.'},
-  {q:'Wie entstehen Wolken?',a:'Wasserdampf kühlt ab und bildet winzige Tröpfchen',o:['Rauch steigt aus Schornsteinen auf','Der Wind bläst Sand in die Luft','Das Meer spritzt nach oben'],e:'Das nennt man Kondensation: Aus Dampf werden wieder kleine Wassertröpfchen.'},
+  {q:'Wie entstehen Wolken?',a:'Wasserdampf kühlt ab und bildet winzige Tröpfchen',o:['Rauch steigt aus Schornsteinen auf und sammelt sich','Der Wind bläst feinen Staub in große Höhe','Wellen schleudern Wassertropfen weit nach oben'],e:'Das nennt man Kondensation: Aus Dampf werden wieder kleine Wassertröpfchen.'},
   {q:'Was passiert mit Regenwasser, das im Boden versickert?',a:'Es wird zu Grundwasser',o:['Es verschwindet für immer','Es wird zu Salz','Es wird zu Erdöl'],e:'Versickertes Wasser sammelt sich als Grundwasser – daraus gewinnen wir viel Trinkwasser.'},
   {q:'Welcher Begriff fasst Regen, Schnee und Hagel zusammen?',a:'Niederschlag',o:['Verdunstung','Luftdruck','Kondensation'],e:'Alles Wasser, das aus der Luft auf die Erde fällt, heißt Niederschlag.'}
  ]
@@ -858,7 +948,7 @@ const LESSONS=[
  quiz:[
   {q:'Wie heißt die Seite eines Gebirges, die dem Wind zugewandt ist?',a:'Luv',o:['Lee','Föhn','Gipfel'],e:'Luv ist die Wind-Seite, Lee die windabgewandte Seite.'},
   {q:'Um wie viel Grad kühlt trockene, aufsteigende Luft pro 100 m ab?',a:'Um etwa 1 °C',o:['Um etwa 10 °C','Gar nicht','Um etwa 0,1 °C'],e:'Trockene Luft kühlt beim Aufsteigen um etwa 1 °C je 100 m ab.'},
-  {q:'Was ist der Föhn?',a:'Ein warmer, trockener Fallwind auf der Leeseite',o:['Ein kalter Regenwind auf der Luvseite','Ein Sturm auf dem Meer','Ein Wind am Äquator'],e:'Die absinkende Luft erwärmt sich stark – der Föhn ist warm und trocken.'},
+  {q:'Was ist der Föhn?',a:'Ein warmer, trockener Fallwind auf der Leeseite',o:['Ein kalter, feuchter Regenwind auf der Luvseite','Ein starker Sturm über dem offenen Meer','Ein beständiger Wind in Richtung Äquator'],e:'Die absinkende Luft erwärmt sich stark – der Föhn ist warm und trocken.'},
   {q:'Luft mit 20 °C steigt trocken von 0 auf 1.000 m. Wie warm ist sie dann?',a:'10 °C',o:['0 °C','15 °C','30 °C'],e:'1.000 m = 10 × 100 m, also 10 °C kälter: 20 − 10 = 10 °C.'}
  ]
 },
@@ -916,7 +1006,7 @@ const LESSONS=[
   const xt=40+220*seg(S(0),.1,.9);
   if(xt>45){const top=fn(x=>ys(x)-22*Math.min(1,(xt-x)/40),20,xt,40),bot=fn(ys,xt,20,20);path(c,[...top,...bot],'#93c5fd',1.5,true,'#dbeafe')}
   if(S(0)>0&&step===0){for(let i=0;i<12;i++){const t=(S(0)*2+i/12)%1;txt(c,20+(i*29)%140,10+t*60,'❄',C.ink,C,10)}}
-  pill(c,150,24,'Schnee → Firn → Eis',C.blue,C,seg(S(0),.4,.55)*(1-seg(S(2),0,.15)),11);
+  pill(c,290,30,'Schnee → Firn → Eis',C.blue,C,seg(S(0),.4,.55)*(1-seg(S(2),0,.15)),11);
   if(step>=1){const f=seg(S(1),0,.3);for(let i=0;i<4;i++){const t=((step===1?S(1):1)*2+i/4)%1,x=40+(xt-60)*t;c.save();c.globalAlpha=f;arrow(c,x,ys(x)-11,x+18,ys(x+18)-11,C.blue,2,6);c.restore()}}
   pill(c,120,150,'fließt talabwärts',C.blue,C,seg(S(1),.3,.45),11);
   const b=seg(S(2),0,.3);if(b>0){const m=seg(S(2),.3,.8);c.save();c.globalAlpha=b;rr(c,252,18,132,96,10);c.fillStyle=C.card2;c.fill();c.strokeStyle=C.line;c.stroke();
@@ -932,8 +1022,8 @@ const LESSONS=[
  quiz:[
   {q:'Welche Talform hinterlässt ein Gletscher?',a:'Ein U-Tal',o:['Ein V-Tal','Ein Delta','Einen Krater'],e:'Der Gletscher schleift das Tal breit aus – es entsteht ein U-Tal.'},
   {q:'Wie heißt der Wall aus Gestein, den ein Gletscher an seinem Ende hinterlässt?',a:'Moräne',o:['Mäander','Düne','Deich'],e:'Das mitgeführte Gestein bleibt als Moräne liegen.'},
-  {q:'Was sind Findlinge?',a:'Große Felsbrocken, die Gletscher in der Eiszeit mitgebracht haben',o:['Verlorene Wanderer','Vulkanbomben','Meteoriten'],e:'Findlinge wurden vom Eis aus Skandinavien bis nach Norddeutschland transportiert.'},
-  {q:'Wie entsteht Gletschereis?',a:'Schnee wird über viele Jahre zusammengepresst',o:['Meerwasser gefriert im Winter','Regen gefriert an Felsen','Es kommt aus dem Erdinneren'],e:'Aus Schnee wird Firn und schließlich festes Gletschereis.'}
+  {q:'Was sind Findlinge?',a:'Große Felsbrocken, die Gletscher mitgebracht haben',o:['Glühende Gesteinsbrocken, die ein Vulkan ausgeworfen hat','Steine aus dem Weltall, die auf der Erde eingeschlagen sind','Felsen, die das Meer bei Sturm an Land gespült hat'],e:'Findlinge wurden vom Eis aus Skandinavien bis nach Norddeutschland transportiert.'},
+  {q:'Wie entsteht Gletschereis?',a:'Schnee wird über viele Jahre zusammengepresst',o:['Meerwasser gefriert im Winter an der Küste','Regen gefriert in einer Nacht an den Felsen','Grundwasser steigt auf und gefriert im Tal'],e:'Aus Schnee wird Firn und schließlich festes Gletschereis.'}
  ]
 },
 {id:'gezeiten',area:'land',title:'Ebbe und Flut',short:'Warum das Meer zweimal am Tag kommt und geht.',
@@ -976,7 +1066,7 @@ const LESSONS=[
  },
  quiz:[
   {q:'Wie oft gibt es an der Nordsee ungefähr Hochwasser?',a:'Zweimal am Tag',o:['Einmal am Tag','Einmal in der Woche','Nur bei Sturm'],e:'Etwa alle 12 Stunden und 25 Minuten kommt das Hochwasser – also rund zweimal täglich.'},
-  {q:'Was verursacht hauptsächlich die Gezeiten?',a:'Die Anziehungskraft des Mondes',o:['Der Wind','Schiffe','Regen'],e:'Vor allem der Mond zieht das Wasser an und erzeugt die Flutberge.'},
+  {q:'Was verursacht hauptsächlich die Gezeiten?',a:'Die Anziehungskraft des Mondes',o:['Der starke Wind über dem Meer','Die Strömungen im Erdmantel','Die Wärme des Meerwassers'],e:'Vor allem der Mond zieht das Wasser an und erzeugt die Flutberge.'},
   {q:'Wann ist der Tidenhub besonders groß (Springflut)?',a:'Wenn Sonne, Erde und Mond in einer Linie stehen',o:['Wenn der Mond nicht zu sehen ist, weil Wolken da sind','Wenn Sonne und Mond im rechten Winkel stehen','Immer im Sommer'],e:'Bei Neumond und Vollmond verstärken sich die Kräfte von Sonne und Mond.'},
   {q:'Wie heißt das Fallen des Wassers?',a:'Ebbe',o:['Flut','Brandung','Strömung'],e:'Steigendes Wasser = Flut, fallendes Wasser = Ebbe.'}
  ]
@@ -997,7 +1087,7 @@ const LESSONS=[
  draw(c,S,C,step){
   const fade=step===4?1-.6*seg(S(4),0,.2):1;
   c.fillStyle='#7a6450';c.fillRect(20,250,360,30);
-  txt(c,200,272,'Äquator',C.ink,C,10);txt(c,335,272,'≈ 23° N',C.mut,C,10);txt(c,65,272,'≈ 23° S',C.mut,C,10);
+  txt(c,200,266,'Äquator','#ffffff',C,12);txt(c,335,266,'≈ 23° N','#ffffff',C,12);txt(c,65,266,'≈ 23° S','#ffffff',C,12);
   c.save();c.globalAlpha=fade;
   const r=seg(S(0),0,.5);if(r>0){[185,200,215].forEach(x=>arrow(c,x,240,x,240-150*r,C.red,2.5,8))}
   const t=seg(S(0),.3,.6);if(t>0){cloud(c,200,92,20,'#cbd5e1',t);if(step===0)for(let i=0;i<8;i++){const q=(S(0)*4+i/8)%1;path(c,[[175+i*7,112+q*40],[173+i*7,118+q*40]],'#60a5fa',1.6)}}
@@ -1043,7 +1133,7 @@ const LESSONS=[
   const kr=seg(S(3),0,.5);if(kr>0){[90,150,210,270,330,375].forEach((x,i)=>{const hh=(30+(i%3)*4)*kr;c.fillStyle='#4a3a2c';c.fillRect(x-3,Y(hh),6,hh*3.75)});
    for(let x=70;x<=390;x+=26)circle(c,x,Y(33*kr)-4*Math.sin(x),20*kr,'#166534')}
   const u=seg(S(4),0,.45);if(u>0)[[120,58],[300,55]].forEach(([x,m])=>{const hh=m*u;c.fillStyle='#4a3a2c';c.fillRect(x-4,Y(hh),8,(hh-33)*3.75+4);c.beginPath();c.ellipse(x,Y(hh),34*u,14*u,0,0,Math.PI*2);c.fillStyle='#15803d';c.fill()});
-  const li=seg(S(3),.6,.8);if(li>0){c.save();c.globalAlpha=li;arrow(c,385,30,385,250,C.gold,2,8);c.restore();txt(c,372,40,'100 %',C.gold,C,9,'right');txt(c,372,240,'1 %',C.gold,C,9,'right')}
+  const li=seg(S(3),.6,.8);if(li>0){c.save();c.globalAlpha=li;arrow(c,385,30,385,250,C.gold,2,8);c.restore();tag(c,376,44,'100 %',C.gold,C,11,'right');tag(c,376,232,'1 %',C.gold,C,11,'right')}
   pill(c,300,30,'≈ 25 °C · fast täglich Regen',C.ac,C,seg(S(0),.3,.45)*(1-seg(S(3),.4,.6)),10);
   pill(c,250,252,'Krautschicht · 1–2 % Licht',C.green,C,seg(S(1),.4,.55),10);
   pill(c,300,205,'Strauchschicht bis 15 m',C.green,C,seg(S(2),.4,.55),10);
@@ -1051,10 +1141,54 @@ const LESSONS=[
   pill(c,210,40,'Urwaldriesen bis 60 m',C.green,C,seg(S(4),.35,.5),10);pill(c,220,288,'Boden: nährstoffarm',C.gold,C,seg(S(4),.6,.75),10);
  },
  quiz:[
-  {q:'Wie viel Sonnenlicht erreicht ungefähr den Boden des Regenwaldes?',a:'Etwa 1 bis 2 Prozent',o:['Etwa 50 Prozent','Etwa 90 Prozent','Gar nichts'],e:'Das dichte Kronendach schluckt fast das ganze Licht.'},
+  {q:'Wie viel Sonnenlicht erreicht ungefähr den Boden des Regenwaldes?',a:'Etwa 1 bis 2 Prozent',o:['Etwa 20 bis 30 Prozent','Etwa 50 bis 60 Prozent','Etwa 80 bis 90 Prozent'],e:'Das dichte Kronendach schluckt fast das ganze Licht.'},
   {q:'In welchem Stockwerk leben die meisten Tiere des Regenwaldes?',a:'Im Kronendach',o:['In der Krautschicht','Im Boden','In den Flüssen'],e:'Im Kronendach gibt es Licht, Blüten und Früchte – hier leben die meisten Tierarten.'},
-  {q:'Warum ist der Boden nach einer Rodung schnell unfruchtbar?',a:'Die Nährstoffe stecken in den Pflanzen, nicht im Boden',o:['Weil es dort nie regnet','Weil der Boden zu kalt ist','Weil Tiere den Boden fressen'],e:'Der Regenwaldboden ist nährstoffarm – mit den Pflanzen verschwinden die Nährstoffe.'},
+  {q:'Warum ist der Boden nach einer Rodung schnell unfruchtbar?',a:'Die Nährstoffe steckten in den Pflanzen',o:['Nach der Rodung regnet es dort viele Jahre nicht mehr','Der Boden wird ohne Bäume sofort viel zu kalt','Die Tiere fressen alle Samen und Wurzeln im Boden'],e:'Der Regenwaldboden ist nährstoffarm – mit den Pflanzen verschwinden die Nährstoffe.'},
   {q:'Wie hoch können Urwaldriesen werden?',a:'Etwa 60 m',o:['Etwa 10 m','Etwa 200 m','Etwa 3 m'],e:'Einzelne Baumriesen überragen das Kronendach und erreichen rund 60 m.'}
+ ]
+},
+{id:'deutschland',area:'land',title:'Deutschlands Landschaften',short:'Vier Großlandschaften von der Küste bis zu den Alpen.',
+ steps:[
+  {t:'Deutschland steigt von Norden nach Süden an. Man unterscheidet vier Großlandschaften: Norddeutsches Tiefland, Mittelgebirge, Alpenvorland und Alpen.',d:9500},
+  {t:'Ganz im Norden liegt das Norddeutsche Tiefland mit den Küsten von Nordsee und Ostsee. Es ist flach und wurde von Gletschern der Eiszeit geformt.',d:9500},
+  {t:'Südlich davon folgen die Mittelgebirge, zum Beispiel Harz, Eifel, Rhön und Schwarzwald. Sie sind sehr alt und durch Erosion abgerundet.',d:9500},
+  {t:'Das Alpenvorland liegt zwischen der Donau und den Alpen: ein hügeliges Land mit vielen Seen, zum Beispiel dem Chiemsee.',d:9000},
+  {t:'Ganz im Süden liegen die Alpen, ein junges Hochgebirge mit steilen Gipfeln. Der höchste Berg Deutschlands ist die Zugspitze mit 2.962 m.',d:9500}
+ ],
+ merk:'Von Nord nach Süd: Tiefland – Mittelgebirge – Alpenvorland – Alpen.',
+ info:{was:'Großlandschaften sind große Gebiete mit ähnlicher Höhe und Oberflächenform. Deutschland hat vier davon.',
+  wie:'Auf einer Karte mit Höhenfarben ist das Tiefland grün, die Mittelgebirge sind gelb bis braun und die Alpen dunkelbraun.',
+  bed:'Die Landschaft bestimmt, wo Landwirtschaft, Tourismus, Windkraft oder Wintersport möglich sind.',
+  tipp:'Der höchste Berg der deutschen Mittelgebirge ist der Feldberg im Schwarzwald mit 1.493 m. Die Grenzen in der Animation sind vereinfacht.'},
+ draw(c,S,C,step){
+  const o=seg(S(0),0,.25),COL=['#4d9a3f','#c79a3a','#8fae4a','#8a5a34'],N=['Tiefland','Mittelgebirge','Alpenvorland','Alpen'];
+  const hot=k=>step===0?seg(S(0),.25+k*.15,.4+k*.15):step===k+1?1:.28;
+  c.save();c.globalAlpha=o;const{X,Y}=deutschland(c,14,20,29);c.fillStyle=C.card2;c.fill();c.save();deutschland(c,14,20,29);c.clip();
+  // vereinfachte Grenzen: Breite links → rechts
+  for(let k=0;k<4;k++){c.globalAlpha=o*hot(k);glBand(c,X,Y,k,COL[k])}
+  c.restore();c.globalAlpha=o;deutschland(c,14,20,29);c.strokeStyle=C.mut;c.lineWidth=1.5;c.stroke();c.restore();
+  const pt=(l,b,n,k,dx=0,al='left')=>{const v=step===k?seg(S(k),.25,.4):0;if(v<=0)return;c.save();c.globalAlpha=v;circle(c,X(l),Y(b),3.5,C.ink,C.card,1);c.restore();tag(c,X(l)+(al==='left'?8:-8),Y(b)+dx,n,C.ink,C,11,al,v)};
+  pt(8.6,54.0,'Nordsee',1,-14,'right');pt(12.3,54.25,'Ostsee',1,-10);pt(10,53.55,'Hamburg',1);pt(13.4,52.5,'Berlin',1,0,'right');
+  pt(10.6,51.8,'Harz',2);pt(6.9,50.3,'Eifel',2);pt(10,50.5,'Rhön',2);pt(8,47.9,'Schwarzwald',2,-10);
+  pt(12.45,47.88,'Chiemsee',3);pt(11.57,48.14,'München',3,-14,'right');pt(10.98,47.42,'Zugspitze',4,-14);
+  // Profil Nord → Süd
+  const x0=216,x1=392,by=214,h=u=>u<.36?3+1.5*Math.sin(u*40):u<.68?6+30*Math.abs(Math.sin((u-.36)*29.4))**.7:u<.84?16+3*Math.sin(u*50):16+92*Math.sin(Math.min(1,(u-.84)/.12)*Math.PI/2)*(.72+.28*Math.abs(Math.sin(u*70)));
+  const p=seg(S(0),.2,.8),Bd=[0,.36,.68,.84,1];
+  for(let k=0;k<4;k++){const a=Bd[k],b=Math.min(Bd[k+1],p);if(b<=a)continue;c.save();c.globalAlpha=step===0?1:step===k+1?1:.3;
+   path(c,[[x0+(x1-x0)*a,by],...fn(u=>by-h(u),a,b,40).map(([u,y])=>[x0+(x1-x0)*u,y]),[x0+(x1-x0)*b,by]],null,0,true,COL[k]);c.restore()}
+  path(c,[[x0,by],[x1,by]],C.mut,1.5);txt(c,x0,by+14,'Nord',C.mut,C,11,'left',700,o);txt(c,x1,by+14,'Süd',C.mut,C,11,'right',700,o);
+  if(step===0)N.forEach((n,k)=>{const v=seg(S(0),.3+k*.15,.42+k*.15);pill(c,312,28+k*26,n,C.ink,C,v,11);c.save();c.globalAlpha=v;circle(c,240,28+k*26,7,COL[k]);c.restore()});
+  else pill(c,304,40,N[step-1],C.ac,C,1,13);
+  const T=['','flach · 0 bis 200 m','rund · bis 1.500 m','Hügel · 400 bis 800 m','steil · bis 2.962 m'];
+  if(step)pill(c,304,70,T[step],C.mut,C,seg(S(step),.4,.55),11);
+  pill(c,300,262,'Norden tief → Süden hoch',C.ac,C,step===0?seg(S(0),.85,.95):0,11);
+ },
+ quiz:[
+  {q:'Welche Großlandschaft liegt ganz im Norden Deutschlands?',a:'Das Norddeutsche Tiefland',o:['Das süddeutsche Alpenvorland','Die deutschen Mittelgebirge','Die Alpen'],e:'Das Norddeutsche Tiefland reicht bis an die Küsten von Nordsee und Ostsee.'},
+  {q:'Wie heißt der höchste Berg Deutschlands?',a:'Zugspitze',o:['Brocken','Feldberg','Watzmann'],e:'Die Zugspitze in den Alpen ist 2.962 m hoch.'},
+  {q:'Warum sind die Mittelgebirge rund und nicht spitz?',a:'Sie sind sehr alt und wurden durch Erosion abgetragen',o:['Sie sind noch jung und wachsen erst seit kurzer Zeit','Sie bestehen aus Sand, den der Wind aufgeweht hat','Menschen haben die Gipfel für Straßen abgetragen'],e:'Wind, Wasser und Eis haben die Gipfel über viele Millionen Jahre abgerundet.'},
+  {q:'Welches Gebirge gehört zu den deutschen Mittelgebirgen?',a:'Der Harz',o:['Der Ural','Die Pyrenäen','Die Karpaten'],e:'Der Harz mit dem Brocken (1.141 m) ist ein Mittelgebirge.'},
+  {q:'Zwischen welchen beiden liegt das Alpenvorland?',a:'Zwischen Donau und Alpen',o:['Zwischen Nordsee und Elbe','Zwischen Harz und Ostsee','Zwischen Rhein und Eifel'],e:'Das Alpenvorland ist das hügelige Gebiet südlich der Donau.'}
  ]
 },
 /* Bereich 5: Mensch & Raum */
@@ -1072,7 +1206,7 @@ const LESSONS=[
   bed:'Die Form zeigt, ob ein Land mehr Schulen braucht oder mehr Pflegeheime und wie sicher die Renten sind.',
   tipp:'Echte Pyramiden haben oft Dellen: Kriege oder geburtenschwache Jahre sieht man noch Jahrzehnte später als Einschnitte.'},
  draw(c,S,C,step){
-  const pyr=i=>Math.exp(-i*.16),bell=i=>i<13?.78-.01*i:.66*Math.exp(-(i-12)*.38),urn=i=>i<11?.5+.035*i:.85*Math.exp(-(i-11)*.3);
+  const pyr=i=>Math.exp(-i*.16),bell=i=>i<13?.78-.01*i:.66*Math.exp(-(i-12)*.38),urn=i=>i<13?.48+.031*i:.85*Math.exp(-(i-12)*.32);
   const m1=seg(S(3),0,.6),m2=seg(S(4),0,.6),g=seg(S(1),0,.8);
   const w=i=>{let v=pyr(i);if(step>=3)v=lerp(v,bell(i),m1);if(step>=4)v=lerp(bell(i),urn(i),m2);return v};
   const a=seg(S(0),0,.4);c.save();c.globalAlpha=a;path(c,[[200,262],[200,58]],C.line,1);path(c,[[50,262],[350,262]],C.mut,1.5);
@@ -1083,10 +1217,10 @@ const LESSONS=[
   pill(c,200,20,'Pyramide: wächst · z. B. Niger',C.ac,C,step===2?seg(S(2),.1,.25):0,11);
   pill(c,200,20,'Glocke: bleibt gleich',C.ac,C,step===3?seg(S(3),.5,.65):0,11);
   pill(c,200,20,'Urne: altert · z. B. Deutschland',C.ac,C,step===4?seg(S(4),.5,.65):0,11);
-  pill(c,330,240,'viele Kinder',C.ink,C,step===2?seg(S(2),.4,.55):0,10);pill(c,340,140,'viele 50–65-Jährige',C.ink,C,step===4?seg(S(4),.7,.85):0,10);
+  pill(c,330,240,'viele Kinder',C.ink,C,step===2?seg(S(2),.4,.55):0,10);pill(c,340,112,'viele 55–70-Jährige',C.ink,C,step===4?seg(S(4),.7,.85):0,10);
  },
  quiz:[
-  {q:'Was zeigt eine Bevölkerungspyramide?',a:'Wie viele Menschen in jedem Alter in einem Land leben',o:['Wie hoch die Berge eines Landes sind','Wie viel Geld die Menschen verdienen','Wie groß die Städte sind'],e:'Sie zeigt den Altersaufbau – getrennt nach Männern und Frauen.'},
+  {q:'Was zeigt eine Bevölkerungspyramide?',a:'Wie viele Menschen in jedem Alter in einem Land leben',o:['Wie viel Geld die Menschen in einem Land im Jahr verdienen','Wie viele Menschen in den großen Städten eines Landes leben','Wie viele Menschen jedes Jahr in ein Land einwandern'],e:'Sie zeigt den Altersaufbau – getrennt nach Männern und Frauen.'},
   {q:'Ein Land hat eine echte Pyramidenform. Was bedeutet das?',a:'Viele Kinder, die Bevölkerung wächst',o:['Viele alte Menschen, die Bevölkerung schrumpft','Alle Altersgruppen sind gleich groß','Es gibt keine Kinder'],e:'Ein breiter Sockel bedeutet viele Kinder – die Bevölkerung wächst schnell.'},
   {q:'Welche Form hat der Altersaufbau in Deutschland heute?',a:'Urnenform',o:['Pyramidenform','Glockenform','Kreisform'],e:'Wenige Kinder und viele Ältere: Deutschlands Bevölkerung altert.'},
   {q:'Wofür braucht ein Land mit vielen alten Menschen besonders viel Geld?',a:'Für Renten, Pflege und Gesundheit',o:['Für viele neue Grundschulen','Für Spielplätze','Für Kindergärten'],e:'Eine alternde Bevölkerung braucht mehr Pflege, Ärzte und Renten.'}
@@ -1097,14 +1231,14 @@ const LESSONS=[
   {t:'Viele Städte beginnen klein: ein Marktplatz, eine Kirche, enge Gassen und eine Stadtmauer. Das ist heute die Altstadt.',d:8000},
   {t:'Mit der Industrialisierung kamen Fabriken, Bahnlinien und viele Arbeiter. Rund um die Altstadt wuchsen Wohnviertel und Industriegebiete.',d:9000},
   {t:'Heute ziehen viele Menschen an den Stadtrand ins Grüne. Dort entstehen Einfamilienhäuser und Einkaufszentren – die Stadt wächst ins Umland. Das heißt Suburbanisierung.',d:10000},
-  {t:'Weltweit leben heute mehr als die Hälfte der Menschen in Städten, etwa 57 Prozent. 1950 waren es nur rund 30 Prozent. Bis 2050 sollen es fast 70 Prozent sein.',d:10000},
-  {t:'Städte mit mehr als 10 Millionen Einwohnern heißen Megastädte – zum Beispiel Tokio, Delhi, Shanghai oder São Paulo.',d:8000}
+  {t:'1950 lebten nur rund 30 Prozent der Menschen in Städten. Heute sind es mehr als die Hälfte, etwa 57 Prozent. Bis 2050 sollen es fast 70 Prozent sein.',d:10000},
+  {t:'Städte mit mehr als 10 Millionen Einwohnern heißen Megastädte. Die größte ist laut UN heute Jakarta mit rund 42 Millionen Menschen, danach folgen Dhaka und Tokio.',d:8000}
  ],
  merk:'Altstadt innen, Wohn- und Industrieviertel drumherum, ganz außen die Vororte.',
  info:{was:'Verstädterung bedeutet: Immer mehr Menschen leben in Städten, und Städte wachsen.',
   wie:'Neue Wohngebiete, Hochhäuser, mehr Verkehr und wachsende Vororte rund um die Städte.',
   bed:'Städte bieten Arbeit, Schulen und Krankenhäuser – haben aber auch Probleme wie Staus, hohe Mieten und Luftverschmutzung.',
-  tipp:'In Deutschland leben rund drei Viertel der Menschen in Städten. Die größte Stadt ist Berlin mit fast 4 Millionen Einwohnern.'},
+  tipp:'In Deutschland leben rund drei Viertel der Menschen in Städten. Die größte Stadt ist Berlin mit fast 4 Millionen Einwohnern. Gut zu wissen: Die 57 Prozent folgen der bisherigen Zählweise der Länder. Die UN zählt seit 2025 auch anders: 45 Prozent leben in großen Städten, 36 Prozent in kleineren Städten und Vororten, 19 Prozent auf dem Land.'},
  draw(c,S,C,step){
   if(step<3){const cx=150,cy=150,rnd=k=>((Math.sin(k*91.7)*43758.5)%1+1)%1;
    const o=seg(S(2),0,.6);if(o>0){c.save();c.globalAlpha=o;for(let k=0;k<6;k++){const a=k*Math.PI/3+.3;path(c,[[cx+Math.cos(a)*40,cy+Math.sin(a)*40],[cx+Math.cos(a)*128,cy+Math.sin(a)*128]],C.mut,2)}
@@ -1118,16 +1252,18 @@ const LESSONS=[
    pill(c,315,90,'Altstadt',C.gold,C,seg(S(0),.4,.55),11);pill(c,320,130,'Wohnviertel',C.mut,C,seg(S(1),.4,.55),10);pill(c,320,160,'Industrie · Bahn',C.orange,C,seg(S(1),.5,.65),10);
    pill(c,325,200,'Vororte',C.ink,C,seg(S(2),.45,.6),10);pill(c,325,230,'Einkaufszentrum',C.blue,C,seg(S(2),.55,.7),10);pill(c,200,20,'Suburbanisierung',C.ac,C,seg(S(2),.7,.85),11);
   } else {
-   const B=[['1950',30],['heute',57],['2050',68]],al=step===4?1-.7*seg(S(4),0,.2):1;
+   const B=[['1950',30],['heute',57],['2050',68]],al=step===4?1-seg(S(4),0,.15):1;
    c.save();c.globalAlpha=al;path(c,[[50,250],[350,250]],C.mut,1.5);c.save();c.setLineDash([5,5]);path(c,[[50,250-100],[350,250-100]],C.red,1.5);c.restore();txt(c,352,150,'50 %',C.red,C,9,'left');
-   B.forEach(([y,p],i)=>{const v=seg(S(3),i*.2,i*.2+.35),h=p*2*v,x=95+i*105;c.fillStyle=C.ac;c.fillRect(x-28,250-h,56,h);txt(c,x,266,y,C.mut,C,11);if(v>.9)txt(c,x,240-h,p+' %',C.ink,C,13)});c.restore();
+   B.forEach(([y,p],i)=>{const v=seg(S(3),i*.2,i*.2+.35),h=p*2*v,x=95+i*105;c.fillStyle='#d99a1c';c.fillRect(x-28,250-h,56,h);txt(c,x,266,y,C.mut,C,11);if(v>.9)txt(c,x,240-h,p+' %',C.ink,C,13)});c.restore();
    pill(c,200,24,'Anteil der Menschen in Städten',C.ink,C,seg(S(3),0,.15)*(1-seg(S(4),0,.15)),10);
-   pill(c,200,30,'Megastadt: über 10 Mio. Einwohner',C.ac,C,seg(S(4),.1,.25),11);
-   [['Tokio',110,90],['Delhi',290,90],['Shanghai',110,140],['São Paulo',290,140]].forEach(([n,x,y],i)=>pill(c,x,y,n,C.ink,C,seg(S(4),.25+i*.12,.4+i*.12),12));
+   pill(c,200,34,'Megastadt: über 10 Mio. Einwohner',C.ac,C,seg(S(4),.1,.25),11);
+   if(step===4)[['Jakarta',41.9],['Dhaka',36.6],['Tokio',33.4],['Delhi',30.2],['Shanghai',29.6]].forEach(([n,m],i)=>{const v=seg(S(4),.2+i*.1,.4+i*.1);if(v<=0)return;const y=78+i*38;
+    txt(c,92,y,n,C.ink,C,12,'right',700,v);c.fillStyle='#d99a1c';c.fillRect(102,y-11,m*4.6*v,22);if(v>.9)txt(c,110+m*4.6,y,Math.round(m)+' Mio.',C.ink,C,12,'left')});
+   txt(c,200,274,'Großraum, Zählung der UN 2025',C.mut,C,11,'center',700,step===4?seg(S(4),.75,.9):0);
   }
  },
  quiz:[
-  {q:'Wie viel Prozent der Weltbevölkerung lebt heute ungefähr in Städten?',a:'Etwas mehr als die Hälfte',o:['Etwa 10 Prozent','Fast alle','Etwa ein Viertel'],e:'Heute leben rund 57 Prozent der Menschen in Städten.'},
+  {q:'Welcher Teil der Weltbevölkerung lebt heute ungefähr in Städten?',a:'Etwas mehr als die Hälfte',o:['Etwas weniger als ein Viertel','Ungefähr jeder zehnte Mensch','Fast alle Menschen der Erde'],e:'Nach der bisherigen Zählweise sind es rund 57 Prozent.'},
   {q:'Was ist eine Megastadt?',a:'Eine Stadt mit mehr als 10 Millionen Einwohnern',o:['Eine Stadt mit mehr als 100.000 Einwohnern','Eine Hauptstadt','Eine Stadt mit Hochhäusern'],e:'Ab 10 Millionen Einwohnern spricht man von einer Megastadt.'},
   {q:'Wie nennt man es, wenn Menschen aus der Stadt in die Vororte ziehen?',a:'Suburbanisierung',o:['Industrialisierung','Globalisierung','Erosion'],e:'Die Stadt wächst dabei ins Umland – das heißt Suburbanisierung.'},
   {q:'Welcher Teil einer Stadt ist meist der älteste?',a:'Die Altstadt rund um Markt und Kirche',o:['Das Einkaufszentrum am Stadtrand','Das Industriegebiet','Die Neubausiedlung'],e:'Die Altstadt ist der historische Kern, oft mit Marktplatz, Kirche und Resten der Stadtmauer.'}
@@ -1147,19 +1283,19 @@ const LESSONS=[
   bed:'Viele unserer Lebensmittel kommen aus anderen Klimazonen – Bananen, Kaffee und Kakao wachsen bei uns nicht.',
   tipp:'Mit Gewächshäusern und Bewässerung kann man das Klima teilweise „austricksen“ – das kostet aber viel Energie und Wasser.'},
  draw(c,S,C,step){
-  const R=[['Kalte Zone','#60a5fa',30,4,[['🦌','Rentiere'],['🐟','Fisch'],['🎣','Jagd']]],['Gemäßigte Zone','#22c55e',85,3,[['🌾','Weizen'],['🌽','Mais'],['🥔','Kartoffeln'],['🐄','Milchvieh']]],
+  const R=[['Kalte Zone','#60a5fa',30,4,[['🦌','Rentiere'],['🐟','Fisch'],['🏹','Jagd']]],['Gemäßigte Zone','#22c55e',85,3,[['🌾','Weizen'],['🌽','Mais'],['🥔','Kartoffeln'],['🐄','Vieh']]],
    ['Subtropen','#f59e0b',140,2,[['🫒','Oliven'],['🍋','Zitrus'],['🍇','Wein'],['💧','Bewässerung']]],['Tropen','#ef4444',195,1,[['🍌','Bananen'],['☕','Kaffee'],['🍫','Kakao'],['🌴','Ölpalme']]]];
   const a=seg(S(0),0,.6);
   R.forEach(([n,col,y,k,items],i)=>{const v=seg(a,i*.15,i*.15+.4);if(v<=0)return;c.save();c.globalAlpha=.22*v;c.fillStyle=col;rr(c,20,y,360,50,10);c.fill();c.restore();
-   pill(c,85,y+25,n,col,C,v,10);
-   const s=seg(S(k),0,.6);items.forEach(([e,l],j)=>{const q=seg(s,j*.2,j*.2+.4);if(q<=0)return;emo(c,190+j*52,y+19,e,20,q);c.save();c.globalAlpha=q;txt(c,190+j*52,y+40,l,C.ink,C,8,'center',600);c.restore()})});
+   pill(c,64,y+25,n,C.ink,C,v,10);
+   const s=seg(S(k),0,.6);items.forEach(([e,l],j)=>{const q=seg(s,j*.2,j*.2+.4);if(q<=0)return;emo(c,153+j*64,y+17,e,21,q);txt(c,153+j*64,y+39,l,C.ink,C,10.5,'center',600,q)})});
   pill(c,200,14,'Pol',C.mut,C,a,10);pill(c,200,264,'Äquator',C.mut,C,a,10);
   pill(c,200,288,'Klima → Anbau',C.ac,C,seg(S(0),.6,.75),10);
  },
  quiz:[
   {q:'In welcher Klimazone wachsen Bananen, Kaffee und Kakao?',a:'In den Tropen',o:['In der gemäßigten Zone','In der kalten Zone','In den Subtropen'],e:'Diese Pflanzen brauchen ganzjährig Wärme und viel Regen.'},
   {q:'Warum gibt es in der kalten Zone kaum Ackerbau?',a:'Die Wachstumszeit ist zu kurz',o:['Es gibt dort zu viel Sonne','Der Boden ist zu fruchtbar','Es regnet zu viel'],e:'Der Sommer ist zu kurz und zu kühl – Pflanzen können nicht ausreifen.'},
-  {q:'Was wird typischerweise in der gemäßigten Zone angebaut?',a:'Weizen, Mais und Kartoffeln',o:['Bananen und Kakao','Oliven und Datteln','Reis im Regenwald'],e:'In Mitteleuropa wachsen vor allem Getreide, Kartoffeln, Raps und Zuckerrüben.'},
+  {q:'Was wird typischerweise in der gemäßigten Zone angebaut?',a:'Weizen, Mais und Kartoffeln',o:['Bananen, Kakao und Kaffee','Oliven, Datteln und Zitronen','Ölpalmen, Ananas und Reis'],e:'In Mitteleuropa wachsen vor allem Getreide, Kartoffeln, Raps und Zuckerrüben.'},
   {q:'Warum müssen Felder in den Subtropen oft bewässert werden?',a:'Weil die Sommer heiß und trocken sind',o:['Weil es immer regnet','Weil es zu kalt ist','Weil die Pflanzen Salzwasser brauchen'],e:'Im heißen, trockenen Sommer fehlt Regen – ohne Bewässerung vertrocknen viele Pflanzen.'}
  ]
 },
@@ -1169,7 +1305,7 @@ const LESSONS=[
   {t:'Die warme Erde gibt Wärmestrahlung zurück in Richtung Weltall ab.',d:7000},
   {t:'Treibhausgase wie Kohlendioxid (CO₂), Methan und Wasserdampf halten einen Teil dieser Wärme zurück – wie das Glas eines Gewächshauses. Ohne diesen natürlichen Treibhauseffekt wäre es auf der Erde im Mittel −18 °C kalt statt +15 °C.',d:12000},
   {t:'Autos, Kraftwerke, Fabriken und das Abholzen von Wäldern bringen viel mehr Treibhausgase in die Luft. Es wird mehr Wärme zurückgehalten: Die Erde erwärmt sich.',d:9500},
-  {t:'Die Folgen: Gletscher schmelzen, der Meeresspiegel steigt, Hitzewellen und Starkregen nehmen zu. Seit etwa 1850 ist es weltweit bereits um mehr als 1 °C wärmer geworden.',d:10500}
+  {t:'Die Folgen: Gletscher schmelzen, der Meeresspiegel steigt, Hitzewellen und Starkregen nehmen zu. Seit etwa 1850 ist es weltweit bereits um rund 1,4 °C wärmer geworden.',d:10500}
  ],
  merk:'Natürlicher Treibhauseffekt = lebenswichtig. Zusätzliche Treibhausgase = Klimawandel.',
  info:{was:'Der Treibhauseffekt ist die Erwärmung der Erde, weil Gase in der Atmosphäre Wärmestrahlung zurückhalten.',
@@ -1182,39 +1318,40 @@ const LESSONS=[
   for(let i=0;i<n;i++){const x=(i*73)%400+((i*17)%13),y=76+((i*37)%34);circle(c,x,y,2.6,i>=28?C.red:C.mut)}
   txt(c,392,64,'Atmosphäre',C.mut,C,9,'right');
   sun(c,40,32,16,C);
+  const dim=step===4?1-.8*seg(S(4),0,.12):1;c.save();c.globalAlpha=dim;
   const s0=seg(S(0),0,.6);[[70,40,150],[90,48,200],[110,56,250]].forEach(([x,y,x2])=>{if(s0>0)arrow(c,x,y,x+(x2-x)*s0,y+(248-y)*s0,C.gold,2.5,8)});
-  pill(c,120,140,'Sonnenstrahlen',C.gold,C,seg(S(0),.5,.65)*(1-seg(S(2),0,.15)),10);
+  pill(c,110,276,'Sonnenstrahlen',C.gold,C,seg(S(0),.5,.65)*(1-seg(S(2),0,.15)),10);
   const wave=(x,y0,y1,col,t)=>{if(t<=0)return;const pts=fn(y=>x+5*Math.sin(y/6),y0,y0+(y1-y0)*t,40).map(([y,xx])=>[xx,y]);path(c,pts,col,2.2);const e=pts[pts.length-1];arrow(c,e[0],e[1]-(y1>y0?6:-6),e[0],e[1],col,2.2,7)};
   const s1=seg(S(1),0,.6);[240,280,320].forEach((x,i)=>wave(x,246,i===1&&step>=2?118:20,C.red,s1));
-  pill(c,300,140,'Wärmestrahlung',C.red,C,seg(S(1),.5,.65)*(1-seg(S(2),0,.15)),10);
+  pill(c,290,276,'Wärmestrahlung',C.red,C,seg(S(1),.5,.65)*(1-seg(S(2),0,.15)),10);
   const s2=seg(S(2),.1,.5);wave(285,118,240,C.red,s2);
-  const s3=seg(S(3),.2,.6);wave(255,112,240,C.red,s3);wave(318,112,240,C.red,s3);
-  pill(c,200,140,'Treibhausgase halten Wärme zurück',C.red,C,seg(S(2),.4,.55)*(1-seg(S(4),0,.15)),10);
+  const s3=seg(S(3),.2,.6);wave(255,112,240,C.red,s3);wave(318,112,240,C.red,s3);c.restore();
+  pill(c,200,264,'Treibhausgase halten Wärme zurück',C.red,C,seg(S(2),.4,.55)*(1-seg(S(4),0,.12)),10);
   const T=step<2?15:step===2?lerp(-18,15,seg(S(2),.5,.8)):15+3*seg(S(3),.3,.8);
   c.save();rr(c,364,140,12,100,6);c.fillStyle=C.card;c.fill();c.strokeStyle=C.mut;c.stroke();const lv=(T+20)/40*96;c.fillStyle=C.red;c.fillRect(367,238-lv,6,lv);circle(c,370,244,8,C.red);c.restore();
-  if(step>=2)pill(c,340,124,step>=3?'wärmer ↑':(T<0?'−':'+')+Math.abs(Math.round(T))+' °C',C.red,C,step>=3?1:seg(S(2),.5,.6),10);
-  pill(c,120,180,'ohne: −18 °C · mit: +15 °C',C.ink,C,step===2?seg(S(2),.75,.9):0,10);
+  if(step>=2)pill(c,370,127,step>=3?'wärmer ↑':(T<0?'−':'+')+Math.abs(Math.round(T))+' °C',C.red,C,step>=3?1:seg(S(2),.5,.6),10);
+  pill(c,200,288,'ohne: −18 °C · mit: +15 °C',C.ink,C,step===2?seg(S(2),.75,.9):0,10);
   if(step>=3){emo(c,40,236,'🏭',20,seg(S(3),0,.2));emo(c,80,240,'🚗',18,seg(S(3),.1,.3));emo(c,120,236,'🪓',16,seg(S(3),.2,.4))}
-  pill(c,130,190,'mehr CO₂ → wärmer',C.red,C,step===3?seg(S(3),.5,.65):0,11);
-  [['Gletscher schmelzen',150],['Meeresspiegel steigt',175],['mehr Hitze & Starkregen',200],['seit 1850: über 1 °C wärmer',225]].forEach(([t,y],i)=>pill(c,130,y-10,t,i===3?C.red:C.ink,C,step===4?seg(S(4),.1+i*.15,.25+i*.15):0,10));
+  pill(c,200,288,'mehr CO₂ → wärmer',C.red,C,step===3?seg(S(3),.5,.65):0,11);
+  [['Gletscher schmelzen',150],['Meeresspiegel steigt',175],['mehr Hitze & Starkregen',200],['seit 1850: rund 1,4 °C wärmer',225]].forEach(([t,y],i)=>pill(c,130,y-10,t,i===3?C.red:C.ink,C,step===4?seg(S(4),.1+i*.15,.25+i*.15):0,10));
  },
  quiz:[
   {q:'Wie warm wäre es auf der Erde im Mittel ohne den natürlichen Treibhauseffekt?',a:'Etwa −18 °C',o:['Etwa +30 °C','Etwa +15 °C','Etwa 0 °C'],e:'Ohne Treibhausgase wäre es im Mittel etwa −18 °C kalt – mit ihnen sind es etwa +15 °C.'},
-  {q:'Welches Gas trägt am meisten zum vom Menschen verursachten Klimawandel bei?',a:'Kohlendioxid (CO₂)',o:['Sauerstoff','Stickstoff','Helium'],e:'CO₂ entsteht vor allem beim Verbrennen von Kohle, Erdöl und Erdgas.'},
+  {q:'Welches Gas trägt am meisten zum vom Menschen verursachten Klimawandel bei?',a:'Kohlendioxid (CO₂)',o:['Sauerstoff (O₂)','Stickstoff (N₂)','Wasserstoff (H₂)'],e:'CO₂ entsteht vor allem beim Verbrennen von Kohle, Erdöl und Erdgas.'},
   {q:'Was ist eine Folge der Erderwärmung?',a:'Der Meeresspiegel steigt',o:['Die Gletscher wachsen','Es gibt keine Hitzewellen mehr','Die Tage werden länger'],e:'Schmelzendes Eis und sich ausdehnendes warmes Wasser lassen den Meeresspiegel steigen.'},
-  {q:'Was machen Treibhausgase in der Atmosphäre?',a:'Sie halten einen Teil der Wärmestrahlung der Erde zurück',o:['Sie lassen keine Sonnenstrahlen durch','Sie kühlen die Erde ab','Sie erzeugen Regen'],e:'Wie das Glas eines Gewächshauses halten sie Wärme zurück.'}
+  {q:'Was machen Treibhausgase in der Atmosphäre?',a:'Sie halten einen Teil der Wärmestrahlung der Erde zurück',o:['Sie lassen fast keine Sonnenstrahlen bis zum Boden durch','Sie kühlen die Erde ab, indem sie Wärme ins All leiten','Sie verbrauchen den Sauerstoff, den wir zum Atmen brauchen'],e:'Wie das Glas eines Gewächshauses halten sie Wärme zurück.'}
  ]
 },
 {id:'fussabdruck',area:'mensch',title:'Nachhaltigkeit: Der ökologische Fußabdruck',short:'Wie viel Erde brauchen wir – und wie viel haben wir?',
  steps:[
   {t:'Der ökologische Fußabdruck misst, wie viel Fläche der Erde nötig ist, um alles herzustellen, was ein Mensch verbraucht – und um seinen Müll und sein CO₂ aufzunehmen.',d:9500},
   {t:'Er setzt sich aus vier großen Bereichen zusammen: Ernährung, Wohnen und Energie, Mobilität und Konsum.',d:8000},
-  {t:'Gerecht verteilt stehen jedem Menschen etwa 1,6 Hektar zur Verfügung. Ein Mensch in Deutschland braucht im Durchschnitt etwa 4,5 Hektar.',d:9500},
+  {t:'Man misst ihn in globalen Hektar (gha). Gerecht verteilt stehen jedem Menschen etwa 1,5 gha zur Verfügung. Ein Mensch in Deutschland braucht im Durchschnitt etwa 4 gha.',d:9500},
   {t:'Würden alle Menschen so leben wie wir in Deutschland, bräuchte die Menschheit fast drei Erden. Wir haben aber nur eine.',d:8500},
   {t:'Nachhaltig leben heißt: nur so viel verbrauchen, wie die Natur wieder herstellen kann. Weniger Fleisch, Rad und Bus statt Auto, Dinge länger nutzen – jeder Schritt zählt.',d:10000}
  ],
  merk:'Nachhaltig = nicht mehr verbrauchen, als nachwachsen kann.',
- info:{was:'Der ökologische Fußabdruck ist ein Maß für den Verbrauch an Natur – angegeben in Hektar Fläche.',
+ info:{was:'Der ökologische Fußabdruck ist ein Maß für den Verbrauch an Natur – angegeben in globalen Hektar (gha). Ein gha ist ein Hektar (100 m × 100 m) mit weltweit durchschnittlich fruchtbarem Boden.',
   wie:'Online-Rechner fragen nach Essen, Wohnen, Reisen und Einkaufen und berechnen daraus deinen Fußabdruck.',
   bed:'Er zeigt, dass reiche Länder viel mehr verbrauchen, als ihnen gerecht zustehen würde.',
   tipp:'Der „Erdüberlastungstag“ zeigt jedes Jahr, ab wann die Menschheit mehr verbraucht hat, als die Erde in einem Jahr erneuern kann – er liegt schon im Sommer. Die Zahlen hier sind gerundet.'},
@@ -1228,11 +1365,11 @@ const LESSONS=[
    [['Ernährung',C.green,100],['Wohnen & Energie',C.gold,143],['Mobilität',C.blue,185],['Konsum',C.red,228]].forEach(([t,col,y],i)=>pill(c,i%2?325:75,y+5,t,col,C,seg(S(1),.2+i*.15,.35+i*.15),10));
    pill(c,200,20,'Wie viel Erde brauche ich?',C.ac,C,seg(S(0),.5,.65)*(1-seg(S(1),0,.15)),11);
   } else if(step===2){const a=seg(S(2),0,.4),b=seg(S(2),.35,.75);
-   txt(c,30,100,'Verfügbar pro Mensch',C.ink,C,11,'left');c.fillStyle=C.green;c.fillRect(30,112,96*a,26);if(a>.9)txt(c,136,125,'1,6 ha',C.green,C,13,'left');
-   txt(c,30,180,'Deutschland pro Kopf',C.ink,C,11,'left');c.fillStyle=C.red;c.fillRect(30,192,270*b,26);if(b>.9)txt(c,310,205,'4,5 ha',C.red,C,13,'left');
+   txt(c,30,100,'Verfügbar pro Mensch',C.ink,C,11,'left');c.fillStyle=C.green;c.fillRect(30,112,98*a,26);if(a>.9)txt(c,138,125,'1,5 gha',C.green,C,13,'left');
+   txt(c,30,180,'Deutschland pro Kopf',C.ink,C,11,'left');c.fillStyle=C.red;c.fillRect(30,192,262*b,26);if(b>.9)txt(c,302,205,'4,0 gha',C.red,C,13,'left');
    pill(c,200,40,'1 Hektar = 100 m × 100 m',C.mut,C,seg(S(2),.75,.9),10);
   } else if(step===3){const a=seg(S(3),0,.8);[110,200,290].forEach((x,i)=>{const v=seg(a,i*.3,i*.3+.35);if(v<=0)return;c.save();c.globalAlpha=v;
-    if(i===2){c.beginPath();c.rect(x-40,110,64,82);c.clip()}circle(c,x,150,38,'#2563eb');circle(c,x-12,140,14,'#16a34a');circle(c,x+14,162,10,'#16a34a');c.restore()});
+    if(i===2){c.beginPath();c.rect(x-40,110,56,82);c.clip()}circle(c,x,150,38,'#2563eb');circle(c,x-12,140,14,'#16a34a');circle(c,x+14,162,10,'#16a34a');c.restore()});
    pill(c,200,232,'fast 3 Erden nötig – wir haben nur eine',C.red,C,seg(S(3),.7,.85),11);
   } else {
    [['🥗 weniger Fleisch',90],['🚲 Rad und Bus statt Auto',125],['🔧 Dinge reparieren und länger nutzen',160],['💡 Strom und Heizung sparen',195]].forEach(([t,y],i)=>pill(c,200,y,t,C.green,C,seg(S(4),.1+i*.15,.25+i*.15),11));
@@ -1240,14 +1377,60 @@ const LESSONS=[
   }
  },
  quiz:[
-  {q:'Was misst der ökologische Fußabdruck?',a:'Wie viel Fläche der Erde ein Mensch für seinen Lebensstil braucht',o:['Wie groß die Füße eines Menschen sind','Wie viele Schritte man am Tag geht','Wie viele Bäume in einem Land stehen'],e:'Er misst den Verbrauch an Natur in Hektar.'},
-  {q:'Wie viele Erden bräuchte die Menschheit ungefähr, wenn alle so leben würden wie in Deutschland?',a:'Fast drei',o:['Eine halbe','Genau eine','Zehn'],e:'Deutschland verbraucht etwa dreimal so viel, wie gerecht verteilt zur Verfügung steht.'},
-  {q:'Was bedeutet „nachhaltig“?',a:'Nicht mehr verbrauchen, als die Natur wieder herstellen kann',o:['Möglichst viel auf einmal kaufen','Nur im Winter sparen','Alles wegwerfen und neu kaufen'],e:'Nachhaltigkeit heißt, die Natur so zu nutzen, dass auch künftige Generationen gut leben können.'},
-  {q:'Welche Handlung verkleinert deinen ökologischen Fußabdruck?',a:'Mit dem Rad statt mit dem Auto fahren',o:['Öfter in den Urlaub fliegen','Mehr Fleisch essen','Geräte schnell wegwerfen'],e:'Radfahren verursacht kaum CO₂ – das verkleinert den Fußabdruck.'}
+  {q:'Was misst der ökologische Fußabdruck?',a:'Wie viel Fläche der Erde ein Mensch für seinen Lebensstil braucht',o:['Wie viele Kilometer ein Mensch in seinem Leben zu Fuß geht','Wie viele Bäume in einem Land für jeden Menschen stehen','Wie viel Müll ein Mensch in einem Jahr in die Tonne wirft'],e:'Er misst den Verbrauch an Natur in globalen Hektar.'},
+  {q:'Wie viele Erden bräuchte die Menschheit ungefähr, wenn alle so leben würden wie in Deutschland?',a:'Fast drei',o:['Eine halbe','Genau eine','Zehn'],e:'4 geteilt durch 1,5 sind rund 2,7: So viele Erden wären nötig.'},
+  {q:'Was bedeutet „nachhaltig“?',a:'Nicht mehr verbrauchen, als die Natur wieder herstellen kann',o:['Vorräte anlegen und möglichst viel auf einmal kaufen','Nur im Winter Energie sparen und im Sommer nicht','Alte Dinge schnell wegwerfen und durch neue ersetzen'],e:'Nachhaltigkeit heißt, die Natur so zu nutzen, dass auch künftige Generationen gut leben können.'},
+  {q:'Welche Handlung verkleinert deinen ökologischen Fußabdruck?',a:'Mit dem Rad statt mit dem Auto fahren',o:['Mit dem Flugzeug in den Urlaub reisen','Jeden Tag Fleisch und Wurst essen','Jedes Jahr ein neues Handy kaufen'],e:'Radfahren verursacht kaum CO₂ – das verkleinert den Fußabdruck.'}
+ ]
+},
+{id:'globalisierung',area:'mensch',title:'Globalisierung: Die Reise eines T-Shirts',short:'Warum deine Kleidung oft weiter gereist ist als du.',
+ steps:[
+  {t:'Globalisierung heißt: Länder auf der ganzen Welt sind durch Handel, Verkehr und Internet eng verbunden. Ein T-Shirt zeigt, wie das funktioniert.',d:9000},
+  {t:'Am Anfang steht die Baumwolle. Sie wächst zum Beispiel in Indien. In China wird sie zu Garn gesponnen und zu Stoff verarbeitet.',d:9500},
+  {t:'Genäht wird das T-Shirt oft in Bangladesch. Dort sind die Löhne sehr niedrig, darum lassen viele Firmen dort produzieren.',d:9000},
+  {t:'Mit dem Containerschiff geht es durch den Suezkanal nach Europa, zum Beispiel nach Hamburg. Die Reise dauert mehrere Wochen.',d:9000},
+  {t:'Globalisierung bringt günstige Waren und Arbeitsplätze. Sie hat aber auch Nachteile: schlechte Arbeitsbedingungen, lange Transportwege und viel CO₂.',d:9500}
+ ],
+ merk:'Globalisierung = weltweite Verbindung von Handel, Verkehr und Menschen – mit Vorteilen und Nachteilen.',
+ info:{was:'Globalisierung ist die zunehmende Verflechtung der Welt: bei Waren, Geld, Informationen, Kultur und Reisen.',
+  wie:'Schau auf das Etikett in deiner Kleidung oder auf die Rückseite deines Handys: Dort steht oft, wo es hergestellt wurde.',
+  bed:'Was in einem Land passiert, wirkt sich auf andere aus – zum Beispiel wenn ein wichtiger Hafen oder Kanal gesperrt ist.',
+  tipp:'Achte auf Siegel wie Fairtrade oder den Grünen Knopf und trage Kleidung lange. Der Weg im Video ist ein typisches Beispiel, andere T-Shirts nehmen andere Wege.'},
+ draw(c,S,C,step){
+  if(step===4){const V=['günstige Waren','Arbeitsplätze','Austausch und Wissen'],N=['niedrige Löhne','lange Transportwege','viel CO₂ und Müll'];
+   pill(c,102,50,'+ Vorteile',C.green,C,seg(S(4),0,.12),13);pill(c,298,50,'− Nachteile',C.red,C,seg(S(4),.35,.47),13);
+   path(c,[[200,36],[200,230]],C.line,2);
+   V.forEach((t,i)=>pill(c,102,96+i*42,t,C.green,C,seg(S(4),.08+i*.08,.2+i*.08),11));N.forEach((t,i)=>pill(c,298,96+i*42,t,C.red,C,seg(S(4),.43+i*.08,.55+i*.08),11));
+   emo(c,200,258,'👕',38,seg(S(4),0,.15));return}
+  const z=step===0?0:step===1?seg(S(1),0,.2):1, s=lerp(1.08,2.35,z), cx=lerp(200,200-62*2.35,z), cy=lerp(140,134+28*2.35,z),X=l=>cx+l*s,Y=b=>cy-b*s;
+  const o=seg(S(0),0,.3);c.save();rr(c,4,36,392,204,10);c.clip();c.globalAlpha=o;c.fillStyle='#1d4ed8';c.fillRect(0,0,400,300);welt(c,cx,cy,s,()=>'#5b8a5f','#1e3a2a');
+  const li=(P,t,col,w=3)=>{if(t<=0)return;const n=P.length-1,k=t*n,i=Math.min(n-1,Math.floor(k)),q=P.slice(0,i+1).map(([l,b])=>[X(l),Y(b)]);q.push([X(lerp(P[i][0],P[i+1][0],k-i)),Y(lerp(P[i][1],P[i+1][1],k-i))]);path(c,q,col,w);return q[q.length-1]};
+  if(step===0){const H=[[10,51],[-74,41],[-46,-23],[121,31],[78,20],[140,36],[151,-34],[28,-26]];H.forEach(([l,b],i)=>{if(i){const t=seg(S(0),.25+i*.06,.45+i*.06);if(t>0){const a=H[0],pts=[];for(let k=0;k<=20;k++){const u=k/20*t;pts.push([lerp(X(a[0]),X(l),u),lerp(Y(a[1]),Y(b),u)-30*Math.sin(u*Math.PI)])}path(c,pts,'#fde047',2)}}circle(c,X(l),Y(b),4,'#ffffff')})}
+  const IN=[78,21],CN=[116,31],BD=[90,23.7],HH=[10,53.5];
+  if(step>=1){const e=li([IN,[97,30],CN],seg(S(1),.45,.75),'#fde047');if(e&&S(1)<.8)circle(c,e[0],e[1],5,'#fff')}
+  if(step>=2)li([CN,[104,26],BD],seg(S(2),.1,.4),'#fb923c');
+  let e;if(step>=3){e=li([BD,[89,16],[82,4],[72,8],[54,13],[44,11.8],[39,19],[33,29],[32.3,31.5],[20,35.5],[11,38],[0,37],[-7,35.8],[-10.5,40],[-6,48.5],[1.5,50.7],[7,54],HH],seg(S(3),.05,.85),'#ffffff',2.5)}
+  if(step>=1)[[IN,1,.3],[CN,1,.65],[BD,2,.35],[HH,3,.8]].forEach(([p,k,a])=>{const v=seg(S(k),a,a+.1);if(v>0)circle(c,X(p[0]),Y(p[1]),6*v,C.red,'#fff',2)});
+  c.restore();
+  if(e)emo(c,e[0],e[1]-10,'🚢',22,S(3)<.88?1:0);
+  if(step===0){pill(c,200,20,'Die Welt ist vernetzt',C.ac,C,seg(S(0),.3,.45),12);emo(c,200,268,'👕',34,seg(S(0),.6,.75))}
+  if(step>=1){pill(c,X(70),Y(12),'Indien',C.ink,C,step===1?seg(S(1),.3,.4):step===2?1-seg(S(2),0,.1):0,11);pill(c,X(116),Y(40),'China',C.ink,C,step===1?seg(S(1),.65,.75):step===2?1:0,11);pill(c,X(98),Y(13),'Bangladesch',C.ink,C,step===2?seg(S(2),.35,.45):0,11);
+   pill(c,X(9),Y(62),'Hamburg',C.ink,C,step===3?seg(S(3),.8,.9):0,11);pill(c,X(47),Y(33),'Suezkanal',C.ink,C,step===3?seg(S(3),.4,.5):0,11)}
+  if(step===1){pill(c,110,264,'🌱 Baumwolle',C.ac,C,seg(S(1),.3,.4),12);pill(c,290,264,'🧵 Garn und Stoff',C.ac,C,seg(S(1),.65,.75),12)}
+  if(step===2)pill(c,200,264,'🪡 Nähen: niedrige Löhne',C.ac,C,seg(S(2),.45,.6),12);
+  if(step===3)pill(c,200,264,'🚢 mehrere Wochen auf See',C.ac,C,seg(S(3),.3,.45),12);
+ },
+ quiz:[
+  {q:'Was bedeutet Globalisierung?',a:'Die Länder der Welt sind immer enger miteinander verbunden',o:['Die Erde erwärmt sich durch immer mehr Treibhausgase','Immer mehr Menschen ziehen vom Land in die großen Städte','Alle Länder der Welt schließen sich zu einem Staat zusammen'],e:'Handel, Verkehr und Internet verbinden Länder und Menschen weltweit.'},
+  {q:'Warum lassen viele Firmen Kleidung in Bangladesch nähen?',a:'Weil die Löhne dort sehr niedrig sind',o:['Weil dort die meisten Käufer wohnen','Weil es dort keine anderen Berufe gibt','Weil der Weg nach Europa so kurz ist'],e:'Niedrige Löhne machen die Produktion billig – oft zum Nachteil der Arbeiterinnen und Arbeiter.'},
+  {q:'Welcher Kanal verkürzt den Seeweg von Asien nach Europa?',a:'Der Suezkanal',o:['Der Panamakanal','Der Nord-Ostsee-Kanal','Der Mittellandkanal'],e:'Der Suezkanal in Ägypten verbindet das Rote Meer mit dem Mittelmeer. Ohne ihn müssten Schiffe um Afrika herum fahren.'},
+  {q:'Was ist ein Nachteil der Globalisierung?',a:'Lange Transportwege verursachen CO₂',o:['Es gibt weniger Waren zu kaufen','Länder handeln kaum noch miteinander','Nachrichten verbreiten sich langsamer'],e:'Schiffe, Flugzeuge und Lkw stoßen auf den langen Wegen viel CO₂ aus.'}
  ]
 },
 ];
 const ready=LESSONS.filter(l=>!l.todo);
+/* Lesetempo: kein Schritt schneller als 140 Wörter pro Minute */
+LESSONS.forEach(l=>l.steps.forEach(s=>{s.d=Math.max(s.d,Math.round(s.t.split(/\s+/).length/140*600)*100)}));
 
 /* ---------- Speicher ---------- */
 const store={get(k,d){try{const v=localStorage.getItem('geo.'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},
@@ -1255,12 +1438,12 @@ const store={get(k,d){try{const v=localStorage.getItem('geo.'+k);return v==null?
 let seen=store.get('seen',{});
 
 /* ---------- Farbschema ---------- */
+/* Hell/Dunkel wählt man über den 🎨-Knopf (kompass-farben.js); ohne ihn gilt die Einstellung des Geräts */
 const mq=matchMedia('(prefers-color-scheme: dark)');
-let mode=store.get('theme','auto');
-function applyTheme(){document.documentElement.dataset.theme=mode==='auto'?(mq.matches?'dark':'light'):mode;
- document.querySelectorAll('#theme button').forEach(b=>b.classList.toggle('on',b.dataset.m===mode));if(P)P.dirty=true;if(Q)drawQuizPic()}
-document.getElementById('theme').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;mode=b.dataset.m;store.set('theme',mode);applyTheme()});
-mq.addEventListener('change',()=>{if(mode==='auto')applyTheme()});
+const mode=store.get('theme','auto');
+function applyTheme(){document.documentElement.dataset.theme=mode==='auto'?(mq.matches?'dark':'light'):mode}
+mq.addEventListener('change',applyTheme);
+new MutationObserver(()=>{if(P){P.C=colors(P.acn);P.dirty=true}drawQuizPic()}).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme','style','class']});
 function colors(acName){const s=getComputedStyle(document.documentElement),g=n=>s.getPropertyValue('--'+n).trim();
  return{ink:g('ink'),mut:g('mut'),line:g('line'),card:g('card'),card2:g('card2'),blue:g('blue'),red:g('red'),gold:g('gold'),green:g('green'),orange:g('orange'),teal:g('teal'),ac:g(acName||'blue'),mono:g('mono')}}
 
@@ -1284,26 +1467,32 @@ function home(){
  <div class="bento">${AREAS.map(a=>{const ls=LESSONS.filter(l=>l.area===a.id),d=ls.filter(l=>seen[l.id]).length;
   return`<button class="tile" style="--ac:var(--${a.c})" data-go="b-${a.id}"><span class="ic">${a.icon}</span><h3>${esc(a.name)}</h3><p>${esc(a.desc)}</p>
   <span class="bar"><i><b style="width:${d/ls.length*100}%"></b></i>${d}/${ls.length}</span></button>`}).join('')}
-  <button class="tile" style="--ac:var(--red)" data-go="quiz"><span class="ic">🎯</span><h3>Quiz</h3><p>10 zufällige Fragen aus allen fertigen Lektionen – mit Bilderfragen.</p>
-  <span class="bar">${best==null?'Noch kein Bestwert':'Bestwert: '+best+' / 10'}</span></button></div>`}
+  <button class="tile" style="--ac:var(--red)" data-go="quiz"><span class="ic">🎯</span><h3>Quiz</h3><p>10 zufällige Fragen aus allen Lektionen – mit Bilderfragen.</p>
+  <span class="bar">${best==null?'Noch kein Bestwert':'Bestwert: '+best+' / 10'}</span></button></div>
+ <footer class="fuss"><a class="ds" href="https://start.kompassapps.de/datenschutz/">Datenschutz</a><button id="reset">Fortschritt zurücksetzen</button><span>Karten: Natural Earth</span></footer>`;
+ const rb=document.getElementById('reset');let sicher=false;rb.onclick=()=>{if(!sicher){sicher=true;rb.textContent='Wirklich alles löschen? Noch einmal tippen';setTimeout(()=>{if(rb.isConnected){sicher=false;rb.textContent='Fortschritt zurücksetzen'}},5000);return}
+  seen={};store.set('seen',seen);try{Object.keys(localStorage).filter(k=>/^geo\.best/.test(k)).forEach(k=>localStorage.removeItem(k))}catch(e){}QS={};home();side()}}
 
 /* ---------- Bereich ---------- */
-function areaPage(id){const a=area(id);if(!a)return home();const ls=LESSONS.filter(l=>l.area===id);
+function areaPage(id){const a=area(id);if(!a)return home();const ls=LESSONS.filter(l=>l.area===id),best=store.get('best-b-'+id,null);
  $m.style.setProperty('--ac',`var(--${a.c})`);
  $m.innerHTML=`<button class="back" data-go="">← Startseite</button><p class="kicker" style="margin-top:16px">${a.icon} BEREICH</p><h1>${esc(a.name)}</h1><p class="sub">${esc(a.desc)}</p>
- <div class="cards">${ls.map((l,i)=>`<button class="lc${seen[l.id]?' done':''}" ${l.todo?'disabled':`data-go="l-${l.id}"`}><small>LEKTION ${i+1}</small><span>${esc(l.title)}</span><em>${l.todo?'In Arbeit – kommt bald':esc(l.short)}</em></button>`).join('')}</div>`}
+ <div class="cards">${ls.map((l,i)=>`<button class="lc${seen[l.id]?' done':''}" ${l.todo?'disabled':`data-go="l-${l.id}"`}><small>LEKTION ${i+1}</small><span>${esc(l.title)}</span><em>${l.todo?'In Arbeit – kommt bald':esc(l.short)}</em></button>`).join('')}</div>
+ <div class="row" style="margin-top:16px"><button class="btn" data-go="quiz-b-${a.id}">🎯 Quiz zu diesem Bereich</button>${best==null?'':`<span class="kicker" style="align-self:center">Bestwert: ${best} / 10</span>`}</div>`}
 
 /* ---------- Lektion mit Video-Player ---------- */
 let P=null;
 function lessonPage(id){const l=LESSONS.find(x=>x.id===id&&!x.todo);if(!l)return home();const a=area(l.area);
  const nr=LESSONS.filter(x=>x.area===l.area).indexOf(l)+1, ri=ready.indexOf(l);
  $m.style.setProperty('--ac',`var(--${a.c})`);
- $m.innerHTML=`<button class="back" data-go="b-${a.id}">← ${esc(a.name)}</button>
- <p class="kicker" style="margin-top:16px">${a.icon} LEKTION ${nr}</p><h1>${esc(l.title)}</h1>
- <div class="player"><div class="stage"><canvas id="cv" aria-label="Animation zur Lektion"></canvas></div>
+ const off=Object.values(QS).filter(q=>q.i<q.list.length&&(q.i||q.sel!=null)).pop();
+ $m.innerHTML=`<div class="lk"><button class="back" data-go="b-${a.id}">← ${esc(a.name)}</button>${off?`<button class="back zurquiz" data-go="${off.key}">🎯 Zurück zum Quiz (Frage ${off.i+1})</button>`:''}
+ <p class="kicker" style="margin-top:16px">${a.icon} LEKTION ${nr}</p><h1>${esc(l.title)}</h1></div>
+ <div class="player" id="pl"><div class="stage"><canvas id="cv" aria-label="Animation zur Lektion"></canvas></div>
   <div class="ctrl"><button id="pp" aria-label="Abspielen">▶</button><button id="rs" aria-label="Neustart">↺</button>
-  <input id="sc" type="range" min="0" max="1000" value="0" aria-label="Spulen"><div class="seg" id="sp"><button data-s=".5">½×</button><button data-s="1">1×</button><button data-s="2">2×</button></div></div>
+  <input id="sc" type="range" min="0" max="1000" value="0" aria-label="Spulen"><div class="seg" id="sp"><button data-s=".5">½×</button><button data-s="1">1×</button><button data-s="2">2×</button></div><button id="vb" aria-label="Vollbild" title="Vollbild">⛶</button></div>
   <div class="steps" id="st">${l.steps.map((s,i)=>`<button data-i="${i}" aria-label="Schritt ${i+1}">${i+1}</button>`).join('')}</div>
+  <div class="fin" id="fin">${ri<ready.length-1?`<button class="btn" data-go="l-${ready[ri+1].id}">Nächste Lektion →</button>`:`<button class="btn" data-go="quiz">🎯 Zum großen Quiz</button>`}<button class="btn ghost" data-go="quiz-l-${l.id}">🎯 3 Fragen dazu</button></div>
   <div class="steptext"><small id="sn"></small><p id="sx"></p></div></div>
  <div class="merk"><small>MERKSATZ</small>${esc(l.merk)}</div>
  <div class="info">
@@ -1317,29 +1506,45 @@ function lessonPage(id){const l=LESSONS.find(x=>x.id===id&&!x.todo);if(!l)return
  const cv=document.getElementById('cv'),ctx=cv.getContext('2d');P.cv=cv;P.ctx=ctx;
  const ro=new ResizeObserver(()=>{const r=cv.getBoundingClientRect(),d=devicePixelRatio||1;cv.width=Math.round(r.width*d);cv.height=Math.round(r.height*d);P.dirty=true});
  ro.observe(cv);P.ro=ro;
- document.getElementById('pp').onclick=()=>{if(P.t>=P.total)P.t=0;P.playing=!P.playing;P.dirty=true};
+ document.getElementById('pp').onclick=playPause;
+ if(matchMedia('(orientation:landscape) and (max-height:520px)').matches)setTimeout(()=>{const e=document.getElementById('pl');if(e)e.scrollIntoView({block:'center'})},30);document.getElementById('vb').onclick=()=>vollbild();
  document.getElementById('rs').onclick=()=>{P.t=0;P.playing=true;P.dirty=true};
  document.getElementById('sc').oninput=e=>{P.t=e.target.value/1000*P.total;P.dirty=true};
  document.getElementById('st').onclick=e=>{const b=e.target.closest('button');if(!b)return;P.t=P.starts[+b.dataset.i];P.playing=true;P.dirty=true};
  document.getElementById('sp').onclick=e=>{const b=e.target.closest('button');if(!b)return;P.speed=+b.dataset.s;store.set('speed',P.speed);P.dirty=true};
- P.raf=requestAnimationFrame(loop);P.iv=setInterval(tick,40);tick()}
+ P.raf=requestAnimationFrame(loop);P.iv=setInterval(()=>{if(P&&!document.hidden&&performance.now()-(P.rt||0)>120)tick()},40);tick()}
 function stepAt(t){let i=P.starts.length-1;while(i>0&&t<P.starts[i])i--;return{i,p:Math.min(1,(t-P.starts[i])/P.l.steps[i].d)}}
 /* Zeit läuft nach echter Uhr: auch wenn das Handy Bildwechsel drosselt, läuft das Video weiter */
-function loop(){if(!P)return;tick();P.raf=requestAnimationFrame(loop)}
+function loop(){if(!P)return;P.rt=performance.now();tick();P.raf=requestAnimationFrame(loop)}
 function tick(){if(!P)return;const now=performance.now(),dt=P.last?Math.min(1000,now-P.last):0;P.last=now;
- if(P.playing){P.t=Math.min(P.total,P.t+dt*P.speed);if(P.t>=P.total)P.playing=false;P.dirty=true}
+ if(P.playing){P.t=Math.min(P.total,P.t+dt*P.speed);P.dirty=true;
+  if(P.t>=P.total){P.playing=false;const id=P.l.id;if(!seen[id]){seen[id]=1;store.set('seen',seen);side()}}}
  if(P.dirty){P.dirty=false;frame()}}
-function frame(){const{i,p}=stepAt(P.t),l=P.l;P.C=colors(P.acn);
+function playPause(){if(!P)return;if(P.t>=P.total)P.t=0;P.playing=!P.playing;P.dirty=true}
+function schritt(d){if(!P)return;const i=Math.max(0,Math.min(P.starts.length-1,stepAt(P.t).i+d));P.t=P.starts[i];P.playing=true;P.dirty=true}
+/* App im Hintergrund: Video anhalten, danach weiterlaufen lassen */
+document.addEventListener('visibilitychange',()=>{if(!P)return;if(document.hidden){P.warAn=P.playing;P.playing=false}else{P.last=0;if(P.warAn)P.playing=true;P.warAn=false}P.dirty=true});
+function vollbild(an){const el=document.getElementById('pl');if(!el)return;if(an==null)an=!el.classList.contains('voll');
+ el.classList.toggle('voll',an);document.body.classList.toggle('voll',an);const b=document.getElementById('vb');b.textContent=an?'✕':'⛶';b.setAttribute('aria-label',an?'Vollbild beenden':'Vollbild');b.title=b.getAttribute('aria-label');
+ try{if(an&&el.requestFullscreen)el.requestFullscreen().catch(()=>{});else if(!an&&document.fullscreenElement)document.exitFullscreen().catch(()=>{})}catch(e){}}
+document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&document.body.classList.contains('voll'))vollbild(false)});
+/* Tastatur: Leertaste = Pause, Pfeile = Schritte, F = Vollbild */
+document.addEventListener('keydown',e=>{if(!P||e.ctrlKey||e.metaKey||e.altKey)return;const t=e.target,ein=t.matches&&t.matches('input,textarea,select');
+ if(e.key==='Escape'&&document.body.classList.contains('voll')){vollbild(false);return}
+ if(ein)return;if(e.key===' '){if(t.closest&&t.closest('button,a'))return;e.preventDefault();playPause()}
+ else if(e.key==='ArrowRight'){e.preventDefault();schritt(1)}else if(e.key==='ArrowLeft'){e.preventDefault();schritt(-1)}else if(e.key==='f'||e.key==='F')vollbild()});
+function frame(){const{i,p}=stepAt(P.t),l=P.l;
  if(i!==P.step){P.step=i;document.getElementById('sn').textContent=`SCHRITT ${i+1} / ${l.steps.length}`;document.getElementById('sx').textContent=l.steps[i].t;
-  document.querySelectorAll('#st button').forEach((b,k)=>b.classList.toggle('on',k===i));
-  if(i===l.steps.length-1&&!seen[l.id]){seen[l.id]=1;store.set('seen',seen);side()}}
+  document.querySelectorAll('#st button').forEach((b,k)=>b.classList.toggle('on',k===i))}
+ document.getElementById('fin').classList.toggle('an',P.t>=P.total);
  document.getElementById('pp').textContent=P.playing?'❚❚':(P.t>=P.total?'↻':'▶');
  document.getElementById('pp').setAttribute('aria-label',P.playing?'Pause':'Abspielen');
  document.getElementById('sc').value=Math.round(P.t/P.total*1000);
  document.querySelectorAll('#sp button').forEach(b=>b.classList.toggle('on',+b.dataset.s===P.speed));
  const c=P.ctx,cv=P.cv;c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,cv.width,cv.height);
  const sc=Math.min(cv.width/W,cv.height/H);c.setTransform(sc,0,0,sc,(cv.width-W*sc)/2,(cv.height-H*sc)/2);
- const S=k=>k<i?1:k>i?0:p;l.draw(c,S,P.C,i)}
+ const S=k=>k<i?1:k>i?0:p;
+ PQ=[];try{l.draw(c,S,P.C,i)}finally{const q=PQ;PQ=null;q.forEach(([al,...a])=>{c.save();c.globalAlpha=al;pill(...a);c.restore()})}}
 
 /* ---------- Quiz ---------- */
 const DIRS=[['Norden',0],['Nordosten',45],['Osten',90],['Südosten',135],['Süden',180],['Südwesten',225],['Westen',270],['Nordwesten',315]];
@@ -1350,40 +1555,72 @@ function picDraw(c,deg,C){
  circle(c,100,100,70,null,C.line,2);for(let i=0;i<8;i++){const a=i*Math.PI/4;c.strokeStyle=C.mut;c.lineWidth=1.5;c.beginPath();c.moveTo(100+Math.sin(a)*62,100-Math.cos(a)*62);c.lineTo(100+Math.sin(a)*70,100-Math.cos(a)*70);c.stroke()}
  c.fillStyle=C.red;c.font=`700 18px ${C.mono}`;c.textAlign='center';c.textBaseline='middle';c.fillText('N',100,16);
  const a=deg*Math.PI/180;arrow(c,100,100,100+Math.sin(a)*58,100-Math.cos(a)*58,C.blue,5,14);circle(c,100,100,5,C.ink)}
-let Q=null;
+let Q=null,QS={}; // QS merkt angefangene Quizrunden
+/* ---------- Bilderfragen (Canvas 200 × 200) ---------- */
+const BF=(q,a,o,e,pic)=>({q,a,o:shuffle(o.filter(x=>x!==a)).slice(0,3),e,pic});
+const mark=(c,x,y,C)=>{circle(c,x,y,11,C.card,C.red,2.5);txt(c,x,y+1,'?',C.red,C,14)};
+const BILD={
+kontinente(){const k=pick(Object.keys(KONT)),n=KONT[k][0];return BF('Welcher Kontinent ist rot markiert?',n,Object.values(KONT).map(x=>x[0]),`Rot markiert ist: ${n}.`,(c,C)=>{c.fillStyle='#1d4ed8';c.fillRect(0,42,200,108);welt(c,100,100,.55,x=>x===k?'#ff4d5e':'#93a3b8','#0f172a')})},
+schalenbau(){const L=[['Erdkruste',88],['Erdmantel',68],['Äußerer Kern',35],['Innerer Kern',0]],i=rnd(0,3);return BF('Welche Schale der Erde zeigt das Fragezeichen?',L[i][0],L.map(x=>x[0]),'Von außen nach innen: Erdkruste, Erdmantel, äußerer Kern, innerer Kern.',(c,C)=>{circle(c,100,100,92,'#8a6a48');circle(c,100,100,82,'#e2622b');circle(c,100,100,48,'#f59e0b');circle(c,100,100,20,'#fde047');
+  if(i===0){path(c,[[100-87*.707,100-87*.707],[24,24]],C.ink,2);mark(c,20,20,C)}else mark(c,100-L[i][1]*.707,100-L[i][1]*.707,C)})},
+platten(){const T=[['Sie driften auseinander',0],['Eine Platte taucht unter die andere ab',1],['Sie gleiten aneinander vorbei',2]],[a,k]=pick(T);return BF(k===2?'Was machen die beiden Platten hier (Blick von oben)?':'Was machen die beiden Platten hier (Blick von der Seite)?',a,[...T.map(x=>x[0]),'Sie bewegen sich überhaupt nicht'],['Wo Platten auseinanderdriften, steigt Magma auf.','Wo Platten zusammenstoßen, taucht die schwerere unter die andere ab.','Gleiten Platten aneinander vorbei, entstehen oft Erdbeben.'][k],(c,C)=>{const A='#a37c55',B='#7a6048';
+  if(k===0){c.fillStyle='rgba(226,98,43,.45)';c.fillRect(10,110,180,60);c.fillStyle=A;c.fillRect(10,80,80,30);c.fillStyle=B;c.fillRect(110,80,80,30);path(c,[[90,110],[100,82],[110,110]],null,0,true,'#ff5a1f');arrow(c,70,60,30,60,C.ink,4,11);arrow(c,130,60,170,60,C.ink,4,11)}
+  if(k===1){c.fillStyle='rgba(226,98,43,.45)';c.fillRect(10,110,180,60);path(c,[[10,82],[95,82],[150,148],[132,160],[84,110],[10,110]],null,0,true,A);c.fillStyle=B;path(c,[[102,80],[190,80],[190,110],[126,110]],null,0,true,B);arrow(c,30,60,72,60,C.ink,4,11);arrow(c,170,60,128,60,C.ink,4,11)}
+  if(k===2){c.fillStyle=A;c.fillRect(20,40,160,58);c.fillStyle=B;c.fillRect(20,102,160,58);path(c,[[20,100],[180,100]],C.red,3);arrow(c,130,70,70,70,'#fff',4,12);arrow(c,70,132,130,132,'#fff',4,12)}})},
+vulkan(){const T=[['Magmakammer',100,168],['Schlot',100,112],['Krater',100,56],['Lava',150,112]],[a,x,y]=pick(T);return BF('Welchen Teil des Vulkans zeigt das Fragezeichen?',a,T.map(t=>t[0]),'Aus der Magmakammer steigt Magma durch den Schlot zum Krater. An der Oberfläche heißt es Lava.',(c,C)=>{c.fillStyle='#5b4636';c.fillRect(0,145,200,55);path(c,[[14,145],[88,55],[112,55],[186,145]],null,0,true,'#8a7258');c.beginPath();c.ellipse(100,170,42,16,0,0,Math.PI*2);c.fillStyle='#ff5a1f';c.fill();c.fillRect(95,55,10,110);path(c,[[108,57],[172,136]],'#ff5a1f',7);mark(c,x,y,C)})},
+hoehenlinien(){const l=Math.random()<.5;return BF('Auf welcher Seite ist der Berg am steilsten?',l?'Auf der linken Seite':'Auf der rechten Seite',['Auf der linken Seite','Auf der rechten Seite','Überall ist er gleich steil','Oben auf dem Gipfel'],'Eng = steil: Wo die Höhenlinien dicht beieinander liegen, ist der Hang steil.',(c,C)=>{[[88,60],[66,45],[44,30],[22,15]].forEach(([rx,ry],i)=>{c.beginPath();c.ellipse(100+(l?-1:1)*i*16,100,rx,ry,0,0,Math.PI*2);c.strokeStyle=C.blue;c.lineWidth=2.5;c.stroke()});txt(c,100+(l?-48:48),101,'▲',C.ink,C,13)})},
+jahreszeiten(){const j=Math.random()<.5;return BF('Die Erdachse ist geneigt (roter Punkt = Nordpol). Welche Jahreszeit ist gerade bei uns?',j?'Sommer':'Winter',['Sommer','Winter','Frühling','Herbst'],j?'Die Nordhalbkugel ist zur Sonne geneigt: Bei uns ist Sommer.':'Die Nordhalbkugel ist von der Sonne weggeneigt: Bei uns ist Winter.',(c,C)=>{const x=j?142:58,sx=j?38:162;circle(c,sx,100,22,'#f5b700');for(let i=-1;i<=1;i++)arrow(c,sx+(j?28:-28),100+i*16,x+(j?-42:42),100+i*16,C.gold,2,7);circle(c,x,100,34,'#2563eb');c.beginPath();c.arc(x,100,34,j?-Math.PI/2:Math.PI/2,j?Math.PI/2:Math.PI*1.5);c.closePath();c.fillStyle='rgba(0,0,0,.5)';c.fill();path(c,[[x+18,100+42],[x-18,100-42]],C.ink,3);circle(c,x-18,58,6,C.red)})},
+klimazonen(){const Z=[['Tropen',0,23.5],['Subtropen',23.5,40],['Gemäßigte Zone',40,60],['Kalte Zone',60,90]],i=rnd(0,3);return BF('Welche Klimazone ist rot markiert?',Z[i][0],Z.map(z=>z[0]),'Vom Äquator zu den Polen: Tropen, Subtropen, gemäßigte Zone, kalte Zone.',(c,C)=>{const r=84,Y=l=>100-r*Math.sin(l*Math.PI/180);c.save();c.beginPath();c.arc(100,100,r,0,Math.PI*2);c.clip();c.fillStyle='#475569';c.fillRect(0,0,200,200);Z.forEach(([n,a,b],k)=>{c.fillStyle=k===i?'#ff4d5e':k%2?'#64748b':'#475569';c.fillRect(0,Y(b),200,Y(a)-Y(b));c.fillRect(0,Y(-a),200,Y(-b)-Y(-a))});c.restore();circle(c,100,100,r,null,C.mut,2);path(c,[[16,100],[184,100]],'#fff',1.5);txt(c,100,111,'Äquator','#ffffff',C,11)})},
+foehn(){const l=Math.random()<.5;return BF('Der Wind kommt von links. Wie heißt die Seite mit dem Fragezeichen?',l?'Luv':'Lee',['Luv','Lee','Passat','Gipfel'],'Luv ist die Seite zum Wind, dort regnet es. Lee ist die windabgewandte Seite.',(c,C)=>{path(c,[[20,160],[100,50],[180,160]],null,0,true,'#8a7258');path(c,[[0,161],[200,161]],C.mut,3);[70,95,120].forEach(y=>arrow(c,4,y,34,y,C.blue,3,9));mark(c,l?62:138,130,C)})},
+fluss(){const T=[['V-Tal',c=>path(c,[[15,50],[90,150],[110,150],[185,50],[185,175],[15,175]],null,0,true,'#8a7258')],['Sohlental',c=>path(c,[[15,50],[55,140],[145,140],[185,50],[185,175],[15,175]],null,0,true,'#8a7258')]],[a,f]=pick(T);return BF('Welche Talform siehst du?',a,['V-Tal','Sohlental','U-Tal','Trichtermündung'],'V-Tal: eng und spitz (Oberlauf). Sohlental: breiter, flacher Boden (Mittellauf).',(c,C)=>{f(c);c.fillStyle='#3b82f6';a==='V-Tal'?path(c,[[84,142],[116,142],[110,150],[90,150]],null,0,true,'#3b82f6'):c.fillRect(80,133,40,7)})},
+gletscher(){return BF('Welche Talform siehst du? Sie stammt von einem Gletscher.','U-Tal',['V-Tal','Sohlental','Delta'],'Gletscher schleifen Täler breit aus: Es entsteht ein U-Tal.',(c,C)=>path(c,[...fn(x=>50+95*(1-Math.abs((x-100)/85)**5),15,185,60),[185,175],[15,175]],null,0,true,'#8a7258'))},
+gezeiten(){const s=Math.random()<.5;return BF('Sonne, Erde und Mond stehen so. Was entsteht?',s?'Eine starke Springflut':'Eine schwache Nippflut',['Eine starke Springflut','Eine schwache Nippflut','Ein Tsunami','Gar keine Gezeiten'],s?'Stehen alle drei in einer Linie, verstärken sich die Kräfte: Springflut.':'Im rechten Winkel schwächen sich die Kräfte ab: Nippflut.',(c,C)=>{sun(c,30,110,16,C);txt(c,30,146,'Sonne',C.mut,C,11);c.beginPath();c.ellipse(110,110,s?32:28,s?25:29,0,0,Math.PI*2);c.fillStyle='#3b82f6';c.fill();circle(c,110,110,22,'#16a34a');const x=s?172:110,y=s?110:42;circle(c,x,y,10,'#cbd5e1',C.mut,1.5);txt(c,x,y-20,'Mond',C.mut,C,11);txt(c,110,152,'Erde',C.mut,C,11)})},
+pyramide(){const F=[['Pyramidenform',i=>Math.exp(-i*.2)],['Glockenform',i=>i<9?.8-.012*i:.68*Math.exp(-(i-8)*.45)],['Urnenform',i=>i<9?.45+.05*i:.85*Math.exp(-(i-8)*.38)]],[a,f]=pick(F);return BF('Welche Form hat dieser Altersaufbau?',a,[...F.map(x=>x[0]),'Kreisform'],'Pyramide = viele Kinder, Glocke = gleichmäßig, Urne = wenige Kinder und viele Ältere.',(c,C)=>{for(let i=0;i<14;i++){const w=f(i)*84,y=170-i*11;c.fillStyle=C.blue;c.fillRect(98-w,y,w,9);c.fillStyle=C.teal;c.fillRect(102,y,w,9)}})},
+deutschland(){const N=['Norddeutsches Tiefland','Mittelgebirge','Alpenvorland','Alpen'],i=rnd(0,3);return BF('Welche Großlandschaft ist rot markiert?',N[i],N,'Von Nord nach Süd: Tiefland, Mittelgebirge, Alpenvorland, Alpen (Grenzen vereinfacht).',(c,C)=>{const x=42,s=21,y=8;c.save();const{X,Y}=deutschland(c,x,y,s);c.fillStyle='#64748b';c.fill();c.clip();glBand(c,X,Y,i,'#ff4d5e');c.restore();deutschland(c,x,y,s);c.strokeStyle=C.ink;c.lineWidth=1.5;c.stroke()})}
+};
+
 function genQ(l){const g=typeof l.gen==='function'?l.gen:GEN[l.gen];const q=g(l);q.lid=l.id;return q}
-function quizStart(){let pool=[];ready.forEach(l=>{(l.quiz||[]).forEach(q=>pool.push({...q,lid:l.id}));if(l.gen){pool.push(genQ(l));pool.push(genQ(l))}});const pics=shuffle(pool.filter(q=>q.pic)).slice(0,3);pool=[...pics,...shuffle(pool.filter(q=>!q.pic)).slice(0,10-pics.length)];
- const gens=ready.filter(l=>l.gen);while(pool.length<10&&gens.length)pool.push(genQ(pick(gens)));
- Q={list:shuffle(pool).map(q=>({...q,opts:shuffle([q.a,...q.o])})),i:0,score:0,wrong:new Set()};quizQ()}
-function drawQuizPic(){const cv=document.getElementById('qp');if(!cv||Q.list[Q.i]?.pic==null)return;const d=devicePixelRatio||1;cv.width=cv.height=Math.round(cv.clientWidth*d)||260;const c=cv.getContext('2d'),s=cv.width/200;c.setTransform(s,0,0,s,0,0);c.clearRect(0,0,200,200);Q.list[Q.i].pic(c,colors('red'))}
-function quizQ(){const q=Q.list[Q.i];$m.style.setProperty('--ac','var(--red)');
- $m.innerHTML=`<button class="back" data-go="">← Startseite</button><p class="kicker" style="margin-top:16px">🎯 FRAGE ${Q.i+1} / ${Q.list.length} · ${Q.score} richtig</p>
- <div class="q">${q.pic!=null?'<canvas id="qp" aria-label="Bild zur Frage"></canvas>':''}<h2>${esc(q.q)}</h2><div class="opts" id="op">${q.opts.map((o,k)=>`<button data-k="${k}">${esc(o)}</button>`).join('')}</div><div id="fbx"></div></div>`;
- drawQuizPic();
- document.getElementById('op').onclick=e=>{const b=e.target.closest('button');if(!b||Q.answered)return;Q.answered=true;const ok=q.opts[+b.dataset.k]===q.a;
-  if(ok)Q.score++;else Q.wrong.add(q.lid);
-  document.querySelectorAll('#op button').forEach((x,k)=>{if(q.opts[k]===q.a)x.classList.add('ok');else if(x===b)x.classList.add('no')});
-  const l=LESSONS.find(x=>x.id===q.lid);
-  document.getElementById('fbx').innerHTML=`<div class="fb"><b style="color:var(--${ok?'green':'red'})">${ok?'✓ Richtig!':'✗ Leider falsch.'}</b> ${esc(q.e)}</div>
+const bildQ=l=>({...BILD[l.id](),lid:l.id});
+/* key: quiz (alles) · quiz-b-<bereich> · quiz-l-<lektion> */
+function quizStart(key,neu){if(!neu&&QS[key]){Q=QS[key];return quizQ()}
+ const b=key.startsWith('quiz-b-')&&key.slice(7),le=key.startsWith('quiz-l-')&&key.slice(7),ls=ready.filter(l=>b?l.area===b:le?l.id===le:true);if(!ls.length)return go('quiz');
+ const n=le?3:10,maxPic=le?1:4;let text=[],pics=[];
+ ls.forEach(l=>{(l.quiz||[]).forEach(q=>(q.pic?pics:text).push({...q,lid:l.id}));if(l.gen)for(let i=0;i<2;i++){const q=genQ(l);(q.pic?pics:text).push(q)}if(BILD[l.id])pics.push(bildQ(l))});
+ const eins=a=>{const g=new Set();return a.filter(q=>!g.has(q.q)&&g.add(q.q))};
+ pics=eins(shuffle(pics)).slice(0,maxPic);text=eins(shuffle(text));
+ Q=QS[key]={key,list:shuffle([...pics,...text.slice(0,n-pics.length)]).map(q=>({...q,opts:shuffle([q.a,...q.o])})),i:0,score:0,sel:null,wrong:new Set()};quizQ()}
+function drawQuizPic(){const cv=document.getElementById('qp');if(!cv||!Q||Q.list[Q.i]?.pic==null)return;const d=devicePixelRatio||1;cv.width=cv.height=Math.round(cv.clientWidth*d)||260;const c=cv.getContext('2d'),s=cv.width/200;c.setTransform(s,0,0,s,0,0);c.clearRect(0,0,200,200);Q.list[Q.i].pic(c,colors('red'))}
+function quizKopf(){const k=Q.key,b=k.startsWith('quiz-b-')&&area(k.slice(7)),l=k.startsWith('quiz-l-')&&LESSONS.find(x=>x.id===k.slice(7));
+ return b?{t:b.name,z:'b-'+b.id,zt:b.name}:l?{t:l.title,z:'l-'+l.id,zt:'Zur Lektion'}:{t:'Alle Themen',z:'',zt:'Startseite'}}
+function quizQ(){const q=Q.list[Q.i],K=quizKopf();if(!q)return quizEnd();$m.style.setProperty('--ac','var(--red)');
+ $m.innerHTML=`<button class="back" data-go="${K.z}">← ${esc(K.zt)}</button>${Q.i?'<button class="back" id="neu" style="margin-left:8px">↺ Von vorn</button>':''}<p class="kicker" style="margin-top:16px">🎯 ${esc(K.t)}</p><p class="kicker" style="margin:2px 0 0">FRAGE ${Q.i+1} / ${Q.list.length} · ${Q.score} richtig</p>
+ <div class="q">${q.pic!=null?'<canvas id="qp" role="img" aria-label="Bild zur Frage"></canvas>':''}<h2>${esc(q.q)}</h2><div class="opts" id="op">${q.opts.map((o,k)=>`<button data-k="${k}">${esc(o)}</button>`).join('')}</div><div id="fbx"></div></div>`;
+ drawQuizPic();const nb=document.getElementById('neu');if(nb)nb.onclick=()=>quizStart(Q.key,true);
+ document.getElementById('op').onclick=e=>{const b=e.target.closest('button');if(!b||Q.sel!=null)return;Q.sel=+b.dataset.k;if(q.opts[Q.sel]===q.a)Q.score++;else Q.wrong.add(q.lid);zeigAntwort()};
+ if(Q.sel!=null)zeigAntwort()}
+function zeigAntwort(){const q=Q.list[Q.i],ok=q.opts[Q.sel]===q.a,l=LESSONS.find(x=>x.id===q.lid);
+ document.querySelectorAll('#op button').forEach((x,k)=>{if(q.opts[k]===q.a)x.classList.add('ok');else if(k===Q.sel)x.classList.add('no')});
+ document.getElementById('fbx').innerHTML=`<div class="fb" role="status"><b style="color:var(--${ok?'green':'red'})">${ok?'✓ Richtig!':'✗ Leider falsch.'}</b> ${esc(q.e)}</div>
   <div class="row"><button class="btn" id="nx">${Q.i<Q.list.length-1?'Nächste Frage →':'Ergebnis ansehen'}</button><button class="btn ghost" data-go="l-${l.id}">Zur Lektion: ${esc(l.title)}</button></div>`;
-  document.getElementById('nx').onclick=()=>{Q.answered=false;Q.i++;Q.i<Q.list.length?quizQ():quizEnd()}}}
-function quizEnd(){const best=Math.max(store.get('best',0),Q.score);store.set('best',best);
+ document.getElementById('nx').onclick=()=>{Q.sel=null;Q.i++;Q.i<Q.list.length?quizQ():quizEnd()}}
+function quizEnd(){const K=quizKopf(),key=Q.key,bk=key==='quiz'?'best':'best-'+key.slice(5),n=Q.list.length,best=Math.max(store.get(bk,0),Q.score);store.set(bk,best);
  const rep=[...Q.wrong].map(id=>LESSONS.find(l=>l.id===id));
- $m.innerHTML=`<button class="back" data-go="">← Startseite</button><p class="kicker" style="margin-top:16px">🎯 ERGEBNIS</p>
- <div class="q"><div class="big">${Q.score} / ${Q.list.length}</div><p>Bestwert: <b>${best} / 10</b></p>
+ $m.style.setProperty('--ac','var(--red)');
+ $m.innerHTML=`<button class="back" data-go="${K.z}">← ${esc(K.zt)}</button><p class="kicker" style="margin-top:16px">🎯 ERGEBNIS · ${esc(K.t)}</p>
+ <div class="q"><div class="big">${Q.score} / ${n}</div><p>Bestwert: <b>${best} / ${n}</b></p>
  ${rep.length?`<p><b>Das solltest du wiederholen:</b></p><div class="row">${rep.map(l=>`<button class="btn ghost" data-go="l-${l.id}">${esc(l.title)}</button>`).join('')}</div>`:'<p>Alles richtig – stark! 🎉</p>'}
  <div class="row"><button class="btn" id="again">Neuer Durchgang</button></div></div>`;
- document.getElementById('again').onclick=quizStart;Q=null}
+ document.getElementById('again').onclick=()=>quizStart(key,true);delete QS[key];Q=null}
 
 /* ---------- Navigation ---------- */
 document.addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(b){e.preventDefault();go(b.dataset.go)}});
-function route(){if(P){cancelAnimationFrame(P.raf);clearInterval(P.iv);P.ro.disconnect();P=null}Q=null;$m.style.removeProperty('--ac');
+function route(){if(P){cancelAnimationFrame(P.raf);clearInterval(P.iv);P.ro.disconnect();P=null}document.body.classList.remove('voll');if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});Q=null;$m.style.removeProperty('--ac');
  const h=location.hash.slice(1);
- if(h.startsWith('b-'))areaPage(h.slice(2));else if(h.startsWith('l-'))lessonPage(h.slice(2));else if(h==='quiz')quizStart();else home();
+ if(h.startsWith('b-'))areaPage(h.slice(2));else if(h.startsWith('l-'))lessonPage(h.slice(2));else if(h==='quiz'||h.startsWith('quiz-'))quizStart(h);else home();
  side();scrollTo(0,0)}
 addEventListener('hashchange',route);
 applyTheme();route();
-window.GEO={P:()=>P,LESSONS};
+window.GEO={P:()=>P,Q:()=>Q,LESSONS,BILD,genQ,colors};
 if('serviceWorker' in navigator&&location.protocol==='https:'&&/kompassapps\.de$/.test(location.hostname)){try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}}
 }
 </script>

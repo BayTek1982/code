@@ -13,18 +13,19 @@
   bed:'Die Jahreszeiten bestimmen, wann Pflanzen wachsen, wann geerntet wird und wie Tiere leben.',
   tipp:'Im Januar ist die Erde der Sonne sogar am nächsten – und trotzdem ist bei uns Winter. Der Abstand ist also nicht der Grund.'},
  draw(c,S,C,step){
-  const cx=200,cy=150,P=t=>[cx+150*Math.cos(t),cy+60*Math.sin(t)];
+  const cx=200,cy=150,P=t=>[cx+150*Math.cos(t),cy-60*Math.sin(t)]; // von Norden gesehen: gegen den Uhrzeigersinn
   const o=seg(S(0),0,.2);c.save();c.globalAlpha=o;c.setLineDash([4,6]);c.beginPath();c.ellipse(cx,cy,150,60,0,0,Math.PI*2);c.strokeStyle=C.mut;c.lineWidth=1.5;c.stroke();c.restore();
   sun(c,cx,cy,24,C,o);
   const earth=(t,al=1)=>{if(al<=0)return;const[x,y]=P(t),ts=Math.atan2(cy-y,cx-x);c.save();c.globalAlpha*=al;circle(c,x,y,18,'#2563eb');
    c.beginPath();c.arc(x,y,18,ts+Math.PI/2,ts+Math.PI*1.5);c.closePath();c.fillStyle='rgba(0,0,0,.5)';c.fill();
    const ax=-.4,ay=-.92;path(c,[[x-ax*26,y-ay*26],[x+ax*26,y+ay*26]],C.ink,2);circle(c,x+ax*26,y+ay*26,3,C.red);
    path(c,[[x-.92*18,y+.4*18],[x+.92*18,y-.4*18]],'#93c5fd',1.2);c.restore()};
+  if(step===0||step===2||step===3)for(const t of [.8,2.35,3.95,5.5]){const[x,y]=P(t),[u,v]=P(t+.12);c.save();c.globalAlpha=o*.9;arrow(c,x,y,u,v,C.mut,2,8);c.restore()}
   if(step===0){const t=seg(S(0),.2,.95)*Math.PI*2;earth(t,o);pill(c,cx,24,'Erdachse 23,5° geneigt',C.ac,C,seg(S(0),.3,.45),11)}
   if(step===1){earth(0);pill(c,345,82,'21. Juni',C.gold,C,seg(S(1),.1,.25),11);pill(c,340,220,'Sommer bei uns',C.red,C,seg(S(1),.3,.45),11);
    const r=seg(S(1),.1,.4);if(r>0)for(let i=-1;i<=1;i++)arrow(c,cx+30,cy+i*8,cx+30+90*r,cy+i*8,C.gold,1.5,6)}
   if(step===2){const t=seg(S(2),0,.4)*Math.PI;earth(t);pill(c,60,82,'21. Dezember',C.gold,C,seg(S(2),.4,.55),11);pill(c,62,220,'Winter bei uns',C.blue,C,seg(S(2),.5,.65),11)}
-  if(step===3){const a=seg(S(3),0,.3);earth(Math.PI*1.5,a);earth(Math.PI*.5,a);pill(c,300,92,'März',C.gold,C,seg(S(3),.2,.35),11);pill(c,300,212,'September',C.gold,C,seg(S(3),.3,.45),11);
+  if(step===3){const a=seg(S(3),0,.3);earth(Math.PI*1.5,a);earth(Math.PI*.5,a);pill(c,285,68,'September',C.gold,C,seg(S(3),.3,.45),11);pill(c,275,234,'März',C.gold,C,seg(S(3),.2,.35),11);
    pill(c,cx,24,'Tag und Nacht gleich lang',C.ac,C,seg(S(3),.5,.65),11)}
   if(step===4){earth(0);earth(Math.PI);pill(c,345,82,'Juni',C.gold,C,1,11);pill(c,60,82,'Dezember',C.gold,C,1,11);
    pill(c,330,222,'Australien: Winter',C.blue,C,seg(S(4),.2,.35),10);pill(c,70,222,'Australien: Sommer',C.red,C,seg(S(4),.4,.55),10);
@@ -41,7 +42,7 @@
  steps:[
   {t:'Die Sonne erwärmt die Erde ungleich. Am Äquator treffen ihre Strahlen steil auf, an den Polen sehr flach. Flache Strahlen verteilen sich auf eine größere Fläche – dort wird es weniger warm.',d:10000},
   {t:'Rund um den Äquator liegen die Tropen. Hier ist es das ganze Jahr heiß, oft auch feucht – es gibt keine Jahreszeiten wie bei uns.',d:8500},
-  {t:'Danach folgen die Subtropen: heiße, trockene Sommer und milde Winter. Hier liegen viele Wüsten und das Mittelmeer.',d:8500},
+  {t:'Danach folgen die Subtropen: heiße Sommer und milde Winter. Hier liegen viele Wüsten und das Mittelmeer. Am Mittelmeer sind die Sommer trocken, in Ostasien dagegen feucht.',d:8500},
   {t:'In der gemäßigten Zone gibt es vier deutliche Jahreszeiten. Hier liegt auch Deutschland.',d:7500},
   {t:'Rund um die Pole liegt die kalte Zone (Polarzone): lange, eisige Winter und kurze, kühle Sommer.',d:7500}
  ],
@@ -63,15 +64,15 @@
   pill(c,70,cy+30,'steil → viel Wärme',C.red,C,ry*seg(S(0),.5,.6),10);pill(c,70,Y(70)-6,'flach → wenig Wärme',C.blue,C,ry*seg(S(0),.65,.75),10);
   const L=[[12,126],[32,92],[50,64],[75,36]];
   Z.forEach(([lo,hi,col,n,k],i)=>{const v=seg(S(k),.3,.5);if(v<=0)return;const lat=L[i][0],py=L[i][1],gx=cx-r*Math.cos(lat*Math.PI/180)+6,gy=Y(lat);
-   c.save();c.globalAlpha=v;path(c,[[118,py],[gx,gy]],col,1.5);c.restore();pill(c,64,py,n,col,C,v,10)});
+   c.save();c.globalAlpha=v;path(c,[[64+(n.length*6.9+16)/2,py],[gx,gy]],col,2.5);c.restore();pill(c,64,py,n,C.ink,C,v,10)});
   const d=seg(S(3),.5,.7);if(d>0){circle(c,cx+18,Y(51),4,C.ink);pill(c,350,Y(51)-10,'Deutschland',C.ink,C,d,10)}
   txt(c,cx+r+8,cy,'0°',C.mut,C,10,'left');
  },
  quiz:[
   {q:'In welcher Klimazone liegt Deutschland?',a:'In der gemäßigten Zone',o:['In den Tropen','In den Subtropen','In der kalten Zone'],e:'Deutschland liegt in der gemäßigten Zone mit vier Jahreszeiten.'},
-  {q:'Warum ist es an den Polen kälter als am Äquator?',a:'Die Sonnenstrahlen treffen flach auf und verteilen sich auf eine größere Fläche',o:['Die Pole sind weiter von der Sonne entfernt','Dort gibt es mehr Wolken','Der Mond verdeckt die Sonne'],e:'Flache Strahlen verteilen die gleiche Energie auf eine größere Fläche.'},
+  {q:'Warum ist es an den Polen kälter als am Äquator?',a:'Die Sonnenstrahlen treffen dort viel flacher auf',o:['Die Pole sind viel weiter von der Sonne entfernt als der Äquator','Über den Polen hängen das ganze Jahr besonders dichte Wolken','Der Mond verdeckt an den Polen die meiste Zeit die Sonne'],e:'Flache Strahlen verteilen die gleiche Energie auf eine größere Fläche.'},
   {q:'Wo ist es das ganze Jahr heiß und es gibt keine Jahreszeiten wie bei uns?',a:'In den Tropen',o:['In der gemäßigten Zone','In der kalten Zone','In den Subtropen'],e:'In den Tropen um den Äquator ist es ganzjährig heiß.'},
-  {q:'In welcher Zone liegen das Mittelmeer und viele große Wüsten?',a:'In den Subtropen',o:['In den Tropen','In der kalten Zone','In der gemäßigten Zone'],e:'Die Subtropen haben heiße, trockene Sommer – hier liegen z. B. die Sahara und das Mittelmeer.'}
+  {q:'In welcher Zone liegen das Mittelmeer und viele große Wüsten?',a:'In den Subtropen',o:['In den Tropen','In der kalten Zone','In der gemäßigten Zone'],e:'Die Subtropen haben heiße Sommer und milde Winter – hier liegen z. B. das Mittelmeer und große Teile der Sahara.'}
  ]
 },
 {id:'klimadiagramm',area:'klima',title:'Ein Klimadiagramm lesen',short:'Temperatur und Niederschlag eines Ortes auf einen Blick.',
@@ -92,18 +93,18 @@
   const X=i=>62+i*25,Y=t=>250-(t+10)*4.2;
   const a=seg(S(0),0,.4);c.save();c.globalAlpha=a;path(c,[[50,Y(-10)],[350,Y(-10)]],C.mut,1.5);path(c,[[50,Y(40)],[50,Y(-10)]],C.red,1.5);path(c,[[350,Y(40)],[350,Y(-10)]],C.blue,1.5);
   for(let t=-10;t<=40;t+=10){txt(c,44,Y(t),String(t),C.red,C,10,'right');if(t>=0)txt(c,356,Y(t),String(t*2),C.blue,C,10,'left');path(c,[[50,Y(t)],[350,Y(t)]],C.line,.8)}
-  'JFMAMJJASOND'.split('').forEach((m,i)=>txt(c,X(i),262,m,C.mut,C,10));txt(c,30,28,'°C',C.red,C,10);txt(c,368,28,'mm',C.blue,C,10);c.restore();
+  'JFMAMJJASOND'.split('').forEach((m,i)=>txt(c,X(i),262,m,C.mut,C,10));txt(c,30,23,'°C',C.red,C,11);txt(c,368,23,'mm',C.blue,C,11);c.restore();
   const b=seg(S(2),0,.7);N.forEach((n,i)=>{const v=seg(b,i/12,i/12+.2);if(v<=0)return;const h=(n/2)*4.2*v;c.fillStyle='rgba(37,99,235,.75)';c.fillRect(X(i)-7,Y(0)-h,14,h)});
   const r=seg(S(1),0,.7);if(r>0){const n=Math.max(1,Math.ceil(11*r));const pts=T.slice(0,n+1).map((t,i)=>[X(i),Y(t)]);path(c,pts,C.red,3);pts.forEach(p=>circle(c,p[0],p[1],2.5,C.red))}
-  pill(c,X(6),Y(19)-18,'Juli · 19 °C',C.red,C,seg(S(1),.7,.85),10);
+  pill(c,X(6),Y(19)-18,'Juli · 19 °C',C.red,C,seg(S(1),.6,.75)*(1-seg(S(2),0,.12)),10);
   pill(c,200,16,'Berlin · 52° N · 9,9 °C · 551 mm',C.ink,C,seg(S(3),0,.25),11);
   pill(c,200,40,'10 °C ≙ 20 mm',C.ac,C,seg(S(4),.1,.25),10);pill(c,200,64,'Säulen über der Linie → humid',C.blue,C,seg(S(4),.45,.6),10);
  },
  quiz:[
-  {q:'Was zeigt die rote Linie in einem Klimadiagramm?',a:'Die durchschnittliche Temperatur',o:['Den Niederschlag','Die Sonnenstunden','Die Windstärke'],e:'Rote Linie = Temperatur in °C, blaue Säulen = Niederschlag in mm.'},
-  {q:'Was bedeutet 1 mm Niederschlag?',a:'1 Liter Wasser auf einem Quadratmeter',o:['1 Tropfen pro Tag','1 Liter pro Haus','1 cm Schnee'],e:'1 mm Niederschlag = 1 Liter pro Quadratmeter.'},
+  {q:'Was zeigt die rote Linie in einem Klimadiagramm?',a:'Die durchschnittliche Temperatur',o:['Den Niederschlag im Monat','Die Zahl der Sonnenstunden','Die mittlere Windstärke'],e:'Rote Linie = Temperatur in °C, blaue Säulen = Niederschlag in mm.'},
+  {q:'Was bedeutet 1 mm Niederschlag?',a:'1 Liter Wasser auf einem Quadratmeter',o:['1 Liter Wasser auf einem ganzen Hausdach','1 Zentimeter Schnee auf einer Wiese','1 Tropfen Wasser auf einem Quadratmeter'],e:'1 mm Niederschlag = 1 Liter pro Quadratmeter.'},
   {q:'In einem Monat liegt die Temperaturlinie über den Niederschlagssäulen. Wie nennt man diesen Monat?',a:'Arid (trocken)',o:['Humid (feucht)','Tropisch','Polar'],e:'Liegt die Temperaturkurve über den Säulen, verdunstet mehr Wasser als fällt – der Monat ist arid.'},
-  {q:'Das Klimadiagramm zeigt Kairo (Ägypten). Wie ist das Klima dort?',a:'Heiß und das ganze Jahr trocken',o:['Kalt und feucht','Mild und sehr regnerisch','Eisig mit viel Schnee'],e:'Die Temperatur ist hoch, fast kein Niederschlag – alle Monate sind arid. Kairo liegt in der Wüste.',
+  {q:'Das Klimadiagramm zeigt Kairo (Ägypten). Wie ist das Klima dort?',a:'Heiß und das ganze Jahr trocken',o:['Kalt und das ganze Jahr feucht','Mild und im Sommer sehr nass','Eisig und im Winter viel Schnee'],e:'Die Temperatur ist hoch, fast kein Niederschlag – alle Monate sind arid. Kairo liegt in der Wüste.',
    pic:(c,C)=>{const T=[14,15,18,22,25,27,28,28,26,23,19,15],N=[5,4,3,1,0,0,0,0,0,1,3,6],X=i=>30+i*13,Y=t=>170-(t+10)*2.8;
     path(c,[[24,170],[184,170]],C.mut,1);for(let t=0;t<=40;t+=10){path(c,[[24,Y(t)],[184,Y(t)]],C.line,.6);txt(c,18,Y(t),String(t),C.red,C,8,'right')}
     N.forEach((n,i)=>{const h=n/2*2.8;c.fillStyle='rgba(37,99,235,.8)';c.fillRect(X(i)-4,Y(0)-h,8,h)});path(c,T.map((t,i)=>[X(i),Y(t)]),C.red,2.5);
@@ -144,7 +145,7 @@
  },
  quiz:[
   {q:'Wie heißt es, wenn Wasser durch Wärme zu Wasserdampf wird?',a:'Verdunstung',o:['Kondensation','Niederschlag','Versickerung'],e:'Bei der Verdunstung wird flüssiges Wasser zu unsichtbarem Wasserdampf.'},
-  {q:'Wie entstehen Wolken?',a:'Wasserdampf kühlt ab und bildet winzige Tröpfchen',o:['Rauch steigt aus Schornsteinen auf','Der Wind bläst Sand in die Luft','Das Meer spritzt nach oben'],e:'Das nennt man Kondensation: Aus Dampf werden wieder kleine Wassertröpfchen.'},
+  {q:'Wie entstehen Wolken?',a:'Wasserdampf kühlt ab und bildet winzige Tröpfchen',o:['Rauch steigt aus Schornsteinen auf und sammelt sich','Der Wind bläst feinen Staub in große Höhe','Wellen schleudern Wassertropfen weit nach oben'],e:'Das nennt man Kondensation: Aus Dampf werden wieder kleine Wassertröpfchen.'},
   {q:'Was passiert mit Regenwasser, das im Boden versickert?',a:'Es wird zu Grundwasser',o:['Es verschwindet für immer','Es wird zu Salz','Es wird zu Erdöl'],e:'Versickertes Wasser sammelt sich als Grundwasser – daraus gewinnen wir viel Trinkwasser.'},
   {q:'Welcher Begriff fasst Regen, Schnee und Hagel zusammen?',a:'Niederschlag',o:['Verdunstung','Luftdruck','Kondensation'],e:'Alles Wasser, das aus der Luft auf die Erde fällt, heißt Niederschlag.'}
  ]
@@ -187,7 +188,7 @@
  quiz:[
   {q:'Wie heißt die Seite eines Gebirges, die dem Wind zugewandt ist?',a:'Luv',o:['Lee','Föhn','Gipfel'],e:'Luv ist die Wind-Seite, Lee die windabgewandte Seite.'},
   {q:'Um wie viel Grad kühlt trockene, aufsteigende Luft pro 100 m ab?',a:'Um etwa 1 °C',o:['Um etwa 10 °C','Gar nicht','Um etwa 0,1 °C'],e:'Trockene Luft kühlt beim Aufsteigen um etwa 1 °C je 100 m ab.'},
-  {q:'Was ist der Föhn?',a:'Ein warmer, trockener Fallwind auf der Leeseite',o:['Ein kalter Regenwind auf der Luvseite','Ein Sturm auf dem Meer','Ein Wind am Äquator'],e:'Die absinkende Luft erwärmt sich stark – der Föhn ist warm und trocken.'},
+  {q:'Was ist der Föhn?',a:'Ein warmer, trockener Fallwind auf der Leeseite',o:['Ein kalter, feuchter Regenwind auf der Luvseite','Ein starker Sturm über dem offenen Meer','Ein beständiger Wind in Richtung Äquator'],e:'Die absinkende Luft erwärmt sich stark – der Föhn ist warm und trocken.'},
   {q:'Luft mit 20 °C steigt trocken von 0 auf 1.000 m. Wie warm ist sie dann?',a:'10 °C',o:['0 °C','15 °C','30 °C'],e:'1.000 m = 10 × 100 m, also 10 °C kälter: 20 − 10 = 10 °C.'}
  ]
 }
