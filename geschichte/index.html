@@ -1,9 +1,18 @@
 <!DOCTYPE html>
 <html lang="de">
-<head>
+<head><script>/* Zurück zur Kompass-Startseite nur zeigen, wenn man von dort kommt (geteilte Links bleiben eigenständig) */(function(){var h=document.documentElement;try{var k="kompassVonStart";if(/^https:\/\/start\.kompassapps\.de/.test(document.referrer))sessionStorage.setItem(k,"1");if(sessionStorage.getItem(k)!=="1")h.classList.add("ohne-start")}catch(e){h.classList.add("ohne-start")}})();</script><style>.ohne-start a[href^="https://start.kompassapps.de"]{display:none!important}</style>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kompass Geschichte</title>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Kompass Geschichte">
+<meta property="og:description" content="Kompass Geschichte: Geschichte verstehen – von der Steinzeit bis heute, Schritt für Schritt erklärt.">
+<meta property="og:url" content="https://geschichte.kompassapps.de/">
+<meta property="og:image" content="https://geschichte.kompassapps.de/vorschau.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#05080d">
 <meta name="description" content="Kompass Geschichte: Geschichte verstehen – von der Steinzeit bis heute, Schritt für Schritt erklärt.">
 <link rel="manifest" href="manifest.json">
@@ -19,13 +28,13 @@
 :root{
   --bg:#05080d;--panel:#0b1118;--card:#0f1620;--card2:#0a0f15;--line:#1b2532;--line2:#2a3647;--line3:#36465b;--text:#dfe6ef;--soft:#b9c4d2;--soft2:#c9d2de;--mute:#7f8b9c;
   --up:#1fcf8f;--down:#f0605d;--gold:#f5c542;--blue:#4c9aff;--purple:#b388ff;--orange:#ff9f43;
-  --chart:#020407;--hdr:rgba(5,8,13,.92);--veil:rgba(5,8,13,.78);--on-gold:#1b1505;--on-up:#03140d;--pill:rgba(2,4,7,.9);
+  --chart:color-mix(in srgb,var(--bg) 45%,#000);--hdr:rgba(5,8,13,.92);--veil:rgba(5,8,13,.78);--on-gold:#1b1505;--on-up:#03140d;--pill:color-mix(in srgb,var(--chart) 90%,transparent);
   --mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;--sans:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
 }
 [data-theme="light"]{
   --bg:#f3f5f9;--panel:#eef2f7;--card:#ffffff;--card2:#f7f9fc;--line:#dde3ec;--line2:#c9d2de;--line3:#b7c2d1;--text:#131a26;--soft:#3d4757;--soft2:#2c3646;--mute:#5d6879;
   --up:#087f5b;--down:#c62f2c;--gold:#946200;--blue:#1a66c9;--purple:#7445cc;--orange:#b45000;
-  --chart:#ffffff;--hdr:rgba(243,245,249,.92);--veil:rgba(255,255,255,.86);--on-gold:#ffffff;--on-up:#ffffff;--pill:rgba(255,255,255,.95);
+  --chart:var(--card);--hdr:rgba(243,245,249,.92);--veil:rgba(255,255,255,.86);--on-gold:#ffffff;--on-up:#ffffff;--pill:var(--chart);
 }
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);-webkit-text-size-adjust:100%;overflow-x:clip}
@@ -65,6 +74,8 @@ h1{font-family:var(--mono);font-weight:800;letter-spacing:.03em;font-size:clamp(
 .cwrap svg{display:block;width:100%;height:auto}
 .overlay{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;opacity:0;transition:opacity .25s}
 .overlay.show{opacity:1}
+#bl.an{animation:blitz .9s ease-out}
+@keyframes blitz{0%,55%{opacity:1}100%{opacity:0}}
 .overlay div{background:var(--veil);border:1px solid var(--line2);border-radius:999px;padding:12px 18px;font-family:var(--mono);font-weight:700;font-size:14px;letter-spacing:.06em}
 .caption{padding:12px 16px 4px;min-height:96px;border-top:1px solid var(--line)}
 .caption .no{font-family:var(--mono);font-size:11px;color:var(--gold);letter-spacing:.14em}
@@ -93,6 +104,7 @@ h1{font-family:var(--mono);font-weight:800;letter-spacing:.03em;font-size:clamp(
 .pn small{display:block;color:var(--mute);font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;margin-bottom:3px}
 .pn button:disabled{opacity:.35;cursor:default}
 .home{max-width:960px}
+.gesamt{font-family:var(--mono);font-size:13px;color:var(--soft);max-width:420px}.gesamt .pb{height:7px;background:var(--line);border-radius:9px;overflow:hidden;margin-top:6px}.gesamt .pb i{display:block;height:100%;background:linear-gradient(90deg,var(--up),var(--gold))}
 .bigtiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:14px;margin-top:18px}
 .big{position:relative;overflow:hidden;text-align:left;background:linear-gradient(160deg,var(--card),var(--card2));border:1px solid var(--line);border-radius:18px;padding:18px 18px 16px;min-height:178px;display:flex;flex-direction:column;transition:transform .15s,border-color .15s}
 .big:hover{transform:translateY(-2px);border-color:var(--acc)}
@@ -110,8 +122,9 @@ h1{font-family:var(--mono);font-weight:800;letter-spacing:.03em;font-size:clamp(
 .lc:hover:not(:disabled){border-color:var(--acc)}
 .lc:disabled{opacity:.5;cursor:default}
 .lc .ic{width:48px;height:48px;flex:none;border-radius:10px;background:var(--panel);border:1px solid var(--line);display:grid;place-items:center;font-family:var(--mono);font-weight:800;font-size:17px;color:var(--acc)}
+.lc .ic.bild{width:84px;height:65px;overflow:hidden}.lc .ic.bild svg{display:block;width:100%;height:100%}
 .lc small{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;color:var(--mute)}
-.lc b{display:block;font-size:16px;margin:2px 0}
+.lc b{display:block;color:var(--text);font-size:16px;margin:2px 0}
 .lc span{display:block;font-size:13px;color:var(--mute)}
 .lc .ok{margin-left:auto;color:var(--up);font-size:18px;flex:none}
 .lc .soon{margin-left:auto;font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;color:var(--mute);border:1px solid var(--line2);border-radius:999px;padding:3px 8px;flex:none}
@@ -144,7 +157,7 @@ h1{font-family:var(--mono);font-weight:800;letter-spacing:.03em;font-size:clamp(
 .pr{fill:var(--pill);stroke-width:1.4}
 .c-gold{fill:var(--gold);stroke:var(--gold)}.c-blue{fill:var(--blue);stroke:var(--blue)}.c-purple{fill:var(--purple);stroke:var(--purple)}
 .c-orange{fill:var(--orange);stroke:var(--orange)}.c-red{fill:var(--down);stroke:var(--down)}.c-green{fill:var(--up);stroke:var(--up)}.c-text{fill:var(--text);stroke:var(--text)}
-.s-gold{stroke:var(--gold)}.s-blue{stroke:var(--blue)}.s-purple{stroke:var(--purple)}.s-orange{stroke:var(--orange)}.s-red{stroke:var(--down)}.s-green{stroke:var(--up)}.s-text{stroke:var(--text)}
+.s-gold{stroke:var(--gold)}.s-blue{stroke:var(--blue)}.s-purple{stroke:var(--purple)}.s-orange{stroke:var(--orange)}.s-red{stroke:var(--down)}.s-green{stroke:var(--up)}.s-text{stroke:var(--text)}.s-mute{stroke:var(--mute)}
 .f-gold{fill:var(--gold)}.f-blue{fill:var(--blue)}.f-purple{fill:var(--purple)}.f-orange{fill:var(--orange)}.f-red{fill:var(--down)}.f-green{fill:var(--up)}.f-text{fill:var(--text)}.f-mute{fill:var(--mute)}
 .box2{fill:var(--card);stroke:var(--line2);stroke-width:1.2}
 .bx{fill:var(--card);stroke-width:1.5}.f-soft{fill:var(--soft)}.band{stroke-width:1.5;fill-opacity:.2}
@@ -160,10 +173,13 @@ h1{font-family:var(--mono);font-weight:800;letter-spacing:.03em;font-size:clamp(
   .brand small{display:none}
 }
 @media (max-width:420px){.prog{display:none}}
+#kfMenue{color-scheme:dark;background:var(--card)!important;color:var(--text)!important}[data-theme="light"] #kfMenue{color-scheme:light}
+#kfKnopf{min-height:44px!important;min-width:44px!important}@media(max-width:480px){#kfKnopf{margin-left:auto!important}}
 </style>
+<style id="kz-zurueck-css">.kz-zurueck{display:inline-flex;align-items:center;gap:4px;flex:0 0 auto;font:700 13px/1 "JetBrains Mono",ui-monospace,Consolas,monospace;color:inherit;text-decoration:none;border:1px solid color-mix(in srgb,currentColor 25%,transparent);border-radius:10px;padding:8px 12px;margin-right:10px;background:color-mix(in srgb,currentColor 6%,transparent);white-space:nowrap}.kz-zurueck:hover{border-color:color-mix(in srgb,currentColor 50%,transparent)}@media (max-width:460px){.kz-zurueck .kzt{display:none}.kz-zurueck{padding:8px 11px;margin-right:6px}}.kz-zurueck.frei{position:fixed;left:10px;top:calc(10px + env(safe-area-inset-top));z-index:9999;background:color-mix(in srgb,Canvas 85%,transparent);backdrop-filter:blur(8px)}</style>
 </head>
 <body>
-<header>
+<header><a class="kz-zurueck" href="https://start.kompassapps.de" aria-label="Zurück zur Startseite">‹<span class="kzt"> Zurück</span></a>
   <svg class="logo" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="8" fill="#0f1620"/><line x1="5" y1="20" x2="29" y2="20" stroke="#dfe6ef" stroke-width="2"/><path d="M29 20l-4-3v6z" fill="#dfe6ef"/><circle cx="10" cy="20" r="3" fill="#f5c542"/><circle cx="17" cy="20" r="3" fill="#4c9aff"/><circle cx="24" cy="20" r="3" fill="#f0605d"/><path d="M17 6l4 8h-8z" fill="#f5c542"/></svg>
   <button class="brand" id="brand">KOMPASS GESCHICHTE<small>KOMPASS SCHULE · GESCHICHTE VERSTEHEN</small></button>
   <div class="theme" role="group" aria-label="Darstellung"><button data-m="dark" title="Dunkel">☾<span class="tl"> Dunkel</span></button><button data-m="light" title="Hell">☀<span class="tl"> Hell</span></button><button data-m="auto" title="Automatisch">◐<span class="tl"> Auto</span></button></div>
@@ -185,7 +201,7 @@ const AREAS=[
  {id:'antike',name:'Antike',era:'CA. 800 V. CHR. – 500 N. CHR.',acc:'--blue',desc:'Athen erfindet die Demokratie, Rom wird zum Weltreich.',icon:'col'},
  {id:'ma',name:'Mittelalter',era:'CA. 500 – 1500',acc:'--purple',desc:'Stände, Lehnswesen, Burgen, Klöster und Städte.',icon:'cas'},
  {id:'nz',name:'Frühe Neuzeit & Revolutionen',era:'CA. 1500 – 1900',acc:'--orange',desc:'Buchdruck, Reformation, Revolution und Fabriken.',icon:'ship'},
- {id:'jh20',name:'20. Jahrhundert',era:'1900 – HEUTE',acc:'--down',desc:'Zwei Weltkriege, Diktatur, Teilung und Einheit.',icon:'wall'}
+ {id:'jh20',name:'20. Jahrhundert & Gegenwart',era:'SEIT CA. 1900',acc:'--down',desc:'Zwei Weltkriege, Diktatur, Teilung und Einheit.',icon:'wall'}
 ];
 const AREA=Object.fromEntries(AREAS.map(a=>[a.id,a]));
 const GLOW={'--gold':'rgba(245,197,66,.16)','--blue':'rgba(76,154,255,.16)','--purple':'rgba(179,136,255,.16)','--orange':'rgba(255,159,67,.16)','--down':'rgba(240,96,93,.16)'};
@@ -202,12 +218,24 @@ const dot=(x,y,col,r=5)=>`<circle class="f-${col}" cx="${x}" cy="${y}" r="${r}"/
 /* Zeitstrahl-Maßstab: 3000 v. Chr. bis 2100, Breite 30–455 */
 const X=y=>+(30+(y+3000)*425/5100).toFixed(1);
 const AY=190;
+const JAHR=new Date().getFullYear(); /* passt sich jedes Jahr selbst an */
 
 /* Bausteine für alle Lektionen */
 const TW=7.25; /* Breite je Zeichen (Mono 12 px) */
 function wrap(s,n){const L=[];let c='';for(const w of s.split(' ')){if(c&&(c+' '+w).length>n){L.push(c);c=w}else c=c?c+' '+w:w}if(c)L.push(c);return L}
+/* Kleine Symbole in den Kästen (24er-Raster), zugeordnet über den Titel */
+const SYM={flamme:'M12 3c1 4 5 6 5 11a5 5 0 01-10 0c0-3 2-4 2-7 2 1 3 2 3 4 1-2 1-5 0-8z',speer:'M4 20L17 7M15 4l6-1-1 6-4 1-2-2z',hammer:'M4 20l9-9M10 6l4-3 7 7-3 4z',zelt:'M12 4L3 20h18zM12 4v16M9 20l3-6 3 6',bild:'M3 5h18v14H3zM3 16l5-5 4 4 3-3 6 5M16 9h.1',
+ rolle:'M6 4h11a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 002-2V6a2 2 0 00-2-2zM11 9h5M11 13h5',topf:'M8 4h8M9 4c0 3-4 4-4 9s3 7 7 7 7-2 7-7-4-6-4-9M5 12h14',aehre:'M12 21V8M12 8c-2-1-2-4 0-5 2 1 2 4 0 5zM12 13c-3 0-5-2-5-4 3 0 5 1 5 4zM12 13c3 0 5-2 5-4-3 0-5 1-5 4zM12 18c-3 0-5-2-5-4 3 0 5 1 5 4zM12 18c3 0 5-2 5-4-3 0-5 1-5 4z',
+ haus:'M4 11l8-7 8 7v9H4zM10 20v-6h4v6',krone:'M4 18V7l4 4 4-7 4 7 4-4v11z',welle:'M2 9c3-3 5-3 8 0s5 3 8 0l4-2M2 15c3-3 5-3 8 0s5 3 8 0l4-2',leute:'M8 11a3 3 0 100-6 3 3 0 000 6zM2 20c0-5 3-7 6-7s6 2 6 7M17 12a2.5 2.5 0 100-5M16 14c3 0 6 2 6 6',saeule:'M4 20h16M4 5h16M7 5v15M12 5v15M17 5v15',
+ strasse:'M9 4L4 20M15 4l5 16M12 5v3M12 11v3M12 17v3',turm:'M7 21V8h10v13M5 8V4h3v2h2V4h4v2h2V4h3v4zM11 21v-5h2v5',tausch:'M4 8h14l-4-4M20 16H6l4 4',schwert:'M5 19l3-3M6 14l4 4M9 15L20 4M20 4h-4M20 4v4',kreuz:'M12 3v18M6 9h12',buch:'M12 6c-3-2-6-2-9-1v13c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zM12 6v13',
+ schiff:'M3 16h18l-3 5H6zM12 16V3l7 10h-7M12 6l-6 8',rad:'M12 21a9 9 0 100-18 9 9 0 000 18zM12 15a3 3 0 100-6 3 3 0 000 6zM12 3v6M12 15v6M3 12h6M15 12h6',fabrik:'M3 21V11l6 4v-4l6 4V4h4v17zM7 18h1M12 18h1',zug:'M5 16V6h9v10M14 10h5v6M3 16h18M7 20a2 2 0 100-4M17 20a2 2 0 100-4M8 6V3',waage:'M12 3v18M7 21h10M4 7h16M4 7l-2 6h5zM20 7l-3 6h5z',
+ muenze:'M12 20a8 8 0 100-16 8 8 0 000 16zM12 8v8M9.5 10h4a1.5 1.5 0 010 4h-4',blitz:'M13 2L5 14h6l-1 8 8-12h-6z',wahl:'M4 11h16v10H4zM9 11l1-8h6l1 8M9 15h6',radio:'M3 9h18v11H3zM6 9l11-6M9 17a2.5 2.5 0 100-5M15 13h3M15 16h3',kerze:'M9 10h6v11H9zM12 10V8M12 3c2 2 2 4 0 5-2-1-2-3 0-5z',stern:'M12 3l2.6 6 6.4.6-4.8 4.300 1.400 6.300L12 17l-5.600 3.200 1.400-6.300L3 9.600 9.400 9z',lampe:'M9 18h6M10 21h4M8 15c-3-3-3-10 4-11 7 1 7 8 4 11z',mauer:'M3 5h18v14H3zM3 10h18M3 15h18M9 5v5M15 5v5M6 10v5M12 10v5M18 10v5M9 15v4M15 15v4'};
+const SYM_ZU=[[/HOLOCAUST|KRIEGSENDE/,'kerze'],[/DAS VOLK/,'leute'],[/FEUER/,'flamme'],[/JÄGER|HEER|SÖLDNER/,'speer'],[/WERKZEUG|SACHQ|ZÜNFTE|ARBEITSTEILUNG/,'hammer'],[/NOMADEN/,'zelt'],[/HÖHLEN|BILDQ|HIEROGL/,'bild'],[/SCHRIFTQ|DARSTELL|GRUNDGES|VERTRAG|ABLASS|BÜRGERRECHT|FRIEDE/,'rolle'],[/VORRÄTE/,'topf'],[/ACKERBAU|BAUERN/,'aehre'],[/SESSHAFT|STÄDTE|^STADT$|VERSAILLES|HOCHKULTUR/,'haus'],[/KÖNIG|KAISER|PHARAO|LUDWIG|WILHELM|REICH$|KARL/,'krone'],[/NILSCHW|AQUÄ/,'welle'],
+ [/VOLKS|KONSULN|PATRIZ|WANDERUNG|SOZIALE|GESELLSCHAFT|STADTLUFT|NATIONALV|MENSCHEN/,'leute'],[/POLIS|SENAT|AACHEN|KANZLER|WESTROM|OSTROM/,'saeule'],[/STRASSEN/,'strasse'],[/LIMES|KASTELLE|BURG/,'turm'],[/HANDEL|WIRTSCHAFT|KOLONIEN/,'tausch'],[/VASALLEN|KRIEG|KRISE|WESTMÄCHTE|OSTFRONT|MITTELM|ENTENTE/,'schwert'],[/KATHOL|KLOSTER|LUTHER/,'kreuz'],[/EVANG|BILDUNG|LATEIN|GUTENBERG|WISSEN|VORHER/,'buch'],
+ [/DAMPF/,'rad'],[/FABRIK/,'fabrik'],[/EISENBAHN/,'zug'],[/GLEICH|GEWALTEN|RECHT/,'waage'],[/STEUER|GELD|INFLATION/,'muenze'],[/VERFOLG|DIKTATUR|FOLGEN|PEST/,'blitz'],[/DEMOKRATIE|REICHSTAG|BRD|WAHL/,'wahl'],[/PROPAGANDA/,'radio'],[/DDR/,'mauer'],[/VERNUNFT|REVOLUTION|IDEE/,'lampe'],[/EINHEIT/,'stern']];
+function symbol(t,x,y,w,col){if((w-t.length*CW)/2<34)return'';const z=SYM_ZU.find(z=>z[0].test(t));return z?`<path class="s-${col}" transform="translate(${x+8} ${y+6}) scale(.92)" fill="none" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" d="${SYM[z[1]]}"/>`:''}
 function tbox(x,y,w,title,body,col,h){const ls=body?wrap(body,Math.floor((w-16)/TW)):[];const H=h||(body?36+ls.length*16:32);
- return `<g class="tb"><rect class="bx s-${col}" x="${x}" y="${y}" width="${w}" height="${H}" rx="10"/><text class="pt f-${col}" x="${x+w/2}" y="${y+(body?21:20.5)}" text-anchor="middle">${esc(title)}</text>${ls.map((l,i)=>`<text class="ts f-soft" x="${x+w/2}" y="${y+40+i*16}" text-anchor="middle">${esc(l)}</text>`).join('')}</g>`}
+ return `<g class="tb"><rect class="bx s-${col}" x="${x}" y="${y}" width="${w}" height="${H}" rx="10"/><text class="pt f-${col}" x="${x+w/2}" y="${y+(body?21:20.5)}" text-anchor="middle">${esc(title)}</text>${body?symbol(title,x,y,w,col):''}${ls.map((l,i)=>`<text class="ts f-soft" x="${x+w/2}" y="${y+40+i*16}" text-anchor="middle">${esc(l)}</text>`).join('')}</g>`}
 function arr(x1,y1,x2,y2,col='text'){const a=Math.atan2(y2-y1,x2-x1),h=9,p=d=>[(x2-h*Math.cos(a+d)).toFixed(1),(y2-h*Math.sin(a+d)).toFixed(1)];const[ax,ay]=p(.45),[bx,by]=p(-.45);
  return `<line class="s-${col}" stroke-width="2" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/><path class="f-${col}" d="M${x2} ${y2}L${ax} ${ay}L${bx} ${by}z"/>`}
 const mk=(a,b,x0=40,x1=440)=>y=>+(x0+(y-a)*(x1-x0)/(b-a)).toFixed(1);
@@ -230,47 +258,48 @@ const LESSONS=[
  {id:'zeitstrahl',area:'grund',title:'Was ist Geschichte?',sub:'Zeitstrahl, v. Chr. und n. Chr., Jahrhunderte',
   lead:'Geschichte ist alles, was Menschen früher erlebt und getan haben. Damit wir den Überblick behalten, ordnen wir alles auf einem Zeitstrahl.',
   steps:[
-   {dur:6500,text:'Geschichte erzählt, was Menschen früher erlebt haben. Auf dem Zeitstrahl ordnen wir alles der Reihe nach: links liegt das, was früher war, rechts das, was später kam.',
+   {text:'Geschichte erzählt, was Menschen früher erlebt haben. Auf dem Zeitstrahl ordnen wir alles der Reihe nach: links liegt das, was früher war, rechts das, was später kam.',
     els:[pill(240,28,'DER ZEITSTRAHL','text'),`<path class="ax" d="M22 ${AY}H462"/><path class="f-text" d="M472 ${AY}l-11-6v12z"/>`,
      {s:txt(30,AY-14,'← FRÜHER','t','start'),until:4},{s:txt(462,AY-14,'SPÄTER →','t','end'),until:4}]},
-   {dur:7000,text:'In der Mitte steht die Geburt von Jesus Christus. Mit ihr beginnt unsere Zeitrechnung. Das erste Jahr ist das Jahr 1 – ein Jahr 0 gibt es nicht.',
+   {text:'In der Mitte steht die Geburt von Jesus Christus. Mit ihr beginnt unsere Zeitrechnung. Das erste Jahr ist das Jahr 1 – ein Jahr 0 gibt es nicht.',
     els:[line(X(0),AY-16,X(0),AY+16,'tk s-gold')+dot(X(0),AY,'gold',6),pill(X(0),236,'CHRISTI GEBURT','gold')]},
-   {dur:7000,text:'Rechts davon zählen wir vorwärts: „nach Christus“, kurz n. Chr. Die Jahreszahlen werden immer größer – bis heute, dem Jahr 2026.',
+   {text:`Rechts davon zählen wir vorwärts: „nach Christus“, kurz n. Chr. Die Jahreszahlen werden immer größer – bis heute, dem Jahr ${JAHR}.`,
     els:[[500,1000,1500,2000].map(y=>line(X(y),AY-6,X(y),AY+6)+txt(X(y),AY+22,String(y))).join(''),
-     pill(372,264,'n. Chr.: vorwärts →','green'),pill(470,236,'HEUTE: 2026','text','end')+dot(X(2026),AY,'text',4)]},
-   {dur:8000,text:'Links davon zählen wir rückwärts: „vor Christus“, kurz v. Chr. Hier gilt: Je größer die Zahl, desto länger ist es her. 3000 v. Chr. liegt viel weiter zurück als 500 v. Chr.',
+     pill(372,264,'n. Chr.: vorwärts →','green'),pill(470,236,'HEUTE: '+JAHR,'text','end')+dot(X(JAHR),AY,'text',4)]},
+   {text:'Links davon zählen wir rückwärts: „vor Christus“, kurz v. Chr. Hier gilt: Je größer die Zahl, desto länger ist es her. 3000 v. Chr. liegt viel weiter zurück als 500 v. Chr.',
     els:[[-500,-1000,-1500,-2000,-2500,-3000].map(y=>line(X(y),AY-6,X(y),AY+6)+`<text class="t f-orange" x="${X(y)}" y="${AY+22}" text-anchor="middle">${-y}</text>`).join(''),
      pill(150,264,'← v. Chr.: rückwärts','orange')]},
-   {dur:9000,text:'Hundert Jahre sind ein Jahrhundert. Die Jahre 1501 bis 1600 sind das 16. Jahrhundert. Trick: Nimm die Hunderter und zähle 1 dazu – 1517 → 15 + 1 = 16. Jahrhundert.',
+   {text:'Hundert Jahre sind ein Jahrhundert. Die Jahre 1501 bis 1600 sind das 16. Jahrhundert. Trick: Nimm die Hunderter und zähle 1 dazu: 1517 → 15 + 1 = 16. Ausnahme: Das volle Jahr 1600 gehört noch zum 16. Jahrhundert.',
     els:[{s:`<rect class="f-gold" x="${X(1500)}" y="${AY-9}" width="${(X(1600)-X(1500)).toFixed(1)}" height="18" opacity=".55"/>`,until:6},
      {s:`<text class="t f-gold" x="${X(1550)}" y="${AY-16}" text-anchor="middle">1501–1600</text>`+`<rect class="box2" x="40" y="292" width="400" height="70" rx="12"/>`+
        `<line class="ax" x1="60" y1="330" x2="420" y2="330"/>`+line(60,322,60,338)+line(420,322,420,338)+txt(60,352,'1501','ts')+txt(420,352,'1600','ts'),until:6},
      {s:pill(240,308,'16. JAHRHUNDERT = 100 JAHRE','gold'),until:6},
      {s:line(60+360*16/99,322,60+360*16/99,338,'tk s-gold')+dot(60+360*16/99,330,'gold',4)+txt(60+360*16/99+8,352,'1517 → 15 + 1 = 16.','ts','start'),until:6}]},
-   {dur:9500,text:'Jetzt können wir Ereignisse einordnen: die Pyramiden in Ägypten um 2500 v. Chr., die Gründung Roms 753 v. Chr., Karl den Großen um 800 und den Fall der Berliner Mauer 1989.',
-    els:[line(X(-2500),150,X(-2500),AY,'ld')+dot(X(-2500),AY,'gold')+pill(X(-2500)+8,120,'PYRAMIDEN','gold')+txt(X(-2500)+8,142,'um 2500 v. Chr.','ts'),
-     line(X(-753),98,X(-753),AY,'ld')+dot(X(-753),AY,'blue')+pill(X(-753),70,'ROM GEGRÜNDET','blue')+txt(X(-753),92,'753 v. Chr.','ts'),
-     line(X(800),150,X(800),AY,'ld')+dot(X(800),AY,'purple')+pill(X(800),120,'KARL DER GROSSE','purple')+txt(X(800),142,'um 800','ts'),
-     line(X(1989),98,X(1989),AY,'ld')+dot(X(1989),AY,'red')+pill(472,70,'MAUERFALL','red','end')+txt(472,92,'1989','ts','end')]},
-   {dur:10000,text:'Historiker teilen die Zeit in große Abschnitte, die Epochen: Frühzeit, Antike, Mittelalter, Neuzeit und das 20. Jahrhundert. Genau so ist auch diese App aufgebaut.',
+   {text:'Jetzt können wir Ereignisse einordnen: die Pyramiden in Ägypten um 2500 v. Chr., die Gründung Roms 753 v. Chr., Karl den Großen um 800 und den Fall der Berliner Mauer 1989.',
+    els:[line(X(-2500),150,X(-2500),AY,'ld')+dot(X(-2500),AY,'gold')+pill(X(-2500)+8,116,'PYRAMIDEN','gold')+txt(X(-2500)+8,143,'um 2500 v. Chr.','ts'),
+     line(X(-753),98,X(-753),AY,'ld')+dot(X(-753),AY,'blue')+pill(X(-753),66,'ROM GEGRÜNDET','blue')+txt(X(-753),93,'753 v. Chr.','ts'),
+     line(X(800),150,X(800),AY,'ld')+dot(X(800),AY,'purple')+pill(X(800),116,'KARL DER GROSSE','purple')+txt(X(800),143,'um 800','ts'),
+     line(X(1989),98,X(1989),AY,'ld')+dot(X(1989),AY,'red')+pill(472,66,'MAUERFALL','red','end')+txt(472,93,'1989','ts','end')]},
+   {text:'Historiker teilen die Zeit in große Abschnitte, die Epochen: Frühzeit, Antike, Mittelalter, Neuzeit und die Zeit seit 1900. Genau so ist auch diese App aufgebaut.',
     els:[`<rect class="f-gold" x="${X(-3000)}" y="282" width="${(X(-800)-X(-3000)).toFixed(1)}" height="14" rx="3"/>`+line(X(-1900),296,X(-1900),309,'ld')+pill(X(-1900),320,'FRÜHZEIT','gold'),
      `<rect class="f-blue" x="${X(-800)}" y="282" width="${(X(500)-X(-800)).toFixed(1)}" height="14" rx="3"/>`+line(250,296,250,309,'ld')+pill(250,320,'ANTIKE','blue'),
      `<rect class="f-purple" x="${X(500)}" y="282" width="${(X(1500)-X(500)).toFixed(1)}" height="14" rx="3"/>`+line(X(1000),296,X(1000),309,'ld')+pill(X(1000)-23,320,'MITTELALTER','purple'),
-     `<rect class="f-orange" x="${X(1500)}" y="282" width="${(X(1914)-X(1500)).toFixed(1)}" height="14" rx="3"/>`+line(410,296,410,336,'ld')+pill(400,347,'NEUZEIT','orange'),
-     `<rect class="f-red" x="${X(1914)}" y="282" width="${(X(2026)-X(1914)).toFixed(1)}" height="14" rx="3"/>`+line(446,296,446,309,'ld')+pill(476,320,'20. JH.','red','end')]}
+     `<rect class="f-orange" x="${X(1500)}" y="282" width="${(X(1900)-X(1500)).toFixed(1)}" height="14" rx="3"/>`+line(410,296,410,336,'ld')+pill(400,347,'NEUZEIT','orange'),
+     `<rect class="f-red" x="${X(1900)}" y="282" width="${(X(JAHR)-X(1900)).toFixed(1)}" height="14" rx="3"/>`+line(446,296,446,309,'ld')+pill(476,320,'AB 1900','red','end')]}
   ],
-  merk:'Links früher, rechts später. Vor Christus zählt man rückwärts, nach Christus vorwärts. Jahrhundert = Hunderter + 1.',
+  merk:'Links früher, rechts später. Vor Christus zählt man rückwärts, nach Christus vorwärts. Jahrhundert = Hunderter + 1 (außer bei vollen Hundertern wie 1600).',
   box:{was:'Geschichte ist die Vergangenheit der Menschen: wie sie gelebt, gearbeitet, gestritten und regiert haben. Der Zeitstrahl zeigt, was wann passiert ist.',
-   erkennen:['Mitte: Christi Geburt, Beginn unserer Zeitrechnung','Rechts: n. Chr. – Zahlen werden größer','Links: v. Chr. – je größer die Zahl, desto länger her','Jahrhundert: Hunderter + 1 (1789 → 18. Jh.)'],
+   erkennen:['Mitte: Christi Geburt, Beginn unserer Zeitrechnung','Rechts: n. Chr. – Zahlen werden größer','Links: v. Chr. – je größer die Zahl, desto länger her','Jahrhundert: Hunderter + 1 (1789 → 18. Jh.), volle Hunderter bleiben (1600 → 16. Jh.)'],
    bedeutung:'Erst wenn wir wissen, was vorher und nachher war, verstehen wir Ursache und Folge. Darum ist der Zeitstrahl das wichtigste Werkzeug im Fach Geschichte.',
-   tipp:'Wie lange ist etwas her? Bei n. Chr.: 2026 minus Jahreszahl (Mauerfall: 2026 − 1989 = 37 Jahre). Bei v. Chr.: Jahreszahl plus 2026, minus 1, weil es kein Jahr 0 gibt.'},
+   tipp:`Wie lange ist etwas her? Bei n. Chr.: ${JAHR} minus Jahreszahl (Mauerfall: ${JAHR} − 1989 = ${JAHR-1989} Jahre). Bei v. Chr.: Jahreszahl plus ${JAHR}, minus 1, weil es kein Jahr 0 gibt.`},
   quiz:[
    {q:'In welchem Jahrhundert liegt das Jahr 1517?',a:['16. Jahrhundert','15. Jahrhundert','17. Jahrhundert','5. Jahrhundert'],why:'Hunderter + 1: 15 + 1 = 16. Also das 16. Jahrhundert.'},
    {q:'Was liegt weiter in der Vergangenheit?',a:['2500 v. Chr.','753 v. Chr.','800 n. Chr.','1989 n. Chr.'],why:'Bei v. Chr. gilt: Je größer die Zahl, desto länger ist es her.'},
    {q:'Wie viele Jahre hat ein Jahrhundert?',a:['100','10','1000','50'],why:'Ein Jahrhundert sind 100 Jahre, ein Jahrtausend 1000 Jahre.'},
-   {q:'Rechne: Die Mauer fiel 1989. Wie viele Jahre ist das 2026 her?',a:['37 Jahre','47 Jahre','27 Jahre','39 Jahre'],why:'2026 − 1989 = 37.'},
-   {q:'Gibt es auf dem Zeitstrahl ein Jahr 0?',a:['Nein, auf 1 v. Chr. folgt direkt 1 n. Chr.','Ja, das Jahr 0 ist Christi Geburt','Ja, aber nur in Europa','Nein, die Zählung beginnt erst im Jahr 500'],why:'Unsere Zählung beginnt mit dem Jahr 1. Davor liegt 1 v. Chr.'},
-   {q:'Welche Epoche folgt auf die Antike?',a:['Mittelalter','Neuzeit','Frühzeit','20. Jahrhundert'],why:'Reihenfolge: Frühzeit → Antike → Mittelalter → Neuzeit → 20. Jahrhundert.'},
+   {q:`Rechne: Die Mauer fiel 1989. Wie viele Jahre ist das ${JAHR} her?`,a:[JAHR-1989,JAHR-1979,JAHR-1999,JAHR-1987].map(n=>n+' Jahre'),why:`${JAHR} − 1989 = ${JAHR-1989}.`},
+   {q:'In welchem Jahrhundert liegt das Jahr 1600?',a:['16. Jahrhundert','17. Jahrhundert','15. Jahrhundert','6. Jahrhundert'],why:'Das 16. Jahrhundert geht von 1501 bis 1600. Volle Hunderter gehören noch dazu.'},
+   {q:'Gibt es auf dem Zeitstrahl ein Jahr 0?',a:['Nein, auf 1 v. Chr. folgt direkt 1 n. Chr.','Ja, das Jahr 0 ist das Jahr von Christi Geburt','Ja, aber nur in Europa','Nein, die Zählung beginnt erst mit dem Jahr 500'],why:'Unsere Zählung beginnt mit dem Jahr 1. Davor liegt 1 v. Chr.'},
+   {q:'Welche Epoche folgt auf die Antike?',a:['Mittelalter','Neuzeit','Frühzeit','20. Jahrhundert'],why:'Reihenfolge: Frühzeit → Antike → Mittelalter → Neuzeit → Zeit seit 1900.'},
    {q:'In welchem Jahrhundert liegt das Jahr 1789?',a:['18. Jahrhundert','17. Jahrhundert','19. Jahrhundert','7. Jahrhundert'],why:'17 + 1 = 18. Die Französische Revolution war im 18. Jahrhundert.'},
    {q:'Wo liegt der markierte Punkt auf dem Zeitstrahl?',pic:'vchr',a:['vor Christus','nach Christus','genau bei Christi Geburt','in der Zukunft'],why:'Der Punkt liegt links von Christi Geburt – also vor Christus.'},
    {q:'Was ist hier gelb markiert?',pic:'jh',a:['ein Jahrhundert','ein Jahrtausend','ein Jahrzehnt','eine Epoche'],why:'Die Markierung umfasst 100 Jahre (1501–1600): ein Jahrhundert.'}
@@ -279,15 +308,15 @@ const LESSONS=[
  {id:'quellen',area:'grund',title:'Quellen',sub:'Wie wir etwas über früher wissen',
   lead:'Niemand von uns war dabei, als die Pyramiden gebaut wurden. Trotzdem wissen wir viel darüber – dank Quellen.',
   steps:[
-   {dur:7000,text:'Wir wissen viel über die Vergangenheit, obwohl wir nicht dabei waren. Unser Wissen stammt aus Quellen: Spuren, die Menschen aus ihrer Zeit hinterlassen haben.',
+   {text:'Wir wissen viel über die Vergangenheit, obwohl wir nicht dabei waren. Unser Wissen stammt aus Quellen: Spuren, die Menschen aus ihrer Zeit hinterlassen haben.',
     els:[pill(240,24,'WOHER WISSEN WIR DAS?','text'),tbox(140,56,200,'VERGANGENHEIT','was Menschen früher taten','gold')]},
-   {dur:7000,text:'Sachquellen sind Gegenstände aus früherer Zeit: Werkzeuge, Münzen, Schmuck, Gebäude oder Knochen. Archäologen graben sie oft aus der Erde aus.',
+   {text:'Sachquellen sind Gegenstände aus früherer Zeit: Werkzeuge, Münzen, Schmuck, Gebäude oder Knochen. Archäologen graben sie oft aus der Erde aus.',
     els:[arr(85,186,185,118,'green')+tbox(15,190,140,'SACHQUELLEN','Gegenstände: Werkzeug, Münzen, Gebäude, Knochen','green',104)]},
-   {dur:7000,text:'Schriftquellen sind Texte aus der damaligen Zeit: Urkunden, Briefe, Gesetze, Chroniken oder Tagebücher.',
+   {text:'Schriftquellen sind Texte aus der damaligen Zeit: Urkunden, Briefe, Gesetze, Chroniken oder Tagebücher.',
     els:[arr(240,186,240,118,'blue')+tbox(170,190,140,'SCHRIFTQUELLEN','Texte: Urkunden, Briefe, Gesetze, Tagebücher','blue',104)]},
-   {dur:7000,text:'Bildquellen zeigen, wie Menschen sich und ihre Welt gesehen haben: Wandmalereien, Gemälde, Fotos oder Plakate.',
+   {text:'Bildquellen zeigen, wie Menschen sich und ihre Welt gesehen haben: Wandmalereien, Gemälde, Fotos oder Plakate.',
     els:[arr(395,186,295,118,'purple')+tbox(325,190,140,'BILDQUELLEN','Bilder: Malereien, Gemälde, Fotos, Plakate','purple',104)]},
-   {dur:8000,text:'Wichtig: Eine Quelle stammt aus der Zeit selbst. Ein Schulbuch oder ein Film über früher ist dagegen eine Darstellung – sie wurde erst später geschrieben.',
+   {text:'Wichtig: Eine Quelle stammt aus der Zeit selbst. Ein Schulbuch oder ein Film über früher ist dagegen eine Darstellung – sie wurde erst später geschrieben.',
     els:[tbox(15,308,450,'QUELLE ≠ DARSTELLUNG','Darstellung: später geschrieben, z. B. ein Schulbuch','orange')]}
   ],
   merk:'Quellen stammen aus der damaligen Zeit: Sachen, Texte und Bilder. Darstellungen wurden erst später geschrieben.',
@@ -299,23 +328,23 @@ const LESSONS=[
    {q:'Ein Archäologe findet eine alte römische Münze. Was für eine Quelle ist das?',a:['Sachquelle','Schriftquelle','Bildquelle','Darstellung'],why:'Die Münze ist ein Gegenstand – also eine Sachquelle.'},
    {q:'Ein Brief eines Soldaten aus dem Jahr 1916 ist …',a:['eine Schriftquelle','eine Sachquelle','eine Darstellung','keine Quelle'],why:'Ein Text aus der damaligen Zeit ist eine Schriftquelle.'},
    {q:'Dein Geschichtsbuch erklärt das Mittelalter. Was ist es?',a:['eine Darstellung','eine Schriftquelle','eine Sachquelle','eine Bildquelle'],why:'Das Buch wurde viel später geschrieben – es ist eine Darstellung.'},
-   {q:'Was zeigt dieses Schaubild?',pic:{l:'quellen',s:3},a:['Die drei Arten von Quellen','Die drei Stände','Die Epochen der Geschichte','Den Aufbau einer Burg'],why:'Sachquellen, Schriftquellen und Bildquellen – drei Wege zur Vergangenheit.'}
+   {q:'Was zeigt dieses Schaubild?',pic:{l:'quellen',s:3,x:{'WOHER WISSEN WIR DAS?':'?','SACHQUELLEN':'?','SCHRIFTQUELLEN':'?','BILDQUELLEN':'?'}},a:['Die drei Arten von Quellen','Die drei Stände','Die Epochen der Geschichte','Den Aufbau einer Burg'],why:'Sachquellen, Schriftquellen und Bildquellen – drei Wege zur Vergangenheit.'}
   ]},
 
  {id:'altsteinzeit',area:'grund',title:'Altsteinzeit',sub:'Jäger und Sammler',
   lead:'Die Altsteinzeit ist der längste Abschnitt der Menschheitsgeschichte. Die Menschen lebten als Jäger und Sammler.',
   steps:[
-   {dur:7500,text:'Die Altsteinzeit begann vor etwa 2,5 Millionen Jahren und dauerte bis etwa 10.000 v. Chr. Sie ist damit viel länger als alle späteren Epochen zusammen.',
-    els:[`<rect class="f-gold" x="20" y="44" width="380" height="26" rx="5" opacity=".85"/><text class="pt" x="210" y="62" text-anchor="middle" style="fill:var(--on-gold)">ALTSTEINZEIT · ca. 2,5 Mio. Jahre</text><rect class="f-purple" x="404" y="44" width="56" height="26" rx="5"/>`+txt(460,90,'danach: Jungsteinzeit und alles andere','ts','end')]},
-   {dur:7000,text:'Die Menschen waren Jäger und Sammler: Sie jagten Tiere wie Mammuts, Rentiere und Wildpferde und sammelten Beeren, Nüsse und Wurzeln.',
+   {text:'Die Altsteinzeit begann vor etwa 2,5 Millionen Jahren und dauerte bis etwa 10.000 v. Chr. Sie ist damit viel länger als alle späteren Epochen zusammen.',
+    els:[`<rect class="f-gold" x="20" y="44" width="436" height="26" rx="5" opacity=".85"/><text class="pt" x="238" y="62" text-anchor="middle" style="fill:var(--on-gold)">ALTSTEINZEIT · ca. 2,5 Mio. Jahre</text><rect class="f-purple" x="458" y="40" width="2.2" height="34"/>`+txt(460,92,'alles danach: nur dieser dünne Strich','ts','end')]},
+   {text:'Die Menschen waren Jäger und Sammler: Sie jagten Tiere wie Mammuts, Rentiere und Wildpferde und sammelten Beeren, Nüsse und Wurzeln.',
     els:[tbox(20,110,215,'JÄGER & SAMMLER','jagen Tiere, sammeln Beeren, Nüsse und Wurzeln','gold',88)]},
-   {dur:7000,text:'Ihre Werkzeuge stellten sie aus Stein, Holz und Knochen her. Das bekannteste ist der Faustkeil. Später kamen Speere und Nadeln aus Knochen dazu.',
+   {text:'Ihre Werkzeuge stellten sie aus Stein, Holz und Knochen her. Das bekannteste ist der Faustkeil. Später kamen Speere und Nadeln aus Knochen dazu.',
     els:[tbox(245,110,215,'WERKZEUGE','Faustkeil, Speer, Nadeln aus Stein, Holz, Knochen','blue',88)]},
-   {dur:7000,text:'Eine riesige Erfindung war die Nutzung des Feuers: Es wärmt, spendet Licht, schützt vor wilden Tieren und macht Fleisch besser genießbar.',
+   {text:'Eine riesige Erfindung war die Nutzung des Feuers: Es wärmt, spendet Licht, schützt vor wilden Tieren und macht Fleisch besser genießbar.',
     els:[tbox(20,210,215,'FEUER','wärmt, gibt Licht, schützt vor Tieren, gart Fleisch','red',88)]},
-   {dur:7000,text:'Die Menschen waren Nomaden: Sie hatten keinen festen Wohnort, sondern zogen den Tierherden hinterher und lebten in Zelten oder unter Felsdächern.',
+   {text:'Die Menschen waren Nomaden: Sie hatten keinen festen Wohnort, sondern zogen den Tierherden hinterher und lebten in Zelten oder unter Felsdächern.',
     els:[tbox(245,210,215,'NOMADEN','ziehen den Herden nach, wohnen in Zelten und Höhlen','green',88)]},
-   {dur:7500,text:'Schon in der Altsteinzeit entstand Kunst: Höhlenmalereien zeigen Tiere und Jagdszenen. Die Bilder in der Höhle von Lascaux in Frankreich sind etwa 17.000 Jahre alt.',
+   {text:'Schon in der Altsteinzeit entstand Kunst: Höhlenmalereien zeigen Tiere und Jagdszenen. Die Bilder in der Höhle von Lascaux in Frankreich sind etwa 17.000 Jahre alt.',
     els:[tbox(20,310,440,'HÖHLENMALEREI','z. B. Lascaux (Frankreich), etwa 17.000 Jahre alt','purple')]}
   ],
   merk:'Altsteinzeit: Jäger und Sammler, Werkzeuge aus Stein, Feuer, kein fester Wohnort.',
@@ -333,15 +362,15 @@ const LESSONS=[
  {id:'jungsteinzeit',area:'grund',title:'Jungsteinzeit',sub:'Die Menschen werden sesshaft',
   lead:'Vor etwa 12.000 Jahren veränderte sich das Leben der Menschen grundlegend: Aus Jägern wurden Bauern.',
   steps:[
-   {dur:7500,text:'Ab etwa 10.000 v. Chr. begannen Menschen im Nahen Osten, Getreide anzubauen und Tiere wie Ziegen und Schafe zu halten. In Mitteleuropa kam der Ackerbau um 5500 v. Chr. an.',
+   {text:'Ab etwa 10.000 v. Chr. begannen Menschen im Nahen Osten, Getreide anzubauen und Tiere wie Ziegen und Schafe zu halten. In Mitteleuropa kam der Ackerbau um 5500 v. Chr. an.',
     els:[pill(240,24,'AB CA. 10.000 V. CHR.','gold'),...chain5([['ACKERBAU & VIEHZUCHT','Getreide anbauen, Ziegen und Schafe halten','gold']])]},
-   {dur:6500,text:'Wer Felder hat, muss in der Nähe bleiben. Die Menschen wurden sesshaft: Sie bauten feste Häuser aus Holz und Lehm, es entstanden die ersten Dörfer.',
+   {text:'Wer Felder hat, muss in der Nähe bleiben. Die Menschen wurden sesshaft: Sie bauten feste Häuser aus Holz und Lehm, es entstanden die ersten Dörfer.',
     els:chain5([0,['SESSHAFT','feste Häuser aus Holz und Lehm, erste Dörfer','green']]).slice(1)},
-   {dur:6500,text:'Die Ernte reichte oft für mehrere Monate. Die Menschen legten Vorräte an und lagerten Getreide in Gefäßen aus gebranntem Ton.',
+   {text:'Die Ernte reichte oft für mehrere Monate. Die Menschen legten Vorräte an und lagerten Getreide in Gefäßen aus gebranntem Ton.',
     els:chain5([0,0,['VORRÄTE','Getreide in Tongefäßen für den Winter lagern','blue']]).slice(2)},
-   {dur:7000,text:'Nicht mehr alle mussten Essen beschaffen. Es gab nun Spezialisten: Töpfer, Weber und Werkzeugmacher. Das nennt man Arbeitsteilung.',
+   {text:'Nicht mehr alle mussten Essen beschaffen. Es gab nun Spezialisten: Töpfer, Weber und Werkzeugmacher. Das nennt man Arbeitsteilung.',
     els:chain5([0,0,0,['ARBEITSTEILUNG','Töpfer, Weber, Werkzeugmacher: jeder kann etwas','purple']]).slice(3)},
-   {dur:7500,text:'Dieser riesige Wandel vom Jäger zum Bauern heißt „Neolithische Revolution“. Er ist die Grundlage für Dörfer, Städte und spätere Hochkulturen.',
+   {text:'Dieser riesige Wandel vom Jäger zum Bauern heißt „Neolithische Revolution“. Er ist die Grundlage für Dörfer, Städte und spätere Hochkulturen.',
     els:chain5([0,0,0,0,['NEOLITHISCHE REVOLUTION','So heißt der Wandel vom Jäger und Sammler zum Bauern.','orange']]).slice(4)}
   ],
   merk:'Jungsteinzeit: Ackerbau und Viehzucht → sesshaft → Vorräte → Arbeitsteilung.',
@@ -350,27 +379,27 @@ const LESSONS=[
    bedeutung:'Durch Vorräte konnten mehr Menschen ernährt werden. Es entstanden Besitz, Handel – aber auch Streit um Land.',
    tipp:'Revolution heißt hier nicht „über Nacht“: Der Wandel dauerte viele Jahrhunderte.'},
   quiz:[
-   {q:'Was ist die „Neolithische Revolution“?',a:['Der Übergang vom Jäger und Sammler zum Bauern','Ein Aufstand gegen einen König','Die Erfindung des Buchdrucks','Der Bau der ersten Pyramide'],why:'Neolithisch = jungsteinzeitlich. Die Menschen wurden zu sesshaften Bauern.'},
-   {q:'Warum wurden die Menschen sesshaft?',a:['Weil sie ihre Felder bewirtschaften mussten','Weil es keine Tiere mehr gab','Weil der König es befahl','Weil sie Angst vor dem Feuer hatten'],why:'Felder brauchen Pflege und Schutz – also blieb man an einem Ort.'},
+   {q:'Was ist die „Neolithische Revolution“?',a:['Der Übergang vom Jäger und Sammler zum Bauern','Ein Aufstand der Bauern gegen ihren König','Die Erfindung des Rades im Nahen Osten','Der Bau der ersten Pyramide in Ägypten'],why:'Neolithisch = jungsteinzeitlich. Die Menschen wurden zu sesshaften Bauern.'},
+   {q:'Warum wurden die Menschen sesshaft?',a:['Weil sie ihre Felder bewirtschaften mussten','Weil es keine wilden Tiere mehr gab','Weil ein König es ihnen befahl und sie bestrafte','Weil sie Angst vor Feuer und Gewittern hatten'],why:'Felder brauchen Pflege und Schutz – also blieb man an einem Ort.'},
    {q:'Wo begann der Ackerbau zuerst?',a:['Im Nahen Osten','In Mitteleuropa','In Amerika','In Skandinavien'],why:'Im Nahen Osten ab etwa 10.000 v. Chr., in Mitteleuropa erst um 5500 v. Chr.'},
-   {q:'Was zeigt dieses Schaubild?',pic:{l:'jungsteinzeit',s:4},a:['Die Folgen der Sesshaftigkeit','Den Aufbau der römischen Republik','Die Ursachen des Ersten Weltkriegs','Die Stände im Mittelalter'],why:'Ackerbau → sesshaft → Vorräte → Arbeitsteilung: die Neolithische Revolution.'}
+   {q:'Was zeigt dieses Schaubild?',pic:{l:'jungsteinzeit',s:3,x:{'SESSHAFT':'?'}},a:['Die Folgen der Sesshaftigkeit','Den Aufbau der römischen Republik','Die Ursachen des Ersten Weltkriegs','Die Stände im Mittelalter'],why:'Ackerbau → sesshaft → Vorräte → Arbeitsteilung: die Neolithische Revolution.'}
   ]},
 
  {id:'aegypten',area:'grund',title:'Ägypten',sub:'Nil, Pharao und Pyramiden',
   lead:'Am Nil entstand vor etwa 5000 Jahren eine der ersten Hochkulturen der Welt.',
   steps:[
-   {dur:7500,text:'Ägypten liegt fast ganz in der Wüste. Nur entlang des Nils gibt es einen schmalen grünen Streifen, auf dem Menschen leben und Felder bestellen können.',
+   {text:'Ägypten liegt fast ganz in der Wüste. Nur entlang des Nils gibt es einen schmalen grünen Streifen, auf dem Menschen leben und Felder bestellen können.',
     els:[`<rect class="f-blue" x="20" y="34" width="180" height="36" rx="6" opacity=".25"/>`+txt(110,57,'MITTELMEER','ts f-blue'),
      `<path class="s-green" stroke-width="22" stroke-linecap="round" fill="none" opacity=".25" d="M110 352C130 320 95 290 118 250S100 170 110 112"/><path class="s-blue" stroke-width="4" fill="none" d="M110 352C130 320 95 290 118 250S100 170 110 112M110 112L78 72M110 112V72M110 112L142 72"/>`+txt(132,210,'NIL','pt f-blue','start'),
      txt(52,215,'WÜSTE','ts')+txt(172,300,'WÜSTE','ts')]},
-   {dur:7500,text:'Jeden Sommer trat der Nil über die Ufer. Danach blieb fruchtbarer Schlamm auf den Feldern zurück. Ohne diese Nilschwemme gäbe es kein Ägypten.',
+   {text:'Jeden Sommer trat der Nil über die Ufer. Danach blieb fruchtbarer Schlamm auf den Feldern zurück. Ohne diese Nilschwemme gäbe es kein Ägypten.',
     els:[tbox(215,40,250,'NILSCHWEMME','Jeden Sommer tritt der Nil über die Ufer und bringt fruchtbaren Schlamm.','blue')]},
-   {dur:8000,text:'An der Spitze stand der Pharao. Er galt als König und Gott zugleich. Für einige Pharaonen wurden riesige Pyramiden als Grab gebaut, die berühmtesten in Gizeh um 2500 v. Chr.',
-    els:[ico('pyr',38,104,'gold')+ico('pyr',64,116,'gold')+txt(72,184,'GIZEH','ts f-gold'),tbox(215,148,250,'PHARAO','König und Gott zugleich; Pyramiden waren Gräber.','gold')]},
-   {dur:7500,text:'Die Ägypter erfanden eine Schrift aus Bildzeichen: die Hieroglyphen. Schreiber notierten damit Ernten, Steuern und Gesetze auf Papyrus.',
+   {text:'An der Spitze stand der Pharao. Er galt als König und Gott zugleich. Für einige Pharaonen wurden riesige Pyramiden als Grab gebaut, die berühmtesten in Gizeh um 2500 v. Chr.',
+    els:[ico('pyr',10,104,'gold')+ico('pyr',36,116,'gold')+txt(54,184,'GIZEH','ts f-gold'),tbox(215,148,250,'PHARAO','König und Gott zugleich; Pyramiden waren Gräber.','gold')]},
+   {text:'Die Ägypter erfanden eine Schrift aus Bildzeichen: die Hieroglyphen. Schreiber notierten damit Ernten, Steuern und Gesetze auf Papyrus.',
     els:[tbox(215,240,250,'HIEROGLYPHEN','Bilderschrift auf Papyrus und Tempelwänden','purple')]},
-   {dur:7500,text:'Ein Staat mit Herrscher, Verwaltung, Schrift und großen Bauwerken – das nennen wir eine Hochkultur. Das alte Ägypten bestand fast 3000 Jahre lang.',
-    els:[dot(126,286,'orange')+txt(80,290,'THEBEN','ts f-orange','middle'),tbox(15,330,450,'HOCHKULTUR: STAAT · SCHRIFT · BAUWERKE','','orange')]}
+   {text:'Ein Staat mit Herrscher, Verwaltung, Schrift und großen Bauwerken – das nennen wir eine Hochkultur. Das alte Ägypten bestand fast 3000 Jahre lang.',
+    els:[dot(94,296,'orange')+txt(82,300,'THEBEN','ts f-orange','end'),tbox(15,330,450,'HOCHKULTUR: STAAT · SCHRIFT · BAUWERKE','','orange')]}
   ],
   merk:'Ägypten ist ein Geschenk des Nils: Nilschwemme, Pharao, Pyramiden, Hieroglyphen.',
   box:{was:'Das alte Ägypten war eine Hochkultur am Nil, die von etwa 3000 v. Chr. bis 30 v. Chr. bestand.',
@@ -378,7 +407,7 @@ const LESSONS=[
    bedeutung:'Um die Nilschwemme zu nutzen, mussten viele Menschen zusammenarbeiten. Daraus entstanden Verwaltung, Schrift und ein starker Staat.',
    tipp:'Der griechische Forscher Herodot nannte Ägypten „ein Geschenk des Nils“ – ein guter Merksatz für die Prüfung.'},
   quiz:[
-   {q:'Warum war der Nil für Ägypten so wichtig?',a:['Seine Überschwemmung machte die Felder fruchtbar','Er schützte vor den Römern','Auf ihm fuhren Dampfschiffe','Er lieferte Gold'],why:'Die Nilschwemme brachte fruchtbaren Schlamm – ohne sie wäre alles Wüste.'},
+   {q:'Warum war der Nil für Ägypten so wichtig?',a:['Seine Überschwemmung machte die Felder fruchtbar','Er schützte das Land vor den Angriffen der Römer','Auf ihm brachten Dampfschiffe die Steine heran','Er lieferte den Pharaonen fast ihr ganzes Gold'],why:'Die Nilschwemme brachte fruchtbaren Schlamm – ohne sie wäre alles Wüste.'},
    {q:'Wer war der Pharao?',a:['König und Gott zugleich','Ein einfacher Priester','Ein Baumeister der Pyramiden','Ein römischer Kaiser'],why:'Der Pharao stand an der Spitze und wurde als Gott verehrt.'},
    {q:'Wozu dienten die Pyramiden?',a:['Als Grab für Pharaonen','Als Wohnhaus','Als Getreidespeicher','Als Festung gegen Feinde'],why:'Die großen Pyramiden waren Grabmäler für die Pharaonen.'},
    {q:'Was sind Hieroglyphen?',a:['Eine Bilderschrift','Ein Getreide','Ägyptische Soldaten','Boote auf dem Nil'],why:'Hieroglyphen sind die Bildzeichen der ägyptischen Schrift.'}
@@ -388,16 +417,16 @@ const LESSONS=[
  {id:'athen',area:'antike',title:'Athen & Demokratie',sub:'Das Volk entscheidet mit',
   lead:'Im antiken Athen durften Bürger zum ersten Mal selbst über ihren Staat bestimmen. Daher kommt das Wort Demokratie: Herrschaft des Volkes.',
   steps:[
-   {dur:7000,text:'Griechenland war kein einheitlicher Staat. Es bestand aus vielen Stadtstaaten, den Poleis. Eine Polis war eine Stadt mit dem Land drumherum. Die bekannteste war Athen.',
+   {text:'Griechenland war kein einheitlicher Staat. Es bestand aus vielen Stadtstaaten, den Poleis. Eine Polis war eine Stadt mit dem Land drumherum. Die bekannteste war Athen.',
     els:[pill(240,22,'ATHEN · 5. JH. V. CHR.','blue'),tbox(20,45,440,'POLIS','Stadtstaat: eine Stadt mit ihrem Umland','blue')]},
-   {dur:7500,text:'In Athen traf sich die Volksversammlung auf einem Hügel. Dort stimmten die Bürger direkt über Gesetze, Steuern, Krieg und Frieden ab.',
+   {text:'In Athen traf sich die Volksversammlung auf einem Hügel. Dort stimmten die Bürger direkt über Gesetze, Steuern, Krieg und Frieden ab.',
     els:[tbox(20,111,440,'VOLKSVERSAMMLUNG','Bürger stimmen direkt über Gesetze und Krieg ab.','gold')]},
-   {dur:8000,text:'Aber: Mitbestimmen durften nur erwachsene Männer, deren Eltern aus Athen stammten. Frauen, Kinder, Sklaven und Fremde, die Metöken, hatten kein Stimmrecht.',
+   {text:'Aber: Mitbestimmen durften nur erwachsene Männer, deren Eltern aus Athen stammten. Frauen, Kinder, Sklaven und Fremde, die Metöken, hatten kein Stimmrecht.',
     els:[Array.from({length:10},(_,i)=>{const x=60+i*40,c=i===0?'green':'mute';return `<circle class="f-${c}" cx="${x}" cy="190" r="8"/><path class="f-${c}" d="M${x-11} 226q0-24 11-24t11 24z"/>`}).join('')+
      txt(60,248,'BÜRGER','pt f-green')+txt(260,248,'FRAUEN · KINDER · SKLAVEN · FREMDE','ts')]},
-   {dur:6500,text:'Von rund 300.000 Menschen in Athen durften nur etwa 30.000 abstimmen – ungefähr jeder Zehnte.',
+   {text:'Von rund 300.000 Menschen in Athen durften nur etwa 30.000 abstimmen – ungefähr jeder Zehnte.',
     els:[pill(240,274,'NUR CA. 10 % DURFTEN ABSTIMMEN','red')]},
-   {dur:7500,text:'Heute dürfen in einer Demokratie alle erwachsenen Bürgerinnen und Bürger wählen. Meist wählen wir Vertreter, die im Parlament für uns entscheiden.',
+   {text:'Heute dürfen in einer Demokratie alle erwachsenen Bürgerinnen und Bürger wählen. Meist wählen wir Vertreter, die im Parlament für uns entscheiden.',
     els:[tbox(20,296,440,'DEMOKRATIE HEUTE','Alle Erwachsenen wählen – Frauen und Männer.','green')]}
   ],
   merk:'Demokratie heißt Volksherrschaft. In Athen durften aber nur männliche Bürger mitbestimmen.',
@@ -407,7 +436,7 @@ const LESSONS=[
    tipp:'„Demos“ heißt Volk, „kratos“ heißt Herrschaft. Direkte Demokratie: selbst abstimmen. Heute meist: Vertreter wählen.'},
   quiz:[
    {q:'Was bedeutet das Wort „Demokratie“?',a:['Herrschaft des Volkes','Herrschaft eines Königs','Herrschaft der Priester','Herrschaft der Reichen'],why:'Demos = Volk, kratos = Herrschaft.'},
-   {q:'Wer durfte in Athen in der Volksversammlung abstimmen?',a:['Nur erwachsene männliche Bürger','Alle Einwohner','Frauen und Männer','Nur der König'],why:'Frauen, Sklaven und Fremde waren ausgeschlossen.'},
+   {q:'Wer durfte in Athen in der Volksversammlung abstimmen?',a:['Nur erwachsene männliche Bürger','Alle Einwohner der Stadt ab 18 Jahren','Frauen und Männer mit eigenem Haus','Nur der König und seine Berater'],why:'Frauen, Sklaven und Fremde waren ausgeschlossen.'},
    {q:'Was ist eine Polis?',a:['Ein griechischer Stadtstaat','Ein römischer Soldat','Ein ägyptischer Tempel','Ein Gesetzbuch'],why:'Eine Polis ist eine Stadt mit ihrem Umland, die sich selbst regiert.'},
    {q:'Rechne: Von 300.000 Menschen durften 30.000 abstimmen. Wie viel Prozent sind das?',a:['10 %','30 %','3 %','1 %'],why:'30.000 von 300.000 ist ein Zehntel – also 10 %.'}
   ]},
@@ -415,18 +444,18 @@ const LESSONS=[
  {id:'rom-republik',area:'antike',title:'Rom: Gründung & Republik',sub:'Von der Stadt zur Großmacht',
   lead:'Aus einem kleinen Dorf am Tiber wurde die mächtigste Stadt der Antike. Lange regierten sich die Römer als Republik.',
   steps:[
-   {dur:7500,text:'Der Sage nach gründeten die Zwillinge Romulus und Remus die Stadt Rom im Jahr 753 v. Chr. Zuerst herrschten in Rom Könige.',
-    els:[axis(75),ev(mk(-800,0)(-753),75,40,'753 GRÜNDUNG','gold','start',20)+txt(20,100,'Sage: Romulus und Remus','ts','start')]},
-   {dur:7000,text:'509 v. Chr. vertrieben die Römer ihren letzten König. Rom wurde eine Republik – „res publica“ heißt „öffentliche Sache“: Der Staat gehört allen Bürgern.',
-    els:[ev(mk(-800,0)(-509),75,40,'509 REPUBLIK','blue',null,198)]},
-   {dur:8000,text:'An der Spitze standen zwei Konsuln. Sie wurden jedes Jahr neu von der Volksversammlung gewählt. Zwei, damit keiner allein zu mächtig wird.',
+   {text:'Der Sage nach gründeten die Zwillinge Romulus und Remus die Stadt Rom im Jahr 753 v. Chr. Zuerst herrschten in Rom Könige.',
+    els:[axis(75),ev(mk(-800,0)(-753),75,40,'753 V. CHR.','gold','start',20)+txt(20,100,'Gründung (Sage)','ts','start')]},
+   {text:'509 v. Chr. vertrieben die Römer ihren letzten König. Rom wurde eine Republik – „res publica“ heißt „öffentliche Sache“: Der Staat gehört allen Bürgern.',
+    els:[ev(mk(-800,0)(-509),75,40,'509 V. CHR.','blue')+txt(mk(-800,0)(-509),100,'Republik','ts')]},
+   {text:'An der Spitze standen zwei Konsuln. Sie wurden jedes Jahr neu von der Volksversammlung gewählt. Zwei, damit keiner allein zu mächtig wird.',
     els:[tbox(160,118,160,'2 KONSULN','führen 1 Jahr','gold'),arr(330,206,290,178,'text')+txt(338,196,'wählt','ts','start')+tbox(260,208,200,'VOLKSVERSAMMLUNG','Bürger wählen jährlich','green')]},
-   {dur:7000,text:'Der Senat war eine Versammlung erfahrener Männer aus den reichen Familien. Er beriet die Konsuln und hatte großen Einfluss.',
+   {text:'Der Senat war eine Versammlung erfahrener Männer aus den reichen Familien. Er beriet die Konsuln und hatte großen Einfluss.',
     els:[arr(140,206,190,178,'text')+txt(132,196,'berät','ts','end')+tbox(20,208,180,'SENAT','erfahrene Männer aus reichen Familien','purple')]},
-   {dur:8000,text:'Die Bürger waren in Patrizier, die alten Adelsfamilien, und Plebejer, das einfache Volk, geteilt. In langen Kämpfen erstritten die Plebejer mehr Rechte.',
+   {text:'Die Bürger waren in Patrizier, die alten Adelsfamilien, und Plebejer, das einfache Volk, geteilt. In langen Kämpfen erstritten die Plebejer mehr Rechte.',
     els:[tbox(20,296,440,'PATRIZIER & PLEBEJER','Adel gegen einfaches Volk – die Plebejer erkämpfen mehr Rechte.','orange')]},
-   {dur:7000,text:'Rom eroberte nach und nach den ganzen Mittelmeerraum. Nach Bürgerkriegen endete die Republik: 27 v. Chr. begann die Kaiserzeit.',
-    els:[ev(mk(-800,0)(-27),75,40,'27 KAISERZEIT','red','end',470)]}
+   {text:'Rom eroberte nach und nach den ganzen Mittelmeerraum. Nach Bürgerkriegen endete die Republik: 27 v. Chr. begann die Kaiserzeit.',
+    els:[ev(mk(-800,0)(-27),75,40,'27 V. CHR.','red','end',470)+txt(mk(-800,0)(-27),100,'Kaiserzeit','ts')]}
   ],
   merk:'Rom: 753 v. Chr. gegründet, 509 v. Chr. Republik mit Konsuln, Senat und Volksversammlung, 27 v. Chr. Kaiserzeit.',
   box:{was:'Die Römische Republik war die Staatsform Roms von 509 bis 27 v. Chr. Die Macht war auf mehrere Ämter verteilt.',
@@ -435,7 +464,7 @@ const LESSONS=[
    tipp:'Das Wort „Republik“ kommt von „res publica“. Auch Deutschland ist heute eine Republik: Bundesrepublik.'},
   quiz:[
    {q:'Wann wurde Rom der Sage nach gegründet?',a:['753 v. Chr.','509 v. Chr.','27 v. Chr.','476 n. Chr.'],why:'Der Sage nach gründeten Romulus und Remus Rom 753 v. Chr.'},
-   {q:'Warum gab es in der Republik zwei Konsuln?',a:['Damit keiner allein zu mächtig wird','Weil Rom zwei Hauptstädte hatte','Einer für Männer, einer für Frauen','Weil der König zwei Söhne hatte'],why:'Zwei Konsuln kontrollierten sich gegenseitig – und nur für ein Jahr.'},
+   {q:'Warum gab es in der Republik zwei Konsuln?',a:['Damit keiner allein zu mächtig wird','Weil Rom damals zwei Hauptstädte hatte','Einer regierte die Männer, einer die Frauen','Weil der letzte König zwei Söhne hatte'],why:'Zwei Konsuln kontrollierten sich gegenseitig – und nur für ein Jahr.'},
    {q:'Wer waren die Plebejer?',a:['Das einfache Volk','Die Adelsfamilien','Die Sklaven','Die Priester'],why:'Plebejer = einfaches Volk, Patrizier = alter Adel.'},
    {q:'Was zeigt dieses Schaubild?',pic:{l:'rom-republik',s:3},a:['Die Ämter der Römischen Republik','Das Lehnswesen','Die Volksversammlung in Athen','Die Regierung im Kaiserreich 1871'],why:'Konsuln, Senat und Volksversammlung – so war die Republik aufgebaut.'}
   ]},
@@ -443,15 +472,15 @@ const LESSONS=[
  {id:'augustus',area:'antike',title:'Kaiserreich & Augustus',sub:'Ein Mann regiert das Reich',
   lead:'Nach blutigen Bürgerkriegen lag die Macht in Rom bei einem einzigen Mann: dem Kaiser.',
   steps:[
-   {dur:7000,text:'Im 1. Jahrhundert v. Chr. kämpften mächtige Feldherren um die Macht. Julius Caesar wurde 44 v. Chr. im Senat ermordet, weil man fürchtete, er wolle König werden.',
+   {text:'Im 1. Jahrhundert v. Chr. kämpften mächtige Feldherren um die Macht. Julius Caesar wurde 44 v. Chr. im Senat ermordet, weil man fürchtete, er wolle König werden.',
     els:[axis(75),ev(mk(-60,200)(-44),75,40,'44 V. CHR. CAESAR †','red','start',20)]},
-   {dur:8000,text:'Caesars Adoptivsohn Octavian gewann die Bürgerkriege. 27 v. Chr. erhielt er den Ehrennamen Augustus, „der Erhabene“. Er war der erste römische Kaiser – auch wenn er sich nur „Erster Bürger“ nannte.',
+   {text:'Caesars Adoptivsohn Octavian gewann die Bürgerkriege. 27 v. Chr. erhielt er den Ehrennamen Augustus, „der Erhabene“. Er war der erste römische Kaiser – auch wenn er sich nur „Erster Bürger“ nannte.',
     els:[ev(mk(-60,200)(-27),75,125,'27 V. CHR. AUGUSTUS','gold','start',40),tbox(20,150,215,'KAISER','hat die Macht allein; der Senat bleibt nur zum Schein','gold',88)]},
-   {dur:7500,text:'Mit Augustus begann eine lange Friedenszeit im Inneren des Reiches, die Pax Romana. Sie dauerte etwa 200 Jahre.',
+   {text:'Mit Augustus begann eine lange Friedenszeit im Inneren des Reiches, die Pax Romana. Sie dauerte etwa 200 Jahre.',
     els:[`<rect class="f-green" x="${mk(-60,200)(-27)}" y="68" width="${(mk(-60,200)(180)-mk(-60,200)(-27)).toFixed(1)}" height="14" rx="3" opacity=".45"/>`+txt(260,100,'PAX ROMANA · ca. 200 Jahre Frieden','ts f-green')]},
-   {dur:7000,text:'Unter Kaiser Trajan erreichte das Reich 117 n. Chr. seine größte Ausdehnung: von Britannien bis Ägypten und von Spanien bis Mesopotamien.',
+   {text:'Unter Kaiser Trajan erreichte das Reich 117 n. Chr. seine größte Ausdehnung: von Britannien bis Ägypten und von Spanien bis Mesopotamien.',
     els:[ev(mk(-60,200)(117),75,40,'117: GRÖSSTE AUSDEHNUNG','blue','end',470)]},
-   {dur:8000,text:'Das Reich wurde durch Straßen und Wasserleitungen, die Aquädukte, verbunden und versorgt. Im Westen sprach man Latein – die Grundlage vieler heutiger Sprachen.',
+   {text:'Das Reich wurde durch Straßen und Wasserleitungen, die Aquädukte, verbunden und versorgt. Im Westen sprach man Latein – die Grundlage vieler heutiger Sprachen.',
     els:[tbox(245,150,215,'STRASSEN','über 80.000 km gepflasterte Straßen','orange',88),tbox(20,250,215,'AQUÄDUKTE','bringen frisches Wasser in die Städte','blue',88),tbox(245,250,215,'LATEIN','gemeinsame Sprache im Westen des Reiches','purple',88)]}
   ],
   merk:'27 v. Chr. wird Augustus erster Kaiser. Es folgt die Pax Romana – 200 Jahre Frieden im Reich.',
@@ -461,7 +490,7 @@ const LESSONS=[
    tipp:'Das Wort „Kaiser“ kommt von Caesar. Auch der russische „Zar“ stammt davon ab.'},
   quiz:[
    {q:'Wer war der erste römische Kaiser?',a:['Augustus','Julius Caesar','Romulus','Trajan'],why:'Caesar wurde nie Kaiser – sein Adoptivsohn Augustus war der erste (27 v. Chr.).'},
-   {q:'Was war die „Pax Romana“?',a:['Eine lange Friedenszeit im Römischen Reich','Ein römisches Gesetzbuch','Eine Straße nach Rom','Ein Krieg gegen Ägypten'],why:'Pax heißt Frieden – etwa 200 Jahre Frieden im Inneren des Reiches.'},
+   {q:'Was war die „Pax Romana“?',a:['Eine lange Friedenszeit im Römischen Reich','Das wichtigste Gesetzbuch der römischen Republik','Eine gepflasterte Straße von Rom nach Gallien','Ein langer Krieg der Römer gegen Ägypten'],why:'Pax heißt Frieden – etwa 200 Jahre Frieden im Inneren des Reiches.'},
    {q:'Wozu dienten Aquädukte?',a:['Sie brachten Wasser in die Städte','Sie dienten als Gefängnis','Sie schützten die Grenze','Sie waren Tempel für Götter'],why:'Aquädukte waren Wasserleitungen, oft über große Brücken.'},
    {q:'Rechne: Von 27 v. Chr. bis 117 n. Chr. – wie viele Jahre sind das ungefähr?',a:['etwa 144 Jahre','etwa 90 Jahre','etwa 117 Jahre','etwa 27 Jahre'],why:'27 + 117 = 144 (genau 143, weil es kein Jahr 0 gibt).'}
   ]},
@@ -469,18 +498,18 @@ const LESSONS=[
  {id:'limes',area:'antike',title:'Limes, Römer & Germanen',sub:'Die Grenze am Rhein und an der Donau',
   lead:'Mitten durch das heutige Deutschland verlief die Grenze des Römischen Reiches. Auf der einen Seite die Römer, auf der anderen die Germanen.',
   steps:[
-   {dur:7500,text:'Die großen Flüsse Rhein und Donau bildeten lange die Grenze des Römischen Reiches. Was westlich des Rheins und südlich der Donau lag, gehörte zu Rom.',
+   {text:'Die großen Flüsse Rhein und Donau bildeten lange die Grenze des Römischen Reiches. Was westlich des Rheins und südlich der Donau lag, gehörte zu Rom.',
     els:[`<path class="s-blue" stroke-width="4" fill="none" d="M92 352C108 300 98 270 112 230S86 120 96 74"/><path class="s-blue" stroke-width="4" fill="none" d="M130 300C180 280 230 296 300 280"/>`+
      txt(84,136,'RHEIN','ts f-blue','end')+txt(262,306,'DONAU','ts f-blue')+txt(48,280,'römisch','ts')+pill(200,340,'RÖMISCHES REICH','red')]},
-   {dur:7500,text:'Im Jahr 9 n. Chr. besiegten Germanen unter Arminius drei römische Legionen in der Varusschlacht. Danach gab Rom den Plan auf, Germanien bis zur Elbe zu erobern.',
+   {text:'Im Jahr 9 n. Chr. besiegten Germanen unter Arminius drei römische Legionen in der Varusschlacht. Danach gab Rom den Plan auf, Germanien bis zur Elbe zu erobern.',
     els:[pill(160,36,'9 N. CHR.: VARUSSCHLACHT','orange')]},
-   {dur:8000,text:'Zwischen Rhein und Donau bauten die Römer eine befestigte Grenze: den Limes. Er war etwa 550 Kilometer lang, mit Wall, Graben, Palisaden und Wachtürmen.',
+   {text:'Zwischen Rhein und Donau bauten die Römer eine befestigte Grenze: den Limes. Er war etwa 550 Kilometer lang, mit Wall, Graben, Palisaden und Wachtürmen.',
     els:[`<path class="s-red" stroke-width="3.5" stroke-dasharray="7 5" fill="none" d="M108 168L150 196L170 236L232 284"/>`+pill(214,110,'GERMANIEN','green'),tbox(310,30,160,'LIMES','550 km Grenze mit Wachtürmen','red')]},
-   {dur:6500,text:'Hinter dem Limes lagen Kastelle, befestigte Lager der Soldaten. Eines der bekanntesten ist die Saalburg bei Bad Homburg, die man heute besuchen kann.',
+   {text:'Hinter dem Limes lagen Kastelle, befestigte Lager der Soldaten. Eines der bekanntesten ist die Saalburg bei Bad Homburg, die man heute besuchen kann.',
     els:[tbox(310,112,160,'KASTELLE','Lager der Soldaten, z. B. Saalburg','purple')]},
-   {dur:7000,text:'Der Limes war keine undurchdringliche Mauer. An Toren wurde gehandelt: Germanen brachten Felle und Bernstein, Römer verkauften Wein, Schmuck und Geschirr.',
+   {text:'Der Limes war keine undurchdringliche Mauer. An Toren wurde gehandelt: Germanen brachten Felle und Bernstein, Römer verkauften Wein, Schmuck und Geschirr.',
     els:[tbox(310,194,160,'HANDEL','Tausch von Waren über die Grenze','green')]},
-   {dur:7000,text:'Viele deutsche Städte wurden von den Römern gegründet, zum Beispiel Köln, Trier, Mainz und Augsburg. Sie sind damit fast 2000 Jahre alt.',
+   {text:'Viele deutsche Städte wurden von den Römern gegründet, zum Beispiel Köln, Trier, Mainz und Augsburg. Sie sind rund 2000 Jahre alt, Trier und Augsburg sogar etwas älter.',
     els:[tbox(310,276,160,'STÄDTE','Köln, Trier, Mainz, Augsburg','gold')]}
   ],
   merk:'Der Limes war die befestigte Grenze zwischen dem Römischen Reich und Germanien – etwa 550 km lang.',
@@ -489,24 +518,24 @@ const LESSONS=[
    bedeutung:'Römer und Germanen lebten nicht nur im Krieg, sondern auch im Austausch. Viele Wörter wie „Mauer“, „Fenster“ und „Wein“ kommen aus dem Lateinischen.',
    tipp:'Auf der Karte merken: Rhein im Westen, Donau im Süden, dazwischen der Limes.'},
   quiz:[
-   {q:'Was war der Limes?',a:['Die befestigte Grenze des Römischen Reiches','Ein germanischer König','Eine römische Stadt am Rhein','Ein Fluss in Italien'],why:'Der Limes war der Grenzwall zwischen Rhein und Donau.'},
+   {q:'Was war der Limes?',a:['Die befestigte Grenze des Römischen Reiches','Der oberste König aller germanischen Stämme','Eine große römische Handelsstadt am Rhein','Ein breiter Fluss im Norden von Italien'],why:'Der Limes war der Grenzwall zwischen Rhein und Donau.'},
    {q:'Wer siegte in der Varusschlacht 9 n. Chr.?',a:['Die Germanen unter Arminius','Die Römer unter Augustus','Die Ägypter','Die Griechen'],why:'Arminius besiegte drei römische Legionen unter Varus.'},
    {q:'Welche Stadt wurde von den Römern gegründet?',a:['Köln','Berlin','Hamburg','Dresden'],why:'Köln, Trier, Mainz und Augsburg sind römische Gründungen.'},
-   {q:'Was zeigt diese vereinfachte Karte?',pic:{l:'limes',s:2},a:['Den Limes zwischen Rhein und Donau','Den Nil in Ägypten','Die Teilung Deutschlands','Die Kreuzzüge nach Jerusalem'],why:'Die rote Linie ist der Limes zwischen den Flüssen Rhein und Donau.'}
+   {q:'Was zeigt diese vereinfachte Karte?',pic:{l:'limes',s:2,x:{'LIMES':'?','9 N. CHR.: VARUSSCHLACHT':'?'}},a:['Den Limes zwischen Rhein und Donau','Den Nil in Ägypten','Die Teilung Deutschlands','Die Kreuzzüge nach Jerusalem'],why:'Die rote Linie ist der Limes zwischen den Flüssen Rhein und Donau.'}
   ]},
 
  {id:'westrom',area:'antike',title:'Untergang Westroms',sub:'Das Ende im Jahr 476',
   lead:'Das riesige Römische Reich zerbrach. Im Westen endete es 476, im Osten bestand es noch fast 1000 Jahre weiter.',
   steps:[
-   {dur:7500,text:'Das Reich war zu groß, um es von einer Stadt aus zu regieren. 395 wurde es endgültig in eine westliche und eine östliche Hälfte geteilt.',
+   {text:'Das Reich war zu groß, um es von einer Stadt aus zu regieren. 395 wurde es endgültig in eine westliche und eine östliche Hälfte geteilt.',
     els:[pill(240,20,'395: DAS REICH WIRD GETEILT','text'),tbox(20,40,210,'WESTROM','Hauptstadt: Rom, später Ravenna','blue'),tbox(250,40,210,'OSTROM','Hauptstadt: Konstantinopel','purple')]},
-   {dur:8000,text:'Ab 375 drangen die Hunnen aus Asien nach Westen vor. Viele germanische Völker flohen und zogen ins Römische Reich. Man nennt das die Völkerwanderung.',
+   {text:'Ab 375 drangen die Hunnen aus Asien nach Westen vor. Viele germanische Völker flohen und zogen ins Römische Reich. Man nennt das die Völkerwanderung.',
     els:[tbox(20,140,210,'VÖLKERWANDERUNG','Ab 375 drängen Hunnen die Germanen ins Reich.','orange')]},
-   {dur:7500,text:'Gleichzeitig hatte das Reich innere Probleme: Bürgerkriege um den Kaiserthron, hohe Steuern, Geldmangel und eine schwache Armee.',
+   {text:'Gleichzeitig hatte das Reich innere Probleme: Bürgerkriege um den Kaiserthron, hohe Steuern, Geldmangel und eine schwache Armee.',
     els:[tbox(250,140,210,'INNERE KRISE','Bürgerkriege, hohe Steuern, Geldnot','red')]},
-   {dur:8000,text:'476 setzte der germanische Heerführer Odoaker den letzten weströmischen Kaiser Romulus Augustulus ab. Damit endete das Weströmische Reich – und mit ihm die Antike.',
+   {text:'476 setzte der germanische Heerführer Odoaker den letzten weströmischen Kaiser Romulus Augustulus ab. Damit endete das Weströmische Reich – und mit ihm die Antike.',
     els:[arr(125,216,180,256,'text')+arr(355,216,300,256,'text')+tbox(90,260,300,'476: ENDE WESTROMS','Odoaker setzt den letzten Kaiser ab.','gold')]},
-   {dur:7000,text:'Das Oströmische Reich, auch Byzanz genannt, bestand weiter. Erst 1453 eroberten die Osmanen seine Hauptstadt Konstantinopel, das heutige Istanbul.',
+   {text:'Das Oströmische Reich, auch Byzanz genannt, bestand weiter. Erst 1453 eroberten die Osmanen seine Hauptstadt Konstantinopel, das heutige Istanbul.',
     els:[pill(240,346,'OSTROM BESTEHT BIS 1453','purple')]}
   ],
   merk:'476: Ende Westroms – Ende der Antike. Ursachen: Völkerwanderung und innere Krise.',
@@ -525,15 +554,15 @@ const LESSONS=[
  {id:'staende',area:'ma',title:'Ständegesellschaft',sub:'Wer betet, wer kämpft, wer arbeitet',
   lead:'Im Mittelalter hatte jeder Mensch seinen festen Platz in der Gesellschaft – und der hing von der Geburt ab.',
   steps:[
-   {dur:7000,text:'An der Spitze stand der König. Nach damaliger Vorstellung hatte Gott ihn eingesetzt. Er war oberster Richter und Heerführer.',
+   {text:'An der Spitze stand der König. Nach damaliger Vorstellung hatte Gott ihn eingesetzt. Er war oberster Richter und Heerführer.',
     els:[pyr(0,4,'KÖNIG','gold')]},
-   {dur:7500,text:'Der erste Stand waren die Geistlichen: Bischöfe, Priester, Mönche und Nonnen. Ihre Aufgabe war es, für alle zu beten.',
+   {text:'Der erste Stand waren die Geistlichen: Bischöfe, Priester, Mönche und Nonnen. Ihre Aufgabe war es, für alle zu beten.',
     els:[pyr(1,4,'1. STAND: GEISTLICHE','blue','beten')]},
-   {dur:7500,text:'Der zweite Stand war der Adel: Herzöge, Grafen und Ritter. Sie besaßen Land und sollten die Menschen mit Waffen schützen.',
+   {text:'Der zweite Stand war der Adel: Herzöge, Grafen und Ritter. Sie besaßen Land und sollten die Menschen mit Waffen schützen.',
     els:[pyr(2,4,'2. STAND: ADEL','purple','kämpfen und schützen')]},
-   {dur:8000,text:'Der dritte Stand waren die Bauern – später auch die Bürger in den Städten. Sie arbeiteten und ernährten alle anderen. Etwa neun von zehn Menschen waren Bauern.',
+   {text:'Der dritte Stand waren die Bauern – später auch die Bürger in den Städten. Sie arbeiteten und ernährten alle anderen. Etwa neun von zehn Menschen waren Bauern.',
     els:[pyr(3,4,'3. STAND: BAUERN','green','arbeiten · ca. 90 % der Menschen')]},
-   {dur:7000,text:'Die Zugehörigkeit zu einem Stand war von Geburt an festgelegt. Ein Bauernkind blieb in aller Regel sein Leben lang Bauer.',
+   {text:'Die Zugehörigkeit zu einem Stand war von Geburt an festgelegt. Ein Bauernkind blieb in aller Regel sein Leben lang Bauer.',
     els:[pill(240,346,'STAND = VON GEBURT AN FESTGELEGT','red')]}
   ],
   merk:'Geistliche beten, Adlige kämpfen, Bauern arbeiten. Der Stand ist von Geburt an festgelegt.',
@@ -545,19 +574,19 @@ const LESSONS=[
    {q:'Welche Aufgabe hatte der erste Stand?',a:['Beten','Kämpfen','Arbeiten auf dem Feld','Handel treiben'],why:'Der erste Stand waren die Geistlichen – sie beteten für alle.'},
    {q:'Wie viele Menschen im Mittelalter waren ungefähr Bauern?',a:['etwa 90 %','etwa 10 %','etwa 50 %','etwa 25 %'],why:'Etwa neun von zehn Menschen lebten als Bauern.'},
    {q:'Wodurch wurde festgelegt, zu welchem Stand man gehörte?',a:['Durch die Geburt','Durch eine Prüfung','Durch Wahl','Durch das Alter'],why:'Man wurde in seinen Stand hineingeboren.'},
-   {q:'Was zeigt dieses Schaubild?',pic:{l:'staende',s:3},a:['Die Ständegesellschaft im Mittelalter','Das Lehnswesen','Die Demokratie in Athen','Die Gesellschaft im alten Ägypten'],why:'König, Geistliche, Adel und Bauern – die Ständepyramide.'}
+   {q:'Was zeigt dieses Schaubild?',pic:{l:'staende',s:3,x:{'1. STAND: GEISTLICHE':'GEISTLICHE','2. STAND: ADEL':'ADEL','3. STAND: BAUERN':'BAUERN'}},a:['Die Ständegesellschaft im Mittelalter','Das Lehnswesen','Die Demokratie in Athen','Die Gesellschaft im alten Ägypten'],why:'König, Geistliche, Adel und Bauern – die Ständepyramide.'}
   ]},
 
  {id:'lehnswesen',area:'ma',title:'Lehnswesen',sub:'Land gegen Treue',
   lead:'Wie regiert ein König ein großes Reich ohne Beamte und ohne Geld? Mit dem Lehnswesen: Er verleiht Land und bekommt dafür Treue.',
   steps:[
-   {dur:7000,text:'Der König war der oberste Lehnsherr. Ihm gehörte – so die Vorstellung – das ganze Land im Reich.',
+   {text:'Der König war der oberste Lehnsherr. Ihm gehörte – so die Vorstellung – das ganze Land im Reich.',
     els:[tbox(140,24,200,'KÖNIG','oberster Lehnsherr','gold')]},
-   {dur:8500,text:'Der König verlieh Land, ein Lehen, an mächtige Adlige und Bischöfe, die Kronvasallen. Dafür schworen sie ihm Treue und leisteten Kriegsdienst.',
+   {text:'Der König verlieh Land, ein Lehen, an mächtige Adlige und Bischöfe, die Kronvasallen. Dafür schworen sie ihm Treue und leisteten Kriegsdienst.',
     els:[arr(180,82,180,116,'green')+txt(172,104,'gibt Land','ts f-green','end')+arr(300,116,300,82,'red')+txt(308,104,'Treue, Dienst','ts f-red','start'),tbox(140,118,200,'KRONVASALLEN','Herzöge, Grafen, Bischöfe','blue')]},
-   {dur:8000,text:'Die Kronvasallen gaben wiederum Teile ihres Landes an Ritter weiter, die Untervasallen. Auch diese mussten Treue schwören und mitkämpfen.',
+   {text:'Die Kronvasallen gaben wiederum Teile ihres Landes an Ritter weiter, die Untervasallen. Auch diese mussten Treue schwören und mitkämpfen.',
     els:[arr(180,176,180,210,'green')+txt(172,198,'gibt Land','ts f-green','end')+arr(300,210,300,176,'red')+txt(308,198,'Treue, Dienst','ts f-red','start'),tbox(140,212,200,'UNTERVASALLEN','Ritter, niederer Adel','purple')]},
-   {dur:8000,text:'Ganz unten standen die Bauern. Sie waren oft unfrei, das heißt hörig. Sie bearbeiteten das Land und mussten Abgaben und Frondienste leisten.',
+   {text:'Ganz unten standen die Bauern. Sie waren oft unfrei, das heißt hörig. Sie bearbeiteten das Land und mussten Abgaben und Frondienste leisten.',
     els:[arr(180,270,180,304,'green')+arr(300,304,300,270,'red')+txt(308,292,'Abgaben, Frondienst','ts f-red','start'),tbox(140,306,200,'BAUERN','bearbeiten das Land','orange')]}
   ],
   merk:'Lehnswesen: Der Lehnsherr gibt Land (Lehen), der Vasall gibt Treue und Kriegsdienst.',
@@ -569,23 +598,23 @@ const LESSONS=[
    {q:'Was ist ein Lehen?',a:['Verliehenes Land','Ein Ritterschwert','Eine Steuer an die Kirche','Ein Schloss des Königs'],why:'Ein Lehen ist Land, das ein Lehnsherr einem Vasallen verleiht.'},
    {q:'Was musste ein Vasall seinem Lehnsherrn geben?',a:['Treue und Kriegsdienst','Gold und Silber','Seine Kinder','Nichts'],why:'Der Vasall schwor Treue und kämpfte für seinen Herrn.'},
    {q:'Wer waren die Untervasallen meist?',a:['Ritter','Bischöfe','Könige','Händler'],why:'Kronvasallen gaben Land an Ritter weiter – die Untervasallen.'},
-   {q:'Was zeigt dieses Schaubild?',pic:{l:'lehnswesen',s:3},a:['Das Lehnswesen','Die Römische Republik','Die Industrialisierung','Den Absolutismus'],why:'Land wird nach unten verliehen, Treue und Dienst gehen nach oben.'}
+   {q:'Was zeigt dieses Schaubild?',pic:{l:'lehnswesen',s:3,x:{'oberster Lehnsherr':'ganz oben','KRONVASALLEN':'?','UNTERVASALLEN':'?'}},a:['Das Lehnswesen','Die Römische Republik','Die Industrialisierung','Den Absolutismus'],why:'Land wird nach unten verliehen, Treue und Dienst gehen nach oben.'}
   ]},
 
  {id:'karl',area:'ma',title:'Karl der Große',sub:'Kaiser im Jahr 800',
   lead:'Karl der Große schuf das größte Reich seit den Römern. Er gilt als „Vater Europas“.',
   steps:[
-   {dur:7000,text:'768 wurde Karl König der Franken. Die Franken waren ein germanisches Volk, das nach dem Ende Westroms ein großes Reich aufgebaut hatte.',
+   {text:'768 wurde Karl König der Franken. Die Franken waren ein germanisches Volk, das nach dem Ende Westroms ein großes Reich aufgebaut hatte.',
     els:[axis(75),ev(mk(750,860)(768),75,40,'768 KÖNIG','gold')]},
-   {dur:8000,text:'In vielen Kriegen vergrößerte Karl sein Reich: Er besiegte die Sachsen und die Langobarden in Italien. Sein Reich reichte von Nordspanien bis zur Elbe.',
+   {text:'In vielen Kriegen vergrößerte Karl sein Reich: Er besiegte die Sachsen und die Langobarden in Italien. Sein Reich reichte von Nordspanien bis zur Elbe.',
     els:[tbox(15,140,140,'REICH','von Nordspanien bis zur Elbe','gold',88)]},
-   {dur:8000,text:'Am Weihnachtstag des Jahres 800 krönte Papst Leo III. Karl in Rom zum Kaiser. Damit sah er sich als Nachfolger der römischen Kaiser.',
+   {text:'Am Weihnachtstag des Jahres 800 krönte Papst Leo III. Karl in Rom zum Kaiser. Damit sah er sich als Nachfolger der römischen Kaiser.',
     els:[ev(mk(750,860)(800),75,40,'800 KAISER','red')]},
-   {dur:7500,text:'Karl hatte keine feste Hauptstadt. Er reiste mit seinem Hof von Pfalz zu Pfalz. Am liebsten war er in Aachen, wo er auch begraben ist.',
+   {text:'Karl hatte keine feste Hauptstadt. Er reiste mit seinem Hof von Pfalz zu Pfalz. Am liebsten war er in Aachen, wo er auch begraben ist.',
     els:[tbox(170,140,140,'AACHEN','Lieblingspfalz, dort begraben','blue',88)]},
-   {dur:8000,text:'Karl förderte die Bildung: Klöster richteten Schulen ein, alte Texte wurden abgeschrieben und eine neue, gut lesbare Schrift wurde entwickelt.',
+   {text:'Karl förderte die Bildung: Klöster richteten Schulen ein, alte Texte wurden abgeschrieben und eine neue, gut lesbare Schrift wurde entwickelt.',
     els:[tbox(325,140,140,'BILDUNG','Schulen in Klöstern, neue Schrift','green',88)]},
-   {dur:9000,text:'Karl starb 814. Seine Enkel teilten das Reich 843 im Vertrag von Verdun. Aus dem Westteil wurde später Frankreich, aus dem Ostteil Deutschland.',
+   {text:'Karl starb 814. Seine Enkel teilten das Reich 843 im Vertrag von Verdun. Aus dem Westteil wurde später Frankreich, aus dem Ostteil Deutschland.',
     els:[ev(mk(750,860)(814),75,108,'814 †','text'),ev(mk(750,860)(843),75,40,'843 TEILUNG','purple'),
      tbox(15,250,140,'WESTFRANKEN','→ Frankreich','orange'),tbox(170,250,140,'MITTELREICH','Lothringen, Italien','purple'),tbox(325,250,140,'OSTFRANKEN','→ Deutschland','red')]}
   ],
@@ -604,15 +633,15 @@ const LESSONS=[
  {id:'leben-ma',area:'ma',title:'Burg, Kloster, Stadt',sub:'Leben im Mittelalter',
   lead:'Wo lebten die Menschen im Mittelalter? Drei Orte prägten diese Zeit: die Burg, das Kloster und die Stadt.',
   steps:[
-   {dur:7500,text:'Die Burg war Wohnsitz und Festung eines Adligen. Dicke Mauern, ein hoher Turm, der Bergfried, und ein Graben schützten vor Angreifern.',
+   {text:'Die Burg war Wohnsitz und Festung eines Adligen. Dicke Mauern, ein hoher Turm, der Bergfried, und ein Graben schützten vor Angreifern.',
     els:[ico('cas',60,44,'purple'),tbox(15,116,140,'BURG','Wohnsitz und Festung des Adels: Mauern, Turm, Graben','purple',104)]},
-   {dur:8000,text:'Im Kloster lebten Mönche oder Nonnen nach festen Regeln: „Bete und arbeite“. Sie schrieben Bücher ab, pflegten Kranke und betrieben Schulen.',
+   {text:'Im Kloster lebten Mönche oder Nonnen nach festen Regeln: „Bete und arbeite“. Sie schrieben Bücher ab, pflegten Kranke und betrieben Schulen.',
     els:[ico('church',210,44,'blue'),tbox(170,116,140,'KLOSTER','Mönche und Nonnen beten, arbeiten und schreiben Bücher ab','blue',104)]},
-   {dur:7500,text:'Ab dem 12. Jahrhundert entstanden viele neue Städte. Dort lebten Handwerker und Kaufleute. Es gab einen Markt und eine Stadtmauer.',
+   {text:'Ab dem 12. Jahrhundert entstanden viele neue Städte. Dort lebten Handwerker und Kaufleute. Es gab einen Markt und eine Stadtmauer.',
     els:[ico('house',362,44,'orange'),tbox(325,116,140,'STADT','Handwerker und Kaufleute, Markt, Stadtmauer','orange',104)]},
-   {dur:8000,text:'„Stadtluft macht frei“: Ein unfreier Bauer, der ein Jahr und einen Tag in einer Stadt lebte, ohne dass sein Herr ihn zurückholte, war frei.',
+   {text:'„Stadtluft macht frei“: Ein unfreier Bauer, der ein Jahr und einen Tag in einer Stadt lebte, ohne dass sein Herr ihn zurückholte, war frei.',
     els:[tbox(15,234,450,'STADTLUFT MACHT FREI','Wer ein Jahr und einen Tag in der Stadt lebte, war kein Unfreier mehr.','green')]},
-   {dur:7000,text:'Handwerker schlossen sich in Zünften zusammen, Kaufleute in Gilden. Die Zünfte legten Preise, Qualität und die Ausbildung fest.',
+   {text:'Handwerker schlossen sich in Zünften zusammen, Kaufleute in Gilden. Die Zünfte legten Preise, Qualität und die Ausbildung fest.',
     els:[tbox(15,318,450,'ZÜNFTE: VEREINE DER HANDWERKER','','gold')]}
   ],
   merk:'Burg = Adel, Kloster = Geistliche, Stadt = Bürger. Stadtluft macht frei.',
@@ -621,55 +650,81 @@ const LESSONS=[
    bedeutung:'In den Städten entstand ein neuer Stand: das Bürgertum. Es wurde durch Handel reich und selbstbewusst.',
    tipp:'Viele Städte erkennst du heute noch an alten Stadtmauern, Marktplätzen und Namen wie „Burg“ oder „Münster“.'},
   quiz:[
-   {q:'Wer lebte auf einer Burg?',a:['Ein Adliger mit seiner Familie','Mönche','Händler','Der Papst'],why:'Burgen waren Wohnsitz und Festung des Adels.'},
-   {q:'Was bedeutet „Stadtluft macht frei“?',a:['Ein Unfreier wurde nach einem Jahr und einem Tag in der Stadt frei','In der Stadt war die Luft sauberer','In der Stadt musste man keine Steuern zahlen','Jeder durfte in der Stadt König werden'],why:'Holte der Herr ihn nicht zurück, war der Bauer nach einem Jahr und einem Tag frei.'},
-   {q:'Was war eine Zunft?',a:['Ein Zusammenschluss von Handwerkern','Ein Teil der Burg','Ein Gebet im Kloster','Eine Steuer des Königs'],why:'Zünfte regelten Preise, Qualität und Ausbildung im Handwerk.'},
+   {q:'Wer lebte auf einer Burg?',a:['Ein Adliger mit seiner Familie','Mönche nach strengen Regeln','Kaufleute und reiche Händler aus der Stadt','Der Papst mit seinen Bischöfen'],why:'Burgen waren Wohnsitz und Festung des Adels.'},
+   {q:'Was bedeutet „Stadtluft macht frei“?',a:['Ein Unfreier wurde nach einem Jahr und einem Tag in der Stadt frei','In der Stadt war die Luft viel sauberer als auf dem Dorf','In der Stadt musste niemand Steuern oder Zölle zahlen','Jeder Bürger durfte in der Stadt zum König gewählt werden'],why:'Holte der Herr ihn nicht zurück, war der Bauer nach einem Jahr und einem Tag frei.'},
+   {q:'Was war eine Zunft?',a:['Ein Zusammenschluss von Handwerkern','Der höchste Turm einer Burg','Ein tägliches Gebet der Mönche im Kloster','Eine Steuer für den König'],why:'Zünfte regelten Preise, Qualität und Ausbildung im Handwerk.'},
    {q:'Nach welcher Regel lebten Mönche?',a:['Bete und arbeite','Kämpfe und herrsche','Handle und verdiene','Reise und entdecke'],why:'„Ora et labora“ – bete und arbeite.'}
   ]},
 
  {id:'kreuzzuege',area:'ma',title:'Kreuzzüge',sub:'Krieg um Jerusalem',
   lead:'Fast 200 Jahre lang zogen Heere aus Europa in den Nahen Osten. Ihr Ziel: Jerusalem, die heilige Stadt.',
   steps:[
-   {dur:8000,text:'1095 rief Papst Urban II. die Christen auf, Jerusalem zu erobern. Die Stadt war für Christen, Juden und Muslime heilig und stand unter muslimischer Herrschaft.',
+   {text:'1095 rief Papst Urban II. die Christen auf, Jerusalem zu erobern. Die Stadt war für Christen, Juden und Muslime heilig und stand unter muslimischer Herrschaft.',
     els:[`<path class="c-blue" opacity=".22" d="M55 190a175 48 0 1 0 350 0a175 48 0 1 0-350 0"/>`+txt(200,194,'MITTELMEER','ts f-blue'),pill(110,60,'EUROPA','text'),
      axis(322,22,462),ev(mk(1080,1300)(1095),322,296,'1095 AUFRUF','gold','start',30)]},
-   {dur:8000,text:'Tausende Ritter, aber auch Bauern zogen los. Sie hofften auf Vergebung ihrer Sünden, auf Abenteuer oder auf Reichtum. Ihr Weg führte über Konstantinopel.',
-    els:[dot(330,110,'purple')+txt(330,96,'KONSTANTINOPEL','ts f-purple'),
+   {text:'Tausende Ritter, aber auch Bauern zogen los. Sie hofften auf Vergebung ihrer Sünden, auf Abenteuer oder auf Reichtum. Ihr Weg führte über Konstantinopel.',
+    els:[dot(330,110,'purple')+txt(344,106,'KONSTANTINOPEL','ts f-purple','start'),
      `<path class="s-red" stroke-width="2.5" stroke-dasharray="6 4" fill="none" d="M110 76Q300 40 330 110Q370 168 402 190"/>`+arr(398,186,422,208,'red')]},
-   {dur:8000,text:'1099 eroberten die Kreuzfahrer Jerusalem. Dabei töteten sie einen großen Teil der Bewohner, Muslime wie Juden.',
+   {text:'1099 eroberten die Kreuzfahrer Jerusalem. Dabei töteten sie einen großen Teil der Bewohner, Muslime wie Juden.',
     els:[dot(430,214,'red',6)+pill(470,246,'JERUSALEM','red','end')+txt(470,272,'heilig für drei Religionen','ts','end'),ev(mk(1080,1300)(1099),322,350,'1099 JERUSALEM','red','start',30)]},
-   {dur:8000,text:'Es folgten viele weitere Kreuzzüge, doch die Christen konnten das Heilige Land nicht halten. 1291 fiel mit Akkon die letzte Stadt der Kreuzfahrer.',
+   {text:'Es folgten viele weitere Kreuzzüge, doch die Christen konnten das Heilige Land nicht halten. 1291 fiel mit Akkon die letzte Stadt der Kreuzfahrer.',
     els:[ev(mk(1080,1300)(1291),322,296,'1291 AKKON FÄLLT','purple','end',470)]},
-   {dur:8000,text:'Die Folgen: Es entstand Hass zwischen den Religionen, auch Juden in Europa wurden verfolgt. Gleichzeitig wuchs der Handel, und Europa lernte vom Wissen der arabischen Welt.',
-    els:[pill(240,24,'FOLGEN: HASS – ABER AUCH HANDEL UND WISSEN','orange')]}
+   {text:'Die Folgen: Es entstand Hass zwischen den Religionen, auch Juden in Europa wurden verfolgt. Gleichzeitig wuchs der Handel mit dem Orient, zum Beispiel über Venedig und Genua.',
+    els:[pill(240,24,'FOLGEN: HASS – ABER AUCH MEHR HANDEL','orange')]}
   ],
-  merk:'Kreuzzüge 1096–1291: Kriegszüge nach Jerusalem. Sie brachten Gewalt, aber auch Handel und neues Wissen.',
+  merk:'Kreuzzüge 1096–1291: Kriegszüge nach Jerusalem. Sie brachten Gewalt, aber auch mehr Handel mit dem Orient.',
   box:{was:'Die Kreuzzüge waren Kriegszüge christlicher Heere ins Heilige Land zwischen 1096 und 1291.',
    erkennen:['Aufruf von Papst Urban II. 1095','Ziel: Jerusalem','1099 Eroberung mit vielen Toten','1291 Ende mit dem Fall von Akkon'],
-   bedeutung:'Europa lernte arabische Zahlen, Medizin, Gewürze und Seide kennen. Gleichzeitig vergifteten die Kreuzzüge das Verhältnis zwischen den Religionen für lange Zeit.',
-   tipp:'Die Ziffern 0 bis 9, die wir heute benutzen, kamen über die arabische Welt nach Europa.'},
+   bedeutung:'Der Handel mit Gewürzen, Zucker und Seide aus dem Orient nahm zu. Gleichzeitig vergifteten die Kreuzzüge das Verhältnis zwischen den Religionen für lange Zeit.',
+   tipp:'Unsere Ziffern 0 bis 9 stammen aus Indien. Arabische Gelehrte gaben sie weiter – nach Europa kamen sie vor allem über Spanien und Italien, nicht durch die Kreuzzüge.'},
   quiz:[
    {q:'Wer rief 1095 zum Kreuzzug auf?',a:['Papst Urban II.','Karl der Große','Kaiser Augustus','Martin Luther'],why:'Papst Urban II. rief 1095 zur Eroberung Jerusalems auf.'},
    {q:'Was war das Ziel der Kreuzzüge?',a:['Jerusalem','Rom','Konstantinopel','Aachen'],why:'Die Kreuzfahrer wollten Jerusalem unter christliche Herrschaft bringen.'},
    {q:'Rechne: Von 1095 bis 1291 – wie viele Jahre sind das?',a:['196 Jahre','96 Jahre','206 Jahre','186 Jahre'],why:'1291 − 1095 = 196 Jahre.'},
-   {q:'Welche positive Folge hatten die Kontakte zur arabischen Welt?',a:['Europa lernte neues Wissen, z. B. die arabischen Ziffern','Es gab keine Kriege mehr','Alle Menschen wurden frei','Der Buchdruck wurde erfunden'],why:'Handel und Wissen kamen nach Europa – etwa Zahlen, Medizin und Gewürze.'}
+   {q:'Welche Folge hatten die Kreuzzüge für die Wirtschaft?',a:['Der Handel mit dem Orient nahm zu','Der Handel im Mittelmeer endete ganz','In Europa wurde das Geld abgeschafft','Alle Bauern wurden zu Kaufleuten'],why:'Vor allem Städte wie Venedig und Genua verdienten am Handel mit Gewürzen und Seide.'}
   ]}
 ,
+
+ {id:'pest',area:'ma',title:'Die Pest',sub:'Der Schwarze Tod 1347–1352',
+  lead:'Mitte des 14. Jahrhunderts brach die schlimmste Seuche des Mittelalters aus. Die Menschen nannten sie später den „Schwarzen Tod“.',
+  steps:[
+   {text:'1347 kam die Pest mit Handelsschiffen aus dem Schwarzen Meer nach Italien. Von den Häfen aus breitete sie sich über die Handelswege in fast ganz Europa aus.',
+    els:[axis(75),ev(mk(1345,1354)(1347),75,40,'1347 ITALIEN','gold'),ev(mk(1345,1354)(1349),75,108,'1349 DEUTSCHLAND','orange'),ev(mk(1345,1354)(1352),75,40,'1352 RUSSLAND','red','end',470)]},
+   {text:'Die Pest ist eine Bakterienkrankheit. Sie wird vor allem durch Flöhe von Ratten übertragen, eine Form auch durch Husten. Das wusste damals niemand – es gab kein Heilmittel.',
+    els:[tbox(20,140,210,'URSACHE','Bakterien, übertragen durch Flöhe und Husten','green',72)]},
+   {text:'In nur etwa fünf Jahren starb rund ein Drittel der Menschen in Europa. Ganze Dörfer standen leer, Felder blieben unbestellt.',
+    els:[Array.from({length:12},(_,i)=>{const x=36+i*37,c=i%3===2?'red':'mute';return `<circle class="f-${c}" cx="${x}" cy="242" r="7"/><path class="f-${c}" d="M${x-10} 276q0-22 10-22t10 22z"/>`}).join('')+txt(240,298,'rund ein Drittel der Menschen starb (rot)','ts f-red')]},
+   {text:'Viele suchten Schuldige. Man behauptete ohne jeden Beweis, Juden hätten Brunnen vergiftet. In vielen Städten wurden jüdische Gemeinden überfallen und ermordet.',
+    els:[tbox(250,140,210,'SÜNDENBÖCKE','Juden wurden grundlos beschuldigt und ermordet','red',72)]},
+   {text:'Nach der Pest fehlten überall Arbeitskräfte. Handwerker und Bauern konnten in manchen Gegenden höhere Löhne und bessere Bedingungen verlangen.',
+    els:[tbox(20,310,440,'FOLGEN','leere Dörfer, wenige Arbeitskräfte, höhere Löhne','gold')]}
+  ],
+  merk:'1347–1352: Die Pest tötet rund ein Drittel der Menschen in Europa. Juden werden zu Unrecht beschuldigt und verfolgt.',
+  box:{was:'Die Pest war eine Seuche, die Europa ab 1347 überrollte. Sie kehrte danach über Jahrhunderte immer wieder zurück.',
+   erkennen:['Ausbreitung über Häfen und Handelswege','Beulen am Körper, hohes Fieber','kein Wissen über Bakterien','Verfolgung jüdischer Gemeinden'],
+   bedeutung:'Die Pest veränderte Wirtschaft und Gesellschaft. Sie zeigt auch, wie schnell Menschen in einer Krise Unschuldige zu Sündenböcken machen.',
+   tipp:'Das Wort „Quarantäne“ kommt vom italienischen „quaranta“ (vierzig): So viele Tage mussten Schiffe später vor dem Hafen warten.'},
+  quiz:[
+   {q:'Wie kam die Pest 1347 nach Italien?',a:['Mit Handelsschiffen','Mit den Kreuzrittern aus Jerusalem','Mit römischen Soldaten','Mit der ersten Eisenbahn'],why:'Schiffe brachten sie aus dem Schwarzmeerraum in die Häfen.'},
+   {q:'Wie viele Menschen in Europa starben etwa an der Pest?',a:['rund ein Drittel','rund ein Zehntel','fast alle','rund ein Hundertstel'],why:'In etwa fünf Jahren starb rund ein Drittel der Bevölkerung.'},
+   {q:'Wen machte man damals zu Unrecht verantwortlich?',a:['Die Juden','Die Kaufleute aus Venedig','Die Mönche in den Klöstern','Die Ritter'],why:'Die Behauptung der Brunnenvergiftung war erfunden, führte aber zu Morden an Juden.'},
+   {q:'Was war eine Folge der Pest?',a:['Es fehlten Arbeitskräfte','Die Städte wuchsen sofort stark','Das Lehnswesen entstand','Der Limes wurde gebaut'],why:'Weil so viele Menschen gestorben waren, war Arbeitskraft knapp und wertvoll.'}
+  ]},
  /* ---------- Bereich 4: Frühe Neuzeit & Revolutionen ---------- */
  {id:'buchdruck',area:'nz',title:'Buchdruck & Entdeckungen',sub:'Gutenberg und Kolumbus',
   lead:'Um 1500 veränderte sich die Welt rasant: Bücher wurden billig, und Seefahrer entdeckten neue Wege über die Ozeane.',
   steps:[
-   {dur:7000,text:'Vor dem Buchdruck musste jedes Buch mit der Hand abgeschrieben werden, meist von Mönchen. Das dauerte oft Monate, Bücher waren sehr teuer.',
+   {text:'Vor dem Buchdruck musste jedes Buch mit der Hand abgeschrieben werden, meist von Mönchen. Das dauerte oft Monate, Bücher waren sehr teuer.',
     els:[pill(240,22,'UM 1450: BUCHDRUCK IN MAINZ','orange'),tbox(20,40,210,'VORHER','Mönche schreiben jedes Buch von Hand ab – oft monatelang.','mute',88)]},
-   {dur:8000,text:'Um 1450 erfand Johannes Gutenberg in Mainz den Buchdruck mit beweglichen Buchstaben aus Metall. Nun konnte man viele gleiche Bücher schnell herstellen.',
+   {text:'Um 1450 entwickelte Johannes Gutenberg in Mainz den Druck mit beweglichen Metallbuchstaben – neu in Europa, in China und Korea gab es Ähnliches schon früher. Nun konnte man viele gleiche Bücher schnell herstellen.',
     els:[arr(232,84,248,84,'orange')+tbox(250,40,210,'GUTENBERG','bewegliche Lettern: viele gleiche Bücher in kurzer Zeit','orange',88)]},
-   {dur:8000,text:'Europäer suchten einen Seeweg nach Indien, um an Gewürze zu kommen. Christoph Kolumbus segelte 1492 nach Westen – und erreichte Amerika, ohne es zu wissen.',
+   {text:'Europäer suchten einen Seeweg nach Indien, um an Gewürze zu kommen. Christoph Kolumbus segelte 1492 nach Westen – und erreichte Amerika, ohne es zu wissen.',
     els:[`<path class="c-green" opacity=".3" d="M60 165C110 160 125 200 105 235C95 255 120 280 100 330C80 340 60 300 70 260C40 230 30 190 60 165z"/><path class="c-text" opacity=".18" d="M300 165L370 160L385 195L340 210L305 205z"/><path class="c-text" opacity=".18" d="M305 218L385 215L395 260L360 330L335 330L315 270z"/>`+
-      txt(78,250,'AMERIKA','ts f-green')+txt(342,190,'EUROPA','ts')+txt(352,272,'AFRIKA','ts'),
+      txt(78,356,'AMERIKA','ts f-green')+txt(342,190,'EUROPA','ts')+txt(352,272,'AFRIKA','ts'),
      `<path class="s-gold" stroke-width="2.5" stroke-dasharray="6 4" fill="none" d="M305 200Q215 172 140 226"/>`+arr(146,220,126,236,'gold')+pill(215,150,'1492 KOLUMBUS','gold')]},
-   {dur:7500,text:'1498 erreichte der Portugiese Vasco da Gama Indien, indem er um ganz Afrika herumsegelte. Der Seeweg nach Indien war gefunden.',
+   {text:'1498 erreichte der Portugiese Vasco da Gama Indien, indem er um ganz Afrika herumsegelte. Der Seeweg nach Indien war gefunden.',
     els:[`<path class="s-blue" stroke-width="2.5" stroke-dasharray="6 4" fill="none" d="M300 214Q270 330 330 346Q420 352 430 300"/>`+arr(431,306,436,284,'blue')+pill(470,262,'INDIEN','blue','end')+pill(190,352,'1498 DA GAMA','blue')]},
-   {dur:8000,text:'Die Folgen waren gewaltig: Europäer eroberten Kolonien in Amerika. Die Ureinwohner wurden unterworfen, viele starben an Gewalt und eingeschleppten Krankheiten.',
+   {text:'Die Folgen waren gewaltig: Europäer eroberten Kolonien in Amerika. Die Ureinwohner wurden unterworfen, viele starben an Gewalt und eingeschleppten Krankheiten.',
     els:[tbox(145,250,125,'KOLONIEN','Eroberung, Ausbeutung','red')]}
   ],
   merk:'Um 1450 Buchdruck (Gutenberg), 1492 Kolumbus erreicht Amerika, 1498 Seeweg nach Indien.',
@@ -678,25 +733,25 @@ const LESSONS=[
    bedeutung:'Ohne den Buchdruck hätte sich zum Beispiel die Reformation nicht so schnell ausgebreitet. Die Entdeckungen brachten Reichtum nach Europa – und großes Leid über die Ureinwohner Amerikas.',
    tipp:'Viele sehen 1492 als Beginn der Neuzeit. Kolumbus glaubte bis zu seinem Tod, in Asien gewesen zu sein.'},
   quiz:[
-   {q:'Wer erfand um 1450 den Buchdruck mit beweglichen Lettern?',a:['Johannes Gutenberg','Martin Luther','Christoph Kolumbus','Karl der Große'],why:'Johannes Gutenberg aus Mainz.'},
-   {q:'Was wollte Kolumbus eigentlich finden?',a:['Einen Seeweg nach Indien','Den Nordpol','Gold in Afrika','Jerusalem'],why:'Er wollte nach Westen segelnd Indien erreichen – und kam in Amerika an.'},
+   {q:'Wer führte um 1450 in Europa den Buchdruck mit beweglichen Lettern ein?',a:['Johannes Gutenberg','Martin Luther','Christoph Kolumbus','Karl der Große'],why:'Johannes Gutenberg aus Mainz.'},
+   {q:'Was wollte Kolumbus eigentlich finden?',a:['Einen Seeweg nach Indien','Einen neuen Weg zum Nordpol','Goldminen im Inneren von Afrika','Eine Seeroute nach Jerusalem'],why:'Er wollte nach Westen segelnd Indien erreichen – und kam in Amerika an.'},
    {q:'Wann erreichte Kolumbus Amerika?',a:['1492','1517','1450','1498'],why:'1492 landete Kolumbus auf einer Insel in der Karibik.'},
-   {q:'Was zeigt diese vereinfachte Karte?',pic:{l:'buchdruck',s:3},a:['Die Fahrten von Kolumbus und Vasco da Gama','Die Kreuzzüge','Die Völkerwanderung','Den Limes'],why:'Gelb: Kolumbus nach Amerika. Blau: Vasco da Gama um Afrika nach Indien.'}
+   {q:'Was zeigt diese vereinfachte Karte?',pic:{l:'buchdruck',s:3,x:{'1492 KOLUMBUS':'1492: ?','1498 DA GAMA':'1498: ?','UM 1450: BUCHDRUCK IN MAINZ':'UM 1500'}},a:['Die Fahrten von Kolumbus und Vasco da Gama','Die Kreuzzüge von Europa nach Jerusalem','Die Völkerwanderung der Germanen und Hunnen','Den Verlauf der römischen Grenze'],why:'Gelb: Kolumbus nach Amerika. Blau: Vasco da Gama um Afrika nach Indien.'}
   ]},
 
  {id:'reformation',area:'nz',title:'Reformation 1517',sub:'Luther und die Spaltung der Kirche',
   lead:'Ein Mönch aus Wittenberg kritisierte die mächtige Kirche – und spaltete damit die Christen in Europa.',
   steps:[
-   {dur:8000,text:'Die Kirche verkaufte Ablassbriefe: Gegen Geld sollten Strafen für Sünden erlassen werden. Mit dem Geld wurde unter anderem der Petersdom in Rom gebaut.',
+   {text:'Die Kirche verkaufte Ablassbriefe: Gegen Geld sollten Strafen für Sünden erlassen werden. Mit dem Geld wurde unter anderem der Petersdom in Rom gebaut.',
     els:[axis(75),tbox(20,140,210,'ABLASSHANDEL','Gegen Geld sollten Sündenstrafen erlassen werden.','red',88)]},
-   {dur:8000,text:'1517 veröffentlichte der Mönch und Professor Martin Luther in Wittenberg 95 Thesen gegen den Ablass. Seine Überzeugung: Nur Gottes Gnade und die Bibel zählen.',
+   {text:'1517 veröffentlichte der Mönch und Professor Martin Luther in Wittenberg 95 Thesen gegen den Ablass. Seine Überzeugung: Nur Gottes Gnade und die Bibel zählen.',
     els:[ev(mk(1510,1560)(1517),75,40,'1517 THESEN','gold'),arr(232,184,248,184,'text')+tbox(250,140,210,'LUTHER','95 Thesen: Nur Gottes Gnade und die Bibel zählen.','gold',88)]},
-   {dur:8500,text:'1521 sollte Luther auf dem Reichstag in Worms widerrufen. Er weigerte sich und wurde geächtet. Auf der Wartburg übersetzte er das Neue Testament ins Deutsche.',
+   {text:'1521 sollte Luther auf dem Reichstag in Worms widerrufen. Er weigerte sich und wurde geächtet. Auf der Wartburg übersetzte er das Neue Testament ins Deutsche.',
     els:[ev(mk(1510,1560)(1521),75,108,'1521 WORMS','blue','start',118)]},
-   {dur:8000,text:'Die Kirche spaltete sich: Wer beim Papst blieb, war katholisch. Die Anhänger Luthers nannte man Protestanten oder Evangelische.',
+   {text:'Die Kirche spaltete sich: Wer beim Papst blieb, war katholisch. Die Anhänger Luthers nannte man Protestanten oder Evangelische.',
     els:[arr(330,230,140,262,'text')+arr(355,230,355,262,'text')+tbox(20,264,210,'KATHOLISCH','Papst als Oberhaupt','blue'),tbox(250,264,210,'EVANGELISCH','Bibel auf Deutsch, kein Papst','green')]},
-   {dur:8000,text:'Nach Kriegen einigte man sich 1555 im Augsburger Religionsfrieden: Der Landesherr bestimmte die Religion seiner Untertanen – „Wessen Land, dessen Religion“.',
-    els:[ev(mk(1510,1560)(1555),75,40,'1555 AUGSBURG','purple'),pill(240,346,'WESSEN LAND, DESSEN RELIGION','purple')]}
+   {text:'Nach Kriegen einigte man sich 1555 im Augsburger Religionsfrieden: Der Landesherr bestimmte die Religion seiner Untertanen – „Wessen Land, dessen Religion“.',
+    els:[ev(mk(1510,1560)(1555),75,40,'1555 AUGSBURG','purple'),pill(240,354,'WESSEN LAND, DESSEN RELIGION','purple')]}
   ],
   merk:'1517 Luthers 95 Thesen → Spaltung in katholisch und evangelisch → 1555 Augsburger Religionsfrieden.',
   box:{was:'Die Reformation war eine Bewegung zur Erneuerung der Kirche, die 1517 mit Martin Luther begann und zur Spaltung der Kirche führte.',
@@ -706,22 +761,48 @@ const LESSONS=[
   quiz:[
    {q:'Was kritisierte Martin Luther vor allem?',a:['Den Ablasshandel','Den Buchdruck','Die Kreuzzüge','Den Kaiser'],why:'Luther lehnte es ab, dass man sich mit Geld von Sündenstrafen freikaufen konnte.'},
    {q:'In welchem Jahr veröffentlichte Luther seine 95 Thesen?',a:['1517','1492','1555','1648'],why:'1517 in Wittenberg – Beginn der Reformation.'},
-   {q:'Was bedeutet „Wessen Land, dessen Religion“?',a:['Der Landesherr bestimmt die Religion seiner Untertanen','Jeder darf frei glauben','Der Papst bestimmt alles','Nur Bauern dürfen evangelisch sein'],why:'So regelte es der Augsburger Religionsfrieden 1555.'},
-   {q:'Was tat Luther auf der Wartburg?',a:['Er übersetzte das Neue Testament ins Deutsche','Er wurde zum Kaiser gekrönt','Er gründete eine Stadt','Er baute den Petersdom'],why:'Versteckt auf der Wartburg übersetzte er das Neue Testament.'}
+   {q:'Was bedeutet „Wessen Land, dessen Religion“?',a:['Der Landesherr bestimmt die Religion seiner Untertanen','Jeder Mensch darf frei wählen, was er glaubt','Der Papst bestimmt die Religion in allen Ländern','Nur wer Land besitzt, darf evangelisch werden'],why:'So regelte es der Augsburger Religionsfrieden 1555.'},
+   {q:'Was tat Luther auf der Wartburg?',a:['Er übersetzte das Neue Testament ins Deutsche','Er ließ sich dort zum Kaiser krönen und herrschte','Er plante den Bau des Petersdoms','Er schrieb die 95 Thesen gegen den Ablass'],why:'Versteckt auf der Wartburg übersetzte er das Neue Testament.'}
+  ]},
+
+ {id:'dreissig',area:'nz',title:'Dreißigjähriger Krieg',sub:'1618–1648',
+  lead:'Aus einem Streit um Religion wurde ein Krieg um die Macht in Europa. Er verwüstete Deutschland 30 Jahre lang.',
+  steps:[
+   {text:'1618 warfen protestantische Adlige in Prag zwei kaiserliche Statthalter und einen Schreiber aus dem Fenster. Sie überlebten – doch dieser Prager Fenstersturz löste den Krieg aus.',
+    els:[axis(75),ev(mk(1615,1652)(1618),75,40,'1618 PRAGER FENSTERSTURZ','gold','start',20)]},
+   {text:'Zuerst kämpften katholische gegen protestantische Fürsten. Auf der einen Seite stand der Kaiser mit der Katholischen Liga, auf der anderen die Protestanten.',
+    els:[tbox(20,130,210,'KATHOLISCH','Kaiser und Katholische Liga','blue',72),tbox(250,130,210,'EVANGELISCH','protestantische Fürsten','green',72),arr(232,160,248,160,'red')+arr(248,174,232,174,'red')]},
+   {text:'Bald griffen andere Länder ein: Dänemark, Schweden und Frankreich. Das katholische Frankreich half sogar den Protestanten. Es ging nun vor allem um Macht.',
+    els:[pill(240,226,'DÄNEMARK · SCHWEDEN · FRANKREICH GREIFEN EIN','orange')]},
+   {text:'Am meisten litten die einfachen Menschen. Söldner plünderten Dörfer, dazu kamen Hunger und Seuchen. In manchen Gegenden starb mehr als die Hälfte der Menschen.',
+    els:[tbox(20,250,440,'KRIEG, HUNGER, SEUCHEN','Söldner plündern – ganze Landstriche werden leer.','red')]},
+   {text:'1648 beendete der Westfälische Frieden den Krieg. Er wurde in Münster und Osnabrück ausgehandelt. Katholiken, Lutheraner und Reformierte waren nun rechtlich anerkannt.',
+    els:[ev(mk(1615,1652)(1648),75,40,'1648 FRIEDEN','purple','end',470),tbox(20,312,440,'WESTFÄLISCHER FRIEDE','verhandelt in Münster und Osnabrück','purple',56)]}
+  ],
+  merk:'1618 Prager Fenstersturz, 1648 Westfälischer Friede: erst Religionskrieg, dann Kampf um die Macht in Europa.',
+  box:{was:'Der Dreißigjährige Krieg (1618–1648) war eine Reihe von Kriegen, die vor allem auf deutschem Boden geführt wurden.',
+   erkennen:['Beginn: Prager Fenstersturz 1618','Katholiken gegen Protestanten','Eingreifen von Schweden und Frankreich','Ende: Westfälischer Friede 1648'],
+   bedeutung:'Der Westfälische Friede zeigte, dass man einen großen Krieg durch Verhandlungen beenden kann. Die deutschen Fürsten wurden mächtiger, der Kaiser schwächer.',
+   tipp:'Die Dauer steckt im Namen: 1618 + 30 = 1648.'},
+  quiz:[
+   {q:'Womit begann der Dreißigjährige Krieg?',a:['Mit dem Prager Fenstersturz','Mit dem Sturm auf die Bastille','Mit Luthers 95 Thesen','Mit dem Attentat von Sarajevo'],why:'1618 wurden in Prag kaiserliche Beamte aus dem Fenster geworfen.'},
+   {q:'Welcher Vertrag beendete den Krieg?',a:['Der Westfälische Friede','Der Vertrag von Verdun','Der Versailler Vertrag','Der Augsburger Religionsfriede'],why:'1648, ausgehandelt in Münster und Osnabrück.'},
+   {q:'Rechne: In welchem Jahr endete der Krieg, der 1618 begann und 30 Jahre dauerte?',a:['1648','1638','1658','1630'],why:'1618 + 30 = 1648.'},
+   {q:'Warum half das katholische Frankreich den Protestanten?',a:['Es wollte die Macht des Kaisers schwächen','Es war inzwischen evangelisch geworden','Es wollte Prag als Hauptstadt','Es hatte keine eigenen Soldaten'],why:'Es ging nicht mehr nur um Religion, sondern um die Macht in Europa.'}
   ]},
 
  {id:'absolutismus',area:'nz',title:'Absolutismus',sub:'Der Sonnenkönig',
   lead:'Im 17. Jahrhundert regierten viele Könige mit unbeschränkter Macht. Das Vorbild war Ludwig XIV. von Frankreich.',
   steps:[
-   {dur:8000,text:'Ludwig XIV. regierte Frankreich von 1643 bis 1715. Er nannte sich Sonnenkönig: Wie sich alles um die Sonne dreht, sollte sich alles um ihn drehen.',
-    els:[pill(240,22,'„DER STAAT BIN ICH“','gold'),tbox(160,150,160,'LUDWIG XIV.','König 1643–1715','gold')]},
-   {dur:8000,text:'In Versailles ließ er ein riesiges Schloss bauen. Die Adligen mussten an seinem Hof leben – so konnte er sie kontrollieren.',
+   {text:'Ludwig XIV. regierte Frankreich von 1643 bis 1715. Man nannte ihn Sonnenkönig: Alles sollte sich um ihn drehen. Der Satz „Der Staat bin ich“ wird ihm zugeschrieben, belegt ist er nicht.',
+    els:[pill(240,22,'„DER STAAT BIN ICH“ (ZUGESCHRIEBEN)','gold'),tbox(160,150,160,'LUDWIG XIV.','König 1643–1715','gold')]},
+   {text:'In Versailles ließ er ein riesiges Schloss bauen. Die Adligen mussten an seinem Hof leben – so konnte er sie kontrollieren.',
     els:[arr(170,148,150,118,'purple')+tbox(20,40,180,'VERSAILLES','prächtiges Schloss, Adel am Hof','purple',72)]},
-   {dur:7500,text:'Ludwig schuf ein stehendes Heer: Soldaten, die immer im Dienst waren, auch im Frieden. Damit führte er viele Kriege.',
+   {text:'Ludwig schuf ein stehendes Heer: Soldaten, die immer im Dienst waren, auch im Frieden. Damit führte er viele Kriege.',
     els:[arr(310,148,330,118,'red')+tbox(280,40,180,'HEER','stehendes Heer, immer bereit','red',72)]},
-   {dur:7500,text:'Beamte, die nur dem König gehorchten, setzten seine Befehle im ganzen Land durch und trieben die Steuern ein.',
+   {text:'Beamte, die nur dem König gehorchten, setzten seine Befehle im ganzen Land durch und trieben die Steuern ein.',
     els:[arr(170,208,150,244,'blue')+tbox(20,246,180,'BEAMTE','setzen Befehle im Land durch','blue',88)]},
-   {dur:8500,text:'Um das teure Leben am Hof und die Kriege zu bezahlen, sollte Frankreich viele Waren ausführen und wenig einführen. Diese Wirtschaftspolitik heißt Merkantilismus.',
+   {text:'Um das teure Leben am Hof und die Kriege zu bezahlen, sollte Frankreich viele Waren ausführen und wenig einführen. Diese Wirtschaftspolitik heißt Merkantilismus.',
     els:[arr(310,208,330,244,'green')+tbox(280,246,180,'WIRTSCHAFT','Merkantilismus: viel ausführen, wenig einführen','green',88)]}
   ],
   merk:'Absolutismus: Der König hat alle Macht. Stützen: Hof, Heer, Beamte und Merkantilismus.',
@@ -731,26 +812,52 @@ const LESSONS=[
    tipp:'„Absolut“ kommt von lateinisch „legibus absolutus“ – von den Gesetzen losgelöst.'},
   quiz:[
    {q:'Wie nannte sich Ludwig XIV.?',a:['Sonnenkönig','Löwenherz','Der Große','Erster Bürger'],why:'Alles sollte sich um ihn drehen – wie um die Sonne.'},
-   {q:'Warum mussten Adlige in Versailles leben?',a:['Damit der König sie kontrollieren konnte','Weil ihre Burgen abgerissen wurden','Weil es dort billiger war','Weil sie dort arbeiten mussten'],why:'Am Hof standen sie unter Aufsicht und konnten sich nicht gegen den König verbünden.'},
-   {q:'Was bedeutet Merkantilismus?',a:['Viele Waren ausführen, wenig einführen','Alle Steuern abschaffen','Nur mit Gold bezahlen','Den Handel verbieten'],why:'So sollte möglichst viel Geld ins Land fließen.'},
-   {q:'Was zeigt dieses Schaubild?',pic:{l:'absolutismus',s:4},a:['Die Stützen der Macht im Absolutismus','Die Ständegesellschaft','Die Reformation','Die Weimarer Republik'],why:'Hof, Heer, Beamte und Wirtschaft stützten die Macht des Königs.'}
+   {q:'Warum mussten Adlige in Versailles leben?',a:['Damit der König sie kontrollieren konnte','Weil ihre alten Burgen abgerissen wurden','Weil das Leben dort viel billiger war','Weil sie dort auf den Feldern arbeiteten'],why:'Am Hof standen sie unter Aufsicht und konnten sich nicht gegen den König verbünden.'},
+   {q:'Was bedeutet Merkantilismus?',a:['Viele Waren ausführen, wenig einführen','Alle Steuern für Händler abschaffen','Waren nur mit Gold bezahlen','Den Handel mit Nachbarn verbieten'],why:'So sollte möglichst viel Geld ins Land fließen.'},
+   {q:'Was zeigt dieses Schaubild?',pic:{l:'absolutismus',s:4},a:['Die Stützen der Macht im Absolutismus','Die Einteilung der Menschen in Stände','Die Folgen der Reformation in Deutschland','Die Ämter der Römischen Republik'],why:'Hof, Heer, Beamte und Wirtschaft stützten die Macht des Königs.'}
+  ]},
+
+ {id:'aufklaerung',area:'nz',title:'Aufklärung',sub:'Habe Mut, selbst zu denken',
+  lead:'Im 18. Jahrhundert stellten Denker alte Regeln infrage. Nicht der Glaube an Könige und Traditionen sollte zählen, sondern die Vernunft.',
+  steps:[
+   {text:'Naturforscher wie Isaac Newton zeigten: Die Natur folgt Gesetzen, die man beobachten und berechnen kann. Warum sollte man dann nicht auch Staat und Gesellschaft vernünftig prüfen?',
+    els:[tbox(140,30,200,'VERNUNFT','prüfen statt nur glauben','gold')]},
+   {text:'Der Philosoph Immanuel Kant fasste die Idee 1784 zusammen: „Habe Mut, dich deines eigenen Verstandes zu bedienen!“ Jeder Mensch soll selbst denken.',
+    els:[pill(240,110,'KANT 1784: „HABE MUT …“','purple')]},
+   {text:'Der Franzose Montesquieu forderte Gewaltenteilung: Gesetze machen, regieren und Recht sprechen sollen nicht in einer Hand liegen. So kann niemand allein zu mächtig werden.',
+    els:[txt(240,152,'GEWALTENTEILUNG','pt f-text')+tbox(20,164,140,'PARLAMENT','macht Gesetze','blue'),tbox(170,164,140,'REGIERUNG','führt sie aus','green'),tbox(320,164,140,'GERICHTE','sprechen Recht','red')]},
+   {text:'Andere Denker verlangten Menschenrechte, Religionsfreiheit und Bildung für alle. In Büchern, Zeitungen und Kaffeehäusern verbreiteten sich die neuen Ideen schnell.',
+    els:[tbox(20,240,210,'MENSCHENRECHTE','von Geburt an frei und gleich','orange',72),tbox(250,240,210,'BILDUNG','Bücher, Zeitungen, Schulen','purple',72)]},
+   {text:'Die Ideen wirkten weit: auf die Gründung der USA 1776, auf die Französische Revolution 1789 und bis heute auf unser Grundgesetz. Frauen blieben damals aber meist ausgeschlossen.',
+    els:[pill(240,340,'1776 USA → 1789 FRANKREICH → GRUNDGESETZ','green')]}
+  ],
+  merk:'Aufklärung: selbst denken, Vernunft statt blindem Gehorsam, Gewaltenteilung und Menschenrechte.',
+  box:{was:'Die Aufklärung war eine geistige Bewegung, vor allem im 18. Jahrhundert. Sie wollte die Menschen durch Vernunft und Wissen freier machen.',
+   erkennen:['Vernunft als Maßstab','Kant: selbst denken','Montesquieu: Gewaltenteilung','Kritik an der absoluten Macht der Könige'],
+   bedeutung:'Ohne die Aufklärung gäbe es unsere Demokratie so nicht: Gewaltenteilung, Grundrechte und Religionsfreiheit gehen auf ihre Ideen zurück.',
+   tipp:'Merkbild: Auf Englisch heißt die Aufklärung „Enlightenment“ – es wird hell im Kopf.'},
+  quiz:[
+   {q:'Was forderte Immanuel Kant?',a:['Den eigenen Verstand zu benutzen','Dem König immer zu gehorchen','Neue Kolonien zu erobern','Alle Bücher zu verbieten'],why:'„Habe Mut, dich deines eigenen Verstandes zu bedienen!“'},
+   {q:'Was bedeutet Gewaltenteilung?',a:['Die Macht im Staat wird auf mehrere verteilt','Der König teilt sein Land unter den Söhnen auf','Polizei und Militär werden abgeschafft','Jede Stadt führt ihre eigene Armee'],why:'Gesetzgebung, Regierung und Gerichte kontrollieren sich gegenseitig.'},
+   {q:'Was zeigt dieses Schaubild?',pic:{l:'aufklaerung',s:2,x:{'GEWALTENTEILUNG':'?','KANT 1784: „HABE MUT …“':'18. JAHRHUNDERT'}},a:['Die Gewaltenteilung','Die drei Stände','Das Lehnswesen','Die Kriegsgegner von 1618'],why:'Parlament, Regierung und Gerichte: drei getrennte Gewalten.'},
+   {q:'Welches Ereignis wurde von der Aufklärung beeinflusst?',a:['Die Französische Revolution','Der Untergang Westroms','Die Kreuzzüge','Die Pest'],why:'1789 beriefen sich viele auf Freiheit, Gleichheit und Menschenrechte.'}
   ]},
 
  {id:'revolution',area:'nz',title:'Französische Revolution',sub:'Freiheit, Gleichheit, Brüderlichkeit',
   lead:'1789 erhob sich in Frankreich das Volk gegen den König und die Vorrechte des Adels. Die Welt sollte danach nie mehr dieselbe sein.',
   steps:[
-   {dur:9000,text:'Frankreich war in drei Stände geteilt. Geistliche und Adel waren zusammen nur etwa zwei Prozent der Menschen, zahlten aber kaum Steuern. Der dritte Stand – 98 Prozent – trug die Lasten.',
+   {text:'Frankreich war in drei Stände geteilt. Geistliche und Adel waren zusammen nur etwa zwei Prozent der Menschen, zahlten aber kaum Steuern. Der dritte Stand – 98 Prozent – trug die Lasten.',
     els:[txt(200,30,'Anteil an der Bevölkerung','ts','start'),
      txt(20,59,'1. STAND','pt f-blue','start')+txt(92,59,'Geistliche','ts','start')+`<rect class="f-blue" x="200" y="46" width="4" height="18"/>`+txt(212,60,'ca. 0,5 %','ts','start'),
      txt(20,89,'2. STAND','pt f-purple','start')+txt(92,89,'Adel','ts','start')+`<rect class="f-purple" x="200" y="76" width="6" height="18"/>`+txt(214,90,'ca. 1,5 %','ts','start'),
      txt(20,119,'3. STAND','pt f-green','start')+txt(92,119,'Bauern, Bürger','ts','start')+`<rect class="f-green" x="200" y="106" width="200" height="18"/>`+txt(408,120,'98 %','ts','start')]},
-   {dur:8500,text:'Der Staat war pleite, Brot war teuer, viele hungerten. Am 14. Juli 1789 stürmten Pariser Bürger die Bastille, ein Gefängnis und Symbol der Macht des Königs.',
+   {text:'Der Staat war pleite, Brot war teuer, viele hungerten. Am 14. Juli 1789 stürmten Pariser Bürger die Bastille, ein Gefängnis und Symbol der Macht des Königs.',
     els:[axis(200),ev(mk(1785,1800)(1789.5),200,165,'14.7.1789 BASTILLE','red')]},
-   {dur:8500,text:'Im August 1789 verkündete die Nationalversammlung die Menschen- und Bürgerrechte: Alle Menschen sind frei und gleich an Rechten geboren.',
+   {text:'Im August 1789 verkündete die Nationalversammlung die Menschen- und Bürgerrechte: Alle Menschen sind frei und gleich an Rechten geboren.',
     els:[tbox(20,264,440,'FREIHEIT · GLEICHHEIT · BRÜDERLICHKEIT','Erklärung der Menschen- und Bürgerrechte, August 1789','gold')]},
-   {dur:8000,text:'Frankreich wurde Republik. 1793 wurde König Ludwig XVI. hingerichtet. In der folgenden Schreckensherrschaft wurden Tausende Gegner mit der Guillotine getötet.',
+   {text:'Frankreich wurde Republik. 1793 wurde König Ludwig XVI. hingerichtet. In der folgenden Schreckensherrschaft wurden Tausende Gegner mit der Guillotine getötet.',
     els:[ev(mk(1785,1800)(1793),200,235,'1793 KÖNIG HINGERICHTET','purple')]},
-   {dur:7500,text:'1799 übernahm der General Napoleon Bonaparte die Macht. Später krönte er sich selbst zum Kaiser – doch viele Ideen der Revolution verbreitete er in ganz Europa.',
+   {text:'1799 übernahm der General Napoleon Bonaparte die Macht. Später krönte er sich selbst zum Kaiser – doch viele Ideen der Revolution verbreitete er in ganz Europa.',
     els:[ev(mk(1785,1800)(1799),200,165,'1799 NAPOLEON','blue','end',470)]}
   ],
   merk:'1789: Sturm auf die Bastille und Menschenrechte. Freiheit, Gleichheit, Brüderlichkeit.',
@@ -768,15 +875,15 @@ const LESSONS=[
  {id:'industrialisierung',area:'nz',title:'Industrialisierung',sub:'Dampfmaschine und Fabrik',
   lead:'Maschinen veränderten im 19. Jahrhundert die Arbeit und das Leben der Menschen stärker als je zuvor.',
   steps:[
-   {dur:8000,text:'Die Industrialisierung begann um 1770 in England. Die verbesserte Dampfmaschine von James Watt konnte Maschinen antreiben – unabhängig von Wind und Wasser.',
+   {text:'Die Industrialisierung begann um 1770 in England. Die verbesserte Dampfmaschine von James Watt konnte Maschinen antreiben – unabhängig von Wind und Wasser.',
     els:[pill(240,24,'AB CA. 1770 ENGLAND · AB CA. 1835 DEUTSCHLAND','orange'),...chain5([['DAMPFMASCHINE','James Watt: Kraft für Maschinen, ohne Wind und Wasser','orange']])]},
-   {dur:7500,text:'In Fabriken übernahmen Maschinen die Arbeit, die vorher von Hand gemacht wurde, zuerst beim Spinnen und Weben. Waren wurden viel schneller und billiger.',
+   {text:'In Fabriken übernahmen Maschinen die Arbeit, die vorher von Hand gemacht wurde, zuerst beim Spinnen und Weben. Waren wurden viel schneller und billiger.',
     els:chain5([0,['FABRIKEN','Maschinen statt Handarbeit, Massenproduktion','blue']]).slice(1)},
-   {dur:7500,text:'Die Eisenbahn brachte Rohstoffe und Waren schnell ans Ziel. Die erste deutsche Eisenbahn fuhr 1835 zwischen Nürnberg und Fürth.',
+   {text:'Die Eisenbahn brachte Rohstoffe und Waren schnell ans Ziel. Die erste deutsche Eisenbahn fuhr 1835 zwischen Nürnberg und Fürth.',
     els:chain5([0,0,['EISENBAHN','1835: Nürnberg–Fürth, erste Strecke in Deutschland','gold']]).slice(2)},
-   {dur:7500,text:'Viele Menschen zogen vom Land in die Städte, um in den Fabriken zu arbeiten. Die Städte wuchsen rasant, oft entstanden enge, schmutzige Arbeiterviertel.',
+   {text:'Viele Menschen zogen vom Land in die Städte, um in den Fabriken zu arbeiten. Die Städte wuchsen rasant, oft entstanden enge, schmutzige Arbeiterviertel.',
     els:chain5([0,0,0,['STÄDTE WACHSEN','Landflucht: Menschen ziehen zu den Fabriken','purple']]).slice(3)},
-   {dur:9000,text:'Die Arbeiter lebten in großer Not: 14 Stunden Arbeit am Tag, Kinderarbeit, kein Schutz bei Krankheit. Diese Probleme nennt man die Soziale Frage. Ab 1883 führte Bismarck erste Sozialversicherungen ein.',
+   {text:'Die Arbeiter lebten in großer Not: 14 Stunden Arbeit am Tag, Kinderarbeit, kein Schutz bei Krankheit. Diese Probleme nennt man die Soziale Frage. Ab 1883 führte Bismarck erste Sozialversicherungen ein.',
     els:chain5([0,0,0,0,['SOZIALE FRAGE','Lange Arbeitstage, Kinderarbeit, Armut – Antwort: Gewerkschaften und Sozialversicherung','red']]).slice(4)}
   ],
   merk:'Dampfmaschine → Fabriken → Eisenbahn → Städte wachsen → Soziale Frage.',
@@ -787,22 +894,50 @@ const LESSONS=[
   quiz:[
    {q:'Wo begann die Industrialisierung?',a:['In England','In Deutschland','In Frankreich','In den USA'],why:'Sie begann um 1770 in England.'},
    {q:'Wann fuhr die erste deutsche Eisenbahn?',a:['1835','1871','1770','1914'],why:'1835 zwischen Nürnberg und Fürth.'},
-   {q:'Was versteht man unter der „Sozialen Frage“?',a:['Die Not der Arbeiter in der Industrialisierung','Die Frage nach der Religion','Die Wahl des Kaisers','Den Streit um Kolonien'],why:'Lange Arbeitszeiten, Kinderarbeit und Armut – die Probleme der Arbeiter.'},
+   {q:'Was versteht man unter der „Sozialen Frage“?',a:['Die Not der Arbeiter in der Industrialisierung','Der Streit um Kolonien in Afrika und Asien','Die Frage, wer deutscher Kaiser wird','Die Spaltung der Kirche in zwei Teile'],why:'Lange Arbeitszeiten, Kinderarbeit und Armut – die Probleme der Arbeiter.'},
    {q:'Was zeigt dieses Schaubild?',pic:{l:'industrialisierung',s:4},a:['Den Ablauf der Industrialisierung','Die Neolithische Revolution','Die Französische Revolution','Die Reformation'],why:'Von der Dampfmaschine bis zur Sozialen Frage.'}
+  ]},
+
+ {id:'rev1848',area:'nz',title:'Revolution 1848',sub:'Der Ruf nach Freiheit und Einheit',
+  lead:'1848 gingen in vielen deutschen Städten Menschen auf die Straße. Sie wollten Freiheit und ein geeintes Deutschland.',
+  steps:[
+   {text:'Nach dem Sieg über Napoleon wollten die Fürsten 1815 ihre alte Macht zurück. Zeitungen wurden zensiert, Kritiker verfolgt. Viele Bürger waren enttäuscht.',
+    els:[tbox(20,24,210,'FÜRSTEN AB 1815','Zensur, Verbote, keine Mitsprache','red',72)]},
+   {text:'Die Menschen forderten Pressefreiheit, Grundrechte und einen deutschen Nationalstaat. Dazu kamen Missernten, Hunger und Armut. Schwarz-Rot-Gold wurde ihr Zeichen.',
+    els:[tbox(250,24,210,'DAS VOLK FORDERT','Freiheit, Grundrechte, ein geeintes Land','green',72),`<rect x="196" y="112" width="88" height="14" fill="#111" stroke="#777" stroke-width=".8"/><rect x="196" y="126" width="88" height="14" fill="#d22"/><rect x="196" y="140" width="88" height="14" fill="#f5c542"/>`]},
+   {text:'Im März 1848 kam es zu Aufständen. In Berlin kämpften Bürger auf Barrikaden gegen Soldaten, Hunderte starben. Die Fürsten machten zunächst Zugeständnisse.',
+    els:[axis(200),ev(mk(1848,1849.6)(1848.2),200,172,'MÄRZ 1848','red','start',22)+txt(mk(1848,1849.6)(1848.2),224,'Barrikaden','ts')]},
+   {text:'Im Mai 1848 trat in der Frankfurter Paulskirche das erste gesamtdeutsche Parlament zusammen. Es schrieb eine Verfassung mit Grundrechten.',
+    els:[ev(mk(1848,1849.6)(1848.38),200,172,'MAI 1848','gold','start',140)+txt(170,224,'Paulskirche','ts','start'),tbox(20,240,210,'NATIONALVERSAMMLUNG','erstes gesamtdeutsches Parlament','gold',72)]},
+   {text:'1849 bot das Parlament dem preußischen König die Kaiserkrone an. Er lehnte ab: Vom Volk wollte er sie nicht nehmen. Soldaten schlugen die letzten Aufstände nieder.',
+    els:[ev(mk(1848,1849.6)(1849.27),200,172,'1849 KÖNIG LEHNT AB','purple','end',460),tbox(250,240,210,'GESCHEITERT','Soldaten beenden die Revolution','purple',72)]},
+   {text:'Die Revolution war gescheitert, ihre Ideen aber lebten weiter. Viele Grundrechte von 1849 stehen heute fast genauso im Grundgesetz.',
+    els:[pill(240,340,'GRUNDRECHTE 1849 → GRUNDGESETZ 1949','green')]}
+  ],
+  merk:'1848: Revolution für Freiheit und Einheit. Parlament in der Paulskirche – 1849 gescheitert, die Ideen bleiben.',
+  box:{was:'Die Deutsche Revolution 1848/49 war der Versuch von Bürgern, Freiheit, Grundrechte und einen deutschen Nationalstaat durchzusetzen.',
+   erkennen:['Barrikadenkämpfe im März 1848','Farben Schwarz-Rot-Gold','Nationalversammlung in der Paulskirche','König lehnt die Krone 1849 ab'],
+   bedeutung:'Die Paulskirche gilt als eine Wiege der deutschen Demokratie. Die Einheit kam erst 1871 – dann aber „von oben“ durch Bismarck.',
+   tipp:'Vergleiche: 1848 Einheit von unten (gescheitert), 1871 Einheit von oben (gelungen).'},
+  quiz:[
+   {q:'Wo tagte 1848 das erste gesamtdeutsche Parlament?',a:['In der Paulskirche in Frankfurt','Im Spiegelsaal von Versailles','Im Dom zu Aachen','Auf der Wartburg'],why:'Die Nationalversammlung kam in der Frankfurter Paulskirche zusammen.'},
+   {q:'Was wollten die Revolutionäre?',a:['Freiheit und ein geeintes Deutschland','Einen Krieg gegen Russland','Die Rückkehr zum Lehnswesen','Neue Kolonien in Afrika'],why:'Grundrechte, Pressefreiheit und ein Nationalstaat waren die Hauptziele.'},
+   {q:'Warum lehnte der preußische König die Kaiserkrone ab?',a:['Er wollte sie nicht vom Volk annehmen','Er war schon Kaiser von Österreich','Die Krone war gestohlen worden','Er wollte lieber Papst werden'],why:'Er meinte, eine Krone komme von Gott und den Fürsten, nicht von einem Parlament.'},
+   {q:'Welche Farben waren das Zeichen der Bewegung?',a:['Schwarz-Rot-Gold','Schwarz-Weiß-Rot','Blau-Weiß-Rot','Grün-Weiß-Rot'],why:'Schwarz-Rot-Gold ist bis heute die deutsche Flagge.'}
   ]},
 
  {id:'kaiserreich',area:'nz',title:'Kaiserreich 1871',sub:'Deutschland wird ein Staat',
   lead:'Lange gab es kein Deutschland, sondern viele einzelne Staaten. 1871 wurde daraus das Deutsche Kaiserreich.',
   steps:[
-   {dur:7500,text:'Nach 1815 bestand der Deutsche Bund aus 39 einzelnen Staaten, zum Beispiel Preußen, Bayern und Sachsen. Jeder hatte seinen eigenen Fürsten, eigenes Geld und eigene Zölle.',
+   {text:'Nach 1815 bestand der Deutsche Bund aus 39 einzelnen Staaten, zum Beispiel Preußen, Bayern und Sachsen. Die meisten hatten einen eigenen Fürsten, dazu kamen freie Städte wie Hamburg. Ab 1834 fielen im Zollverein viele Zölle weg.',
     els:[{s:Array.from({length:39},(_,i)=>`<rect class="f-${i===0?'blue':'mute'}" opacity="${i===0?.9:.45}" x="${32+(i%13)*32}" y="${40+Math.floor(i/13)*28}" width="26" height="22" rx="4"/>`).join('')+txt(240,140,'39 Staaten im Deutschen Bund (blau: Preußen)','ts'),until:2}]},
-   {dur:8500,text:'Der preußische Ministerpräsident Otto von Bismarck wollte Deutschland unter Preußens Führung einen. Er setzte dabei auf Krieg – gegen Dänemark, Österreich und Frankreich.',
+   {text:'Der preußische Ministerpräsident Otto von Bismarck wollte Deutschland unter Preußens Führung einen. Er setzte dabei auf Krieg – gegen Dänemark, Österreich und Frankreich.',
     els:[txt(240,170,'Bismarcks drei Kriege','ts'),pill(20,190,'1864 DÄNEMARK','orange','start')+pill(149,190,'1866 ÖSTERREICH','orange','start')+pill(294,190,'1870/71 FRANKREICH','orange','start')]},
-   {dur:8000,text:'Am 18. Januar 1871 wurde der preußische König Wilhelm I. im Spiegelsaal von Versailles zum Deutschen Kaiser ausgerufen. Das Deutsche Reich war gegründet.',
+   {text:'Am 18. Januar 1871 wurde der preußische König Wilhelm I. im Spiegelsaal von Versailles zum Deutschen Kaiser ausgerufen. Das Deutsche Reich war gegründet.',
     els:[`<rect class="c-red" opacity=".25" x="32" y="40" width="410" height="78" rx="8"/>`+pill(237,79,'DEUTSCHES REICH · 18.1.1871','red')]},
-   {dur:8500,text:'Der Kaiser ernannte den Reichskanzler, der die Regierung führte – lange war das Bismarck. Der Reichstag wurde vom Volk gewählt, aber nur Männer durften wählen.',
+   {text:'Der Kaiser ernannte den Reichskanzler, der die Regierung führte – lange war das Bismarck. Der Reichstag wurde vom Volk gewählt, aber nur Männer durften wählen.',
     els:[tbox(20,214,140,'KAISER','Wilhelm I., ernennt Kanzler','gold',72),tbox(170,214,140,'KANZLER','Bismarck, führt Regierung','blue',72),tbox(320,214,140,'REICHSTAG','gewählt, nur von Männern','green',72)]},
-   {dur:8000,text:'1888 wurde Wilhelm II. Kaiser. Er entließ Bismarck und wollte Deutschland zur Weltmacht machen: mit Kolonien und einer großen Kriegsflotte.',
+   {text:'1888 wurde Wilhelm II. Kaiser. Er entließ Bismarck und wollte Deutschland zur Weltmacht machen: mit Kolonien und einer großen Kriegsflotte.',
     els:[tbox(20,298,440,'WILHELM II. (AB 1888)','will Weltmacht: Kolonien und große Flotte','purple')]}
   ],
   merk:'18. Januar 1871: Gründung des Deutschen Kaiserreichs in Versailles. Kaiser Wilhelm I., Kanzler Bismarck.',
@@ -812,23 +947,251 @@ const LESSONS=[
    tipp:'„Einigung von oben“: Nicht das Volk, sondern die Fürsten und Bismarck gründeten das Reich.'},
   quiz:[
    {q:'Wann wurde das Deutsche Kaiserreich gegründet?',a:['1871','1815','1848','1918'],why:'Am 18. Januar 1871 in Versailles.'},
-   {q:'Wo wurde der Deutsche Kaiser ausgerufen?',a:['Im Spiegelsaal von Versailles','In Berlin','In Aachen','In Wien'],why:'Ausgerechnet im Schloss Versailles in Frankreich – nach dem Sieg über Frankreich.'},
+   {q:'Wo wurde der Deutsche Kaiser ausgerufen?',a:['Im Spiegelsaal von Versailles','Im Reichstag in Berlin','In der Paulskirche in Frankfurt','Im Dom zu Aachen'],why:'Ausgerechnet im Schloss Versailles in Frankreich – nach dem Sieg über Frankreich.'},
    {q:'Wer war der erste Reichskanzler?',a:['Otto von Bismarck','Wilhelm II.','Friedrich Ebert','Napoleon'],why:'Otto von Bismarck führte die Regierung bis 1890.'},
    {q:'Wie viele Staaten gehörten zum Deutschen Bund?',a:['39','16','4','100'],why:'Der Deutsche Bund bestand aus 39 Staaten.'}
+  ]},
+
+ /* ---------- Bereich 5: 20. Jahrhundert & Gegenwart ---------- */
+ {id:'wk1',area:'jh20',title:'Erster Weltkrieg',sub:'1914–1918',
+  lead:'1914 begann ein Krieg, den viele für kurz hielten. Er dauerte vier Jahre und kostete Millionen Menschen das Leben.',
+  steps:[
+   {text:'Europa war in zwei Lager geteilt: Deutschland und Österreich-Ungarn standen gegen Frankreich, Russland und Großbritannien. Alle rüsteten auf und misstrauten einander.',
+    els:[tbox(20,24,210,'MITTELMÄCHTE','Deutschland, Österreich-Ungarn','blue',72),tbox(250,24,210,'ENTENTE','Frankreich, Russland, Großbritannien','red',72)]},
+   {text:'Am 28. Juni 1914 wurde der österreichische Thronfolger in Sarajevo erschossen. Österreich erklärte Serbien den Krieg. Durch die Bündnisse zog ein Land das nächste hinein.',
+    els:[axis(160),ev(mk(1914,1919.2)(1914.5),160,126,'1914 SARAJEVO','gold','start',20)]},
+   {text:'Im Westen erstarrte der Krieg in Schützengräben. Maschinengewehre, Artillerie und Giftgas töteten massenhaft. Allein bei Verdun starben 1916 rund 300.000 Soldaten.',
+    els:[ev(mk(1914,1919.2)(1916.3),160,126,'1916 VERDUN','red'),tbox(20,218,210,'SCHÜTZENGRABEN','Schlamm, Giftgas, kaum Bewegung an der Front','orange',72)]},
+   {text:'1917 traten die USA gegen Deutschland in den Krieg ein. In Russland stürzte die Revolution den Zaren, das Land schied 1918 aus dem Krieg aus.',
+    els:[ev(mk(1914,1919.2)(1917.3),160,194,'1917 USA','blue'),tbox(250,218,210,'RUSSLAND','Revolution 1917, danach Kriegsaustritt','purple',72)]},
+   {text:'Am 11. November 1918 endeten die Kämpfe. Rund 17 Millionen Menschen waren tot. Der Kaiser hatte abgedankt, Deutschland wurde Republik.',
+    els:[ev(mk(1914,1919.2)(1918.86),160,126,'11.11.1918 ENDE','green','end',470)]},
+   {text:'Im Versailler Vertrag von 1919 verlor Deutschland Gebiete, musste Wiedergutmachung zahlen und die Verantwortung für den Krieg anerkennen. Viele empfanden das als Demütigung.',
+    els:[tbox(20,302,440,'VERSAILLER VERTRAG 1919','Gebietsverluste, Zahlungen, Schuldartikel','gold')]}
+  ],
+  merk:'1914 Attentat von Sarajevo – 1918 Waffenstillstand – 1919 Versailler Vertrag. Rund 17 Millionen Tote.',
+  box:{was:'Der Erste Weltkrieg (1914–1918) war der erste Krieg, an dem Staaten aus aller Welt beteiligt waren und der mit industriellen Waffen geführt wurde.',
+   erkennen:['Bündnisse ziehen Staaten in den Krieg','Attentat von Sarajevo als Auslöser','Stellungskrieg in Schützengräben','Versailler Vertrag 1919'],
+   bedeutung:'Der Krieg zerstörte vier Kaiserreiche: das deutsche, das österreichische, das russische und das osmanische. Seine Folgen trugen zum nächsten Weltkrieg bei.',
+   tipp:'Unterscheide Anlass und Ursachen: Das Attentat war der Anlass. Ursachen waren Wettrüsten, Bündnisse und übersteigerter Nationalismus.'},
+  quiz:[
+   {q:'Was war der Auslöser des Ersten Weltkriegs?',a:['Das Attentat von Sarajevo','Der Überfall auf Polen','Der Prager Fenstersturz','Der Mauerbau'],why:'Am 28. Juni 1914 wurde dort der österreichische Thronfolger ermordet.'},
+   {q:'Was war ein Schützengraben?',a:['Ein Graben zum Schutz der Soldaten','Ein Wassergraben um eine Burg','Eine Grenze der Römer','Ein Kanal für Kriegsschiffe'],why:'An der Westfront lagen sich die Soldaten jahrelang in Gräben gegenüber.'},
+   {q:'Wann endeten die Kämpfe?',a:['Am 11. November 1918','Am 8. Mai 1945','Am 9. November 1989','Am 14. Juli 1789'],why:'An diesem Tag trat der Waffenstillstand in Kraft.'},
+   {q:'Rechne: Der Krieg begann 1914 und endete 1918. Wie viele Jahre später begann 1939 der nächste?',a:['21 Jahre','25 Jahre','11 Jahre','31 Jahre'],why:'1939 − 1918 = 21 Jahre nach dem Kriegsende.'}
+  ]},
+
+ {id:'weimar',area:'jh20',title:'Weimarer Republik',sub:'Die erste deutsche Demokratie',
+  lead:'Von 1918 bis 1933 war Deutschland zum ersten Mal eine Demokratie. Sie brachte neue Freiheiten – und stand immer wieder am Abgrund.',
+  steps:[
+   {text:'Am 9. November 1918 wurde die Republik ausgerufen. Die Verfassung von 1919 garantierte Grundrechte. Frauen durften in Deutschland zum ersten Mal wählen.',
+    els:[txt(20,28,'Lage der Republik (vereinfacht)','ts','start')+txt(20,84,'↑ stabil','ts f-green','start')+txt(20,286,'↓ Krise','ts f-red','start')+axis(322)+[1920,1925,1930].map(y=>tick(mk(1918,1934)(y),322,String(y))).join(''),`<path class="s-text" stroke-width="3" fill="none" d="M62 190L90 200L140 215"/>`+pill(84,156,'1919 VERFASSUNG','blue')]},
+   {text:'1923 verlor das Geld völlig seinen Wert. Am Ende kostete ein Brot Milliarden Mark, Ersparnisse waren nichts mehr wert. In München scheiterte Hitlers Putschversuch.',
+    els:[`<path class="s-red" stroke-width="3" fill="none" d="M140 215L185 264"/>`+dot(185,264,'red')+pill(178,294,'1923 INFLATION','red')]},
+   {text:'Danach folgten bessere Jahre, die „Goldenen Zwanziger“: Neues Geld, mehr Arbeit, Kino, Radio, Jazz und Tanz. Berlin war eine der spannendsten Städte der Welt.',
+    els:[`<path class="s-green" stroke-width="3" fill="none" d="M185 264L202 170L215 120L290 100L315 105"/>`+pill(252,68,'GOLDENE ZWANZIGER','gold')]},
+   {text:'1929 brach die Weltwirtschaftskrise aus. Firmen gingen pleite. 1932 waren in Deutschland rund 6 Millionen Menschen arbeitslos.',
+    els:[`<path class="s-red" stroke-width="3" fill="none" d="M315 105L335 140L365 220L390 268"/>`+pill(330,294,'1929 KRISE','red')]},
+   {text:'In der Not wählten viele radikale Parteien, vor allem die NSDAP. Am 30. Januar 1933 ernannte Reichspräsident Hindenburg Adolf Hitler zum Reichskanzler. Die Demokratie war am Ende.',
+    els:[`<path class="s-red" stroke-width="3" fill="none" d="M390 268L415 272"/>`+line(415,52,415,266,'ld')+dot(415,272,'red')+pill(470,40,'30.1.1933 HITLER','red','end')]}
+  ],
+  merk:'1918–1933: erste deutsche Demokratie. 1923 Inflation, Goldene Zwanziger, 1929 Wirtschaftskrise, 1933 das Ende.',
+  box:{was:'Die Weimarer Republik war der demokratische deutsche Staat von 1918 bis 1933. Benannt ist sie nach Weimar, wo die Verfassung beschlossen wurde.',
+   erkennen:['Republik statt Kaiserreich','Frauenwahlrecht','Inflation 1923','Weltwirtschaftskrise ab 1929'],
+   bedeutung:'Weimar scheiterte an Wirtschaftskrisen, an Gegnern von rechts und links und daran, dass zu wenige die Demokratie verteidigten. Das Grundgesetz von 1949 zog daraus Lehren.',
+   tipp:'Der 9. November kommt mehrmals vor: 1918 Republik, 1923 Hitlerputsch, 1938 Pogrome, 1989 Mauerfall.'},
+  quiz:[
+   {q:'Was durften Frauen ab 1918/19 in Deutschland zum ersten Mal?',a:['wählen','lesen lernen','in Fabriken arbeiten','in Städten wohnen'],why:'Das Frauenwahlrecht galt zum ersten Mal bei der Wahl im Januar 1919.'},
+   {q:'Was passierte bei der Inflation 1923?',a:['Das Geld verlor seinen Wert','Alle bekamen gleich viel Lohn','Der Kaiser kehrte zurück','Das Brot wurde kostenlos'],why:'Die Preise stiegen bis in die Milliarden.'},
+   {q:'Was zeigt diese Kurve?',pic:{l:'weimar',s:3,x:{'Lage der Republik (vereinfacht)':'Lage des Staates','GOLDENE ZWANZIGER':'BESSERE JAHRE','1919 VERFASSUNG':'?'}},a:['Das Auf und Ab der Weimarer Republik','Die Ausdehnung des Römischen Reiches','Die Zahl der Pesttoten','Den Bau der Eisenbahn'],why:'Krise 1923, gute Jahre bis 1929, dann der Absturz.'},
+   {q:'Wie viele Arbeitslose gab es 1932 in Deutschland etwa?',a:['6 Millionen','60.000','600.000','60 Millionen'],why:'Die Weltwirtschaftskrise machte rund 6 Millionen Menschen arbeitslos.'}
+  ]},
+
+ {id:'ns',area:'jh20',title:'NS-Diktatur',sub:'Deutschland 1933–1945',
+  lead:'In wenigen Monaten machten Hitler und die Nationalsozialisten aus einer Demokratie eine Diktatur. Wer nicht in ihr Bild passte, wurde verfolgt.',
+  steps:[
+   {text:'Nach dem Brand des Reichstags im Februar 1933 wurden Grundrechte aufgehoben. Im März gab das Ermächtigungsgesetz Hitlers Regierung das Recht, allein Gesetze zu machen.',
+    els:[axis(68),ev(mk(1932.6,1939.8)(1933.1),68,34,'1933','red'),tbox(20,104,215,'DIKTATUR','Grundrechte aufgehoben, Regierung macht Gesetze ohne Parlament','red',104)]},
+   {text:'Alles wurde „gleichgeschaltet“: Andere Parteien und die Gewerkschaften wurden verboten oder aufgelöst, Presse und Radio gelenkt. Gegner kamen in Konzentrationslager.',
+    els:[tbox(245,104,215,'„GLEICHSCHALTUNG“','Parteien verboten, Presse gelenkt, Gegner im Konzentrationslager','orange',104)]},
+   {text:'Die Nationalsozialisten verbreiteten Hass auf Juden. 1935 nahmen die Nürnberger Gesetze ihnen Rechte. Am 9. November 1938 brannten Synagogen, Juden wurden misshandelt und getötet.',
+    els:[ev(mk(1932.6,1939.8)(1935.7),68,34,'1935','orange'),ev(mk(1932.6,1939.8)(1938.86),68,34,'1938','red'),tbox(20,220,215,'VERFOLGUNG','1935 Nürnberger Gesetze, 1938 Novemberpogrome gegen Juden','red',104)]},
+   {text:'Propaganda war überall: im Radio, im Kino, in der Schule. Kinder und Jugendliche sollten in der Hitlerjugend auf Gehorsam und Krieg vorbereitet werden.',
+    els:[tbox(245,220,215,'PROPAGANDA','Radio, Kino und Schule; Hitlerjugend ab 1936 für alle vorgesehen','purple',104)]},
+   {text:'Nur wenige leisteten Widerstand, zum Beispiel Georg Elser, die Geschwister Scholl und die Gruppe um Stauffenberg. Viele von ihnen bezahlten dafür mit dem Leben.',
+    els:[pill(240,346,'WIDERSTAND: ELSER · SCHOLL · STAUFFENBERG','green')]}
+  ],
+  merk:'1933 wird Deutschland zur Diktatur: Grundrechte weg, Parteien verboten, Juden und Gegner verfolgt.',
+  box:{was:'Die NS-Diktatur (1933–1945) war die Herrschaft Hitlers und der Nationalsozialisten. Ihre Grundlage waren Rassenwahn, Judenhass und Gewalt.',
+   erkennen:['ein „Führer“ statt Gewaltenteilung','nur eine erlaubte Partei','Propaganda und Überwachung','Entrechtung und Verfolgung der Juden'],
+   bedeutung:'Die Zeit zeigt, wie schnell eine Demokratie zerstört werden kann. Darum schützt das Grundgesetz die Würde jedes Menschen gleich im ersten Artikel.',
+   tipp:'Schau genau auf die Schritte: erst Grundrechte weg, dann Gegner ausschalten, dann Verfolgung per Gesetz. So erkennst du eine Diktatur früh.'},
+  quiz:[
+   {q:'Was bewirkte das Ermächtigungsgesetz 1933?',a:['Die Regierung konnte ohne Parlament Gesetze machen','Das Volk durfte über jedes Gesetz direkt abstimmen','Der Kaiser kehrte auf den Thron zurück','Deutschland wurde in vier Zonen geteilt'],why:'Damit war die Gewaltenteilung abgeschafft.'},
+   {q:'Was geschah am 9. November 1938?',a:['Synagogen wurden angezündet und Juden misshandelt','Die Mauer in Berlin wurde für alle geöffnet','Die Republik wurde in Berlin ausgerufen','Der Zweite Weltkrieg ging zu Ende'],why:'Diese Verbrechen nennt man Novemberpogrome.'},
+   {q:'Wofür sind Hans und Sophie Scholl bekannt?',a:['Für ihren Widerstand gegen das NS-Regime','Für die Erfindung des Radios','Für die Gründung der DDR','Für die Verfassung von Weimar'],why:'Sie verteilten mit der „Weißen Rose“ Flugblätter und wurden 1943 hingerichtet.'},
+   {q:'Woran erkennt man eine Diktatur?',a:['Nur eine Partei ist erlaubt','Es gibt freie Wahlen','Gerichte sind unabhängig','Zeitungen dürfen Kritik üben'],why:'In einer Diktatur liegt alle Macht bei einem Einzelnen oder einer Gruppe.'}
+  ]},
+
+ {id:'wk2',area:'jh20',title:'Zweiter Weltkrieg & Holocaust',sub:'Krieg und Völkermord 1939–1945',
+  lead:'Das nationalsozialistische Deutschland begann 1939 einen Krieg, der die Welt erfasste. In seinem Schatten ermordeten die Täter Millionen Menschen.',
+  steps:[
+   {text:'Am 1. September 1939 überfiel Deutschland Polen. Damit begann der Zweite Weltkrieg in Europa. In den Jahren danach besetzte die Wehrmacht große Teile Europas.',
+    els:[axis(75),ev(mk(1939,1945.8)(1939.67),75,40,'1939 POLEN','red')]},
+   {text:'1941 griff Deutschland die Sowjetunion an. Im Dezember 1941 überfiel Japan die USA in Pearl Harbor. Nun kämpften Staaten auf fast allen Kontinenten.',
+    els:[ev(mk(1939,1945.8)(1941.47),75,108,'1941 SOWJETUNION','orange')]},
+   {text:'Die Nationalsozialisten ermordeten etwa 6 Millionen Juden aus ganz Europa. Dieses Verbrechen heißt Holocaust oder Schoah. Viele wurden in Vernichtungslagern wie Auschwitz getötet.',
+    els:[tbox(20,136,440,'HOLOCAUST (SCHOAH)','Etwa 6 Millionen Juden wurden ermordet. Viele starben in Vernichtungslagern wie Auschwitz.','text')]},
+   {text:'Ermordet wurden auch Hunderttausende Sinti und Roma, kranke und behinderte Menschen, Millionen sowjetische Kriegsgefangene, politische Gegner und viele andere.',
+    els:[tbox(20,212,440,'WEITERE OPFER','Sinti und Roma, kranke und behinderte Menschen, Kriegsgefangene, politische Gegner','mute')]},
+   {text:'1943 wurde eine deutsche Armee in Stalingrad besiegt – ein Wendepunkt. Am 6. Juni 1944 landeten die Westmächte in der Normandie und rückten nach Deutschland vor.',
+    els:[ev(mk(1939,1945.8)(1943.08),75,40,'1943 STALINGRAD','blue',null,268),ev(mk(1939,1945.8)(1944.43),75,108,'1944 NORMANDIE','blue')]},
+   {text:'Am 8. Mai 1945 war der Krieg in Europa zu Ende. Weltweit waren über 60 Millionen Menschen gestorben. Für die Überlebenden der Lager war es die Befreiung.',
+    els:[ev(mk(1939,1945.8)(1945.35),75,40,'8.5.1945 ENDE','green','end',472),tbox(20,288,440,'KRIEGSENDE UND BEFREIUNG','Über 60 Millionen Tote weltweit, Europa liegt in Trümmern, Deutschland ist besetzt.','green')]}
+  ],
+  merk:'1939 Überfall auf Polen, 8. Mai 1945 Kriegsende in Europa. Etwa 6 Millionen Juden wurden im Holocaust ermordet.',
+  box:{was:'Der Zweite Weltkrieg (1939–1945) wurde in Europa von Deutschland begonnen. Der Holocaust ist der Völkermord an den europäischen Juden.',
+   erkennen:['Überfall auf Polen 1939','Krieg gegen die Sowjetunion ab 1941','Ermordung der europäischen Juden','Kapitulation im Mai 1945'],
+   bedeutung:'Die Verbrechen verpflichten uns bis heute, an die Opfer zu erinnern und gegen Judenhass und Rassismus einzutreten. Nach 1945 entstanden die Vereinten Nationen und die Erklärung der Menschenrechte.',
+   tipp:'Der 27. Januar ist der Gedenktag für die Opfer: An diesem Tag wurde 1945 Auschwitz befreit. Wenn dich das Thema belastet, sprich mit jemandem darüber.'},
+  quiz:[
+   {q:'Womit begann der Zweite Weltkrieg in Europa?',a:['Mit dem deutschen Überfall auf Polen','Mit dem Attentat von Sarajevo','Mit der Landung in der Normandie','Mit dem Bau der Berliner Mauer'],why:'Am 1. September 1939 griff Deutschland Polen an.'},
+   {q:'Was bezeichnet das Wort Holocaust?',a:['Den Mord an etwa 6 Millionen Juden','Eine große Schlacht an der Westfront','Den Wiederaufbau nach dem Krieg','Ein Bündnis gegen Deutschland'],why:'Holocaust oder Schoah: der Völkermord an den europäischen Juden.'},
+   {q:'Wann endete der Krieg in Europa?',a:['Am 8. Mai 1945','Am 1. September 1939','Am 11. November 1918','Am 3. Oktober 1990'],why:'An diesem Tag wurde die Kapitulation der Wehrmacht wirksam.'},
+   {q:'Woran erinnert der 27. Januar?',a:['An die Befreiung von Auschwitz','An den Fall der Mauer','An die Gründung der Bundesrepublik','An den Beginn des Krieges'],why:'Auschwitz wurde am 27. Januar 1945 befreit. Es ist der Gedenktag für die Opfer des Nationalsozialismus.'}
+  ]},
+
+ {id:'teilung',area:'jh20',title:'Teilung & Kalter Krieg',sub:'BRD, DDR und die Mauer',
+  lead:'Nach dem Krieg wurde Deutschland geteilt. Mitten durch das Land verlief die Grenze zwischen Ost und West.',
+  steps:[
+   {text:'1945 teilten die Sieger Deutschland in vier Besatzungszonen: eine britische, eine amerikanische, eine französische und eine sowjetische. Auch Berlin wurde in vier Sektoren geteilt.',
+    els:[{s:`<path class="band c-green" d="M50 60L120 36L166 60L160 150L90 172L44 130z"/><path class="band c-blue" d="M90 172L160 150L176 206L232 232L206 318L118 322L112 240z"/><path class="band c-purple" d="M44 130L90 172L112 240L118 322L76 316L40 220z"/>`+txt(104,108,'BRITISCH','ts f-green')+txt(164,262,'USA','ts f-blue')+txt(72,222,'FRANZ.','ts f-purple'),until:1},
+     `<path class="band c-red" d="M166 60L236 50L260 130L262 206L232 232L176 206L160 150z"/>`,{s:txt(212,180,'SOWJETISCH','ts f-red'),until:1},dot(218,116,'gold',6)+txt(218,102,'BERLIN','ts f-gold')+txt(150,350,'vereinfachte Karte','ts')]},
+   {text:'1949 entstanden zwei Staaten: im Westen die Bundesrepublik, eine Demokratie mit sozialer Marktwirtschaft, im Osten die DDR, eine Diktatur der SED mit Planwirtschaft.',
+    els:[`<path class="band c-blue" d="M50 60L120 36L166 60L160 150L176 206L232 232L206 318L118 322L76 316L40 220L44 130z"/>`+txt(106,190,'BRD','pt f-blue')+txt(212,180,'DDR','pt f-red'),tbox(280,24,186,'BRD (WEST)','Demokratie, soziale Marktwirtschaft','blue',72),tbox(280,104,186,'DDR (OST)','SED-Diktatur, Planwirtschaft','red',72)]},
+   {text:'Die USA und die Sowjetunion standen sich mit ihren Bündnissen NATO und Warschauer Pakt feindlich gegenüber. Beide hatten Atomwaffen. Weil sie nicht direkt gegeneinander kämpften, spricht man vom Kalten Krieg.',
+    els:[tbox(280,184,186,'KALTER KRIEG','NATO gegen Warschauer Pakt, Wettrüsten','purple',72)]},
+   {text:'Millionen Menschen flohen aus der DDR in den Westen. Am 13. August 1961 ließ die DDR-Führung in Berlin die Mauer bauen. Familien und Freunde wurden getrennt.',
+    els:[`<path class="s-gold" stroke-width="5" stroke-dasharray="9 4" fill="none" d="M166 60L160 150L176 206L232 232"/>`,tbox(280,264,186,'13. AUGUST 1961','Bau der Berliner Mauer','gold')]},
+   {text:'An Mauer und Grenze wurde auf Flüchtende geschossen. Allein an der Berliner Mauer starben mindestens 140 Menschen. Im Land überwachte die Stasi die eigene Bevölkerung.',
+    els:[pill(373,342,'MIND. 140 MAUERTOTE','red')]}
+  ],
+  merk:'1945 vier Zonen, 1949 BRD und DDR, 1961 Mauerbau. Der Kalte Krieg teilt Deutschland und die Welt.',
+  box:{was:'Der Kalte Krieg war der Machtkampf zwischen den USA und der Sowjetunion von etwa 1947 bis 1990. Deutschland war 40 Jahre lang in zwei Staaten geteilt.',
+   erkennen:['vier Besatzungszonen','zwei Staaten: BRD und DDR','NATO und Warschauer Pakt','Mauer und Grenzanlagen'],
+   bedeutung:'Die Teilung prägte Familien, Städte und Lebenswege. In Ost und West wuchsen Menschen mit ganz unterschiedlichen Freiheiten auf.',
+   tipp:'West-Berlin lag wie eine Insel mitten in der DDR. Die Mauer führte einmal ganz um diese Insel herum.'},
+  quiz:[
+   {q:'Wann wurde die Berliner Mauer gebaut?',a:['1961','1945','1949','1989'],why:'Der Bau begann am 13. August 1961.'},
+   {q:'Warum ließ die DDR-Führung die Mauer bauen?',a:['Damit niemand mehr in den Westen fliehen konnte','Weil die USA einen Angriff auf Berlin begonnen hatten','Um die Altstadt vor Hochwasser zu schützen','Weil Westdeutschland es verlangt hatte'],why:'Vorher waren Millionen Menschen in den Westen gegangen.'},
+   {q:'Was war der Kalte Krieg?',a:['Ein Machtkampf ohne direkten Krieg der Großmächte','Ein Krieg, der nur im Winter geführt wurde','Ein Feldzug nach Russland','Ein Streit zwischen Bayern und Preußen'],why:'USA und Sowjetunion bedrohten sich, kämpften aber nicht direkt gegeneinander.'},
+   {q:'Was zeigt diese vereinfachte Karte?',pic:{l:'teilung',s:0,x:{'SOWJETISCH':'?'}},a:['Die vier Besatzungszonen','Den Verlauf des Limes','Die Staaten des Deutschen Bundes','Das Reich Karls des Großen'],why:'Britische, amerikanische, französische und sowjetische Zone.'}
+  ]},
+
+ {id:'einheit',area:'jh20',title:'Mauerfall & Einheit',sub:'1989 und 1990',
+  lead:'Im Herbst 1989 brachten mutige Menschen in der DDR eine Diktatur zu Fall – ohne Gewalt. Ein Jahr später war Deutschland vereint.',
+  steps:[
+   {text:'Ab 1985 führte Michail Gorbatschow in der Sowjetunion Reformen ein: mehr Offenheit und Umbau. Die Führung der DDR wollte davon nichts wissen, viele Menschen aber schon.',
+    els:[tbox(20,136,210,'GORBATSCHOW','Reformen ab 1985: Offenheit und Umbau','blue',72),axis(75)]},
+   {text:'1989 öffnete Ungarn seine Grenze nach Österreich. Tausende flohen. In Leipzig gingen montags immer mehr Menschen friedlich auf die Straße und riefen: „Wir sind das Volk!“',
+    els:[ev(mk(1989.2,1991)(1989.7),75,108,'SEPT. 1989 UNGARN','gold','end',188),tbox(250,136,210,'„WIR SIND DAS VOLK“','friedliche Montagsdemos in Leipzig','gold',72)]},
+   {text:'Am 9. November 1989 verkündete ein Funktionär versehentlich, die Grenze sei sofort offen. Zehntausende strömten zur Mauer, bis die Grenzer die Schranken öffneten.',
+    els:[ev(mk(1989.2,1991)(1989.86),75,40,'9.11.1989 MAUERFALL','red')]},
+   {text:'Im März 1990 wählten die Menschen in der DDR zum ersten Mal frei. Die Mehrheit wollte eine schnelle Vereinigung. Auch die vier Siegermächte stimmten zu.',
+    els:[ev(mk(1989.2,1991)(1990.21),75,108,'MÄRZ 1990 WAHL','purple','start',236)]},
+   {text:'Am 3. Oktober 1990 trat die DDR der Bundesrepublik bei. Seitdem ist dieser Tag unser Nationalfeiertag: der Tag der Deutschen Einheit.',
+    els:[ev(mk(1989.2,1991)(1990.75),75,40,'3.10.1990','green','end',470),tbox(20,226,440,'DEUTSCHE EINHEIT','Die DDR tritt der Bundesrepublik bei: 16 Bundesländer.','green')]},
+   {text:'Das Zusammenwachsen war nicht leicht: Im Osten verloren viele ihre Arbeit. Trotzdem bleibt es etwas Besonderes, dass eine friedliche Revolution Freiheit brachte.',
+    els:[pill(240,320,'EINE FRIEDLICHE REVOLUTION','gold')]}
+  ],
+  merk:'9. November 1989 Mauerfall, 3. Oktober 1990 Deutsche Einheit – erreicht durch eine friedliche Revolution.',
+  box:{was:'Die Friedliche Revolution von 1989 beendete die SED-Diktatur in der DDR. Sie führte zum Fall der Mauer und 1990 zur Wiedervereinigung.',
+   erkennen:['Reformen von Gorbatschow','Montagsdemonstrationen in Leipzig','Mauerfall am 9. November 1989','Einheit am 3. Oktober 1990'],
+   bedeutung:'Mit dem Mauerfall endete auch der Kalte Krieg in Europa. Viele Länder in Osteuropa wurden frei, einige traten später der EU bei.',
+   tipp:'Frag zu Hause nach: Viele Eltern oder Großeltern erinnern sich noch, wo sie am 9. November 1989 waren. Das ist eine echte Zeitzeugen-Quelle.'},
+  quiz:[
+   {q:'Wann fiel die Berliner Mauer?',a:['Am 9. November 1989','Am 3. Oktober 1990','Am 13. August 1961','Am 8. Mai 1945'],why:'In dieser Nacht öffneten die Grenzer die Übergänge.'},
+   {q:'Was feiern wir am 3. Oktober?',a:['Den Tag der Deutschen Einheit','Den Fall der Berliner Mauer','Das Ende des Zweiten Weltkriegs','Die Gründung des Kaiserreichs'],why:'Am 3. Oktober 1990 trat die DDR der Bundesrepublik bei.'},
+   {q:'Was riefen die Menschen in Leipzig?',a:['„Wir sind das Volk!“','„Es lebe der Kaiser!“','„Stadtluft macht frei!“','„Der Staat bin ich!“'],why:'Mit diesem Ruf forderten sie friedlich Freiheit und Mitsprache.'},
+   {q:'Rechne: Die Mauer stand von 1961 bis 1989. Wie viele Jahre waren das?',a:['28 Jahre','38 Jahre','18 Jahre','40 Jahre'],why:'1989 − 1961 = 28.'}
   ]}
  /*NEUE-LEKTIONEN*/
 ];
 /* Geplante Lektionen (folgen in Paketen) */
-const PLAN=[
- ['grund','Quellen','Wie wir etwas über früher wissen'],['grund','Altsteinzeit','Jäger und Sammler'],['grund','Jungsteinzeit','Die Menschen werden sesshaft'],['grund','Ägypten','Nil, Pharao und Pyramiden'],
- ['antike','Athen & Demokratie','Das Volk entscheidet mit'],['antike','Rom: Gründung & Republik','Von der Stadt zur Großmacht'],['antike','Kaiserreich & Augustus','Ein Mann regiert das Reich'],['antike','Limes, Römer & Germanen','Die Grenze am Rhein'],['antike','Untergang Westroms','Das Ende im Jahr 476'],
- ['ma','Ständegesellschaft','Wer betet, wer kämpft, wer arbeitet'],['ma','Lehnswesen','Land gegen Treue'],['ma','Karl der Große','Kaiser im Jahr 800'],['ma','Burg, Kloster, Stadt','Leben im Mittelalter'],['ma','Kreuzzüge','Krieg um Jerusalem'],
- ['nz','Buchdruck & Entdeckungen','Gutenberg und Kolumbus'],['nz','Reformation 1517','Luther und die Spaltung der Kirche'],['nz','Absolutismus','Der Sonnenkönig'],['nz','Französische Revolution','Freiheit, Gleichheit, Brüderlichkeit'],['nz','Industrialisierung','Dampfmaschine und Fabrik'],['nz','Kaiserreich 1871','Deutschland wird ein Staat'],
- ['jh20','Erster Weltkrieg','1914 – 1918'],['jh20','Weimarer Republik','Die erste deutsche Demokratie'],['jh20','NS-Diktatur','1933 – 1945'],['jh20','Zweiter Weltkrieg & Holocaust','Krieg und Völkermord'],['jh20','Teilung & Kalter Krieg','BRD, DDR und die Mauer'],['jh20','Mauerfall & Einheit','1989 und 1990']
-];
+const PLAN=[]; /* hier neue, noch nicht fertige Themen eintragen: [bereich,titel,untertitel] */
 const ALL=[...LESSONS.map(l=>({...l,ready:true})),...PLAN.filter(p=>!LESSONS.some(l=>l.title===p[1])).map(([area,title,sub],i)=>({id:'p'+i,area,title,sub,ready:false}))];
 const byArea=a=>ALL.filter(l=>l.area===a);
 const LBY=Object.fromEntries(LESSONS.map(l=>[l.id,l]));
+/*SZENEN*/
+/* ============ Szenen: ein gezeichnetes Bild je Lektion (480 × 370) ============ */
+const SZENEN=(()=>{
+const P=(d,f,x='')=>`<path d="${d}" fill="${f}" ${x}/>`,R=(x,y,w,h,f,e='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${e}/>`,C=(x,y,r,f,e='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${e}/>`,
+ S=(d,c,w=3,e='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${e}/>`,N=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join(''),G=(x,y,s,c)=>`<g transform="translate(${x} ${y}) scale(${s})">${c}</g>`;
+/* Himmel als Farbstufen (ohne Verlaufs-IDs) */
+const mix=(a,b,t)=>'#'+[1,3,5].map(i=>Math.round(parseInt(a.substr(i,2),16)*(1-t)+parseInt(b.substr(i,2),16)*t).toString(16).padStart(2,'0')).join('');
+const H=(a,b,h=370)=>N(10,i=>R(0,i*h/10,480,h/10+1,mix(a,b,i/9)));
+const sterne=(n=26)=>N(n,i=>C((i*97+31)%480,(i*53+17)%150,i%3?1:1.6,'#fff','opacity=".7"'));
+const sonne=(x,y,r,c='#ffd36b')=>C(x,y,r*1.7,c,'opacity=".18"')+C(x,y,r*1.3,c,'opacity=".25"')+C(x,y,r,c);
+const huegel=(y,c,a=30)=>P(`M0 ${y}Q120 ${y-a} 240 ${y}T480 ${y-a/3}V370H0z`,c);
+const haut='#e0ac7d';
+/* Mensch: Fußpunkt x,y; Höhe etwa 80*s */
+const M=(x,y,s,f,o={})=>G(x,y,s,(o.robe?P('M-15 0L-9-50Q0-58 9-50L15 0z',f):R(-9,-30,8,30,o.hose||'#2b2f3a')+R(1,-30,8,30,o.hose||'#2b2f3a')+P('M-12-26L-10-52Q0-60 10-52L12-26z',f))+C(0,-66,9,o.haut||haut)+(o.haar?P('M-10-66a10 10 0 0120 0q-10-6-20 0z',o.haar):'')+(o.x||''));
+const krone=P('M-9-73V-84L-4-78 0-86 4-78 9-84V-73z','#f5c542');
+const helm=P('M-10-66a10 11 0 0120 0z','#9aa7b8')+R(-1.500,-80,3,6,'#d9534f');
+const speer=S('M16 4V-92','#8a6a45',3)+P('M12-90L16-106 20-90z','#c9d2de');
+const saeule=(x,y,h,c='#e9dfc8')=>R(x-9,y-h,18,h,c)+R(x-13,y-h-6,26,7,c)+R(x-13,y-5,26,7,c)+S(`M${x-3} ${y-h+3}V${y-8}M${x+3} ${y-h+3}V${y-8}`,'#b9ab8c',1.5);
+const tempel=(x,y,w,h,n=6)=>P(`M${x-12} ${y-h-8}L${x+w/2} ${y-h-h*.5}L${x+w+12} ${y-h-8}z`,'#d8ccb0')+R(x-10,y-h-12,w+20,8,'#efe6cf')+N(n,i=>saeule(x+10+i*(w-20)/(n-1),y,h-4))+R(x-14,y,w+28,7,'#cfc2a3')+R(x-22,y+7,w+44,7,'#b9ab8c');
+const haus=(x,y,w,h,c,d='#a4503c')=>R(x,y-h,w,h,c)+P(`M${x-6} ${y-h}L${x+w/2} ${y-h-w*.55}L${x+w+6} ${y-h}z`,d)+R(x+w/2-6,y-18,12,18,'#4a3528')+(h>34?R(x+7,y-h+9,9,10,'#ffe09a')+R(x+w-16,y-h+9,9,10,'#ffe09a'):'');
+const turm=(x,y,w,h,c)=>R(x,y-h,w,h,c)+N(3,i=>R(x-3+i*(w+6-10)/2,y-h-9,10,10,c))+R(x+w/2-3,y-h+16,6,14,'#1d2230');
+const burg=(x,y,s,c='#8d8fa3',d='#747689')=>G(x,y,s,R(-70,-60,140,60,d)+N(7,i=>R(-70+i*21.5,-70,11,11,d))+turm(-92,0,34,104,c)+turm(58,0,34,104,c)+turm(-20,-40,40,96,c)+P('M-14 0V-26a14 14 0 0128 0V0z','#2a2430')+S('M0-146V-168','#ddd',2)+P('M0-168l24 7-24 7z','#e0564f'));
+const kirche=(x,y,s,c='#d9cfc0',d='#8a5a4a')=>G(x,y,s,R(-20,-60,80,60,c)+P('M-24-60L20-92 64-60z',d)+R(-46,-100,30,100,c)+P('M-50-100L-31-150-12-100z',d)+S('M-31-150V-166M-37-160H-25','#f0e6d0',2.500)+N(3,i=>P(`M${0+i*20}-18V-38a5 6 0 0110 0V-18z`,'#5b86b8'))+P('M-37 0V-20a6 7 0 0112 0V0z','#4a3528'));
+const baum=(x,y,s,c='#2f7d4f')=>G(x,y,s,R(-4,-22,8,22,'#5d4330')+P('M0-90L24-46H12L30-18H-30L-12-46H-24z',c));
+const kahl=(x,y,s,c='#2a211d')=>G(x,y,s,S('M0 0V-80M0-40L-18-62M0-52L16-76M0-26L14-42',c,6));
+const feuer=(x,y,s=1)=>G(x,y,s,C(0,-16,36,'#ff9f43','opacity=".22"')+P('M-16 0Q-22-20-6-32Q-6-20 2-24Q0-40 10-50Q10-34 18-22Q24-8 14 0z','#ff8a2b')+P('M-8 0Q-10-14 2-24Q4-12 10-10Q12-2 8 0z','#ffd76b')+S('M-20 4L20-2M-20-2L20 4','#5d4330',5));
+const wasser=(y,c,l)=>R(0,y,480,370-y,c)+N(9,i=>S(`M${(i*131)%440} ${y+14+(i*37)%(350-y)}q10-6 20 0t20 0`,l,2,'opacity=".6"'));
+const flagge=(x,y,f,w=54,h=34)=>S(`M${x} ${y}V${y+92}`,'#caa977',3.500)+f.map((c,i)=>f.v?R(x+i*w/3,y,w/3,h,c):R(x,y+i*h/3,w,h/3+.3,c)).join('');
+const fahneV=a=>{a.v=1;return a};
+const sgr=['#1a1a1a','#d62828','#f5c542'];
+const menge=(y,n,c)=>N(n,i=>{const x=(i*480/n)+((i*37)%14),t=(i*29)%16;return C(x+8,y-t,9,mix(haut,'#6b4a35',(i%4)/5))+P(`M${x-8} 370V${y-t+22}q16-20 32 0V370z`,c[i%c.length])});
+const segel=(x,y,s,kr='')=>G(x,y,s,P('M-70 0H76L56 34H-50z','#7a4a2b')+P('M-70 0H76L73 8H-67z','#a0683f')+S('M-20 0V-112M32 0V-90','#5d3a22',5)+P('M-56-98Q-20-86 14-98Q22-60 14-24Q-20-14-56-24Q-46-60-56-98z','#f4ead2')+P('M12-80Q34-70 60-80Q66-52 60-20Q34-12 12-20Q20-50 12-80z','#e8dabc')+kr+P('M-20-112l22 6-22 6z','#e0564f'));
+const krz='M-24-78V-38M-42-58H-6';
+return{
+zeitstrahl:H('#0d1b3e','#e08a5a')+sterne()+sonne(240,232,30,'#ffc36b')+huegel(280,'#3b2b4a',14)+P('M14 272L58 196 102 272z','#c99b55')+P('M58 196L74 272H102z','#9a7238')+G(126,272,.55,tempel(0,0,120,70,5))+burg(262,274,.55)+kirche(338,274,.62)+R(384,226,46,48,'#7b5a50')+P('M384 226l15-12v12l15-12v12l16-12v12z','#5e433c')+R(388,190,8,36,'#5e433c')+R(442,164,26,110,'#4d6b8f')+N(8,i=>R(447+(i%2)*9,174+Math.floor(i/2)*22,6,10,'#ffe09a'))+P('M0 274H480V370H0z','#241a30')+S('M20 318H446','#f5c542',5)+P('M462 318l-20-11v22z','#f5c542')+N(5,i=>C(58+i*92,318,8,['#f5c542','#4c9aff','#b388ff','#ff9f43','#f0605d'][i])),
+quellen:H('#8ec5e8','#e8dcc0',150)+R(0,140,480,60,'#a9794a')+R(0,196,480,70,'#8a5c36')+R(0,262,480,108,'#6b4528')+S('M0 140q60-8 120 0t120 0 120 0 120 0','#6fae5c',9)+P('M90 140L120 330H360L390 140z','#5a3a22')+P('M112 300H368L360 340H120z','#4a2f1b')+G(176,318,1.1,P('M-10-62h20v8q22 14 18 36Q24-2 8 0H-8Q-24-2-28-18-32-40-10-54z','#d9804a')+S('M-26-30H26M-27-22H27','#5a2d18',3)+S('M-12-56q-16 0-14 18M12-56q16 0 14 18','#d9804a',4))+C(252,314,14,'#e8c04a')+C(252,314,9,'#c99b2c')+C(276,322,10,'#e8c04a')+G(318,310,1,R(-26,-16,52,26,'#efe0ba')+C(-26,-3,13,'#d8c496')+C(26,-3,13,'#d8c496')+S('M-14-9H14M-14-2H10','#8a6a45',2))+M(62,138,.95,'#4c7fb0',{haar:'#5a3a22',x:S('M10-46L34-22','#4c7fb0',7)+S('M30-26L52 0','#8a6a45',4)+P('M48-4l12 2-2 14-12-6z','#aab4c2')})+M(424,138,.95,'#c96a4a',{haar:'#2b2018',x:S('M-10-46L-30-30','#c96a4a',7)+R(-46,-40,18,22,'#f4ead2')}),
+altsteinzeit:H('#24305e','#f0905a')+sonne(370,190,34,'#ffb45e')+P('M0 250L90 130 150 210 230 110 330 250z','#4a4570')+P('M230 110l-24 32 18-6 14 12 10-12z','#e8ecf5')+huegel(268,'#5a4a3c',18)+G(236,292,1.15,P('M-70 0V-46Q-66-92-14-90Q10-108 40-96Q66-88 66-54Q72-30 64 0H52Q56-24 48-40Q40-30 30-30V0H12V-26H-34V0H-52V-26L-56 0z','#6b4630')+S('M60-50Q78-24 70 0Q66 14 56 8','#6b4630',11)+S('M50-44Q58-10 84-22','#f4ead2',6)+C(46,-72,3,'#1a120c')+P('M20-84q-14 20 2 36 12-14-2-36z','#54361f')+S('M-70-46q-12 14-8 28','#54361f',4))+M(80,322,.9,'#9a6a3e',{haar:'#2b1a10',hose:'#7a5230',x:S('M8-46L30-54','#e0ac7d',6)+S('M-6-70L62-46','#c9a36a',3.500)+P('M60-52l16 10-18 4z','#d6dbe3')})+M(120,338,.95,'#8a5a34',{haar:'#3b2414',hose:'#6b4528',x:S('M8-46L30-56','#e0ac7d',6)+S('M-8-74L62-44','#c9a36a',3.500)+P('M60-50l16 11-18 3z','#d6dbe3')})+feuer(410,336,1.1),
+jungsteinzeit:H('#7fc3ea','#dff0e0')+sonne(80,70,28)+huegel(210,'#7fb069',26)+huegel(250,'#5f9a52',14)+N(3,i=>G(110+i*130,254+(i%2)*10,1,R(-42,-40,84,40,'#c9a06a')+P('M-54-38L0-96 54-38z','#8a6535')+S('M-40-44L0-90 40-44','#6b4c26',3)+R(-10,-28,20,28,'#4a3218')+S('M-42-20H-12M12-20H42','#a8824e',2)))+R(0,290,480,80,'#c9a23f')+N(40,i=>S(`M${6+i*12} 370V${302+(i*7)%14}`,'#e8c65a',3)+C(6+i*12,300+(i*7)%14,4,'#f2d878'))+G(400,288,.9,P('M-30-34q30-14 56 0v16H-30z','#f4f0e6')+C(34,-36,10,'#4a4038')+R(-24,-18,6,18,'#4a4038')+R(14,-18,6,18,'#4a4038'))+G(334,292,.75,P('M-30-34q30-14 56 0v16H-30z','#f4f0e6')+C(34,-36,10,'#4a4038')+R(-24,-18,6,18,'#4a4038')+R(14,-18,6,18,'#4a4038'))+M(58,318,1,'#b5693c',{haar:'#3b2414',robe:1,x:S('M10-44L30-30','#e0ac7d',6)+S('M30-30q18-10 14-26','#c9d2de',4)}),
+aegypten:H('#f6b65c','#fde3a8')+sonne(380,84,34,'#fff0b0')+P('M20 250L140 84 260 250z','#d9a04e')+P('M140 84L180 250H260z','#b37c34')+P('M210 250L300 128 390 250z','#d9a04e')+P('M300 128L330 250H390z','#b37c34')+R(0,248,480,40,'#e3b566')+wasser(286,'#3f8fc4','#a8d8f0')+R(0,280,480,9,'#5fa052')+G(170,322,1,P('M-70-14Q0 16 74-20Q60 14 0 14Q-56 14-70-14z','#8a5a30')+S('M0 6V-86','#6b4528',4)+P('M4-82Q50-50 4-14z','#f8efd8'))+M(140,318,.55,'#f4f0e6',{haar:'#1a120c'})+G(430,284,1,S('M0 0Q-6-50 4-92','#7a5230',8)+S('M4-92q-30-10-44 12M4-92q30-12 44 10M4-92q-16-24-36-20M4-92q18-24 36-16M4-92q-4 20-18 30M4-92q8 18 22 26','#3f8a48',7))+M(52,284,1,'#f4f0e6',{robe:1,haut:'#a8703f',x:P('M-13-58V-74Q0-86 13-74V-58L9-66H-9z','#2f6fb0')+S('M-11-70h22M-12-64h4M8-64h4','#f5c542',2.500)+S('M16 0V-78q8-6 0-12','#f5c542',3)}),
+athen:H('#5fb0e6','#e6f2f5')+sonne(70,70,26)+P('M40 250L110 170H370L450 250z','#a89a7c')+P('M110 170H370L390 192H92z','#c4b795')+tempel(140,164,200,74,8)+huegel(262,'#8aa05c',12)+N(4,i=>S(`M${20-i*6} ${292+i*22}H${460+i*6}`,'#d9ceb2',10))+N(9,i=>M(48+i*48,322+(i%2)*26,.62,['#f4f0e6','#e8d6b0','#c96a4a','#5b86b8'][i%4],{robe:1,haar:i%2?'#3b2414':'#6b4a2a',x:i%3===0?S('M8-48L18-84','#e0ac7d',6):''})),
+'rom-republik':H('#e8a868','#fae6c4')+sonne(400,80,28)+R(0,250,480,120,'#c9b48c')+N(6,i=>S(`M0 ${262+i*20}H480`,'#b39c72',1.500))+tempel(60,250,360,130,8)+R(214,128,52,14,'#b3282d')+M(180,340,1.35,'#fbf7ee',{robe:1,haar:'#4a3020',x:P('M-11-50L10-24 4 0 14 0 9-52z','#b3282d')+S('M10-44L26-60','#e0ac7d',6)})+M(300,340,1.35,'#fbf7ee',{robe:1,haar:'#8a8a8a',x:P('M11-50L-10-24-4 0-14 0-9-52z','#b3282d')+S('M-10-44L-26-60','#e0ac7d',6)})+N(4,i=>M(40+i*22,322,.7,'#efe6cf',{robe:1,haar:'#5a3a22'})+M(376+i*22,322,.7,'#efe6cf',{robe:1,haar:'#5a3a22'})),
+augustus:H('#6fb4e2','#f6e2c0')+huegel(230,'#93ad6c',22)+R(0,96,480,12,'#cdb98f')+R(0,166,480,8,'#cdb98f')+N(7,i=>P(`M${i*72-8} 108H${i*72+64}V250H${i*72+54}V148a26 26 0 00-52 0V250H${i*72-8}z`,'#dbc9a2'))+S('M0 92H480','#5fb4e8',5)+R(0,250,480,120,'#b9c07a')+P('M150 370L210 250H270L330 370z','#a39a8a')+N(5,i=>S(`M${204-i*13} ${268+i*22}H${276+i*13}`,'#8a8273',2))+R(186,300,108,70,'#e9e2d2')+R(178,292,124,12,'#fbf7ee')+M(240,294,1.8,'#fbf7ee',{robe:1,haut:'#efe8d8',x:P('M-11-50L10-22 6 0 15 0 9-52z','#b3282d')+S('M10-46L30-66','#efe8d8',6)+S('M-10-70q10-10 20 0','#5fa052',4)}),
+limes:H('#a8cfe6','#e8efe0')+N(12,i=>baum(20+i*42,196+(i%3)*6,1.1+(i%2)*.2,i%2?'#2f6b45':'#3b7d52'))+R(0,196,480,174,'#7a9a55')+N(33,i=>P(`M${i*15} 262V212l6-12 6 12V262z`,i%2?'#8a5f38':'#9a6d42'))+S('M0 226H480','#6b4528',4)+R(196,130,92,132,'#e6dcc6')+N(5,i=>S(`M196 ${152+i*22}H288`,'#c4b795',1.500))+R(182,122,120,10,'#6b4528')+S('M186 122V98H298V122M214 98V122M242 98V122M270 98V122','#6b4528',4)+R(206,70,72,52,'#e6dcc6')+P('M190 72L242 34 294 72z','#a4503c')+R(232,84,18,20,'#2b2018')+P('M0 286Q240 268 480 286V310Q240 292 0 310z','#5d7a3d')+M(110,344,1.25,'#b3282d',{hose:haut,x:helm+speer+R(-26,-50,18,34,'#b3282d','rx="4" stroke="#f5c542" stroke-width="2"')})+M(380,344,1.25,'#6b7a4a',{haar:'#c98a3a',hose:'#5d4330',x:C(-18,-34,14,'#8a5f38','stroke="#c9d2de" stroke-width="2"')+speer}),
+westrom:H('#3a1a2e','#f07a3c')+sonne(240,210,46,'#ffb050')+P('M0 260L60 200 130 250 210 190 300 250 390 204 480 256V370H0z','#4a2430')+R(0,268,480,102,'#3b2028')+saeule(90,280,150,'#cdb9a0')+R(66,118,120,12,'#cdb9a0')+saeule(160,280,150,'#cdb9a0')+P('M221 280V190l8 10 6-14 4 8V280z','#cdb9a0')+R(217,275,26,7,'#cdb9a0')+G(320,300,1,`<g transform="rotate(74)">${saeule(0,0,120,'#b8a48c')}</g>`)+P('M120 300l20-14 22 16-12 12h-26z','#a8947c')+feuer(60,300,1)+feuer(430,290,1.2)+M(300,346,1.2,'#5d4a3a',{haar:'#c98a3a',hose:'#3b2b20',x:speer+C(-16,-36,14,'#8a5f38','stroke="#c9d2de" stroke-width="2"')})+G(384,340,.8,P('M-12 0V-9L-6-3 0-12 6-3 12-9V0z','#f5c542')),
+staende:H('#8fb8dc','#efe3c8')+burg(390,236,.72)+kirche(90,236,.8)+huegel(248,'#7fa05c',14)+R(0,300,480,70,'#6b8a48')+M(70,346,1.55,'#8a5f38',{haar:'#5a3a22',hose:'#5d4330',x:S('M18 2V-84M10-84V-98M18-84V-98M26-84V-98M10-84H26','#6b4528',3)+P('M-13-70Q0-84 13-70z','#c9a23f')})+M(180,346,1.55,'#8d98a8',{hose:'#6b7686',x:helm+R(-28,-50,20,32,'#b3282d','rx="5"')+S('M-18-48V-20M-26-36H-10','#fff',3)+S('M16-16V-64M10-54H22','#d6dbe3',4)})+M(292,346,1.55,'#7a3f8f',{robe:1,x:P('M-9-72L0-94 9-72z','#f4ead2')+S('M0-90V-74M-4-82H4','#f5c542',2)+S('M18 0V-80q0-14-10-10','#f5c542',3)+S('M0-48V-20M-6-40H6','#f5c542',3)})+M(404,346,1.65,'#b3282d',{robe:1,x:krone+P('M-15 0L-9-50-18-8zM15 0L9-50 18-8z','#f4ead2')+S('M14-30L24-56','#f5c542',4)+C(24,-59,4,'#f5c542')}),
+lehnswesen:R(0,0,480,370,'#5a4a58')+N(5,i=>S(`M0 ${50+i*50}H480`,'#4a3c49',2)+N(6,j=>S(`M${(i%2)*40+j*84} ${50+i*50}v-50`,'#4a3c49',2)))+P('M60 200V90a34 40 0 0168 0V200z','#8fc3e6')+S('M94 52V200M60 128H128','#3b2f3a',5)+P('M200 30H280V170L240 150 200 170z','#b3282d')+S('M240 50V120M218 78H262','#f5c542',7)+R(0,286,480,84,'#3b2f3a')+P('M130 370L170 286H480V370z','#8a2a30')+R(316,150,96,140,'#8a5f38')+P('M316 152l14-26 14 20 20-30 20 30 14-20 14 26z','#a87840')+R(330,170,68,80,'#b3282d')+M(364,312,1.7,'#2f5f9a',{robe:1,x:krone+P('M-9-58Q0-44 9-58L6-50H-6z','#8a6a45')+S('M-9-44L-40-34','#2f5f9a',8)+C(-43,-33,4,haut)})+G(236,330,1.6,P('M-16 0H14L10-14Q14-38 4-44Q-10-44-12-22z','#5f8a4a')+C(2,-52,9,haut)+P('M-8-54a10 10 0 0120-2q-10-6-20 2z','#6b4528')+S('M4-36L26-42','#5f8a4a',7)+C(29,-42,4,haut)+S('M-10-18L-24 2','#c9d2de',3)),
+karl:H('#23305c','#c98a6a')+sterne(18)+P('M130 270V150L240 84 350 150V270z','#a89a8a')+P('M120 152L240 70 360 152 340 156 240 90 140 156z','#5b6b80')+R(228,38,24,36,'#a89a8a')+P('M222 40L240 10 258 40z','#5b6b80')+N(5,i=>P(`M${152+i*38} 226V188a9 11 0 0118 0V226z`,'#ffd98a'))+R(0,268,480,102,'#4a3b3a')+P('M190 370L216 268H264L290 370z','#9a2a30')+M(240,358,2.5,'#8a2438',{robe:1,x:P('M-9-62Q-8-44 0-42Q8-44 9-62Q0-56-9-62z','#e8dcc8')+P('M-10-73H10V-84H-10z','#f5c542')+S('M-10-80Q0-94 10-80','#f5c542',3)+S('M0-94V-86M-3-91H3','#f5c542',2)+C(-5,-78,1.600,'#3b7dd8')+C(5,-78,1.600,'#d62828')+S('M-11-44L-24-34','#8a2438',7)+C(-26,-38,6,'#f5c542')+S('M-26-44V-51M-29-48H-23','#f5c542',2)+S('M11-44L23-36','#8a2438',7)+S('M24-14V-74M18-28H30','#d6dbe3',3.500)+P('M-15 0L-9-50-20-4zM15 0L9-50 20-4z','#3b5f9a')})+M(80,350,1.15,'#8d98a8',{x:helm+speer})+M(400,350,1.15,'#8d98a8',{x:helm+speer}),
+'leben-ma':H('#8cc4e8','#f0ead2')+sonne(420,60,24)+P('M20 236Q90 110 170 236z','#7a8f5a')+burg(96,166,.72)+huegel(236,'#8aad62',16)+kirche(246,246,.85,'#e6dcc6')+R(276,204,60,42,'#e6dcc6')+P('M270 206h72l-10-20h-52z','#8a5a4a')+N(5,i=>haus(338+i*28,262+(i%2)*8,26,34+(i%3)*12,['#e8d6b0','#d9b08a','#efe3c8'][i%3],['#a4503c','#7a4a3a'][i%2]))+R(322,262,158,30,'#a39a8a')+N(9,i=>R(322+i*18,254,10,10,'#a39a8a'))+R(0,290,480,80,'#a8b86a')+G(200,330,1,R(-44,-34,88,34,'#8a5f38')+P('M-54-60H54L46-36H-46z','#d9534f')+N(4,i=>P(`M${-40+i*26}-60h12l-2 24h-10z`,'#fff'))+S('M-46-38V0M46-38V0','#6b4528',4)+N(5,i=>C(-30+i*15,-37,6,['#e8a030','#c0392b','#6fae5c'][i%3])))+M(130,344,1,'#4c7fb0',{robe:1,haar:'#5a3a22'})+M(290,346,1,'#5d4330',{robe:1,x:P('M-10-62a10 12 0 0120 0L8-54H-8z','#5d4330')+C(0,-64,6,haut)})+M(60,350,1,'#8a5f38',{haar:'#3b2414'}),
+pest:H('#0f1530','#3a3550')+sterne(20)+C(390,64,26,'#f0e8c8')+C(380,58,22,'#1b2140')+N(6,i=>haus(i*52-10,212,48,70+(i%3)*22,['#3f3a50','#4a4258','#38344a'][i%3],'#2a2438'))+R(0,210,330,30,'#4a4558')+wasser(238,'#1c2c4c','#5a78a8')+segel(376,236,.95,'')+P('M0 236H250L230 370H0z','#3b3648')+S('M250 252L318 240','#8a6a45',7)+N(5,i=>G(236-i*44,266+(i*19)%40,1,P('M-13 0Q-12-13 2-13Q14-11 17-2L13 1z','#17131f')+S('M-13-1q-13 2-18-5','#c98a8a',2.500)+C(11,-6,1.600,'#ff6b5e')+C(5,-13,3.500,'#17131f')))+M(60,352,1.2,'#5d4a5a',{robe:1,x:P('M-10-62a10 12 0 0120 0L8-54H-8z','#4a3b48')+C(0,-65,6,haut)+S('M10-44L26-46','#5d4a5a',6)+R(22,-50,9,14,'#ffd76b')+C(26,-43,16,'#ffd76b','opacity=".25"')}),
+kreuzzuege:H('#f0a860','#fbe2b0')+sonne(90,80,30,'#fff0c0')+huegel(230,'#d9a860',30)+R(220,150,250,90,'#e0c08a')+N(13,i=>R(220+i*20,142,11,10,'#e0c08a'))+turm(208,240,30,120,'#cda870')+turm(446,240,30,120,'#cda870')+P('M300 142V116H392V142z','#e8d2a2')+P('M308 116Q306 62 346 56Q386 62 384 116z','#f0b93a')+S('M346 56V42','#c98a20',3)+R(408,96,14,54,'#efe0ba')+P('M404 96L415 74 426 96z','#5b86b8')+P('M326 240V206a20 22 0 0140 0V240z','#7a5230')+huegel(262,'#c9924e',12)+N(3,i=>G(60+i*78,340-(i%2)*14,1,P('M-34-12Q-36-46-4-44L22-46 34-68 50-60 40-40 30-24V0H22V-20H-18V0H-26z',['#7a5a42','#e8e0d0','#5a4030'][i])+P('M-6-44h22v24H-6z','#fff')+S('M5-42V-22M-4-33H14','#c0392b',4)+G(4,-34,.8,P('M-12-8L-10-40Q0-48 10-40L12-8z','#f4f0e6')+S('M0-38V-12M-8-28H8','#c0392b',4)+C(0,-54,10,'#9aa7b8')+R(-6,-57,12,3,'#1d2230')+S('M14-10V-104','#6b4528',3)+P('M14-104h28l-8 9 8 9H14z','#fff')+S('M24-102V-88M17-95H31','#c0392b',3)))),
+buchdruck:H('#7cc4ee','#e2f2f6',200)+wasser(178,'#2f7fb0','#a8dcf4')+segel(346,190,1,S(krz,'#c0392b',8))+C(430,56,22,'#fff3c0')+P('M0 0H214V370H0z','#6b4a34')+N(4,i=>S(`M0 ${92*i+40}H214`,'#5a3c29',2))+R(208,0,12,370,'#4a3020')+R(0,318,214,52,'#4a3020')+R(34,70,16,250,'#a87840')+R(164,70,16,250,'#a87840')+R(26,62,162,20,'#c08f52')+R(26,150,162,16,'#a87840')+R(100,82,14,90,'#8d98a8')+N(5,i=>S(`M100 ${92+i*14}l14 6`,'#5b6675',2.500))+S('M107 126L190 108','#7a5230',7)+R(66,172,82,14,'#5b6675')+R(44,222,126,16,'#c08f52')+R(66,206,82,16,'#f8f2e0')+S('M74 212H138M74 217H128','#4a4038',1.500)+N(6,i=>R(60+(i%3)*4,306-i*5,64,5,i%2?'#f8f2e0':'#e0d4b4'))+S('M10 40H204','#caa977',2)+N(4,i=>P(`M${20+i*48} 40h34v26h-34z`,'#f8f2e0'))+huegel(364,'#1f5f88',4),
+reformation:R(0,0,480,370,'#4a5468')+N(7,i=>S(`M0 ${40+i*48}H480`,'#3d4658',2)+N(6,j=>S(`M${(i%2)*44+j*88} ${40+i*48}v-48`,'#3d4658',2)))+P('M120 330V150Q120 50 220 36Q320 50 320 150V330z','#8a8478')+P('M142 330V156Q144 76 220 62Q296 76 298 156V330z','#5d3a22')+S('M220 62V330','#3b2414',4)+N(3,i=>S(`M142 ${150+i*66}H298`,'#2b2f3a',6))+C(208,232,5,'#caa977')+C(232,232,5,'#caa977')+R(236,128,48,68,'#f8f2e0')+N(8,i=>S(`M242 ${138+i*7}H${276-(i%3)*6}`,'#5a5048',1.800))+C(260,132,2.500,'#2b2f3a')+R(0,328,480,42,'#2f3646')+M(366,352,2.300,'#2b2420',{robe:1,haar:'#4a3020',x:P('M-13-78H13V-73H-13zM-9-86H9V-78H-9z','#1a1614')+S('M-10-46L-34-66','#2b2420',8)+C(-37,-68,4,haut)+S('M-37-60V-82','#8a6a45',3)+R(-45,-88,16,8,'#9aa7b8')+P('M-4-52L0-44 4-52z','#fff')})+M(56,350,1.4,'#7a5a42',{robe:1,haar:'#5a3a22'})+M(96,356,1.3,'#4c6a8a',{robe:1,haar:'#8a6a3a'}),
+dreissig:H('#2b2030','#c9603a')+huegel(230,'#4a3230',18)+haus(40,246,60,50,'#5a423a','#3b2620')+haus(130,250,54,44,'#5a423a','#3b2620')+kirche(232,250,.75,'#6b5248','#3b2620')+feuer(70,196,1)+feuer(158,206,.9)+feuer(256,186,1.1)+N(5,i=>C(60+i*50,120-(i%3)*24,30+i*4,'#1a1218','opacity=".45"'))+R(0,256,480,114,'#3b2a24')+N(9,i=>S(`M${250+i*24} 330L${272+i*24} 110`,'#a8824e',3)+P(`M${268+i*24} 112l6-18 2 19z`,'#d6dbe3'))+N(7,i=>M(252+i*32,346+(i%2)*10,1.05,['#8a5a34','#4a5a72','#7a3a34'][i%3],{hose:'#3b3340',x:P('M-17-71Q0-66 17-71L9-76Q0-88-9-76z','#2b2420')+S('M7-80q10-8 14 2','#e0564f',3)}))+M(74,352,1.05,'#6b5a4a',{robe:1,x:P('M-10-62a10 12 0 0120 0L8-54H-8z','#5a4a3c')+C(0,-65,6,haut)})+M(110,354,.65,'#7a6a5a',{haar:'#5a3a22'}),
+absolutismus:H('#6ab0e8','#fbeec8')+sonne(240,74,40,'#ffd23f')+N(16,i=>`<g transform="rotate(${i*22.5} 240 74)">${P('M236 22L240 0 244 22z','#ffd23f')}</g>`)+R(30,150,420,86,'#f2e2bc')+R(24,142,432,10,'#d9c08a')+R(190,122,100,114,'#f8ecce')+P('M182 124L240 92 298 124z','#d9c08a')+N(13,i=>i>4&&i<8?'':P(`M${44+i*31.500} 206V174a8 9 0 0116 0V206z`,'#6a8fb8'))+N(3,i=>P(`M${202+i*30} 236V170a8 9 0 0116 0V236z`,'#4a6f98'))+R(0,236,480,134,'#7db35c')+P('M190 370L222 236H258L290 370z','#efe0b8')+N(6,i=>P(`M${26+i*30} 300l12-38 12 38z`,'#2f7d4f')+P(`M${292+i*30} 300l12-38 12 38z`,'#2f7d4f'))+`<ellipse cx="96" cy="326" rx="54" ry="13" fill="#5fb4e8"/>`+S('M96 322V282M96 284q-22-2-28 34M96 284q22-2 28 34','#cdeefc',4)+M(240,364,2.100,'#2f4f9a',{hose:'#f8f2e0',x:P('M-13-54Q-18-82 0-82Q18-82 13-54L9-60Q10-74 0-74Q-10-74-9-60z','#3b2414')+P('M-14-24L-10-52-24 0zM14-24L10-52 24 0z','#2f4f9a')+S('M-20-6L-13-40M20-6L13-40','#f5c542',2)+S('M18 2V-44','#f5c542',3)}),
+aufklaerung:H('#1a1730','#4a3a5e')+N(5,i=>C(240,150,210-i*36,'#ffd76b','opacity=".09"'))+N(14,i=>`<g transform="rotate(${-91+i*14} 240 214)">${S('M240 60V20','#ffd76b',4)}</g>`)+P('M240 214Q170 176 96 196V304Q170 284 240 322z','#f8f2e0')+P('M240 214Q310 176 384 196V304Q310 284 240 322z','#e8dcc0')+S('M240 214V322','#a8946a',3)+N(5,i=>S(`M116 ${216+i*16}Q170 ${200+i*16} 226 ${230+i*16}M254 ${230+i*16}Q310 ${200+i*16} 364 ${216+i*16}`,'#b3a27e',2))+R(228,110,24,92,'#fbf7ee')+P('M240 56Q262 84 240 108Q218 84 240 56z','#ffb43a')+P('M240 78Q250 92 240 106Q230 92 240 78z','#fff3c0')+R(0,330,480,40,'#3b2a3a')+M(52,362,1.75,'#5a3f6b',{x:P('M-12-56Q-15-78 0-78Q15-78 12-56L8-62Q9-71 0-71Q-9-71-8-62z','#f0ece4')+S('M10-44L26-62','#5a3f6b',7)})+M(428,362,1.75,'#3f5f7a',{x:P('M-12-56Q-15-78 0-78Q15-78 12-56L8-62Q9-71 0-71Q-9-71-8-62z','#f0ece4')+S('M-10-44L-26-62','#3f5f7a',7)}),
+revolution:H('#5a6f94','#f0b888')+R(110,110,260,150,'#7a7484')+N(13,i=>R(110+i*20.500,100,12,12,'#7a7484'))+N(4,i=>turm(98+i*80,260,42,186,'#8f8899'))+P('M220 260V222a20 22 0 0140 0V260z','#2b2430')+N(6,i=>C(70+i*70,96-(i%3)*22,26+(i%2)*14,'#ddd6d6','opacity=".4"'))+feuer(170,262,.9)+feuer(330,262,.8)+flagge(240,176,fahneV(['#2f5fb0','#f8f8f8','#d63a3a']),84,52)+menge(296,15,['#8a3a3a','#3f5f8a','#8a6a45','#5d5a6b'])+N(6,i=>S(`M${40+i*78} 330V${230+(i%2)*14}`,'#6b4528',4)+P(`M${35+i*78} ${232+(i%2)*14}l5-20 5 20z`,'#d6dbe3')),
+industrialisierung:H('#7a8496','#e8b88a')+N(3,i=>N(4,j=>C(94+i*92+j*22,60-j*10+i*8,20+j*7,'#5a5a66','opacity=".45"')))+N(3,i=>P(`M${76+i*92} 230L${82+i*92} 84h18l6 146z`,'#8a4a3c')+R(80+i*92,84,22,7,'#5e3028'))+P('M30 270V190l50-32v32l50-32v32l50-32v32l50-32v32l50-32v32l50-32V270z','#a65a48')+N(8,i=>R(48+i*34,216,20,26,'#ffd98a')+S(`M${58+i*34} 216v26`,'#7a4032',2))+haus(352,270,36,46,'#8a6a5a','#4a3a3a')+haus(392,270,36,60,'#7a5f52','#4a3a3a')+haus(432,270,40,50,'#8a6a5a','#4a3a3a')+R(0,268,480,102,'#6b6358')+S('M0 344H480','#3b3630',5)+N(16,i=>R(i*31,346,20,6,'#4a3b2c'))+G(150,342,1.150,R(-56,-46,84,28,'#2f5f4a')+R(26,-68,40,50,'#24483a')+R(20,-74,52,7,'#1a3228')+R(34,-60,22,20,'#ffe09a')+R(-48,-72,14,28,'#1a3228')+P('M-54-74h26l-4-9h-18z','#1a3228')+C(-12,-48,9,'#c9a23f')+N(3,i=>C(-40+i*30,-12,13,'#1d2230','stroke="#c0392b" stroke-width="3"'))+C(50,-10,10,'#1d2230','stroke="#c0392b" stroke-width="3"')+P('M-56-18L-72 0h16z','#c0392b'))+N(2,i=>G(280+i*96,342,1.150,R(-32,-48,72,36,i?'#7a5230':'#8a3a3a')+N(3,j=>R(-26+j*22,-42,15,14,'#ffe09a'))+C(-18,-8,8,'#1d2230')+C(24,-8,8,'#1d2230')))+N(4,j=>C(96-j*22,238-j*16,14+j*6,'#f0ece8','opacity=".6"')),
+rev1848:H('#7f9cc4','#f4d9b0')+N(4,i=>haus(-10+i*62,266,58,110+(i%2)*24,['#d9b08a','#c9a07a','#e0c4a0'][i%3],'#7a4a3a'))+R(290,150,160,116,'#c98a6a')+P('M280 152Q370 70 460 152z','#6b7686')+R(346,70,48,60,'#c98a6a')+P('M340 72L370 26 400 72z','#6b7686')+N(4,i=>P(`M${306+i*36} 236V196a9 10 0 0118 0V236z`,'#ffe09a'))+R(0,264,480,106,'#8a8278')+flagge(236,60,sgr,110,66)+S('M236 60V262','#caa977',4.500)+N(3,i=>M(170+i*66,284,1.150,['#4a5a72','#8a3a3a','#4a6a4a'][i],{haar:'#3b2414',x:S('M10-46L28-72','#e0ac7d',6)}))+P('M40 370L90 296 150 280 330 284 400 300 440 370z','#5d4330')+N(7,i=>`<g transform="rotate(${-24+i*9} ${90+i*50} 316)">${R(66+i*50,304,60,14,i%2?'#8a5f38':'#a87840')}</g>`)+C(150,336,22,'none','stroke="#a87840" stroke-width="6"')+S('M150 314V358M128 336H172','#a87840',4)+C(330,340,20,'none','stroke="#a87840" stroke-width="6"')+S('M330 320V360M310 340H350','#a87840',4),
+kaiserreich:R(0,0,480,370,'#e8d2a2')+P('M0 0H480V56Q240 96 0 56z','#d9b86a')+N(6,i=>P(`M${12+i*80} 236V124a28 32 0 0156 0V236z`,'#a8cbe0')+S(`M${12+i*80} 236V124a28 32 0 0156 0V236`,'#c9a040',5)+S(`M${40+i*80} 94V236M${12+i*80} 170H${68+i*80}`,'#c9a040',2))+N(2,i=>G(140+i*200,30,1,S('M0-30V20M-26 24Q0 44 26 24','#c9a040',3)+N(5,j=>C(-24+j*12,20+(j%2)*5,3.500,'#fff6c8'))))+R(0,250,480,120,'#9a6a42')+P('M90 370L150 286H330L390 370z','#8a2a30')+R(170,262,140,40,'#7a2028')+M(240,268,1.500,'#24365e',{x:P('M-9-60Q-13-50-6-52L0-56 6-52Q13-50 9-60Q0-54-9-60z','#f0ece4')+S('M-10-50L8-28','#f5c542',3)+P('M-10-68a10 10 0 0120 0z','#e8e4dc')})+N(4,i=>M(40+i*42,346-i*6,1.300,'#24365e',{x:P('M-11-66a11 11 0 0122 0z','#1a1a22')+P('M-2-76L0-90 2-76z','#f5c542')+S('M8-46L22-86','#24365e',6)+S('M22-80L30-122','#d6dbe3',3)})+M(440-i*42,346-i*6,1.300,'#24365e',{x:P('M-11-66a11 11 0 0122 0z','#1a1a22')+P('M-2-76L0-90 2-76z','#f5c542')+S('M-8-46L-22-86','#24365e',6)+S('M-22-80L-30-122','#d6dbe3',3)})),
+wk1:H('#4a5058','#b8a890')+C(370,90,28,'#e0d4b8','opacity=".7"')+huegel(216,'#5d564a',10)+kahl(60,226,1.100)+kahl(200,220,.8)+kahl(420,226,1.200)+N(4,i=>C(120+i*90,196-(i%2)*14,24+(i%3)*8,'#8a8478','opacity=".4"'))+R(0,226,480,144,'#5a4a38')+N(6,i=>S(`M${20+i*88} 258V214M${8+i*88} 220L${32+i*88} 252M${32+i*88} 220L${8+i*88} 252`,'#2b2622',4))+S('M0 226Q22 240 44 226T88 226T132 226T176 226T220 226T264 226T308 226T352 226T396 226T440 226T484 226M0 244Q22 232 44 244T88 244T132 244T176 244T220 244T264 244T308 244T352 244T396 244T440 244T484 244','#2b2622',2)+P('M0 274H480V370H0z','#33291f')+N(11,i=>`<ellipse cx="${22+i*44}" cy="276" rx="25" ry="10" fill="${i%2?'#a08c66':'#8f7c58'}"/>`)+N(12,i=>R(i*42,290,4,80,'#6b5538'))+S('M0 312H480M0 342H480','#6b5538',4)+N(3,i=>M(110+i*120,364,1.150,'#6b7058',{hose:'#5d624c',x:P('M-13-64a13 13 0 0126 0z','#5d6658')+S('M10-44L26-70','#5a4030',4)}))+N(5,i=>C(30+i*105,262,6,'#c0392b')+C(30+i*105,262,2.500,'#1a1218')+S(`M${30+i*105} 268v10`,'#4a6a3a',2)),
+weimar:H('#1b1436','#6a2f5e')+sterne(16)+N(8,i=>R(i*62-8,120+(i*37)%70,56,180,['#2b2348','#352a55','#241c3e'][i%3])+N(6,j=>R(i*62+2+(j%2)*22,136+(i*37)%70+Math.floor(j/2)*28,12,14,(i+j)%3?'#ffd76b':'#4a3d6b')))+R(150,96,180,96,'#8a2a4a','rx="6" stroke="#ffd76b" stroke-width="4"')+N(12,i=>C(158+i*15,103,3,'#fff3c0')+C(158+i*15,185,3,'#fff3c0'))+'<text x="240" y="157" text-anchor="middle" font-family="var(--mono)" font-weight="800" font-size="36" fill="#ffd76b">BERLIN</text>'+R(0,290,480,80,'#2b2030')+M(110,350,1.500,'#1d2230',{hose:'#1d2230',x:P('M-13-73H13V-70H-13zM-8-86H8V-73H-8z','#0f1118')+S('M10-46L30-52','#1d2230',7)})+G(168,350,1.500,P('M-12-18L-9-48Q0-54 9-48L12-18 16-12H-16z','#d63a6a')+R(-7,-14,4,14,haut)+R(4,-14,4,14,haut)+C(0,-62,9,haut)+P('M-11-58Q-12-74 0-74Q12-74 11-58L8-64H-8z','#1a1218')+S('M-9-46L-24-52','#e0ac7d',5))+G(350,348,1.200,P('M-46-40H40L26-8H-30z','#6b7686')+S('M34-34L76-44','#8a6a45',5)+C(-24,2,12,'#1d2230','stroke="#9aa7b8" stroke-width="3"')+N(9,i=>`<g transform="rotate(${(i*23)%40-20} ${-34+(i%5)*16} ${-46-Math.floor(i/5)*12})">${R(-46+(i%5)*16,-54-Math.floor(i/5)*12,26,13,i%2?'#a8c8a0':'#d8cfa0','stroke="#5a6a50" stroke-width="1"')}</g>`)),
+ns:H('#120d14','#5a1f1c')+N(6,i=>C(130+i*46,96-(i%3)*26,38+(i%2)*16,'#0d090d','opacity=".55"'))+C(240,150,110,'#e0562a','opacity=".22"')+P('M196 146Q198 88 240 80Q282 88 284 146z','#3b3036')+S('M212 146Q214 100 240 84M268 146Q266 100 240 84M240 82V146','#e0762a',3)+feuer(240,140,1.200)+feuer(212,146,.8)+feuer(270,146,.8)+R(60,150,360,110,'#2b2329')+R(52,144,376,8,'#3b3036')+R(180,140,120,120,'#352b32')+P('M172 142L240 112 308 142z','#40353c')+N(6,i=>R(190+i*18,156,9,100,'#4d4048'))+N(4,i=>R(76+i*26,172,14,28,i%2?'#e0762a':'#1a1418')+R(76+i*26,214,14,28,'#1a1418')+R(312+i*26,172,14,28,i%2?'#1a1418':'#e0762a')+R(312+i*26,214,14,28,'#1a1418'))+[[62,56],[384,56]].map(([x,y])=>turm(x-6,260,42,130,'#352b32')).join('')+R(0,258,480,112,'#17110f')+N(7,i=>M(60+i*60,350+(i%2)*8,1.050,'#0f0c10',{hose:'#0f0c10',haut:'#2a2024',x:P('M-13-70H13L9-74Q0-86-9-74z','#0f0c10')})),
+wk2:H('#2a2f3c','#8a8088')+P('M0 220V130l20 8V104l26-8v44l16-14v90zM80 220V140l14-10 10 16 18-26v40l14 6v54zM330 220V120l20-14v30l22 6V96l20 10v114zM410 220v-60l16 6v-40l24-10v34l30 10v60z','#3b3e4a')+[[14,160],[36,180],[96,170],[346,150],[372,170],[432,170],[456,190]].map(([x,y])=>R(x,y,8,12,'#23252f')).join('')+R(0,216,480,154,'#4a4a50')+N(4,r=>N(9-r,i=>{const w=30+r*9,h=22+r*13+((i*17+r*7)%4)*7,x=240+(i-(8-r)/2)*(w+16+r*5)-w/2,y=248+r*34;return R(x,y-h,w,h,mix('#6e7078','#8f9198',(i%3)/3))+P(`M${x} ${y-h}l5-5h${w}l-5 5z`,'#b4b6bc')+R(x+w,y-h,4,h,'#3b3d45')}))+N(3,i=>G(196+i*44,362,1,C(0,-34,26,'#ffc36b','opacity=".22"')+R(-6,-24,12,24,'#f8f2e0')+P('M0-42Q8-32 0-25Q-8-32 0-42z','#ffb43a'))),
+teilung:H('#6f88a8','#d8d4cc')+N(4,i=>R(-6+i*56,120+(i%2)*26,50,140,['#e0a86a','#d98a5a','#e8c48a','#c97a5a'][i])+N(6,j=>R(4+i*56+(j%2)*20,134+(i%2)*26+Math.floor(j/2)*26,11,14,'#fff3c0')))+N(3,i=>R(284+i*68,110+(i%2)*16,60,150,['#8f949c','#7f848c','#999ea6'][i])+N(8,j=>R(292+i*68+(j%2)*26,122+(i%2)*16+Math.floor(j/2)*26,16,12,'#5d646e')))+R(0,250,480,120,'#8a8c84')+R(0,250,236,120,'#7fa05c')+R(0,214,480,84,'#c4c6c4')+N(9,i=>S(`M${i*56} 214V298`,'#9a9c9a',2.500))+`<ellipse cx="240" cy="212" rx="246" ry="8" fill="#aeb0ae"/>`+S('M22 280q20-40 44-8t40-20M130 286q8-44 34-20t30-22','#d63a6a',7,'opacity=".8"')+S('M150 256l16 20 18-26','#2f7fd0',6)+S('M250 198q8-14 16 0t16 0 16 0 16 0 16 0 16 0 16 0 16 0 16 0 16 0 16 0 16 0 16 0 16 0','#4a4d52',2.500)+G(386,216,1,S('M-20 0L-12-86M20 0L12-86M-17-30L15-60M17-30L-15-60','#5d646e',5)+R(-28,-120,56,36,'#6b727c')+R(-22,-113,44,16,'#cfe4ee')+P('M-34-120L0-138 34-120z','#4a5058')+P('M-28-104L-150-30-128-12z','#fff6c8','opacity=".35"'))+M(80,352,1.200,'#4c7fb0',{haar:'#5a3a22',x:S('M10-46L26-74','#e0ac7d',6)})+M(116,354,.8,'#d9534f',{haar:'#8a6a3a',x:S('M10-46L24-70','#e0ac7d',6)}),
+einheit:H('#101a40','#5a3f6e')+sterne(18)+[[90,70,'#ffd76b'],[380,60,'#ff7a6b'],[250,40,'#7fd0ff']].map(([x,y,c])=>N(12,i=>`<g transform="rotate(${i*30} ${x} ${y})">${S(`M${x} ${y-12}V${y-34}`,c,3)}</g>`)+C(x,y,3,c)).join('')+R(110,128,260,26,'#e6d2a2')+R(126,112,228,18,'#d4bf8c')+N(6,i=>saeule(126+i*45.600,250,96,'#eedcb0'))+R(104,154,272,7,'#c9b27c')+G(240,112,1,R(-22,-14,44,14,'#6fae9a')+N(4,i=>P(`M${-30+i*14}-14q2-20 12-20l6-6 2 10-6 4v12z`,'#5f9a88'))+S('M14-14V-46','#5f9a88',3)+C(14,-34,4,'#6fae9a'))+R(0,250,480,120,'#3b3450')+R(0,266,480,60,'#c4c6c4')+N(9,i=>S(`M${i*56} 266V326`,'#9a9c9a',2.500))+S('M20 306q20-34 44-8t40-18M330 310q8-36 34-16t30-20','#d63a6a',7,'opacity=".8"')+S('M180 300l16 16 20-26','#2f7fd0',6)+N(10,i=>M(34+i*46,270,.85,['#4c7fb0','#d9534f','#e8a030','#5fa052','#8a5fb0'][i%5],{haar:['#3b2414','#8a6a3a','#1a1218'][i%3],x:S('M-10-48L-24-78M10-48L24-78','#e0ac7d',6)}))+flagge(312,166,sgr,70,42)+menge(338,14,['#5a4a72','#3f5f8a','#8a4a5a','#4a6a5a'])
+}})();
+function szene(id){return `<svg viewBox="0 0 480 370" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${SZENEN[id]||''}</svg>`}
+/* Jede Lektion beginnt mit ihrer Szene; Anzeigedauer nach Textlänge (ca. 13 Zeichen je Sekunde) */
+for(const L of LESSONS){L.steps=[{text:L.lead,els:[{s:SZENEN[L.id]||'',until:1}]},...L.steps.map(s=>({...s,els:s.els.map(e=>typeof e==='object'&&e.until!=null?{...e,until:e.until+1}:e)}))];
+ L.steps.forEach(s=>{s.dur=Math.max(5500,Math.round(s.text.length/13*1000)+800)})}
 
 /* ============ Speicher ============ */
 const store={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
@@ -867,29 +1230,31 @@ const view=document.getElementById('view');
 function home(){
  view.innerHTML=`<div class="home"><div class="kicker">KOMPASS SCHULE</div><h1>Geschichte verstehen</h1>
  <p class="lead">Von den Pyramiden bis zum Mauerfall: Jede Lektion baut sich Schritt für Schritt auf wie ein kurzes Video. Wähle einen Bereich oder starte mit dem Zeitstrahl.</p>
+ <div class="gesamt"><span>${LESSONS.filter(l=>seen[l.id]).length} von ${LESSONS.length} Lektionen gesehen</span><div class="pb"><i style="width:${LESSONS.filter(l=>seen[l.id]).length/LESSONS.length*100}%"></i></div></div>
  <div class="bigtiles">${AREAS.map(a=>{const ls=byArea(a.id),r=ls.filter(l=>l.ready),s=r.filter(l=>seen[l.id]).length;
   return `<button class="big" data-a="${a.id}" style="--acc:var(${a.acc});--glow:${GLOW[a.acc]}">${areaIcon(a.icon,a.acc)}<div class="era">${a.era}</div><h2>${esc(a.name)}</h2><p>${esc(a.desc)}</p>
   <div class="ft"><span>${s}/${ls.length}</span><div class="pb"><i style="width:${s/ls.length*100}%"></i></div><span>${r.length===0?'bald':r.length<ls.length?r.length+' bereit':''}</span><span class="go">→</span></div></button>`}).join('')}
   <button class="big" data-q="1" style="--acc:var(--up);--glow:rgba(31,207,143,.16)"><svg class="bi" width="58" height="56" viewBox="0 0 60 56" aria-hidden="true"><circle cx="30" cy="26" r="20" stroke="var(--up)" stroke-width="2.4" fill="none"/><path d="M23 21a7 7 0 1114 0c0 5-7 5-7 10M30 38v1" stroke="var(--up)" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg><div class="era">10 FRAGEN</div><h2>Quiz</h2><p>Teste dein Wissen mit zufälligen Fragen aus allen fertigen Lektionen.</p>
   <div class="ft"><span>Bestwert: ${best==null?'–':best+' %'}</span><span style="margin-left:auto" class="go">→</span></div></button></div>
- <p class="disc">Die App wächst in Paketen. Lektionen mit „BALD“ folgen.</p></div>`;
+</div>`;
  view.querySelectorAll('[data-a]').forEach(b=>b.addEventListener('click',()=>{location.hash='b-'+b.dataset.a}));
  view.querySelector('[data-q]').addEventListener('click',()=>{location.hash='quiz'});
 }
 function area(id){const a=AREA[id];if(!a)return home();const ls=byArea(id);
  view.innerHTML=`<div style="--acc:var(${a.acc})"><button class="back" id="bk">← Startseite</button><div class="kicker">${a.era}</div><h1>${esc(a.name)}</h1><p class="lead">${esc(a.desc)}</p>
- <div class="lcards">${ls.map((l,i)=>`<button class="lc" data-l="${l.ready?l.id:''}" ${l.ready?'':'disabled'}><span class="ic">${i+1}</span><span><small>LEKTION ${i+1}</small><b>${esc(l.title)}</b><span>${esc(l.sub)}</span></span>${l.ready?(seen[l.id]?'<span class="ok">✓</span>':''):'<span class="soon">BALD</span>'}</button>`).join('')}</div></div>`;
+ <div class="lcards">${ls.map((l,i)=>`<button class="lc" data-l="${l.ready?l.id:''}" ${l.ready?'':'disabled'}><span class="ic${l.ready?" bild":""}">${l.ready?szene(l.id):i+1}</span><span><small>LEKTION ${i+1}</small><b>${esc(l.title)}</b><span>${esc(l.sub)}</span></span>${l.ready?(seen[l.id]?'<span class="ok">✓</span>':''):'<span class="soon">BALD</span>'}</button>`).join('')}</div>
+ <button class="start" id="bq">Quiz: ${esc(a.name)} →</button></div>`;
+ document.getElementById('bq').addEventListener('click',()=>{Q=null;location.hash='quiz-'+id});
  document.getElementById('bk').addEventListener('click',()=>{location.hash=''});
  view.querySelectorAll('.lc[data-l]').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.l)location.hash='l-'+b.dataset.l}));
 }
 
 /* ============ Lektions-Player ============ */
-const P={L:null,t:0,playing:false,speed:1,last:0,raf:0,cum:[],total:0,stepShown:-1};
+const P={L:null,t:0,playing:false,speed:[.5,1,2].includes(store.get('kg-tempo',1))?store.get('kg-tempo',1):1,vis:new Set(),last:0,raf:0,cum:[],total:0,stepShown:-1};
 function lesson(id){const L=LBY[id];if(!L)return home();const a=AREA[L.area],ls=byArea(L.area),idx=ls.findIndex(x=>x.id===id);
  const ready=LESSONS;const gi=ready.indexOf(L),prev=ready[gi-1],next=ready[gi+1];
  view.innerHTML=`<div style="--acc:var(${a.acc})"><button class="back" id="bk">← ${esc(a.name)}</button>
- <div class="kicker">${esc(a.name)} · LEKTION ${idx+1}</div><h1>${esc(L.title)}</h1><p class="lead">${esc(L.lead)}</p>
- <div class="player"><div class="cwrap" id="cw"><svg id="sv" viewBox="0 0 480 370" role="img" aria-label="Zeichnung zur Lektion"></svg><div class="overlay show" id="ov"><div>▶ ABSPIELEN</div></div></div>
+ <div class="kicker">${esc(a.name)} · LEKTION ${idx+1}</div><h1>${esc(L.title)}</h1><div class="player"><div class="cwrap" id="cw"><svg id="sv" viewBox="0 0 480 370" role="img" aria-label="Zeichnung: ${esc(L.title)}"></svg><div class="overlay show" id="ov"><div>▶ ABSPIELEN</div></div><div class="overlay" id="bl"><div></div></div></div>
  <div class="caption"><div class="no" id="sno"></div><p id="stx"></p></div>
  <div class="ctrl"><button class="cb" id="pp" aria-label="Abspielen">▶</button><button class="cb" id="rs" aria-label="Neustart">↺</button>
  <input type="range" id="seek" min="0" max="1000" value="0" aria-label="Spulen">
@@ -903,77 +1268,106 @@ function lesson(id){const L=LBY[id];if(!L)return home();const a=AREA[L.area],ls=
  document.getElementById('bk').addEventListener('click',()=>{location.hash='b-'+L.area});
  document.getElementById('pv').addEventListener('click',()=>{if(prev)location.hash='l-'+prev.id});
  document.getElementById('nx').addEventListener('click',()=>{location.hash=next?'l-'+next.id:'quiz'});
- P.L=L;P.t=0;P.playing=false;P.stepShown=-1;P.cum=[];let c=0;L.steps.forEach(s=>{P.cum.push(c);c+=s.dur});P.total=c;
+ P.L=L;P.t=0;P.playing=false;P.stepShown=-1;P.vis=new Set();P.cum=[];let c=0;L.steps.forEach(s=>{P.cum.push(c);c+=s.dur});P.total=c;
  document.getElementById('pp').addEventListener('click',toggle);
  document.getElementById('cw').addEventListener('click',toggle);
  document.getElementById('rs').addEventListener('click',()=>{P.t=0;play()});
  const sk=document.getElementById('seek');
  sk.addEventListener('input',()=>{P.t=sk.value/1000*P.total;draw()});
- view.querySelectorAll('[data-s]').forEach(b=>b.addEventListener('click',()=>{P.speed=+b.dataset.s;view.querySelectorAll('[data-s]').forEach(x=>x.classList.toggle('on',x===b))}));
- document.getElementById('chips').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(!b)return;const i=+b.dataset.i;P.t=P.cum[i]+(P.playing?0:L.steps[i].dur*.7);draw()});
- play(); /* Lektion startet sofort von selbst */
+ view.querySelectorAll('[data-s]').forEach(b=>b.addEventListener('click',()=>{P.speed=+b.dataset.s;store.set('kg-tempo',P.speed);view.querySelectorAll('[data-s]').forEach(x=>x.classList.toggle('on',x===b))}));
+ document.getElementById('chips').addEventListener('click',e=>{const b=e.target.closest('[data-i]');if(!b)return;const i=+b.dataset.i;P.vis.add(i);P.t=P.cum[i]+(P.playing?0:L.steps[i].dur*.7);draw()});
+ capHoehe();
+ /* Lektion startet von selbst – außer am Gerät ist „Bewegung reduzieren“ eingestellt */
+ if(ruhig&&ruhig.matches){P.vis.add(0);P.t=L.steps[0].dur*.7;draw()}else play();
 }
+const ruhig=window.matchMedia?matchMedia('(prefers-reduced-motion: reduce)'):null;
+/* Textfeld so hoch wie der längste Schritt, damit die Knöpfe nicht springen */
+function capHoehe(){const c=view.querySelector('.caption'),p=document.getElementById('stx');if(!c||!P.L)return;const alt=p.textContent,no=document.getElementById('sno');if(!no.textContent)no.textContent='SCHRITT';c.style.minHeight='0';let h=0;P.L.steps.forEach(s=>{p.textContent=s.text;h=Math.max(h,c.offsetHeight)});p.textContent=alt;c.style.minHeight=h+'px'}
+window.addEventListener('resize',capHoehe);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(capHoehe);
 function stepAt(t){let s=0;while(s<P.cum.length-1&&t>=P.cum[s+1])s++;return s}
 function elsFor(t){const L=P.L,s=stepAt(t),p=(t-P.cum[s])/L.steps[s].dur;let out='';
  L.steps.forEach((st,i)=>{if(i>s)return;const n=st.els.length;st.els.forEach((e,j)=>{const o=typeof e==='string'?{s:e}:e;if(o.until!=null&&s>=o.until)return;
-  let op=1;if(i===s){const a=.04+.5*j/Math.max(1,n);op=Math.max(0,Math.min(1,(p-a)/.12))}
+  let op=1;if(i===s){const a=.02+.4*j/Math.max(1,n);op=Math.max(0,Math.min(1,(p-a)/.08))}
   if(op>0)out+=`<g opacity="${op.toFixed(2)}" transform="translate(0 ${((1-op)*6).toFixed(1)})">${o.s}</g>`})});
  return out}
 function draw(){const L=P.L;if(!L)return;const sv=document.getElementById('sv');if(!sv)return;
  sv.innerHTML=elsFor(P.t);const s=stepAt(P.t);
  if(s!==P.stepShown){P.stepShown=s;document.getElementById('sno').textContent=`SCHRITT ${s+1} / ${L.steps.length}`;document.getElementById('stx').textContent=L.steps[s].text;
   view.querySelectorAll('.chip').forEach((c,i)=>{c.classList.toggle('on',i===s);c.classList.toggle('done',i<s)});
-  if(s===L.steps.length-1&&!seen[L.id]){seen[L.id]=1;store.set('kg-seen',seen);updProg();renderList()}}
+  }
+ /* Häkchen erst, wenn alle Schritte wirklich gezeigt wurden (nicht nur gespult) */
+ if(!seen[L.id]&&P.vis.size===L.steps.length){seen[L.id]=1;store.set('kg-seen',seen);updProg();renderList()}
  document.getElementById('seek').value=Math.round(P.t/P.total*1000);
  const pp=document.getElementById('pp');pp.textContent=P.playing?'❚❚':'▶';pp.setAttribute('aria-label',P.playing?'Pause':'Abspielen');
  const ov=document.getElementById('ov');ov.classList.toggle('show',!P.playing&&(P.t<=0||P.t>=P.total));ov.firstChild.textContent=P.t>=P.total?'↺ NOCHMAL':P.t>0?'❚❚ PAUSE':'▶ ABSPIELEN';}
-function loop(ts){if(!P.playing)return;const dt=Math.min(100,ts-P.last);P.last=ts;P.t+=dt*P.speed;if(P.t>=P.total){P.t=P.total;P.playing=false}draw();if(P.playing)P.raf=requestAnimationFrame(loop)}
+function loop(ts){if(!P.playing)return;const dt=Math.min(100,ts-P.last);P.last=ts;P.t+=dt*P.speed;if(P.t>=P.total){P.t=P.total;P.playing=false}P.vis.add(stepAt(P.t));draw();if(P.playing)P.raf=requestAnimationFrame(loop)}
 function play(){if(P.t>=P.total)P.t=0;P.playing=true;P.last=performance.now();cancelAnimationFrame(P.raf);P.raf=requestAnimationFrame(loop);draw()}
 function pause(){P.playing=false;cancelAnimationFrame(P.raf);draw()}
-function toggle(){P.playing?pause():play()}
+function toggle(){if(P.playing){pause();blitz('❚❚ PAUSE')}else play()}
+function blitz(t){const o=document.getElementById('bl');if(!o)return;o.firstChild.textContent=t;o.classList.remove('an');void o.offsetWidth;o.classList.add('an')}
 
 /* ============ Quiz ============ */
 function elsStatic(L,s){let o='';L.steps.forEach((st,i)=>{if(i>s)return;st.els.forEach(e=>{const x=typeof e==='string'?{s:e}:e;if(x.until!=null&&s>=x.until)return;o+=x.s})});return o}
 function quizPic(k){
- if(typeof k==='object')return `<svg viewBox="0 0 480 370" aria-hidden="true">${elsStatic(LBY[k.l],k.s)}</svg>`;
+ if(k.sz)return szene(k.sz);
+ /* s zählt die Schritte ohne die Eröffnungsszene; x ersetzt Beschriftungen, die die Lösung verraten */
+ if(typeof k==='object'){let o=elsStatic(LBY[k.l],k.s+1);for(const [a,b] of Object.entries(k.x||{}))o=o.split('>'+esc(a)+'<').join('>'+esc(b)+'<');return `<svg viewBox="0 0 480 370" aria-hidden="true">${o}</svg>`}
  if(k==='vchr')return `<svg viewBox="0 0 480 110" aria-hidden="true"><path class="ax" d="M22 60H462"/><path class="f-text" d="M472 60l-11-6v12z"/>${line(X(0),46,X(0),74,'tk s-gold')}${txt(X(0),94,'CHRISTI GEBURT','ts')}${dot(X(-1400),60,'red',8)}${txt(X(-1400),36,'?','pt f-red')}</svg>`;
  if(k==='jh')return `<svg viewBox="0 0 480 110" aria-hidden="true"><path class="ax" d="M22 60H462"/><path class="f-text" d="M472 60l-11-6v12z"/>${[1400,1500,1600,1700].map(y=>{const x=60+(y-1400)*120;return line(x,52,x,68)+txt(x,90,String(y===1500?1501:y))}).join('')}<rect class="f-gold" x="180" y="51" width="120" height="18" opacity=".6"/></svg>`;
  return ''}
-let Q=null;
+let Q=null,bests=store.get('kg-bests',{});
 function shuffle(a){a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-function quiz(){const pool=LESSONS.flatMap(l=>l.quiz.map(q=>({...q,lid:l.id,lt:l.title})));
- Q={qs:shuffle(pool).slice(0,10).map(q=>({...q,opts:shuffle(q.a)})),i:0,ok:0,wrong:new Set()};qShow()}
+const qName=k=>k==='alle'?'Alle Bereiche':AREA[k].name;
+const qBest=k=>k==='alle'?best:bests[k];
+/* Auswahl: alle Bereiche oder nur einer */
+function quizWahl(){const offen=Q&&Q.i<Q.qs.length;
+ view.innerHTML=`<button class="back" id="bk">← Startseite</button><div class="kicker">QUIZ</div><h1>Was möchtest du üben?</h1><p class="lead">Jedes Quiz hat 10 zufällige Fragen.</p>
+ ${offen?`<button class="start" id="qw">Weiter: ${esc(qName(Q.key))}, Frage ${Q.i+1} / ${Q.qs.length} →</button>`:''}
+ <div class="lcards">${['alle',...AREAS.map(a=>a.id)].map(k=>`<button class="lc" data-k="${k}" style="--acc:var(${k==='alle'?'--up':AREA[k].acc})"><span class="ic">?</span><span><b>${esc(qName(k))}</b><span>Bestwert: ${qBest(k)==null?'–':qBest(k)+' %'}</span></span></button>`).join('')}</div>`;
+ document.getElementById('bk').addEventListener('click',()=>{location.hash=''});
+ if(offen)document.getElementById('qw').addEventListener('click',()=>{location.hash='quiz-'+Q.key});
+ view.querySelectorAll('[data-k]').forEach(b=>b.addEventListener('click',()=>{Q=null;location.hash='quiz-'+b.dataset.k}));}
+function quiz(key){if(key!=='alle'&&!AREA[key])return quizWahl();
+ if(!Q||Q.key!==key||Q.i>=Q.qs.length){const ls=LESSONS.filter(l=>key==='alle'||l.area===key);
+  const pool=ls.flatMap(l=>l.quiz.map(q=>({...q,lid:l.id,lt:l.title})));
+  /* Bilderfragen aus den Szenen: 2 je Durchgang */
+  const bild=shuffle(ls).slice(0,2).map(l=>({q:'Zu welchem Thema passt dieses Bild?',pic:{sz:l.id},a:[l.title,...shuffle(LESSONS.filter(x=>x!==l)).slice(0,3).map(x=>x.title)],why:l.merk,lid:l.id,lt:l.title}));
+  Q={key,qs:shuffle([...shuffle(pool).slice(0,8),...bild]).map(q=>({...q,opts:shuffle(q.a)})),i:0,ok:0,wrong:new Set(),pick:null}}
+ qShow()}
 function qShow(){const q=Q.qs[Q.i];
- view.innerHTML=`<button class="back" id="bk">← Startseite</button><div class="kicker">QUIZ · FRAGE ${Q.i+1} / ${Q.qs.length}</div><h1>Quiz</h1>
+ view.innerHTML=`<button class="back" id="bk">← Quiz-Auswahl</button><div class="kicker">QUIZ · ${esc(qName(Q.key))} · FRAGE ${Q.i+1} / ${Q.qs.length}</div>
  <div class="qcard"><div class="qbar"><i style="width:${Q.i/Q.qs.length*100}%"></i></div>${q.pic?`<div class="qcv">${quizPic(q.pic)}</div>`:''}<p class="qq">${esc(q.q)}</p>
  <div class="opts">${q.opts.map((o,i)=>`<button class="opt" data-i="${i}">${esc(o)}</button>`).join('')}</div><div id="fb"></div></div>`;
- document.getElementById('bk').addEventListener('click',()=>{location.hash=''});
- view.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>{const pick=q.opts[+b.dataset.i],right=pick===q.a[0];
-  if(right)Q.ok++;else Q.wrong.add(q.lid);
-  view.querySelectorAll('.opt').forEach(x=>{x.disabled=true;const v=q.opts[+x.dataset.i];if(v===q.a[0])x.classList.add('ok');else if(x===b)x.classList.add('bad')});
-  document.getElementById('fb').innerHTML=`<div class="fb"><b style="color:var(${right?'--up':'--down'})">${right?'RICHTIG ✓':'LEIDER FALSCH ✗'}</b><br>${esc(q.why)}</div>
+ document.getElementById('bk').addEventListener('click',()=>{location.hash='quiz'});
+ view.querySelectorAll('.opt').forEach(b=>b.addEventListener('click',()=>{const p=q.opts[+b.dataset.i];if(p===q.a[0])Q.ok++;else Q.wrong.add(q.lid);Q.pick=p;qLoesung(q)}));
+ if(Q.pick!=null)qLoesung(q)}
+function qLoesung(q){const right=Q.pick===q.a[0];
+ view.querySelectorAll('.opt').forEach(x=>{x.disabled=true;const v=q.opts[+x.dataset.i];if(v===q.a[0])x.classList.add('ok');else if(v===Q.pick)x.classList.add('bad')});
+ document.getElementById('fb').innerHTML=`<div class="fb"><b style="color:var(${right?'--up':'--down'})">${right?'RICHTIG ✓':'LEIDER FALSCH ✗'}</b><br>${esc(q.why)}</div>
   <div class="qnav"><button id="tl">Zur Lektion: ${esc(q.lt)}</button><button class="main" id="nq">${Q.i+1<Q.qs.length?'Nächste Frage →':'Ergebnis →'}</button></div>`;
-  document.getElementById('tl').addEventListener('click',()=>{location.hash='l-'+q.lid});
-  document.getElementById('nq').addEventListener('click',()=>{Q.i++;Q.i<Q.qs.length?qShow():qEnd()});}));}
-function qEnd(){const pct=Math.round(Q.ok/Q.qs.length*100);if(best==null||pct>best){best=pct;store.set('kg-best',best)}
- view.innerHTML=`<button class="back" id="bk">← Startseite</button><div class="kicker">QUIZ · ERGEBNIS</div><h1>Geschafft!</h1>
- <div class="qcard"><div class="score">${Q.ok} / ${Q.qs.length}</div><p>${pct} % richtig · Bestwert: ${best} %</p>
+ document.getElementById('tl').addEventListener('click',()=>{location.hash='l-'+q.lid});
+ document.getElementById('nq').addEventListener('click',()=>{Q.i++;Q.pick=null;if(Q.i<Q.qs.length)qShow();else qEnd();window.scrollTo(0,0)})}
+function qEnd(){const pct=Math.round(Q.ok/Q.qs.length*100),k=Q.key;
+ if(qBest(k)==null||pct>qBest(k)){if(k==='alle'){best=pct;store.set('kg-best',best)}else{bests[k]=pct;store.set('kg-bests',bests)}}
+ view.innerHTML=`<button class="back" id="bk">← Quiz-Auswahl</button><div class="kicker">QUIZ · ${esc(qName(k))} · ERGEBNIS</div><h1>Geschafft!</h1>
+ <div class="qcard"><div class="score">${Q.ok} / ${Q.qs.length}</div><p>${pct} % richtig · Bestwert: ${qBest(k)} %</p>
  ${Q.wrong.size?`<p><b>Wiederholen:</b></p><div class="opts">${[...Q.wrong].map(id=>`<button class="opt" data-l="${id}">${esc(LBY[id].title)} →</button>`).join('')}</div>`:'<p>Alles richtig – stark!</p>'}
  <div class="qnav"><button class="main" id="again">Neues Quiz</button></div></div>`;
- document.getElementById('bk').addEventListener('click',()=>{location.hash=''});
- document.getElementById('again').addEventListener('click',quiz);
+ document.getElementById('bk').addEventListener('click',()=>{location.hash='quiz'});
+ document.getElementById('again').addEventListener('click',()=>{Q=null;quiz(k)});
  view.querySelectorAll('[data-l]').forEach(b=>b.addEventListener('click',()=>{location.hash='l-'+b.dataset.l}));}
 
 /* ============ Navigation ============ */
-function route(){pause();P.L=null;const h=location.hash.slice(1);
- if(h.startsWith('l-'))lesson(h.slice(2));else if(h.startsWith('b-'))area(h.slice(2));else if(h==='quiz')quiz();else home();
+function route(){const km=document.getElementById('kfMenue');if(km)km.hidden=true;pause();P.L=null;const h=location.hash.slice(1);
+ if(h.startsWith('l-'))lesson(h.slice(2));else if(h.startsWith('b-'))area(h.slice(2));else if(h==='quiz')quizWahl();else if(h.startsWith('quiz-'))quiz(h.slice(5));else home();
  renderList();window.scrollTo(0,0)}
 window.addEventListener('hashchange',route);
-document.addEventListener('keydown',e=>{if(!P.L||e.target.tagName==='INPUT')return;if(e.key===' '){e.preventDefault();toggle()}
- if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const s=stepAt(P.t)+(e.key==='ArrowRight'?1:-1);if(s>=0&&s<P.L.steps.length){P.t=P.cum[s]+(P.playing?0:P.L.steps[s].dur*.7);draw()}}});
+document.addEventListener('keydown',e=>{if(!P.L||e.target.tagName==='INPUT')return;if(e.key===' '&&!e.target.closest('button,a')){e.preventDefault();toggle()}
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const s=stepAt(P.t)+(e.key==='ArrowRight'?1:-1);if(s>=0&&s<P.L.steps.length){P.vis.add(s);P.t=P.cum[s]+(P.playing?0:P.L.steps[s].dur*.7);draw()}}});
 updProg();route();
 if('serviceWorker' in navigator&&location.protocol==='https:'&&/kompassapps\.de$/.test(location.hostname)){window.addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').catch(()=>{})})}
 }
 </script>
+<script src="kompass-farben.js"></script>
 </body>
 </html>
