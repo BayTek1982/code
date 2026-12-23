@@ -12,11 +12,12 @@
     voice: null,
     timers: {},
     lastRa: 9999,
+    lastKt: 0,
 
     /** muss aus einem Klick heraus aufgerufen werden */
     init() {
       if (this.ctx) {
-        if (this.ctx.state === 'suspended') this.ctx.resume().catch(() => {});
+        if (this.ctx.state !== 'running' && this.ctx.state !== 'closed') this.ctx.resume().catch(() => {}); // auch „interrupted“ nach einem Anruf
         return;
       }
       const AC = window.AudioContext || window.webkitAudioContext;
@@ -37,11 +38,17 @@
       comp.connect(ctx.destination);
       this.amb = ctx.createGain();
       this.amb.gain.value = 0;
-      this.amb.connect(master);
+      // Kabine dämpft die hohen Töne; außen ist alles offen und lauter
+      this.cabin = ctx.createBiquadFilter();
+      this.cabin.type = 'lowpass';
+      this.cabin.frequency.value = 2600;
+      this.cabin.Q.value = 0.4;
+      this.amb.connect(this.cabin);
+      this.cabin.connect(master);
       this.sfx = ctx.createGain();
       this.sfx.connect(master);
       this.alarm = ctx.createGain();
-      this.alarm.gain.value = 0.8;
+      this.alarm.gain.value = 1.7;
       this.alarm.connect(master);
 
       // Rauschpuffer
@@ -62,6 +69,8 @@
       this.rumble = this._mkNoise('lowpass', 110, 0.9, this.amb);
       this.rain = this._mkNoise('highpass', 2600, 0.5, this.amb);
       this.fireN = this._mkNoise('bandpass', 900, 1.5, this.amb);
+      this.aircon = this._mkNoise('bandpass', 1500, 0.35, this.amb);
+      this.revN = this._mkNoise('bandpass', 190, 0.6, this.amb);
       // Stall-Rüttler
       this.shaker = this._mkNoise('bandpass', 170, 2.5, this.alarm);
       const lfo = ctx.createOscillator();
@@ -139,7 +148,8 @@
       const hum = this._mkOsc('triangle', 150, 1200, out);
       const roar = this._mkNoise('bandpass', 300, 0.7, out);
       const low = this._mkNoise('lowpass', 95, 0.8, out);
-      return { whine, hum, roar, low };
+      const buzz = this._mkOsc('sawtooth', 120, 900, out); // „Kreissäge“ der Fanschaufeln bei hoher Leistung
+      return { whine, hum, roar, low, buzz };
     },
 
     setMuted(m) {
@@ -154,7 +164,7 @@
       if (!this.ctx) return;
       const t = this.ctx.currentTime;
       this.amb.gain.setTargetAtTime(on ? 1 : 0, t, 0.15);
-      this.alarm.gain.setTargetAtTime(on ? 0.8 : 0, t, 0.05);
+      this.alarm.gain.setTargetAtTime(on ? 1.7 : 0, t, 0.05);
       if (!on) {
         this.shaker.gain.gain.setTargetAtTime(0, t, 0.02);
         this.shakerLfoGain.gain.setTargetAtTime(0, t, 0.02);
@@ -178,7 +188,7 @@
         if (urgent) ss.cancel();
         else if (ss.speaking || ss.pending) return;
         // ohne englische Stimme: deutsche Ansagen
-        const de = { 'Stall!': 'Überzogen!', 'Pull up!': 'Hochziehen!', 'Sink rate': 'Sinkrate!', 'Too low. Gear!': 'Zu tief. Fahrwerk!', 'Bank angle': 'Querneigung!' };
+        const de = { 'V one': 'V eins', 'Rotate': 'Abheben!', '80 knots': 'Achtzig Knoten', 'Minimum': 'Minimum', 'Retard': 'Schub raus', 'Stall!': 'Überzogen!', 'Pull up!': 'Hochziehen!', 'Sink rate': 'Sinkrate!', 'Too low. Gear!': 'Zu tief. Fahrwerk!', 'Bank angle': 'Querneigung!' };
         const u = new SpeechSynthesisUtterance(this.voice ? text : de[text] || text);
         u.lang = this.voice ? 'en-US' : 'de-DE';
         if (this.voice) u.voice = this.voice;
@@ -268,8 +278,15 @@
         case 'horn':
           this.tone(520, 0.24, { vol: 0.1, type: 'square' });
           break;
+        case 'joint':
+          this.tone(62, 0.09, { vol: 0.2 * (arg || 1), to: 40, decay: true, dest: this.sfx });
+          this.burst(0.05, { type: 'lowpass', freq: 300, vol: 0.16 * (arg || 1) });
+          break;
+        case 'wiper':
+          this.burst(0.42, { type: 'bandpass', freq: 520, to: 900, q: 0.9, vol: 0.05, attack: 0.12 });
+          break;
         case 'touchdown': {
-          const s = clamp((arg || 1) / 4, 0.25, 1.4);
+          const s = clamp((arg || 1) / 3, 0.45, 1.5);
           this.burst(0.18, { type: 'bandpass', freq: 2100, to: 900, q: 2.5, vol: 0.4 * s });
           this.tone(75, 0.3, { vol: 0.5 * s, to: 38, decay: true, dest: this.sfx });
           this.burst(0.3, { type: 'lowpass', freq: 240, vol: 0.5 * s });
@@ -328,6 +345,7 @@
 
     resetAlarms() {
       this.timers = {};
+      this.lastKt = 0;
       this.lastRa = 9999;
     },
 
@@ -358,9 +376,33 @@
         set(n.hum.osc.frequency, 95 + n1 * 330);
         set(n.hum.gain.gain, on * 0.05 * n1);
         set(n.roar.filter.frequency, 200 + n1 * 750);
-        set(n.roar.gain.gain, on * (0.03 + 0.5 * n1 * n1));
+        set(n.roar.gain.gain, on * (0.075 + 0.46 * n1 * n1));
         set(n.low.gain.gain, on * 0.5 * Math.pow(n1, 1.5));
+        set(n.buzz.osc.frequency, 70 + n1 * 62 + i * 1.7);
+        set(n.buzz.gain.gain, on * 0.05 * Math.pow(clamp((n1 - 0.78) / 0.22, 0, 1), 1.4));
       }
+      const rev = Math.max(ac.eng[0].rev || 0, ac.eng[1].rev || 0);
+      set(this.revN.gain.gain, rev > 0.9 ? 0.75 * Math.min(1, ac.gs / 45) : 0, 0.35);
+      set(this.cabin.frequency, st.ext ? 15000 : 2600, 0.12);
+      // Warnungen gehen vor: Umgebungsgeräusche kurz leiser
+      const aw = st.warn, loud = aw.stall || aw.pullUp || aw.gear || aw.overspeed || st.masterWarn || ((ac.eng[0].fire || ac.eng[1].fire) && st.bell !== false);
+      set(this.amb.gain, (st.ext ? 1.15 : 1) * (loud ? 0.6 : 1), 0.12);
+      set(this.aircon.gain.gain, st.ext || !(ac.sys.elec || ac.sys.emerPower) ? 0 : 0.035, 0.3);
+      // Stoß über die Mittellinien-Lichter und Betonfugen
+      if (ac.onGround && ac.gs > 6 && (ac.surface === 'runway' || ac.surface === 'paved')) {
+        this.jointD = (this.jointD || 0) + ac.gs * dt;
+        if (this.jointD > 15) {
+          this.jointD %= 15;
+          this.play('joint', Math.min(1, ac.gs / 40));
+        }
+      }
+      if (st.rainOn && !st.ext) this._every('wiper', 0.748, dt, () => this.play('wiper'));
+      // Ansagen beim Start
+      const kt = ac.sys.pitot ? ac.ias * KT : 0;
+      if (ac.onGround && !ac.hasFlown) {
+        for (const [v, t] of [[80, '80 knots'], [112, 'V one'], [120, 'Rotate']]) if (this.lastKt < v && kt >= v && kt < v + 12) this.speak(t, true);
+      }
+      this.lastKt = kt;
       const fire = ac.eng[0].fire || ac.eng[1].fire;
       set(this.fireN.gain.gain, fire ? 0.12 + 0.06 * Math.random() : 0, 0.05);
 
@@ -385,7 +427,7 @@
       if (w.stall) this._every('stall', 1.3, dt, () => { this.play('chirp'); this.speak('Stall!', false); });
       else this.timers.stall = 0;
 
-      if (fire) this._every('bell', 0.105, dt, () => this.play('bell'));
+      if (fire && st.bell !== false) this._every('bell', 0.105, dt, () => this.play('bell'));
       if (st.masterWarn && !fire) this._every('mw', 2.2, dt, () => this.play('warning'));
       else this.timers.mw = 0.6;
 
@@ -407,7 +449,7 @@
       if (w.gearDown && !ac.onGround && ac.vs < -0.3 && !w.pullUp) {
         for (const th of [500, 400, 300, 200, 100, 50, 40, 30, 20, 10]) {
           if (this.lastRa > th && ra <= th) {
-            this.speak(String(th), true);
+            this.speak(th === 200 ? 'Minimum' : th === 20 && ac.throttle > 0.12 ? 'Retard' : String(th), true);
             if (!this.speechOK) this.tone(th <= 50 ? 1200 : 900, 0.06, { vol: 0.1 });
             break;
           }

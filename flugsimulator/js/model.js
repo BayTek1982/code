@@ -151,6 +151,24 @@
     t.anisotropy = Math.min(8, GFX.maxAniso);
     return t;
   }
+  /** beleuchtete Kabinenfenster (nur bei Dämmerung) */
+  function windowGlow() {
+    const W = 2048, H = 512, c = mkCanvas(W, H), g = c.getContext('2d'), PX = W / 27.3, rnd = U.rng(4);
+    g.fillStyle = '#000';
+    g.fillRect(0, 0, W, H);
+    for (const y of [0.283 * H, 0.717 * H]) {
+      for (let x = 4.7; x < 19.3; x += 0.53) {
+        if (Math.abs(x - 11.4) < 0.3 || rnd() < 0.2) continue;
+        g.fillStyle = 'rgba(255,' + Math.round(214 + rnd() * 24) + ',160,' + (0.55 + rnd() * 0.45) + ')';
+        g.beginPath();
+        g.ellipse(x * PX, y, 6.5, 9.5, 0, 0, 7);
+        g.fill();
+      }
+    }
+    const t = new THREE.CanvasTexture(c);
+    t.colorSpace = THREE.SRGBColorSpace;
+    return t;
+  }
   function fanTex() {
     const c = mkCanvas(128), g = c.getContext('2d');
     g.fillStyle = '#0b0d10';
@@ -179,7 +197,8 @@
     if (MAT) return MAT;
     const S = (p) => GFX.standard(p, 'ac');
     MAT = {
-      body: S({ map: fuselageTex(), roughness: 0.4, metalness: 0.1, envMapIntensity: 0.75 }),
+      body: S({ map: fuselageTex(), emissiveMap: windowGlow(), emissive: 0xffffff, emissiveIntensity: 0, roughness: 0.36, metalness: 0.08, envMapIntensity: 0.85 }),
+      belly: S({ color: 0xc3cad1, roughness: 0.42, metalness: 0.1, envMapIntensity: 0.7 }),
       wing: S({ color: 0xd9dee3, roughness: 0.45, metalness: 0.35, envMapIntensity: 0.8, side: THREE.DoubleSide }),
       blue: S({ color: 0x17407e, roughness: 0.38, metalness: 0.15, envMapIntensity: 0.75, side: THREE.DoubleSide }),
       white: S({ color: 0xeef0f2, roughness: 0.4, metalness: 0.1, envMapIntensity: 0.75, side: THREE.DoubleSide }),
@@ -194,7 +213,7 @@
   function makeAircraft() {
     const M = materials();
     const g = new THREE.Group();
-    const parts = { legs: [], flaps: [], fans: [] };
+    const parts = { legs: [], flaps: [], fans: [], wheels: [] };
     const add = (geo, mat, x, y, z) => {
       const m = new THREE.Mesh(geo, mat);
       m.position.set(x || 0, y || 0, z || 0);
@@ -227,8 +246,16 @@
     add(loft(wingRings(1), false), M.wing);
     add(loft(wingRings(-1), true), M.wing);
     for (const sgn of [1, -1]) {
-      const wl = add(new THREE.BoxGeometry(0.14, 1.75, 1.25), M.blue, sgn * 13.42, 1.0, 4.35);
-      wl.rotation.set(-0.5, 0, sgn * -0.2);
+      // Winglet: geht gerundet aus der Flügelspitze hervor, gepfeilt und verjüngt
+      const wr = [[13.2, 0.2, 3.5, 1.4, 0.1, 0], [13.55, 0.32, 3.75, 1.24, 0.1, 0.6], [13.78, 0.66, 4.05, 1.04, 0.095, 1.15], [13.9, 1.25, 4.5, 0.82, 0.09, 1.42], [14.02, 1.95, 5.05, 0.5, 0.085, 1.5]]
+        .map(([x, y, le, ch, tau, a]) => airfoil(ch, tau).map(([z, t]) => [sgn * (x - t * Math.sin(a)), y + t * Math.cos(a), le + z]));
+      add(loft(wr, sgn < 0), M.blue);
+      // Verkleidungen der Klappenführungen unter dem Flügel
+      for (const [fx, fz] of [[2.7, 3.05], [6.4, 3.4], [9.0, 3.7]]) {
+        const fg = new THREE.SphereGeometry(0.5, 10, 8);
+        fg.scale(0.26, 0.34, 1.9);
+        add(fg, M.wing, sgn * fx, -0.98 + fx * 0.065, fz);
+      }
       const st = [[0.5, 0.95, 9.9, 3.1, 0.1], [4.9, 1.25, 12.0, 1.25, 0.09]];
       const rings = st.map(([x, y, le, ch, tau]) => airfoil(ch, tau).map(([z, t]) => [sgn * x, y + t * 0.8, le + z]));
       add(loft(rings, sgn < 0), M.white);
@@ -250,8 +277,18 @@
       parts.flaps.push(piv);
     }
     // Triebwerke
-    parts.engPos = [new THREE.Vector3(-4.25, -1.72, -2.1), new THREE.Vector3(4.25, -1.72, -2.1)];
-    const nac = new THREE.LatheGeometry([[0.7, 0.06], [0.8, 0], [0.93, 0.12], [1.0, 0.7], [1.0, 1.7], [0.92, 2.7], [0.72, 3.5], [0.6, 3.75], [0.5, 3.6]].map((p) => new THREE.Vector2(p[0], p[1])), 22);
+    // Rumpf-Flügel-Übergang, Antennen, Hilfstriebwerk
+    const ff = new THREE.SphereGeometry(1, 22, 14);
+    ff.scale(1.42, 0.62, 4.6);
+    add(ff, M.belly, 0, -1.12, 1.1);
+    for (const [az, ah] of [[-6.2, 0.3], [1.6, 0.3], [-3.4, 0.14]]) {
+      const an = add(new THREE.BoxGeometry(0.03, ah, 0.22), M.white, 0, 1.43 + ah / 2, az);
+      an.rotation.x = -0.35;
+    }
+    const apu = add(new THREE.CylinderGeometry(0.13, 0.16, 0.3, 12), M.dark, 0, 1.02, 14.62);
+    apu.rotation.x = Math.PI / 2 - 0.2;
+    parts.engPos = [new THREE.Vector3(-4.25, -1.55, -2.1), new THREE.Vector3(4.25, -1.55, -2.1)];
+    const nac = new THREE.LatheGeometry([[0.7, 0.4], [0.72, 0.12], [0.8, 0], [0.89, 0.1], [0.96, 0.6], [0.97, 1.6], [0.9, 2.5], [0.76, 3.1], [0.74, 3.1], [0.62, 3.0], [0.52, 3.5], [0.4, 3.95], [0.36, 3.8]].map((p) => new THREE.Vector2(p[0], p[1])), 22);
     nac.rotateX(Math.PI / 2);
     for (const p of parts.engPos) {
       add(nac, M.white, p.x, p.y, p.z);
@@ -260,21 +297,46 @@
       const fan = add(new THREE.CircleGeometry(0.74, 22), M.fan, p.x, p.y, p.z + 0.42);
       fan.rotation.y = Math.PI;
       parts.fans.push(fan);
-      const cone = add(new THREE.ConeGeometry(0.34, 1.1, 14), M.dark, p.x, p.y, p.z + 3.95);
+      const cone = add(new THREE.ConeGeometry(0.27, 1.0, 14), M.metal, p.x, p.y, p.z + 4.05);
       cone.rotation.x = Math.PI / 2;
-      add(new THREE.BoxGeometry(0.22, 0.75, 2.6), M.white, p.x, p.y + 1.02, p.z + 1.7);
+      const py = [[0.62, 0.9, 1.9], [0.95, 1.2, 2.9], [1.18, 1.9, 2.4]].map(([y, z0, l]) => airfoil(l, 0.09).map(([z, t]) => [p.x + t, p.y + y, p.z + z0 + z - 0.3]));
+      add(loft(py, true), M.white);
     }
     // Fahrwerk
-    for (const [x, z, r, sp] of [[0, -7.0, 0.38, 0.22], [-2.8, 1.0, 0.5, 0.33], [2.8, 1.0, 0.5, 0.33]]) {
-      const leg = new THREE.Group();
-      const strut = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.13, 1.6, 8), M.metal);
-      strut.position.y = -0.8;
+    for (const [x, z, r, sp] of [[0, -7.0, 0.36, 0.2], [-2.8, 1.0, 0.5, 0.33], [2.8, 1.0, 0.5, 0.33]]) {
+      const leg = new THREE.Group(), main = x !== 0;
+      const cyl = new THREE.Mesh(new THREE.CylinderGeometry(main ? 0.15 : 0.11, main ? 0.15 : 0.11, 1.35, 12), M.white);
+      cyl.position.y = -0.7;
+      leg.add(cyl);
+      const strut = new THREE.Mesh(new THREE.CylinderGeometry(main ? 0.09 : 0.07, main ? 0.09 : 0.07, 0.9, 10), M.metal);
+      strut.position.y = -1.75;
       leg.add(strut);
+      const axle = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, sp * 2 + 0.2, 8), M.metal);
+      axle.rotation.z = Math.PI / 2;
+      axle.position.y = -2.58 + r;
+      leg.add(axle);
+      const brace = new THREE.Mesh(new THREE.BoxGeometry(0.07, 1.25, 0.09), M.metal);
+      brace.position.set(main ? -Math.sign(x) * 0.45 : 0, -0.62, main ? 0 : 0.42);
+      brace.rotation.set(main ? 0 : 0.7, 0, main ? -Math.sign(x) * 0.75 : 0);
+      leg.add(brace);
+      const door = new THREE.Mesh(new THREE.BoxGeometry(0.05, main ? 1.1 : 0.7, main ? 0.95 : 1.1), M.belly);
+      door.position.set(main ? Math.sign(x) * 0.3 : 0.42, main ? -0.62 : -0.95, 0);
+      leg.add(door);
+      if (!main) {
+        const d2 = door.clone();
+        d2.position.x = -0.42;
+        leg.add(d2);
+      }
       for (const dx of [-sp, sp]) {
-        const wh = new THREE.Mesh(new THREE.CylinderGeometry(r, r, 0.24, 14), M.tire);
-        wh.rotation.z = Math.PI / 2;
-        wh.position.set(dx, -1.92 + (0.5 - r), 0);
+        const wh = new THREE.Group();
+        const ti = new THREE.Mesh(new THREE.TorusGeometry(r - 0.13, 0.13, 10, 22), M.tire);
+        ti.rotation.y = Math.PI / 2;
+        const rim = new THREE.Mesh(new THREE.CylinderGeometry(r - 0.16, r - 0.16, 0.2, 14), M.metal);
+        rim.rotation.z = Math.PI / 2;
+        wh.add(ti, rim);
+        wh.position.set(dx, -2.58 + r, 0);
         leg.add(wh);
+        parts.wheels.push([wh, r]);
       }
       leg.position.set(x, -0.42, z);
       g.add(leg);
@@ -290,9 +352,11 @@
     build(scene) {
       const g = (this.group = makeAircraft());
       this.parts = g.userData.parts;
+      g.traverse((o) => { if (o.isMesh) o.castShadow = o.receiveShadow = true; });
       g.visible = false;
       scene.add(g);
       this.scene = scene;
+      this.cabinMat = materials().body;
       // Positionslichter, Blitzlichter, Landescheinwerfer
       const spr = (color, size) => {
         const m = GFX.patch(new THREE.SpriteMaterial({ map: GFX.tex.glow, color, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending }), 'spr');
@@ -305,15 +369,15 @@
       };
       this.lights = {
         red: spr(0xff2a1a, 1.5), green: spr(0x26ff62, 1.5), tail: spr(0xffffff, 1.2),
-        strobeL: spr(0xffffff, 5), strobeR: spr(0xffffff, 5), beacon: spr(0xff2010, 3.2), land: spr(0xfff3d6, 7),
+        strobeL: spr(0xffffff, 5), strobeR: spr(0xffffff, 5), beacon: spr(0xff2010, 2.4), land: spr(0xfff3d6, 6),
       };
-      this.lights.red.position.set(-13.4, 0.35, 4.4);
-      this.lights.green.position.set(13.4, 0.35, 4.4);
+      this.lights.red.position.set(-13.62, 0.36, 3.85);
+      this.lights.green.position.set(13.62, 0.36, 3.85);
       this.lights.tail.position.set(0, 1.3, 14.6);
-      this.lights.strobeL.position.set(-13.45, 0.4, 4.7);
-      this.lights.strobeR.position.set(13.45, 0.4, 4.7);
+      this.lights.strobeL.position.set(-13.7, 0.5, 4.9);
+      this.lights.strobeR.position.set(13.7, 0.5, 4.9);
       this.lights.beacon.position.set(0, 1.75, -1);
-      this.lights.land.position.set(0, -1.5, -7.2);
+      this.lights.land.position.set(0, -1.75, -7.15);
       // Rauch
       for (let i = 0; i < 44; i++) {
         const sp = new THREE.Sprite(GFX.patch(new THREE.SpriteMaterial({ map: GFX.tex.smoke, color: 0x30302e, transparent: true, depthWrite: false, opacity: 0 }), 'smk'));
@@ -337,6 +401,22 @@
       return makeAircraft();
     },
 
+    /** Reifenqualm beim Aufsetzen */
+    puff(ac, k) {
+      for (const sx of [-2.8, 2.8]) {
+        for (let i = 0; i < Math.round(3 + 5 * k); i++) {
+          const s = this.smoke.find((q) => q.age >= q.life);
+          if (!s) return;
+          s.age = 0;
+          s.life = 0.7 + Math.random() * 0.9;
+          s.sp.position.copy(this._v.set(sx, -2.2, 1 + Math.random() * 2).applyQuaternion(ac.quat).add(ac.pos));
+          s.vel.set(ac.vel.x * 0.12 + (Math.random() - 0.5) * 4, 0.6 + Math.random() * 1.6, ac.vel.z * 0.12 + (Math.random() - 0.5) * 4);
+          s.sp.material.color.set(0xb9bcbe);
+          s.small = 0.42;
+        }
+      }
+    },
+
     hideSmoke() {
       for (const s of this.smoke) {
         s.age = 99;
@@ -348,13 +428,27 @@
     update(dt, ac, visible, wind) {
       const g = this.group, P = this.parts;
       this.t += dt;
+      FS.World.modelVisible = visible;
+      // Lichter wirken bei Tag viel kleiner als in der Dämmerung
+      const lk = FS.World.weather && FS.World.weather.night ? 1 : 0.42;
+      for (const k in this.lights) {
+        const l = this.lights[k];
+        if (!l.userData.s) l.userData.s = l.scale.x;
+        l.scale.setScalar(l.userData.s * lk);
+      }
       g.visible = visible;
       g.position.copy(ac.pos);
       g.quaternion.copy(ac.quat);
       for (let j = 0; j < 3; j++) {
         P.legs[j].visible = ac.gear[j] > 0.03;
         P.legs[j].scale.y = Math.max(0.05, ac.gear[j]);
+        // Federbein: am Boden eingefedert, in der Luft ausgefahren
+        const tgt = ac.wow[j] ? 0 : -0.2;
+        const l = P.legs[j];
+        l.userData.e = l.userData.e == null ? tgt : l.userData.e + (tgt - l.userData.e) * Math.min(1, dt * 9);
+        l.position.y = -0.42 + l.userData.e * ac.gear[j];
       }
+      if (ac.onGround) for (const [w, r] of P.wheels) w.rotation.x -= (ac.gs / r) * dt;
       const fa = (ac.flaps / 3) * 0.62;
       P.flaps[0].rotation.x = fa;
       P.flaps[1].rotation.x = fa;
@@ -383,6 +477,7 @@
           const s = this.smoke.find((q) => q.age >= q.life);
           if (s) {
             s.age = 0;
+            s.small = 0;
             s.life = 1.6 + Math.random() * 1.2;
             s.sp.position.copy(this._v.copy(P.engPos[i]).applyQuaternion(ac.quat).add(ac.pos));
             s.vel.set(wind.x + (Math.random() - 0.5) * 3, 2 + Math.random() * 3, wind.z + (Math.random() - 0.5) * 3);
@@ -399,9 +494,9 @@
         const t = s.age / s.life;
         s.sp.visible = visible;
         s.sp.position.addScaledVector(s.vel, dt);
-        const k = 3 + t * 22;
+        const k = (3 + t * 22) * (s.small || 1);
         s.sp.scale.set(k, k, 1);
-        s.sp.material.opacity = (1 - t) * 0.75;
+        s.sp.material.opacity = (1 - t) * (s.small ? 0.42 : 0.75);
       }
     },
   };
@@ -453,16 +548,59 @@
     return t;
   }
 
+  function noiseTex(base, amt, seed, size) {
+    const c = mkCanvas(size || 256), g = c.getContext('2d'), S = c.width, im = g.createImageData(S, S), rnd = U.rng(seed);
+    for (let y = 0; y < S; y++) {
+      for (let x = 0; x < S; x++) {
+        const i = (y * S + x) * 4;
+        const n = (GFX.tfbm((x / S) * 40, (y / S) * 40, 40, 3, seed) - 0.5) * amt * 1.6 + (rnd() - 0.5) * amt * 0.7;
+        for (let k = 0; k < 3; k++) im.data[i + k] = clamp(base[k] + n, 0, 255);
+        im.data[i + 3] = 255;
+      }
+    }
+    g.putImageData(im, 0, 0);
+    const t = new THREE.CanvasTexture(c);
+    t.colorSpace = THREE.SRGBColorSpace;
+    t.wrapS = t.wrapT = THREE.RepeatWrapping;
+    t.anisotropy = Math.min(8, GFX.maxAniso);
+    return t;
+  }
+  /** Leiste mit abgerundetem Querschnitt von p0 nach p1 */
+  function bar(p0, p1, w, d, mat) {
+    const a = new THREE.Vector3(p0[0], p0[1], p0[2]), b = new THREE.Vector3(p1[0], p1[1], p1[2]);
+    const len = a.distanceTo(b), ring = [], r = Math.min(w, d) * 0.42;
+    for (const [cx, cz, a0] of [[1, 1, 0], [-1, 1, 1], [-1, -1, 2], [1, -1, 3]]) {
+      for (let k = 0; k < 4; k++) {
+        const t = (a0 + k / 3) * Math.PI / 2;
+        ring.push([cx * (w / 2 - r) + Math.cos(t) * r, cz * (d / 2 - r) + Math.sin(t) * r]);
+      }
+    }
+    const geo = loft([-len / 2, len / 2].map((y) => ring.map((p) => [p[0], y, p[1]])), false);
+    const uv = new Float32Array(geo.attributes.position.count * 2), P = geo.attributes.position;
+    for (let i = 0; i < P.count; i++) {
+      uv[i * 2] = (P.getX(i) + P.getZ(i)) * 6;
+      uv[i * 2 + 1] = P.getY(i) * 6;
+    }
+    geo.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
+    const m = new THREE.Mesh(geo, mat);
+    m.position.copy(a).add(b).multiplyScalar(0.5);
+    m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), b.sub(a).normalize());
+    return m;
+  }
+
   const Cockpit = {
     scene: null, camera: null, t: 0,
     build(renderer) {
       const sc = (this.scene = new THREE.Scene());
       this.camera = new THREE.PerspectiveCamera(50, 2, 0.04, 30);
-      const S = (p) => new THREE.MeshStandardMaterial(Object.assign({ envMapIntensity: 0.22 }, p));
-      const mShield = S({ color: 0x25282c, roughness: 0.96, metalness: 0 });
-      const mFrame = S({ color: 0x33373c, roughness: 0.7, metalness: 0.1 });
-      const mPanel = S({ color: 0x2a2e34, roughness: 0.8, metalness: 0.05 });
-      const mDark = S({ color: 0x15171a, roughness: 0.85 });
+      const S = (p) => new THREE.MeshStandardMaterial(Object.assign({ envMapIntensity: 0.3 }, p));
+      const paint = noiseTex([150, 156, 160], 10, 5), leather = noiseTex([128, 128, 128], 120, 9);
+      leather.repeat.set(1, 1);
+      const mFrame = S({ color: 0xb4bbc0, map: paint, roughness: 0.72, metalness: 0.05 });
+      const mTrim = S({ color: 0x8d9499, map: paint, roughness: 0.8, metalness: 0.05 });
+      const mSeal = S({ color: 0x121315, roughness: 0.95 });
+      const mPanel = S({ color: 0x3a4046, roughness: 0.8, metalness: 0.05 });
+      const mDark = S({ color: 0x17191c, roughness: 0.7 });
       const CL = 0.52, Y0 = -0.345, Y1 = 0.262;
       const mir = (p) => [2 * CL - p[0], p[1], p[2]];
       const add = (m, cast) => {
@@ -471,95 +609,262 @@
         sc.add(m);
         return m;
       };
-      // Blendschutz mit Bedienleiste, Instrumententräger darunter
-      const gs = add(new THREE.Mesh(new THREE.BoxGeometry(3.4, 0.06, 0.82), mShield));
-      gs.position.set(CL, Y0 - 0.03, -0.81);
-      const lip = add(new THREE.Mesh(new THREE.BoxGeometry(3.4, 0.1, 0.02), mPanel));
-      lip.position.set(CL, Y0 - 0.08, -0.4);
+      // Blendschutz: gewölbte Fläche mit Kunstleder und Naht an der Kante
+      {
+        const c = mkCanvas(512, 256), g = c.getContext('2d');
+        g.fillStyle = '#2b2d30';
+        g.fillRect(0, 0, 512, 256);
+        g.globalAlpha = 0.16;
+        g.fillStyle = g.createPattern(leather.image, 'repeat');
+        g.fillRect(0, 0, 512, 256);
+        g.globalAlpha = 1;
+        g.strokeStyle = 'rgba(0,0,0,0.55)';
+        g.lineWidth = 2;
+        g.beginPath();
+        g.moveTo(0, 205);
+        g.lineTo(512, 205);
+        g.stroke();
+        g.strokeStyle = 'rgba(170,170,165,0.55)';
+        g.lineWidth = 1.6;
+        g.setLineDash([7, 5]);
+        for (const y of [199, 211]) { g.beginPath(); g.moveTo(0, y); g.lineTo(512, y); g.stroke(); }
+        const map = new THREE.CanvasTexture(c);
+        map.colorSpace = THREE.SRGBColorSpace;
+        map.wrapS = THREE.RepeatWrapping;
+        map.repeat.set(5, 1);
+        map.anisotropy = GFX.maxAniso;
+        const bump = leather.clone();
+        bump.colorSpace = THREE.NoColorSpace;
+        bump.repeat.set(26, 7);
+        bump.needsUpdate = true;
+        const NU = 60, NV = 14, pos = [], uv = [], idx = [];
+        // Profil von der Scheibe (v=0) zum Piloten (v=1), dann um die Kante nach unten
+        const prof = [[0, 0.004], [0.16, 0.012], [0.32, 0.018], [0.48, 0.02], [0.62, 0.018], [0.74, 0.012], [0.83, 0.002], [0.89, -0.014], [0.92, -0.035], [0.93, -0.06], [0.925, -0.085], [0.9, -0.1], [0.87, -0.105], [0.6, -0.11], [0.4, -0.11]];
+        for (let j = 0; j <= NV; j++) {
+          for (let i = 0; i <= NU; i++) {
+            const u = i / NU, x = CL - 1.55 + u * 3.1, dx = Math.abs(x - CL);
+            const zf = -1.17 + Math.max(0, dx - 0.05) * 0.215; // folgt der Scheibe
+            const hump = 0.016 * Math.exp(-Math.pow((dx - 0.52) / 0.3, 2)); // Wölbung über den Instrumenten
+            pos.push(x, Y0 - 0.012 + prof[j][1] + (j > 1 && j < 9 ? hump * Math.sin((j / 9) * Math.PI) : 0), zf + prof[j][0] * (-0.43 - zf) / 0.93);
+            uv.push(u, 1 - Math.min(1, (j / NV) * 1.35));
+          }
+        }
+        for (let j = 0; j < NV; j++) for (let i = 0; i < NU; i++) { const a = j * (NU + 1) + i, b = a + 1, d = a + NU + 1; idx.push(a, d, b, b, d, d + 1); }
+        const geo = new THREE.BufferGeometry();
+        geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+        geo.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2));
+        geo.setIndex(idx);
+        geo.computeVertexNormals();
+        add(new THREE.Mesh(geo, S({ map, bumpMap: bump, bumpScale: 0.22, roughness: 0.93, side: THREE.DoubleSide, envMapIntensity: 0.18 })));
+        // Defrosterschlitze vor der Scheibe
+        for (const s of [-1, 1]) {
+          const v = add(new THREE.Mesh(new THREE.BoxGeometry(0.62, 0.004, 0.022), mDark), false);
+          v.position.set(CL + s * 0.5, Y0 + 0.0, -1.0);
+          v.rotation.y = -s * 0.21;
+        }
+      }
       const ft = fcuTex();
       const fcu = add(new THREE.Mesh(new THREE.PlaneGeometry(0.9, 0.09), S({ map: ft, roughness: 0.6, emissive: 0xffffff, emissiveMap: ft, emissiveIntensity: 0.55 })), false);
-      fcu.position.set(CL, Y0 - 0.08, -0.389);
-      const pan = add(new THREE.Mesh(new THREE.BoxGeometry(3.4, 0.75, 0.03), mDark));
-      pan.position.set(CL, Y0 - 0.5, -0.36);
+      fcu.position.set(CL, Y0 - 0.08, -0.405);
+      const pan = add(new THREE.Mesh(new THREE.BoxGeometry(3.1, 0.75, 0.03), mPanel));
+      pan.position.set(CL, Y0 - 0.5, -0.38);
       pan.rotation.x = 0.12;
-      // Fensterpfosten und Rahmen
+      // Fensterpfosten und Rahmen, jeweils mit dunkler Dichtung zur Scheibe
       const A0 = [-0.8, Y0, -0.86], A1 = [-0.66, Y1, -0.6], C0 = [CL, Y0, -1.13], C1 = [CL, Y1, -0.8];
-      const B0 = [-0.94, Y0 + 0.04, 0.25], B1 = [-0.8, 0.31, 0.25];
-      add(beam(C0, C1, 0.045, 0.06, mFrame));
-      add(beam(A0, A1, 0.055, 0.07, mFrame));
-      add(beam(mir(A0), mir(A1), 0.055, 0.07, mFrame));
-      add(beam(A1, C1, 0.06, 0.06, mFrame));
-      add(beam(C1, mir(A1), 0.06, 0.06, mFrame));
-      add(beam([A0[0] - 0.01, Y0 + 0.04, A0[2]], B0, 0.05, 0.05, mFrame));
-      add(beam(A1, B1, 0.05, 0.05, mFrame));
-      add(beam(B0, B1, 0.06, 0.07, mFrame));
-      add(beam(mir([A0[0] - 0.01, Y0 + 0.04, A0[2]]), mir(B0), 0.05, 0.05, mFrame));
-      add(beam(mir(A1), mir(B1), 0.05, 0.05, mFrame));
+      const Bz = 0.25, B0 = [-0.94, Y0 + 0.02, Bz], B1 = [-0.8, 0.31, Bz], S0 = [A0[0] - 0.01, Y0 + 0.02, A0[2] + 0.02];
+      const post = (p0, p1, w, d) => {
+        add(bar(p0, p1, w, d, mFrame));
+        const o = (p) => { const l = Math.hypot(p[0], p[1], p[2]), k = 1 + (d * 0.55) / l; return [p[0] * k, p[1] * k, p[2] * k]; };
+        add(bar(o(p0), o(p1), w * 1.42, d * 0.35, mSeal), false);
+      };
+      post(C0, C1, 0.05, 0.055);
+      post(A0, A1, 0.062, 0.07);
+      post(mir(A0), mir(A1), 0.062, 0.07);
+      post(A1, C1, 0.06, 0.05);
+      post(C1, mir(A1), 0.06, 0.05);
+      post(S0, B0, 0.05, 0.05);
+      post(A1, B1, 0.05, 0.05);
+      post(B0, B1, 0.07, 0.07);
+      post(mir(S0), mir(B0), 0.05, 0.05);
+      post(mir(A1), mir(B1), 0.05, 0.05);
+      // Haltegriff am linken Pfosten, Schrauben
+      const lerp3 = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t];
+      const screwG = new THREE.CylinderGeometry(0.0055, 0.0055, 0.004, 8);
+      screwG.rotateX(Math.PI / 2);
+      const mScrew = S({ color: 0x6b7075, roughness: 0.4, metalness: 0.7 });
+      for (const [p, q, d] of [[C0, C1, 0.03], [A0, A1, 0.038], [mir(A0), mir(A1), 0.038]]) {
+        for (const t of [0.12, 0.5, 0.88]) {
+          const c = lerp3(p, q, t), l = Math.hypot(c[0], c[1], c[2]), m = add(new THREE.Mesh(screwG, mScrew), false);
+          m.position.set(c[0] - (c[0] / l) * d, c[1] - (c[1] / l) * d, c[2] - (c[2] / l) * d);
+          m.lookAt(0, 0, 0);
+        }
+      }
+      // Magnetkompass am Mittelpfosten
+      {
+        const c = mkCanvas(1024, 64), g = c.getContext('2d');
+        g.fillStyle = '#0c0d0e';
+        g.fillRect(0, 0, 1024, 64);
+        g.fillStyle = '#e8e4d2';
+        g.textAlign = 'center';
+        g.textBaseline = 'middle';
+        for (let d = 0; d < 360; d += 5) {
+          const x = (d / 360) * 1024;
+          g.fillRect(x - 1, 64 - (d % 10 ? 9 : 16), 2, 16);
+          if (d % 30 === 0) {
+            g.font = 'bold 30px Arial, sans-serif';
+            for (const o of [0, 1024]) g.fillText({ 0: 'N', 90: 'O', 180: 'S', 270: 'W' }[d] || String(d / 10), x + o, 25);
+          }
+        }
+        const t = new THREE.CanvasTexture(c);
+        t.colorSpace = THREE.SRGBColorSpace;
+        t.wrapS = THREE.RepeatWrapping;
+        t.repeat.set(0.17, 1);
+        this.compassTex = t;
+        const cp = lerp3(C0, C1, 0.86), grp = new THREE.Group();
+        grp.position.set(cp[0], cp[1], cp[2] + 0.055);
+        grp.lookAt(0, 0, 0);
+        const body = new THREE.Mesh(new THREE.BoxGeometry(0.072, 0.052, 0.05), mDark);
+        const face = new THREE.Mesh(new THREE.PlaneGeometry(0.058, 0.032), S({ map: t, roughness: 0.3, emissive: 0xffffff, emissiveMap: t, emissiveIntensity: 0.12 }));
+        face.position.z = 0.0255;
+        const ln = new THREE.Mesh(new THREE.PlaneGeometry(0.0012, 0.032), new THREE.MeshBasicMaterial({ color: 0xff7a1a }));
+        ln.position.z = 0.026;
+        grp.add(body, face, ln);
+        body.castShadow = true;
+        sc.add(grp);
+      }
       // Deckenpanel, Decke, Wände, Boden (werfen Schatten, schließen den Raum)
       const oh = add(new THREE.Mesh(new THREE.PlaneGeometry(1.5, 1.25), S({ map: overheadTex(), roughness: 0.7, side: THREE.DoubleSide })));
       oh.position.set(CL, 0.47, -0.18);
       oh.rotation.x = Math.PI / 2 - 0.3;
-      const wall = (w, h, x, y, z, rx, ry) => {
-        const m = add(new THREE.Mesh(new THREE.PlaneGeometry(w, h), S({ color: 0x2b2f35, roughness: 0.88, side: THREE.DoubleSide })));
+      const wall = (w, h, x, y, z, rx, ry, mat) => {
+        const m = add(new THREE.Mesh(new THREE.PlaneGeometry(w, h), mat || S({ color: 0x9aa1a6, map: paint, roughness: 0.88, side: THREE.DoubleSide })));
         m.position.set(x, y, z);
         m.rotation.set(rx || 0, ry || 0, 0);
         return m;
       };
       wall(3.6, 2.6, CL, 0.66, 0.4, Math.PI / 2, 0); // Decke
       wall(3.6, 0.85, CL, 0.46, -0.375, 1.08, 0); // Augenbraue über den Scheiben
-      wall(2.2, 0.9, -0.96, -0.69, -0.2, 0, Math.PI / 2); // linke Wand unter dem Fenster
-      wall(2.2, 0.9, 2 * CL + 0.96, -0.69, -0.2, 0, Math.PI / 2);
+      wall(1.75, 0.9, -0.965, -0.79, 0.03, 0, Math.PI / 2); // Seitenwand unter dem Fenster
+      wall(1.75, 0.9, 2 * CL + 0.965, -0.79, 0.03, 0, Math.PI / 2);
       wall(1.6, 0.45, -0.84, 0.5, 0.55, 0, Math.PI / 2);
       wall(3.6, 2.2, CL, -0.2, 1.3, 0, 0); // Rückwand
-      wall(3.6, 2.8, CL, -1.1, 0.1, Math.PI / 2, 0); // Boden
-      // Scheibenwischer
+      wall(3.6, 2.8, CL, -1.1, 0.1, Math.PI / 2, 0, mDark); // Boden
+      // Scheibenwischer: Arm und Wischblatt
       this.wipers = [];
+      const gl = [[A0, C0, C1, A1], [C0, mir(A0), mir(A1), C1], [B0, S0, A1, B1]];
       for (const [bx, dir] of [[-0.02, 1], [2 * CL + 0.02, -1]]) {
         const piv = new THREE.Group();
-        piv.position.set(bx, Y0 + 0.012, -1.02);
-        const arm = new THREE.Mesh(new THREE.BoxGeometry(0.44, 0.006, 0.006), mDark);
-        arm.position.x = dir * 0.25;
-        piv.add(arm);
+        piv.position.set(bx, Y0 + 0.02, -1.035);
+        const arm = new THREE.Mesh(new THREE.BoxGeometry(0.3, 0.007, 0.006), mDark);
+        arm.position.x = dir * 0.15;
+        const blade = new THREE.Mesh(new THREE.BoxGeometry(0.34, 0.0045, 0.01), mSeal);
+        blade.position.set(dir * 0.29, 0.008, 0.004);
+        const hub = new THREE.Mesh(new THREE.CylinderGeometry(0.011, 0.013, 0.02, 12), mDark);
+        hub.rotation.x = Math.PI / 2;
+        piv.add(arm, blade, hub);
         piv.userData.dir = dir;
         sc.add(piv);
         this.wipers.push(piv);
       }
-      // Scheiben: Spiegelung des Blendschutzes, Schlieren im Gegenlicht
+      // Scheiben: Spiegelung, Schlieren im Gegenlicht, Regentropfen
       this.glassU = {
         tDetail: { value: GFX.tex.detail }, uSunL: { value: new THREE.Vector3(0, 1, 0) }, uSunC: { value: new THREE.Color(1, 1, 1) }, uGlare: { value: 1 },
+        uRain: { value: 0 }, uT: { value: 0 }, uFlow: { value: 0 }, uSkyC: { value: new THREE.Color() }, uGndC: { value: new THREE.Color() },
       };
       const gmat = new THREE.ShaderMaterial({
         uniforms: this.glassU, transparent: true, depthWrite: false, side: THREE.DoubleSide,
-        vertexShader: 'varying vec2 vUv; varying vec3 vP;\nvoid main() { vUv = uv; vP = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
+        vertexShader: 'attribute vec2 aM; attribute vec3 aPiv; varying vec2 vUv; varying vec2 vM; varying vec3 vP; varying vec3 vPiv;\nvoid main() { vUv = uv; vM = aM; vPiv = aPiv; vP = position; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }',
         fragmentShader: `
-varying vec2 vUv; varying vec3 vP;
+varying vec2 vUv; varying vec2 vM; varying vec3 vP; varying vec3 vPiv;
 uniform sampler2D tDetail; uniform vec3 uSunL; uniform vec3 uSunC; uniform float uGlare;
+uniform float uRain; uniform float uT; uniform float uFlow; uniform vec3 uSkyC; uniform vec3 uGndC;
+vec3 h3(vec2 p) { vec3 q = fract(vec3(p.xyx) * vec3(0.1031, 0.1030, 0.0973)); q += dot(q, q.yxz + 33.33); return fract((q.xxy + q.yzz) * q.zyx); }
+// sitzende Tropfen: wachsen, werden vom Fahrtwind mitgenommen. xy = Wölbung, z = Deckung
+vec3 beads(vec2 p, float sc, float dens) {
+  vec2 q = p * sc, id = floor(q), f = fract(q) - 0.5;
+  vec3 r = h3(id + sc);
+  float life = fract(uT * (0.05 + 0.5 * uFlow) * (0.5 + r.z) + r.x * 7.0);
+  float rad = (0.1 + 0.3 * r.y) * smoothstep(0.0, 0.25, life) * (1.0 - smoothstep(0.86, 1.0, life)) * step(r.z, dens);
+  vec2 d = (f - (r.xy - 0.5) * 0.5) / max(rad, 0.001);
+  d.x *= 1.0 + 0.25 * sin(r.x * 40.0 + d.y * 2.0);
+  float l = length(d);
+  return vec3(d, (1.0 - smoothstep(0.82, 1.0, l)) * step(0.02, rad));
+}
+// laufende Tropfen mit Spur
+vec3 runs(vec2 p, vec2 dir, float sc, float dens) {
+  vec2 q = vec2(dot(p, vec2(dir.y, -dir.x)), dot(p, dir)) * sc;
+  q.x += sin(q.y * 1.3 + floor(q.x) * 5.0) * 0.12;
+  float cx = floor(q.x), fx = fract(q.x) - 0.5;
+  vec3 r = h3(vec2(cx, 3.0 + sc));
+  float y = q.y * 0.22 - uT * (0.07 + 0.55 * uFlow) * (0.6 + r.x) + r.y * 9.0, cy = floor(y), fy = fract(y);
+  vec3 r2 = h3(vec2(cx, cy));
+  float on = step(r2.z, dens);
+  vec2 d = vec2((fx - (r2.x - 0.5) * 0.5) / 0.16, (fy - 0.82) / 0.055);
+  float head = 1.0 - smoothstep(0.8, 1.0, length(d));
+  float tr = (1.0 - smoothstep(0.35, 0.6, abs(d.x))) * smoothstep(0.1, 0.8, fy) * step(fy, 0.82) * 0.4;
+  return vec3(d.x, head > 0.0 ? d.y : 0.0, max(head, tr) * on);
+}
 void main() {
   vec3 v = normalize(vP);
   float gl = pow(max(dot(v, uSunL), 0.0), 4.0) * uGlare;
   float n = texture2D(tDetail, vUv * vec2(2.3, 1.7)).g;
   float n2 = texture2D(tDetail, vUv * vec2(7.0, 5.0)).r;
   float dirt = 0.18 + 0.82 * n * (0.55 + 0.45 * n2);
-  float refl = smoothstep(0.42, 0.0, vUv.y) * 0.2;
+  float refl = smoothstep(0.42, 0.0, vUv.y) * 0.14;
   vec3 col = uSunC * gl * dirt * 0.5 + vec3(0.012, 0.013, 0.015);
   float a = clamp(gl * dirt * 0.42 + refl + 0.012, 0.0, 0.85);
+  if (uRain > 0.01) {
+    // Wischer: kurz nach dem Durchgang ist die Scheibe frei
+    float dens = 1.0;
+    if (abs(vPiv.z) > 0.5) {
+      vec2 w = vM - vPiv.xy; w.x *= sign(vPiv.z);
+      float ang = atan(w.y, w.x), rr = length(w);
+      if (rr < 0.47 && rr > 0.11 && ang > 0.0 && ang < 1.27) {
+        float ph1 = acos(clamp(1.0 - 2.0 * ang / 1.25, -1.0, 1.0)), ph = mod(uT * 4.2, 6.28318);
+        float since = min(mod(ph - ph1, 6.28318), mod(ph + ph1, 6.28318)) / 4.2;
+        dens = smoothstep(0.0, 1.5, since) * 0.42;
+      }
+    }
+    vec2 fd = normalize(mix(vec2(0.0, -1.0), vec2((vUv.x - 0.45) * 0.9, 1.0), smoothstep(0.25, 0.5, uFlow)));
+    vec3 b = beads(vM, 34.0, 0.62 * dens), b2 = beads(vM + 3.7, 78.0, 0.7 * dens), b3 = runs(vM, fd, 26.0, 0.5 * dens);
+    vec3 dr = b3.z > 0.05 ? b3 : b.z > 0.05 ? b : b2;
+    float m = max(max(b.z, b2.z * 0.85), b3.z) * uRain;
+    if (m > 0.01) {
+      // jeder Tropfen ist eine kleine Linse: oben Boden, unten Himmel
+      float e = clamp(length(dr.xy), 0.0, 1.0);
+      vec3 lens = mix(uSkyC * 1.25, uGndC, smoothstep(-0.55, 0.6, dr.y));
+      lens *= 1.0 - 0.45 * smoothstep(0.6, 1.0, e);
+      lens += uSkyC * 1.6 * (1.0 - smoothstep(0.0, 0.3, length(dr.xy - vec2(-0.3, 0.42))));
+      col = mix(col, lens, m);
+      a = max(a, m * (0.5 + 0.38 * e));
+    }
+    // feuchter Film
+    float film = texture2D(tDetail, vM * 1.7 + fd * uT * 0.02).g;
+    a = max(a, 0.07 * uRain * film * dens);
+    if (m < 0.01) col = mix(col, uSkyC, 0.6 * uRain);
+  }
   gl_FragColor = vec4(col, a);
   #include <tonemapping_fragment>
   #include <colorspace_fragment>
 }`,
       });
-      const quad = (p0, p1, p2, p3) => {
+      const v3 = (p) => new THREE.Vector3(p[0], p[1], p[2]);
+      gl.forEach((Q, k) => {
+        const [p0, p1, p2, p3] = Q.map(v3), ux = p1.clone().sub(p0).normalize();
+        const nrm = ux.clone().cross(p3.clone().sub(p0)).normalize(), uy = nrm.clone().cross(ux).normalize();
+        const M = [], pv = v3(k === 0 ? [-0.02, Y0 + 0.02, -1.02] : [2 * CL + 0.02, Y0 + 0.02, -1.02]).sub(p0);
+        for (const p of [p0, p1, p2, p3]) { const d = p.clone().sub(p0); M.push(d.dot(ux), d.dot(uy)); }
+        const piv = k === 2 ? [0, 0, 0] : [pv.dot(ux), Math.max(0.01, pv.dot(uy)), k === 0 ? 1 : -1];
         const geo = new THREE.BufferGeometry();
-        geo.setAttribute('position', new THREE.Float32BufferAttribute([].concat(p0, p1, p2, p3), 3));
+        geo.setAttribute('position', new THREE.Float32BufferAttribute([].concat(...Q), 3));
         geo.setAttribute('uv', new THREE.Float32BufferAttribute([0, 0, 1, 0, 1, 1, 0, 1], 2));
+        geo.setAttribute('aM', new THREE.Float32BufferAttribute(M, 2));
+        geo.setAttribute('aPiv', new THREE.Float32BufferAttribute([].concat(piv, piv, piv, piv), 3));
         geo.setIndex([0, 1, 2, 0, 2, 3]);
         const m = new THREE.Mesh(geo, gmat);
         m.renderOrder = 5;
         sc.add(m);
-      };
-      quad(A0, C0, C1, A1);
-      quad(C0, mir(A0), mir(A1), C1);
-      quad(B0, [A0[0] - 0.01, Y0 + 0.04, A0[2]], A1, B1);
+      });
       // Licht
       this.hemi = new THREE.HemisphereLight(0xffffff, 0x444444, 1);
       sc.add(this.hemi);
@@ -567,6 +872,11 @@ void main() {
       this.sun.target.position.set(CL, -0.1, -0.5);
       sc.add(this.sun);
       sc.add(this.sun.target);
+      this.dome = new THREE.PointLight(0xffe9cc, 0, 4, 1.6); // Deckenlicht bei Gewitter
+      this.dome.position.set(CL - 0.1, 0.38, -0.15);
+      this.glow = new THREE.PointLight(0x9fc4ff, 0.05, 1.6, 1.8); // Schein der Bildschirme
+      this.glow.position.set(0.05, -0.3, -0.33);
+      sc.add(this.dome, this.glow);
       if (GFX.q.cockpitShadow) {
         renderer.shadowMap.enabled = true;
         renderer.shadowMap.type = THREE.PCFSoftShadowMap;
@@ -580,30 +890,40 @@ void main() {
       }
       this._q = new THREE.Quaternion();
       this._v = new THREE.Vector3();
+      this._white = new THREE.Color(1, 0.98, 0.95);
     },
 
     /** Sonnenstand und Licht ins Cockpit übernehmen */
     update(dt, ac, world, shakeQ) {
       this.t += dt;
-      const W = world.weather;
+      const W = world.weather, A = GFX.ATMO;
       this._q.copy(ac.quat).invert();
       const sl = this._v.copy(world.sunDir).applyQuaternion(this._q);
       this.sun.position.set(sl.x * 5 + 0.52, sl.y * 5 - 0.1, sl.z * 5 - 0.5);
       this.sun.color.copy(world.sunLight.color);
-      this.sun.intensity = world.sunLight.intensity * (1 - world.inCloud * 0.85);
-      this.hemi.color.copy(world.hemi.color);
-      this.hemi.groundColor.setRGB(0.1, 0.1, 0.11);
-      this.hemi.intensity = world.hemi.intensity * 0.38;
+      this.sun.intensity = world.sunLight.intensity * 0.8 * (1 - world.inCloud * 0.85);
+      this.hemi.color.copy(world.hemi.color).lerp(this._white, 0.6);
+      this.hemi.groundColor.setRGB(0.42, 0.41, 0.39); // Licht, das Boden und Verkleidung zurückwerfen
+      this.hemi.intensity = world.hemi.intensity * 0.72;
+      const pow = ac.sys.elec ? 1 : ac.sys.emerPower ? 0.45 : 0;
+      this.dome.intensity = W.night ? 0.34 * pow : 0;
+      this.glow.intensity = (W.night ? 0.05 : 0.02) * pow;
       this.glassU.uSunL.value.copy(sl);
       this.glassU.uSunC.value.copy(world.sunLight.color).multiplyScalar(world.sunLight.intensity * 0.9);
       this.glassU.uGlare.value = (W.overcast ? 0.15 : 1) * (1 - world.inCloud);
+      this.glassU.uRain.value = W.rain;
+      this.glassU.uT.value = this.t;
+      this.glassU.uFlow.value = clamp((ac.tas || 0) / 75, 0, 1);
+      const fl = 1 + world.skyU.uFlash.value * 3;
+      this.glassU.uSkyC.value.copy(A.uHorizon.value).multiplyScalar(1.5 * fl);
+      this.glassU.uGndC.value.copy(A.uGround.value).multiplyScalar(0.4);
+      this.compassTex.offset.x = ac.hdg / (2 * Math.PI) - 0.085;
       this.scene.environment = world.envMap;
       this.camera.quaternion.copy(shakeQ);
       // Wischer laufen bei Regen
       const run = W.rain > 0;
       for (const w of this.wipers) {
         const tgt = run ? (0.5 - 0.5 * Math.cos(this.t * 4.2)) * 1.25 : 0;
-        w.visible = run;
         w.rotation.z = w.userData.dir * tgt;
         w.rotation.x = 0.5;
       }

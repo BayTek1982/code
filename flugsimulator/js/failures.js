@@ -48,6 +48,7 @@
       return {
         id: 'engfail', level: 'warn', eng: i, fx: 'bang', name: 'Triebwerksausfall (Triebwerk ' + (i + 1) + ')',
         title: 'TRIEBWERK ' + (i + 1) + ' AUSGEFALLEN',
+        resolved: () => e.running,
         steps: engOutSteps(ac, i, true),
       };
     },
@@ -62,6 +63,7 @@
       return {
         id: 'engfire', level: 'warn', eng: i, fx: 'fire', name: 'Triebwerksbrand (Triebwerk ' + (i + 1) + ')',
         title: 'FEUER IN TRIEBWERK ' + (i + 1),
+        titleNow: () => (e.fire ? 'FEUER IN TRIEBWERK ' + (i + 1) : 'FEUER GELÖSCHT – TRIEBWERK ' + (i + 1) + ' AUS'),
         steps: [
           { t: 'SOFORT löschen: Taste ' + (i + 1) + ' (Feuerlöscher ' + (i + 1) + ')', done: () => !e.fire },
           { t: 'Brennt es weiter: Taste ' + (i + 1) + ' erneut drücken', done: () => !e.fire },
@@ -76,6 +78,7 @@
       const e = ac.eng[i];
       e.running = false;
       e.restartable = false;
+      e.burnt = true; // beschädigt: kein Neustart anbieten
       return {
         id: 'bird', level: 'warn', eng: i, fx: 'bird', name: 'Vogelschlag (Triebwerk ' + (i + 1) + ' aus)',
         title: 'VOGELSCHLAG – TRIEBWERK ' + (i + 1) + ' AUS',
@@ -90,7 +93,7 @@
         title: 'HYDRAULIK AUSGEFALLEN',
         steps: [
           { t: 'Steuerung ist träge – sanft und früh reagieren' },
-          { t: 'Fahrwerk nur per Notausfahren: Taste X', done: () => ac.sys.emerGear || ac.gear[1] > 0.99 },
+          { t: () => (ac.gear[1] > 0.99 ? 'Fahrwerk ist ausgefahren – so lassen' : 'Fahrwerk nur per Notausfahren: Taste X'), done: () => ac.sys.emerGear || ac.gear[1] > 0.99 },
           { t: 'Klappen blockiert – Anflug mit ca. 140 kt' },
           { t: 'Bremsen schwach – am Bahnanfang aufsetzen' },
         ],
@@ -101,7 +104,7 @@
       ac.sys.elec = false;
       return {
         id: 'elec', level: 'warn', fx: 'elec', name: 'Stromausfall',
-        title: 'STROMAUSFALL – BILDSCHIRME AUS',
+        title: 'STROMAUSFALL – HAUPTBILDSCHIRME AUS',
         steps: [
           { t: 'Notstrom einschalten: Taste N', done: () => ac.sys.emerPower },
           { t: 'Flugschutz ist aus – vorsichtig steuern' },
@@ -118,16 +121,24 @@
         title: 'FAHRTMESSER AUSGEFALLEN',
         steps: [
           { t: 'Geschwindigkeitsanzeige ist falsch!' },
-          { t: 'Reiseflug: Nase 3° hoch, Schub ca. 45 %' },
-          { t: 'GS (Tempo über Grund) im Navigationsdisplay nutzen' },
+          { t: () => (ac.eng[0].running && ac.eng[1].running ? 'Reiseflug: Nase 3° hoch, Schub ca. 45 %' : 'Mit einem Triebwerk: Nase 4° hoch, Schub ca. 90 %') },
+          { t: () => (ac.sys.elec ? 'GS (Tempo über Grund) im Navigationsdisplay nutzen' : 'Nach Nicklage und Schub fliegen – keine schnellen Manöver') },
         ],
       };
     },
     fuel(ac, diff) {
       if (ac.sys.fuelLeak > 0) return null;
       // Leck so bemessen, dass der Treibstoff bei zügigem Weiterflug gerade noch reicht
-      const d = FS.World.dest;
-      const est = Math.hypot(ac.pos.x - d.thr.x, ac.pos.z - d.thr.z) / 90 + 80;
+      const W = FS.World, d = W.dest;
+      let len = 0, px = ac.pos.x, pz = ac.pos.z;
+      for (const g of W.gates.slice(FS.game && FS.game.m ? FS.game.m.gateIdx : 0)) {
+        len += Math.hypot(g.x - px, g.z - pz);
+        px = g.x;
+        pz = g.z;
+      }
+      len += Math.hypot(d.thr.x - px, d.thr.z - pz);
+      const both = ac.eng[0].running && ac.eng[1].running;
+      const est = len / (both ? 88 : 78) + 90;
       const budget = Math.max(diff === 'hard' ? 230 : 320, est * (diff === 'hard' ? 1.3 : 1.7));
       ac.sys.fuelLeak = Math.max(1.5, ac.fuel / budget - 0.6);
       return {
@@ -135,7 +146,7 @@
         title: 'TREIBSTOFFLECK',
         steps: [
           { t: 'Treibstoff läuft aus – schnellstmöglich landen!' },
-          { t: () => 'Restlaufzeit ca. ' + U.fmtTime(ac.fuel / (ac.sys.fuelLeak + ac.eng[0].ff + ac.eng[1].ff + 0.01)) + ' min' },
+          { t: () => 'Restflugzeit ca. ' + U.fmtTime(ac.fuel / (ac.sys.fuelLeak + ac.eng[0].ff + ac.eng[1].ff + 0.01)) + ' min' },
           { t: 'Ohne Treibstoff: im Gleitflug mit 140 kt landen' },
         ],
       };
@@ -148,10 +159,10 @@
       if (nose) ac.sys.noseGearDead = true;
       const steps = [{ t: 'Fahrwerk fährt nicht normal aus' }, { t: 'Notausfahren: Taste X', done: () => ac.sys.emerGear }];
       if (nose) {
-        steps.push({ t: 'Bugfahrwerk klemmt! Sanft aufsetzen,' });
+        steps.push({ t: 'Bugfahrwerk klemmt! Sanft auf den Haupträdern aufsetzen' });
         steps.push({ t: 'Nase so lange wie möglich oben halten' });
       } else steps.push({ t: 'Drei grüne Lampen abwarten, dann landen' });
-      return { id: 'gear', level: 'caut', fx: 'caution', name: nose ? 'Fahrwerksstörung (Bugfahrwerk klemmt)' : 'Fahrwerksstörung', title: 'FAHRWERK-STÖRUNG', steps };
+      return { id: 'gear', level: 'caut', fx: 'caution', name: nose ? 'Fahrwerksstörung (Bugfahrwerk klemmt)' : 'Fahrwerksstörung', title: 'FAHRWERKSSTÖRUNG', steps };
     },
     flaps(ac) {
       if (ac.sys.flapsJam || !ac.sys.hyd) return null;
@@ -161,7 +172,7 @@
         title: 'LANDEKLAPPEN BLOCKIERT',
         steps: [
           { t: () => 'Klappen klemmen in Stellung ' + Math.round(ac.flaps) },
-          { t: 'Schneller anfliegen (ca. 140 kt)' },
+          { t: () => (ac.flaps > 2.5 ? 'Anflug wie gewohnt mit ca. 125 kt – aber nicht durchstarten' : 'Schneller anfliegen (ca. 140 kt)') },
           { t: 'Lange Ausrollstrecke einplanen, kräftig bremsen' },
         ],
       };
@@ -253,7 +264,7 @@
       for (let i = 0; i < 2; i++) if (e[i].restartT > 0) grn('NEUSTART TRIEBWERK ' + (i + 1) + ' …');
       if (!s.elec) {
         if (s.emerPower) grn('NOTSTROM EIN');
-        else red('KEIN STROM – TASTE N');
+        else red('KEIN STROM – NOTSTROM EIN');
       }
       if (!s.hyd) amb('HYDRAULIK AUSFALL');
       if (!s.pitot) amb('FAHRTMESSER DEFEKT');
@@ -261,7 +272,7 @@
       if (s.emerGear) {
         if (s.noseGearDead && ac.gear[1] > 0.99) red('BUGFAHRWERK KLEMMT');
         else grn('NOTFAHRWERK AKTIV');
-      } else if (s.gearJam || !s.hyd) amb('FAHRWERK: NOTAUSFAHREN X');
+      } else if ((s.gearJam || !s.hyd) && !(ac.gear[0] > 0.99 && ac.gear[1] > 0.99 && ac.gear[2] > 0.99)) amb('FAHRWERK: NOTAUSFAHREN NÖTIG');
       if (s.fuelLeak > 0) amb('TREIBSTOFFLECK');
       if (ac.fuel < 350) red('TREIBSTOFF NIEDRIG');
       if (warn.gear) red('FAHRWERK AUSFAHREN!');

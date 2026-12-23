@@ -142,7 +142,7 @@
       await step('Gelände wird aufgebaut …', 55, () => { this._buildTerrain(); this._buildWater(); });
       await step('Himmel und Wolken …', 68, () => this._buildSky());
       await step('Flughäfen werden gebaut …', 76, () => this._buildAirports());
-      await step('Wälder und Orte …', 86, () => { this._buildTrees(); this._buildTowns(); });
+      await step('Wälder und Orte …', 86, () => { this._buildTrees(); this._buildTowns(); this._buildRoads(); });
       await step('Fast fertig …', 96, () => { this._buildRoute(); this.cloudTex = GFX.tex.smoke; });
       progress('Fertig', 100);
     },
@@ -273,7 +273,7 @@
           if (e === preferDest) score -= 6000;
           if (score < bestScore) {
             bestScore = score;
-            const hAbove = pos.y - 2.2 - ap.elev;
+            const hAbove = pos.y - FS.Aircraft.GEAR_H - ap.elev;
             const gsDeg = Math.atan2(hAbove, Math.max(dist, 1)) * DEG;
             best = { end: e, ap, dist, lat, loc: locDeg, gs: gsDeg - 3, gsValid: dist > 150, thrDist: dist - 300 };
           }
@@ -289,7 +289,26 @@
         const dx = pos.x - ap.x, dz = pos.z - ap.z;
         const lx = dx * ap.rx + dz * ap.rz;
         const lz = -(dx * ap.fx + dz * ap.fz);
-        if (lx > o.x0 - 6 && lx < o.x1 + 6 && lz > o.z0 - 6 && lz < o.z1 + 6) return true;
+        if (lx > o.x0 - 1 && lx < o.x1 + 1 && lz > o.z0 - 1 && lz < o.z1 + 1) return true;
+      }
+      // Häuser in den Orten (Raster, damit die Suche schnell bleibt)
+      if (!this.bGrid) {
+        this.bGrid = new Map();
+        for (const b of this.buildings) {
+          const k = Math.floor(b.x / 64) + ',' + Math.floor(b.z / 64);
+          if (!this.bGrid.has(k)) this.bGrid.set(k, []);
+          this.bGrid.get(k).push(b);
+        }
+      }
+      const gx = Math.floor(pos.x / 64), gz = Math.floor(pos.z / 64);
+      for (let i = -1; i <= 1; i++) {
+        for (let j = -1; j <= 1; j++) {
+          for (const b of this.bGrid.get((gx + i) + ',' + (gz + j)) || []) {
+            const dx = pos.x - b.x, dz = pos.z - b.z, ca = Math.cos(b.rot), sa = Math.sin(b.rot);
+            if (Math.abs(dx * ca + dz * sa) > b.w / 2 + 1 || Math.abs(-dx * sa + dz * ca) > b.d / 2 + 1) continue;
+            if (pos.y < this.heightAt(b.x, b.z) + b.h + (b.roofH || 0) * 0.7 + 1.5) return true;
+          }
+        }
       }
       return false;
     },
@@ -300,7 +319,8 @@
       GFX.ATMO.uTime.value += dt;
       this._updateSky(dt, camPos, ev);
       this._updateAirports(dt, acPos);
-      this._updateScenery(camPos);
+      this._updateScenery(camPos, dt);
+      if (ac) this._updateLandingLight(ac);
       if (ac && this._updateShadow) this._updateShadow(ac);
       return ev;
     },

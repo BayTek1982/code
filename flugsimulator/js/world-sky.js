@@ -26,11 +26,11 @@
       windDir: 60, windSpd: 5, turb: 0.7, rain: 0, lightning: false,
     },
     storm: {
-      sunAz: 262, sunEl: 7, zen: [0.028, 0.035, 0.047], hor: [0.105, 0.115, 0.13], haze: [0.2, 0.09, 0.03], ground: [0.06, 0.068, 0.078],
-      sunCol: [6, 3.6, 1.8], fog: 2.9e-4, fogH: 2600, overcast: 1, exposure: 1.05,
-      sunLight: [0.75, 0.8, 0.95], sunInt: 0.34, hemiSky: [0.5, 0.56, 0.66], hemiGnd: [0.12, 0.12, 0.11], hemiInt: 0.44,
-      clouds: 110, cBase: 1100, cR: [1100, 2500], cLit: [0.2, 0.215, 0.24], cDark: [0.055, 0.062, 0.075], cirrus: 1, cirCol: [0.095, 0.105, 0.12],
-      shadows: 0, waterAmb: 0.22, lights: 1, night: 1,
+      sunAz: 262, sunEl: 7, zen: [0.05, 0.062, 0.082], hor: [0.215, 0.232, 0.255], haze: [0.22, 0.12, 0.05], ground: [0.115, 0.125, 0.14],
+      sunCol: [6, 3.6, 1.8], fog: 2.5e-4, fogH: 2600, overcast: 1, exposure: 1.1,
+      sunLight: [0.78, 0.84, 1], sunInt: 0.5, hemiSky: [0.56, 0.62, 0.72], hemiGnd: [0.2, 0.2, 0.19], hemiInt: 0.95,
+      clouds: 110, cBase: 1100, cR: [1100, 2500], cLit: [0.36, 0.385, 0.42], cDark: [0.105, 0.118, 0.138], cirrus: 1, cirCol: [0.18, 0.195, 0.22],
+      shadows: 0, waterAmb: 0.4, lights: 1, night: 1,
       windDir: 75, windSpd: 10, turb: 2.0, rain: 1, lightning: true,
     },
   };
@@ -85,7 +85,22 @@ void main() {
       this.hemi = new THREE.HemisphereLight(0xffffff, 0x666655, 1);
       scene.add(this.hemi);
       this.sunLight = new THREE.DirectionalLight(0xffffff, 3);
-      scene.add(this.sunLight);
+      scene.add(this.sunLight, this.sunLight.target);
+      if (GFX.q.cockpitShadow) {
+        // echter Schattenwurf des Flugzeugs (auf sich selbst und auf den Boden) in der Außenansicht
+        const L = this.sunLight, sh = L.shadow;
+        this.renderer.shadowMap.enabled = true;
+        this.renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+        L.castShadow = true;
+        sh.mapSize.set(1536, 1536);
+        sh.camera.left = sh.camera.bottom = -19;
+        sh.camera.right = sh.camera.top = 19;
+        sh.camera.near = 1;
+        sh.camera.far = 2600;
+        sh.bias = -0.00006;
+        sh.normalBias = 0.06;
+        this.realShadow = true;
+      }
       this.sunDir = GFX.ATMO.uSunDir.value;
 
       // Wolken: viele weiche Ballen in einem einzigen Zeichenaufruf
@@ -282,6 +297,8 @@ void main() {
     _updateSky(dt, camPos, ev) {
       this.sky.position.copy(camPos);
       this.sky.scale.setScalar(80);
+      this.water.position.x = Math.round(camPos.x / 2500) * 2500;
+      this.water.position.z = Math.round(camPos.z / 2500) * 2500;
       // Wolken ab und zu neu sortieren (von hinten nach vorn)
       this.cloudSortT -= dt;
       if (this.cloudSortT <= 0 && this.cloudPuffs.length) {

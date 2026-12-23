@@ -35,7 +35,7 @@
       };
       const walls = [0xf2efe6, 0xe9e2cf, 0xf6f1dc, 0xdcd8cf, 0xe6cdb4, 0xefe9e0, 0xd9c7a8];
       const roofs = [0x8e4a35, 0x9a5540, 0x7c4030, 0x5b5e63, 0x47494d, 0xa1634a, 0x6e3a2c];
-      const flat = [0xb9b6ae, 0xa8a59d, 0xc9c4b8, 0x8f9499, 0xd5d0c4];
+      const flat = [0xf0e6cf, 0xe9d3a8, 0xe3bfa2, 0xf4f1ea, 0xd6dbd8, 0xe8dcc8, 0xd9b48f, 0xc9d2cf, 0xefe0b8];
       for (const t of this.TOWNS) {
         const n = Math.round(t.n * GFX.q.town);
         const ca = Math.cos(t.ang), sa = Math.sin(t.ang);
@@ -59,7 +59,8 @@
           const center = c.d < 0.26 && t.n > 150;
           const rot = t.ang + (rnd() < 0.5 ? 0 : Math.PI / 2) + (rnd() - 0.5) * 0.08;
           if (center) {
-            B.push({ kind: 'block', x, z, rot, w: 18 + rnd() * 14, d: 15 + rnd() * 12, h: 11 + rnd() * 13 + (c.d < 0.12 ? rnd() * 10 : 0), wall: flat[Math.floor(rnd() * flat.length)] });
+            const pitched = rnd() < 0.78;
+            B.push({ kind: 'block', x, z, rot, w: 17 + rnd() * 9, d: pitched ? 11.5 + rnd() * 3 : 14 + rnd() * 9, h: (pitched ? 9.3 : 12.4) + Math.floor(rnd() * (pitched ? 2 : 4)) * 3.1, roofH: pitched ? 4.4 + rnd() * 1.6 : 0, roof: roofs[Math.floor(rnd() * roofs.length)], wall: flat[Math.floor(rnd() * flat.length)] });
           } else {
             B.push({ kind: 'house', x, z, rot, w: 9 + rnd() * 5, d: 8 + rnd() * 3.5, h: 5.2 + rnd() * 2.6, roofH: 3 + rnd() * 1.6, wall: walls[Math.floor(rnd() * walls.length)], roof: roofs[Math.floor(rnd() * roofs.length)] });
           }
@@ -144,8 +145,8 @@
       this.kindL = L;
       const shore = new Uint8Array(L * L * 4);
       const cellM = SIZE / L;
-      const MEADOW = [101, 122, 62], ALP = [124, 120, 76], FOREST = [52, 76, 44], CONIF = [40, 62, 46], ROCK = [120, 113, 104];
-      const SNOW = [238, 242, 247], SAND = [206, 193, 154], APGR = [102, 128, 62], BOTTOM = [70, 96, 92];
+      const MEADOW = [102, 120, 64], ALP = [126, 121, 80], FOREST = [60, 78, 44], CONIF = [46, 64, 44], ROCK = [128, 122, 114];
+      const SNOW = [238, 242, 247], SAND = [206, 193, 154], APGR = [106, 122, 66], BOTTOM = [70, 96, 92];
       for (let py = 0; py < L; py++) {
         const z = -HALF + (py + 0.5) * cellM;
         for (let px = 0; px < L; px++) {
@@ -346,7 +347,7 @@
         tg.save();
         tg.translate(px / 2, px / 2);
         tg.rotate(t.ang);
-        tg.scale(S, S);
+        tg.scale((S * 29) / 36, (S * 29) / 36);
         tg.translate(-18, -18);
         tg.fillStyle = tg.createPattern(urb, 'repeat');
         tg.fillRect(-R * 1.5, -R * 1.5, R * 3, R * 3);
@@ -377,9 +378,9 @@
         g.translate((ap.x + HALF) * S, (ap.z + HALF) * S);
         g.rotate(ap.hdg); // lokale -y zeigt in Bahnrichtung
         const s = ap.side, Lh = ap.len / 2;
-        g.fillStyle = 'rgba(118,142,70,0.55)';
+        g.fillStyle = 'rgba(122,136,78,0.5)';
         g.fillRect(-150 * S, (-Lh - 300) * S, 300 * S, (ap.len + 600) * S);
-        g.fillStyle = '#3a3d41';
+        g.fillStyle = '#55585b';
         g.fillRect(-30 * S, (-Lh - 60) * S, 60 * S, (ap.len + 120) * S);
         g.fillStyle = '#6a6d70';
         const rect = (x0, x1, z0, z1) => g.fillRect(Math.min(x0, x1) * S, z0 * S, Math.abs(x1 - x0) * S, (z1 - z0) * S);
@@ -425,16 +426,17 @@
         tCloudMap: { value: null }, uCloudOff: { value: new THREE.Vector2() }, uCloudWorld: { value: 72000 }, uCloudAmt: { value: 0 },
       };
       const tU = {
-        tMacro: { value: this.macroTex }, tClass: { value: this.classTex }, tDetail: { value: GFX.tex.detail }, tWave: { value: GFX.tex.wave },
+        tMacro: { value: this.macroTex }, tClass: { value: this.classTex }, tDetail: { value: GFX.tex.detail }, tGrass: { value: GFX.tex.grass }, tWave: { value: GFX.tex.wave },
         uWorld: { value: SIZE },
       };
       const mat = GFX.lambert({ color: 0xffffff }, 'terrain', (sh) => {
         Object.assign(sh.uniforms, tU, this.cloudU);
-        sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vWPos;')
-          .replace('#include <fog_vertex>', '#include <fog_vertex>\n vWPos = position;');
+        sh.vertexShader = sh.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vWPos;\nvarying vec3 vWNor;')
+          .replace('#include <fog_vertex>', '#include <fog_vertex>\n vWPos = position;\n vWNor = normal;');
         sh.fragmentShader = sh.fragmentShader.replace('#include <common>', `#include <common>
 varying vec3 vWPos;
-uniform sampler2D tMacro; uniform sampler2D tClass; uniform sampler2D tDetail; uniform sampler2D tWave; uniform sampler2D tCloudMap;
+varying vec3 vWNor;
+uniform sampler2D tMacro; uniform sampler2D tClass; uniform sampler2D tDetail; uniform sampler2D tGrass; uniform sampler2D tWave; uniform sampler2D tCloudMap;
 uniform float uWorld; uniform vec2 uCloudOff; uniform float uCloudWorld; uniform float uCloudAmt;`)
           .replace('#include <map_fragment>', `
   vec2 uvM = vWPos.xz / uWorld + 0.5;
@@ -452,6 +454,24 @@ uniform float uWorld; uniform vec2 uCloudOff; uniform float uCloudWorld; uniform
   float furrow = sin(dot(vWPos.xz, vec2(cos(fAng), sin(fAng))) * 1.963);
   alb *= mix(mott, canopy, cls.r) * (1.0 + cls.g * nearW * 0.09 * furrow);
   alb = mix(alb, alb * vec3(1.16, 1.05, 0.74), clamp((dC.g - 0.42) * 1.5, 0.0, 1.0) * (1.0 - cls.r) * 0.55);
+  // Halme: zwei Größen, zur Ferne ausgeblendet
+  float gW = (1.0 - smoothstep(25.0, 260.0, tDist)) * (1.0 - cls.r * 0.6);
+  if (gW > 0.003) {
+    vec3 g1 = texture2D(tGrass, vWPos.xz / 2.6).rgb, g2 = texture2D(tGrass, vWPos.zx / 9.7).rgb;
+    float gl = g1.r * 0.6 + g2.r * 0.4;
+    alb *= mix(1.0, 0.42 + 1.22 * gl, gW * 0.9);
+    alb = mix(alb, alb * vec3(1.32, 1.14, 0.72), clamp(g1.g * 1.3 - 0.25, 0.0, 1.0) * gW * 0.55);
+  }
+  // Fels an steilen Hängen: Schichtung und dunkle Rinnen
+  float steep = 1.0 - normalize(vWNor).y;
+  float rockW = smoothstep(0.1, 0.24, steep) * (1.0 - cls.r) * (1.0 - smoothstep(9000.0, 26000.0, tDist));
+  if (rockW > 0.01) {
+    float warpR = dC.g * 34.0 + dB.g * 9.0;
+    float strata = texture2D(tDetail, vec2((vWPos.x + vWPos.z) / 520.0, (vWPos.y + warpR) / 46.0)).g;
+    float gully = texture2D(tDetail, vec2((vWPos.x - vWPos.z) / 95.0, vWPos.y / 700.0)).g;
+    alb *= mix(1.0, (0.52 + 0.96 * strata) * (0.6 + 0.8 * gully), rockW * 0.85);
+  }
+  alb = mix(vec3(dot(alb, vec3(0.3, 0.59, 0.11))), alb, 0.84);
   float cloudSh = texture2D(tCloudMap, (vWPos.xz + uCloudOff) / uCloudWorld + 0.5).r * uCloudAmt;
   alb *= 1.0 - 0.52 * cloudSh;
   diffuseColor.rgb *= alb;`)
@@ -486,7 +506,7 @@ uniform float uWorld; uniform vec2 uCloudOff; uniform float uCloudWorld; uniform
               const gi = ci * CH + i, gj = cj * CH + j, o = (j * V + i) * 3;
               const h = H[gj * N + gi];
               pos[o] = -HALF + gi * CELL;
-              pos[o + 1] = h;
+              pos[o + 1] = h < 0 ? h * 6 : h; // Seegrund tiefer legen, sonst flimmert er durch die Wasseroberfläche
               pos[o + 2] = -HALF + gj * CELL;
               const nx = hAt(gi - 1, gj) - hAt(gi + 1, gj), nz = hAt(gi, gj - 1) - hAt(gi, gj + 1), ny = 2 * CELL;
               const l = Math.hypot(nx, ny, nz);
@@ -503,6 +523,7 @@ uniform float uWorld; uniform vec2 uCloudOff; uniform float uCloudWorld; uniform
           const cx = -HALF + (ci + 0.5) * CH * CELL, cz = -HALF + (cj + 0.5) * CH * CELL;
           geo.boundingSphere = new THREE.Sphere(new THREE.Vector3(cx, (minY + maxY) / 2, cz), Math.hypot(CH * CELL * 0.7072, (maxY - minY) / 2) + 10);
           const m = new THREE.Mesh(geo, mat);
+          m.receiveShadow = true;
           m.matrixAutoUpdate = false;
           grp.add(m);
         }
@@ -560,7 +581,9 @@ void main() {
   float sd = max(dot(R, uSunDir), 0.0);
   vec3 spec = uSunLight * (pow(sd, 600.0) * 9.0 + pow(sd, 50.0) * 0.16) * (1.0 - uOvercast) * (1.0 - 0.8 * cs);
   vec3 col = mix(body, refl, fres) + spec;
-  float foam = smoothstep(1.4, 0.1, depth) * inside * (0.35 + 0.65 * texture2D(tWave, p / 8.0 + t * 0.04).b);
+  // Brandung: schmale, wandernde Linien nur direkt am Ufer
+  float surf = 0.5 + 0.5 * sin(depth * 9.0 + t * 1.1 + texture2D(tWave, p / 90.0).b * 9.0);
+  float foam = smoothstep(0.7, 0.05, depth) * inside * smoothstep(0.55, 0.95, surf) * smoothstep(0.46, 0.66, texture2D(tWave, p / 6.5 + t * 0.03).b * 0.6 + texture2D(tWave, p / 31.0 - t * 0.01).b * 0.4) * (1.0 - smoothstep(700.0, 3000.0, dist));
   col = mix(col, vec3(0.62, 0.66, 0.68) * uAmb * 6.0, foam * 0.55);
   col = atmoFog(col, vRay);
   gl_FragColor = vec4(col, 1.0);
@@ -568,7 +591,8 @@ void main() {
   #include <colorspace_fragment>
 }`,
       });
-      const m = new THREE.Mesh(new THREE.PlaneGeometry(420000, 420000), mat);
+      // in Kacheln unterteilt und mit der Kamera mitgeführt: genaue Tiefenwerte bis zum Horizont
+      const m = new THREE.Mesh(new THREE.PlaneGeometry(200000, 200000, 80, 80), mat);
       m.rotation.x = -Math.PI / 2;
       m.frustumCulled = false;
       this.scene.add(m);

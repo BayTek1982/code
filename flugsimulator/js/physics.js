@@ -20,21 +20,21 @@
   };
   // Klappenstufen: Auftriebsbeiwert bei alpha=0, Abrisswinkel, Zusatzwiderstand
   const FLAPS = [
-    { cl0: 0.20, as: 15 * RAD, cd: 0.0 },
-    { cl0: 0.38, as: 15 * RAD, cd: 0.010 },
-    { cl0: 0.55, as: 14.5 * RAD, cd: 0.025 },
-    { cl0: 0.70, as: 14.5 * RAD, cd: 0.055 },
+    { cl0: 0.17, as: 15 * RAD, cd: 0.0 },
+    { cl0: 0.35, as: 15 * RAD, cd: 0.010 },
+    { cl0: 0.49, as: 15 * RAD, cd: 0.025 },
+    { cl0: 0.60, as: 15 * RAD, cd: 0.055 },
   ];
   // Fahrwerk (Körperkoordinaten: x rechts, y oben, z hinten)
   const GEAR = [
-    { x: 0, y: -2.3, z: -7.0, k: 1.5e5, c: 4.0e4 },
-    { x: -2.8, y: -2.4, z: 1.0, k: 4.5e5, c: 9.0e4 },
-    { x: 2.8, y: -2.4, z: 1.0, k: 4.5e5, c: 9.0e4 },
+    { x: 0, y: -3.1, z: -7.0, k: 1.5e5, c: 4.0e4 },
+    { x: -2.8, y: -3.2, z: 1.0, k: 4.5e5, c: 9.0e4 },
+    { x: 2.8, y: -3.2, z: 1.0, k: 4.5e5, c: 9.0e4 },
   ];
   const BELLY = [
-    { x: 0, y: -1.25, z: -6.5 },
-    { x: -2.4, y: -1.3, z: 1.0 },
-    { x: 2.4, y: -1.3, z: 1.0 },
+    { x: 0, y: -1.5, z: -6.5 }, // Bug
+    { x: -4.25, y: -2.0, z: 0.8 }, // Triebwerksgondeln tragen bei der Bauchlandung
+    { x: 4.25, y: -2.0, z: 0.8 },
   ];
   const BELLY_K = 9e5, BELLY_C = 1.5e5;
   const STRUCT = [
@@ -42,7 +42,7 @@
     { x: 13, y: 0.3, z: 2.2, n: 'wing' },
     { x: 0, y: -0.4, z: -10.5, n: 'nose' },
   ];
-  const GEAR_H = 2.2; // Höhe des Schwerpunkts über Grund im Stand
+  const GEAR_H = 3.0; // Höhe des Schwerpunkts über Grund im Stand
 
   const T1 = new THREE.Vector3(), T2 = new THREE.Vector3(), T3 = new THREE.Vector3(), T4 = new THREE.Vector3();
   const R = new THREE.Vector3(), TB = new THREE.Vector3(), AX = new THREE.Vector3();
@@ -52,7 +52,7 @@
   function mkEngine() {
     return {
       n1: 0.22, egt: 420, running: true, fire: false, fireT: 0, shut: false,
-      restartable: true, restartT: 0, bottles: 2, extT: 0, fireNeeds: 1, thrustFrac: 0, thrust: 0, ff: 0,
+      restartable: true, restartT: 0, bottles: 2, extT: 0, fireNeeds: 1, thrustFrac: 0, thrust: 0, ff: 0, rev: 0,
     };
   }
 
@@ -102,6 +102,9 @@
       this.stallDir = 1;
       this.stalled = false;
       this.stallWarn = false;
+      this.revCmd = false;
+      this.tailStrike = false;
+      this.overT = this.flapOver = 0;
       this.surface = 'runway';
       this.de = 0; this.da = 0; this.dr = 0;
       this.alpha = 0; this.beta = 0; this.aStall = FLAPS[0].as;
@@ -174,7 +177,7 @@
         if (e.fire) e.restartable = false;
         this.events.push({ type: 'engShut', i });
       }
-      if (e.bottles > 0 && e.extT <= 0) {
+      if (e.fire && e.bottles > 0 && e.extT <= 0) {
         e.bottles--;
         e.extT = 2.2;
         this.events.push({ type: 'extinguisher', i });
@@ -227,6 +230,10 @@
         }
         let target = e.running ? 0.22 + 0.78 * this.throttle : clamp(this.ias / 350, 0, 0.13);
         if (e.fire && e.running) target *= 0.82;
+        // Schubumkehr: Klappen fahren aus, dann läuft das Triebwerk hoch
+        const rt = this.revCmd && e.running ? 1 : 0;
+        e.rev += clamp(rt - e.rev, -dt / 1.2, dt / 1.2);
+        if (e.rev > 0.95 && rt) target = 0.72;
         const tau = !e.running ? 2.0 : target > e.n1 ? 1.7 : 1.3;
         e.n1 += (target - e.n1) * (1 - Math.exp(-dt / tau));
         e.thrustFrac = e.running ? Math.pow(Math.max(0, (e.n1 - 0.18) / 0.82), 1.6) : 0;
@@ -272,6 +279,7 @@
       let moving = false;
       for (let j = 0; j < 3; j++) {
         const before = this.gear[j];
+        if (this.onGround && before < 0.99) continue; // Flugzeug liegt auf: das Bein kann nicht heraus
         if (s.emerGear) {
           if (!(j === 0 && s.noseGearDead)) this.gear[j] = Math.min(1, this.gear[j] + dt / (8 + j));
         } else if (s.hyd && !s.gearJam) {
@@ -293,6 +301,16 @@
         this.flaps += clamp(d, -dt / 2.6, dt / 2.6);
       }
       this.flapsMoving = this.flaps !== fb;
+      // Überlastung: Klappen bei viel zu hoher Fahrt, Struktur im Sturzflug
+      if (this.cfg.structure && this.flaps > 0.4 && this.ias > 128 - this.flaps * 6) {
+        this.flapOver = (this.flapOver || 0) + dt;
+        if (this.flapOver > 3 && !s.flapsJam) {
+          s.flapsJam = true;
+          this.events.push({ type: 'flapDamage' });
+        }
+      } else this.flapOver = 0;
+      this.overT = this.ias > 180 ? (this.overT || 0) + dt : 0;
+      if (this.overT > 2 && !this.crash) this.crash = { cause: 'overspeed' };
       // Störklappen am Boden
       const spT = this.wowMain && this.throttle < 0.2 && this.gs > 12 ? (s.hyd ? 1 : 0.4) : 0;
       this.spoilers += clamp(spT - this.spoilers, -dt * 2, dt * 2);
@@ -308,6 +326,8 @@
       const w = this.world, cfg = this.cfg, s = this.sys;
       this.time += dt;
       this.throttle = clamp(ctl.throttle, 0, 1);
+      // Schubumkehr nach der Landung: Leerlauf + Bremse, solange das Flugzeug noch schnell ist
+      this.revCmd = this.wowMain && this.landings.length > 0 && ctl.throttle < 0.05 && ctl.brake > 0.5 && s.hyd && this.gs > (this.revCmd ? 21 : 29);
       this._systems(dt);
       if (this.crash) return;
 
@@ -351,10 +371,13 @@
         cl = x < 0.25 ? clMin * (1 - 1.8 * x) : (0.55 * clMin * Math.sin(2 * -alpha)) / Math.sin(2 * (aN + 0.25));
       } else cl = fl.cl0 + P.CLA * alpha;
       cl *= 1 - 0.55 * this.spoilers;
+      // Bodeneffekt: dicht über dem Boden mehr Auftrieb, weniger induzierter Widerstand
+      const hb = (16 * (Math.max(0, this.ra) + 1.6)) / 27, ge = (hb * hb) / (1 + hb * hb);
+      cl *= 1 + 0.05 * (1 - ge);
       const gearExt = (this.gear[0] + this.gear[1] + this.gear[2]) / 3;
       const deadEng = (this.eng[0].running ? 0 : 1) + (this.eng[1].running ? 0 : 1);
       const sa = Math.sin(alpha), ca = Math.cos(alpha);
-      let cd = P.CD0 + fl.cd + P.CD_GEAR * gearExt + P.K * Math.min(cl * cl, 4) + 0.5 * beta * beta + 0.006 * deadEng + 0.07 * this.spoilers;
+      let cd = P.CD0 + fl.cd + P.CD_GEAR * gearExt + P.K * (0.35 + 0.65 * ge) * Math.min(cl * cl, 4) + 0.5 * beta * beta + 0.006 * deadEng + 0.07 * this.spoilers;
       cd += 1.3 * sa * sa * smoothstep(aS, aS + 0.2, Math.abs(alpha));
       const L = qbar * P.S * cl, D = qbar * P.S * cd;
 
@@ -362,7 +385,7 @@
       const lapse = Math.pow(rho / 1.225, 0.75) * Math.max(0.25, 1 - V / 300);
       let thrust = 0;
       for (const e of this.eng) {
-        e.thrust = P.TMAX * e.thrustFrac * lapse;
+        e.thrust = P.TMAX * e.thrustFrac * lapse * (1 - 1.42 * e.rev);
         thrust += e.thrust;
       }
       const yawThrust = ((this.eng[0].thrust - this.eng[1].thrust) * P.ENG_ARM) / P.Iyaw;
@@ -395,6 +418,14 @@
       const qMax = Math.min(P.QMAX, (1.6 * G) / Math.max(V, 30));
       let qCmd = ctl.pitch * qMax;
       if (airborne && Math.abs(this.bank) < 1.3) qCmd += r * Math.tan(clamp(this.bank, -1.0, 1.0));
+      if (!airborne && cfg.pitchLim && this.pitch > 9 * RAD) qCmd = Math.min(qCmd, (12 * RAD - this.pitch) * 1.2);
+      if (!airborne && this.pitch > 13.4 * RAD && this.gs > 20) {
+        qCmd = Math.min(qCmd, 0);
+        if (!this.tailStrike) {
+          this.tailStrike = true;
+          this.events.push({ type: 'tailStrike' });
+        }
+      }
       if (lawOK && airborne) {
         if (cfg.alphaProt != null) {
           const aP = aS - cfg.alphaProt;
@@ -440,12 +471,22 @@
       const overWater = hCG < 0.2;
       const groundY = overWater ? 0 : hCG;
       let Fx = 0, Fy = 0, Fz = 0, Tx = 0, Ty = 0, Tz = 0;
-      let any = false, anyMain = false, maxSink = 0, newContact = false;
+      let any = false, anyMain = false, maxSink = 0, rawSink = 0, belly = false, newContact = false;
       const near = this.pos.y - groundY < 12;
+      if (this.pos.y - groundY < 70) {
+        // Gebäude: Rumpfmitte, Nase und beide Flügelspitzen prüfen
+        for (const [ox, oz] of [[0, 0], [0, -11], [-12.5, 2], [12.5, 2]]) {
+          R.set(ox, 0, oz).applyQuaternion(this.quat).add(this.pos);
+          if (w.obstacleHit(R)) {
+            this.crash = { cause: 'building' };
+            return;
+          }
+        }
+      }
       if (near) {
         const gsNow = Math.hypot(this.vel.x, this.vel.z);
         // Wasserberührung
-        if (overWater && this.pos.y < 1.6 + 1.0 * gearExt) {
+        if (overWater && this.pos.y < 2.2 + 1.0 * gearExt) {
           const ok = gearExt < 0.1 && -this.vel.y < 3.6 && Math.abs(this.bank) < 10 * RAD && this.pitch > -1 * RAD && this.pitch < 14 * RAD && gsNow < 85;
           if (ok) this.ditch = { sink: -this.vel.y, speed: gsNow };
           else this.crash = { cause: 'water' };
@@ -502,6 +543,8 @@
           if (!this.wow[j]) {
             newContact = true;
             maxSink = Math.max(maxSink, -vy * (legDown ? 1 : 1.4));
+            rawSink = Math.max(rawSink, -vy);
+            if (!legDown) belly = true;
           }
           this.wow[j] = true;
           any = true;
@@ -535,7 +578,7 @@
           // Aufsetzen auswerten
           if (newContact && this.airborne) {
             const rec = {
-              sink: maxSink, ias: this.ias, gs: gsNow, pitch: this.pitch, bank: this.bank,
+              sink: rawSink, ias: this.ias, gs: gsNow, pitch: this.pitch, bank: this.bank,
               x: this.pos.x, z: this.pos.z, surface: surf.type, ap: surf.ap || null,
               along: surf.along, lat: surf.lat, gearDown: this.gear[1] > 0.99 && this.gear[2] > 0.99, t: this.time,
               vx: this.vel.x, vz: this.vel.z,
@@ -547,7 +590,7 @@
             this.events.push({ type: 'wheel', sink: maxSink });
           }
           if (newContact && maxSink > cfg.sinkLimit) {
-            this.crash = { cause: 'hard', sink: maxSink };
+            this.crash = { cause: 'hard', sink: rawSink, belly };
             return;
           }
           if (gsNow > 12 && surf.type === 'forest') {
@@ -564,10 +607,6 @@
           ody += tb.y / P.Iyaw;
           odz += tb.z / P.Iroll;
         } else this.shakeGround = 0;
-        if (this.pos.y - groundY < 60 && w.obstacleHit(this.pos)) {
-          this.crash = { cause: 'building' };
-          return;
-        }
       } else {
         this.wow[0] = this.wow[1] = this.wow[2] = false;
         this.shakeGround = 0;

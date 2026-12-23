@@ -124,6 +124,31 @@
     g.fillStyle = '#ffd92e';
     g.fillRect(cx - 2.5, cy - 2.5, 5, 5);
 
+    // Flugvektor: dorthin fliegt das Flugzeug wirklich
+    if (!ac.onGround && ac.gs > 30) {
+      const gam = Math.atan2(ac.vs, ac.gs), dx = clamp(U.wrapPi(ac.track - ac.hdg) * DEG * ppd, -62, 62), dy = (ac.pitch - gam) * DEG * ppd;
+      g.save();
+      rr(g, cx - 80, cy - 85, 160, 170, 8);
+      g.clip();
+      g.translate(cx, cy);
+      g.rotate(-ac.bank);
+      g.translate(dx, clamp(dy, -78, 78));
+      g.rotate(ac.bank);
+      for (const [c, w] of [['rgba(0,0,0,.6)', 3.4], [COL.g, 1.7]]) {
+        g.strokeStyle = c;
+        g.lineWidth = w;
+        g.beginPath();
+        g.arc(0, 0, 4.6, 0, 7);
+        g.moveTo(-4.6, 0);
+        g.lineTo(-13, 0);
+        g.moveTo(4.6, 0);
+        g.lineTo(13, 0);
+        g.moveTo(0, -4.6);
+        g.lineTo(0, -9);
+        g.stroke();
+      }
+      g.restore();
+    }
     // ILS
     const ils = st.ils;
     if (ils) {
@@ -194,6 +219,28 @@
       g.lineTo(53, y);
       g.stroke();
       if (v % 20 === 0) txt(g, String(v), 43, y, 10.5, '#cfd8e0', 'right', MONO);
+    }
+    // Fahrttrend: Geschwindigkeit in 10 Sekunden
+    const tr = st.pitotOK ? clamp(st.iasTrend || 0, -40, 40) : 0;
+    if (Math.abs(tr) > 2 && ias > 40) {
+      g.strokeStyle = COL.g;
+      g.lineWidth = 1.6;
+      g.beginPath();
+      g.moveTo(50.5, cy);
+      g.lineTo(50.5, yS(ias + tr));
+      g.moveTo(48, yS(ias + tr) + (tr > 0 ? 4 : -4));
+      g.lineTo(50.5, yS(ias + tr));
+      g.lineTo(53, yS(ias + tr) + (tr > 0 ? 4 : -4));
+      g.stroke();
+    }
+    for (const b of st.bugs || []) {
+      const y = yS(b.v);
+      if (y < 32 || y > 198) continue;
+      g.fillStyle = '#0b0f14';
+      g.fillRect(9, y - 5.5, 19, 11);
+      txt(g, b.t, 10, y + 0.5, 9, b.c || COL.cyan, 'left', FONT, '800');
+      g.fillStyle = b.c || COL.cyan;
+      g.fillRect(29, y - 0.8, 10, 1.6);
     }
     g.restore();
     g.fillStyle = '#000';
@@ -374,6 +421,7 @@
   }
 
   /* ================= Navigationsdisplay ================= */
+  const this_nd = {};
   function drawND(g, W, H, st) {
     const ac = st.ac, world = st.world;
     g.fillStyle = '#05080c';
@@ -397,25 +445,34 @@
     g.rect(0, 0, W, H);
     g.clip();
     // Gelände
-    const cs = Math.max(7, R / 9);
+    const TN = 84;
+    const tc = this_nd.c || (this_nd.c = document.createElement('canvas'));
+    if (tc.width !== TN) tc.width = tc.height = TN;
+    const tg = tc.getContext('2d'), im = this_nd.im || (this_nd.im = tg.createImageData(TN, TN));
     // Warnfarben: rot = Gelände auf/über Flughöhe, gelb = knapp darunter (in Bodennähe unterdrückt)
     const raM = Math.max(0, ac.ra);
     const redM = raM < 20 ? -1e6 : Math.min(40, raM * 0.4);
     const ambM = raM < 20 ? -1e6 : Math.min(250, raM * 0.8);
-    for (let sy = cy - R * 1.02; sy < H; sy += cs) {
-      for (let sx = cx - R * 1.1; sx < cx + R * 1.1; sx += cs) {
-        const lx = (sx + cs / 2 - cx) / sc, ly = (cy - sy - cs / 2) / sc;
-        if (lx * lx + ly * ly > range * range * 1.25) continue;
+    const span = range * 2.24, y0 = range * 1.04, px = span / TN;
+    for (let j = 0; j < TN; j++) {
+      let hl = null;
+      for (let i = 0; i < TN; i++) {
+        const lx = (i + 0.5) * px - span / 2, ly = y0 - (j + 0.5) * px, o = (j * TN + i) * 4;
         const h = world.heightAt(ac.pos.x + rx * lx + fx * ly, ac.pos.z + rz * lx + fz * ly);
-        let c;
-        if (h < 0.2) c = '#0a2740';
-        else if (h > ac.pos.y - redM) c = '#9c1f1f';
-        else if (h > ac.pos.y - ambM) c = '#806010';
-        else c = h > 500 ? '#1d4a24' : h > 150 ? '#173d1e' : '#122f18';
-        g.fillStyle = c;
-        g.fillRect(sx, sy, cs + 0.6, cs + 0.6);
+        const sh = hl == null ? 1 : clamp(1 + (h - hl) / (px * 0.55), 0.55, 1.6);
+        hl = h;
+        let r, gg, b;
+        if (h < 0.2) { r = 8; gg = 36; b = 62; }
+        else if (h > ac.pos.y - redM) { r = 160 * sh; gg = 30 * sh; b = 28 * sh; }
+        else if (h > ac.pos.y - ambM) { r = 134 * sh; gg = 98 * sh; b = 16 * sh; }
+        else { const t = clamp(h / 700, 0, 1); r = (15 + 22 * t) * sh; gg = (46 + 34 * t) * sh; b = (24 + 14 * t) * sh; }
+        const q = Math.sqrt(lx * lx + ly * ly) / range;
+        im.data[o] = r; im.data[o + 1] = gg; im.data[o + 2] = b; im.data[o + 3] = q > 1.1 ? 0 : 255;
       }
     }
+    tg.putImageData(im, 0, 0);
+    g.imageSmoothingEnabled = true;
+    g.drawImage(tc, cx - (span / 2) * sc, cy - y0 * sc, span * sc, span * sc);
     // Entfernungsringe
     g.strokeStyle = 'rgba(220,230,240,0.55)';
     g.lineWidth = 1;
@@ -564,6 +621,10 @@
     txt(g, 'N1 %', x, y + 13, 8, '#8fa0b0', 'center');
     txt(g, label, x, y + r + 3, 9.5, '#cfd8e0', 'center');
     let state = null, sc = COL.a;
+    if (e.rev > 0.05 && e.running) {
+      state = 'REV';
+      sc = e.rev > 0.95 ? COL.g : COL.a;
+    }
     if (e.fire) {
       state = 'BRAND';
       sc = COL.r;
@@ -629,8 +690,8 @@
     g.strokeStyle = '#27313c';
     g.lineWidth = 1;
     g.stroke();
-    const msgs = st.msgs;
-    if (!msgs.length) txt(g, 'ALLE SYSTEME NORMAL', 150, 194, 11, '#3f8f58', 'center');
+    const rank = { r: 0, a: 1, g: 2 }, msgs = st.msgs.slice().sort((a, b) => rank[a.c] - rank[b.c]); // Wichtiges zuerst
+    if (!msgs.length) txt(g, ac.spoilers > 0.5 ? 'STÖRKLAPPEN AUSGEFAHREN' : 'ALLE SYSTEME NORMAL', 150, 194, 11, '#46a266', 'center');
     for (let i = 0; i < Math.min(msgs.length, 6); i++) {
       const m = msgs[i];
       const c = m.c === 'r' ? COL.r : m.c === 'a' ? COL.a : COL.g;
@@ -665,7 +726,15 @@
       const c = this.cv[k], g = this.ctx[k];
       if (!c.width || c.clientWidth === 0) return;
       g.setTransform(this.dpr, 0, 0, this.dpr, 0, 0);
-      fn(g, c.width / this.dpr, c.height / this.dpr, st);
+      const w = c.width / this.dpr, h = c.height / this.dpr;
+      fn(g, w, h, st);
+      // Glas: leichter Reflex und dunkler Rand
+      const gl = g.createLinearGradient(0, 0, w * 0.75, h);
+      gl.addColorStop(0, 'rgba(255,255,255,0.075)');
+      gl.addColorStop(0.34, 'rgba(255,255,255,0.02)');
+      gl.addColorStop(0.35, 'rgba(255,255,255,0)');
+      g.fillStyle = gl;
+      g.fillRect(0, 0, w, h);
     },
     draw(st, frame) {
       this._draw('pfd', drawPFD, st);
