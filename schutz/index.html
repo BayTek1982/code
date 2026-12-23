@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kompass Schutz</title>
+<meta name="claude:search" content="Betrugs-Checker auf Deutsch für verdächtige SMS, WhatsApp-Nachrichten, E-Mails und Links. Man fügt eine Nachricht ein und sieht Warnzeichen, markierte Textstellen und die nächsten Schritte. Dunkles Kompass-Design mit großer farbiger Ergebnisfläche. Auch: Phishing-Prüfer, Scam-Checker.">
+<meta name="description" content="Verdächtige Nachricht einfügen und Warnzeichen für Betrug erkennen. Kostenlos, alles bleibt auf deinem Gerät.">
+<meta name="theme-color" content="#0a0d12">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<style>
+/* Kompass Dark. Keine Schriften von fremden Servern: die Seite lädt nichts von außen. */
+:root{color-scheme:dark light;--bg:light-dark(#f4f6f9,#0a0d12);--card:light-dark(#fff,#0f1620);--line:light-dark(#c3ccd8,#2a384a);--txt:light-dark(#16202c,#dfe6ef);--mut:light-dark(#526070,#9aa7b8);--acc:light-dark(#1f6fe0,#4c9aff);
+ --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;--sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+:root{color-scheme:dark}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--txt);font:17px/1.5 var(--sans);overflow-x:clip;-webkit-text-size-adjust:100%}
+.band{padding:0 max(16px,calc((100vw - 1180px)/2),env(safe-area-inset-left))}
+header{display:flex;align-items:center;gap:12px;padding-top:calc(16px + env(safe-area-inset-top))!important;padding-bottom:16px!important}
+header svg{width:34px;height:34px;color:var(--acc);flex:none}
+header b{font:800 16px var(--mono)}
+header span{margin-left:auto;color:var(--mut);font-size:14px;text-align:right}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.08;margin:8px 0 20px;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:22px;line-height:1.2;margin:0 0 14px}
+.haupt{display:grid;gap:20px;grid-template-columns:minmax(0,1fr);padding-bottom:36px}
+@media(min-width:860px){.haupt{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+textarea{display:block;width:100%;min-height:210px;resize:vertical;padding:16px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--txt);font:inherit}
+label.t{display:block;font-weight:600;margin-bottom:8px}
+button{font:600 16px var(--sans);min-height:48px;padding:0 18px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--txt);cursor:pointer}
+button.p{background:light-dark(#1f6fe0,#4c9aff);border-color:transparent;color:light-dark(#fff,#06101d);flex:1}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.kn{display:flex;gap:10px;margin:12px 0;flex-wrap:wrap}
+.bsp{display:flex;gap:8px;flex-wrap:wrap;align-items:center;color:var(--mut);font-size:15px}
+.bsp button{min-height:44px;font-size:15px;padding:0 14px;font-weight:500}
+.klein{color:var(--mut);font-size:15px;margin:10px 0 0}
+.erg{border-radius:18px;padding:24px;color:#fff;background:#3a4a5e;display:flex;flex-direction:column;gap:12px;scroll-margin-top:12px}
+.erg.hoch{background:#b3221f}.erg.mittel{background:#f5c542;color:#1c1500}
+.erg h2{font-size:clamp(28px,4vw,38px);line-height:1.08;margin:0}
+.erg p{margin:0;max-width:46ch}
+.erg .tu{font-weight:700;font-size:19px}
+.text{white-space:pre-wrap;overflow-wrap:anywhere;background:#fff;color:#16202c;border-radius:4px 14px 14px 14px;padding:14px;max-height:300px;overflow:auto}
+.text mark{background:#ffd9d6;color:#7d0f0c;border-bottom:2px solid #b3221f;padding:0 1px}
+.unten{display:grid;gap:36px;grid-template-columns:minmax(0,1fr);padding-block:32px!important;background:var(--card);border-block:1px solid var(--line)}
+@media(min-width:860px){.unten{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+ul,ol{margin:0;padding:0;list-style:none}
+#funde li{padding:12px 0;border-top:1px solid var(--line)}
+#funde b{display:block}#funde span{color:var(--mut);overflow-wrap:anywhere}
+fieldset{border:0;margin:0 0 18px;padding:0;display:grid;gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
+fieldset label{display:flex;gap:10px;align-items:center;min-height:52px;padding:8px 12px;border:2px solid var(--line);border-radius:12px;cursor:pointer;line-height:1.25;font-size:16px}
+fieldset label:has(:checked){border-color:var(--acc)}
+fieldset input{width:20px;height:20px;accent-color:var(--acc);flex:none;margin:0}
+#schritte{list-style:decimal;padding-left:24px}#schritte li{padding:5px 0 5px 4px}
+.not{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
+.not a{flex:1 1 180px;padding:12px 14px;border-radius:12px;background:light-dark(#e6effc,#15263d);color:var(--txt);text-decoration:none;font-size:15px}
+.not strong{display:block;font:800 24px var(--mono)}
+.regeln{padding-block:36px!important}
+.regeln ul{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.regeln b{display:block;font-size:19px;margin-bottom:2px}
+footer{padding-bottom:calc(32px + env(safe-area-inset-bottom))!important;color:var(--mut);font-size:15px}
+footer p{max-width:75ch;margin:0 0 8px}
+</style>
+</head>
+<body>
+<header class="band">
+ <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5 20 5.5v6c0 5-3.4 8.500-8 10-4.600-1.500-8-5-8-10v-6z"/><path d="m15 8.500-1.800 4.700L9 15l1.800-4.700z" fill="currentColor"/></svg>
+ <b>Kompass Schutz</b><span>Bleibt auf deinem Gerät</span>
+</header>
+<main>
+<div class="band"><h1>Ist diese Nachricht Betrug?</h1></div>
+<section class="band haupt">
+ <div>
+  <label class="t" for="nachricht">SMS, E-Mail, WhatsApp oder Link hier einfügen</label>
+  <textarea id="nachricht" spellcheck="false" autocomplete="off"></textarea>
+  <div class="kn"><button class="p" id="pruefen">Prüfen</button><button id="leeren">Leeren</button></div>
+  <div class="bsp">Beispiele: <button data-b="0">Paket</button><button data-b="1">Neue Nummer</button><button data-b="2">Bank</button><button data-b="3">Harmlos</button></div>
+  <p class="klein" id="hinweis">Im Feld steht gerade ein erfundenes Beispiel. Tippe hinein, um es zu ersetzen.</p>
+ </div>
+ <div class="erg" id="erg" tabindex="-1">
+  <div role="status"><h2 id="urteil"></h2></div>
+  <p id="satz"></p>
+  <div class="text" id="text" tabindex="0" role="region" aria-label="Deine Nachricht mit markierten Stellen"></div>
+  <p class="tu" id="tu"></p>
+ </div>
+</section>
+<section class="band unten">
+ <div><h2 id="fTitel"></h2><ul id="funde"></ul></div>
+ <div>
+  <h2>Was ist schon passiert?</h2>
+  <fieldset id="lage"><legend hidden>Was ist schon passiert?</legend>
+   <label><input type="radio" name="lage" id="l0" value="0" checked>Noch nichts</label>
+   <label><input type="radio" name="lage" id="l1" value="1">Link geöffnet</label>
+   <label><input type="radio" name="lage" id="l2" value="2">Daten eingegeben</label>
+   <label><input type="radio" name="lage" id="l3" value="3">Geld gesendet</label>
+  </fieldset>
+  <ol id="schritte" aria-live="polite"></ol>
+  <div class="not"><a href="tel:116116"><strong>116 116</strong>Karten und Online-Banking sperren (Deutschland)</a><a href="tel:110"><strong>110</strong>Polizei, wenn es gerade passiert</a></div>
+ </div>
+</section>
+<section class="band regeln">
+ <h2>Drei Regeln, die fast immer helfen</h2>
+ <ul>
+  <li><b>Auflegen und selbst anrufen</b>Nimm eine Nummer, die du schon kennst. Nie die aus der Nachricht.</li>
+  <li><b>Familienwort ausmachen</b>Stimmen lassen sich mit KI nachmachen. Ein geheimes Wort, das nur ihr kennt, entlarvt den Anrufer.</li>
+  <li><b>Eine Nacht warten</b>Wer dir keine Zeit zum Nachdenken gibt, will meistens etwas von dir.</li>
+ </ul>
+</section>
+</main>
+<footer class="band">
+ <p>Kompass Schutz sucht nach bekannten Betrugsmustern, vor allem auf Deutsch. Neue oder gut gemachte Maschen kann es übersehen, und manchmal warnt es bei echten Nachrichten. Es öffnet keine Links und ersetzt keine Beratung.</p>
+ <p>Deine Nachricht wird nicht gesendet und nicht gespeichert.</p>
+</footer>
+<script src="regeln.js"></script>
+<script>
+{
+const $ = i => document.getElementById(i), feld = $("nachricht");
+const BSP = [
+ "DHL: Ihr Paket konnte nicht zugestellt werden. Bitte zahlen Sie innerhalb von 24 Stunden die Zollgebühr von 2,99 €: https://dhl-paket-zoll.example.top/de",
+ "Hallo Mama, mein Handy ist kaputt. Das ist meine neue Nummer. Ich muss dringend eine Rechnung bezahlen, kannst du mir helfen? Bitte sag niemandem etwas.",
+ "Sehr geehrter Kunde, Ihr Konto bei der Sparkasse wurde eingeschränkt. Bestätigen Sie umgehend Ihre Zugangsdaten: https://sparkasse.login.example.com",
+ "Hallo, dein Termin beim Zahnarzt ist am Dienstag um 9:30 Uhr. Falls du nicht kannst, ruf bitte kurz in der Praxis an."];
+const STUFE = {
+ hoch: ["Starker Betrugsverdacht", "Mehrere oder sehr deutliche Warnzeichen.", "Nicht antworten, nichts anklicken, nichts zahlen."],
+ mittel: ["Vorsicht, bitte prüfen", "Es gibt Warnzeichen, aber keinen klaren Beweis.", "Frag beim Absender nach, über einen Weg, den du schon kennst."],
+ offen: ["Kein bekanntes Muster", "Das heißt nicht, dass die Nachricht sicher ist.", "Kommt sie dir komisch vor? Dann frag jemanden, dem du vertraust."],
+ leer: ["Bereit", "Füge links oder oben eine Nachricht ein.", ""]};
+const SCHRITTE = [
+ ["Antworte nicht und öffne keinen Link.", "Frag bei der Person oder Firma selbst nach, über die App oder eine bekannte Nummer.", "Mach ein Bildschirmfoto und blockiere danach den Absender."],
+ ["Schließe die Seite und gib nichts ein.", "Hast du etwas installiert? Schalte WLAN und mobile Daten aus und lösche die App. Mach bis dahin kein Online-Banking.", "Bring das Gerät auf den neuesten Stand und lass es prüfen.", "Achte in den nächsten Tagen auf Abbuchungen und fremde Anmeldungen."],
+ ["Bankdaten verraten? Ruf sofort deine Bank oder 116 116 an und lass sperren.", "Ändere das Passwort auf einem sauberen Gerät, auch überall, wo du dasselbe benutzt.", "Schalte die Anmeldung in zwei Schritten ein und melde fremde Geräte ab.", "Sichere Bildschirmfotos und erstatte Anzeige bei der Polizei, das geht auch online."],
+ ["Ruf sofort deine Bank an und verlange einen Rückruf der Überweisung. Jede Minute zählt.", "Mit Karte oder PayPal bezahlt? Melde den Betrug dort und fordere das Geld zurück.", "Sichere Nachrichten, Kontonummern und Belege. Nichts löschen.", "Erstatte Anzeige bei der Polizei.", "Zahle niemandem, der verspricht, dein Geld zurückzuholen. Das ist oft der nächste Betrug."]];
+let beispiel = true, uhr;
+
+function markiert(ziel, text, stellen) {
+  const st = stellen.slice().sort((a, b) => a[0] - b[0]), eins = [];
+  for (const [a, b] of st) { const l = eins[eins.length - 1]; if (l && a <= l[1]) l[1] = Math.max(l[1], b); else eins.push([a, b]); }
+  ziel.textContent = ""; let i = 0;
+  for (const [a, b] of eins) { ziel.append(text.slice(i, a)); const m = document.createElement("mark"); m.textContent = text.slice(a, b); ziel.append(m); i = b; }
+  ziel.append(text.slice(i));
+}
+function zeige() {
+  const e = KompassSchutz.pruefe(feld.value), [u, s, t] = STUFE[e.stufe];
+  $("erg").className = "erg " + e.stufe;
+  if ($("urteil").textContent !== u) $("urteil").textContent = u;
+  $("satz").textContent = s; $("tu").textContent = t; $("tu").hidden = !t;
+  $("text").hidden = e.stufe === "leer";
+  markiert($("text"), e.text, e.funde.flatMap(f => f.stellen));
+  const n = e.funde.length;
+  $("fTitel").textContent = n ? (n === 1 ? "Ein Warnzeichen" : n + " Warnzeichen") : "Keine Warnzeichen gefunden";
+  $("funde").textContent = "";
+  for (const f of e.funde) { const li = document.createElement("li"), b = document.createElement("b"), sp = document.createElement("span"); b.textContent = f.titel; sp.textContent = f.warum; li.append(b, sp); $("funde").append(li); }
+  $("hinweis").hidden = !beispiel;
+}
+function schritte() {
+  $("schritte").textContent = "";
+  for (const s of SCHRITTE[+document.querySelector("[name=lage]:checked").value]) { const li = document.createElement("li"); li.textContent = s; $("schritte").append(li); }
+}
+function setze(t, b) { feld.value = t; beispiel = b; zeige(); }
+function zumErgebnis() { $("erg").focus({preventScroll: true}); $("erg").scrollIntoView({block: "nearest", behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth"}); }
+
+feld.addEventListener("focus", () => { if (beispiel) setze("", false); });
+feld.addEventListener("input", () => { beispiel = false; clearTimeout(uhr); uhr = setTimeout(zeige, 250); });
+$("pruefen").addEventListener("click", () => { clearTimeout(uhr); if (!feld.value.trim()) return feld.focus(); zeige(); zumErgebnis(); });
+$("leeren").addEventListener("click", () => { clearTimeout(uhr); setze("", false); feld.focus(); });
+document.querySelectorAll("[data-b]").forEach(b => b.addEventListener("click", () => { clearTimeout(uhr); setze(BSP[b.dataset.b], true); zumErgebnis(); }));
+$("lage").addEventListener("change", schritte);
+
+const start = d => { d = d || {}; if (d.lage) $("l" + d.lage).checked = true; setze(typeof d.t === "string" ? d.t : BSP[0], d.b !== false); schritte(); };
+const hot = window.claude && window.claude.hot;
+if (hot && hot.snapshot) hot.snapshot(() => ({t: feld.value, b: beispiel, lage: document.querySelector("[name=lage]:checked").value}));
+start(hot && hot.data);
+if (hot && hot.ready) hot.ready(start);
+if ("serviceWorker" in navigator && window.top === window && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
+}
+</script>
+</body>
+</html>
