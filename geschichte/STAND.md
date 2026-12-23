@@ -12,7 +12,7 @@
 - Geprüft: 320–1280 px, 6 Farbschemata, offline, keine JS-Fehler
 
 ## Offen
-- Neuer Stand ist NICHT auf der Webseite. Erst nach Tekins Ja hochladen.
+- Hochgeladen am 23.12.2026 (Commit 3ab89f6, GitHub meldet Erfolg). Weitere Änderungen erst nach Tekins Ja hochladen.
 - Shorts und Vorlese-Stimme: nur am PC (Video-Werkstatt)
 
 ## Wichtig für die nächste Sitzung
