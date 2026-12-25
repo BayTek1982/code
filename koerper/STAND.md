@@ -6,6 +6,7 @@ Zuletzt bearbeitet: 25.12.2026
 - 399 Beschwerden und Krankheiten mit Ursachen, Selbsthilfe, Vorbeugung, Arzt-Hinweisen, Quellen. Jede außer Haut- und einigen Ganzkörper-Themen zeigt ihre Stelle in 3D.
 - Haut-Ansicht: Mann und Frau als drehbare 3D-Personen. Die Canva-Fotos (vorn, hinten; keine echten Personen) liegen auf einem 3D-Körper. Antippen über dieselben Punkte wie auf dem Foto. Ohne 3D erscheint das Foto.
 - Frau hat jetzt dieselbe feine Anatomie wie der Mann (Muskeln, Gesicht, Bänder, Nerven). Das alte Frauen-Modell war an Brust, Schulter und Rücken verzerrt und ist ersetzt (Hinweis von Tekin).
+- Gesichter: Augenhöhlen geschlossen, Augen scharf nachgemalt (`werkzeug/augen-malen.py`). Brust und Bauch des Mannes nach dem anatomischen Modell geformt (Hinweise von Tekin).
 - Lexikon mit 378 Teilen. Suche. 6 Rundgänge. Quiz mit 10 Fragen.
 - Erste animierte Lektion: „Warum Adern verstopfen“ (Muster für weitere).
 - Hell, Dunkel, Auto. Getestet in 390, 700, 1100 und 1280 px Breite (Chromium); alle 777 Text-Seiten ohne Fehler.

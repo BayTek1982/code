@@ -6,6 +6,32 @@ from scipy.sparse import coo_matrix,diags
 KOERPER,BILDER,ZIEL=sys.argv[1:4]
 P=np.fromfile(KOERPER+'.pos',np.float32).reshape(-1,3).astype(float);F=np.fromfile(KOERPER+'.idx',np.uint32).reshape(-1,3)
 u,inv=np.unique(np.round(P,5),axis=0,return_inverse=True);inv=inv.ravel();P=u;F=inv[F];F=F[(F[:,0]!=F[:,1])&(F[:,1]!=F[:,2])&(F[:,0]!=F[:,2])]
+# Augenhöhlen durch eine glatte, leicht gewölbte Fläche ersetzen
+from scipy.spatial import Delaunay
+from scipy.interpolate import RBFInterpolator
+from collections import Counter
+for s in(1,-1):
+    d=np.hypot((P[:,0]*s-.029)/.021,(P[:,1]-1.515)/.0125);vor=P[:,2]>.0;drin=(d<1)&vor;f=drin[F].any(1);z=Counter()
+    for a_,b_ in np.sort(np.vstack([F[f][:,[0,1]],F[f][:,[1,2]],F[f][:,[2,0]]]),1).tolist():z[a_,b_]+=1
+    alle=Counter(map(tuple,np.sort(np.vstack([F[~f][:,[0,1]],F[~f][:,[1,2]],F[~f][:,[2,0]]]),1).tolist()));rand_=[k for k,v in z.items() if v==1 and k in alle]
+    from collections import defaultdict
+    nb=defaultdict(list)
+    for a_,b_ in rand_:nb[a_].append(b_);nb[b_].append(a_)
+    kr=[rand_[0][0]];vorher=None
+    while True:
+        w=[q for q in nb[kr[-1]] if q!=vorher];vorher=kr[-1]
+        if w[0]==kr[0]:break
+        kr.append(w[0])
+    ring=np.flatnonzero((d>1.02)&(d<1.9)&vor);ring=ring[P[ring,2]>P[ring,2].max()-.03];fl=RBFInterpolator(P[ring,:2],P[ring,2],kernel='thin_plate_spline',smoothing=1e-6)
+    gx,gy=np.meshgrid(np.linspace(-.022,.022,30)+.029*s,np.linspace(-.014,.014,20)+1.515);g=np.column_stack([gx.ravel(),gy.ravel()]);from matplotlib.path import Path
+    pf=Path(P[kr,:2]);g=g[pf.contains_points(g)];abst=np.min(np.linalg.norm(g[:,None]-P[kr,:2][None],axis=2),1);g=g[abst>.0009]
+    r=np.hypot((g[:,0]*s-.029)/.017,(g[:,1]-1.515)/.0095);gz=fl(g)+.0022*np.clip(1-r**2,0,1)
+    pt=np.vstack([P[kr,:2],g]);T_=Delaunay(pt).simplices;T_=T_[pf.contains_points(pt[T_].mean(1))];q=pt[T_];o=(q[:,1,0]-q[:,0,0])*(q[:,2,1]-q[:,0,1])-(q[:,1,1]-q[:,0,1])*(q[:,2,0]-q[:,0,0]);T_=np.where((o<0)[:,None],T_[:,::-1],T_)
+    m_=np.r_[kr,np.arange(len(g))+len(P)];P=np.vstack([P,np.column_stack([g,gz])]);F=np.vstack([F[~f],m_[T_]]);
+    # zweite Lage knapp dahinter, etwas größer: deckt feine Spalten am Rand
+    gx,gy=np.meshgrid(np.linspace(-.0245,.0245,32)+.029*s,np.linspace(-.0155,.0155,22)+1.515);g2=np.column_stack([gx.ravel(),gy.ravel()]);z2=fl(g2)-.0004+.0022*np.clip(1-np.hypot((g2[:,0]*s-.029)/.017,(g2[:,1]-1.515)/.0095)**2,0,1);T2=Delaunay(g2).simplices;q=g2[T2];o=(q[:,1,0]-q[:,0,0])*(q[:,2,1]-q[:,0,1])-(q[:,1,1]-q[:,0,1])*(q[:,2,0]-q[:,0,0]);T2=np.where((o<0)[:,None],T2[:,::-1],T2);F=np.vstack([F,T2+len(P)]);P=np.vstack([P,np.column_stack([g2,z2])])
+    print('Auge',s,'Rand',len(kr),'von',len(rand_),'neu',len(g))
+b_=np.unique(F);nn_=-np.ones(len(P),int);nn_[b_]=np.arange(len(b_));P=P[b_];F=nn_[F]
 n=len(P)
 def lap(P,F):
     e=np.vstack([F[:,[0,1]],F[:,[1,2]],F[:,[2,0]]]);e=np.vstack([e,e[:,::-1]]);A=coo_matrix((np.ones(len(e)),(e[:,0],e[:,1])),(len(P),len(P))).tocsr();A.data[:]=1;return diags(1/np.maximum(1,np.asarray(A.sum(1)).ravel()))@A
@@ -106,6 +132,24 @@ for wer in nurl:
         c=np.array(c);i=~np.isnan(c);zc[grp]=np.interp(Q[grp,1],ys,gf(np.interp(ys,ys[i],c[i]),2.5))
     V=np.column_stack([nx*m,(pu-ny)*m,(zc+(Q[:,2]-zc)*kz)*FOTO[wer]['H']/1.62])
     V[:,2]=glatt(V,np.clip((~arm)*ss(.55,.62,Q[:,1])*(1-ss(.98,1.04,Q[:,1])),0,1),25)[:,2]
+    if wer=='mann': # Brustkorb und Bauch: Tiefe aus dem anatomischen Mann-Modell (haut-mann), statt aus dem geglätteten Grundkörper
+        MP=np.fromfile('mann.pos',np.float32).reshape(-1,3).astype(float);MF=np.fromfile('mann.idx',np.uint32).reshape(-1,3);zuf=np.random.default_rng(3)
+        def punkte(P,F,k=600000):
+            fl=np.linalg.norm(np.cross(P[F[:,1]]-P[F[:,0]],P[F[:,2]]-P[F[:,0]]),axis=1);i=zuf.choice(len(F),k,p=fl/fl.sum());u,v=zuf.random((2,k));g=u+v>1;u[g],v[g]=1-u[g],1-v[g];return P[F[i,0]]+u[:,None]*(P[F[i,1]]-P[F[i,0]])+v[:,None]*(P[F[i,2]]-P[F[i,0]])
+        armM=lambda q:(q[:,1]<1.17)&(np.abs(q[:,0])>np.interp(q[:,1],[.88,.9,1.02,1.08,1.14,1.17],[.2,.2,.165,.165,.155,.15]))
+        a_=punkte(MP,MF);a_=a_[~armM(a_)];b_=punkte(V,F[~arm[F].any(1)]);Y0,YS,NY,NX=.88,.008,78,26
+        def karte(q):
+            q=q[(q[:,1]>Y0)&(q[:,1]<Y0+NY*YS)];iy=((q[:,1]-Y0)/YS).astype(int);W=np.array([np.percentile(np.abs(q[iy==k,0]),99.5) for k in range(NY)]);W=np.minimum(gf(W,2),.19);ix=np.minimum((np.abs(q[:,0])/W[iy]*20).astype(int),NX-1);v_=np.full((NY,NX),-9.);h_=np.full((NY,NX),9.);np.maximum.at(v_,(iy,ix),q[:,2]);np.minimum.at(h_,(iy,ix),q[:,2])
+            for m_ in(v_,h_):
+                for k in range(NY):
+                    ok=np.abs(m_[k])<5;m_[k]=np.interp(np.arange(NX),np.flatnonzero(ok),m_[k][ok])
+            return W,gaussian_filter(v_,1.3,mode='nearest'),gaussian_filter(h_,1.3,mode='nearest')
+        WM,vM,hM=karte(a_);WV,vV,hV=karte(b_)
+        from scipy.ndimage import map_coordinates
+        iy=(V[:,1]-Y0)/YS-.5;fr=np.abs(V[:,0])/np.interp(iy,np.arange(NY),WV)*20-.5;ho=lambda K:map_coordinates(K,[iy,fr],order=1,mode='nearest')
+        zv,zh,mv,mh=ho(vV),ho(hV),ho(vM),ho(hM);off=np.mean([(vV[k,:12]+hV[k,:12]-vM[k,:12]-hM[k,:12]).mean()/2 for k in(8,9,10,11,66,67,68)])
+        ra=np.clip((V[:,2]-zh)/np.maximum(.03,zv-zh),0,1);zn=off+mh+ra*(mv-mh);w_=(~arm)*ss(.93,1.01,V[:,1])*(1-ss(1.41,1.47,V[:,1]))*np.where(V[:,1]>1.15,1-ss(.12,.17,np.abs(V[:,0])),1);V[:,2]+=w_*(zn-V[:,2])
+        V[:,2]=glatt(V,(~arm)*ss(.90,.95,V[:,1])*(1-ss(1.42,1.48,V[:,1])),14)[:,2];print('Mann-Tiefe angepasst, Versatz',off.round(3))
     rand=lambda a,c:a*(1-3/np.maximum(40,np.abs(a)))+c
     uv=np.column_stack([rand(nx,cx)/1200,ny/2700]);bx,by,_,_,_,bc=erg['hinten'];ub=np.column_stack([1-rand(bx,bc)/1200,by/2700])
     # Hände aus dem Foto-Umriss aufbauen (Finger genau wie im Bild)
@@ -153,4 +197,15 @@ for wer in nurl:
     # Fotos mit ausgedehntem Rand (keine dunklen Säume)
     for seite in('vorn','hinten'):
         I=np.array(Image.open(f'{BILDER}/{wer}-{seite}.webp').convert('RGBA'));voll=I[:,:,3]>250;from scipy.ndimage import binary_erosion
-        voll=binary_erosion(voll,iterations=2);ix=edt(~voll,return_distances=False,return_indices=True);Image.fromarray(I[ix[0],ix[1]][:,:,:3]).save(f'{ZIEL}/person-{wer}-{seite}.webp',quality=86,method=6)
+        voll=binary_erosion(voll,iterations=2);ix=edt(~voll,return_distances=False,return_indices=True);B_=I[ix[0],ix[1]][:,:,:3].copy()
+        if (wer,seite)==('frau','vorn'): # Haarknoten, der unter den Ohren hervorschaut, durch Haut ersetzen
+            Vor=B_.astype(float).copy();mm_=np.zeros(B_.shape[:2])
+            for y_ in range(334,425):
+                z_=B_[y_].astype(float).sum(1);gr=.72*np.median(z_[560:640])
+                for r_ in(1,-1):
+                    x_=600+70*r_
+                    while 440<x_<760 and z_[x_]>gr:x_+=r_
+                    if 440<x_<760:
+                        c_=B_[y_,x_-14*r_-4:x_-14*r_+5].mean(0);xs=np.arange(x_-10*r_,600+230*r_,r_);Vor[y_,xs]=c_;mm_[y_,xs]=1
+            mm_=gaussian_filter(mm_,2);Vor=np.stack([gaussian_filter(Vor[:,:,q_],(4,1)) for q_ in range(3)],-1);B_=(B_*(1-mm_[...,None])+Vor*mm_[...,None]).astype(np.uint8)
+        Image.fromarray(B_).save(f'{ZIEL}/person-{wer}-{seite}.webp',quality=86,method=6)

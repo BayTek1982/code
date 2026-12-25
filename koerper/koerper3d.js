@@ -43,10 +43,10 @@ export function buehne(el, { tippen, fortschritt } = {}) {
   function holePerson(name) {
     return (leute[name] ??= { laedt: (async () => {
       const bild = async s => { const t = await new T.TextureLoader().loadAsync(`person/person-${name}-${s}.webp`); t.colorSpace = T.SRGBColorSpace; t.flipY = false; t.anisotropy = 8; return t; };
-      const [g, vorn, hinten] = await Promise.all([lader.loadAsync(`person/person-${name}.glb`), bild('vorn'), bild('hinten')]);
-      const m = new T.ShaderMaterial({ side: T.DoubleSide, toneMapped: false, uniforms: { vorn: { value: vorn }, hinten: { value: hinten } },
-        vertexShader: 'attribute vec2 uv1; varying vec2 a, b; varying vec3 n, w; void main(){ a = uv; b = uv1; n = normal; w = normalize(normalMatrix * normal); gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
-        fragmentShader: 'uniform sampler2D vorn, hinten; varying vec2 a, b; varying vec3 n, w; void main(){ float k = smoothstep(-.22, .22, normalize(n).z); vec3 c = mix(texture2D(hinten, b).rgb, texture2D(vorn, a).rgb, k); float l = .72 + .34 * max(0., dot(normalize(w), normalize(vec3(.25, .45, .85)))); gl_FragColor = vec4(c * l, 1.);\n#include <colorspace_fragment>\n}' });
+      const [g, vorn, hinten, augen] = await Promise.all([lader.loadAsync(`person/person-${name}.glb`), bild('vorn'), bild('hinten'), bild('augen')]);
+      const m = new T.ShaderMaterial({ side: T.DoubleSide, toneMapped: false, uniforms: { vorn: { value: vorn }, hinten: { value: hinten }, augen: { value: augen }, oben: { value: name === 'mann' ? 188 : 238 } },
+        vertexShader: 'attribute vec2 uv1; varying vec2 a, b; varying vec3 n, w, o, q; void main(){ q = normalize(normalMatrix * vec3(0., .1, 1.)); o = (modelMatrix * vec4(position, 1.)).xyz; a = uv; b = uv1; n = normal; w = normalize(normalMatrix * normal); gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
+        fragmentShader: 'uniform sampler2D vorn, hinten, augen; uniform float oben; varying vec2 a, b; varying vec3 n, w, o, q; void main(){ float k = mix(smoothstep(-.22, .22, normalize(n).z), smoothstep(-.05, -.02, o.z), smoothstep(1.43, 1.47, o.y)); /* am Kopf Übergang erst hinter den Ohren */ vec2 e = (a * vec2(1200., 2700.) - vec2(500., oben)) / vec2(200., 60.), r = min(e, 1. - e); float au = smoothstep(0., .12, r.x) * smoothstep(0., .2, r.y); vec3 f = mix(texture2D(vorn, a).rgb, texture2D(augen, clamp(e, 0., 1.)).rgb, au); vec3 c = mix(texture2D(hinten, b).rgb, f, k); float l = .72 + .34 * max(0., dot(normalize(w), normalize(vec3(.25, .45, .85)))); l = mix(l, .72 + .34 * max(0., dot(q, normalize(vec3(.25, .45, .85)))), au * k); gl_FragColor = vec4(c * l, 1.);\n#include <colorspace_fragment>\n}' });
       g.scene.updateMatrixWorld(true); let mesh; g.scene.traverse(o => { if (o.isMesh) mesh = o; }); mesh.material = m; g.scene.traverse(o => { if (o !== mesh) o.visible = true; }); mesh.visible = false; szene.add(g.scene); leute[name].mesh = mesh;
     })().catch(e => { delete leute[name]; throw e; }) }).laedt;
   }
@@ -68,7 +68,7 @@ export function buehne(el, { tippen, fortschritt } = {}) {
       k.feld = new Int16Array(feld); const weg = d.strukturen.map(x => NUR_MANN.test(x[0]));
       k.strukturen = d.strukturen.map((x, i) => weg[i] ? ['', x[1], '', '', '', ''] : x); k.netz = d.netz.map(i => i < 0 || weg[i] ? -1 : i); k.eigen = {};
       for (const key of ['breast_l', 'breast_r', 'uterus', 'ovary_l', 'ovary_r', 'fallopian_tubes', 'vagina', 'thymus']) { const roh = key.replace(/_[lr]$/, ''), nam = namen[roh] || [roh, '']; k.eigen[key] = k.strukturen.push([roh, 'organs', /_([lr])$/.exec(key)?.[1] || '', nam[0], '', nam[1], 1]) - 1; }
-      k.dateien = { ...d.dateien, skin: [['../../person/person-frau.glb', 632084]], organs: [...d.dateien.organs, ['../frau-organe.glb', 786044]] };
+      k.dateien = { ...d.dateien, skin: [['../../person/person-frau.glb', 632024]], organs: [...d.dateien.organs, ['../frau-organe.glb', 786044]] };
     }
     return koerper[name] ??= k;
   }
