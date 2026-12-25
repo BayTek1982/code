@@ -9,3 +9,8 @@ Geführtes Erstgespräch zur seelischen Gesundheit: Fragebögen (PHQ-9, GAD-7, A
 - Antworten liegen in `sessionStorage`. Punktzahlen kommen nur auf Wunsch in `localStorage`.
 - Vor einer öffentlichen Nutzung klären: fachliche Prüfung, Datenschutz (Gesundheitsdaten), Medizinprodukterecht,
   Nutzungsrechte der deutschen Fragebogen-Fassungen.
+
+## Webseite
+
+Der ganze Ordner ist fertig für GitHub Pages (seele.kompassapps.de). Dort läuft die App ohne Claude, mit festen Fragen und fester Auswertung.
+Titelbild: mit Canva erzeugt. Schrift: Inter, liegt lokal (keine Google-Anfrage).

@@ -2,10 +2,13 @@
 <html lang="de"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kompass Seele</title>
-<meta name="claude:search" content="Geführtes Erstgespräch zur seelischen Gesundheit auf Deutsch. Man beantwortet Fragen zu Stimmung, Angst, Belastungen und Grundbedürfnissen, spricht danach frei mit Claude und bekommt eine Vorab-Einschätzung mit nächsten Schritten und einem Text für die Arztpraxis. Ruhige dunkle Oberfläche, eine Frage pro Bildschirm. Auch: Selbsttest, PHQ-9, GAD-7, Therapie-Vorgespräch.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap">
+<meta name="claude:search" content="Geführtes Erstgespräch zur seelischen Gesundheit auf Deutsch. Man beantwortet Fragen zu Stimmung, Angst, Belastungen und Grundbedürfnissen, spricht danach frei mit Claude oder beantwortet offene Fragen und bekommt eine Vorab-Einschätzung mit nächsten Schritten und einem Text für die Arztpraxis. Ruhige dunkle Oberfläche, eine Frage pro Bildschirm. Auch: Selbsttest, PHQ-9, GAD-7, Therapie-Vorgespräch.">
+<meta name="description" content="Geführtes Erstgespräch zur seelischen Gesundheit mit Fragen zu Stimmung, Angst und Grundbedürfnissen. Anonym, ohne Anmeldung. Keine Diagnose.">
+<meta name="theme-color" content="#0a0d12">
+<link rel="manifest" href="manifest.json"><link rel="icon" type="image/png" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-180.png">
 <style>
-:root{color-scheme:dark light;--bg:light-dark(#f4f6f9,#0a0d12);--card:light-dark(#fff,#0f1620);--line:light-dark(#c3ccd8,#2a3749);--ink:light-dark(#16202c,#dfe6ef);--mut:light-dark(#526071,#93a0b2);--acc:light-dark(#1f6fe0,#4c9aff);--on:light-dark(#fff,#07101c);--soft:light-dark(#dfeafb,#13263f);--red:light-dark(#c42f2c,#f0605d);--redbg:light-dark(#fde9e8,#2b1417);--grn:light-dark(#0b7f55,#1fcf8f);--gold:light-dark(#9a7000,#f5c542);--wall:light-dark(#cfe0f7,#10233c);--floor:light-dark(#a9c5ea,#0b1829)}
+@font-face{font-family:Inter;src:url(inter.woff2) format('woff2');font-weight:100 900;font-display:swap}
+:root{color-scheme:dark light;--bg:light-dark(#f4f6f9,#0a0d12);--card:light-dark(#fff,#0f1620);--line:light-dark(#c3ccd8,#2a3749);--ink:light-dark(#16202c,#dfe6ef);--mut:light-dark(#526071,#93a0b2);--acc:light-dark(#1f6fe0,#4c9aff);--on:light-dark(#fff,#07101c);--soft:light-dark(#dfeafb,#13263f);--red:light-dark(#c42f2c,#f0605d);--redbg:light-dark(#fde9e8,#2b1417);--grn:light-dark(#0b7f55,#1fcf8f);--gold:light-dark(#9a7000,#f5c542)}
 :root:not([data-theme=light]):not([data-theme=dark]){color-scheme:light dark}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -33,7 +36,7 @@ button[aria-pressed=true]{background:var(--soft);border-color:var(--acc);font-we
 #ki .row,#ki button+p{margin-top:12px}.row{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0;align-items:center}
 textarea{display:block;width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);resize:vertical}
 .teil{color:var(--acc);font-weight:600;margin-bottom:6px}
-svg{display:block;width:100%;height:auto;border-radius:20px}
+.bild{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:20px;background:var(--soft)}
 label.ok{display:flex;gap:12px;margin:20px 0;cursor:pointer}label.ok input{width:24px;height:24px;flex:none;accent-color:var(--acc)}
 .lb{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin:20px 0}
 .lb div{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}.lb button{padding:4px;text-align:center;font-size:14px}
@@ -186,7 +189,7 @@ const verlauf=()=>S.chat.map(m=>({role:m.r==='ich'?'user':'assistant',content:m.
 const bereitKI=Promise.resolve().then(()=>window.claude?.use?window.claude.use('sample'):null).then(s=>sample=s,()=>null);
 const mitZeit=()=>Promise.race([bereitKI,new Promise(r=>setTimeout(r,10000))]);
 async function antworte(){
- const c=laeuft=new AbortController(),blase=h('p',{},'Claude denkt nach …');$('chat').append(blase);knopf();
+ const c=laeuft=new AbortController(),blase=h('p',{},WEB?'…':'Claude denkt nach …');$('chat').append(blase);knopf();
  try{
   await mitZeit();if(c.signal.aborted)return;
   let t;
@@ -206,15 +209,13 @@ const knopf=()=>{const b=$('senden');if(b)b.disabled=!!laeuft||S.chat.at(-1)?.r!
 const nummern=()=>h('div',{class:'not'},...[['112','112','Bei Lebensgefahr, sofort'],['0800 1110111','08001110111','TelefonSeelsorge, kostenlos, anonym, Tag und Nacht'],['116 123','116123','TelefonSeelsorge, zweite Nummer'],['116 117','116117','Ärztlicher Bereitschaftsdienst']].map(([n,t,d])=>h('a',{href:'tel:'+t},h('b',{},n),d)));
 const gewaltHilfe=()=>h('p',{},'Wenn dich jemand bedroht oder verletzt: Hilfetelefon Gewalt gegen Frauen 116 016, Hilfetelefon Gewalt an Männern 0800 1239900. In akuter Gefahr die Polizei 110.');
 const zurueck=()=>h('button',{class:'t',onclick:()=>lauf(-1)},'Zurück');
-const BILD=`<svg viewBox="0 0 680 300" role="img" aria-label="Zwei Sessel stehen sich in einem ruhigen Raum gegenüber"><rect width="680" height="300" fill="var(--wall)"/><rect y="226" width="680" height="74" fill="var(--floor)"/><rect x="268" y="34" width="144" height="124" rx="8" fill="var(--card)"/><path d="M268 126q40-34 76-10t68-14v48a8 8 0 0 1-8 8H276a8 8 0 0 1-8-8z" fill="var(--acc)" opacity=".45"/><circle cx="376" cy="68" r="13" fill="var(--gold)"/><path d="M340 34v124M268 96h144" stroke="var(--wall)" stroke-width="5"/><ellipse cx="340" cy="258" rx="250" ry="24" fill="var(--soft)"/>
-<g id="ses"><path d="M112 128q0-26 26-26h24q22 0 24 24l6 62H112z" fill="var(--acc)"/><path d="M112 128q0-26 26-26h8q-16 6-16 30v56h-18z" fill="#000" opacity=".16"/><rect x="122" y="184" width="112" height="30" rx="13" fill="var(--acc)"/><rect x="104" y="172" width="34" height="66" rx="15" fill="var(--acc)"/><rect x="122" y="208" width="110" height="28" rx="9" fill="var(--acc)"/><path d="M122 212h110v24H122z" fill="#000" opacity=".22"/><path d="M118 238l-5 20M222 236l5 20" stroke="var(--ink)" stroke-width="6" stroke-linecap="round"/></g>
-<use href="#ses" transform="translate(680 0) scale(-1 1)"/><path d="M302 206h76l-5 9h-66z" fill="var(--ink)"/><path d="M340 214v40M320 256h40" stroke="var(--ink)" stroke-width="6" stroke-linecap="round"/><path d="M328 188h20v13a5 5 0 0 1-5 5h-10a5 5 0 0 1-5-5z" fill="var(--card)"/><path d="M348 191q9 0 8 5t-9 5" fill="none" stroke="var(--card)" stroke-width="3"/><path d="M56 258V96" stroke="var(--ink)" stroke-width="5"/><path d="M36 98l10-38h20l10 38z" fill="var(--gold)"/><path d="M38 259h36" stroke="var(--ink)" stroke-width="6" stroke-linecap="round"/></svg>`;
+const WEB=!window.claude?.use; /* eigene Webseite: ohne Claude, mit festen Fragen */
 const V={
-start(){const d=h('div');d.innerHTML=BILD;const alt=lies(loc,K+'-verlauf')||[],los=h('button',{class:'p',disabled:!S.ok,onclick:()=>geh('thema')},'Gespräch beginnen');
- return[d,h('h1',{tabindex:-1},'Ein erstes Gespräch, ganz in Ruhe'),
- h('p',{},'Du beantwortest Fragen zu Stimmung, Angst und Alltag. Danach sprichst du frei mit Claude, ähnlich wie in einer ersten Therapiestunde. Am Ende bekommst du eine Einschätzung und klare nächste Schritte. Du kannst jede Frage überspringen und jederzeit zurückgehen.'),
- h('p',{},h('b',{},'Das ist keine Diagnose und keine Therapie. '),'Hier antwortet eine KI. Sie kann sich irren und ersetzt keine Fachperson.'),
- h('p',{class:'mut kl'},'Deine Antworten bleiben in diesem Browserfenster. Wenn du mit Claude sprichst oder die Auswertung erstellst, werden sie dafür an Claude geschickt. Dauerhaft gespeichert wird hier nur, was du selbst auswählst.'),
+start(){const alt=lies(loc,K+'-verlauf')||[],los=h('button',{class:'p',disabled:!S.ok,onclick:()=>geh('thema')},'Gespräch beginnen');
+ return[h('img',{class:'bild',src:'bild.jpg',width:1600,height:900,alt:'Eine Bank unter einem Baum an einem stillen See im Morgenlicht'}),h('h1',{tabindex:-1},'Ein erstes Gespräch, ganz in Ruhe'),
+ h('p',{},'Du beantwortest Fragen zu Stimmung, Angst und Alltag. '+(WEB?'Danach kannst du in eigenen Worten erzählen.':'Danach sprichst du frei mit Claude, ähnlich wie in einer ersten Therapiestunde.')+' Am Ende bekommst du eine Einschätzung und klare nächste Schritte. Du kannst jede Frage überspringen und jederzeit zurückgehen.'),
+ h('p',{},h('b',{},'Das ist keine Diagnose und keine Therapie. '),WEB?'Die Auswertung folgt festen Regeln und ersetzt keine Fachperson.':'Hier antwortet eine KI. Sie kann sich irren und ersetzt keine Fachperson.'),
+ h('p',{class:'mut kl'},(WEB?'Deine Antworten bleiben auf deinem Gerät. Sie werden nirgendwohin geschickt.':'Deine Antworten bleiben in diesem Browserfenster. Wenn du mit Claude sprichst oder die Auswertung erstellst, werden sie dafür an Claude geschickt.')+' Dauerhaft gespeichert wird hier nur, was du selbst auswählst.'),
  h('div',{class:'opts',role:'group','aria-label':'Umfang'},[[true,'Ausführlich: über 100 Fragen, etwa 30 bis 40 Minuten mit Gespräch'],[false,'Kurz: etwa 30 Fragen, etwa 15 Minuten mit Gespräch']].map(([v,t])=>h('button',{'aria-pressed':String(S.lang===v),onclick:e=>{S.lang=v;S.ki=null;sichern();for(const x of e.currentTarget.parentNode.children)x.setAttribute('aria-pressed',String(x===e.currentTarget))}},t))),
  h('label',{class:'ok',for:'merk'},h('input',{type:'checkbox',id:'merk',checked:S.merk,onchange:e=>{S.merk=e.target.checked;if(!S.merk)schreib(loc,K+'-stand',null);sichern()}}),h('span',{},'Zwischenstand auf diesem Gerät merken, damit ich Pausen machen kann. Nicht ankreuzen, wenn andere das Gerät mitbenutzen.')),
  h('label',{class:'ok',for:'ok'},h('input',{type:'checkbox',id:'ok',checked:S.ok,onchange:e=>{S.ok=e.target.checked;los.disabled=!S.ok;sichern()}}),h('span',{},'Ich bin mindestens 18 Jahre alt und habe das verstanden.')),
@@ -225,12 +226,12 @@ hilfe(){return[h('h2',{tabindex:-1},'Du musst da jetzt nicht allein durch'),
  h('p',{},'Geh, wenn du kannst, zu einem Menschen, dem du vertraust, oder bitte jemanden, bei dir zu bleiben. Bring Dinge, mit denen du dir etwas antun könntest, außer Reichweite. Du kannst auch direkt in die Notaufnahme gehen.'),gewaltHilfe(),
  h('p',{class:'mut kl'},'Die Nummern gelten in Deutschland. In Österreich hilft 142, in der Schweiz 143.'),
  h('div',{class:'row'},h('button',{onclick:()=>geh(S.von||'start')},werte().akut?'Zurück zur Frage':'Zurück zum Gespräch'))]},
-bereit(){return[h('h2',{tabindex:-1},'Danke. Jetzt reden wir.'),h('p',{},`Claude kennt deine Antworten und stellt dir nacheinander etwa ${ZIEL} Fragen. Antworte so kurz oder lang, wie du magst. Was du nicht erzählen willst, lässt du weg.`),
- h('p',{class:'mut'},'Beim ersten Mal kann eine Frage erscheinen, ob diese Seite Claude nutzen darf.'),
- h('div',{class:'row'},h('button',{class:'p',onclick:()=>geh('chat')},S.chat.length?'Gespräch fortsetzen':'Mit Claude sprechen'),h('button',{onclick:()=>geh('ergebnis')},'Direkt zur Auswertung'),zurueck())]},
+bereit(){return[h('h2',{tabindex:-1},WEB?'Danke. Jetzt erzähl du.':'Danke. Jetzt reden wir.'),h('p',{},WEB?`Zum Schluss kommen ${FEST.length} offene Fragen. Antworte so kurz oder lang, wie du magst. Beim Schreiben sieht man oft selbst klarer.`:`Claude kennt deine Antworten und stellt dir nacheinander etwa ${ZIEL} Fragen. Antworte so kurz oder lang, wie du magst. Was du nicht erzählen willst, lässt du weg.`),
+ WEB?null:h('p',{class:'mut'},'Beim ersten Mal kann eine Frage erscheinen, ob diese Seite Claude nutzen darf.'),
+ h('div',{class:'row'},h('button',{class:'p',onclick:()=>geh('chat')},S.chat.length?'Gespräch fortsetzen':WEB?'In eigenen Worten erzählen':'Mit Claude sprechen'),h('button',{onclick:()=>geh('ergebnis')},'Direkt zur Auswertung'),zurueck())]},
 chat(){const n=S.chat.filter(m=>m.r==='ich').length,letzte=S.chat.at(-1),ta=h('textarea',{id:'text',rows:3,'aria-label':'Deine Antwort',placeholder:'Deine Antwort',oninput:e=>entwurf=e.target.value});ta.value=entwurf;
  const senden=()=>{const t=ta.value.trim();if(!t||laeuft||S.chat.at(-1)?.r!=='du')return;if(NOT.test(t))S.flag=true;S.chat.push({r:'ich',t});S.ki=null;entwurf='';sichern();zeig(false);antworte()};
- return[h('h2',{tabindex:-1},'Unser Gespräch'),h('p',{class:'mut'},S.fest?`Feste Fragen, ${Math.min(n,FEST.length)} von ${FEST.length} beantwortet. Claude antwortet hier gerade nicht.`:`${n} von etwa ${ZIEL} Fragen beantwortet`),
+ return[h('h2',{tabindex:-1},WEB?'Erzähl in deinen Worten':'Unser Gespräch'),h('p',{class:'mut'},S.fest?`Feste Fragen, ${Math.min(n,FEST.length)} von ${FEST.length} beantwortet.${WEB?'':' Claude antwortet hier gerade nicht.'}`:`${n} von etwa ${ZIEL} Fragen beantwortet`),
  h('div',{id:'chat','aria-live':'polite'},S.chat.map(m=>h('p',{class:m.r==='ich'?'ich':null},m.t))),
  S.flag?h('div',{},h('p',{},h('b',{},'Wenn du gerade daran denkst, dir etwas anzutun, sprich bitte jetzt mit einem Menschen.')),nummern()):null,
  h('div',{id:'fehler'}),ta,h('div',{class:'row'},h('button',{class:'p',id:'senden',disabled:letzte?.r!=='du',onclick:senden},'Senden'),h('button',{onclick:()=>geh('ergebnis')},n>=3?'Auswertung ansehen':'Beenden und auswerten'),zurueck())]},
@@ -254,14 +255,14 @@ ergebnis(){const w=werte(),E=EMPF[w.e],keine=!w.p.n&&!w.g.n;
  h('h3',{},'Zum Mitnehmen für die Arztpraxis'),h('pre',{id:'brief'},brief()),
  h('div',{class:'row'},h('button',{class:'p',onclick:async()=>{try{await navigator.clipboard.writeText(brief());st.textContent='Kopiert.'}catch{getSelection().selectAllChildren($('brief'));st.textContent='Text ist markiert. Bitte selbst kopieren.'}}},'Text kopieren'),
  h('button',{onclick:e=>{const l=lies(loc,K+'-verlauf')||[];l.push({d:new Date().toLocaleDateString('de-DE'),p:w.p.n?w.p.w:null,g:w.g.n?w.g.w:null,a:w.al.n?w.al.w:null});const ok=schreib(loc,K+'-verlauf',l);e.target.disabled=ok;st.textContent=ok?'Nur die Punktzahlen wurden auf diesem Gerät gespeichert.':'Speichern ist in diesem Browser nicht möglich.'}},'Punktzahlen merken'),st),
- h('div',{class:'row'},h('button',{onclick:()=>geh('chat')},'Weiter mit Claude sprechen'),zurueck(),nochmal('Alles löschen',()=>{schreib(ses,K,null);schreib(loc,K+'-stand',null);schreib(loc,K+'-verlauf',null);S=leer();entwurf='';geh('start')})),
+ h('div',{class:'row'},h('button',{onclick:()=>geh('chat')},WEB?'Zurück zu den offenen Fragen':'Weiter mit Claude sprechen'),zurueck(),nochmal('Alles löschen',()=>{schreib(ses,K,null);schreib(loc,K+'-stand',null);schreib(loc,K+'-verlauf',null);S=leer();entwurf='';geh('start')})),
  h('p',{class:'mut kl'},'Grundlage: PHQ-9 und GAD-7 (deutsche Fassungen von B. Löwe und Kollegen) sowie AUDIT-C. Diese Fragebögen zeigen Belastung an, sie stellen keine Diagnose. Alle übrigen Fragen, auch die Prozentwerte zu Bedürfnissen und Belastungen, sind eigene Orientierungsfragen und wissenschaftlich nicht geprüft.')]}
 };
 const nochmal=(t,f)=>{let n=0;return h('button',{class:'r',onclick:e=>{if(n++)f();else e.target.textContent='Wirklich löschen?'}},t)};
 const verlaufListe=l=>h('ul',{},l.slice(-6).reverse().map(x=>h('li',{},`${x.d}: Stimmung ${x.p??'–'} von 27, Angst ${x.g??'–'} von 21, Alkohol ${x.a??'–'} von 12`)));
-const brief=()=>'Meine Selbsteinschätzung vom '+new Date().toLocaleDateString('de-DE')+'\n\n'+daten()+(S.ki?.arzt?'\n\nZusammenfassung des Gesprächs (von einer KI erstellt):\n'+S.ki.arzt:'')+'\n\nDas ist ein Selbsttest, keine Diagnose.';
+const brief=()=>'Meine Selbsteinschätzung vom '+new Date().toLocaleDateString('de-DE')+'\n\n'+daten()+(S.ki?.arzt?'\n\nZusammenfassung des Gesprächs (von einer KI erstellt):\n'+S.ki.arzt:'')+(!S.ki&&S.fest&&S.chat.some(m=>m.r==='ich')?'\n\nIn meinen eigenen Worten:\n'+S.chat.map(m=>(m.r==='ich'?'  ':'– ')+m.t).slice(0,FEST.length*2).join('\n'):'')+'\n\nDas ist ein Selbsttest, keine Diagnose.';
 const FORM=`Antworte nur mit JSON: {"bild":"3 bis 5 Sätze: was du verstanden hast","fehlt":"2 bis 4 Sätze: was dieser Person im Moment vermutlich fehlt, belegt mit ihren Antworten","muster":[{"titel":"kurz","text":"2 bis 3 Sätze"}],"staerken":["..."],"frage":"eine Frage zum Weiterdenken","arzt":"4 bis 6 sachliche Sätze in Ich-Form für die Arztpraxis"}`;
-function kiZeig(el){
+function kiZeig(el){if(WEB)return;
  const r=S.ki;if(r){el.replaceChildren(h('h3',{},'Was Claude aus dem Gespräch versteht'),h('p',{},r.bild),r.fehlt?h('div',{},h('h3',{},'Was dir vermutlich fehlt'),h('p',{},r.fehlt)):'',h('h3',{},'Mögliche Zusammenhänge'),h('ul',{},r.muster.map(x=>h('li',{},h('b',{},x.titel+': '),x.text))),
   r.staerken.length?h('div',{},h('h3',{},'Was für dich spricht'),h('ul',{},r.staerken.map(x=>h('li',{},x)))):'',r.frage?h('p',{},h('b',{},'Zum Weiterdenken: '),r.frage):'',h('p',{class:'mut kl'},'Das sind Vermutungen einer KI. Du weißt am besten, was davon stimmt.'));return}
  const s=h('p',{class:'mut',role:'status'}),b=h('button',{class:'p',onclick:async()=>{
@@ -303,6 +304,7 @@ function zeig(oben=true){
  if(S.at==='chat'&&oben){if(!S.chat.length)antworte();else if(S.chat.at(-1).r==='ich')fehler()}}
 $('hilfe').onclick=()=>{S.von=S.at;geh('hilfe')};
 const hot=window.claude?.hot,start=d=>{const x=d?.S||lies(ses,K)||lies(loc,K+'-stand');if(x?.at&&x.a)S={...leer(),...x};entwurf=d?.entwurf||'';zeig()};
+if(WEB&&'serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 hot?.snapshot?.(()=>({S,entwurf}));
 hot?.ready?hot.ready(start):start(hot?.data);
 }
