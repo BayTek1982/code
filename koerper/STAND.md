@@ -18,6 +18,7 @@ Zuletzt bearbeitet: 25.12.2026
 - NEU 26.12.: Griffleiste zwischen Körper und Text (Handy, Klapp-Handy hochkant): „Körper groß“ / „Nur Text“ / wischen; `data-modus` zu|gross in `app.js` (modusSetzen). Bereiche als Bild-Kacheln wie in Chart Live, Bilder aus dem eigenen 3D-Modell: `bilder/bereich/*.webp`, neu bauen mit `werkzeug/kacheln-*`.
 
 ## Entschieden (mit Grund)
+- Lektionen starten NIE von selbst (Wunsch von Tekin). „Weiter“ spielt nur den einen Schritt, im Lesemodus gar nichts. Knöpfe immer mit echten Finger-Tipps testen (Playwright `hasTouch`, `tap`), nicht nur mit Maus: ein Doppel-Tipp hatte Lektionen geöffnet.
 - Kompass-Standard (`kompass-farben.js`, `kompass-start.js`, `vorschau.jpg`) kam aus einer anderen Sitzung direkt ins Repo `mensch` und ist hier übernommen. Vor jedem Hochladen dort `git fetch` und fremde Änderungen zusammenführen.
 - Die App beginnt immer mit der Frau, auch wenn zuletzt der Mann gewählt war (Wunsch von Tekin).
 - Adresse mensch.kompassapps.de. Unter koerper.kompassapps.de (Repo `koerper`) liegt die ältere „Bayazit Körper-Schule“ mit 29 Lektionen. Sie bleibt, nicht überschreiben (Wunsch von Tekin).

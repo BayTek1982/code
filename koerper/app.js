@@ -132,7 +132,7 @@ const punkte = (l, c) => `<ul class="p" style="--c:var(--${c})">${l.map(x => `<l
 const suchfeld = (t, w = '') => `<div class="such">${ico('suche')}<input type="search" id="such" placeholder="${t}" aria-label="${t}" value="${esc(w)}" autocomplete="off" enterkeyhint="search"></div>`;
 const quellenListe = q => `<ol>${q.map(x => `<li><a href="${esc(/^https:/.test(x.url) ? x.url : '#')}" target="_blank" rel="noopener noreferrer">${esc(x.titel)}</a></li>`).join('')}</ol>`;
 const RAT = '<p class="klein leise">Die App erklärt und stellt keine Diagnose. Sie ersetzt keinen Arztbesuch. Im Notfall 112.</p>';
-let film = null, takt = null;
+let film = null, takt = null, filmPause = null;
 function schreib(html, titel) { tafel.innerHTML = html; tafel.scrollTop = 0; document.title = (titel ? titel + ' · ' : '') + 'Kompass Körper'; }
 const geh = z => { if (location.hash === '#' + z) seite(); else location.hash = z; };
 
@@ -249,19 +249,19 @@ function TOUR(id) {
 function LEKTIONSSEITE(id) {
   const LEKTION = LEKTIONEN.find(l => l.id === id); if (!LEKTION) return LERNEN(); const bild = FILME[id] || FILME2[id] || male, naechste = LEKTIONEN[LEKTIONEN.indexOf(LEKTION) + 1];
   const n = LEKTION.schritte.length, c = $('#film'), ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches; letzteListe = ['lektion-' + id, LEKTION.name];
-  let zeit = ruhig ? .9 : 0, uhr = 0, laeuft = !ruhig, tempo = 1, alt = -1, vor = 0; wahlNr++;
+  let zeit = .9, uhr = 0, laeuft = false, neu = true, bis = 0, tempo = 1, alt = -1, vor = 0; const still = () => ruhig || modus() === 'zu'; wahlNr++;
   schreib(`<div class="oben">${zurueck('lernen', 'Lernen')}<p class="fach">${LEKTION.name}</p></div><div id="leiste"></div><div class="regler"><button class="rund" id="spiel"></button><input type="range" id="zeit" min="0" max="${n}" step="0.01" aria-label="Stelle in der Lektion"><button class="knopf b" id="tempo" aria-label="Geschwindigkeit">1×</button></div><div class="schritt" id="text" aria-live="polite"></div><div class="reihe" id="gehen"></div><h2>Mehr dazu</h2>${bListe(LEKTION.mehr.map(k => idB[k]).filter(Boolean))}${RAT}`, LEKTION.name);
   app.dataset.film = ''; fotoWeg(); $('#leinwand').hidden = $('#schichten').hidden = $('#blick').hidden = $('#geschlecht').hidden = true; c.hidden = false; sag('');
   const knopf = () => { $('#spiel').innerHTML = ico(laeuft ? 'pause' : 'spiel'); $('#spiel').setAttribute('aria-label', laeuft ? 'Pause' : 'Abspielen'); };
   const zeichne = () => { const w = c.clientWidth, h = c.clientHeight, d = Math.min(2, devicePixelRatio || 1); if (!w) return; if (c.width !== Math.round(w * d) || c.height !== Math.round(h * d)) { c.width = Math.round(w * d); c.height = Math.round(h * d); } c.getContext('2d').setTransform(d, 0, 0, d, 0, 0); bild(c, w, h, zeit, uhr); };
   const texte = () => { const i = Math.min(n - 1, Math.floor(zeit)); $('#zeit').value = zeit; if (i === alt) return; alt = i; const [t, x] = LEKTION.schritte[i]; $('#leiste').innerHTML = leiste(n, i); $('#text').innerHTML = `<h2>${t}</h2><p>${x}</p>`; $('#gehen').innerHTML = (i ? `<button class="knopf b" data-schritt="${i - 1}">Zurück</button>` : '') + (i < n - 1 ? `<button class="knopf" data-schritt="${i + 1}">Weiter</button>` : naechste ? `<button class="knopf" data-geh="lektion-${naechste.id}">Nächste Lektion</button>` : '<button class="knopf" data-geh="quiz">Zum Quiz</button>'); if (i === n - 1) fertig('l-' + id); };
-  schrittGeh = j => { zeit = ruhig ? j + .9 : j; laeuft = !ruhig; knopf(); texte(); if (ruhig) zeichne(); };
-  $('#spiel').onclick = () => { laeuft = !laeuft; if (laeuft && zeit >= n - .01) zeit = 0; vor = 0; knopf(); }; $('#zeit').oninput = e => { zeit = +e.target.value; laeuft = false; knopf(); texte(); zeichne(); };
+  bis = n; schrittGeh = j => { neu = false; laeuft = !still(); zeit = laeuft ? j : j + .9; bis = j + .98; vor = 0; knopf(); texte(); zeichne(); }; filmPause = () => { laeuft = false; knopf(); };
+  $('#spiel').onclick = () => { laeuft = !laeuft; bis = n; if (laeuft && (neu || zeit >= n - .01)) zeit = 0; neu = false; vor = 0; knopf(); texte(); }; $('#zeit').oninput = e => { zeit = +e.target.value; neu = laeuft = false; knopf(); texte(); zeichne(); };
   $('#tempo').onclick = e => { tempo = { 1: 1.5, 1.5: 2, 2: .5, .5: 1 }[tempo]; e.target.textContent = String(tempo).replace('.', ',') + '×'; };
-  const tick = t => { const dt = vor ? Math.min(.05, (t - vor) / 1000) : 0; vor = t; if (!ruhig || laeuft) uhr += dt * tempo; if (laeuft) { zeit = Math.min(n, zeit + dt * tempo / 11); if (zeit >= n) { laeuft = false; knopf(); } texte(); } if (!ruhig || laeuft) zeichne(); film = requestAnimationFrame(tick); };
+  const tick = t => { const dt = vor ? Math.min(.05, (t - vor) / 1000) : 0; vor = t; if (!ruhig || laeuft) uhr += dt * tempo; if (laeuft) { zeit = Math.min(bis, zeit + dt * tempo / 11); if (zeit >= bis) { laeuft = false; knopf(); } texte(); } if (!ruhig || laeuft) zeichne(); film = requestAnimationFrame(tick); };
   knopf(); texte(); zeichne(); film = requestAnimationFrame(tick); window.kkFilm = z => { zeit = z; laeuft = false; knopf(); texte(); zeichne(); };
 }
-function filmAus() { taktAus(); delete app.dataset.knapp; if (film) cancelAnimationFrame(film); film = null; schrittGeh = null; if ('film' in app.dataset) { delete app.dataset.film; $('#leinwand').hidden = $('#schichten').hidden = $('#blick').hidden = $('#geschlecht').hidden = false; $('#film').hidden = true; } }
+function filmAus() { taktAus(); delete app.dataset.knapp; if (film) cancelAnimationFrame(film); film = null; schrittGeh = filmPause = null; if ('film' in app.dataset) { delete app.dataset.film; $('#leinwand').hidden = $('#schichten').hidden = $('#blick').hidden = $('#geschlecht').hidden = false; $('#film').hidden = true; } }
 const misch = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
 async function QUIZ() {
   const hier = seitenNr; schreib('<h1>Quiz</h1><p>Fragen werden gemischt.</p>', 'Quiz'); await zeig3d({ schicht: 'skeleton' }); if (hier !== seitenNr) return;
@@ -320,12 +320,14 @@ function griff() {
   $('#griff').innerHTML = (m === 'normal' ? k('gross', w + ' groß', 'runter') : '<span></span>') + '<i></i>' + (m === 'zu' ? k('normal', w + ' zeigen', 'runter') : m === 'gross' ? k('normal', 'Kleiner', 'hoch') : k('zu', 'Nur Text', 'hoch'));
 }
 function modusSetzen(m) {
+  if (m === 'zu') filmPause?.();
   if (m === 'normal') delete app.dataset.modus; else app.dataset.modus = m; griff(); $('#gross').setAttribute('aria-pressed', m === 'gross');
   if (m !== 'zu') requestAnimationFrame(() => requestAnimationFrame(() => { if (foto.hidden && !('film' in app.dataset) && S && !S.wahl.length) S.ganz(blickHinten ? Math.PI : .28); }));
 }
-{ const g = $('#griff'); let y0 = null; g.addEventListener('pointerdown', e => { y0 = e.clientY; g.setPointerCapture?.(e.pointerId); });
-  g.addEventListener('pointerup', e => { if (y0 === null) return; const d = e.clientY - y0, j = MODI.indexOf(modus()) + Math.sign(d); y0 = null; if (Math.abs(d) > 22) { if (MODI[j]) modusSetzen(MODI[j]); } else document.elementFromPoint(e.clientX, e.clientY)?.closest('#griff button')?.click(); });
-  g.addEventListener('pointercancel', () => { y0 = null; }); }
+{ const g = $('#griff'); let y0 = null, gewischt = 0; g.addEventListener('pointerdown', e => { y0 = e.clientY; });
+  addEventListener('pointerup', e => { if (y0 === null) return; const d = e.clientY - y0, j = MODI.indexOf(modus()) + Math.sign(d); y0 = null; if (Math.abs(d) > 22) { gewischt = performance.now(); if (MODI[j]) modusSetzen(MODI[j]); } });
+  addEventListener('click', e => { if (performance.now() - gewischt < 350) { e.stopPropagation(); e.preventDefault(); } }, true); // nach dem Wischen nichts darunter auslösen
+  addEventListener('pointercancel', () => { y0 = null; }); }
 $('#blick').innerHTML = [['dreh', 'Andere Seite zeigen', 'dreh'], ['ganz', 'Ganzen Körper zeigen', 'ganz'], ['gross', 'Körper größer oder kleiner', 'gross'], ['thema', 'Hell oder dunkel', 'mond']].map(([k, n, i]) => `<button data-blick="${k}"${k === 'gross' ? ' id="gross"' : ''} aria-label="${n}" title="${n}">${ico(i)}</button>`).join('');
 schichtKnoepfe('skin');
 bereit = (async () => { try { S = buehne($('#leinwand'), { tippen: getippt, fortschritt: lade }); window.kk = S; } catch (e) { kaputt(e); } })();
