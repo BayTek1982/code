@@ -13,13 +13,14 @@ Zuletzt bearbeitet: 25.12.2026
 - Hell, Dunkel, Auto. Getestet in 390, 700, 1100 und 1280 px Breite (Chromium); alle 777 Text-Seiten ohne Fehler.
 
 ## Entschieden (mit Grund)
+- Adresse mensch.kompassapps.de. Unter koerper.kompassapps.de (Repo `koerper`) liegt die ältere „Bayazit Körper-Schule“ mit 29 Lektionen. Sie bleibt, nicht überschreiben (Wunsch von Tekin).
 - Erst Webseite, App Store später (Wunsch von Tekin).
 - Außen Canva-Fotos auf 3D-Körper (Wunsch von Tekin: echt aussehen und drehbar), selbst gerechnet, ohne Credits. Innen fertige 3D-Modelle.
 - Canva sparsam nutzen: 4 Bilder erzeugt, 4-mal Hintergrund entfernt. Verbrauch steht nur in Canva unter Einstellungen, Abrechnung, KI-Nutzung. Neue Bilder nur nach Absprache.
 - Kein Vorlese-Knopf, bis es die Stimme vom PC gibt.
 
 ## Offen / als Nächstes
-1. Webseite: sobald Tekin Repo `koerper` und DNS-Eintrag meldet, packen, hochladen, Pages einschalten.
+1. Webseite: Adresse mensch.kompassapps.de; sobald Tekin Repo `mensch` und DNS-Eintrag meldet, packen, hochladen, Pages einschalten.
 2. Nächste Lektionen vorschlagen (z. B. Rücken, Achillessehne, Kopfschmerz, Bluthochdruck, Magen).
 3. Vor dem App Store: ärztliche Prüfung der Texte; Lizenz CC BY-SA des 3D-Modells (Mann und Frau) und App-Store-Bedingungen klären; Datenschutzseite.
 4. Shorts und Stimme (nur am PC).
@@ -32,7 +33,7 @@ Zuletzt bearbeitet: 25.12.2026
 
 ## Warten auf Tekin
 - Prüft gerade die übrigen Ansichten: Soll noch mehr realistischer werden?
-- GitHub-Repo `koerper` (öffentlich) anlegen, bei INWX CNAME `koerper` → `baytek1982.github.io`.
+- GitHub-Repo `mensch` (öffentlich) anlegen, bei INWX CNAME `mensch` → `baytek1982.github.io`.
 - Impressum: Name und Anschrift, falls gewünscht.
 
 ## Wo liegt was
