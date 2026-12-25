@@ -30,6 +30,21 @@ export function buehne(el, { tippen, fortschritt } = {}) {
   let akt = null, schicht = 'skin', gewaehlt = [], schmerz = false, schmutz = 4, flug = null, dreh = 0, ladeNr = 0;
   const neu = () => { schmutz = 4; };
 
+  // ---- Person von außen: Körper mit den Fotos (vorn und hinten) als Haut ----
+  const leute = {}; let person = null;
+  const sicht = () => { for (const k of Object.values(koerper)) k.gruppe.visible = k === akt && !!k.da && !person; for (const [n, p] of Object.entries(leute)) if (p.mesh) p.mesh.visible = n === person; neu(); };
+  function holePerson(name) {
+    return (leute[name] ??= { laedt: (async () => {
+      const bild = async s => { const t = await new T.TextureLoader().loadAsync(`person/person-${name}-${s}.webp`); t.colorSpace = T.SRGBColorSpace; t.flipY = false; t.anisotropy = 8; return t; };
+      const [g, vorn, hinten] = await Promise.all([lader.loadAsync(`person/person-${name}.glb`), bild('vorn'), bild('hinten')]);
+      const m = new T.ShaderMaterial({ side: T.DoubleSide, toneMapped: false, uniforms: { vorn: { value: vorn }, hinten: { value: hinten } },
+        vertexShader: 'attribute vec2 uv1; varying vec2 a, b; varying vec3 n, w; void main(){ a = uv; b = uv1; n = normal; w = normalize(normalMatrix * normal); gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }',
+        fragmentShader: 'uniform sampler2D vorn, hinten; varying vec2 a, b; varying vec3 n, w; void main(){ float k = smoothstep(-.22, .22, normalize(n).z); vec3 c = mix(texture2D(hinten, b).rgb, texture2D(vorn, a).rgb, k); float l = .72 + .34 * max(0., dot(normalize(w), normalize(vec3(.25, .45, .85)))); gl_FragColor = vec4(c * l, 1.);\n#include <colorspace_fragment>\n}' });
+      g.scene.updateMatrixWorld(true); let mesh; g.scene.traverse(o => { if (o.isMesh) mesh = o; }); mesh.material = m; g.scene.traverse(o => { if (o !== mesh) o.visible = true; }); mesh.visible = false; szene.add(g.scene); leute[name].mesh = mesh;
+    })().catch(e => { delete leute[name]; throw e; }) }).laedt;
+  }
+  async function zeigePerson(name) { await holePerson(name); person = name; flug = null; sicht(); }
+
   // ---- Laden ----
   async function hole(url, bytes, melde) {
     const a = await fetch(url); if (!a.ok) throw new Error(url + ': ' + a.status);
@@ -150,13 +165,13 @@ export function buehne(el, { tippen, fortschritt } = {}) {
     neu();
   }
   async function koerperWahl(name) {
-    const k = await kopf(name); if (akt && akt !== k) akt.gruppe.visible = false; const wechsel = akt !== k; akt = k; if (wechsel) gewaehlt = [];
-    await braucht(k, 'skin'); if (akt !== k) return; k.gruppe.visible = true; await zeigeSchicht(schicht);
+    const k = await kopf(name); const wechsel = akt !== k; akt = k; if (wechsel) gewaehlt = []; sicht();
+    await braucht(k, 'skin'); if (akt !== k) return; k.da = true; sicht(); await zeigeSchicht(schicht);
   }
   async function zeigeSchicht(s) { schicht = s; gewaehlt = []; const k = akt; faerbe(); await Promise.all([...new Set(['skin', s, ...(s === 'skin' ? [] : ['skeleton'])])].map(x => braucht(k, x))); faerbe(); }
   const box = new T.Box3();
   function grenzen(nrs) { box.makeEmpty(); for (const i of nrs) { const b = akt.boxen[i]; if (b) { box.expandByPoint(v.set(b[0], b[1], b[2])); box.expandByPoint(v.set(b[3], b[4], b[5])); } } return box.isEmpty() ? null : box.clone(); }
-  const hoehe = () => akt?.name === 'frau' ? 1.62 : 1.74;
+  const hoehe = () => person ? (person === 'frau' ? 1.66 : 1.74) : akt?.name === 'frau' ? 1.62 : 1.74;
   const passend = (h, b) => { const t = Math.tan(kamera.fov * Math.PI / 360); return Math.max(h / 2 / t, b / 2 / t / kamera.aspect); };
   function fliege(ziel, abstand, winkel, sofort, neig = .05) {
     const w = winkel ?? Math.atan2(kamera.position.x - st.target.x, kamera.position.z - st.target.z), c = Math.sqrt(1 - neig * neig);
@@ -183,8 +198,9 @@ export function buehne(el, { tippen, fortschritt } = {}) {
   r.domElement.addEventListener('pointerdown', e => { finger.add(e.pointerId); ab = finger.size === 1 ? { x: e.clientX, y: e.clientY, t: performance.now() } : null; flug = null; dreh = 0; });
   for (const t of ['pointerup', 'pointercancel']) addEventListener(t, e => finger.delete(e.pointerId));
   r.domElement.addEventListener('pointerup', e => {
-    if (!ab || Math.hypot(e.clientX - ab.x, e.clientY - ab.y) > 9 || performance.now() - ab.t > 600 || !akt) return;
+    if (!ab || Math.hypot(e.clientX - ab.x, e.clientY - ab.y) > 9 || performance.now() - ab.t > 600 || !(akt || person)) return;
     const q = r.domElement.getBoundingClientRect(); strahl.setFromCamera(new T.Vector2((e.clientX - q.left) / q.width * 2 - 1, 1 - (e.clientY - q.top) / q.height * 2), kamera);
+    if (person) { const t = strahl.intersectObject(leute[person].mesh, false)[0]; if (!t) return tippen?.(null); const vorn = t.face.normal.z >= 0, p = vorn ? t.uv : t.uv1; return tippen?.({ person, vorn, u: p.x, v: p.y, x: e.clientX, y: e.clientY }); }
     const triff = f => strahl.intersectObjects(akt.meshes.filter(f).map(m => m.fest), false)[0];
     const t = triff(m => m.s === schicht || (schicht === 'muscles' && m.s === 'skeleton')) || (schicht !== 'skin' && triff(m => m.s === 'skeleton')) || null; if (!t) return tippen?.(null);
     const i = t.object.geometry.attributes.strukt.getX(t.face.a); tippen?.({ nr: i, teil: akt.strukturen[i], schicht: t.object.userData.s, punkt: t.point.toArray() });
@@ -204,7 +220,7 @@ export function buehne(el, { tippen, fortschritt } = {}) {
     if (dreh && !ruhig) { v.subVectors(kamera.position, st.target).applyAxisAngle(T.Object3D.DEFAULT_UP, dreh * dt); kamera.position.addVectors(st.target, v); neu(); }
     st.update(); if (schmutz > 0) { schmutz--; r.render(szene, kamera); }
   });
-  return { koerper: koerperWahl, schicht: zeigeSchicht, zeige, finde, ganz, fliege, haenge, grenzen, loese() { gewaehlt = []; faerbe(); }, dreh(x) { dreh = x; neu(); },
+  return { person: zeigePerson, personDa: n => !!leute[n]?.mesh, ohnePerson() { if (person) { person = null; sicht(); } }, get hinten() { return Math.cos(Math.atan2(kamera.position.x - st.target.x, kamera.position.z - st.target.z)) < 0; }, koerper: koerperWahl, schicht: zeigeSchicht, zeige, finde, ganz, fliege, haenge, grenzen, loese() { gewaehlt = []; faerbe(); }, dreh(x) { dreh = x; neu(); },
     wende() { const a = kamera.position.distanceTo(st.target), w = Math.atan2(kamera.position.x - st.target.x, kamera.position.z - st.target.z); fliege(st.target.clone(), a, w + Math.PI); },
     punktfarbe(rot) { schmerz = rot; }, get akt() { return akt?.name; }, get schichtName() { return schicht; }, get teile() { return akt?.strukturen || []; }, get wahl() { return gewaehlt; } };
 }

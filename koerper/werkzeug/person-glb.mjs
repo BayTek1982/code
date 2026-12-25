@@ -1,0 +1,9 @@
+// Baut aus person-<wer>.pos/.idx (person.py) eine kleine glb: Punkte, Normalen, Foto-Koordinaten vorn und hinten.
+import {NodeIO,Document} from '@gltf-transform/core';import {ALL_EXTENSIONS} from '@gltf-transform/extensions';import {meshopt} from '@gltf-transform/functions';import {MeshoptDecoder as D,MeshoptEncoder as E} from 'meshoptimizer';import {readFileSync} from 'fs';
+await D.ready;await E.ready;const [ein,aus]=process.argv.slice(2),io=new NodeIO().registerExtensions(ALL_EXTENSIONS).registerDependencies({'meshopt.decoder':D,'meshopt.encoder':E});
+for(const w of['mann','frau']){const r=e=>{const b=readFileSync(`${ein}/person-${w}.${e}`);return b.buffer.slice(b.byteOffset,b.byteOffset+b.length)};const a=new Float32Array(r('pos')),I=new Uint32Array(r('idx')),n=a.length/7,P=new Float32Array(n*3),N=new Float32Array(n*3),U=new Float32Array(n*2),V=new Float32Array(n*2);
+for(let i=0;i<n;i++){P.set(a.subarray(i*7,i*7+3),i*3);U.set(a.subarray(i*7+3,i*7+5),i*2);V.set(a.subarray(i*7+5,i*7+7),i*2)}
+for(let t=0;t<I.length;t+=3){const [x,y,z]=[I[t]*3,I[t+1]*3,I[t+2]*3],u=[0,1,2].map(q=>P[y+q]-P[x+q]),v=[0,1,2].map(q=>P[z+q]-P[x+q]),k=[u[1]*v[2]-u[2]*v[1],u[2]*v[0]-u[0]*v[2],u[0]*v[1]-u[1]*v[0]];for(const q of[x,y,z])for(let c=0;c<3;c++)N[q+c]+=k[c]}
+for(let i=0;i<n*3;i+=3){const l=Math.hypot(N[i],N[i+1],N[i+2])||1;for(let c=0;c<3;c++)N[i+c]/=l}
+const d=new Document(),b=d.createBuffer(),A=(t,x)=>d.createAccessor().setType(t).setArray(x).setBuffer(b),p=d.createPrimitive().setIndices(A('SCALAR',I)).setAttribute('POSITION',A('VEC3',P)).setAttribute('NORMAL',A('VEC3',N)).setAttribute('TEXCOORD_0',A('VEC2',U)).setAttribute('TEXCOORD_1',A('VEC2',V)).setMaterial(d.createMaterial());
+d.createScene().addChild(d.createNode('person').setMesh(d.createMesh().addPrimitive(p)));await d.transform(meshopt({encoder:E,level:'medium',quantizeTexcoord:14}));await io.write(`${aus}/person-${w}.glb`,d)}
