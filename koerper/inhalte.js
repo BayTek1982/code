@@ -55,11 +55,46 @@ export const RUNDGAENGE = [
     ['Bewegen statt Bettruhe', 'Im Alltag aktiv bleiben, so gut es geht. Taubheit im Schritt, Lähmungen oder Probleme mit Blase und Darm sind ein Notfall: 112.', 'rueckenmuskeln']] }
 ];
 
-export const LEKTION = { id: 'adern', name: 'Warum Adern verstopfen', schritte: [
+// Animierte Lektionen: Texte. Die Zeichnungen stehen in film.js (adern) und filme.js
+export const LEKTIONEN = [
+  { id: 'adern', name: 'Warum Adern verstopfen', kurz: 'Und ob man sie wieder frei bekommt', mehr: ['arteriosklerose', 'herzinfarkt', 'schaufensterkrankheit', 'cholesterin', 'bluthochdruck'], schritte: [
   ['Eine gesunde Schlagader', 'Innen ist die Ader glatt wie Seide. Eine hauchdünne Zellschicht kleidet sie aus. Das Blut strömt ungestört, und die Wand gibt bei jedem Herzschlag etwas nach.'],
   ['Die Innenhaut wird undicht', 'Hoher Blutdruck, Rauchen, hoher Blutzucker und viel LDL-Cholesterin schaden der Innenhaut über Jahre. LDL-Teilchen (gelb) dringen in die Wand ein und bleiben dort hängen.'],
   ['Die Abwehr greift ein', 'Fresszellen (hell) wandern in die Wand und nehmen das Fett auf. Sie werden zu Schaumzellen. Es entsteht ein Fettstreifen. Davon spürst du nichts.'],
   ['Die Plaque wächst und verkalkt', 'Aus dem Fettstreifen wird ein Polster mit einer Kappe aus Bindegewebe. Mit der Zeit lagert der Körper Kalk ein (weiß). Der Kalk kommt nicht aus der Milch auf deinem Teller, er ist Teil der Entzündung in der Wand.'],
   ['Die Kappe reißt', 'Gefährlich ist oft nicht die Enge, sondern der Riss. An der offenen Stelle bildet sich in Minuten ein Blutgerinnsel. Verschließt es ein Herzkranzgefäß, ist das ein Herzinfarkt, im Gehirn ein Schlaganfall. Dann sofort 112 anrufen.'],
   ['Kann man die Ader wieder frei bekommen?', 'Ganz frei wird sie nicht. Sinkt das LDL deutlich, können weiche Anteile schrumpfen, und die Kappe wird fester. Am besten belegt ist das für Medikamente. Fester Kalk löst sich nach heutigem Wissen durch Ernährung nicht auf.'],
-  ['Was du selbst tun kannst', 'Nicht rauchen, Blutdruck kennen, viel bewegen. Viel Gemüse, Hülsenfrüchte, Vollkorn, Nüsse und Pflanzenöl, wenig Wurst, fettes Fleisch und Butter. Das schützt die Adern, die noch gesund sind, und bremst die kranken.']] };
+  ['Was du selbst tun kannst', 'Nicht rauchen, Blutdruck kennen, viel bewegen. Viel Gemüse, Hülsenfrüchte, Vollkorn, Nüsse und Pflanzenöl, wenig Wurst, fettes Fleisch und Butter. Das schützt die Adern, die noch gesund sind, und bremst die kranken.']] },
+  { id: 'nierensteine', name: 'Wie ein Nierenstein entsteht', kurz: 'Vom Salzkorn bis zur Kolik und wie du vorbeugst', mehr: ['nierensteine'], schritte: [
+    ['Die Niere filtert dein Blut', 'Sie holt Abfallstoffe und Salze heraus und löst sie in Wasser. So entsteht Urin. Er sammelt sich im Nierenbecken und fließt durch den dünnen Harnleiter in die Blase.'],
+    ['Zu viel Salz, zu wenig Wasser', 'Trinkst du wenig, wird der Urin konzentriert. Dann schwimmen viele gelöste Stoffe auf engem Raum, vor allem Kalzium (weiß) und Oxalat (grün).'],
+    ['Aus Kristallen wird ein Stein', 'Die Stoffe verbinden sich zu Kristallen, und die wachsen zusammen. Etwa 80 von 100 Steinen enthalten Kalzium. Solange der Stein ruhig in der Niere liegt, merkst du oft nichts.'],
+    ['Die Kolik', 'Rutscht der Stein in den Harnleiter, staut sich dahinter der Urin, und der Muskelschlauch krampft. Das tut plötzlich und in Wellen sehr weh, oft 20 bis 60 Minuten lang. Kommen Fieber oder Schüttelfrost dazu, sofort 112 anrufen.'],
+    ['Der Stein geht ab', 'Kleine Steine wandern oft von selbst in die Blase und kommen mit dem Urin heraus. Das kann einige Wochen dauern. Größere werden mit Stoßwellen zertrümmert oder mit einem dünnen Instrument entfernt.'],
+    ['Warum Kalzium im Essen schützt', 'Im Darm bindet Kalzium das Oxalat, und beides verlässt den Körper mit dem Stuhl. Isst du zu wenig Kalzium, gelangt mehr Oxalat in den Urin. Milchprodukte wegzulassen ist deshalb meist der falsche Weg.'],
+    ['So beugst du vor', 'Trink so viel, dass am Tag 2 bis 2,5 Liter Urin zusammenkommen. Iss normal Kalzium, wenig Salz und nicht zu viel Fleisch. Bei Herz- oder Nierenschwäche gilt die Trinkmenge, die dein Arzt nennt.']] },
+  { id: 'kalkschulter', name: 'Wie die Schulter verkalkt', kurz: 'Woher der Kalk kommt und wie er wieder geht', mehr: ['kalkschulter', 'impingement-schulter', 'frozen-shoulder', 'schulterarthrose'], schritte: [
+    ['Eine Sehne in einem engen Gang', 'Hebst du den Arm, zieht eine Sehne am Oberarmkopf. Sie läuft unter dem knöchernen Schulterdach hindurch. Ein Schleimbeutel dazwischen lässt alles glatt gleiten.'],
+    ['Kalk lagert sich ein', 'In der Sehne bilden sich Kalkkristalle. Warum, ist nicht sicher geklärt. Es trifft meist Menschen zwischen 30 und 60. Dass Milch oder kalkhaltiges Wasser schuld sind, ist nicht belegt.'],
+    ['Es wird eng unter dem Dach', 'Die Sehne wird an dieser Stelle dicker und kann am Schulterdach reiben. Der Schleimbeutel entzündet sich. Dann schmerzt es beim seitlichen Heben. Manche Menschen haben Kalk und spüren gar nichts.'],
+    ['Der Körper räumt auf', 'Fresszellen lösen den Kalk wieder auf. Ausgerechnet dann tut es oft am stärksten weh, weil der Druck in der Sehne steigt. Der heftige Schmerz kann also ein Zeichen sein, dass der Kalk verschwindet.'],
+    ['Die Sehne erholt sich', 'Ist der Kalk weg, füllt neues Gewebe die Lücke. Bis dahin können Monate vergehen, manchmal auch Jahre. Nicht jeder durchläuft alle Phasen.'],
+    ['Was der Arzt tun kann', 'Zuerst helfen Schmerzmittel und Physiotherapie, manchmal eine Kortisonspritze. Hält es an, kann der Arzt den Kalk mit einer Nadel ausspülen oder Stoßwellen einsetzen. Wie gut Stoßwellen helfen, wird unterschiedlich bewertet.'],
+    ['Was du selbst tun kannst', 'Meide, was stark weh tut, vor allem Arbeit über Kopf. Beweg den Arm aber weiter, so weit es gut geht. Ein Essen, das den Kalk auflöst, ist nicht bekannt. Ist die Schulter heiß und geschwollen und du hast Fieber, lass sie sofort untersuchen.']] },
+  { id: 'schnupfen', name: 'Woher der Schnupfen kommt', kurz: 'Was Viren in deiner Nase anstellen', mehr: ['erkaeltung-schnupfen', 'nasennebenhoehlenentzuendung', 'heuschnupfen'], schritte: [
+    ['Die Viren kommen herein', 'Hustet oder niest jemand, fliegen winzige Tröpfchen mit Viren durch die Luft. Oder du fasst eine Türklinke an und danach deine Nase. Kälte allein macht keinen Schnupfen, es braucht immer ein Virus.'],
+    ['Das Virus kapert eine Zelle', 'In der Nase tragen die Zellen feine Flimmerhärchen, die Schleim abtransportieren. Das Virus dringt in eine Zelle ein und lässt sich dort vervielfältigen. Die neuen Viren befallen die Nachbarzellen.'],
+    ['Deine Abwehr greift an', 'Abwehrzellen (hell) strömen herbei. Die Schleimhaut schwillt an und bildet viel Schleim. Die verstopfte, laufende Nase macht also vor allem deine eigene Abwehr.'],
+    ['Druck in Stirn und Wangen', 'Schwillt auch der Ausgang der Nebenhöhlen zu, staut sich dort der Schleim. Das drückt, besonders beim Bücken. Gelber oder grüner Schleim heißt noch nicht, dass du ein Antibiotikum brauchst.'],
+    ['Hals und Husten', 'Auch der Rachen und die Atemwege werden gereizt. Der Husten befördert Schleim heraus. Er bleibt oft länger als der Schnupfen, bei Erwachsenen im Schnitt rund 18 Tage.'],
+    ['Es heilt von selbst', 'Meist ist nach ein bis zwei Wochen alles vorbei. Antibiotika wirken nur gegen Bakterien, nicht gegen diese Viren. Abschwellendes Nasenspray hilft, aber höchstens eine Woche nehmen. Bei Atemnot oder hohem Fieber zum Arzt.'],
+    ['So beugst du vor', 'Wasch die Hände 20 bis 30 Sekunden mit Seife und fass dir möglichst wenig ins Gesicht. Lüfte mehrmals am Tag. Eine Impfung gegen einfache Erkältungen gibt es nicht. Vitamin C verkürzt sie höchstens ein wenig.']] },
+  { id: 'arthrose', name: 'Was bei Arthrose im Knie passiert', kurz: 'Und warum Bewegung besser ist als Schonen', mehr: ['kniearthrose', 'hueftarthrose', 'schulterarthrose', 'fingerarthrose', 'meniskusriss'], schritte: [
+    ['Ein gesundes Knie', 'Glatter Knorpel (hellblau) überzieht die Knochen. Dazwischen liegen die Menisken und etwas Gelenkflüssigkeit. So gleitet das Gelenk fast ohne Reibung.'],
+    ['Knorpel lebt von Bewegung', 'Knorpel hat keine Blutgefäße. Beim Gehen wird er gedrückt und wieder entlastet, wie ein Schwamm. Dabei nimmt er Nährstoffe aus der Gelenkflüssigkeit auf.'],
+    ['Der Knorpel wird rau', 'Mit den Jahren kann er dünner und rissig werden. Das Risiko steigt mit dem Alter, durch starkes Übergewicht, frühere Verletzungen und häufiges schweres Heben im Knien.'],
+    ['Der Spalt wird enger', 'Der Schutz zwischen den Knochen schwindet. Typisch sind Schmerzen beim Anlaufen und unter Belastung und ein steifes Gefühl nach dem Sitzen.'],
+    ['Der Knochen baut um', 'Unter dem Knorpel wird der Knochen dichter. Am Rand wachsen kleine Zacken. Das Gelenk versucht, sich zu reparieren, wird dadurch aber unbeweglicher.'],
+    ['Manchmal entzündet es sich', 'Dann schwillt das Knie an und fühlt sich warm an, weil sich mehr Flüssigkeit bildet. Ist es heiß, stark geschwollen oder hast du Fieber, geh sofort zum Arzt.'],
+    ['Was wirklich hilft', 'Kräftige Muskeln entlasten das Gelenk. Gut sind zwei- bis dreimal Training pro Woche und bei Übergewicht abnehmen. Schon gut 5 Prozent weniger Gewicht kann helfen. Ein Medikament, das den Knorpel zurückbringt, gibt es bisher nicht.']] }
+];

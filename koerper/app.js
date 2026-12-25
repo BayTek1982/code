@@ -1,8 +1,9 @@
 // Kompass Körper: Oberfläche. Seiten über #name, Inhalt aus daten/*.json, 3D aus koerper3d.js
 import { buehne } from './koerper3d.js';
-import { BEREICHE, ZONEN, FOTO, HOEHEN, RUNDGAENGE, LEKTION } from './inhalte.js';
+import { BEREICHE, ZONEN, FOTO, HOEHEN, RUNDGAENGE, LEKTIONEN } from './inhalte.js';
 import { FRAGEN } from './fragen.js';
 import { male } from './film.js';
+import { FILME } from './filme.js';
 
 const $ = s => document.querySelector(s), root = document.documentElement, tafel = $('#tafel'), app = $('#app');
 const esc = t => String(t ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -135,8 +136,7 @@ const geh = z => { if (location.hash === '#' + z) seite(); else location.hash = 
 let letzteListe = ['suche', 'Suchen'], mehrZahl = 40;
 const START = () => {
   schreib(`<h1>Wo tut es weh?</h1><p>Tippe am Körper auf eine Stelle oder such nach einer Beschwerde.</p>${suchfeld('Knie, Schnupfen, Kopfweh …')}<div id="treffer"></div>
-  <div id="ruhe"><div class="eck"><button class="gross" data-geh="lektion-adern"><b>Warum Adern verstopfen</b><span>Animierte Lektion: und ob man sie wieder frei bekommt</span></button>
-  ${RUNDGAENGE.slice(0, 4).map(r => `<button data-geh="tour-${r.id}"><b>${r.name}</b><span>${r.kurz}</span></button>`).join('')}</div>
+  <div id="ruhe"><div class="eck">${LEKTIONEN.map((l, i) => `<button${i ? '' : ' class="gross"'} data-geh="lektion-${l.id}"><b>${l.name}</b><span>${i ? '' : 'Animierte Lektion: '}${i ? l.kurz : 'und ob man sie wieder frei bekommt'}</span></button>`).join('')}</div>
   <h2>Nach Bereich</h2><div class="chips">${Object.entries(BEREICHE).map(([k, n]) => `<button data-geh="bereich-${k}">${n}</button>`).join('')}</div>${RAT}</div>`);
   zeig3d();
 };
@@ -183,7 +183,7 @@ function EINTRAG(id) {
 }
 function LERNEN() {
   const f = lies('fertig', []), h = k => f.includes(k) ? ' · angesehen' : '';
-  schreib(`<h1>Lernen</h1><div class="eck"><button class="gross" data-geh="lektion-adern"><b>${LEKTION.name}</b><span>Animierte Lektion in 7 Schritten${h('adern')}</span></button></div><h2>Rundgänge im 3D-Körper</h2><div class="eck">${RUNDGAENGE.map(r => `<button data-geh="tour-${r.id}"><b>${r.name}</b><span>${r.kurz}${h(r.id)}</span></button>`).join('')}</div><h2>Quiz</h2><p>Zehn Fragen: Was leuchtet da im Körper, und was stimmt wirklich?${lies('rekord', 0) ? ` Dein bestes Ergebnis: ${lies('rekord', 0)} von 10.` : ''}</p><button class="knopf" data-geh="quiz">Quiz starten</button>`, 'Lernen'); zeig3d();
+  schreib(`<h1>Lernen</h1><h2>Animierte Lektionen</h2><div class="eck">${LEKTIONEN.map((l, i) => `<button${i ? '' : ' class="gross"'} data-geh="lektion-${l.id}"><b>${l.name}</b><span>${l.kurz}${h('l-' + l.id) || (l.id === 'adern' ? h('adern') : '')}</span></button>`).join('')}</div><h2>Rundgänge im 3D-Körper</h2><div class="eck">${RUNDGAENGE.map(r => `<button data-geh="tour-${r.id}"><b>${r.name}</b><span>${r.kurz}${h(r.id)}</span></button>`).join('')}</div><h2>Quiz</h2><p>Zehn Fragen: Was leuchtet da im Körper, und was stimmt wirklich?${lies('rekord', 0) ? ` Dein bestes Ergebnis: ${lies('rekord', 0)} von 10.` : ''}</p><button class="knopf" data-geh="quiz">Quiz starten</button>`, 'Lernen'); zeig3d();
 }
 const fertig = k => { const f = lies('fertig', []); if (!f.includes(k)) merke('fertig', [...f, k]); };
 const leiste = (n, i) => `<div class="punkte">${Array.from({ length: n }, (_, j) => `<button data-schritt="${j}" class="${j <= i ? 'an' : ''}" aria-label="Schritt ${j + 1} von ${n}"></button>`).join('')}</div>`;
@@ -194,14 +194,15 @@ function TOUR(id) {
   const m = () => { const [t, text, teil, rot] = r.schritte[i]; schreib(`<div class="oben">${zurueck('lernen', 'Lernen')}<p class="fach">${r.name}</p></div>${leiste(n, i)}<div class="schritt" aria-live="polite"><h2>${t}</h2><p>${text}</p></div><div class="reihe">${i ? `<button class="knopf b" data-schritt="${i - 1}">Zurück</button>` : ''}${i < n - 1 ? `<button class="knopf" data-schritt="${i + 1}">Weiter</button>` : `<button class="knopf" data-geh="z-${z}">Alle Beschwerden: ${ZONEN[z][0]}</button>`}</div>${RAT}`, r.name); if (i === n - 1) fertig(id); zeig3d({ teil, rot, text: '' }); };
   schrittGeh = j => { i = j; m(); }; m();
 }
-function LEKTIONSSEITE() {
-  const n = LEKTION.schritte.length, c = $('#film'), ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches; letzteListe = ['lektion-adern', LEKTION.name];
+function LEKTIONSSEITE(id) {
+  const LEKTION = LEKTIONEN.find(l => l.id === id); if (!LEKTION) return LERNEN(); const bild = FILME[id] || male, naechste = LEKTIONEN[LEKTIONEN.indexOf(LEKTION) + 1];
+  const n = LEKTION.schritte.length, c = $('#film'), ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches; letzteListe = ['lektion-' + id, LEKTION.name];
   let zeit = ruhig ? .9 : 0, uhr = 0, laeuft = !ruhig, tempo = 1, alt = -1, vor = 0; wahlNr++;
-  schreib(`<div class="oben">${zurueck('lernen', 'Lernen')}<p class="fach">${LEKTION.name}</p></div><div id="leiste"></div><div class="regler"><button class="rund" id="spiel"></button><input type="range" id="zeit" min="0" max="${n}" step="0.01" aria-label="Stelle in der Lektion"><button class="knopf b" id="tempo" aria-label="Geschwindigkeit">1×</button></div><div class="schritt" id="text" aria-live="polite"></div><div class="reihe" id="gehen"></div><h2>Mehr dazu</h2>${bListe(['arteriosklerose', 'herzinfarkt', 'schaufensterkrankheit', 'cholesterin', 'bluthochdruck'].map(k => idB[k]).filter(Boolean))}${RAT}`, LEKTION.name);
+  schreib(`<div class="oben">${zurueck('lernen', 'Lernen')}<p class="fach">${LEKTION.name}</p></div><div id="leiste"></div><div class="regler"><button class="rund" id="spiel"></button><input type="range" id="zeit" min="0" max="${n}" step="0.01" aria-label="Stelle in der Lektion"><button class="knopf b" id="tempo" aria-label="Geschwindigkeit">1×</button></div><div class="schritt" id="text" aria-live="polite"></div><div class="reihe" id="gehen"></div><h2>Mehr dazu</h2>${bListe(LEKTION.mehr.map(k => idB[k]).filter(Boolean))}${RAT}`, LEKTION.name);
   app.dataset.film = ''; fotoWeg(); $('#leinwand').hidden = $('#schichten').hidden = $('#blick').hidden = $('#geschlecht').hidden = true; c.hidden = false; sag('');
   const knopf = () => { $('#spiel').innerHTML = ico(laeuft ? 'pause' : 'spiel'); $('#spiel').setAttribute('aria-label', laeuft ? 'Pause' : 'Abspielen'); };
-  const zeichne = () => { const w = c.clientWidth, h = c.clientHeight, d = Math.min(2, devicePixelRatio || 1); if (!w) return; if (c.width !== Math.round(w * d) || c.height !== Math.round(h * d)) { c.width = Math.round(w * d); c.height = Math.round(h * d); } c.getContext('2d').setTransform(d, 0, 0, d, 0, 0); male(c, w, h, zeit, uhr); };
-  const texte = () => { const i = Math.min(n - 1, Math.floor(zeit)); $('#zeit').value = zeit; if (i === alt) return; alt = i; const [t, x] = LEKTION.schritte[i]; $('#leiste').innerHTML = leiste(n, i); $('#text').innerHTML = `<h2>${t}</h2><p>${x}</p>`; $('#gehen').innerHTML = (i ? `<button class="knopf b" data-schritt="${i - 1}">Zurück</button>` : '') + (i < n - 1 ? `<button class="knopf" data-schritt="${i + 1}">Weiter</button>` : '<button class="knopf" data-geh="quiz">Zum Quiz</button>'); if (i === n - 1) fertig('adern'); };
+  const zeichne = () => { const w = c.clientWidth, h = c.clientHeight, d = Math.min(2, devicePixelRatio || 1); if (!w) return; if (c.width !== Math.round(w * d) || c.height !== Math.round(h * d)) { c.width = Math.round(w * d); c.height = Math.round(h * d); } c.getContext('2d').setTransform(d, 0, 0, d, 0, 0); bild(c, w, h, zeit, uhr); };
+  const texte = () => { const i = Math.min(n - 1, Math.floor(zeit)); $('#zeit').value = zeit; if (i === alt) return; alt = i; const [t, x] = LEKTION.schritte[i]; $('#leiste').innerHTML = leiste(n, i); $('#text').innerHTML = `<h2>${t}</h2><p>${x}</p>`; $('#gehen').innerHTML = (i ? `<button class="knopf b" data-schritt="${i - 1}">Zurück</button>` : '') + (i < n - 1 ? `<button class="knopf" data-schritt="${i + 1}">Weiter</button>` : naechste ? `<button class="knopf" data-geh="lektion-${naechste.id}">Nächste Lektion</button>` : '<button class="knopf" data-geh="quiz">Zum Quiz</button>'); if (i === n - 1) fertig('l-' + id); };
   schrittGeh = j => { zeit = ruhig ? j + .9 : j; laeuft = !ruhig; knopf(); texte(); if (ruhig) zeichne(); };
   $('#spiel').onclick = () => { laeuft = !laeuft; if (laeuft && zeit >= n - .01) zeit = 0; vor = 0; knopf(); }; $('#zeit').oninput = e => { zeit = +e.target.value; laeuft = false; knopf(); texte(); zeichne(); };
   $('#tempo').onclick = e => { tempo = { 1: 1.5, 1.5: 2, 2: .5, .5: 1 }[tempo]; e.target.textContent = String(tempo).replace('.', ',') + '×'; };
@@ -229,8 +230,8 @@ function MEHR() {
   <h2>Bitte beachten</h2><p>Diese App erklärt, wie der Körper funktioniert und woher Beschwerden kommen. Sie ist kein Medizinprodukt. Sie stellt keine Diagnose und ersetzt keine ärztliche Untersuchung.</p><p>Bei starken, plötzlichen oder unklaren Beschwerden: Arzt fragen. In Deutschland hilft außerhalb der Sprechzeiten die <a href="tel:116117">116 117</a>, im Notfall die <a href="tel:112">112</a>.</p>
   <h2>Woher die Texte kommen</h2><p>Die ${B.length} Beschwerden wurden mit KI aus öffentlich zugänglichen Quellen zusammengestellt, etwa gesundheitsinformation.de, gesund.bund.de und medizinischen Leitlinien. Ausgewertet wurden Suchauszüge, nicht immer die ganzen Seiten. Warnzeichen und Angaben zur Häufigkeit beruhen teils auf allgemeinem medizinischem Wissen. <b>Eine ärztliche Prüfung steht noch aus.</b> Die Quellen stehen bei jedem Eintrag.</p>
   <details><summary>Quellen des Lexikons (${LQ.length})</summary>${quellenListe(LQ)}</details>
-  <h2>Bilder und 3D-Körper</h2><p class="klein"><b>Mann und Frau von außen:</b> Fotos mit der KI von Canva erzeugt, auf einen 3D-Körper gelegt. Es sind keine echten Personen.</p><p class="klein"><b>Mann:</b> Z-Anatomy, aufbereitet von svitylo-3d-anatomy-data, Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>. Haut: BodyParts3D © The Database Center for Life Science, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, aus open-anatomy-3d. Beides angepasst: ausgewählt, eingefärbt, deutsch benannt, bekleidet.</p><p class="klein"><b>Frau:</b> dasselbe Modell, auf den Körper der Frau angepasst (CC BY-SA 4.0). Weibliche Organe aus open-anatomy-3d (CC BY 4.0) mit Daten aus dem Human Reference Atlas (HuBMAP, CC BY 4.0). Körperform von MakeHuman (CC0). Knochen und Muskeln stammen also von einem Mann, zum Beispiel ist das Becken nicht typisch weiblich geformt.</p><p class="klein">Die angepassten Modelle stehen unter denselben Lizenzen. 3D-Technik: three.js (MIT).</p>
-  <h2>Deine Daten</h2><p>Aussehen, Fortschritt und letzte Suche bleiben nur auf deinem Gerät.</p><button class="knopf b" id="leeren">Fortschritt löschen</button>`, 'Mehr');
+  <h2>Bilder und 3D-Körper</h2><p class="klein"><b>Mann und Frau von außen:</b> Fotos mit der KI von Canva erzeugt, auf einen 3D-Körper gelegt. Es sind keine echten Personen.</p><p class="klein"><b>Mann:</b> Z-Anatomy, aufbereitet von svitylo-3d-anatomy-data, Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>. Haut: BodyParts3D © The Database Center for Life Science, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, aus open-anatomy-3d. Beides angepasst: ausgewählt, eingefärbt, deutsch benannt, bekleidet.</p><p class="klein"><b>Frau:</b> dasselbe Modell, auf den Körper der Frau angepasst (CC BY-SA 4.0). Weibliche Organe aus open-anatomy-3d (CC BY 4.0) mit Daten aus dem Human Reference Atlas (HuBMAP, CC BY 4.0). Körperform von MakeHuman (CC0). Knochen und Muskeln stammen also von einem Mann, zum Beispiel ist das Becken nicht typisch weiblich geformt.</p><p class="klein">Die angepassten Modelle stehen unter denselben Lizenzen. 3D-Technik: three.js (MIT). Schrift: Manrope (SIL Open Font License).</p>
+  <h2>Deine Daten</h2><p>Aussehen, Fortschritt und letzte Suche bleiben nur auf deinem Gerät. Die App hat keine Werbung, keine Cookies und zählt keine Besucher.</p>${/kompassapps/.test(location.hostname) ? '<p>Die Webseite liegt bei GitHub Pages (GitHub Inc., USA). Beim Aufruf verarbeitet GitHub technisch nötige Daten wie deine IP-Adresse. Mehr dazu in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von GitHub</a>.</p>' : ''}<button class="knopf b" id="leeren">Fortschritt löschen</button>`, 'Mehr');
   $('#leeren').onclick = e => { for (const k of ['fertig', 'rekord', 'such']) merke(k, null); e.target.textContent = 'Gelöscht'; }; zeig3d();
 }
 
@@ -241,7 +242,7 @@ async function seite() {
   const h = decodeURIComponent(location.hash.slice(1)) || 'koerper', nr = ++seitenNr; app.toggleAttribute('data-heim', h === 'koerper'); filmAus(); await datenDa; if (nr !== seitenNr) return;
   const [a] = h.split('-'), rest = h.slice(a.length + 1), tab = { z: 'koerper', b: 'suche', bereich: 'suche', x: 'lexikon', tour: 'lernen', lektion: 'lernen', quiz: 'lernen' }[a] || a;
   $('#nav').innerHTML = NAV.map(([k, n]) => `<button data-geh="${k}"${k === tab ? ' aria-current="page"' : ''}>${ico(k)}${n}</button>`).join('');
-  ({ suche: () => SUCHE(), bereich: () => SUCHE(BEREICHE[rest] ? rest : ''), z: () => ZONE(rest), b: () => BESCHWERDE(rest), lexikon: LEXIKON, x: () => EINTRAG(rest), lernen: LERNEN, tour: () => TOUR(rest), lektion: LEKTIONSSEITE, quiz: QUIZ, mehr: MEHR }[a] || START)();
+  ({ suche: () => SUCHE(), bereich: () => SUCHE(BEREICHE[rest] ? rest : ''), z: () => ZONE(rest), b: () => BESCHWERDE(rest), lexikon: LEXIKON, x: () => EINTRAG(rest), lernen: LERNEN, tour: () => TOUR(rest), lektion: () => LEKTIONSSEITE(rest), quiz: QUIZ, mehr: MEHR }[a] || START)();
 }
 function suchen(w) {
   const t = $('#treffer'), r = $('#ruhe'); if (!t) return; r.hidden = !!w.trim(); if (!w.trim()) { t.innerHTML = ''; return; }
@@ -262,3 +263,5 @@ $('#blick').innerHTML = [['dreh', 'Andere Seite zeigen', 'dreh'], ['ganz', 'Ganz
 schichtKnoepfe('skin');
 bereit = (async () => { try { S = buehne($('#leinwand'), { tippen: getippt, fortschritt: lade }); window.kk = S; } catch (e) { kaputt(e); } })();
 seite().catch(e => { console.error(e); schreib('<h1>Das hat nicht geklappt</h1><p>Die Inhalte konnten nicht geladen werden. Prüfe deine Internetverbindung und lade die Seite neu.</p><button class="knopf" id="neuladen">Neu laden</button>'); $('#neuladen').onclick = () => location.reload(); });
+// Als App installierbar und ohne Netz nutzbar, nur auf der eigenen Webseite
+if ('serviceWorker' in navigator && /kompassapps\.de$/.test(location.hostname)) navigator.serviceWorker.register('sw.js').catch(() => {});

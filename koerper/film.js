@@ -3,7 +3,7 @@ const zuf = (s => () => (s = (s * 16807) % 2147483647) / 2147483647)(77);
 const ZELLEN = Array.from({ length: 70 }, () => ({ x: zuf(), y: zuf() * 2 - 1, r: .8 + zuf() * .45, w: zuf() * 6.3, v: .8 + zuf() * .4 }));
 const LDL = Array.from({ length: 26 }, () => ({ x: zuf() * .5 - .25, t: zuf(), h: zuf(), y: zuf() * 2 - 1, v: .8 + zuf() * .4, p: zuf() }));
 const SCHAUM = Array.from({ length: 16 }, () => ({ x: zuf() * 2 - 1, h: zuf(), r: .7 + zuf() * .6 })), KALK = Array.from({ length: 9 }, () => ({ x: zuf() * 1.5 - .75, h: zuf(), r: .5 + zuf(), w: zuf() * 3 }));
-const rampe = (t, a, b) => { const k = Math.min(1, Math.max(0, (t - a) / (b - a))); return k * k * (3 - 2 * k); };
+export const rampe = (t, a, b) => { const k = Math.min(1, Math.max(0, (t - a) / (b - a))); return k * k * (3 - 2 * k); };
 export function male(c, w, h, zeit, uhr) {
   const g = c.getContext('2d'); g.save(); g.clearRect(0, 0, w, h);
   const m = h * .5, E = Math.min(w * .9, h * 1.15), puls = 1 + .025 * Math.max(0, Math.sin(uhr * 6.2)), R = Math.min((h / 2 - 3.2 * Math.max(13, Math.min(17, w / 34))) / 1.76, E * .26) * puls, W = R * .42, cx = w * .53;
@@ -48,4 +48,4 @@ export function male(c, w, h, zeit, uhr) {
   pille('Festere Kappe', w * .3, yo, cx - breit * .28, unten(cx - breit * .28), da(5.3, 6)); pille('Kalk bleibt', w * .72, yu, cx + breit * .1, m + R - beule(cx) * .3, da(5.5, 6)); pille('Blut fließt wieder besser', w * .5, yo, cx, m - R * .4, da(6.1, 7.1));
   g.restore();
 }
-function kugel(g, x, y, r, hell, dunkel) { if (r <= 0) return; const q = g.createRadialGradient(x - r * .35, y - r * .4, r * .1, x, y, r); q.addColorStop(0, hell); q.addColorStop(1, dunkel); g.fillStyle = q; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); }
+export function kugel(g, x, y, r, hell, dunkel) { if (r <= 0) return; const q = g.createRadialGradient(x - r * .35, y - r * .4, r * .1, x, y, r); q.addColorStop(0, hell); q.addColorStop(1, dunkel); g.fillStyle = q; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); }
