@@ -46,7 +46,7 @@ function schichtKnoepfe(akt) {
   $('#schichten').innerHTML = Object.entries(NAMEN).map(([k, [n, f]]) => `<button data-schicht="${k}" style="--f:${f}" aria-pressed="${k === akt}">${n}</button>`).join('');
   $('#geschlecht').innerHTML = [['mann', 'Mann'], ['frau', 'Frau']].map(([k, n]) => `<button data-koerper="${k}" aria-pressed="${k === koerper}">${n}</button>`).join('');
 }
-const hinweisZu = s => s === 'skin' ? 'Tippe auf die Stelle, die dich interessiert' : 'Tippe ein Teil an, um es kennenzulernen';
+const hinweisZu = s => s === 'skin' ? 'Tippe auf eine Stelle' : 'Tippe ein Teil an';
 /** 3D passend zur Seite: {teil,rot} · {nrsVon:Lexikon-id} · {schicht} */
 async function zeig3d(was = {}) {
   const nr = ++wahlNr; await bereit; if (!S || nr !== wahlNr) return;
