@@ -17,7 +17,9 @@ const ico = n => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d=
 // ---- Aussehen ----
 const dunkelMQ = matchMedia('(prefers-color-scheme: light)');
 let thema = lies('thema', 'auto');
-function faerbeSeite() { const hell = thema === 'hell' || (thema === 'auto' && (root.dataset.theme ? root.dataset.theme === 'light' : dunkelMQ.matches)); root.classList.toggle('hell', hell); $('meta[name=theme-color]').content = hell ? '#e9eef0' : '#0b1118'; }
+const kfAn = () => { try { const t = JSON.parse(localStorage.getItem('kompassFarben') || '{}').t; return !!t && t !== 'app' && !!root.dataset.theme; } catch { return false; } };   // Farbschema über 🎨 gewählt
+const themaWaehlen = k => { thema = k; merke('thema', k); $(`#kfMenue button[data-k=${k}]`)?.click(); faerbeSeite(); document.querySelectorAll('[data-thema]').forEach(x => x.setAttribute('aria-pressed', x.dataset.thema === k)); };
+function faerbeSeite() { const hell = kfAn() ? root.dataset.theme === 'light' : thema === 'hell' || (thema === 'auto' && (root.dataset.theme ? root.dataset.theme === 'light' : dunkelMQ.matches)); root.classList.toggle('hell', hell); $('meta[name=theme-color]').content = hell ? '#e9eef0' : '#0b1118'; }
 dunkelMQ.addEventListener('change', faerbeSeite); new MutationObserver(faerbeSeite).observe(root, { attributeFilter: ['data-theme'] }); faerbeSeite();
 const themaKnoepfe = () => `<div class="chips" role="group" aria-label="Aussehen">${[['dunkel', '☾ Dunkel'], ['hell', '☀ Hell'], ['auto', '◐ Auto']].map(([k, n]) => `<button data-thema="${k}" aria-pressed="${thema === k}">${n}</button>`).join('')}</div>`;
 
@@ -303,11 +305,11 @@ document.addEventListener('input', e => { if (e.target.id === 'such') { suchen(e
 document.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
   if (d.geh) geh(d.geh); else if (d.schritt) schrittGeh?.(+d.schritt); else if (d.art) { lexArt = d.art; LEXIKON(); }
-  else if (d.thema) { thema = d.thema; merke('thema', thema); faerbeSeite(); document.querySelectorAll('[data-thema]').forEach(x => x.setAttribute('aria-pressed', x.dataset.thema === thema)); }
+  else if (d.thema) themaWaehlen(d.thema);
   else if (d.schicht) zeig3d({ schicht: d.schicht }); else if (d.koerper) { if (d.koerper !== koerper) { koerper = wahl = d.koerper; if (/^#(b|z|x|bereich|tour)-/.test(location.hash) && !/^#tour/.test(location.hash)) seite(); else zeig3d({ schicht: aktSchicht }); } }
   else if (d.seite) { blickHinten = d.seite === 'hinten'; zeigFoto(); }
   else if (d.blick === 'dreh') { blickHinten = !blickHinten; foto.hidden ? S?.wende() : zeigFoto(); } else if (d.blick === 'ganz') { blickHinten = false; if (foto.hidden) S?.ganz(.28); else { zeigFoto(); zoomen(1, 0, 0); } } else if (d.blick === 'gross') { const an = 'gross' in app.dataset; if (an) delete app.dataset.gross; else app.dataset.gross = ''; }
-  else if (d.blick === 'thema') { thema = root.classList.contains('hell') ? 'dunkel' : 'hell'; merke('thema', thema); faerbeSeite(); document.querySelectorAll('[data-thema]').forEach(x => x.setAttribute('aria-pressed', x.dataset.thema === thema)); }
+  else if (d.blick === 'thema') themaWaehlen(root.classList.contains('hell') ? 'dunkel' : 'hell');
 });
 addEventListener('hashchange', () => seite());
 $('#blick').innerHTML = [['dreh', 'Andere Seite zeigen', 'dreh'], ['ganz', 'Ganzen Körper zeigen', 'ganz'], ['gross', 'Körper größer oder kleiner', 'gross'], ['thema', 'Hell oder dunkel', 'mond']].map(([k, n, i]) => `<button data-blick="${k}"${k === 'gross' ? ' id="gross"' : ''} aria-label="${n}" title="${n}">${ico(i)}</button>`).join('');

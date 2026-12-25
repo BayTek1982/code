@@ -123,3 +123,11 @@ input[type=range]{width:100%;accent-color:var(--akz);height:44px;margin:0}
  #kopf{padding-inline:14px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Kompass-Standard: 🎨 ersetzt den Mond-Knopf */
+#blick:has(#kfKnopf) [data-blick=thema]{display:none}
+#blick #kfKnopf{width:46px;height:46px;margin:0;padding:0;border:0;border-radius:50%;background:#0a1219b8;font-size:20px}
+#kopf .kz-zurueck{min-height:38px;background:#0a1219cc;border-color:#ffffff30;margin:0}
+#kopf .kz-zurueck+b{flex:1}
+@media(max-width:380px){#kopf{gap:8px}#kopf b{font-size:15px}#kopf #geschlecht button{padding:0 11px}}
+@media(max-width:380px){#kopf .kz-zurueck+b{visibility:hidden}}

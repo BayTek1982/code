@@ -16,6 +16,7 @@ Zuletzt bearbeitet: 25.12.2026
 - Geprüft in 320, 390, 700 und 1280 px: alle neuen Seiten und die 9 neuen Lektionen ohne Fehler. Ton des Takts nicht angehört.
 
 ## Entschieden (mit Grund)
+- Kompass-Standard (`kompass-farben.js`, `kompass-start.js`, `vorschau.jpg`) kam aus einer anderen Sitzung direkt ins Repo `mensch` und ist hier übernommen. Vor jedem Hochladen dort `git fetch` und fremde Änderungen zusammenführen.
 - Die App beginnt immer mit der Frau, auch wenn zuletzt der Mann gewählt war (Wunsch von Tekin).
 - Adresse mensch.kompassapps.de. Unter koerper.kompassapps.de (Repo `koerper`) liegt die ältere „Bayazit Körper-Schule“ mit 29 Lektionen. Sie bleibt, nicht überschreiben (Wunsch von Tekin).
 - Erst Webseite, App Store später (Wunsch von Tekin).
