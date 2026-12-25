@@ -12,6 +12,7 @@ Zuletzt bearbeitet: 25.12.2026
 - Hell, Dunkel, Auto. Getestet in 390, 700, 1100 und 1280 px Breite (Chromium); alle 777 Text-Seiten ohne Fehler.
 
 ## Entschieden (mit Grund)
+- Die App beginnt immer mit der Frau, auch wenn zuletzt der Mann gewählt war (Wunsch von Tekin).
 - Adresse mensch.kompassapps.de. Unter koerper.kompassapps.de (Repo `koerper`) liegt die ältere „Bayazit Körper-Schule“ mit 29 Lektionen. Sie bleibt, nicht überschreiben (Wunsch von Tekin).
 - Erst Webseite, App Store später (Wunsch von Tekin).
 - Außen nur Fotos, KEIN 3D: Tekin fand die 3D-Person erschreckend (25.12.). Nicht wieder einbauen. Reste (`person/`, `werkzeug/person-*`, `augen-malen.py`) sind außer `person-frau.glb` (durchsichtige Hülle der Frau) unbenutzt.

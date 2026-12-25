@@ -38,7 +38,7 @@ function finde(liste, text) {
 }
 
 // ---- 3D ----
-let S = null, koerper = lies('koerper', 'mann'), wahlNr = 0, bereit = null, blickHinten = false;
+let S = null, koerper = 'frau', wahl = koerper /* die App beginnt immer mit der Frau */, wahlNr = 0, bereit = null, blickHinten = false;
 const NAMEN = { skin: ['Haut', '#d9a180'], muscles: ['Muskeln', '#c04a42'], skeleton: ['Knochen', '#efe6d0'], organs: ['Organe', '#d98579'], vessels: ['Adern', '#e0353b'], nerves: ['Nerven', '#f0cb52'] };
 const lade = p => { if (still && aktSchicht === 'skin') return; const u = $('#laden u'); if (!u) return; u.style.width = p * 100 + '%'; $('#laden').classList.toggle('weg', p >= 1); };
 const sag = t => { $('#hinweis').textContent = t; $('#hinweis').hidden = !t; };
@@ -53,6 +53,7 @@ let vor = null, still = false;
 function vorladen() { if (vor || navigator.connection?.saveData) return; vor = new Promise(r => setTimeout(r, 1200)).then(async () => { await bereit; if (!S || S.akt) return; still = true; try { await S.koerper(koerper); if (S.akt === koerper) await S.schicht('skeleton'); } catch { /* wird beim Antippen erneut versucht */ } still = false; }); }
 /** 3D passend zur Seite: {teil,rot} · {nrsVon:Lexikon-id} · {schicht} */
 async function zeig3d(was = {}) {
+  if (koerper !== wahl) { koerper = wahl; schichtKnoepfe(aktSchicht); } // nach einem Teil, das es nur beim anderen gibt, zurück zur Auswahl
   const nr = ++wahlNr, haut = !was.teil && !was.lexikon && (was.schicht || 'skin') === 'skin';
   if (haut) { aktSchicht = 'skin'; schichtKnoepfe('skin'); sag(''); await zeigPerson(nr); return; }
   aktSchicht = was.schicht || ''; fotoWeg(); await bereit; S?.ohnePerson(); await vor; if (!S || nr !== wahlNr) return;
@@ -250,7 +251,7 @@ document.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
   if (d.geh) geh(d.geh); else if (d.schritt) schrittGeh?.(+d.schritt); else if (d.art) { lexArt = d.art; LEXIKON(); }
   else if (d.thema) { thema = d.thema; merke('thema', thema); faerbeSeite(); document.querySelectorAll('[data-thema]').forEach(x => x.setAttribute('aria-pressed', x.dataset.thema === thema)); }
-  else if (d.schicht) zeig3d({ schicht: d.schicht }); else if (d.koerper) { if (d.koerper !== koerper) { koerper = d.koerper; merke('koerper', koerper); if (/^#(b|z|x|bereich|tour)-/.test(location.hash) && !/^#tour/.test(location.hash)) seite(); else zeig3d({ schicht: aktSchicht }); } }
+  else if (d.schicht) zeig3d({ schicht: d.schicht }); else if (d.koerper) { if (d.koerper !== koerper) { koerper = wahl = d.koerper; if (/^#(b|z|x|bereich|tour)-/.test(location.hash) && !/^#tour/.test(location.hash)) seite(); else zeig3d({ schicht: aktSchicht }); } }
   else if (d.seite) { blickHinten = d.seite === 'hinten'; zeigFoto(); }
   else if (d.blick === 'dreh') { blickHinten = !blickHinten; foto.hidden ? S?.wende() : zeigFoto(); } else if (d.blick === 'ganz') { blickHinten = false; if (foto.hidden) S?.ganz(.28); else { zeigFoto(); zoomen(1, 0, 0); } } else if (d.blick === 'gross') { const an = 'gross' in app.dataset; if (an) delete app.dataset.gross; else app.dataset.gross = ''; }
   else if (d.blick === 'thema') { thema = root.classList.contains('hell') ? 'dunkel' : 'hell'; merke('thema', thema); faerbeSeite(); document.querySelectorAll('[data-thema]').forEach(x => x.setAttribute('aria-pressed', x.dataset.thema === thema)); }
