@@ -15,6 +15,11 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 #nav button:last-child{margin-top:auto}
 #buehne{grid-area:b;position:relative;overflow:hidden;background:radial-gradient(120% 75% at 50% 32%,#22384a 0,#12202c 45%,#0a1118 100%);color:#eaf0f4}
 #leinwand,#film{position:absolute;inset:0;width:100%;height:100%}
+#foto{position:absolute;inset:0;overflow:hidden;touch-action:none;cursor:pointer}
+#foto img{position:absolute;left:50%;top:4%;height:92%;width:auto;aspect-ratio:4/9;translate:-50% 0;transform-origin:50% 50%;user-select:none;-webkit-user-drag:none;filter:drop-shadow(0 18px 22px #0007)}
+#foto i{position:absolute;width:44px;height:44px;margin:-22px;border-radius:50%;border:3px solid #ff6a5b;background:#ff6a5b55;opacity:0;pointer-events:none}
+#foto i.an{animation:tipp .45s ease-out}
+@keyframes tipp{0%{opacity:1;scale:.3}100%{opacity:0;scale:1.5}}
 #kopf{position:absolute;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:max(14px,env(safe-area-inset-top)) 16px 0;pointer-events:none}
 #kopf b{font-size:17px;font-weight:800;letter-spacing:-.01em}
 #kopf>*{pointer-events:auto}
@@ -32,7 +37,7 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 #blick button{width:46px;height:46px;border-radius:50%;background:#0a1219b8;color:#dbe6ee;display:grid;place-items:center}
 #hinweis{position:absolute;left:50%;bottom:16px;transform:translateX(-50%);margin:0;background:#0a1219d9;color:#eaf0f4;border-radius:999px;padding:8px 18px;font-size:14px;font-weight:600;width:max-content;max-width:calc(100% - 32px);text-align:center;pointer-events:none}
 #laden{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:220px;text-align:center;font-size:14px;font-weight:600;background:#0a1219e6;border-radius:16px;padding:16px 18px;transition:opacity .3s}
-[data-film] #laden{display:none}#laden.weg{opacity:0;pointer-events:none}
+#foto:not([hidden])~#laden,[data-film] #laden{display:none}#laden.weg{opacity:0;pointer-events:none}
 #laden i{display:block;height:6px;background:#ffffff26;border-radius:9px;margin-top:10px;overflow:hidden}
 #laden u{display:block;height:100%;width:0;background:#2bd0bd;border-radius:9px}
 #tafel{grid-area:t;background:var(--tafel);border-left:1px solid var(--linie);overflow-y:auto;overscroll-behavior:contain;padding:26px 26px 60px;outline:none}
@@ -96,11 +101,11 @@ input[type=range]{width:100%;accent-color:var(--akz);height:44px;margin:0}
 #blick #gross{display:none}
 @media(max-width:899px){
  #app{grid-template:"b" var(--bh,46%) "t" minmax(0,1fr) "n" auto/minmax(0,1fr)}
- #app[data-gross]{--bh:64%}
+ #app[data-heim]{--bh:58%}#app[data-gross]{--bh:76%}
  #nav{flex-direction:row;border:0;border-top:1px solid var(--linie);padding:4px 6px max(4px,env(safe-area-inset-bottom));gap:0}
  #nav button{flex:1;padding:6px 0;min-height:54px;gap:1px;border-radius:12px;font-size:13px;letter-spacing:-.02em}#nav button:last-child{margin:0}#nav button[aria-current=page]{background:none}
  #tafel{border:0;border-radius:22px 22px 0 0;margin-top:-20px;position:relative;z-index:2;padding:22px 18px 40px}
- #leinwand{inset:0 0 72px;height:auto}#film{inset:58px 0 22px;height:calc(100% - 80px)}
+ #leinwand{inset:0 0 72px;height:auto}#foto{inset:0 0 72px}#foto img{top:12px;height:calc(100% - 14px)}#film{inset:58px 0 22px;height:calc(100% - 80px)}
  #hinweis{bottom:80px;padding:6px 14px;max-width:calc(100% - 124px);border-radius:16px;line-height:1.3}
  #schichten{inset:auto 8px 26px;top:auto;transform:none;grid-template-columns:repeat(6,auto);justify-content:space-between;gap:0;padding:2px}#schichten button{min-height:44px;font-size:13px;padding:0 7px;justify-content:center;letter-spacing:-.01em}#schichten button::before{display:none}
  #blick{right:8px;gap:6px;top:calc(50% - 4px)}#blick button{width:44px;height:44px}#blick #gross{display:grid}

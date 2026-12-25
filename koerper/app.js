@@ -1,6 +1,6 @@
 // Kompass Körper: Oberfläche. Seiten über #name, Inhalt aus daten/*.json, 3D aus koerper3d.js
 import { buehne } from './koerper3d.js';
-import { BEREICHE, ZONEN, RUNDGAENGE, LEKTION } from './inhalte.js';
+import { BEREICHE, ZONEN, FOTO, HOEHEN, RUNDGAENGE, LEKTION } from './inhalte.js';
 import { FRAGEN } from './fragen.js';
 import { male } from './film.js';
 
@@ -39,17 +39,22 @@ function finde(liste, text) {
 // ---- 3D ----
 let S = null, koerper = lies('koerper', 'mann'), wahlNr = 0, bereit = null, blickHinten = false;
 const NAMEN = { skin: ['Haut', '#d9a180'], muscles: ['Muskeln', '#c04a42'], skeleton: ['Knochen', '#efe6d0'], organs: ['Organe', '#d98579'], vessels: ['Adern', '#e0353b'], nerves: ['Nerven', '#f0cb52'] };
-const lade = p => { $('#laden u').style.width = p * 100 + '%'; $('#laden').classList.toggle('weg', p >= 1); };
+const lade = p => { if (still && foto.hidden === false) return; const u = $('#laden u'); if (!u) return; u.style.width = p * 100 + '%'; $('#laden').classList.toggle('weg', p >= 1); };
 const sag = t => { $('#hinweis').textContent = t; $('#hinweis').hidden = !t; };
 const kaputt = e => { console.error(e); $('#laden').classList.remove('weg'); $('#laden').innerHTML = '<span>Der 3D-Körper konnte nicht geladen werden. Die Texte funktionieren trotzdem.</span>'; };
 function schichtKnoepfe(akt) {
   $('#schichten').innerHTML = Object.entries(NAMEN).map(([k, [n, f]]) => `<button data-schicht="${k}" style="--f:${f}" aria-pressed="${k === akt}">${n}</button>`).join('');
   $('#geschlecht').innerHTML = [['mann', 'Mann'], ['frau', 'Frau']].map(([k, n]) => `<button data-koerper="${k}" aria-pressed="${k === koerper}">${n}</button>`).join('');
 }
-const hinweisZu = s => s === 'skin' ? 'Tippe auf eine Stelle' : 'Tippe ein Teil an';
+const hinweisZu = () => 'Tippe ein Teil an';
+// Knochen still vorladen, damit das Antippen schnell reagiert
+let vor = null, still = false;
+function vorladen() { if (vor || navigator.connection?.saveData) return; vor = new Promise(r => setTimeout(r, 1200)).then(async () => { await bereit; if (!S || S.akt) return; still = true; try { await S.koerper(koerper); await S.schicht('skeleton'); } catch { /* wird beim Antippen erneut versucht */ } still = false; }); }
 /** 3D passend zur Seite: {teil,rot} · {nrsVon:Lexikon-id} · {schicht} */
 async function zeig3d(was = {}) {
-  const nr = ++wahlNr; await bereit; if (!S || nr !== wahlNr) return;
+  const nr = ++wahlNr, haut = !was.teil && !was.lexikon && (was.schicht || 'skin') === 'skin';
+  if (haut) { aktSchicht = 'skin'; schichtKnoepfe('skin'); sag(''); zeigFoto(); vorladen(); return; }
+  fotoWeg(); await bereit; await vor; if (!S || nr !== wahlNr) return; aktSchicht = was.schicht || '';
   try {
     if (S.akt !== koerper) { schichtKnoepfe(S.schichtName); await S.koerper(koerper); if (nr !== wahlNr) return; }
     if (was.teil) {
@@ -67,10 +72,32 @@ async function zeig3d(was = {}) {
   } catch (e) { if (nr === wahlNr) kaputt(e); }
 }
 const teileZu = id => { const a = []; S?.teile.forEach((x, i) => { if (x[5] === id) a.push(i); }); return a; };
-function zoneBei([x, y, z]) { const m = koerper === 'frau' ? 1.074 : 1; let best = null, d = 9; for (const [k, [, , ps]] of Object.entries(ZONEN)) for (const p of ps) { const e = Math.hypot(Math.abs(x) * m - p[0], y * m - p[1], (z - p[2]) * .8); if (e < d) { d = e; best = k; } } return best; }
+// Fotos von Mann und Frau: antippen, umdrehen, mit zwei Fingern vergrößern
+const foto = $('#foto'), bild = $('#foto img'); let zoom = [1, 0, 0], aktSchicht = 'skin';
+const FN = { mann: 'Mann', frau: 'Frau' };
+function zoomen(z, x, y) { z = Math.min(5, Math.max(1, z)); const w = bild.offsetWidth * (z - 1) / 2 + 40 * (z > 1), h = bild.offsetHeight * (z - 1) / 2 + 40 * (z > 1); zoom = [z, Math.max(-w, Math.min(w, x)), Math.max(-h, Math.min(h, y))]; bild.style.transform = `translate(${zoom[1]}px,${zoom[2]}px) scale(${z})`; }
+function zeigFoto() {
+  const seite = blickHinten ? 'hinten' : 'vorn', u = `bilder/${koerper}-${seite}.webp`; foto.hidden = false; $('#leinwand').style.visibility = 'hidden';
+  if (bild.getAttribute('src') !== u) { bild.src = u; bild.alt = `${FN[koerper]} von ${seite}. Tippe auf eine Stelle.`; zoomen(1, 0, 0); }
+}
+bild.addEventListener('load', () => { if (!foto.hidden) lade(1); });
+const fotoWeg = () => { foto.hidden = true; $('#leinwand').style.visibility = ''; };
+function zoneAufFoto(cx, cy) {
+  const r = bild.getBoundingClientRect(), fx = (cx - r.left) / r.width, fy = (cy - r.top) / r.height, x = 50 + fx * 500 - 300; let y = 25 + fy * 1125, best = null, d = 60;
+  if (koerper === 'frau' && Math.abs(x) < 105) { const i = Math.max(1, HOEHEN.findIndex(h => h[0] >= y)), [a, b] = [HOEHEN[i - 1], HOEHEN[i]]; y = a[1] + (y - a[0]) / (b[0] - a[0]) * (b[1] - a[1]); }
+  for (const [k, ps] of Object.entries(FOTO[blickHinten ? 'hinten' : 'vorn'])) for (const p of ps) { const e = Math.hypot((p[2] ? x : Math.abs(x)) - p[0], y - p[1]); if (e < d) { d = e; best = k; } } return best;
+}
+{ const f = new Map(); let ab = null, start = null;
+  const mitte = () => { const a = [...f.values()], n = a.length; return [a.reduce((s, p) => s + p[0], 0) / n, a.reduce((s, p) => s + p[1], 0) / n, n > 1 ? Math.hypot(a[0][0] - a[1][0], a[0][1] - a[1][1]) : 0]; };
+  const neu = () => { start = f.size ? { m: mitte(), z: [...zoom] } : null; };
+  foto.addEventListener('pointerdown', e => { foto.setPointerCapture(e.pointerId); f.set(e.pointerId, [e.clientX, e.clientY]); ab = f.size === 1 ? [e.clientX, e.clientY, performance.now()] : null; neu(); });
+  foto.addEventListener('pointermove', e => { if (!f.has(e.pointerId)) return; f.set(e.pointerId, [e.clientX, e.clientY]); const m = mitte(), s = start, z = s.m[2] && m[2] ? s.z[0] * m[2] / s.m[2] : s.z[0], q = foto.getBoundingClientRect(), k = Math.min(5, Math.max(1, z)) / s.z[0], ox = bild.offsetLeft, oy = bild.offsetTop + bild.offsetHeight / 2, px = s.m[0] - q.left - ox - s.z[1], py = s.m[1] - q.top - oy - s.z[2]; zoomen(z, m[0] - q.left - ox - px * k, m[1] - q.top - oy - py * k); });
+  const auf = e => { const t = ab; f.delete(e.pointerId); neu(); if (e.type !== 'pointerup' || !t || f.size || Math.hypot(e.clientX - t[0], e.clientY - t[1]) > 9 || performance.now() - t[2] > 600) return; ab = null; const z = zoneAufFoto(e.clientX, e.clientY); if (!z) return; const q = foto.getBoundingClientRect(), i = $('#foto i'); i.style.left = e.clientX - q.left + 'px'; i.style.top = e.clientY - q.top + 'px'; i.classList.remove('an'); void i.offsetWidth; i.classList.add('an'); setTimeout(() => geh('z-' + z), 260); };
+  foto.addEventListener('pointerup', auf); foto.addEventListener('pointercancel', auf);
+  foto.addEventListener('wheel', e => { e.preventDefault(); const q = foto.getBoundingClientRect(), n = Math.min(5, Math.max(1, zoom[0] * Math.exp(-e.deltaY * .002))), k = n / zoom[0], ox = bild.offsetLeft, oy = bild.offsetTop + bild.offsetHeight / 2, x = e.clientX - q.left - ox, y = e.clientY - q.top - oy; zoomen(n, x - (x - zoom[1]) * k, y - (y - zoom[2]) * k); }, { passive: false });
+}
 function getippt(t) {
   if (!t) return;
-  if (t.schicht === 'skin') return geh('z-' + zoneBei(t.punkt));
   const [key, , seite, name, latein, lex] = t.teil; if (lex && idL[lex]) return geh('x-' + lex);
   const nrs = []; S.teile.forEach((x, i) => { if (x[0] === key) nrs.push(i); }); S.zeige(nrs, { rand: 1.8, mind: .22 }); sag(name);
   schreib(`${zurueck('koerper', 'Körper')}<h1>${esc(name)}</h1>${latein ? `<p class="fach" lang="la">${esc(latein)}</p>` : ''}<p>Zu diesem Teil gibt es noch keinen eigenen Lexikon-Eintrag.</p>${beschwerdenZuTeilen([key])}`);
@@ -159,7 +186,7 @@ function LEKTIONSSEITE() {
   const n = LEKTION.schritte.length, c = $('#film'), ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches; letzteListe = ['lektion-adern', LEKTION.name];
   let zeit = ruhig ? .9 : 0, uhr = 0, laeuft = !ruhig, tempo = 1, alt = -1, vor = 0; wahlNr++;
   schreib(`<div class="oben">${zurueck('lernen', 'Lernen')}<p class="fach">${LEKTION.name}</p></div><div id="leiste"></div><div class="regler"><button class="rund" id="spiel"></button><input type="range" id="zeit" min="0" max="${n}" step="0.01" aria-label="Stelle in der Lektion"><button class="knopf b" id="tempo" aria-label="Geschwindigkeit">1×</button></div><div class="schritt" id="text" aria-live="polite"></div><div class="reihe" id="gehen"></div><h2>Mehr dazu</h2>${bListe(['arteriosklerose', 'herzinfarkt', 'schaufensterkrankheit', 'cholesterin', 'bluthochdruck'].map(k => idB[k]).filter(Boolean))}${RAT}`, LEKTION.name);
-  app.dataset.film = ''; $('#leinwand').hidden = $('#schichten').hidden = $('#blick').hidden = $('#geschlecht').hidden = true; c.hidden = false; sag('');
+  app.dataset.film = ''; fotoWeg(); $('#leinwand').hidden = $('#schichten').hidden = $('#blick').hidden = $('#geschlecht').hidden = true; c.hidden = false; sag('');
   const knopf = () => { $('#spiel').innerHTML = ico(laeuft ? 'pause' : 'spiel'); $('#spiel').setAttribute('aria-label', laeuft ? 'Pause' : 'Abspielen'); };
   const zeichne = () => { const w = c.clientWidth, h = c.clientHeight, d = Math.min(2, devicePixelRatio || 1); if (!w) return; if (c.width !== Math.round(w * d) || c.height !== Math.round(h * d)) { c.width = Math.round(w * d); c.height = Math.round(h * d); } c.getContext('2d').setTransform(d, 0, 0, d, 0, 0); male(c, w, h, zeit, uhr); };
   const texte = () => { const i = Math.min(n - 1, Math.floor(zeit)); $('#zeit').value = zeit; if (i === alt) return; alt = i; const [t, x] = LEKTION.schritte[i]; $('#leiste').innerHTML = leiste(n, i); $('#text').innerHTML = `<h2>${t}</h2><p>${x}</p>`; $('#gehen').innerHTML = (i ? `<button class="knopf b" data-schritt="${i - 1}">Zurück</button>` : '') + (i < n - 1 ? `<button class="knopf" data-schritt="${i + 1}">Weiter</button>` : '<button class="knopf" data-geh="quiz">Zum Quiz</button>'); if (i === n - 1) fertig('adern'); };
@@ -190,7 +217,7 @@ function MEHR() {
   <h2>Bitte beachten</h2><p>Diese App erklärt, wie der Körper funktioniert und woher Beschwerden kommen. Sie ist kein Medizinprodukt. Sie stellt keine Diagnose und ersetzt keine ärztliche Untersuchung.</p><p>Bei starken, plötzlichen oder unklaren Beschwerden: Arzt fragen. In Deutschland hilft außerhalb der Sprechzeiten die <a href="tel:116117">116 117</a>, im Notfall die <a href="tel:112">112</a>.</p>
   <h2>Woher die Texte kommen</h2><p>Die ${B.length} Beschwerden wurden mit KI aus öffentlich zugänglichen Quellen zusammengestellt, etwa gesundheitsinformation.de, gesund.bund.de und medizinischen Leitlinien. Ausgewertet wurden Suchauszüge, nicht immer die ganzen Seiten. Warnzeichen und Angaben zur Häufigkeit beruhen teils auf allgemeinem medizinischem Wissen. <b>Eine ärztliche Prüfung steht noch aus.</b> Die Quellen stehen bei jedem Eintrag.</p>
   <details><summary>Quellen des Lexikons (${LQ.length})</summary>${quellenListe(LQ)}</details>
-  <h2>3D-Körper</h2><p class="klein"><b>Mann:</b> Z-Anatomy, aufbereitet von svitylo-3d-anatomy-data, Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>. Haut: BodyParts3D © The Database Center for Life Science, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, aus open-anatomy-3d. Beides angepasst: ausgewählt, eingefärbt, deutsch benannt, bekleidet.</p><p class="klein"><b>Frau:</b> open-anatomy-3d (CC BY 4.0) aus BodyParts3D, Human Reference Atlas (HuBMAP, CC BY 4.0) und MakeHuman (CC0). Muskeln, Knochen und Adern stammen aus einem männlichen Datensatz und wurden angepasst.</p><p class="klein">Die angepassten Modelle stehen unter denselben Lizenzen. 3D-Technik: three.js (MIT).</p>
+  <h2>Bilder und 3D-Körper</h2><p class="klein"><b>Fotos von Mann und Frau:</b> mit der KI von Canva erzeugt. Es sind keine echten Personen.</p><p class="klein"><b>Mann:</b> Z-Anatomy, aufbereitet von svitylo-3d-anatomy-data, Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>. Haut: BodyParts3D © The Database Center for Life Science, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, aus open-anatomy-3d. Beides angepasst: ausgewählt, eingefärbt, deutsch benannt, bekleidet.</p><p class="klein"><b>Frau:</b> open-anatomy-3d (CC BY 4.0) aus BodyParts3D, Human Reference Atlas (HuBMAP, CC BY 4.0) und MakeHuman (CC0). Muskeln, Knochen und Adern stammen aus einem männlichen Datensatz und wurden angepasst.</p><p class="klein">Die angepassten Modelle stehen unter denselben Lizenzen. 3D-Technik: three.js (MIT).</p>
   <h2>Deine Daten</h2><p>Aussehen, Fortschritt und letzte Suche bleiben nur auf deinem Gerät.</p><button class="knopf b" id="leeren">Fortschritt löschen</button>`, 'Mehr');
   $('#leeren').onclick = e => { for (const k of ['fertig', 'rekord', 'such']) merke(k, null); e.target.textContent = 'Gelöscht'; }; zeig3d();
 }
@@ -199,7 +226,7 @@ function MEHR() {
 let seitenNr = 0;
 const NAV = [['koerper', 'Körper'], ['suche', 'Suchen'], ['lernen', 'Lernen'], ['lexikon', 'Lexikon'], ['mehr', 'Mehr']];
 async function seite() {
-  const h = decodeURIComponent(location.hash.slice(1)) || 'koerper', nr = ++seitenNr; filmAus(); await datenDa; if (nr !== seitenNr) return;
+  const h = decodeURIComponent(location.hash.slice(1)) || 'koerper', nr = ++seitenNr; app.toggleAttribute('data-heim', h === 'koerper'); filmAus(); await datenDa; if (nr !== seitenNr) return;
   const [a] = h.split('-'), rest = h.slice(a.length + 1), tab = { z: 'koerper', b: 'suche', bereich: 'suche', x: 'lexikon', tour: 'lernen', lektion: 'lernen', quiz: 'lernen' }[a] || a;
   $('#nav').innerHTML = NAV.map(([k, n]) => `<button data-geh="${k}"${k === tab ? ' aria-current="page"' : ''}>${ico(k)}${n}</button>`).join('');
   ({ suche: () => SUCHE(), bereich: () => SUCHE(BEREICHE[rest] ? rest : ''), z: () => ZONE(rest), b: () => BESCHWERDE(rest), lexikon: LEXIKON, x: () => EINTRAG(rest), lernen: LERNEN, tour: () => TOUR(rest), lektion: LEKTIONSSEITE, quiz: QUIZ, mehr: MEHR }[a] || START)();
@@ -214,8 +241,8 @@ document.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
   if (d.geh) geh(d.geh); else if (d.schritt) schrittGeh?.(+d.schritt); else if (d.art) { lexArt = d.art; LEXIKON(); }
   else if (d.thema) { thema = d.thema; merke('thema', thema); faerbeSeite(); document.querySelectorAll('[data-thema]').forEach(x => x.setAttribute('aria-pressed', x.dataset.thema === thema)); }
-  else if (d.schicht) zeig3d({ schicht: d.schicht }); else if (d.koerper) { if (d.koerper !== koerper) { koerper = d.koerper; merke('koerper', koerper); if (/^#(b|z|x|bereich|tour)-/.test(location.hash) && !/^#tour/.test(location.hash)) seite(); else zeig3d({ schicht: S?.schichtName }); } }
-  else if (d.blick === 'dreh') { blickHinten = !blickHinten; S?.wende(); } else if (d.blick === 'ganz') { blickHinten = false; S?.ganz(.28); } else if (d.blick === 'gross') { const an = 'gross' in app.dataset; if (an) delete app.dataset.gross; else app.dataset.gross = ''; }
+  else if (d.schicht) zeig3d({ schicht: d.schicht }); else if (d.koerper) { if (d.koerper !== koerper) { koerper = d.koerper; merke('koerper', koerper); if (/^#(b|z|x|bereich|tour)-/.test(location.hash) && !/^#tour/.test(location.hash)) seite(); else zeig3d({ schicht: aktSchicht }); } }
+  else if (d.blick === 'dreh') { blickHinten = !blickHinten; foto.hidden ? S?.wende() : zeigFoto(); } else if (d.blick === 'ganz') { blickHinten = false; if (foto.hidden) S?.ganz(.28); else { zeigFoto(); zoomen(1, 0, 0); } } else if (d.blick === 'gross') { const an = 'gross' in app.dataset; if (an) delete app.dataset.gross; else app.dataset.gross = ''; }
   else if (d.blick === 'thema') { thema = root.classList.contains('hell') ? 'dunkel' : 'hell'; merke('thema', thema); faerbeSeite(); document.querySelectorAll('[data-thema]').forEach(x => x.setAttribute('aria-pressed', x.dataset.thema === thema)); }
 });
 addEventListener('hashchange', () => seite());
