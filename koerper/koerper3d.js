@@ -191,7 +191,7 @@ export function buehne(el, { tippen, fortschritt } = {}) {
     if (sofort || ruhig) { st.target.copy(ziel); kamera.position.copy(ziel).add(pb); flug = null; } else flug = { t: 0, a: st.target.clone(), b: ziel.clone(), pa: kamera.position.clone().sub(st.target), pb };
     neu();
   }
-  const ganz = (winkel = 0, sofort) => fliege(new T.Vector3(0, hoehe() / 2, .02), passend(hoehe() * 1.1, .74), winkel, sofort);
+  const ganz = (winkel = 0, sofort) => fliege(new T.Vector3(0, hoehe() / 2, .02), passend(hoehe() * 1.05, .74), winkel, sofort);
   /** Strukturen finden: „fein“ für alle Teile, „grob“ nur für die eigenen Organe der Frau */
   function finde({ fein, grob }, seite) {
     if (!akt) return []; const f = fein && new RegExp('^(?:' + fein + ')$'), g = grob && new RegExp('^(?:' + grob + ')$'), re = { test: (k, x) => (f && f.test(k)) || (x[6] && g && g.test(k)) }; if (!f && !g) return [];

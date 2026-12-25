@@ -11,7 +11,7 @@ const $ = s => document.querySelector(s), root = document.documentElement, tafel
 const esc = t => String(t ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const lies = (k, d) => { try { return JSON.parse(localStorage.getItem('kk-' + k)) ?? d; } catch { return d; } };
 const merke = (k, w) => { try { localStorage.setItem('kk-' + k, JSON.stringify(w)); } catch { /* ohne Speicher geht es auch */ } };
-const P = { koerper: 'M12 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4M5 9.5l7 1 7-1M12 10.5V15M12 15l-3 6M12 15l3 6', suche: 'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14M16 16l5 5', lernen: 'M4 5h6a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h6z', lexikon: 'M5 6h14M5 12h14M5 18h9', mehr: 'M5 12h.01M12 12h.01M19 12h.01', weiter: 'M9 5l7 7-7 7', zurueck: 'M15 5l-7 7 7 7', dreh: 'M4 12a8 8 0 0 1 14-5l2 2M20 4v5h-5M20 12a8 8 0 0 1-14 5l-2-2M4 20v-5h5', ganz: 'M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5', gross: 'M12 4v16M8 8l4-4 4 4M8 16l4 4 4-4', spiel: 'M8 5l11 7-11 7z', pause: 'M8 5v14M16 5v14', mond: 'M20 14A8 8 0 1 1 10 4a6.5 6.5 0 0 0 10 10' };
+const P = { runter: 'M5 9l7 7 7-7', hoch: 'M5 15l7-7 7 7', koerper: 'M12 3a2 2 0 1 0 0 4 2 2 0 0 0 0-4M5 9.5l7 1 7-1M12 10.5V15M12 15l-3 6M12 15l3 6', suche: 'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14M16 16l5 5', lernen: 'M4 5h6a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h6z', lexikon: 'M5 6h14M5 12h14M5 18h9', mehr: 'M5 12h.01M12 12h.01M19 12h.01', weiter: 'M9 5l7 7-7 7', zurueck: 'M15 5l-7 7 7 7', dreh: 'M4 12a8 8 0 0 1 14-5l2 2M20 4v5h-5M20 12a8 8 0 0 1-14 5l-2-2M4 20v-5h5', ganz: 'M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5', gross: 'M12 4v16M8 8l4-4 4 4M8 16l4 4 4-4', spiel: 'M8 5l11 7-11 7z', pause: 'M8 5v14M16 5v14', mond: 'M20 14A8 8 0 1 1 10 4a6.5 6.5 0 0 0 10 10' };
 const ico = n => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="${P[n]}"/></svg>`;
 
 // ---- Aussehen ----
@@ -139,17 +139,18 @@ const geh = z => { if (location.hash === '#' + z) seite(); else location.hash = 
 // ---- Seiten ----
 let letzteListe = ['suche', 'Suchen'], mehrZahl = 40;
 const STARTLEK = ['adern', 'bandscheibe', 'schlaganfall', 'bluthochdruck', 'kopfschmerz'];
+const bereichKacheln = (art = '') => `<div class="kacheln ${art}">${Object.entries(BEREICHE).map(([k, n]) => `<button data-geh="bereich-${k}"><img src="bilder/bereich/${k}.webp" alt="" width="540" height="450" loading="lazy" decoding="async"><b>${n}</b>${art ? '' : `<span>${B.filter(x => x.bereich === k).length} Themen</span>`}</button>`).join('')}</div>`;
 const START = () => {
   schreib(`<h1>Wo tut es weh?</h1><p>Tippe am Körper auf eine Stelle oder such nach einer Beschwerde.</p>${suchfeld('Knie, Schnupfen, Kopfweh …')}<div id="treffer"></div>
   <div id="ruhe"><div class="eck"><button class="k-hilfe" data-geh="hilfe"><b>Erste Hilfe</b><span>Schritt für Schritt im Notfall</span></button><button class="k-gesund" data-geh="gesund"><b>Gesund bleiben</b><span>Essen, Bewegung, Übungen, Vorsorge</span></button></div>
   <h2>Animierte Lektionen</h2><div class="eck">${LEKTIONEN.filter(l => STARTLEK.includes(l.id)).map((l, i) => `<button${i ? '' : ' class="gross"'} data-geh="lektion-${l.id}"><b>${l.name}</b><span>${i ? '' : 'Animierte Lektion: '}${i ? l.kurz : 'und ob man sie wieder frei bekommt'}</span></button>`).join('')}</div><button class="knopf b" data-geh="lernen">Alle ${LEKTIONEN.length} Lektionen</button>
-  <h2>Nach Bereich</h2><div class="chips">${Object.entries(BEREICHE).map(([k, n]) => `<button data-geh="bereich-${k}">${n}</button>`).join('')}</div>${RAT}</div>`);
+  <h2>Nach Bereich</h2>${bereichKacheln()}${RAT}</div>`);
   zeig3d();
 };
 function SUCHE(bereich) {
   const l = bereich ? B.filter(x => x.bereich === bereich) : B, q = bereich ? '' : lies('such', '');
   letzteListe = bereich ? ['bereich-' + bereich, BEREICHE[bereich]] : ['suche', 'Suchen'];
-  schreib(`${bereich ? zurueck('suche', 'Alle Bereiche') : ''}<h1>${bereich ? BEREICHE[bereich] : 'Beschwerden und Krankheiten'}</h1>${bereich ? '' : `${suchfeld('Beschwerde oder Körperteil', q)}`}<div id="treffer"></div><div id="ruhe">${bereich ? '' : `<div class="chips">${Object.entries(BEREICHE).map(([k, n]) => `<button data-geh="bereich-${k}">${n}</button>`).join('')}</div>`}<h2>${l.length} Einträge, häufige zuerst</h2><div id="lang"></div></div>`, bereich ? BEREICHE[bereich] : 'Suchen');
+  schreib(`${bereich ? zurueck('suche', 'Alle Bereiche') : ''}<h1>${bereich ? BEREICHE[bereich] : 'Beschwerden und Krankheiten'}</h1>${bereich ? '' : `${suchfeld('Beschwerde oder Körperteil', q)}`}<div id="treffer"></div><div id="ruhe">${bereich ? '' : `${bereichKacheln('klein')}`}<h2>${l.length} Einträge, häufige zuerst</h2><div id="lang"></div></div>`, bereich ? BEREICHE[bereich] : 'Suchen');
   mehrZahl = 40; const f = () => { $('#lang').innerHTML = bListe(l.slice(0, mehrZahl)) + (l.length > mehrZahl ? '<button class="knopf b" id="mehrzeigen">Mehr anzeigen</button>' : ''); $('#mehrzeigen')?.addEventListener('click', () => { mehrZahl += 80; f(); }); }; f();
   if (q) suchen(q); zeig3d(bereich ? { teil: { kopf: 'hirn', hals: 'hws', arm: 'manschette', hand: 'hand', herz: 'herz', lunge: 'lunge', bauch: 'darm', nieren: 'nieren', ruecken: 'wirbel', bein: 'hueftgelenk', knie: 'knie', fuss: 'fuss' }[bereich] } : {});
 }
@@ -293,7 +294,7 @@ async function seite() {
   const h = decodeURIComponent(location.hash.slice(1)) || 'koerper', nr = ++seitenNr; app.toggleAttribute('data-heim', h === 'koerper'); filmAus(); await datenDa; if (nr !== seitenNr) return;
   const [a] = h.split('-'), rest = h.slice(a.length + 1), tab = { z: 'koerper', b: 'suche', bereich: 'suche', x: 'lexikon', tour: 'lernen', lektion: 'lernen', quiz: 'lernen', hilfe: 'lernen', gesund: 'lernen', uebung: 'lernen', uebungen: 'lernen' }[a] || a;
   $('#nav').innerHTML = NAV.map(([k, n]) => `<button data-geh="${k}"${k === tab ? ' aria-current="page"' : ''}>${ico(k)}${n}</button>`).join('');
-  ({ suche: () => SUCHE(), bereich: () => SUCHE(BEREICHE[rest] ? rest : ''), z: () => ZONE(rest), b: () => BESCHWERDE(rest), lexikon: LEXIKON, x: () => EINTRAG(rest), lernen: LERNEN, tour: () => TOUR(rest), lektion: () => LEKTIONSSEITE(rest), quiz: QUIZ, mehr: MEHR, hilfe: () => HILFE(rest), gesund: () => GESUND(rest), uebungen: UEBUNGEN, uebung: () => UEBUNG(rest) }[a] || START)();
+  ({ suche: () => SUCHE(), bereich: () => SUCHE(BEREICHE[rest] ? rest : ''), z: () => ZONE(rest), b: () => BESCHWERDE(rest), lexikon: LEXIKON, x: () => EINTRAG(rest), lernen: LERNEN, tour: () => TOUR(rest), lektion: () => LEKTIONSSEITE(rest), quiz: QUIZ, mehr: MEHR, hilfe: () => HILFE(rest), gesund: () => GESUND(rest), uebungen: UEBUNGEN, uebung: () => UEBUNG(rest) }[a] || START)(); griff();
 }
 function suchen(w) {
   const t = $('#treffer'), r = $('#ruhe'); if (!t) return; r.hidden = !!w.trim(); if (!w.trim()) { t.innerHTML = ''; return; }
@@ -304,14 +305,27 @@ function suchen(w) {
 document.addEventListener('input', e => { if (e.target.id === 'such') { suchen(e.target.value); if (/^#suche/.test(location.hash)) merke('such', e.target.value); } });
 document.addEventListener('click', e => {
   const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
-  if (d.geh) geh(d.geh); else if (d.schritt) schrittGeh?.(+d.schritt); else if (d.art) { lexArt = d.art; LEXIKON(); }
+  if (d.geh) { if (d.geh === 'koerper' && b.closest('#nav') && modus() === 'zu') modusSetzen('normal'); geh(d.geh); } else if (d.schritt) schrittGeh?.(+d.schritt); else if (d.art) { lexArt = d.art; LEXIKON(); }
   else if (d.thema) themaWaehlen(d.thema);
   else if (d.schicht) zeig3d({ schicht: d.schicht }); else if (d.koerper) { if (d.koerper !== koerper) { koerper = wahl = d.koerper; if (/^#(b|z|x|bereich|tour)-/.test(location.hash) && !/^#tour/.test(location.hash)) seite(); else zeig3d({ schicht: aktSchicht }); } }
   else if (d.seite) { blickHinten = d.seite === 'hinten'; zeigFoto(); }
-  else if (d.blick === 'dreh') { blickHinten = !blickHinten; foto.hidden ? S?.wende() : zeigFoto(); } else if (d.blick === 'ganz') { blickHinten = false; if (foto.hidden) S?.ganz(.28); else { zeigFoto(); zoomen(1, 0, 0); } } else if (d.blick === 'gross') { const an = 'gross' in app.dataset; if (an) delete app.dataset.gross; else app.dataset.gross = ''; }
+  else if (d.blick === 'dreh') { blickHinten = !blickHinten; foto.hidden ? S?.wende() : zeigFoto(); } else if (d.blick === 'ganz') { blickHinten = false; if (foto.hidden) S?.ganz(.28); else { zeigFoto(); zoomen(1, 0, 0); } } else if (d.blick === 'gross') modusSetzen(modus() === 'gross' ? 'normal' : 'gross'); else if (d.modus) modusSetzen(d.modus);
   else if (d.blick === 'thema') themaWaehlen(root.classList.contains('hell') ? 'dunkel' : 'hell');
 });
-addEventListener('hashchange', () => seite());
+addEventListener('hashchange', () => { if (modus() === 'gross') modusSetzen('normal'); seite(); });
+// ---- Körper groß, normal oder weg (Handy und Klapp-Handy hochkant) ----
+const MODI = ['zu', 'normal', 'gross'], modus = () => app.dataset.modus || 'normal';
+function griff() {
+  const m = modus(), w = 'film' in app.dataset ? 'Bild' : 'Körper', k = (z, n, i) => `<button data-modus="${z}">${ico(i)}${n}</button>`;
+  $('#griff').innerHTML = (m === 'normal' ? k('gross', w + ' groß', 'runter') : '<span></span>') + '<i></i>' + (m === 'zu' ? k('normal', w + ' zeigen', 'runter') : m === 'gross' ? k('normal', 'Kleiner', 'hoch') : k('zu', 'Nur Text', 'hoch'));
+}
+function modusSetzen(m) {
+  if (m === 'normal') delete app.dataset.modus; else app.dataset.modus = m; griff(); $('#gross').setAttribute('aria-pressed', m === 'gross');
+  if (m !== 'zu') requestAnimationFrame(() => requestAnimationFrame(() => { if (foto.hidden && !('film' in app.dataset) && S && !S.wahl.length) S.ganz(blickHinten ? Math.PI : .28); }));
+}
+{ const g = $('#griff'); let y0 = null; g.addEventListener('pointerdown', e => { y0 = e.clientY; g.setPointerCapture?.(e.pointerId); });
+  g.addEventListener('pointerup', e => { if (y0 === null) return; const d = e.clientY - y0, j = MODI.indexOf(modus()) + Math.sign(d); y0 = null; if (Math.abs(d) > 22) { if (MODI[j]) modusSetzen(MODI[j]); } else document.elementFromPoint(e.clientX, e.clientY)?.closest('#griff button')?.click(); });
+  g.addEventListener('pointercancel', () => { y0 = null; }); }
 $('#blick').innerHTML = [['dreh', 'Andere Seite zeigen', 'dreh'], ['ganz', 'Ganzen Körper zeigen', 'ganz'], ['gross', 'Körper größer oder kleiner', 'gross'], ['thema', 'Hell oder dunkel', 'mond']].map(([k, n, i]) => `<button data-blick="${k}"${k === 'gross' ? ' id="gross"' : ''} aria-label="${n}" title="${n}">${ico(i)}</button>`).join('');
 schichtKnoepfe('skin');
 bereit = (async () => { try { S = buehne($('#leinwand'), { tippen: getippt, fortschritt: lade }); window.kk = S; } catch (e) { kaputt(e); } })();

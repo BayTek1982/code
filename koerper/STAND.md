@@ -15,6 +15,8 @@ Zuletzt bearbeitet: 25.12.2026
 - Seiten dazu in `app.js`: HILFE, GESUND, UEBUNGEN, UEBUNG. Verknüpfung Krankheit → Erste Hilfe/Übung/Thema: `DAZU`.
 - Geprüft in 320, 390, 700 und 1280 px: alle neuen Seiten und die 9 neuen Lektionen ohne Fehler. Ton des Takts nicht angehört.
 
+- NEU 26.12.: Griffleiste zwischen Körper und Text (Handy, Klapp-Handy hochkant): „Körper groß“ / „Nur Text“ / wischen; `data-modus` zu|gross in `app.js` (modusSetzen). Bereiche als Bild-Kacheln wie in Chart Live, Bilder aus dem eigenen 3D-Modell: `bilder/bereich/*.webp`, neu bauen mit `werkzeug/kacheln-*`.
+
 ## Entschieden (mit Grund)
 - Kompass-Standard (`kompass-farben.js`, `kompass-start.js`, `vorschau.jpg`) kam aus einer anderen Sitzung direkt ins Repo `mensch` und ist hier übernommen. Vor jedem Hochladen dort `git fetch` und fremde Änderungen zusammenführen.
 - Die App beginnt immer mit der Frau, auch wenn zuletzt der Mann gewählt war (Wunsch von Tekin).
