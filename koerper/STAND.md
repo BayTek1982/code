@@ -5,6 +5,7 @@ Zuletzt bearbeitet: 25.12.2026
 - 3D-Körper Mann und Frau mit 6 Schichten: Haut, Muskeln, Knochen, Organe, Adern, Nerven. Drehen, zoomen, antippen.
 - 399 Beschwerden und Krankheiten mit Ursachen, Selbsthilfe, Vorbeugung, Arzt-Hinweisen, Quellen. Jede außer Haut- und einigen Ganzkörper-Themen zeigt ihre Stelle in 3D.
 - Haut-Ansicht: Mann und Frau als drehbare 3D-Personen. Die Canva-Fotos (vorn, hinten; keine echten Personen) liegen auf einem 3D-Körper. Antippen über dieselben Punkte wie auf dem Foto. Ohne 3D erscheint das Foto.
+- Frau hat jetzt dieselbe feine Anatomie wie der Mann (Muskeln, Gesicht, Bänder, Nerven). Das alte Frauen-Modell war an Brust, Schulter und Rücken verzerrt und ist ersetzt (Hinweis von Tekin).
 - Lexikon mit 378 Teilen. Suche. 6 Rundgänge. Quiz mit 10 Fragen.
 - Erste animierte Lektion: „Warum Adern verstopfen“ (Muster für weitere).
 - Hell, Dunkel, Auto. Getestet in 390, 700, 1100 und 1280 px Breite (Chromium); alle 777 Text-Seiten ohne Fehler.
@@ -18,14 +19,13 @@ Zuletzt bearbeitet: 25.12.2026
 ## Offen / als Nächstes
 1. Weitere animierte Lektionen: Nierensteine, Kalkschulter, Schnupfen, Arthrose.
 2. Nach Ja von Tekin: auf kompassapps.de veröffentlichen.
-3. Vor dem App Store: ärztliche Prüfung der Texte; Lizenz CC BY-SA des Mann-Modells und App-Store-Bedingungen klären; Datenschutzseite.
+3. Vor dem App Store: ärztliche Prüfung der Texte; Lizenz CC BY-SA des 3D-Modells (Mann und Frau) und App-Store-Bedingungen klären; Datenschutzseite.
 4. Shorts und Stimme (nur am PC).
 
 ## Bekannte Grenzen
 - Texte mit KI aus Suchauszügen, nicht aus ganzen Quellseiten. Warnzeichen und Häufigkeit teils allgemeines Fachwissen. Nicht ärztlich geprüft.
-- Frau: Muskeln, Knochen, Adern aus angepasstem männlichem Datensatz; kaum Nerven.
+- Frau: innen das Mann-Modell, auf ihren Körper verformt (Haut auf etwa 1–2 mm genau). Becken deshalb nicht typisch weiblich. Weibliche Organe eigene Modelle.
 - 3D-Person: Seiten (Ohr, Haare, Arm-Außenseite) sind aus Vorder- und Rückfoto ergänzt und beim starken Zoomen etwas verwischt. Kleidung und Körper sind ein Stück.
-- Frau, Muskeln: Beulen an Hüfte und Oberschenkel behoben (`werkzeug/frau-muskeln.mjs`); übrige Muskeln nicht einzeln geprüft.
 - Nicht auf echten Handys getestet. Ein Schicht-Wechsel lädt bis zu 10 MB (Muskeln).
 
 ## Warten auf Tekin
@@ -34,6 +34,7 @@ Zuletzt bearbeitet: 25.12.2026
 
 ## Wo liegt was
 - App: `koerper/` · Artefakt: https://claude.ai/artifact/YKNcXxz2UkPaC7ZkBfeGNG (privat)
+- Frau innen: `modelle/frau-feld.bin` (`werkzeug/frau-feld.py`), `modelle/frau-organe.glb` (`werkzeug/frau-organe.mjs`). Ausgangsdatei `frau.glb` liegt in der Git-Geschichte (Commit 4191685).
 - 3D-Personen: `person/` · bauen: `werkzeug/haut-roh.mjs` → `person-bauen.py` → `person-glb.mjs`
 - Fotos: `bilder/` · Canva-Design „Kompass Körper Bilder“ (DAHew85W84g) · Tipp-Punkte in `inhalte.js` (FOTO)
 - Rohdaten `daten/beschwerden-*.json`, `daten/anatomie-*.json` → `python3 werkzeug/daten-bauen.py` → `beschwerden.json`, `lexikon.json`, `teile.json`

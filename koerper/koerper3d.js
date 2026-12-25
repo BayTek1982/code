@@ -1,4 +1,4 @@
-// 3D-Bühne. Mann: Einzelteile (modelle/mann, je Schicht nachgeladen). Frau: modelle/frau.glb (Teile in Gruppen).
+// 3D-Bühne. Mann: Einzelteile (modelle/mann, je Schicht nachgeladen). Frau: dieselben Teile, mit modelle/frau-feld.bin auf ihren Körper verformt, dazu modelle/frau-organe.glb.
 // Jedes Einzelteil ("Struktur") hat einen Eintrag [schlüssel, schicht, seite, name, latein, lexikon-id].
 import * as T from './lib/three.paket.js';
 
@@ -9,6 +9,13 @@ const FEIN = [[/^lung|_lung$/, '#cf8f88'], [/^liver/, '#7d3127'], [/^gallbladder
   [/trachea|bronch|cartilage|larynx/, '#d8cdb8'], [/thyroid_gland/, '#a8483f'], [/^eye|sclera/, '#f1ece4'], [/^teeth/, '#f4efe2'], [/^brain|cerebell|gyrus|gyri|lobule|sulcus/, '#d6a8a0'], [/ovary|uterus|fallop|vagina|breast/, '#d58f88'],
   [/vein|vena|sinus$|venous/, '#3b5f9e'], [/artery|arteries|aort|carotid/, '#b3272c']];
 const HAUT = '#c98f70';
+const NUR_MANN = /testic|prostat|seminal|deferens|^urethra$|scrot|penis|spermat|cremaster/;
+// Verformung Mann → Frau: Verschiebung in Zehntel-Millimetern auf einem Gitter (39 × 93 × 24, Abstand 2 cm)
+function verschieb(f, x, y, z, o) {
+  const gx = Math.min(37.999, Math.max(0, (x + .38) / .02)), gy = Math.min(91.999, Math.max(0, (y + .06) / .02)), gz = Math.min(22.999, Math.max(0, (z + .18) / .02));
+  const i = gx | 0, j = gy | 0, k = gz | 0, a = gx - i, b = gy - j, c = gz - k, n = ((i * 93 + j) * 24 + k) * 3; o[0] = x; o[1] = y; o[2] = z;
+  for (let m = 0; m < 8; m++) { const w = (m & 4 ? a : 1 - a) * (m & 2 ? b : 1 - b) * (m & 1 ? c : 1 - c) * 1e-4, q = n + ((m & 4 ? 93 * 24 : 0) + (m & 2 ? 24 : 0) + (m & 1)) * 3; o[0] += w * f[q]; o[1] += w * f[q + 1]; o[2] += w * f[q + 2]; }
+}
 const lin = h => { const c = new T.Color(h); return [c.r, c.g, c.b]; };
 
 export function buehne(el, { tippen, fortschritt } = {}) {
@@ -55,11 +62,13 @@ export function buehne(el, { tippen, fortschritt } = {}) {
   async function kopf(name) {
     if (koerper[name]) return koerper[name];
     const k = { name, gruppe: new T.Group(), schichten: {}, meshes: [], boxen: [] };
-    if (name === 'mann') {
-      const d = await (await fetch('modelle/mann/index.json')).json();
-      Object.assign(k, { strukturen: d.strukturen, netz: d.netz, dateien: d.dateien, farben: d.farben });
-    } else {
-      k.namen = await (await fetch('modelle/frau-namen.json')).json(); k.strukturen = []; k.netz = null;
+    const d = await (await fetch('modelle/mann/index.json')).json(); Object.assign(k, { strukturen: d.strukturen, netz: d.netz, dateien: d.dateien, farben: d.farben });
+    if (name === 'frau') {
+      const [namen, feld] = await Promise.all([fetch('modelle/frau-namen.json').then(a => a.json()), hole('modelle/frau-feld.bin')]);
+      k.feld = new Int16Array(feld); const weg = d.strukturen.map(x => NUR_MANN.test(x[0]));
+      k.strukturen = d.strukturen.map((x, i) => weg[i] ? ['', x[1], '', '', '', ''] : x); k.netz = d.netz.map(i => i < 0 || weg[i] ? -1 : i); k.eigen = {};
+      for (const key of ['breast_l', 'breast_r', 'uterus', 'ovary_l', 'ovary_r', 'fallopian_tubes', 'vagina', 'thymus']) { const roh = key.replace(/_[lr]$/, ''), nam = namen[roh] || [roh, '']; k.eigen[key] = k.strukturen.push([roh, 'organs', /_([lr])$/.exec(key)?.[1] || '', nam[0], '', nam[1], 1]) - 1; }
+      k.dateien = { ...d.dateien, skin: [['../../person/person-frau.glb', 632084]], organs: [...d.dateien.organs, ['../frau-organe.glb', 786044]] };
     }
     return koerper[name] ??= k;
   }
@@ -88,23 +97,32 @@ export function buehne(el, { tippen, fortschritt } = {}) {
     frau: 'if(vOrt.y>1.53+.65*vOrt.z){ float h=fract(sin(dot(floor(vec2(vOrt.x*900.,vOrt.z*900.)),vec2(12.9,78.2)))*43758.5); float k=smoothstep(0.,.008,vOrt.y-1.53-.65*vOrt.z); diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.045,.02,.011)*(.7+.6*h),k); roughnessFactor=.8; } if((abs(vOrt.x)<mix(.2,.168,smoothstep(.8,.87,vOrt.y)) && vOrt.y<.93 && vOrt.y>.75)||(abs(vOrt.x)<.143 && vOrt.y<1.262 && vOrt.y>1.105)){ float n=fract(sin(dot(floor(vOrt.xy*1400.),vec2(12.9,78.2)))*43758.5); diffuseColor.rgb=vec3(.035,.045,.06)*(.9+.2*n); roughnessFactor=.92; }' };
 
   const v = new T.Vector3(), nm = new T.Matrix3();
-  function einbauen(k, s, mesh, zuordnung) { // zuordnung(vertexIndex) → [Struktur, Farbe] ; -1 = weglassen
+  const p1 = [0, 0, 0], p2 = [0, 0, 0], p3 = [0, 0, 0], p4 = [0, 0, 0];
+  function einbauen(k, s, mesh, zuordnung, fertig) { // fertig: schon in Form, nicht verformen
+    const feld = !fertig && s !== 'skin' && k.feld;
+    // zuordnung(vertexIndex) → [Struktur, Farbe] ; -1 = weglassen
     mesh.updateWorldMatrix(true, false); const g0 = mesh.geometry, p0 = g0.attributes.position, n0 = g0.attributes.normal, n = p0.count;
     const pos = new Float32Array(n * 3), nor = new Float32Array(n * 3), far = new Float32Array(n * 3), str = new Float32Array(n);
     nm.getNormalMatrix(mesh.matrixWorld);
     for (let i = 0; i < n; i++) {
       v.fromBufferAttribute(p0, i).applyMatrix4(mesh.matrixWorld); const [sn, f] = zuordnung(i); str[i] = sn;
-      if (s === 'skin') glaette(k.name, v);
+      if (s === 'skin') glaette(k.name, v); const x0 = v.x, y0 = v.y, z0 = v.z; if (feld && sn >= 0) { verschieb(feld, x0, y0, z0, p1); v.set(p1[0], p1[1], p1[2]); }
       v.toArray(pos, i * 3); far.set(f, i * 3);
       if (sn >= 0) { const b = k.boxen[sn] ||= [9, 9, 9, -9, -9, -9]; if (v.x < b[0]) b[0] = v.x; if (v.y < b[1]) b[1] = v.y; if (v.z < b[2]) b[2] = v.z; if (v.x > b[3]) b[3] = v.x; if (v.y > b[4]) b[4] = v.y; if (v.z > b[5]) b[5] = v.z; }
-      v.fromBufferAttribute(n0, i).applyMatrix3(nm).normalize().toArray(nor, i * 3);
+      v.fromBufferAttribute(n0, i).applyMatrix3(nm).normalize();
+      if (feld && sn >= 0) { // Normale mitdrehen: n' = (a × b) mit den Bildern zweier Tangenten
+        const h = .008, ux = Math.abs(v.y) < .9 ? v.z : 0, uy = Math.abs(v.y) < .9 ? 0 : -v.z, uz = Math.abs(v.y) < .9 ? -v.x : v.y, ul = h / Math.hypot(ux, uy, uz), a = ux * ul, b = uy * ul, c = uz * ul, d = v.y * c - v.z * b, e = v.z * a - v.x * c, f = v.x * b - v.y * a;
+        verschieb(feld, x0 + a, y0 + b, z0 + c, p1); verschieb(feld, x0 - a, y0 - b, z0 - c, p2); verschieb(feld, x0 + d, y0 + e, z0 + f, p3); verschieb(feld, x0 - d, y0 - e, z0 - f, p4);
+        const q = p1[0] - p2[0], r = p1[1] - p2[1], w = p1[2] - p2[2], l = p3[0] - p4[0], m = p3[1] - p4[1], o = p3[2] - p4[2]; v.set(r * o - w * m, w * l - q * o, q * m - r * l).normalize();
+      }
+      v.toArray(nor, i * 3);
     }
     const alt = g0.index.array, ix = new Uint32Array(alt.length); let c = 0;
     for (let i = 0; i < alt.length; i += 3) if (str[alt[i]] >= 0) { ix[c++] = alt[i]; ix[c++] = alt[i + 1]; ix[c++] = alt[i + 2]; }
     if (!c) return;
     const g = new T.BufferGeometry(); g.setIndex(new T.BufferAttribute(ix.slice(0, c), 1));
     g.setAttribute('position', new T.BufferAttribute(pos, 3)); g.setAttribute('normal', new T.BufferAttribute(nor, 3)); g.setAttribute('color', new T.BufferAttribute(far, 3)); g.setAttribute('strukt', new T.BufferAttribute(str, 1));
-    if (s === 'skin' && !/haare/.test(mesh.name + mesh.parent?.name)) stoffGlatt(g, k.name);
+    if (s === 'skin' && k.name === 'mann' && !/haare/.test(mesh.name + mesh.parent?.name)) stoffGlatt(g, k.name);
     g0.dispose();
     const fest = new T.Mesh(g, k.mat[s === 'skin' ? 'haut' : 'fest']), glas = new T.Mesh(g, k.mat['glas_' + s]); glas.renderOrder = s === 'skin' ? 5 : 3;
     fest.userData.s = glas.userData.s = s; k.gruppe.add(fest, glas); k.meshes.push({ s, fest, glas });
@@ -127,15 +145,9 @@ export function buehne(el, { tippen, fortschritt } = {}) {
 
   function stoffe(k) { zustandTextur(k); k.wahlAn = { value: 0 }; k.mat = { haut: material(k, false, true), fest: material(k, false, false) }; for (const s of SCHICHTEN) k.mat['glas_' + s] = material(k, true, s === 'skin'); szene.add(k.gruppe); k.gruppe.visible = false; }
   function braucht(k, s) {
-    if (k.name === 'frau') s = 'alle';
     return k.schichten[s] ??= (async () => {
       const nr = ++ladeNr;
-      if (s === 'alle') {
-        let ist = 0; const g = await lader.parseAsync(await hole('modelle/frau.glb', 0, n => { ist += n; fortschritt?.(Math.min(.97, ist / 8135000)); }), '');
-        const teile = []; for (const w of SCHICHTEN) g.scene.getObjectByName(w)?.traverse(o => { if (!o.isMesh) return; let key = o.name; for (let p = o; p && p.name !== w; p = p.parent) if (p.name) key = p.name; if (w === 'skin') key = 'skin'; teile.push([w, key, o]); });
-        const nummer = {}; for (const [w, key] of teile) if (!(key in nummer)) { const seite = /_([lr])$/.exec(key)?.[1] || '', roh = key.replace(/_[lr]$/, ''), nam = k.namen[roh] || [roh, '']; nummer[key] = k.strukturen.push([roh, w, seite, nam[0], '', nam[1]]) - 1; }
-        stoffe(k); for (const [w, key, o] of teile) { const f = lin(w === 'skin' ? HAUT : FEIN.find(x => x[0].test(key))?.[1] || GROB[w]), z = [nummer[key], f]; einbauen(k, w, o, () => z); }
-      } else {
+      {
         if (!k.mat) stoffe(k);
         const soll = k.dateien[s].reduce((a, b) => a + b[1], 0); let ist = 0;
         const pal = k.farben.map(([art, h]) => ({ art, f: lin(h) })), cache = {};
@@ -143,7 +155,7 @@ export function buehne(el, { tippen, fortschritt } = {}) {
         await Promise.all(k.dateien[s].map(async ([d, b]) => {
           const g = await lader.parseAsync(await hole('modelle/mann/' + d, b, n => { ist += n; if (nr === ladeNr) fortschritt?.(Math.min(.97, ist / soll)); }), '');
           g.scene.updateMatrixWorld(true); const ms = []; g.scene.traverse(o => o.isMesh && ms.push(o));
-          for (const o of ms) { if (s === 'skin') { const haar = /haare/.test(o.name) || /haare/.test(o.parent?.name), z = haar ? [1, lin('#2b1f19')] : [0, lin(HAUT)]; einbauen(k, s, o, () => z); continue; } const id = o.geometry.attributes._id; einbauen(k, s, o, i => { const sn = k.netz[id.getX(i)] ?? -1; return sn < 0 ? [-1, [0, 0, 0]] : [sn, farbe(sn, id.getY(i))]; }); }
+          for (const o of ms) { if (k.eigen && s === 'skin') { einbauen(k, s, o, () => [0, lin(HAUT)]); continue; } if (d === '../frau-organe.glb') { let key = o.name; for (let p = o; p; p = p.parent) if (p.name in k.eigen) key = p.name; const z = [k.eigen[key], lin('#d58f88')]; einbauen(k, s, o, () => z, true); continue; } if (s === 'skin') { const haar = /haare/.test(o.name) || /haare/.test(o.parent?.name), z = haar ? [1, lin('#2b1f19')] : [0, lin(HAUT)]; einbauen(k, s, o, () => z); continue; } const id = o.geometry.attributes._id; einbauen(k, s, o, i => { const sn = k.netz[id.getX(i)] ?? -1; return sn < 0 ? [-1, [0, 0, 0]] : [sn, farbe(sn, id.getY(i))]; }); }
         }));
       }
       fortschritt?.(1); faerbe();
@@ -171,7 +183,7 @@ export function buehne(el, { tippen, fortschritt } = {}) {
   async function zeigeSchicht(s) { schicht = s; gewaehlt = []; const k = akt; faerbe(); await Promise.all([...new Set(['skin', s, ...(s === 'skin' ? [] : ['skeleton'])])].map(x => braucht(k, x))); faerbe(); }
   const box = new T.Box3();
   function grenzen(nrs) { box.makeEmpty(); for (const i of nrs) { const b = akt.boxen[i]; if (b) { box.expandByPoint(v.set(b[0], b[1], b[2])); box.expandByPoint(v.set(b[3], b[4], b[5])); } } return box.isEmpty() ? null : box.clone(); }
-  const hoehe = () => person ? (person === 'frau' ? 1.66 : 1.74) : akt?.name === 'frau' ? 1.62 : 1.74;
+  const hoehe = () => person ? (person === 'frau' ? 1.66 : 1.74) : akt?.name === 'frau' ? 1.66 : 1.74;
   const passend = (h, b) => { const t = Math.tan(kamera.fov * Math.PI / 360); return Math.max(h / 2 / t, b / 2 / t / kamera.aspect); };
   function fliege(ziel, abstand, winkel, sofort, neig = .05) {
     const w = winkel ?? Math.atan2(kamera.position.x - st.target.x, kamera.position.z - st.target.z), c = Math.sqrt(1 - neig * neig);
@@ -180,13 +192,12 @@ export function buehne(el, { tippen, fortschritt } = {}) {
     neu();
   }
   const ganz = (winkel = 0, sofort) => fliege(new T.Vector3(0, hoehe() / 2, .02), passend(hoehe() * 1.1, .74), winkel, sofort);
-  /** Strukturen finden. mann: RegExp auf Schlüssel; frau: Liste grober Schlüssel */
+  /** Strukturen finden: „fein“ für alle Teile, „grob“ nur für die eigenen Organe der Frau */
   function finde({ fein, grob }, seite) {
-    if (!akt) return []; const f = fein && new RegExp('^(?:' + fein + ')$'), g = grob && new RegExp('^(?:' + grob + ')$'), re = akt.name === 'mann' ? f : g; if (!re) return [];
-    const aus = []; akt.strukturen.forEach((x, i) => { if (x[1] !== 'skin' && re.test(x[0]) && (!seite || !x[2] || x[2] === seite)) aus.push(i); }); return aus;
+    if (!akt) return []; const f = fein && new RegExp('^(?:' + fein + ')$'), g = grob && new RegExp('^(?:' + grob + ')$'), re = { test: (k, x) => (f && f.test(k)) || (x[6] && g && g.test(k)) }; if (!f && !g) return [];
+    const aus = []; akt.strukturen.forEach((x, i) => { if (x[1] !== 'skin' && re.test(x[0], x) && (!seite || !x[2] || x[2] === seite)) aus.push(i); }); return aus;
   }
   async function zeige(was, { rot = false, winkel, rand = 1.7, mind = .2, neig, sofort, fokus, nah } = {}) {
-    if (akt.name === 'frau') await braucht(akt, 'skin');
     const nrs = Array.isArray(was) ? was : finde(was, was.seite), k = akt; if (!nrs.length) return false;
     await Promise.all([...new Set([...nrs.map(i => k.strukturen[i][1]), 'skeleton', 'skin'])].map(s => braucht(k, s))); if (akt !== k) return false;
     gewaehlt = nrs; schmerz = rot; faerbe(); let bn = fokus ? finde({ fein: fokus }) : nrs; if (!bn.some(i => k.boxen[i])) bn = nrs; if (nah) bn = bn.filter(i => k.strukturen[i][2] !== 'r'); const b = grenzen(bn.length ? bn : nrs); if (!b) return false;

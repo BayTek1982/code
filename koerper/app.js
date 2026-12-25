@@ -66,7 +66,7 @@ async function zeig3d(was = {}) {
     if (was.lexikon) {
       const nrs = teileZu(was.lexikon); schichtKnoepfe('');
       if (nrs.length) { sag(was.text); const b = S.grenzen(nrs); await S.zeige(nrs, { winkel: b && (b.min.z + b.max.z) / 2 < -.02 ? Math.PI * .92 : .3, rand: 1.8, mind: .22 }); return true; }
-      sag(''); S.loese(); S.ganz(.3); return false;
+      sag(''); S.loese(); await S.person(koerper).catch(() => {}); if (nr !== wahlNr) { if (aktSchicht !== 'skin') S.ohnePerson(); return false; } S.ganz(.3); return false;
     }
     const s = was.schicht || 'skin'; schichtKnoepfe(s); sag(hinweisZu(s)); await S.schicht(s); if (nr === wahlNr && !was.bleib) S.ganz(blickHinten ? Math.PI : .28);
   } catch (e) { if (nr === wahlNr) kaputt(e); }
@@ -115,7 +115,7 @@ function getippt(t) {
   schreib(`${zurueck('koerper', 'Körper')}<h1>${esc(name)}</h1>${latein ? `<p class="fach" lang="la">${esc(latein)}</p>` : ''}<p>Zu diesem Teil gibt es noch keinen eigenen Lexikon-Eintrag.</p>${beschwerdenZuTeilen([key])}`);
 }
 function beschwerdenZuTeilen(keys) {
-  const k = S?.akt === 'frau' ? 'grob' : 'fein', tr = []; for (const [n, t] of Object.entries(T)) { if (!t[k]) continue; const re = new RegExp('^(?:' + t[k] + ')$'); if (keys.some(x => re.test(x))) tr.push([n, S.teile.filter(x => re.test(x[0])).length]); }
+  const tr = []; for (const [n, t] of Object.entries(T)) { const w = [t.fein, !t.fein && t.grob].filter(Boolean).join('|'); if (!w) continue; const re = new RegExp('^(?:' + w + ')$'); if (keys.some(x => re.test(x))) tr.push([n, S.teile.filter(x => re.test(x[0])).length]); }
   tr.sort((a, b) => a[1] - b[1]); const aus = tr.filter(x => x[1] < 90).flatMap(([n]) => B.filter(b => b.teil === n)).slice(0, 8); return aus.length ? `<h2>Beschwerden an dieser Stelle</h2>${bListe(aus)}` : '';
 }
 
@@ -229,7 +229,7 @@ function MEHR() {
   <h2>Bitte beachten</h2><p>Diese App erklärt, wie der Körper funktioniert und woher Beschwerden kommen. Sie ist kein Medizinprodukt. Sie stellt keine Diagnose und ersetzt keine ärztliche Untersuchung.</p><p>Bei starken, plötzlichen oder unklaren Beschwerden: Arzt fragen. In Deutschland hilft außerhalb der Sprechzeiten die <a href="tel:116117">116 117</a>, im Notfall die <a href="tel:112">112</a>.</p>
   <h2>Woher die Texte kommen</h2><p>Die ${B.length} Beschwerden wurden mit KI aus öffentlich zugänglichen Quellen zusammengestellt, etwa gesundheitsinformation.de, gesund.bund.de und medizinischen Leitlinien. Ausgewertet wurden Suchauszüge, nicht immer die ganzen Seiten. Warnzeichen und Angaben zur Häufigkeit beruhen teils auf allgemeinem medizinischem Wissen. <b>Eine ärztliche Prüfung steht noch aus.</b> Die Quellen stehen bei jedem Eintrag.</p>
   <details><summary>Quellen des Lexikons (${LQ.length})</summary>${quellenListe(LQ)}</details>
-  <h2>Bilder und 3D-Körper</h2><p class="klein"><b>Mann und Frau von außen:</b> Fotos mit der KI von Canva erzeugt, auf einen 3D-Körper gelegt. Es sind keine echten Personen.</p><p class="klein"><b>Mann:</b> Z-Anatomy, aufbereitet von svitylo-3d-anatomy-data, Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>. Haut: BodyParts3D © The Database Center for Life Science, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, aus open-anatomy-3d. Beides angepasst: ausgewählt, eingefärbt, deutsch benannt, bekleidet.</p><p class="klein"><b>Frau:</b> open-anatomy-3d (CC BY 4.0) aus BodyParts3D, Human Reference Atlas (HuBMAP, CC BY 4.0) und MakeHuman (CC0). Muskeln, Knochen und Adern stammen aus einem männlichen Datensatz und wurden angepasst.</p><p class="klein">Die angepassten Modelle stehen unter denselben Lizenzen. 3D-Technik: three.js (MIT).</p>
+  <h2>Bilder und 3D-Körper</h2><p class="klein"><b>Mann und Frau von außen:</b> Fotos mit der KI von Canva erzeugt, auf einen 3D-Körper gelegt. Es sind keine echten Personen.</p><p class="klein"><b>Mann:</b> Z-Anatomy, aufbereitet von svitylo-3d-anatomy-data, Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>. Haut: BodyParts3D © The Database Center for Life Science, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, aus open-anatomy-3d. Beides angepasst: ausgewählt, eingefärbt, deutsch benannt, bekleidet.</p><p class="klein"><b>Frau:</b> dasselbe Modell, auf den Körper der Frau angepasst (CC BY-SA 4.0). Weibliche Organe aus open-anatomy-3d (CC BY 4.0) mit Daten aus dem Human Reference Atlas (HuBMAP, CC BY 4.0). Körperform von MakeHuman (CC0). Knochen und Muskeln stammen also von einem Mann, zum Beispiel ist das Becken nicht typisch weiblich geformt.</p><p class="klein">Die angepassten Modelle stehen unter denselben Lizenzen. 3D-Technik: three.js (MIT).</p>
   <h2>Deine Daten</h2><p>Aussehen, Fortschritt und letzte Suche bleiben nur auf deinem Gerät.</p><button class="knopf b" id="leeren">Fortschritt löschen</button>`, 'Mehr');
   $('#leeren').onclick = e => { for (const k of ['fertig', 'rekord', 'such']) merke(k, null); e.target.textContent = 'Gelöscht'; }; zeig3d();
 }
