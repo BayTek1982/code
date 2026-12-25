@@ -20,7 +20,7 @@ Zuletzt bearbeitet: 25.12.2026
 - Kein Vorlese-Knopf, bis es die Stimme vom PC gibt.
 
 ## Offen / als Nächstes
-1. Webseite: Adresse mensch.kompassapps.de; sobald Tekin Repo `mensch` und DNS-Eintrag meldet, packen, hochladen, Pages einschalten.
+1. Webseite: Dateien liegen im Repo `BayTek1982/mensch` (main), Adresse mensch.kompassapps.de. Tekin muss Pages einschalten (Settings → Pages → main, /root) und danach HTTPS erzwingen. Dann Seite prüfen. Neue Fassung: `CACHE` in `sw.js` hochzählen, `werkzeug/webseite-packen.sh` in den Repo-Ordner, committen, pushen.
 2. Nächste Lektionen vorschlagen (z. B. Rücken, Achillessehne, Kopfschmerz, Bluthochdruck, Magen).
 3. Vor dem App Store: ärztliche Prüfung der Texte; Lizenz CC BY-SA des 3D-Modells (Mann und Frau) und App-Store-Bedingungen klären; Datenschutzseite.
 4. Shorts und Stimme (nur am PC).
@@ -33,7 +33,7 @@ Zuletzt bearbeitet: 25.12.2026
 
 ## Warten auf Tekin
 - Prüft gerade die übrigen Ansichten: Soll noch mehr realistischer werden?
-- GitHub-Repo `mensch` (öffentlich) anlegen, bei INWX CNAME `mensch` → `baytek1982.github.io`.
+- GitHub Pages im Repo `mensch` einschalten (DNS laut Tekin angelegt, ungeprüft).
 - Impressum: Name und Anschrift, falls gewünscht.
 
 ## Wo liegt was
