@@ -1,0 +1,4668 @@
+[
+ {
+  "id": "herzinfarkt",
+  "name": "Herzinfarkt",
+  "fachname": "Myokardinfarkt",
+  "region": "Brustkorb/Herz",
+  "ort": "hinter dem Brustbein, oft ausstrahlend in Arme, Hals, Rücken oder Oberbauch",
+  "art": "Gefäß",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Starker Druck, Enge oder Schmerz in der Brust, der in Ruhe nicht nachlässt. Frauen, ältere Menschen und Menschen mit Diabetes haben oft weniger typische Zeichen wie Luftnot, Übelkeit, Schwindel oder unerklärliche Müdigkeit.",
+  "was_passiert": "In einem Herzkranzgefäß reißt eine Ablagerung (Plaque) auf. An dieser Stelle bildet sich ein Blutgerinnsel und verschließt das Gefäß. Der dahinter liegende Herzmuskel bekommt kein Blut mehr und nimmt Schaden.",
+  "ursachen": [
+   {
+    "text": "Arteriosklerose der Herzkranzgefäße mit aufreißender Plaque",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Rauchen, Bluthochdruck, hohes LDL-Cholesterin und Diabetes als wichtige Risikofaktoren",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Übergewicht, Bewegungsmangel und familiäre Vorbelastung erhöhen das Risiko",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Nicht abwarten und nicht selbst in die Klinik fahren: 112 rufen.",
+   "Nach überstandenem Infarkt: Bewegung und Ernährung mit dem Behandlungsteam planen, nicht rauchen."
+  ],
+  "mythos": "„Ein Herzinfarkt macht immer starke Schmerzen links in der Brust.“ Falsch: Er kann auch ohne typischen Brustschmerz ablaufen, zum Beispiel mit Luftnot, Übelkeit oder Oberbauchschmerz.",
+  "behandlung": "Das verschlossene Gefäß wird in der Klinik so schnell wie möglich wieder geöffnet. Danach folgen Medikamente und eine Behandlung der Risikofaktoren.",
+  "arzt": [
+   "Sofort 112 bei Druck, Enge oder Schmerz in der Brust, die in Ruhe länger als fünf Minuten anhalten.",
+   "Auch 112 bei plötzlicher starker Atemnot, kaltem Schweiß, Übelkeit oder Ohnmacht zusammen mit Unwohlsein in Brust, Rücken oder Oberbauch.",
+   "Im Zweifel lieber einmal zu viel anrufen."
+  ],
+  "vorbeugen": [
+   "Nicht rauchen: Laut rauchfrei-info.de halbiert sich das Risiko für eine koronare Herzkrankheit etwa ein Jahr nach dem Rauchstopp.",
+   "Blutdruck, LDL-Cholesterin und Blutzucker kontrollieren und behandeln lassen.",
+   "Regelmäßig bewegen und Übergewicht vermeiden."
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Anzeichen eines Herzinfarkts (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/anzeichen-eines-herzinfarkts.html"
+   },
+   {
+    "titel": "Herzinfarkt bei Frauen: Symptome (Deutsche Herzstiftung)",
+    "url": "https://herzstiftung.de/infos-zu-herzerkrankungen/herzinfarkt/anzeichen/herzinfarkt-frauen-symptome"
+   },
+   {
+    "titel": "Herzinfarkt: Bei diesen Warnzeichen sofort 112 (Deutsche Herzstiftung)",
+    "url": "https://herzstiftung.de/service-und-aktuelles/presse/pressemitteilungen/herzinfarkt-warnzeichen-notruf-112"
+   },
+   {
+    "titel": "Rauchstopp: Vorteile für die Gesundheit (rauchfrei-info.de)",
+    "url": "https://www.rauchfrei-info.de/der-rauchstopp/vorteile/gesundheit/"
+   }
+  ]
+ },
+ {
+  "id": "angina-pectoris",
+  "name": "Brustenge bei Belastung",
+  "fachname": "Angina pectoris bei koronarer Herzkrankheit",
+  "region": "Brustkorb/Herz",
+  "ort": "hinter dem Brustbein",
+  "art": "Gefäß",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Druck oder Enge in der Brust, typischerweise bei Anstrengung. Bei der stabilen Form wird es in Ruhe wieder besser.",
+  "was_passiert": "Ablagerungen verengen die Herzkranzgefäße. In Ruhe reicht das Blut noch, bei Belastung bekommt der Herzmuskel aber zu wenig Sauerstoff. Treten die Beschwerden schon in Ruhe auf oder werden sie immer stärker, gilt das als Vorbote eines Herzinfarkts.",
+  "ursachen": [
+   {
+    "text": "Koronare Herzkrankheit durch Arteriosklerose",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Rauchen, Bluthochdruck, hohes Cholesterin, Diabetes und Bewegungsmangel fördern die Verengung",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Bei Beschwerden die Belastung sofort beenden.",
+   "Bewegung nach ärztlicher Absprache, nicht rauchen, verordnete Medikamente regelmäßig nehmen."
+  ],
+  "mythos": null,
+  "behandlung": "Medikamente gegen Beschwerden und Risikofaktoren; bei Bedarf wird das verengte Gefäß aufgedehnt oder mit einem Bypass umgangen.",
+  "arzt": [
+   "112, wenn die Enge in Ruhe auftritt, länger als fünf Minuten anhält oder von Mal zu Mal schlimmer wird.",
+   "Zeitnah zum Arzt bei erstmaliger Brustenge unter Belastung."
+  ],
+  "vorbeugen": [
+   "Nicht rauchen, sich regelmäßig bewegen und auf ein gesundes Gewicht achten.",
+   "Blutdruck, LDL-Cholesterin und Blutzucker im Blick behalten."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Symptome einer Angina pectoris (Deutsche Herzstiftung)",
+    "url": "https://herzstiftung.de/infos-zu-herzerkrankungen/angina-pectoris/symptome"
+   },
+   {
+    "titel": "Faktenblatt Koronare Herzkrankheit und Herzinfarkt (Deutsche Herzstiftung)",
+    "url": "https://herzstiftung.de/system/files/2025-10/Faktenblatt-Koronare-Herzkrankheit-und-Herzinfarkt.pdf"
+   }
+  ]
+ },
+ {
+  "id": "herzbeutelentzuendung",
+  "name": "Herzbeutelentzündung",
+  "fachname": "Perikarditis",
+  "region": "Brustkorb/Herz",
+  "ort": "Brustmitte",
+  "art": "Entzündung",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Brustschmerz, der beim Atmen, Husten, Schlucken oder Bewegen stärker wird. Aufsetzen und Vorbeugen lindert oft.",
+  "was_passiert": "Die Hülle um das Herz ist entzündet. Häufig sammelt sich dabei Flüssigkeit zwischen den beiden Schichten. Drückt viel Flüssigkeit auf das Herz, wird es gefährlich.",
+  "ursachen": [
+   {
+    "text": "Infektionen, Herzinfarkt, Verletzungen, Tumoren oder Stoffwechselkrankheiten",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Oft bleibt die Ursache unklar",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Körperlich schonen: Anstrengender Sport ist laut MSD Manual mindestens einen Monat tabu und erst wieder erlaubt, wenn Beschwerden und Befunde abgeklungen sind."
+  ],
+  "mythos": null,
+  "behandlung": "Entzündungshemmende Schmerzmittel und/oder Colchicin sowie vorübergehende Schonung.",
+  "arzt": [
+   "Jeder neue Brustschmerz gehört ärztlich abgeklärt.",
+   "Sofort 112 bei Druck, Enge oder Schmerz in der Brust, die in Ruhe länger als fünf Minuten anhalten.",
+   "112 bei Atemnot, Kreislaufschwäche oder Ohnmacht."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist nicht bekannt. Schonung bis zur Ausheilung gehört zur Behandlung."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Perikarditis (MSD Manual, Profi-Ausgabe)",
+    "url": "https://www.msdmanuals.com/de/profi/herz-kreislauf-krankheiten/myokarditis-und-perikarditis/perikarditis"
+   },
+   {
+    "titel": "Akute Perikarditis (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/herz-und-gef%C3%A4%C3%9Fkrankheiten/erkrankungen-des-herzbeutels-und-myokarditis/akute-perikarditis"
+   }
+  ]
+ },
+ {
+  "id": "herzmuskelentzuendung",
+  "name": "Herzmuskelentzündung",
+  "fachname": "Myokarditis",
+  "region": "Brustkorb/Herz",
+  "ort": "Herz",
+  "art": "Entzündung",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Oft unklare Beschwerden: Luftnot, Müdigkeit, Schwäche, manchmal Brustschmerz oder Herzstolpern, häufig kurz nach einem Infekt.",
+  "was_passiert": "Der Herzmuskel entzündet sich, meist im Zusammenhang mit einer Virusinfektion. Das kann die Pumpkraft schwächen und Rhythmusstörungen auslösen. Belastung während der Entzündung ist riskant.",
+  "ursachen": [
+   {
+    "text": "Meist vorausgegangene Virusinfektion",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Seltener herzschädigende Stoffe, Medikamente oder Erkrankungen wie Sarkoidose",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Schonen, unabhängig von der Schwere; in der akuten Phase Bettruhe.",
+   "Mindestens drei Monate keine starke Anstrengung; Sport erst nach kardiologischer Freigabe. Eine Quelle nennt etwa sechs Monate."
+  ],
+  "mythos": null,
+  "behandlung": "Schonung, Behandlung von Herzschwäche oder Rhythmusstörungen und Kontrolluntersuchungen.",
+  "arzt": [
+   "Zum Arzt bei anhaltender Luftnot, Brustschmerz oder Herzstolpern nach einem Infekt.",
+   "112 bei starker Atemnot, Ohnmacht oder Brustschmerz in Ruhe."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist nicht belegt. Ärzte raten, sich bei einem Infekt zu schonen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Schonung bei der Herzmuskelentzündung (Deutsche Herzstiftung)",
+    "url": "https://herzstiftung.de/infos-zu-herzerkrankungen/herzmuskelentzuendung/behandlung-und-therapie/herzmuskel-schonung"
+   },
+   {
+    "titel": "Symptome einer Herzmuskelentzündung (Deutsche Herzstiftung)",
+    "url": "https://herzstiftung.de/infos-zu-herzerkrankungen/herzmuskelentzuendung/symptome"
+   },
+   {
+    "titel": "Myokarditis (MSD Manual, Profi-Ausgabe)",
+    "url": "https://www.msdmanuals.com/de/profi/herz-kreislauf-krankheiten/myokarditis-und-perikarditis/myokarditis"
+   },
+   {
+    "titel": "Herzmuskelentzündung (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/akute-herzmuskelentzuendung"
+   }
+  ]
+ },
+ {
+  "id": "aortendissektion",
+  "name": "Einriss der Hauptschlagader",
+  "fachname": "Aortendissektion",
+  "region": "Brustkorb/Adern",
+  "ort": "Brust oder zwischen den Schulterblättern, kann nach unten wandern",
+  "art": "Gefäß",
+  "haeufigkeit": "selten",
+  "gefuehl": "Plötzlicher, sehr starker Schmerz, oft als reißend beschrieben. Er kann mit dem Einriss nach unten wandern.",
+  "was_passiert": "Die innere Wandschicht der Hauptschlagader reißt ein, und Blut wühlt sich zwischen die Schichten. Dadurch können Abzweigungen zu Gehirn, Armen, Organen oder Beinen verschlossen werden. Platzt die Ader, ist das meist tödlich.",
+  "ursachen": [
+   {
+    "text": "Langjähriger Bluthochdruck ist die häufigste Ursache",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Erbliche Bindegewebskrankheiten wie Marfan- oder Ehlers-Danlos-Syndrom",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Bestehende Aussackung der Aorta, Arteriosklerose, Unfälle, Herzeingriffe, Kokain oder Ecstasy",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Keine Selbsthilfe möglich: sofort 112."
+  ],
+  "mythos": null,
+  "behandlung": "Klärung per CT mit Kontrastmittel; Blutdruck wird sofort gesenkt, oft folgt eine Notoperation oder eine Gefäßstütze.",
+  "arzt": [
+   "112 bei plötzlichem, stärkstem Brust-, Rücken- oder Bauchschmerz.",
+   "112 bei zusätzlichen Lähmungen, Sprachstörung, Ohnmacht, Atemnot oder kaltem, pulslosem Arm oder Bein."
+  ],
+  "vorbeugen": [
+   "Bluthochdruck erkennen und dauerhaft behandeln lassen, denn er ist die häufigste Ursache.",
+   "Bei bekannter Aussackung der Aorta oder Bindegewebskrankheit in der Familie: ärztliche Kontrollen."
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Aortendissektion (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/aortendissektion"
+   },
+   {
+    "titel": "Aortendissektion (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de-de/heim/herz-und-gef%C3%A4%C3%9Fkrankheiten/aneurysmen-und-aortendissektion/aortendissektion"
+   }
+  ]
+ },
+ {
+  "id": "bauchaortenaneurysma",
+  "name": "Aussackung der Bauchschlagader",
+  "fachname": "Bauchaortenaneurysma",
+  "region": "Bauch/Adern",
+  "ort": "tiefer Bauch, Flanke, Rücken",
+  "art": "Gefäß",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Meist spürt man nichts. Schmerzen in Bauch oder Rücken kommen oft erst, wenn die Aussackung sehr groß ist oder zu reißen droht.",
+  "was_passiert": "Die Wand der Bauchschlagader wird schwach und beult sich aus. Je größer die Aussackung, desto höher ist die Gefahr, dass sie reißt. Ein Riss ist lebensgefährlich.",
+  "ursachen": [
+   {
+    "text": "Rauchen ist der wichtigste beeinflussbare Risikofaktor",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Männliches Geschlecht, höheres Alter und familiäre Vorbelastung",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Mit dem Rauchen aufhören: Rauchen kann das Wachstum der Aussackung beschleunigen.",
+   "Vereinbarte Ultraschallkontrollen wahrnehmen."
+  ],
+  "mythos": null,
+  "behandlung": "Kleinere Aussackungen werden regelmäßig kontrolliert, größere operiert oder mit einer Gefäßstütze versorgt.",
+  "arzt": [
+   "112 bei plötzlichen starken Bauch-, Flanken- oder Rückenschmerzen, besonders mit Schwindel, Blässe oder Ohnmacht.",
+   "Neue Rückenschmerzen im höheren Alter ohne Unfall abklären lassen, vor allem bei Rauchern oder Bluthochdruck."
+  ],
+  "vorbeugen": [
+   "Nicht rauchen.",
+   "Gesetzlich versicherte Männer ab 65 haben einmalig Anspruch auf eine Ultraschall-Früherkennung. Sie hat auch Nachteile, weil harmlose Befunde beunruhigen können."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Aneurysma der Bauchschlagader (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/aneurysma-der-bauchschlagader-bauchaorten-aneurysma.html"
+   },
+   {
+    "titel": "Früherkennung der Bauchaorta für Männer über 65 (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/was-bringt-eine-frueherkennungs-untersuchung-der-bauchaorta-fuer-maenner-ueber-65.html"
+   },
+   {
+    "titel": "Bauchaortenaneurysma (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/bauchaortenaneurysma"
+   }
+  ]
+ },
+ {
+  "id": "vorhofflimmern",
+  "name": "Vorhofflimmern (Herzstolpern)",
+  "fachname": "Vorhofflimmern",
+  "region": "Brustkorb/Herz",
+  "ort": "Herz",
+  "art": "Organ",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Unregelmäßiger, oft schneller Puls, Unruhe, Luftnot bei Belastung oder Schwindel. Etwa jeder Zweite merkt gar nichts.",
+  "was_passiert": "Die Vorhöfe des Herzens zucken ungeordnet statt kräftig zu schlagen. Dadurch kann Blut stocken und ein Gerinnsel entstehen, das ins Gehirn wandern und einen Schlaganfall auslösen kann. Auf Dauer kann das Herz auch schwächer werden.",
+  "ursachen": [
+   {
+    "text": "Bluthochdruck (liegt bei rund 60 % der Betroffenen vor)",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Koronare Herzkrankheit, Klappenfehler, Herzmuskelkrankheiten, Schilddrüsenüberfunktion",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Viel Alkohol",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Übergewicht, Diabetes, Schlafapnoe, Rauchen und Bewegungsmangel erhöhen das Risiko",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Alkohol einschränken, nicht rauchen, bei Übergewicht abnehmen.",
+   "Moderate regelmäßige Bewegung kann neue Episoden verringern; extremer Ausdauersport kann das Risiko dagegen erhöhen."
+  ],
+  "mythos": null,
+  "behandlung": "Je nach Risiko Gerinnungshemmer gegen Schlaganfall, dazu Medikamente oder Eingriffe für Takt und Rhythmus.",
+  "arzt": [
+   "112 bei Schlaganfall-Zeichen: hängender Mundwinkel, einseitige Schwäche, Sprachstörung.",
+   "112 bei Brustschmerz, starker Atemnot oder Ohnmacht.",
+   "Zum Arzt bei unregelmäßigem Puls oder Herzrasen."
+  ],
+  "vorbeugen": [
+   "Bluthochdruck, Diabetes und Schlafapnoe behandeln lassen.",
+   "Ab 65 oder bei Bluthochdruck regelmäßig den eigenen Puls prüfen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Vorhofflimmern (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/vorhofflimmern.html"
+   },
+   {
+    "titel": "Vorhofflimmern: Ursachen (Deutsche Herzstiftung)",
+    "url": "https://herzstiftung.de/infos-zu-herzerkrankungen/herzrhythmusstoerungen/vorhofflimmern/vorhofflimmern-ursachen"
+   },
+   {
+    "titel": "Patientenleitlinie Vorhofflimmern (Deutsche Herzstiftung)",
+    "url": "https://herzstiftung.de/system/files/2026-10/SD11-Patientenleitlinie-Vorhofflimmern.pdf"
+   }
+  ]
+ },
+ {
+  "id": "rippenknorpelentzuendung",
+  "name": "Rippenknorpel-Schmerz",
+  "fachname": "Costochondritis / Tietze-Syndrom",
+  "region": "Brustkorb",
+  "ort": "Übergang Rippe–Brustbein, meist 2. bis 5. Rippe",
+  "art": "Entzündung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Druckschmerz neben dem Brustbein, oft auf einer Seite. Beim selteneren Tietze-Syndrom ist die Stelle zusätzlich sichtbar geschwollen.",
+  "was_passiert": "Die Knorpelverbindung zwischen Rippe und Brustbein ist gereizt. Das tut bei Druck und Bewegung weh, ist aber harmlos. Weil der Schmerz an das Herz erinnert, muss dieses zuerst ausgeschlossen werden.",
+  "ursachen": [
+   {
+    "text": "Kleine Überlastungen, starker Husten oder Atemwegsinfekte",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Oft bleibt die Ursache unbekannt",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Schmerzauslösende Bewegungen eine Zeit lang meiden.",
+   "Wärme kann angenehm sein."
+  ],
+  "mythos": "„Brustschmerz links kommt immer vom Herzen.“ Häufig steckt die Brustwand dahinter. Entscheiden darf das aber nur eine Untersuchung.",
+  "behandlung": "Schonung und entzündungshemmende Schmerzmittel; bei hartnäckigen Beschwerden manchmal eine örtliche Spritze.",
+  "arzt": [
+   "Sofort 112 bei Druck, Enge oder Schmerz in der Brust, die in Ruhe länger als fünf Minuten anhalten.",
+   "Brustschmerz grundsätzlich abklären lassen, besonders ab etwa 35 Jahren oder bei Herzrisiken."
+  ],
+  "vorbeugen": [
+   "Eine wirksame Vorbeugung ist nicht belegt."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Costochondritis: Rapid Evidence Review (American Family Physician, englisch)",
+    "url": "https://www.aafp.org/pubs/afp/issues/2021/0700/p73.html"
+   },
+   {
+    "titel": "Costochondritis: Diagnosis and Treatment (AAFP, englisch)",
+    "url": "https://www.aafp.org/pubs/afp/issues/2009/0915/p617.html"
+   },
+   {
+    "titel": "What do we know about Tietze's syndrome? (PMC, englisch)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6180027/"
+   }
+  ]
+ },
+ {
+  "id": "rippenbruch-rippenprellung",
+  "name": "Rippenprellung und Rippenbruch",
+  "fachname": "Rippenkontusion / Rippenfraktur",
+  "region": "Brustkorb",
+  "ort": "Rippen",
+  "art": "Verletzung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Stechender Schmerz nach Sturz oder Stoß, stärker beim tiefen Atmen, Husten und Drehen.",
+  "was_passiert": "Eine Rippe oder das Gewebe darum ist verletzt. Wegen der Schmerzen atmet man flacher, dadurch wird die Lunge schlechter belüftet. So kann eine Lungenentzündung entstehen.",
+  "ursachen": [
+   {
+    "text": "Sturz, Schlag oder Unfall",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Brüchige Knochen (Osteoporose) begünstigen Brüche",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Etwa einmal pro Stunde bewusst tief durchatmen oder husten; dabei ein Kissen gegen die Brust drücken.",
+   "In den ersten Tagen kühlen.",
+   "Den Brustkorb nicht einwickeln oder tapen, das behindert die Atmung."
+  ],
+  "mythos": "„Bei Rippenbruch den Brustkorb fest verbinden.“ Davon wird heute abgeraten, weil es die Atmung einschränkt.",
+  "behandlung": "Vor allem gute Schmerzbehandlung, damit man durchatmen kann. Meist heilt es in Wochen von selbst.",
+  "arzt": [
+   "112 bei zunehmender Atemnot, blutigem Husten oder starken Schmerzen in Bauch oder Schulter.",
+   "Zum Arzt bei Fieber oder gelb-grünem Auswurf."
+  ],
+  "vorbeugen": [
+   "Stürze vermeiden und Osteoporose behandeln lassen.",
+   "Tiefes Durchatmen beugt der Folge Lungenentzündung vor."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Broken or bruised ribs (NHS, englisch)",
+    "url": "https://www.nhs.uk/conditions/broken-or-bruised-ribs/"
+   },
+   {
+    "titel": "Rippenfrakturen (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/verletzungen-und-vergiftung/verletzungen-im-brustbereich/rippenfrakturen"
+   }
+  ]
+ },
+ {
+  "id": "rippenfellentzuendung",
+  "name": "Rippenfellentzündung",
+  "fachname": "Pleuritis",
+  "region": "Brustkorb/Lunge",
+  "ort": "seitlicher Brustkorb",
+  "art": "Entzündung",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Scharfer, stechender Schmerz, der beim Einatmen und Husten stärker wird.",
+  "was_passiert": "Die dünnen Häute zwischen Lunge und Rippen sind entzündet und reiben aneinander. Sammelt sich Flüssigkeit dazwischen, kann Atemnot dazukommen.",
+  "ursachen": [
+   {
+    "text": "Virusinfektionen, häufig Coxsackie-Viren",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Lungenentzündung, Tuberkulose, Lungenembolie oder Verletzungen des Brustkorbs",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Ausruhen, bis die Beschwerden abklingen."
+  ],
+  "mythos": null,
+  "behandlung": "Virusbedingt heilt sie meist in Tagen von selbst, Schmerzmittel helfen. Sonst wird die Grundkrankheit behandelt.",
+  "arzt": [
+   "Atemabhängigen Brustschmerz ärztlich klären lassen, weil auch Lungenembolie oder Lungenentzündung dahinterstecken können.",
+   "112 bei plötzlicher Atemnot, Kreislaufschwäche oder Verwirrtheit."
+  ],
+  "vorbeugen": [
+   "Für die Rippenfellentzündung selbst ist keine gezielte Vorbeugung belegt; einem Teil der Lungenentzündungen beugt die Pneumokokken-Impfung vor."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Virale Brustfellentzündung (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/lungen-und-atemwegserkrankungen/erkrankungen-des-brustfells-und-des-mediastinums/virale-brustfellentz%C3%BCndung-pleuritis"
+   },
+   {
+    "titel": "Schmerzen im Brustkorb (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/herz-und-gef%C3%A4%C3%9Fkrankheiten/symptome-von-erkrankungen-des-herzens-und-der-blutgef%C3%A4%C3%9Fe/schmerzen-im-brustkorb"
+   },
+   {
+    "titel": "Pneumokokken-Impfung bei Erwachsenen (infektionsschutz.de)",
+    "url": "https://www.infektionsschutz.de/impfen/fuer-erwachsene/pneumokokken-impfung-bei-erwachsenen/"
+   }
+  ]
+ },
+ {
+  "id": "pneumothorax",
+  "name": "Lungenkollaps",
+  "fachname": "Pneumothorax",
+  "region": "Brustkorb/Lunge",
+  "ort": "eine Brustseite",
+  "art": "Organ",
+  "haeufigkeit": "selten",
+  "gefuehl": "Plötzlicher, einseitiger, stechender Brustschmerz mit Atemnot, manchmal Schulterschmerz und Reizhusten.",
+  "was_passiert": "Luft gelangt in den Spalt zwischen Lunge und Brustwand. Die Lunge fällt ganz oder teilweise zusammen. Kann die Luft nicht mehr entweichen (Spannungspneumothorax), wird in Minuten der Kreislauf bedroht.",
+  "ursachen": [
+   {
+    "text": "Platzen eines Lungenbläschens, auch ohne Vorerkrankung",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Lungenkrankheiten wie schwere COPD oder Mukoviszidose",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Verletzungen des Brustkorbs oder künstliche Beatmung",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Keine Selbstbehandlung: sofort Hilfe holen."
+  ],
+  "mythos": null,
+  "behandlung": "Kleine Formen ohne Atemnot werden beobachtet. Sonst wird die Luft über Nadel oder Schlauch abgesaugt.",
+  "arzt": [
+   "112 bei plötzlichem einseitigem Brustschmerz mit Atemnot.",
+   "112 bei Blässe, Kreislaufschwäche oder blauen Lippen."
+  ],
+  "vorbeugen": [
+   "In den gesichteten Quellen fand sich keine belegte Vorbeugung. Nach einem Lungenkollaps mit dem Arzt klären, was beim Fliegen, Tauchen und Sport gilt."
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Pneumothorax: Grundlagen (Lungeninformationsdienst)",
+    "url": "https://www.lungeninformationsdienst.de/krankheiten/weitere-lungenerkrankungen/pneumothorax/grundlagen"
+   },
+   {
+    "titel": "Pneumothorax: Therapie (Lungeninformationsdienst)",
+    "url": "https://www.lungeninformationsdienst.de/krankheiten/weitere-lungenerkrankungen/pneumothorax/therapien"
+   },
+   {
+    "titel": "Pneumothorax (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/lungen-und-atemwegserkrankungen/erkrankungen-des-brustfells-und-des-mediastinums/pneumothorax"
+   }
+  ]
+ },
+ {
+  "id": "lungenembolie",
+  "name": "Lungenembolie",
+  "fachname": "Pulmonalarterielle Embolie",
+  "region": "Brustkorb/Lunge",
+  "ort": "Brust, oft beim Einatmen",
+  "art": "Gefäß",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Plötzliche Atemnot, Stechen beim Atmen, Herzrasen, Schwindel; manchmal blutiger Husten oder Ohnmacht.",
+  "was_passiert": "Ein Blutgerinnsel, meist aus einer Bein- oder Beckenvene, wandert in die Lunge und verstopft dort ein Gefäß. Das Blut nimmt weniger Sauerstoff auf, und das Herz muss gegen den Verschluss anpumpen.",
+  "ursachen": [
+   {
+    "text": "Tiefe Beinvenenthrombose als häufigster Ausgangspunkt",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Operationen, Knochenbrüche und lange Bettruhe",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Krebs, starkes Übergewicht, Rauchen, Östrogenpräparate, Gerinnungsstörungen, höheres Alter",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Sofort 112 rufen und nicht herumlaufen."
+  ],
+  "mythos": null,
+  "behandlung": "Blutverdünner; bei Kreislaufversagen wird das Gerinnsel aufgelöst oder entfernt.",
+  "arzt": [
+   "112 bei plötzlicher Atemnot, Brustschmerz beim Atmen, Ohnmacht oder blutigem Husten.",
+   "Auch 112, wenn dazu ein Bein geschwollen ist oder schmerzt."
+  ],
+  "vorbeugen": [
+   "Nach Operationen früh aufstehen und bewegen.",
+   "Bei erhöhtem Risiko ärztlich verordnete Blutverdünner oder Kompression nutzen.",
+   "Warnzeichen einer Beinvenenthrombose ernst nehmen."
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Lungenembolie (Deutsche Herzstiftung)",
+    "url": "https://herzstiftung.de/service-und-aktuelles/presse/pressemitteilungen/lungenembolie-gefahr-herz"
+   },
+   {
+    "titel": "Lungenembolie (MSD Manual, Profi-Ausgabe)",
+    "url": "https://www.msdmanuals.com/de/profi/lungenkrankheiten/lungenembolie/lungenembolie-le"
+   },
+   {
+    "titel": "Tiefe Venenthrombose (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/tiefe-venenthrombose-tvt.html"
+   }
+  ]
+ },
+ {
+  "id": "lungenentzuendung",
+  "name": "Lungenentzündung",
+  "fachname": "Pneumonie",
+  "region": "Brustkorb/Lunge",
+  "ort": "Lunge",
+  "art": "Entzündung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Plötzlich hohes Fieber, Schüttelfrost, Husten und Atemnot, manchmal Schmerz beim Atmen. Ältere Menschen wirken oft nur verwirrt oder schwach.",
+  "was_passiert": "Krankheitserreger entzünden die Lungenbläschen. Dadurch gelangt weniger Sauerstoff ins Blut. Bei Älteren und Vorerkrankten kann das lebensgefährlich werden.",
+  "ursachen": [
+   {
+    "text": "Bakterien, häufig Pneumokokken, und Viren",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Höheres Alter und chronische Krankheiten machen schwere Verläufe wahrscheinlicher",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Schonen und ausreichend trinken, verordnete Medikamente vollständig nehmen."
+  ],
+  "mythos": null,
+  "behandlung": "Bei bakterieller Ursache Antibiotika, bei schwerem Verlauf Klinik.",
+  "arzt": [
+   "Rasch zum Arzt bei hohem Fieber mit Husten und Luftnot.",
+   "112 bei starker Atemnot, blauen Lippen, Verwirrtheit oder Kreislaufschwäche."
+  ],
+  "vorbeugen": [
+   "Pneumokokken-Impfung: Die STIKO empfiehlt sie allen ab 60 sowie Risikogruppen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Lungenentzündung (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/lungenentzuendung.html"
+   },
+   {
+    "titel": "Lungenentzündung bei älteren Menschen (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/lungenentzuendung-was-ist-bei-aelteren-menschen-zu-beachten.html"
+   },
+   {
+    "titel": "Pneumokokken-Impfung bei Erwachsenen (infektionsschutz.de)",
+    "url": "https://www.infektionsschutz.de/impfen/fuer-erwachsene/pneumokokken-impfung-bei-erwachsenen/"
+   }
+  ]
+ },
+ {
+  "id": "panikattacke",
+  "name": "Brustenge bei Panikattacke",
+  "fachname": "Panikattacke",
+  "region": "Brustkorb",
+  "ort": "Brust, ganzer Körper",
+  "art": "Sonstiges",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Plötzliche starke Angst mit Brustenge, Herzrasen, Atemnot, Schwindel und Schwitzen. Der Höhepunkt ist meist innerhalb von 10 Minuten erreicht.",
+  "was_passiert": "Der Körper schaltet auf Alarm, obwohl keine Gefahr besteht. Herz und Atmung werden schneller, die Muskeln spannen sich an. Das ist sehr unangenehm, aber an sich nicht gefährlich.",
+  "ursachen": [
+   {
+    "text": "Zusammenspiel aus Veranlagung, Stress und erlernter Angst vor Körpersignalen",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Bei erstmaligen Beschwerden nicht selbst auf „nur Panik“ tippen, sondern abklären lassen."
+  ],
+  "mythos": "„Das ist nur Einbildung.“ Falsch: Die Beschwerden sind echt und gut behandelbar.",
+  "behandlung": "Psychotherapie, vor allem mit Konfrontationsübungen, und manchmal Medikamente.",
+  "arzt": [
+   "Sofort 112 bei Druck, Enge oder Schmerz in der Brust, die in Ruhe länger als fünf Minuten anhalten.",
+   "Zum Arzt bei wiederkehrenden Anfällen oder wenn man aus Angst Dinge meidet."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den Quellen nicht belegt. Frühe Behandlung kann helfen, dass sich keine Vermeidung festsetzt."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Panikattacken und Panikstörungen (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/psychische-gesundheitsst%C3%B6rungen/angstst%C3%B6rungen-und-belastungsst%C3%B6rungen/panikattacken-und-panikst%C3%B6rungen"
+   },
+   {
+    "titel": "Anzeichen eines Herzinfarkts (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/anzeichen-eines-herzinfarkts.html"
+   }
+  ]
+ },
+ {
+  "id": "arteriosklerose",
+  "name": "Arteriosklerose (verstopfte Adern)",
+  "fachname": "Atherosklerose",
+  "region": "Adern",
+  "ort": "Schlagadern im ganzen Körper, vor allem Herz, Hals, Becken und Beine",
+  "art": "Gefäß",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Jahrzehntelang spürt man nichts. Erst wenn eine Ader stark verengt ist oder sich plötzlich verschließt, kommen Beschwerden wie Brustenge, Wadenschmerz beim Gehen, Herzinfarkt oder Schlaganfall.",
+  "was_passiert": "LDL-Cholesterin dringt in die gereizte Innenwand der Ader ein. Abwehrzellen nehmen es auf, es entsteht eine Entzündung und daraus ein Polster (Plaque) aus Fett, Zellen und Bindegewebe, in das sich später Kalk einlagert. Gefährlich sind besonders weiche, fettreiche Plaques: Reißen sie auf, bildet sich ein Gerinnsel und verstopft die Ader schlagartig.",
+  "ursachen": [
+   {
+    "text": "Hohes LDL-Cholesterin: Die Teilchen lagern sich in der Gefäßwand ab",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Rauchen, Bluthochdruck und Diabetes schädigen die Innenhaut der Adern",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Bewegungsmangel, Übergewicht und ungünstige Ernährung (viel gesättigtes Fett, Transfett, Salz, Zucker)",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Höheres Alter und familiäre Veranlagung",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Bewegung: pro Woche 150 bis 300 Minuten mäßig oder 75 bis 150 Minuten kräftig, dazu an mindestens zwei Tagen Muskeltraining. Das verbessert Blutdruck, Gewicht, Zuckerstoffwechsel und Entzündungswerte.",
+   "Mittelmeerküche: viel Gemüse, Obst, Hülsenfrüchte, Nüsse, Vollkorn, Fisch und Olivenöl. In der CORDIOPREV-Studie mit Herzkranken wurde die Halsschlagader-Wand damit über 5 und 7 Jahre etwas dünner, mit fettarmer Kost nicht. Die Zahl der Plaques unterschied sich nicht.",
+   "Gesättigte Fette durch pflanzliche Öle ersetzen, Transfette meiden, weniger Salz, Zucker und verarbeitetes Fleisch.",
+   "Nicht rauchen.",
+   "Was man erwarten darf: Das Fortschreiten lässt sich gut belegt bremsen. Weiche, nicht verkalkte Plaques können sich teilweise zurückbilden, am besten belegt durch starke LDL-Senkung mit Medikamenten. In einer Studie mit 857 Personen schrumpften unter Statinen die weichen Anteile, während der dichte Kalk zunahm.",
+   "Bewegung allein: Kleine Studien deuten auf etwas weniger Plaque hin, der Beleg ist aber schwach, weil die Teilnehmer meist auch Medikamente bekamen."
+  ],
+  "mythos": "„Mit Knoblauch, Zitrone oder einer Kur kann man Adern wieder frei putzen.“ Dafür fand sich kein Beleg. Belegt sind das Bremsen der Krankheit und eine teilweise Rückbildung weicher Plaques, nicht aber wieder ganz freie Adern.",
+  "behandlung": "Behandelt werden LDL-Cholesterin (oft mit Statinen), Blutdruck und Blutzucker. Stark verengte Adern können aufgedehnt oder umgangen werden.",
+  "arzt": [
+   "112 bei Brustenge über fünf Minuten in Ruhe.",
+   "112 bei Schlaganfall-Zeichen: hängender Mundwinkel, Schwäche einer Seite, Sprachstörung.",
+   "112 bei plötzlich kaltem, blassem, schmerzendem Bein oder Arm.",
+   "Zum Arzt bei Wadenschmerz beim Gehen oder Brustenge bei Anstrengung.",
+   "Blutdruck, Cholesterin und Blutzucker regelmäßig prüfen lassen, auch ohne Beschwerden."
+  ],
+  "vorbeugen": [
+   "Nicht rauchen, regelmäßig bewegen, ausgewogen essen, Übergewicht vermeiden.",
+   "Blutdruck, LDL-Cholesterin und Blutzucker früh kontrollieren und bei Bedarf behandeln lassen.",
+   "In der PREDIMED-Navarra-Studie bewirkte ein Jahr Mittelmeerkost insgesamt keine messbare Rückbildung, wohl aber bei Menschen mit anfangs verdickter Gefäßwand. Es braucht also Jahre, nicht Wochen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Arteriosklerose (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/arteriosklerose"
+   },
+   {
+    "titel": "Atherosklerose (MSD Manual, Profi-Ausgabe)",
+    "url": "https://www.msdmanuals.com/de/profi/herz-kreislauf-krankheiten/arteriosklerose/atherosklerose"
+   },
+   {
+    "titel": "Atherosklerose (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/herz-und-gef%C3%A4%C3%9Fkrankheiten/atherosklerose/atherosklerose"
+   },
+   {
+    "titel": "Mittelmeerkost und Halsschlagader, CORDIOPREV-Studie 2021 (PubMed, englisch)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34372670/"
+   },
+   {
+    "titel": "PREDIMED-Navarra: Gefäßwanddicke unter Mittelmeerkost (PubMed, englisch)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21802081/"
+   },
+   {
+    "titel": "Statine und Zusammensetzung von Herzkranz-Plaques, 2021 (PMC, englisch)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8374741"
+   },
+   {
+    "titel": "Bewegungsprogramme und Plaque-Rückbildung, Übersichtsarbeit (PMC, englisch)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13189304/"
+   }
+  ]
+ },
+ {
+  "id": "aderverkalkung",
+  "name": "Aderverkalkung",
+  "fachname": "Gefäßkalzifikation / Koronarkalk",
+  "region": "Adern",
+  "ort": "Wände der Schlagadern",
+  "art": "Gefäß",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Kalk in den Adern tut nicht weh und wird oft zufällig im CT entdeckt. Beschwerden entstehen erst durch Engstellen.",
+  "was_passiert": "In älteren Plaques lagert sich Kalk ein, ähnlich wie bei der Knochenbildung: Muskelzellen der Aderwand verändern sich und bauen Mineral ein. Der Kalk zeigt, dass Arteriosklerose schon lange besteht. Dichter Kalk macht eine Plaque eher stabil, während weiche Plaques leichter aufreißen.",
+  "ursachen": [
+   {
+    "text": "Fortgeschrittene Arteriosklerose mit denselben Risikofaktoren: LDL-Cholesterin, Rauchen, Bluthochdruck, Diabetes, Alter",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Chronische Nierenkrankheit fördert die Verkalkung",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Dieselben Schritte wie bei Arteriosklerose: Bewegung, Mittelmeerküche, nicht rauchen.",
+   "Ehrlich gesagt: Fester Kalk gilt nach heutigem Stand als nicht rückgängig zu machen. Für Bewegung oder bestimmte Lebensmittel (auch Vitamin K) gibt es beim Menschen keinen überzeugenden Beleg, dass sie Kalk auflösen.",
+   "Ziel ist, neue weiche Plaques zu verhindern und vorhandene zu stabilisieren."
+  ],
+  "mythos": "„Der Kalk kommt von zu viel Milch oder hartem Wasser.“ Dafür fand sich in den gesichteten Quellen kein Anhalt: Der Kalk entsteht als Teil der Krankheit in der Gefäßwand. Und steigt der Kalkwert unter Statinen, gilt das eher als Zeichen einer Stabilisierung als einer Verschlechterung.",
+  "behandlung": "Nicht der Kalk selbst wird behandelt, sondern das Risiko: Cholesterin, Blutdruck, Zucker, Rauchen. Engstellen werden bei Bedarf aufgedehnt oder umgangen.",
+  "arzt": [
+   "112 bei Brustenge über fünf Minuten oder Schlaganfall-Zeichen.",
+   "Einen auffälligen Kalkbefund ärztlich besprechen und das Herz-Kreislauf-Risiko bestimmen lassen."
+  ],
+  "vorbeugen": [
+   "Risikofaktoren früh im Leben niedrig halten; das beugt der zugrunde liegenden Arteriosklerose vor.",
+   "Ein Mittel, das speziell die Verkalkung verhindert, ist nicht belegt."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Statin Effects on Vascular Calcification (American Heart Association, englisch)",
+    "url": "https://www.ahajournals.org/doi/10.1161/ATVBAHA.120.315737"
+   },
+   {
+    "titel": "Reconciling Coronary Artery Calcification in the Lipid-Lowering Era (JACC, englisch)",
+    "url": "https://www.jacc.org/doi/10.1016/j.jacadv.2025.102506"
+   },
+   {
+    "titel": "Mechanismen der Gefäßverkalkung (PMC, englisch)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13322825/"
+   },
+   {
+    "titel": "Maßnahmen gegen Gefäßverkalkung bei Nierenkrankheit, Übersicht (PMC, englisch)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9063901/"
+   },
+   {
+    "titel": "Arteriosklerose (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/arteriosklerose"
+   }
+  ]
+ },
+ {
+  "id": "bluthochdruck",
+  "name": "Bluthochdruck",
+  "fachname": "Arterielle Hypertonie",
+  "region": "Adern",
+  "ort": "ganzer Kreislauf",
+  "art": "Gefäß",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Meist spürt man nichts, oft jahrelang. Deshalb heißt er auch „stiller“ Risikofaktor.",
+  "was_passiert": "Das Blut drückt dauerhaft zu stark auf die Wände der Adern. Das schädigt die Innenhaut, fördert Arteriosklerose und belastet Herz, Gehirn, Nieren und Augen.",
+  "ursachen": [
+   {
+    "text": "Übergewicht, viel Salz, viel Alkohol, Bewegungsmangel und Rauchen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Anhaltender Stress",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Seltener Krankheiten, zum Beispiel der Nieren",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Salz senken: Die DGE empfiehlt höchstens 6 g am Tag, etwa einen Teelöffel.",
+   "Ausdauer: laut Herzstiftung etwa 30 Minuten an fünf Tagen pro Woche.",
+   "Abnehmen: Rund 4 kg weniger senken den oberen Wert im Schnitt um etwa 4 mmHg.",
+   "Realistisch bleiben: Laut IQWiG bringen Lebensstil-Änderungen etwa 4 bis 5 mmHg, ein einzelnes Medikament etwa 7 bis 8 mmHg."
+  ],
+  "mythos": "„Ich fühle mich gut, also ist mein Blutdruck in Ordnung.“ Nur Messen gibt Klarheit. Und Tabletten gehören regelmäßig genommen, nicht nach Gefühl.",
+  "behandlung": "Lebensstil-Änderungen und bei Bedarf blutdrucksenkende Medikamente, oft dauerhaft.",
+  "arzt": [
+   "Zum Arzt, wenn mehrere Messungen erhöht sind.",
+   "112 bei sehr hohem Wert zusammen mit Brustschmerz, Atemnot, Sehstörung, Lähmung oder Verwirrtheit."
+  ],
+  "vorbeugen": [
+   "Auf Gewicht, Salz, Alkohol und Bewegung achten, nicht rauchen.",
+   "Blutdruck regelmäßig messen lassen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Bluthochdruck (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/bluthochdruck-hypertonie.html"
+   },
+   {
+    "titel": "Den Blutdruck durch Lebensstil senken (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/den-blutdruck-durch-einen-veraenderten-lebensstil-senken.html"
+   },
+   {
+    "titel": "Blutdruck natürlich senken (Deutsche Herzstiftung)",
+    "url": "https://herzstiftung.de/ihre-herzgesundheit/gesund-bleiben/bluthochdruck/tipps-zu-blutdruck-natuerlich-senken"
+   },
+   {
+    "titel": "Plötzlicher Bluthochdruck (Deutsche Herzstiftung)",
+    "url": "https://herzstiftung.de/ihre-herzgesundheit/gesund-bleiben/bluthochdruck/ploetzlicher-bluthochdruck"
+   }
+  ]
+ },
+ {
+  "id": "hohes-cholesterin",
+  "name": "Hohes Cholesterin",
+  "fachname": "Hypercholesterinämie (erhöhtes LDL)",
+  "region": "Adern",
+  "ort": "Blut",
+  "art": "Sonstiges",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Man spürt nichts. Nur eine Blutuntersuchung zeigt es.",
+  "was_passiert": "LDL bringt Cholesterin von der Leber in den Körper. Ist zu viel davon im Blut, dringt es in die Aderwände ein und bildet Plaques. Je höher und je länger LDL erhöht ist, desto größer ist das Risiko für Herzinfarkt und Schlaganfall.",
+  "ursachen": [
+   {
+    "text": "Veranlagung; bei familiärer Hypercholesterinämie (etwa 0,2 bis 0,5 % der Menschen) sind die Werte von Geburt an hoch",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Viele gesättigte Fette und Transfette in der Ernährung",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Andere Krankheiten oder Medikamente",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Ballaststoffe: mindestens 30 g am Tag aus Vollkorn, Gemüse und Hülsenfrüchten. Sie senken das Cholesterin messbar, laut Herzstiftung um höchstens etwa 10 %.",
+   "Butter, Wurst und Fertiggebäck teilweise durch pflanzliche Öle und Nüsse ersetzen.",
+   "Bei der erblichen Form reicht Ernährung nicht aus."
+  ],
+  "mythos": "„Eier sind schuld am hohen Cholesterin.“ Bei den meisten Menschen wirkt Cholesterin aus dem Essen nur gering. Wichtiger ist die Art der Fette, und oft entscheidet die Veranlagung.",
+  "behandlung": "Je nach Gesamtrisiko Statine als erste Wahl. Sie senken nachweislich das Risiko für Herzinfarkt und Schlaganfall. Reicht das nicht, kommen weitere Mittel dazu.",
+  "arzt": [
+   "Werte prüfen lassen, besonders wenn Angehörige früh einen Herzinfarkt hatten.",
+   "112 bei Brustenge über fünf Minuten oder Schlaganfall-Zeichen."
+  ],
+  "vorbeugen": [
+   "Ballaststoffreich essen, gesättigte Fette durch ungesättigte ersetzen.",
+   "Bei familiärer Belastung früh testen lassen, denn die erbliche Form lässt sich nicht verhindern, aber behandeln."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Erhöhte Cholesterinwerte (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/erhoehte-cholesterinwerte.html"
+   },
+   {
+    "titel": "Familiäre Hypercholesterinämie (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/familiaere-hypercholesterinaemie-fh.html"
+   },
+   {
+    "titel": "Cholesterinspiegel senken: Was wirklich hilft (Deutsche Herzstiftung)",
+    "url": "https://herzstiftung.de/ihre-herzgesundheit/gesund-bleiben/cholesterin/cholesterinspiegel-senken"
+   },
+   {
+    "titel": "LDL-Cholesterin: Sind Butter, Eier, Käse Übeltäter? (Deutsche Herzstiftung)",
+    "url": "https://herzstiftung.de/service-und-aktuelles/presse/pressemitteilungen/tag-der-gesunden-ernaehrung-ldl-cholesterin"
+   }
+  ]
+ },
+ {
+  "id": "schaufensterkrankheit",
+  "name": "Schaufensterkrankheit",
+  "fachname": "Periphere arterielle Verschlusskrankheit (pAVK)",
+  "region": "Adern/Beine",
+  "ort": "meist Wade, auch Oberschenkel oder Gesäß",
+  "art": "Gefäß",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Krampfartiger Schmerz beim Gehen, der zum Stehenbleiben zwingt und in der Pause nachlässt. Später auch Schmerz in Ruhe.",
+  "was_passiert": "Arteriosklerose verengt die Beinschlagadern. Beim Gehen brauchen die Muskeln mehr Blut, als durchkommt. In schweren Fällen heilen Wunden nicht mehr. Die pAVK ist zugleich ein Warnzeichen für Herz und Gehirn.",
+  "ursachen": [
+   {
+    "text": "Arteriosklerose ist die weitaus häufigste Ursache",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Rauchen ist der wichtigste Risikofaktor; dazu Diabetes, Bluthochdruck, hohes Cholesterin",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Gehtraining: mindestens dreimal pro Woche 30 bis 60 Minuten über mindestens drei Monate. Es ist die wirksamste Maßnahme, um die schmerzfreie Gehstrecke zu verlängern.",
+   "Mit dem Rauchen aufhören.",
+   "Kein Gehtraining bei Ruheschmerz oder offenen Stellen."
+  ],
+  "mythos": "„Bei Schmerzen im Bein soll man es schonen.“ Bei der Schaufensterkrankheit ist gerade regelmäßiges Gehen die wichtigste Behandlung.",
+  "behandlung": "Gehtraining, Medikamente für Cholesterin und Gerinnung, bei Bedarf Aufdehnung, Stent oder Bypass.",
+  "arzt": [
+   "112 bei plötzlich kaltem, blassem, taubem oder stark schmerzendem Bein.",
+   "Rasch zum Arzt bei Schmerz in Ruhe oder Wunden an Fuß und Zehen."
+  ],
+  "vorbeugen": [
+   "Nicht rauchen, regelmäßig gehen.",
+   "Diabetes, Blutdruck und Cholesterin gut einstellen lassen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Durchblutungsstörung der Beine (PAVK) (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/durchblutungsstoerung-der-beine-pavk.html"
+   },
+   {
+    "titel": "pAVK-Therapie (Deutsche Herzstiftung)",
+    "url": "https://herzstiftung.de/infos-zu-herzerkrankungen/pavk/therapie"
+   },
+   {
+    "titel": "PAVK: Symptome und Diagnose (Deutsche Herzstiftung)",
+    "url": "https://herzstiftung.de/infos-zu-herzerkrankungen/pavk/symptome-diagnose"
+   },
+   {
+    "titel": "pAVK (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/periphere-arterielle-verschlusskrankheit-pavk"
+   }
+  ]
+ },
+ {
+  "id": "beinvenenthrombose",
+  "name": "Beinvenenthrombose",
+  "fachname": "Tiefe Venenthrombose (TVT)",
+  "region": "Adern/Beine",
+  "ort": "meist ein Bein, Wade oder Oberschenkel",
+  "art": "Gefäß",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Ein Bein schwillt an, spannt, schmerzt oder wird warm und gerötet. Manchmal spürt man nichts.",
+  "was_passiert": "In einer tiefen Vene bildet sich ein Blutgerinnsel und behindert den Rückfluss. Löst es sich, kann es in die Lunge wandern und eine Lungenembolie auslösen.",
+  "ursachen": [
+   {
+    "text": "Langes Liegen, Operationen und Knochenbrüche",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Gerinnungsstörungen, Krebs, Schwangerschaft, Östrogenpräparate",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Übergewicht, Rauchen, höheres Alter, ausgeprägte Krampfadern",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Nicht abwarten oder massieren, sondern am selben Tag abklären lassen."
+  ],
+  "mythos": null,
+  "behandlung": "Blutverdünner, meist für drei bis sechs Monate, oft mit Kompression.",
+  "arzt": [
+   "Am selben Tag zum Arzt bei einseitiger Beinschwellung oder neuem Beinschmerz.",
+   "112 bei Atemnot, Brustschmerz, Ohnmacht oder blutigem Husten."
+  ],
+  "vorbeugen": [
+   "Nach Operation oder Krankheit früh wieder aufstehen und die Beine bewegen.",
+   "Bei erhöhtem Risiko ärztlich verordnete Blutverdünner oder Kompression."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Tiefe Venenthrombose (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/tiefe-venenthrombose-tvt.html"
+   },
+   {
+    "titel": "Tiefe Venenthrombose (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/tiefe-venenthrombose-tvt"
+   },
+   {
+    "titel": "Prävention der tiefen Venenthrombose (MSD Manual, Profi-Ausgabe)",
+    "url": "https://www.msdmanuals.com/de/profi/herz-kreislauf-krankheiten/periphere-venenerkrankungen/pr%C3%A4vention-der-tiefe-venenthrombose"
+   }
+  ]
+ },
+ {
+  "id": "krampfadern",
+  "name": "Krampfadern",
+  "fachname": "Varikose",
+  "region": "Adern/Beine",
+  "ort": "Unterschenkel und Oberschenkel",
+  "art": "Gefäß",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Schwere, müde oder spannende Beine, manchmal Juckreiz oder nächtliche Wadenkrämpfe. Viele stört nur das Aussehen.",
+  "was_passiert": "Venenwände und Venenklappen sind geschwächt. Das Blut staut sich in den oberflächlichen Beinvenen, sie werden weit und geschlängelt.",
+  "ursachen": [
+   {
+    "text": "Schwache Venenwände und undichte Venenklappen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Familiäre Veranlagung, Schwangerschaften, höheres Alter und langes Stehen",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Beine bewegen: Die Wadenmuskeln pumpen das Blut zum Herzen.",
+   "Beine öfter hochlegen.",
+   "Kompressionsstrümpfe kann man probieren; wie gut sie helfen, ist noch unklar."
+  ],
+  "mythos": null,
+  "behandlung": "Bei Beschwerden können die Venen verödet, von innen verschlossen oder entfernt werden.",
+  "arzt": [
+   "Zum Arzt bei Hautveränderungen, offenen Stellen, hartem schmerzendem Strang oder einseitiger Schwellung.",
+   "Bei Blutung: Bein hochlagern, fest drücken; bei starker Blutung 112."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist nicht belegt. Bewegung unterstützt den Blutrückfluss."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Krampfadern (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/krampfadern.html"
+   },
+   {
+    "titel": "Krampfadern (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/krampfadern"
+   }
+  ]
+ },
+ {
+  "id": "venenentzuendung",
+  "name": "Oberflächliche Venenentzündung",
+  "fachname": "Thrombophlebitis",
+  "region": "Adern/Beine",
+  "ort": "oberflächliche Vene, meist am Bein",
+  "art": "Entzündung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Geröteter, warmer, harter Strang unter der Haut, der auf Druck wehtut.",
+  "was_passiert": "Eine oberflächliche Vene entzündet sich, oft mit einem kleinen Gerinnsel darin. Meist ist das harmlos und heilt in ein bis zwei Wochen. Selten reicht das Gerinnsel bis in die tiefen Venen.",
+  "ursachen": [
+   {
+    "text": "Bei bis zu 90 % sind Krampfadern der Ausgangspunkt",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Venenkatheter oder Verletzungen der Vene",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Wenig Bewegung, Schwangerschaft, Krebs und starkes Übergewicht erhöhen das Risiko",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "In Bewegung bleiben, Bein zwischendurch hochlagern."
+  ],
+  "mythos": null,
+  "behandlung": "Entzündungshemmende Schmerzmittel, Kompression, bei größerem Gerinnsel auch Blutverdünner.",
+  "arzt": [
+   "Zeitnah zum Arzt, um eine tiefe Thrombose auszuschließen.",
+   "112 bei Atemnot oder Brustschmerz."
+  ],
+  "vorbeugen": [
+   "Bewegungsmangel vermeiden, Krampfadern bei Beschwerden behandeln lassen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Venenentzündung (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/venenentzuendung"
+   },
+   {
+    "titel": "Phlebitis (NHS, englisch)",
+    "url": "https://www.nhs.uk/conditions/phlebitis/"
+   },
+   {
+    "titel": "Oberflächliche Venenthrombose (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/herz-und-gef%C3%A4%C3%9Fkrankheiten/erkrankungen-der-venen/oberfl%C3%A4chliche-venenthrombose"
+   }
+  ]
+ },
+ {
+  "id": "raynaud",
+  "name": "Weiße Finger bei Kälte",
+  "fachname": "Raynaud-Syndrom",
+  "region": "Adern/Hände",
+  "ort": "Finger, manchmal Zehen",
+  "art": "Gefäß",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Finger werden bei Kälte oder Stress blass oder bläulich, taub und kribbelig, danach brennend und rot. Es dauert Minuten bis Stunden.",
+  "was_passiert": "Die kleinen Schlagadern der Finger ziehen sich zu stark zusammen. Für kurze Zeit kommt kaum Blut an. Bei der einfachen Form entsteht kein Schaden.",
+  "ursachen": [
+   {
+    "text": "Kälte und Stress als Auslöser; meist keine Grundkrankheit",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Seltener Folge von Rheuma-Krankheiten wie Sklerodermie",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Nikotin und manche Medikamente, etwa Betablocker, verstärken es",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Hände und ganzen Körper warm halten, Kälte meiden.",
+   "Mit dem Rauchen aufhören."
+  ],
+  "mythos": null,
+  "behandlung": "Meist reichen Wärme und Vermeiden der Auslöser, sonst gefäßerweiternde Medikamente.",
+  "arzt": [
+   "Zum Arzt bei Wunden an den Fingerspitzen, nur einseitigen Beschwerden oder zusätzlichen Gelenk- und Hautbeschwerden."
+  ],
+  "vorbeugen": [
+   "Anfällen beugt man durch Wärme, Nichtrauchen und Meiden von Auslösern vor."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Raynaud-Syndrom (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/herz-und-gef%C3%A4%C3%9Fkrankheiten/periphere-arterielle-verschlusskrankheit/raynaud-syndrom"
+   },
+   {
+    "titel": "Raynaud's phenomenon (NHS inform, englisch)",
+    "url": "https://www.nhsinform.scot/illnesses-and-conditions/a-to-z/raynauds-phenomenon/"
+   }
+  ]
+ },
+ {
+  "id": "sodbrennen",
+  "name": "Sodbrennen",
+  "fachname": "Gastroösophageale Refluxkrankheit",
+  "region": "Bauch/Speiseröhre",
+  "ort": "hinter dem Brustbein, Oberbauch",
+  "art": "Organ",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Brennen hinter dem Brustbein, saures Aufstoßen, oft nach dem Essen oder im Liegen.",
+  "was_passiert": "Der Schließmuskel zwischen Speiseröhre und Magen schließt nicht richtig. Magensäure fließt zurück und reizt die Speiseröhre. Meist ist nicht zu viel Säure das Problem, sondern dass sie am falschen Ort ist.",
+  "ursachen": [
+   {
+    "text": "Schwacher Schließmuskel am Mageneingang, manchmal mit Zwerchfellbruch",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Starkes Übergewicht",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Rauchen, Alkohol und bestimmte Medikamente",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Bei Übergewicht abnehmen.",
+   "2 bis 3 Stunden vor dem Schlafen nichts mehr essen, Kopfende des Bettes erhöhen.",
+   "Eigene Auslöser meiden, zum Beispiel sehr Fettiges, Kaffee, Alkohol. Wie gut solche Änderungen helfen, ist laut IQWiG nicht gut untersucht."
+  ],
+  "mythos": "„Sodbrennen heißt, der Magen macht zu viel Säure.“ Meist ist die Säuremenge normal, der Verschluss ist undicht.",
+  "behandlung": "Säurehemmende Medikamente; selten ein Eingriff.",
+  "arzt": [
+   "Sofort 112 bei Druck, Enge oder Schmerz in der Brust, die in Ruhe länger als fünf Minuten anhalten. Sodbrennen und Herzinfarkt lassen sich leicht verwechseln.",
+   "112 bei Bluterbrechen oder kaffeesatzartigem Erbrochenen.",
+   "Zum Arzt bei Schluckbeschwerden, ungewolltem Gewichtsverlust oder Sodbrennen an den meisten Tagen über drei Wochen."
+  ],
+  "vorbeugen": [
+   "Gesundes Gewicht halten und nicht rauchen; der Nutzen einzelner Ernährungsregeln ist wenig belegt."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Sodbrennen und Refluxkrankheit (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/sodbrennen-refluxkrankheit"
+   },
+   {
+    "titel": "Wie wird Reflux behandelt? (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/wie-wird-reflux-behandelt.2100.de.html?part=behandlung-so"
+   },
+   {
+    "titel": "Refluxkrankheit (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/verdauungsst%C3%B6rungen/speiser%C3%B6hrenerkrankungen-und-schluckst%C3%B6rungen/gastro%C3%B6sophageale-refluxkrankheit-gerd"
+   },
+   {
+    "titel": "Heartburn (NHS Cheshire and Merseyside, englisch)",
+    "url": "https://www.cheshireandmerseyside.nhs.uk/your-health/helping-you-stay-well/self-care/heartburn/"
+   }
+  ]
+ },
+ {
+  "id": "gastritis",
+  "name": "Magenschleimhautentzündung",
+  "fachname": "Gastritis",
+  "region": "Bauch/Magen",
+  "ort": "Oberbauch",
+  "art": "Entzündung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Magenschmerzen, Völlegefühl, Übelkeit oder Blähungen. Manche spüren nichts.",
+  "was_passiert": "Die Schutzschicht des Magens ist geschädigt, und die Magensäure reizt die Schleimhaut. Hält das lange an, kann ein Geschwür entstehen.",
+  "ursachen": [
+   {
+    "text": "Infektion mit dem Bakterium Helicobacter pylori",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Entzündungshemmende Schmerzmittel wie Ibuprofen, Diclofenac oder ASS",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Viel Alkohol und Rauchen",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Auf Alkohol und Rauchen verzichten.",
+   "Schmerzmittel nicht dauerhaft ohne ärztlichen Rat nehmen."
+  ],
+  "mythos": null,
+  "behandlung": "Auslöser absetzen, säurehemmende Mittel, bei Helicobacter eine Kombination mit Antibiotika.",
+  "arzt": [
+   "112 bei Bluterbrechen, schwarzem Stuhl mit Schwäche oder plötzlichem stärkstem Bauchschmerz.",
+   "Zum Arzt, wenn die Beschwerden anhalten."
+  ],
+  "vorbeugen": [
+   "Schmerzmittel sparsam und nach Rücksprache nutzen, wenig Alkohol, nicht rauchen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Gastritis (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/magenschleimhautentzuendung-gastritis.html"
+   },
+   {
+    "titel": "Gastritis (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/gastritis"
+   }
+  ]
+ },
+ {
+  "id": "magengeschwuer",
+  "name": "Magen- und Zwölffingerdarmgeschwür",
+  "fachname": "Ulcus ventriculi / duodeni",
+  "region": "Bauch/Magen",
+  "ort": "Oberbauch",
+  "art": "Organ",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Bohrender oder brennender Schmerz im Oberbauch, Völlegefühl, Übelkeit, wenig Appetit. Bei Schmerzmitteln als Ursache bleibt es oft unbemerkt, bis es blutet.",
+  "was_passiert": "In der Schleimhaut entsteht eine tiefe Wunde. Säure hindert sie am Heilen. Gefährlich wird es, wenn sie blutet oder durchbricht.",
+  "ursachen": [
+   {
+    "text": "Helicobacter pylori",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Regelmäßige Einnahme entzündungshemmender Schmerzmittel, verstärkt zusammen mit Kortison",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Schwere Erkrankung, große Verbrennungen oder Verletzungen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Anhaltender seelischer Stress: Die Studienlage ist uneinheitlich",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Mit dem Arzt klären, ob Schmerzmittel abgesetzt oder ersetzt werden können."
+  ],
+  "mythos": "„Magengeschwüre kommen von Stress und scharfem Essen.“ Haupttäter sind ein Bakterium und bestimmte Schmerzmittel. Ob Alltagsstress allein ein Geschwür macht, ist nicht geklärt.",
+  "behandlung": "Säurehemmer; bei Helicobacter meist vier Medikamente gleichzeitig. Blutungen werden bei einer Magenspiegelung gestillt.",
+  "arzt": [
+   "112 bei Bluterbrechen, schwarzem Stuhl mit Schwindel oder plötzlichem brettharten Bauch.",
+   "Zum Arzt bei wiederkehrenden Oberbauchschmerzen oder Gewichtsverlust."
+  ],
+  "vorbeugen": [
+   "Entzündungshemmende Schmerzmittel nur so lange wie nötig; bei längerer Einnahme nach Magenschutz fragen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Magen- und Zwölffingerdarmgeschwüre (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/magen-und-zwoelffingerdarmgeschwuere.html"
+   },
+   {
+    "titel": "Magengeschwür (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/magengeschwuer"
+   },
+   {
+    "titel": "Zwölffingerdarmgeschwür (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/zwoelffingerdarmgeschwuer"
+   }
+  ]
+ },
+ {
+  "id": "reizmagen",
+  "name": "Reizmagen",
+  "fachname": "Funktionelle Dyspepsie",
+  "region": "Bauch/Magen",
+  "ort": "Oberbauch",
+  "art": "Sonstiges",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Schmerzen oder Brennen im Oberbauch, schnelles Sattsein und Völlegefühl, obwohl nichts Krankhaftes gefunden wird.",
+  "was_passiert": "Der Magen reagiert empfindlicher als normal oder entspannt sich nach dem Essen nicht gut. Körperliche und seelische Einflüsse wirken vermutlich zusammen.",
+  "ursachen": [
+   {
+    "text": "Gestörte Dehnung oder Entleerung des Magens",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Helicobacter-Infektion, veränderte Darmflora",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Stress, Angst oder Niedergeschlagenheit",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Mehrere kleine Mahlzeiten, langsam essen, sehr Fettiges meiden. Gute Studien dazu fehlen.",
+   "Eine Kombination aus Pfefferminz- und Kümmelöl kann nach Studien lindern."
+  ],
+  "mythos": null,
+  "behandlung": "Säurehemmer können etwas helfen, bei Helicobacter eine Behandlung des Keims; bei starken Beschwerden auch Psychotherapie.",
+  "arzt": [
+   "Zum Arzt bei Gewichtsverlust, Schluckbeschwerden, Blut im Stuhl oder neuen Beschwerden im höheren Alter."
+  ],
+  "vorbeugen": [
+   "Eine belegte Vorbeugung ist nicht bekannt."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Reizmagen (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/reizmagen-funktionelle-dyspepsie.html"
+   },
+   {
+    "titel": "Was kann bei einem Reizmagen helfen? (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/was-kann-bei-einem-reizmagen-helfen.html"
+   },
+   {
+    "titel": "Reizmagensyndrom (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/reizmagen-funktionelle-dyspepsie"
+   }
+  ]
+ },
+ {
+  "id": "reizdarm",
+  "name": "Reizdarm",
+  "fachname": "Reizdarmsyndrom",
+  "region": "Bauch/Darm",
+  "ort": "ganzer Bauch, oft Unterbauch",
+  "art": "Sonstiges",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Wiederkehrende Bauchschmerzen, Krämpfe und Blähungen mit Durchfall, Verstopfung oder beidem.",
+  "was_passiert": "Der Darm ist nicht sichtbar krank, reagiert aber überempfindlich. Nerven, Darmmuskeln und Darmflora scheinen aus dem Takt zu sein. Es ist belastend, aber nicht gefährlich.",
+  "ursachen": [
+   {
+    "text": "Überempfindliche Darmnerven",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Veränderte Darmbewegung oder Darmflora",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Leichte Entzündungen der Darmwand, zum Beispiel nach einem Infekt",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Pfefferminzöl in magensaftresistenten Kapseln hilft manchen, zumindest kurzfristig.",
+   "FODMAP-arme Kost einige Wochen testen, am besten mit Ernährungsberatung, danach Lebensmittel wieder einführen.",
+   "Wer Ballaststoffe probieren will: eher lösliche und langsam steigern; ein Nutzen von Präparaten ist nicht nachgewiesen."
+  ],
+  "mythos": null,
+  "behandlung": "Je nach Hauptbeschwerde Medikamente gegen Krämpfe, Durchfall oder Verstopfung, manchmal Psychotherapie.",
+  "arzt": [
+   "Zum Arzt bei Blut im Stuhl, Gewichtsverlust, Fieber, nächtlichen Beschwerden oder neuem Beginn im höheren Alter."
+  ],
+  "vorbeugen": [
+   "Eine belegte Vorbeugung ist nicht bekannt, weil die Ursache nicht geklärt ist."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Reizdarmsyndrom (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/reizdarmsyndrom.html"
+   },
+   {
+    "titel": "Was hilft bei Reizdarm? (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/was-hilft-bei-reizdarm-und-was-nicht.html"
+   },
+   {
+    "titel": "Reizdarmsyndrom (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/reizdarmsyndrom"
+   }
+  ]
+ },
+ {
+  "id": "blinddarmentzuendung",
+  "name": "Blinddarmentzündung",
+  "fachname": "Appendizitis",
+  "region": "Bauch/Darm",
+  "ort": "beginnt um den Nabel, wandert in den rechten Unterbauch",
+  "art": "Entzündung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Der Schmerz beginnt oft am Nabel und zieht nach einigen Stunden nach rechts unten. Husten und Gehen tun weh, dazu Übelkeit und leichtes Fieber.",
+  "was_passiert": "Der Wurmfortsatz am Blinddarm ist entzündet. Bricht er durch, gelangen Keime in die Bauchhöhle, und es droht eine lebensgefährliche Bauchfellentzündung.",
+  "ursachen": [
+   {
+    "text": "Verstopfung der Öffnung des Wurmfortsatzes; oft bleibt der Auslöser unklar",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Nichts essen, keine Wärme und keine Abführmittel, sondern sofort untersuchen lassen."
+  ],
+  "mythos": "„Es muss immer sofort operiert werden.“ In unkomplizierten Fällen können Antibiotika reichen; bei etwa 40 von 100 kommt es aber zu Rückfall oder Versagen.",
+  "behandlung": "Meist Entfernung per Bauchspiegelung, vorher Antibiotika.",
+  "arzt": [
+   "Sofort in die Notaufnahme bei wanderndem Schmerz in den rechten Unterbauch, Fieber und Erbrechen.",
+   "112 bei hartem Bauch, kaltem Schweiß, Blässe oder Kreislaufschwäche; das spricht für einen Durchbruch.",
+   "Bei Kindern, Schwangeren und Älteren sind die Zeichen oft untypisch: früh untersuchen lassen."
+  ],
+  "vorbeugen": [
+   "Eine Vorbeugung ist nicht belegt. Entscheidend ist, früh zu reagieren."
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Blinddarmentzündung (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/blinddarmentzuendung-appendizitis.html"
+   },
+   {
+    "titel": "Muss immer operiert werden? (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/blinddarmentzuendung-muss-immer-operiert-werden.html"
+   },
+   {
+    "titel": "Blinddarmentzündung (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/blinddarmentzuendung"
+   }
+  ]
+ },
+ {
+  "id": "divertikulitis",
+  "name": "Entzündete Darmausstülpungen",
+  "fachname": "Divertikulitis",
+  "region": "Bauch/Darm",
+  "ort": "meist linker Unterbauch",
+  "art": "Entzündung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Plötzlicher dumpfer Schmerz, meist links unten, oft mit leichtem Fieber.",
+  "was_passiert": "An Schwachstellen der Darmwand stülpt sich die Schleimhaut nach außen (Divertikel). Die meisten merken nie etwas davon. Entzünden sie sich, schmerzt es; selten bilden sich Eiter oder ein Durchbruch.",
+  "ursachen": [
+   {
+    "text": "Ballaststoffarme Kost mit viel rotem Fleisch, Bewegungsmangel, Übergewicht und Rauchen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Schmerzmittel vom NSAR-Typ und Kortison",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Veränderte Darmflora",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Außerhalb des Schubs ballaststoffreich essen und viel bewegen; im akuten Schub vorübergehend ballaststoffarm nach ärztlichem Rat."
+  ],
+  "mythos": "„Nüsse, Körner und Popcorn sind verboten.“ Das ist widerlegt: Untersuchungen fanden keinen Zusammenhang.",
+  "behandlung": "Leichte Fälle heilen oft mit Schonung, teils Antibiotika; Komplikationen werden operiert.",
+  "arzt": [
+   "Am selben Tag zum Arzt bei anhaltendem Unterbauchschmerz mit Fieber.",
+   "112 bei hartem Bauch, starker Verschlechterung oder starker Darmblutung."
+  ],
+  "vorbeugen": [
+   "Ballaststoffe aus Vollkorn, Gemüse und Hülsenfrüchten sowie Bewegung senken das Risiko.",
+   "Nicht rauchen, Übergewicht vermeiden."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Divertikelkrankheit und Divertikulitis (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/divertikelkrankheit-und-divertikulitis.html"
+   },
+   {
+    "titel": "Divertikulitis (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/divertikulitis"
+   },
+   {
+    "titel": "Kolonische Divertikulitis (MSD Manual, Profi-Ausgabe)",
+    "url": "https://www.msdmanuals.com/de/profi/gastrointestinale-erkrankungen/divertikulose/kolonische-divertikulitis"
+   }
+  ]
+ },
+ {
+  "id": "morbus-crohn",
+  "name": "Morbus Crohn",
+  "fachname": "Morbus Crohn",
+  "region": "Bauch/Darm",
+  "ort": "jeder Abschnitt, oft rechter Unterbauch",
+  "art": "Entzündung",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Bauchschmerzen und langer Durchfall in Schüben, Müdigkeit und Gewichtsverlust.",
+  "was_passiert": "Das Abwehrsystem greift die Darmwand an. Die Entzündung kann vom Mund bis zum After auftreten und tiefe Schichten erfassen. So können Engstellen, Fisteln und Abszesse entstehen.",
+  "ursachen": [
+   {
+    "text": "Überreaktion des Abwehrsystems bei genetischer Veranlagung",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Rauchen erhöht das Risiko und verschlechtert den Verlauf",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Mit dem Rauchen aufhören: Das senkt die Rückfallgefahr."
+  ],
+  "mythos": null,
+  "behandlung": "Entzündungshemmende Medikamente, bei schwererem Verlauf Biologika, manchmal Operation. Heilbar ist er bisher nicht.",
+  "arzt": [
+   "Zum Arzt bei wochenlangem Durchfall, Blut im Stuhl, Fieber oder Gewichtsverlust.",
+   "112 bei starkem Bauchschmerz mit Erbrechen und hartem Bauch."
+  ],
+  "vorbeugen": [
+   "Nicht rauchen. Darüber hinaus ist keine Vorbeugung belegt."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Morbus Crohn (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/morbus-crohn.html"
+   },
+   {
+    "titel": "Morbus Crohn (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/morbus-crohn"
+   },
+   {
+    "titel": "Chronisch-entzündliche Darmerkrankungen (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/verdauungsst%C3%B6rungen/chronisch-entz%C3%BCndliche-darmerkrankungen-ced/%C3%BCbersicht-%C3%BCber-chronisch-entz%C3%BCndliche-darmerkrankungen-ced"
+   }
+  ]
+ },
+ {
+  "id": "colitis-ulcerosa",
+  "name": "Colitis ulcerosa",
+  "fachname": "Colitis ulcerosa",
+  "region": "Bauch/Darm",
+  "ort": "Dickdarm und Enddarm",
+  "art": "Entzündung",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Schübe mit blutigem Durchfall, Bauchkrämpfen und ständigem Stuhldrang.",
+  "was_passiert": "Die Schleimhaut des Dickdarms ist dauerhaft entzündet, immer ab dem Enddarm. Es bilden sich kleine blutende Geschwüre.",
+  "ursachen": [
+   {
+    "text": "Fehlsteuerung des Abwehrsystems im Darm bei genetischer Veranlagung",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Medikamente auch in ruhigen Phasen nach Plan nehmen."
+  ],
+  "mythos": "„Rauchen schützt vor Colitis, also ist es gut.“ Das Risiko ist bei Rauchern zwar niedriger, die übrigen Schäden überwiegen aber bei Weitem.",
+  "behandlung": "Entzündungshemmer (5-ASA), bei stärkeren Schüben Kortison oder Biologika, gelegentlich Operation.",
+  "arzt": [
+   "Zum Arzt bei Blut im Stuhl, immer.",
+   "112 bei starker Blutung, hohem Fieber mit starkem Bauchschmerz oder Kreislaufschwäche."
+  ],
+  "vorbeugen": [
+   "Eine belegte Vorbeugung ist nicht bekannt."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Colitis ulcerosa (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/colitis-ulcerosa"
+   },
+   {
+    "titel": "Colitis ulcerosa (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/verdauungsst%C3%B6rungen/chronisch-entz%C3%BCndliche-darmerkrankungen-ced/colitis-ulcerosa"
+   }
+  ]
+ },
+ {
+  "id": "gallensteine",
+  "name": "Gallensteine und Gallenkolik",
+  "fachname": "Cholelithiasis",
+  "region": "Bauch/Galle",
+  "ort": "rechter Oberbauch, unter den Rippen",
+  "art": "Organ",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Meist unbemerkt. Eine Kolik ist ein starker Schmerz im rechten oder mittleren Oberbauch, der sich über 15 Minuten bis eine Stunde steigert.",
+  "was_passiert": "In der Gallenblase verklumpen Bestandteile der Galle, meist Cholesterin, zu Steinen. Klemmt ein Stein im Ausgang, zieht sich die Gallenblase krampfhaft zusammen.",
+  "ursachen": [
+   {
+    "text": "Zu viel Cholesterin in der Galle",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Übergewicht, Schwangerschaft, Östrogenpräparate, Diabetes",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Sehr schnelles Abnehmen, etwa durch Crash-Diäten oder nach Magenoperation",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Bei Übergewicht langsam abnehmen: etwa 0,5 bis 1 kg pro Woche."
+  ],
+  "mythos": "„Jeder Gallenstein muss raus.“ Steine ohne Beschwerden werden meist nicht behandelt; pro Jahr kommt es nur bei etwa 0,2 % zu Komplikationen.",
+  "behandlung": "Bei Beschwerden wird die Gallenblase meist per Bauchspiegelung entfernt. Man kann ohne sie normal leben.",
+  "arzt": [
+   "Noch am selben Tag zum Arzt bei stundenlangem Oberbauchschmerz.",
+   "Sofort in die Klinik oder 112 bei Fieber, Schüttelfrost oder Gelbsucht."
+  ],
+  "vorbeugen": [
+   "Gesundes Gewicht halten, keine Crash-Diäten und kein Jo-Jo-Abnehmen.",
+   "Ballaststoffreich essen, regelmäßig bewegen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Gallensteine (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/gallensteine.html"
+   },
+   {
+    "titel": "Gallensteine (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/gallensteine"
+   },
+   {
+    "titel": "Dieting & Gallstones (NIDDK, englisch)",
+    "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/dieting"
+   },
+   {
+    "titel": "Gallstones: Prevention (NHS, englisch)",
+    "url": "https://www.nhs.uk/conditions/gallstones/prevention/"
+   }
+  ]
+ },
+ {
+  "id": "gallenblasenentzuendung",
+  "name": "Gallenblasenentzündung",
+  "fachname": "Cholezystitis",
+  "region": "Bauch/Galle",
+  "ort": "rechter Oberbauch",
+  "art": "Entzündung",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Starker, anhaltender Schmerz rechts oben im Bauch mit Fieber und Übelkeit.",
+  "was_passiert": "Meist verschließt ein Gallenstein den Ausgang. Die gestaute Galle reizt die Wand, sie schwillt an und kann sich mit Bakterien infizieren.",
+  "ursachen": [
+   {
+    "text": "Gallensteine als häufigste Ursache",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Seltener schwere andere Erkrankungen",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Nicht abwarten, untersuchen lassen."
+  ],
+  "mythos": null,
+  "behandlung": "Klinik mit Antibiotika und meist früher Entfernung der Gallenblase.",
+  "arzt": [
+   "Sofort in die Notaufnahme bei Oberbauchschmerz mit Fieber.",
+   "112 bei Schüttelfrost, Gelbsucht, Verwirrtheit oder Kreislaufschwäche."
+  ],
+  "vorbeugen": [
+   "Indirekt: Gallensteinen vorbeugen; Steine mit Beschwerden behandeln lassen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Cholezystitis (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/leber-und-gallenst%C3%B6rungen/erkrankungen-von-gallenblase-und-galleng%C3%A4ngen/cholezystitis"
+   },
+   {
+    "titel": "Gallensteine (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/gallensteine.html"
+   }
+  ]
+ },
+ {
+  "id": "akute-pankreatitis",
+  "name": "Akute Bauchspeicheldrüsenentzündung",
+  "fachname": "Akute Pankreatitis",
+  "region": "Bauch/Bauchspeicheldrüse",
+  "ort": "mittlerer Oberbauch, bei der Hälfte bis in den Rücken",
+  "art": "Entzündung",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Plötzlicher sehr starker Oberbauchschmerz, oft bis in den Rücken, mit Übelkeit und Erbrechen.",
+  "was_passiert": "Verdauungsstoffe werden schon in der Drüse aktiv und greifen sie an. Meist heilt das in ein bis zwei Wochen. Schwere Verläufe können Organe versagen lassen.",
+  "ursachen": [
+   {
+    "text": "Gallensteine und Alkohol: zusammen über 70 % der Fälle",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Seltener Medikamente oder sehr hohe Blutfette",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Keine Selbstbehandlung, sofort in die Klinik.",
+   "Danach Alkohol meiden."
+  ],
+  "mythos": null,
+  "behandlung": "Klinik mit Flüssigkeit, Schmerzmitteln und Überwachung; Gallensteine werden entfernt.",
+  "arzt": [
+   "Sofort in die Notaufnahme oder 112 bei plötzlichem starkem Oberbauchschmerz mit Erbrechen.",
+   "112 bei Kreislaufschwäche, Atemnot oder Verwirrtheit."
+  ],
+  "vorbeugen": [
+   "Wenig oder keinen Alkohol trinken, nicht rauchen.",
+   "Waren Gallensteine schuld, verhindert die Entfernung der Gallenblase Rückfälle."
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Akute Pankreatitis (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/akute-entzuendung-der-bauchspeicheldruese-pankreatitis.html"
+   },
+   {
+    "titel": "Akute Pankreatitis (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/entzuendung-der-bauchspeicheldruese"
+   },
+   {
+    "titel": "Akute Pankreatitis (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/verdauungsst%C3%B6rungen/pankreatitis/akute-pankreatitis"
+   }
+  ]
+ },
+ {
+  "id": "chronische-pankreatitis",
+  "name": "Chronische Bauchspeicheldrüsenentzündung",
+  "fachname": "Chronische Pankreatitis",
+  "region": "Bauch/Bauchspeicheldrüse",
+  "ort": "Oberbauch und Rücken",
+  "art": "Entzündung",
+  "haeufigkeit": "selten",
+  "gefuehl": "Oberbauchschmerzen dauernd oder in Schüben, später fettiger Stuhl und Gewichtsverlust.",
+  "was_passiert": "Die Drüse vernarbt allmählich. Es fehlen Verdauungsstoffe und später auch Insulin, sodass Diabetes entsteht. Das Risiko für Bauchspeicheldrüsenkrebs ist erhöht.",
+  "ursachen": [
+   {
+    "text": "Hoher Alkoholkonsum",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Rauchen",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Ganz auf Alkohol und Rauchen verzichten, um weitere Schäden zu vermeiden."
+  ],
+  "mythos": null,
+  "behandlung": "Schmerzbehandlung, Verdauungsenzyme als Kapseln, Behandlung von Diabetes, manchmal Eingriffe.",
+  "arzt": [
+   "Zum Arzt bei wiederkehrendem Oberbauchschmerz, Gewichtsverlust oder Gelbsucht.",
+   "112 bei plötzlichem stärkstem Oberbauchschmerz."
+  ],
+  "vorbeugen": [
+   "Nicht rauchen und wenig oder keinen Alkohol trinken."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Chronische Pankreatitis (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/verdauungsst%C3%B6rungen/pankreatitis/chronische-pankreatitis"
+   },
+   {
+    "titel": "Chronic Pancreatitis and Diet (NHS Schottland, englisch)",
+    "url": "https://www.rightdecisions.scot.nhs.uk/patient-information-leaflets/primary-community-services/dietetics/chronic-pancreatitis-and-diet-information/"
+   }
+  ]
+ },
+ {
+  "id": "milzschmerzen",
+  "name": "Vergrößerte Milz und Milzschmerz",
+  "fachname": "Splenomegalie, Milzinfarkt",
+  "region": "Bauch/Milz",
+  "ort": "linker Oberbauch unter den Rippen",
+  "art": "Organ",
+  "haeufigkeit": "selten",
+  "gefuehl": "Druck oder Völlegefühl links oben. Plötzlicher starker Schmerz kann auf einen Milzinfarkt oder Riss hindeuten.",
+  "was_passiert": "Die Milz filtert das Blut. Bei manchen Krankheiten schwillt sie an, wird empfindlich und kann bei Stößen leichter reißen. Ein Riss kann stark in den Bauch bluten.",
+  "ursachen": [
+   {
+    "text": "Immer Folge einer anderen Krankheit: Infektionen wie Pfeiffersches Drüsenfieber, Lebererkrankungen, Blutkrankheiten",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Riss meist durch Stoß oder Unfall",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Kein Kontaktsport und kein schweres Heben, bis der Arzt die Milz als normal groß bestätigt."
+  ],
+  "mythos": null,
+  "behandlung": "Behandelt wird die Grundkrankheit; bei einem Riss Überwachung in der Klinik oder Operation.",
+  "arzt": [
+   "112 bei plötzlichem starkem Schmerz links oben, besonders nach Sturz oder mit Schwindel und Blässe.",
+   "Zum Arzt bei anhaltendem Druck links oben."
+  ],
+  "vorbeugen": [
+   "Beim Pfeifferschen Drüsenfieber Kontaktsport meiden; das beugt einem Milzriss vor."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Vergrößerte Milz (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/bluterkrankungen/milzerkrankungen/vergr%C3%B6%C3%9Ferte-milz"
+   },
+   {
+    "titel": "Pfeiffersches Drüsenfieber, Kurzinformation (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/kurzinformationen-infektionen/herpesvirusinfektionen/infekti%C3%B6se-mononukleose-pfeiffersches-dr%C3%BCsenfieber"
+   }
+  ]
+ },
+ {
+  "id": "leistenbruch",
+  "name": "Leisten- und Nabelbruch",
+  "fachname": "Hernie",
+  "region": "Bauch/Leiste",
+  "ort": "Leiste oder Nabel",
+  "art": "Sonstiges",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Weiche Beule, die beim Husten oder Heben hervortritt, mit Ziehen oder Druck. Im Liegen verschwindet sie oft.",
+  "was_passiert": "Durch eine Schwachstelle der Bauchwand drückt sich Bauchfell, manchmal mit Darm, nach außen. Klemmt der Darm ein, wird er nicht mehr durchblutet und kann in Stunden absterben.",
+  "ursachen": [
+   {
+    "text": "Schwachstelle der Bauchwand, angeboren oder erworben",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Beim Nabelbruch: Übergewicht, Schwangerschaft oder Flüssigkeit im Bauch",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Bei Beschwerden schweres Heben meiden, bis der Bruch untersucht ist."
+  ],
+  "mythos": "„Der Bruch kommt vom schweren Heben.“ Laut MSD Manual macht Heben ihn eher sichtbar, die Schwachstelle war meist schon da.",
+  "behandlung": "Meist Operation, oft mit Netz. Männer ohne Beschwerden können abwarten; Frauen wird eher zur Operation geraten.",
+  "arzt": [
+   "112 oder sofort Notaufnahme, wenn die Beule hart, rot und sehr schmerzhaft ist oder Erbrechen und Fieber dazukommen."
+  ],
+  "vorbeugen": [
+   "Einem Bruch lässt sich nach den Quellen nicht sicher vorbeugen. Eine geplante Operation verhindert das Einklemmen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Leistenbruch (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/verdauungsst%C3%B6rungen/gastrointestinale-notf%C3%A4lle/leistenbruch"
+   },
+   {
+    "titel": "Leistenbruch bei Männern (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/wie-wird-ein-leistenbruch-bei-maennern-behandelt.html"
+   },
+   {
+    "titel": "Leistenbruch bei Frauen (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/wie-wird-ein-leistenbruch-oder-schenkelbruch-bei-frauen-behandelt.html"
+   }
+  ]
+ },
+ {
+  "id": "verstopfung",
+  "name": "Verstopfung",
+  "fachname": "Obstipation",
+  "region": "Bauch/Darm",
+  "ort": "Unterbauch",
+  "art": "Organ",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Harter, seltener Stuhl, starkes Pressen, Druck und Völlegefühl im Bauch.",
+  "was_passiert": "Der Stuhl bleibt zu lange im Dickdarm, dort wird ihm Wasser entzogen. Er wird hart und schwer auszuscheiden.",
+  "ursachen": [
+   {
+    "text": "Wenig Ballaststoffe, wenig Trinken, wenig Bewegung",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Unterdrückter Stuhldrang",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Medikamente wie Opioide oder Eisenpräparate",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Mehr Obst, Gemüse und Vollkorn, dazu 1,5 bis 2 Liter trinken.",
+   "Täglich gehen oder bewegen.",
+   "Sich Zeit lassen und dem Drang gleich nachgeben."
+  ],
+  "mythos": null,
+  "behandlung": "Abführmittel, wenn die Grundmaßnahmen nicht reichen; Medikamente überprüfen.",
+  "arzt": [
+   "112 oder Notaufnahme bei krampfartigem Schmerz mit Erbrechen und ohne Stuhl und Winde: möglicher Darmverschluss.",
+   "Zum Arzt bei Blut im Stuhl, Gewichtsverlust oder plötzlich verändertem Stuhlgang."
+  ],
+  "vorbeugen": [
+   "Ballaststoffe, ausreichend trinken, Bewegung und den Stuhldrang nicht aufschieben."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Verstopfung bei Erwachsenen (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/verstopfung-bei-erwachsenen"
+   },
+   {
+    "titel": "Verstopfung bei Erwachsenen (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/verdauungsst%C3%B6rungen/symptome-von-verdauungsst%C3%B6rungen/verstopfung-bei-erwachsenen"
+   }
+  ]
+ },
+ {
+  "id": "darmverschluss",
+  "name": "Darmverschluss",
+  "fachname": "Mechanischer Ileus",
+  "region": "Bauch/Darm",
+  "ort": "ganzer Bauch",
+  "art": "Organ",
+  "haeufigkeit": "selten",
+  "gefuehl": "Krampfschmerz in Wellen, geblähter Bauch, Erbrechen, weder Stuhl noch Winde.",
+  "was_passiert": "Der Darm ist an einer Stelle verlegt. Inhalt und Gase stauen sich. Wird die Wand nicht mehr durchblutet, kann sie absterben und platzen.",
+  "ursachen": [
+   {
+    "text": "Narben und Verwachsungen nach Bauchoperationen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Eingeklemmte Brüche",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Tumoren",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Nichts essen und trinken, keine Abführmittel, sofort in die Klinik."
+  ],
+  "mythos": null,
+  "behandlung": "Klinik mit Infusion und Magensonde, oft Operation.",
+  "arzt": [
+   "112 bei Bauchkrämpfen mit Erbrechen und fehlendem Stuhl und Wind.",
+   "112 bei starkem Dauerschmerz oder Fieber: Der Darm kann absterben."
+  ],
+  "vorbeugen": [
+   "Nicht sicher vermeidbar. Brüche behandeln lassen und Darmkrebs-Früherkennung nutzen."
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Darmverschluss (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/verdauungsst%C3%B6rungen/gastrointestinale-notf%C3%A4lle/darmverschluss"
+   },
+   {
+    "titel": "Darmverschluss (MSD Manual, Profi-Ausgabe)",
+    "url": "https://www.msdmanuals.com/de/profi/gastrointestinale-erkrankungen/akutes-abdomen-und-chirurgische-gastroenterologie/darmverschluss"
+   }
+  ]
+ },
+ {
+  "id": "darminfarkt",
+  "name": "Darminfarkt",
+  "fachname": "Akute mesenteriale Ischämie",
+  "region": "Bauch/Adern",
+  "ort": "ganzer Bauch",
+  "art": "Gefäß",
+  "haeufigkeit": "selten",
+  "gefuehl": "Plötzliche, extrem starke Bauchschmerzen, obwohl der Bauch anfangs weich bleibt.",
+  "was_passiert": "Eine Ader zum Darm ist verschlossen. Nach mehr als etwa sechs Stunden ohne Blut kann der Darmabschnitt absterben, dann drohen Bauchfellentzündung und Schock.",
+  "ursachen": [
+   {
+    "text": "Gerinnsel aus dem Herzen, zum Beispiel bei Vorhofflimmern (über 40 %)",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Gerinnsel in einer verkalkten Darmarterie (etwa 30 %)",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Venenthrombose oder sehr schwacher Kreislauf",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Keine Selbsthilfe: sofort 112."
+  ],
+  "mythos": null,
+  "behandlung": "Notfall-CT, dann wird das Gefäß geöffnet; abgestorbener Darm muss entfernt werden.",
+  "arzt": [
+   "112 bei plötzlichem stärkstem Bauchschmerz, besonders bei Vorhofflimmern oder bekannter Arteriosklerose."
+  ],
+  "vorbeugen": [
+   "Vorhofflimmern behandeln lassen und verordnete Gerinnungshemmer zuverlässig nehmen.",
+   "Arteriosklerose vorbeugen."
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Akute mesenterische Ischämie (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/verdauungsst%C3%B6rungen/gastrointestinale-notf%C3%A4lle/akute-mesenterische-isch%C3%A4mie"
+   },
+   {
+    "titel": "Akute mesenteriale Ischämie (MSD Manual, Profi-Ausgabe)",
+    "url": "https://www.msdmanuals.com/de-de/profi/gastrointestinale-erkrankungen/akutes-abdomen-und-chirurgische-gastroenterologie/akute-mesenteriale-isch%C3%A4mie"
+   }
+  ]
+ },
+ {
+  "id": "magen-darm-infekt",
+  "name": "Magen-Darm-Infekt",
+  "fachname": "Gastroenteritis (z. B. Norovirus)",
+  "region": "Bauch/Darm",
+  "ort": "ganzer Bauch",
+  "art": "Entzündung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Plötzliches Erbrechen, Bauchkrämpfe und Durchfall, meist ein bis zwei Tage nach der Ansteckung.",
+  "was_passiert": "Viren oder Bakterien reizen Magen und Darm. Der Körper verliert viel Wasser und Salze. Das ist die Hauptgefahr, vor allem für Kinder und Ältere.",
+  "ursachen": [
+   {
+    "text": "Noroviren und andere Viren, übertragen durch Kontakt oder Lebensmittel",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Bakterien, etwa aus nicht durchgegartem Fleisch oder Ei",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Häufig kleine Schlucke trinken, am besten Elektrolytlösung.",
+   "Fruchtsaft und Limonade können Durchfall verstärken."
+  ],
+  "mythos": "„Cola und Salzstangen sind das beste Mittel.“ Sehr süße Getränke können den Durchfall verstärken; besser ist Elektrolytlösung aus der Apotheke.",
+  "behandlung": "Meist reicht Trinken und Ruhe. Antibiotika helfen gegen Viren nicht.",
+  "arzt": [
+   "Zum Arzt bei Blut im Stuhl, hohem Fieber, anhaltendem Erbrechen oder bei Säuglingen und Älteren.",
+   "112 bei Verwirrtheit, Ohnmacht oder starker Austrocknung."
+  ],
+  "vorbeugen": [
+   "Hände gründlich mit Seife waschen, nach der Toilette und vor dem Essen; laut NHS reicht Handgel gegen Noroviren nicht.",
+   "Fleisch und Eier durchgaren, rohe Meeresfrüchte meiden.",
+   "Erbrochenes mit Handschuhen und Mundschutz entfernen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Magen-Darm-Infektionen vorbeugen (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/magen-darm-infektionen-vorbeugen.html"
+   },
+   {
+    "titel": "Noroviren (infektionsschutz.de)",
+    "url": "https://www.infektionsschutz.de/erregersteckbriefe/noroviren/"
+   },
+   {
+    "titel": "Norovirus (NHS, englisch)",
+    "url": "https://www.nhs.uk/conditions/norovirus/"
+   }
+  ]
+ },
+ {
+  "id": "haemorrhoiden",
+  "name": "Hämorrhoiden",
+  "fachname": "Hämorrhoidalleiden",
+  "region": "Bauch/After",
+  "ort": "After und Enddarm",
+  "art": "Gefäß",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Jucken, Brennen, Druck und hellrotes Blut am Papier; starke Schmerzen, wenn ein Knoten verstopft.",
+  "was_passiert": "Das Gefäßpolster am Darmausgang ist vergrößert, weil dort zu hoher Druck herrscht. Es kann bluten oder nach außen treten.",
+  "ursachen": [
+   {
+    "text": "Starkes Pressen bei Verstopfung",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Schwangerschaft",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Häufiges schweres Heben",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Stuhl weich halten: Ballaststoffe wie Flohsamenschalen und viel trinken.",
+   "Warme Sitzbäder von 10 bis 15 Minuten."
+  ],
+  "mythos": null,
+  "behandlung": "Salben oder Zäpfchen lindern; blutende Hämorrhoiden werden verödet oder abgebunden.",
+  "arzt": [
+   "Blut im Stuhl immer abklären lassen, denn auch Darmkrebs kann dahinterstecken.",
+   "112 bei starker Blutung mit Schwindel."
+  ],
+  "vorbeugen": [
+   "Ballaststoffreich essen, viel trinken, nicht pressen und den Drang nicht aufschieben."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Hämorrhoiden (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/verdauungsst%C3%B6rungen/erkrankungen-von-after-und-mastdarm/h%C3%A4morrhoiden"
+   },
+   {
+    "titel": "Was kann man selbst gegen Hämorrhoiden tun? (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/was-kann-man-selbst-gegen-haemorrhoiden-tun.html"
+   }
+  ]
+ },
+ {
+  "id": "analfissur",
+  "name": "Einriss am After",
+  "fachname": "Analfissur",
+  "region": "Bauch/After",
+  "ort": "Afterrand",
+  "art": "Haut",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Scharfer, schneidender Schmerz beim und nach dem Stuhlgang, oft mit etwas hellrotem Blut.",
+  "was_passiert": "Die Haut am After ist eingerissen. Der Schließmuskel verkrampft, das verstärkt den Schmerz und bremst die Heilung.",
+  "ursachen": [
+   {
+    "text": "Harter oder dicker Stuhl",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Häufiger weicher Stuhl",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Stuhl weich halten mit Ballaststoffen und viel Trinken.",
+   "Nach dem Stuhlgang 10 bis 15 Minuten warmes Sitzbad."
+  ],
+  "mythos": null,
+  "behandlung": "Betäubende oder muskelentspannende Salben, selten Botulinumtoxin oder eine kleine Operation.",
+  "arzt": [
+   "Zum Arzt, wenn es nach einigen Wochen nicht heilt oder Blut im Stuhl ist.",
+   "Rasch zum Arzt bei Fieber oder schmerzhafter Schwellung am After."
+  ],
+  "vorbeugen": [
+   "Verstopfung vermeiden und dem Stuhldrang gleich nachgeben."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Analfissur (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/verdauungsst%C3%B6rungen/erkrankungen-von-after-und-mastdarm/analfissur"
+   },
+   {
+    "titel": "Anal Fissure (NHS Milton Keynes, englisch)",
+    "url": "https://www.mkuh.nhs.uk/patient-information-leaflet/anal-fissure"
+   }
+  ]
+ },
+ {
+  "id": "laktoseintoleranz",
+  "name": "Milchzucker-Unverträglichkeit",
+  "fachname": "Laktoseintoleranz",
+  "region": "Bauch/Darm",
+  "ort": "ganzer Bauch, oft Unterbauch",
+  "art": "Organ",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Blähbauch, Bauchschmerzen, Winde und Durchfall, frühestens etwa eine halbe Stunde nach Milchprodukten.",
+  "was_passiert": "Es fehlt das Enzym Laktase, das Milchzucker spaltet. Der Zucker gelangt in den Dickdarm. Bakterien vergären ihn, dabei entstehen Gase und Säuren.",
+  "ursachen": [
+   {
+    "text": "Meist erblicher Laktasemangel",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Vorübergehend durch andere Darmkrankheiten wie Zöliakie oder Morbus Crohn",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Milchzuckerhaltige Lebensmittel so weit verringern, wie es für die eigenen Beschwerden nötig ist."
+  ],
+  "mythos": "„Das ist eine Milchallergie.“ Nein: Bei der Unverträglichkeit fehlt ein Enzym, das Abwehrsystem ist nicht beteiligt.",
+  "behandlung": "Atemtest zur Klärung, dann angepasste Ernährung.",
+  "arzt": [
+   "Zum Arzt bei Gewichtsverlust, Blut im Stuhl oder anhaltendem Durchfall."
+  ],
+  "vorbeugen": [
+   "Der erblichen Form kann man nicht vorbeugen, den Beschwerden durch angepasste Ernährung schon."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Laktoseintoleranz (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/laktoseintoleranz.html"
+   },
+   {
+    "titel": "Laktoseintoleranz (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/laktoseintoleranz"
+   }
+  ]
+ },
+ {
+  "id": "zoeliakie",
+  "name": "Zöliakie (Glutenunverträglichkeit)",
+  "fachname": "Zöliakie",
+  "region": "Bauch/Darm",
+  "ort": "Dünndarm",
+  "art": "Entzündung",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Bauchschmerzen, Blähungen, Durchfall, Müdigkeit, gedrückte Stimmung, manchmal Gewichtsverlust.",
+  "was_passiert": "Das Abwehrsystem reagiert auf Gluten aus Getreide. Schon kleine Mengen entzünden die Schleimhaut des Dünndarms. Nährstoffe werden dann schlechter aufgenommen.",
+  "ursachen": [
+   {
+    "text": "Erbliche Veranlagung mit Fehlreaktion des Abwehrsystems auf Gluten",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Nach gesicherter Diagnose dauerhaft glutenfrei essen. Nicht vorher umstellen, sonst werden die Tests unzuverlässig."
+  ],
+  "mythos": "„Glutenfrei ist für alle gesünder.“ Nötig ist es bei Zöliakie; für andere ist ein Nutzen damit nicht belegt.",
+  "behandlung": "Bluttest auf Antikörper, meist Gewebeprobe, dann glutenfreie Ernährung, unter der sich der Darm meist erholt.",
+  "arzt": [
+   "Zum Arzt bei langem Durchfall, Blutarmut, Gewichtsverlust oder wenn Kinder nicht gedeihen."
+  ],
+  "vorbeugen": [
+   "Eine belegte Vorbeugung ist nicht bekannt. Glutenfreie Kost beugt aber Beschwerden und Folgeschäden vor."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Zöliakie (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/zoeliakie-glutenunvertraeglichkeit.html"
+   },
+   {
+    "titel": "Symptome der Zöliakie (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/symptome-der-zoeliakie.html"
+   }
+  ]
+ },
+ {
+  "id": "fettleber",
+  "name": "Fettleber",
+  "fachname": "Steatotische Lebererkrankung (MASLD)",
+  "region": "Bauch/Leber",
+  "ort": "rechter Oberbauch",
+  "art": "Organ",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Meist spürt man nichts. Manche sind müde oder haben Druck im rechten Oberbauch.",
+  "was_passiert": "In den Leberzellen lagert sich Fett ein. Bei einem Teil entzündet sich die Leber, vernarbt und kann nach Jahren zur Zirrhose werden. In den meisten Stadien ist das rückbildungsfähig, wenn die Ursache wegfällt.",
+  "ursachen": [
+   {
+    "text": "Übergewicht, Insulinresistenz, Diabetes und erhöhte Blutfette",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Alkohol",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Bewegungsmangel",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Seltener Medikamente oder extremer Gewichtsverlust",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Bei Übergewicht abnehmen: Laut MSD Manual senken 5 % weniger Gewicht das Leberfett, 7 % die Entzündung, 10 % können sogar Vernarbung bessern.",
+   "Mehr bewegen, auch im Alltag.",
+   "Keinen Alkohol: Eine alkoholbedingte Verfettung verschwindet dann in der Regel in etwa sechs Wochen.",
+   "Nicht hungern oder crashen, das kann der Leber schaden."
+  ],
+  "mythos": "„Fettleber haben nur Trinker.“ Häufig stecken Übergewicht und gestörter Zuckerstoffwechsel dahinter.",
+  "behandlung": "Vor allem Gewichtsabnahme, Bewegung und Behandlung von Diabetes und Blutfetten.",
+  "arzt": [
+   "Zum Arzt bei erhöhten Leberwerten, Diabetes oder starkem Übergewicht.",
+   "Sofort zum Arzt oder 112 bei Gelbsucht mit Verwirrtheit, dickem Bauch oder Bluterbrechen."
+  ],
+  "vorbeugen": [
+   "Gesundes Gewicht, regelmäßige Bewegung, wenig oder kein Alkohol."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Steatotische Lebererkrankung (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/leber-und-gallenst%C3%B6rungen/krankheitsbilder-bei-lebererkrankungen/steatotische-lebererkrankung"
+   },
+   {
+    "titel": "Steatotische (Fett-)Lebererkrankung (Deutsche Leberstiftung)",
+    "url": "https://www.deutsche-leberstiftung.de/presse/pressemappe/lebererkrankungen/steatotische-fett-lebererkrankung-sld/"
+   },
+   {
+    "titel": "Alkoholische Fettleber (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/alkoholische-fettleber"
+   }
+  ]
+ },
+ {
+  "id": "darmkrebs",
+  "name": "Darmkrebs (lange stumm)",
+  "fachname": "Kolorektales Karzinom",
+  "region": "Bauch/Darm",
+  "ort": "Dickdarm und Enddarm",
+  "art": "Organ",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Lange keine Beschwerden. Später veränderter Stuhlgang, Blut im Stuhl oder wiederholte Bauchschmerzen.",
+  "was_passiert": "Meist wächst er über Jahre aus zunächst gutartigen Polypen. Diese lassen sich bei der Darmspiegelung finden und gleich entfernen.",
+  "ursachen": [
+   {
+    "text": "Höheres Alter und familiäre Vorbelastung",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Übergewicht, Bewegungsmangel, Rauchen, Alkohol, viel rotes und verarbeitetes Fleisch",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Früherkennung nutzen, auch wenn man sich gesund fühlt."
+  ],
+  "mythos": "„Blut im Stuhl kommt nur von Hämorrhoiden.“ Oft stimmt das, aber es muss immer abgeklärt werden.",
+  "behandlung": "Operation, je nach Stadium mit Chemo- oder Strahlentherapie.",
+  "arzt": [
+   "Zum Arzt bei Blut im Stuhl, dauerhaft verändertem Stuhlgang oder Gewichtsverlust; nicht auf den nächsten Vorsorgetermin warten.",
+   "112 bei starkem Bauchschmerz mit Erbrechen und ohne Stuhl."
+  ],
+  "vorbeugen": [
+   "Ab 50 Stuhltest oder Darmspiegelung als Kassenleistung nutzen.",
+   "Bewegung, gesundes Gewicht, Ballaststoffe, wenig rotes Fleisch und Alkohol, nicht rauchen; der Schutz ist nicht für jeden Punkt eindeutig belegt."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Darmkrebs (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/darmkrebs.html"
+   },
+   {
+    "titel": "Anzeichen für Darmkrebs (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/anzeichen-fuer-darmkrebs.html"
+   },
+   {
+    "titel": "Darmkrebs: Risikofaktoren und Vorbeugung (Krebsinformationsdienst, DKFZ)",
+    "url": "https://www.krebsinformationsdienst.de/darmkrebs/risikofaktoren"
+   },
+   {
+    "titel": "Darmkrebs-Vorsorge (Krebsinformationsdienst, DKFZ)",
+    "url": "https://www.krebsinformationsdienst.de/darmkrebs/frueherkennung"
+   }
+  ]
+ },
+ {
+  "id": "seitenstechen",
+  "name": "Seitenstechen",
+  "fachname": "Exercise-related transient abdominal pain (ETAP)",
+  "region": "Bauch",
+  "ort": "seitlich unter den Rippen",
+  "art": "Sonstiges",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Stechen oder Krampf seitlich beim Laufen oder Schwimmen, der nach dem Anhalten vergeht.",
+  "was_passiert": "Die genaue Ursache ist nicht geklärt. Am ehesten wird das Bauchfell gereizt. Ein voller Magen kann Reibung und Zug verstärken.",
+  "ursachen": [
+   {
+    "text": "Reizung des Bauchfells",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Zug an Bändern der Bauchorgane oder schlechtere Durchblutung des Zwerchfells",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Stark gezuckerte Getränke wie Saft vor dem Sport verstärkten es in einem Versuch",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Tempo drosseln, nach vorn beugen und die Bauchmuskeln anspannen.",
+   "Durch gespitzte Lippen ausatmen."
+  ],
+  "mythos": null,
+  "behandlung": "Keine Behandlung nötig.",
+  "arzt": [
+   "Zum Arzt, wenn es auch in Ruhe auftritt oder trotz Vorsicht immer wiederkommt.",
+   "Sofort 112 bei Druck, Enge oder Schmerz in der Brust, die in Ruhe länger als fünf Minuten anhalten."
+  ],
+  "vorbeugen": [
+   "Etwa zwei Stunden vor dem Sport nichts Großes essen und keine stark gezuckerten Getränke trinken.",
+   "Aufwärmen und die Rumpfmuskeln kräftigen; die Studienlage ist dünn."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Exercise-Related Transient Abdominal Pain (PMC, englisch)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4281377/"
+   },
+   {
+    "titel": "Side pain stitch after fluid ingestion (PubMed, englisch)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10449020/"
+   },
+   {
+    "titel": "Is stitch while running preventable? (PubMed, englisch)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23100471/"
+   }
+  ]
+ },
+ {
+  "id": "nierensteine",
+  "name": "Nierensteine und Nierenkolik",
+  "fachname": "Nephrolithiasis / Urolithiasis",
+  "region": "Nieren/Harnwege",
+  "ort": "Flanke, ausstrahlend in Unterbauch und Leiste",
+  "art": "Organ",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Kleine Steine merkt man oft nicht. Rutscht einer in den Harnleiter, kommt plötzlich ein sehr starker, wellenförmiger Schmerz in der Flanke, oft 20 bis 60 Minuten lang, mit Übelkeit und manchmal Blut im Urin.",
+  "was_passiert": "Im Urin sind Salze gelöst. Sind es zu viele oder ist zu wenig Wasser da, bilden sie Kristalle, die zu Steinen wachsen. Etwa 80 % enthalten Calcium, 5 bis 10 % bestehen aus Harnsäure. Klemmt ein Stein im Harnleiter, staut sich der Urin, und der Muskelschlauch verkrampft.",
+  "ursachen": [
+   {
+    "text": "Zu wenig Trinken: Der Urin wird zu konzentriert",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Viel Salz und viel tierisches Eiweiß erhöhen steinbildende Stoffe im Urin",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Zu wenig Calcium im Essen: Dann gelangt mehr Oxalat aus dem Darm in den Urin",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Krankheiten wie Überfunktion der Nebenschilddrüsen oder Gicht",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Trinken: so viel, dass 2 bis 2,5 Liter Urin am Tag zusammenkommen, verteilt über den Tag. In einer Studie über fünf Jahre bekamen mit viel Wasser 12 % wieder Steine, ohne diese Vorgabe 27 %.",
+   "Calcium normal essen, etwa 1000 bis 1200 mg am Tag aus Milchprodukten oder calciumreichem Wasser: Calcium bindet Oxalat schon im Darm. Calcium-Tabletten nur nach ärztlichem Rat, sie können das Risiko erhöhen.",
+   "Salz sparen.",
+   "Weniger Fleisch und Wurst, mehr pflanzliches Eiweiß.",
+   "In einer Studie mit 120 Männern bekamen mit normalem Calcium, wenig Salz und wenig Fleisch 12 von 60 wieder Steine, mit calciumarmer Kost 23 von 60. Ob der Verzicht auf tierisches Eiweiß für sich allein hilft, ist noch unsicher; Salz scheint wichtiger zu sein.",
+   "Bei Calciumoxalat-Steinen sehr oxalatreiche Lebensmittel begrenzen: Spinat, Rhabarber, Mangold, Nüsse, Schokolade.",
+   "Bei Harnsäure-Steinen wenig Innereien, Fleisch und Fisch.",
+   "Abgegangene Steine auffangen und untersuchen lassen: Die Vorbeugung hängt von der Steinart ab."
+  ],
+  "mythos": "„Bei Nierensteinen muss man Milchprodukte meiden.“ Das Gegenteil stimmt: Zu wenig Calcium im Essen kann Steine sogar fördern.",
+  "behandlung": "Schmerzmittel; kleine Steine gehen oft von selbst ab. Größere werden mit Stoßwellen zertrümmert oder mit einem Endoskop entfernt.",
+  "arzt": [
+   "Sofort in die Notaufnahme oder 112 bei Kolik mit Fieber oder Schüttelfrost: Gefahr einer Blutvergiftung.",
+   "Sofort ärztliche Hilfe, wenn kein Urin mehr kommt oder der Schmerz unerträglich ist.",
+   "Zum Arzt bei Blut im Urin.",
+   "In der Schwangerschaft oder mit nur einer Niere immer sofort."
+  ],
+  "vorbeugen": [
+   "Mindestens 2 bis 2,5 Liter trinken, bei Hitze und Sport mehr. Am besten Wasser; gezuckerte Limonaden und Cola meiden.",
+   "Normale Calciumzufuhr über das Essen, wenig Salz, mäßig Fleisch, viel Gemüse und Obst.",
+   "Bei wiederkehrenden Steinen kann der Arzt je nach Steinart Medikamente wie Citrat verordnen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Vorbeugung von Nierensteinen (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/vorbeugung-von-nierensteinen.html"
+   },
+   {
+    "titel": "Nierensteine und Harnleitersteine (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/nierensteine-und-harnleitersteine.html"
+   },
+   {
+    "titel": "Vergleich zweier Diäten bei Calciumsteinen, NEJM 2002 (englisch)",
+    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa010369"
+   },
+   {
+    "titel": "Wassertrinken und Rückfälle, 5-Jahres-Studie von 1996 (PMC, englisch)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10838424/"
+   },
+   {
+    "titel": "Ernährung und Trinkmenge gegen Calciumsteine, Meta-Analyse 2021 (PMC, englisch)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8055022/"
+   },
+   {
+    "titel": "Nierensteine: Ernährung (Ernährungsmedizin, TU München)",
+    "url": "https://www.mri.tum.de/sites/default/files/2023-07/nierensteine_ernaehrungsmedizin.pdf"
+   },
+   {
+    "titel": "Nierensteine und Calciumzufuhr (Pharmazeutische Zeitung)",
+    "url": "https://www.pharmazeutische-zeitung.de/nierensteine-sind-voller-bakterien-162671/"
+   }
+  ]
+ },
+ {
+  "id": "blasenentzuendung",
+  "name": "Blasenentzündung",
+  "fachname": "Zystitis",
+  "region": "Nieren/Harnwege",
+  "ort": "Unterbauch, Harnröhre",
+  "art": "Entzündung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Brennen beim Wasserlassen, ständiger Harndrang, Druck im Unterbauch, manchmal trüber oder blutiger Urin.",
+  "was_passiert": "Bakterien, meist aus dem Darm, wandern durch die Harnröhre in die Blase und reizen die Schleimhaut. Steigen sie weiter auf, können sie die Nieren erreichen.",
+  "ursachen": [
+   {
+    "text": "Darmbakterien in der Harnröhre; Frauen sind wegen der kurzen Harnröhre öfter betroffen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Geschlechtsverkehr",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Nach den Wechseljahren empfindlichere Schleimhaut",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Genug trinken und die Blase regelmäßig leeren."
+  ],
+  "mythos": "„Cranberry-Saft heilt Blasenentzündung.“ Für die Heilung fand sich kein Beleg. Cranberry-Präparate können bei Frauen mit häufigen Infekten Rückfälle etwas seltener machen.",
+  "behandlung": "Oft reicht ein kurzes Antibiotikum; leichte Infekte heilen manchmal auch ohne.",
+  "arzt": [
+   "Rasch zum Arzt bei Fieber über 38 °C, Flankenschmerz, Übelkeit oder Erbrechen: Zeichen einer Nierenbeckenentzündung.",
+   "Zum Arzt in der Schwangerschaft, bei Männern, Kindern oder Blut im Urin."
+  ],
+  "vorbeugen": [
+   "Bei häufigen Infekten: genug trinken, nach dem Sex bald Wasser lassen, von vorn nach hinten wischen. Viele dieser Tipps sind wenig untersucht.",
+   "Cranberry-Präparate können laut Cochrane-Übersicht mit 50 Studien Rückfälle verringern; das IQWiG nennt den Effekt eher gering.",
+   "Nach den Wechseljahren kann eine örtliche Östrogenbehandlung helfen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Patienteninformation Blasenentzündung zur S3-Leitlinie, 2024 (AWMF/DGU)",
+    "url": "https://register.awmf.org/assets/guidelines/043-044p1_S3_Epidemiologie-Diagnostik-Therapie-Praevention-Management-Harnwegsinfektionen-Erwachsene-HWI_2024-09.pdf"
+   },
+   {
+    "titel": "Blasenentzündungen vorbeugen (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/blasenentzuendungen-vorbeugen.html"
+   },
+   {
+    "titel": "Akute Blasenentzündung (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/akute-blasenentzuendung.html"
+   },
+   {
+    "titel": "Cranberries zur Vorbeugung von Harnwegsinfekten (Cochrane, englisch)",
+    "url": "https://www.cochrane.org/evidence/CD001321_cranberries-preventing-urinary-tract-infections"
+   }
+  ]
+ },
+ {
+  "id": "nierenbeckenentzuendung",
+  "name": "Nierenbeckenentzündung",
+  "fachname": "Pyelonephritis",
+  "region": "Nieren/Harnwege",
+  "ort": "Flanke, unterhalb der Rippen",
+  "art": "Entzündung",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Schmerz in der Flanke, Fieber über 38 °C, Schüttelfrost, Übelkeit und starkes Krankheitsgefühl.",
+  "was_passiert": "Bakterien sind von der Blase über den Harnleiter in die Niere aufgestiegen. Unbehandelt können sie in die Blutbahn gelangen.",
+  "ursachen": [
+   {
+    "text": "Aufsteigende Bakterien nach einer Blasenentzündung",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Gestörter Harnabfluss, zum Beispiel durch Steine",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Nicht selbst behandeln, viel ruhen und trinken."
+  ],
+  "mythos": null,
+  "behandlung": "Antibiotika, bei schwerem Verlauf in der Klinik.",
+  "arzt": [
+   "Am selben Tag zum Arzt bei Fieber mit Flankenschmerz.",
+   "112 bei Verwirrtheit, schneller Atmung oder Kreislaufschwäche: Gefahr einer Blutvergiftung."
+  ],
+  "vorbeugen": [
+   "Blasenentzündungen früh behandeln lassen und Harnabfluss-Störungen beheben."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Patienteninformation zur S3-Leitlinie Harnwegsinfektionen, 2024 (AWMF/DGU)",
+    "url": "https://register.awmf.org/assets/guidelines/043-044p1_S3_Epidemiologie-Diagnostik-Therapie-Praevention-Management-Harnwegsinfektionen-Erwachsene-HWI_2024-09.pdf"
+   },
+   {
+    "titel": "Akute Blasenentzündung (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/akute-blasenentzuendung.html"
+   }
+  ]
+ },
+ {
+  "id": "blasenschmerzsyndrom",
+  "name": "Blasenschmerz ohne Infekt",
+  "fachname": "Interstitielle Zystitis / Blasenschmerzsyndrom",
+  "region": "Nieren/Harnwege",
+  "ort": "Unterbauch über der Blase",
+  "art": "Organ",
+  "haeufigkeit": "selten",
+  "gefuehl": "Druck oder Schmerz, der mit voller Blase zunimmt und nach dem Wasserlassen nachlässt; ständiger Drang, auch nachts.",
+  "was_passiert": "Die Blasenwand ist dauerhaft gereizt, ohne dass Bakterien zu finden sind. Die Ursache ist unbekannt.",
+  "ursachen": [
+   {
+    "text": "Geschädigte Schutzschicht der Blase",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Fehlreaktion des Abwehrsystems",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Eigene Auslöser meiden, zum Beispiel Alkohol, Tabak oder scharfes Essen.",
+   "Stress abbauen; Beckenbodentherapie kann helfen."
+  ],
+  "mythos": null,
+  "behandlung": "Stufenweise: Schmerzmittel und andere Tabletten, Spülungen der Blase, in hartnäckigen Fällen weitere Eingriffe.",
+  "arzt": [
+   "Zum Arzt bei Blut im Urin, Fieber oder Beschwerden über mehrere Wochen."
+  ],
+  "vorbeugen": [
+   "Eine belegte Vorbeugung ist nicht bekannt."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Bladder pain syndrome (NHS, englisch)",
+    "url": "https://www.nhs.uk/conditions/bladder-pain-syndrome/"
+   },
+   {
+    "titel": "Interstitielle Zystitis (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/nieren-und-harnwegserkrankungen/beschwerden-beim-wasserlassen/interstitielle-zystitis"
+   },
+   {
+    "titel": "Treatment of Interstitial Cystitis (NIDDK, englisch)",
+    "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/interstitial-cystitis-bladder-pain-syndrome/treatment"
+   }
+  ]
+ },
+ {
+  "id": "harnverhalt",
+  "name": "Plötzlich kein Wasserlassen möglich",
+  "fachname": "Akuter Harnverhalt",
+  "region": "Nieren/Harnwege",
+  "ort": "Unterbauch",
+  "art": "Organ",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Starker Druck und Schmerz im Unterbauch, es kommt aber kein oder kaum Urin.",
+  "was_passiert": "Die volle Blase kann sich nicht entleeren und dehnt sich schmerzhaft. Staut sich der Urin zurück, werden die Nieren belastet.",
+  "ursachen": [
+   {
+    "text": "Vergrößerte Prostata oder Engstelle der Harnröhre",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Auslöser: Alkohol, bestimmte Medikamente, langes Einhalten, Harnwegsinfekt, Bettruhe",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Nervenschäden",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Nicht noch mehr trinken und nicht abwarten."
+  ],
+  "mythos": null,
+  "behandlung": "Die Blase wird sofort über einen Katheter entleert, danach wird die Ursache behandelt.",
+  "arzt": [
+   "Sofort Notaufnahme oder 112, wenn kein Urin mehr kommt.",
+   "112, wenn gleichzeitig Beine schwach oder der Genitalbereich taub sind: Nervenschaden möglich."
+  ],
+  "vorbeugen": [
+   "Bei vergrößerter Prostata Beschwerden behandeln lassen und Medikamente mit dem Arzt prüfen."
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Gutartige Prostatavergrößerung (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/gutartige-prostatavergroesserung.html"
+   },
+   {
+    "titel": "Harnretention (MSD Manual, Profi-Ausgabe)",
+    "url": "https://www.msdmanuals.com/de/profi/urogenitaltrakt/miktionsst%C3%B6rungen/harnretention"
+   },
+   {
+    "titel": "Gutartige Prostatavergrößerung (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/prostatahyperplasie-gutartig"
+   }
+  ]
+ },
+ {
+  "id": "chronische-nierenkrankheit",
+  "name": "Nierenschwäche (lange stumm)",
+  "fachname": "Chronische Nierenkrankheit",
+  "region": "Nieren/Harnwege",
+  "ort": "beide Nieren",
+  "art": "Organ",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Anfangs keinerlei Beschwerden. Sie fällt oft erst sehr spät auf.",
+  "was_passiert": "Die feinen Filter der Nieren gehen nach und nach verloren. Giftstoffe und Wasser bleiben im Körper, der Blutdruck steigt weiter.",
+  "ursachen": [
+   {
+    "text": "Diabetes und Bluthochdruck als häufigste Ursachen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Entzündungen der Nieren, gestörter Harnabfluss, Zystennieren",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Lange Einnahme bestimmter Medikamente, etwa Schmerzmittel",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Blutdruck und Blutzucker gut einstellen, nicht rauchen.",
+   "Schmerzmittel nicht dauerhaft ohne Rücksprache nehmen."
+  ],
+  "mythos": "„Kranke Nieren tun weh.“ Meist nicht. Nur Blut- und Urintests zeigen den Schaden früh.",
+  "behandlung": "Blutdruck, Zucker und Eiweißverlust werden behandelt; bei Nierenversagen Dialyse oder Transplantation.",
+  "arzt": [
+   "Bei Diabetes oder Bluthochdruck die Nieren regelmäßig prüfen lassen.",
+   "Zum Arzt bei geschwollenen Beinen, schäumendem Urin oder starker Müdigkeit.",
+   "112 bei Atemnot oder Verwirrtheit."
+  ],
+  "vorbeugen": [
+   "Bewegung, gesundes Gewicht, nicht rauchen, Blutdruck und Blutzucker kontrollieren.",
+   "Check-up ab 35 nutzen, er wird alle drei Jahre bezahlt."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Chronische Nierenkrankheit (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/chronische-nierenkrankheit-niereninsuffizienz.html"
+   },
+   {
+    "titel": "Chronische Nierenerkrankung (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/chronische-nierenerkrankung"
+   },
+   {
+    "titel": "Chronische Nierenerkrankung (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/nieren-und-harnwegserkrankungen/niereninsuffizienz/chronische-nierenerkrankung"
+   }
+  ]
+ },
+ {
+  "id": "regelschmerzen",
+  "name": "Regelschmerzen",
+  "fachname": "Primäre Dysmenorrhö",
+  "region": "Becken (Frau)",
+  "ort": "Unterbauch, oft bis Rücken und Oberschenkel",
+  "art": "Muskel",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Krampfartiger Schmerz im Unterbauch kurz vor und während der Regel, manchmal mit Übelkeit.",
+  "was_passiert": "Die Gebärmutter zieht sich zusammen, um ihre Schleimhaut abzustoßen. Botenstoffe (Prostaglandine) steuern das. Je stärker die Krämpfe, desto stärker der Schmerz.",
+  "ursachen": [
+   {
+    "text": "Prostaglandine lösen das Zusammenziehen der Gebärmutter aus",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Bei der sekundären Form Myome, Polypen oder Endometriose",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Wärme: Wärmepflaster und -gürtel können nach Studien lindern.",
+   "Joggen, Yoga oder Gymnastik helfen möglicherweise."
+  ],
+  "mythos": "„Starke Regelschmerzen muss man aushalten.“ Nein, sie sind behandelbar, und dahinter kann eine Krankheit wie Endometriose stecken.",
+  "behandlung": "Entzündungshemmende Schmerzmittel oder hormonelle Verhütung.",
+  "arzt": [
+   "Zur Frauenärztin, wenn Schmerzen sehr stark sind, zunehmen oder neu auftreten.",
+   "112 bei plötzlichem stärkstem Unterbauchschmerz mit Schwindel oder möglicher Schwangerschaft."
+  ],
+  "vorbeugen": [
+   "Nicht sicher zu verhindern. Regelmäßige Bewegung könnte die Schmerzen verringern."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Regelschmerzen (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/regelschmerzen.html"
+   },
+   {
+    "titel": "Regelschmerzen (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/regelschmerzen"
+   },
+   {
+    "titel": "Menstruationskrämpfe (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/gesundheitsprobleme-von-frauen/menstruationsst%C3%B6rungen-und-anormale-uterusblutungen/menstruationskr%C3%A4mpfe"
+   }
+  ]
+ },
+ {
+  "id": "endometriose",
+  "name": "Endometriose",
+  "fachname": "Endometriose",
+  "region": "Becken (Frau)",
+  "ort": "Unterbauch, Becken, auch Darm oder Blase",
+  "art": "Organ",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Starke Regelschmerzen, Schmerzen beim Sex, beim Stuhlgang oder Wasserlassen, manchmal dauernd.",
+  "was_passiert": "Gewebe, das der Gebärmutterschleimhaut ähnelt, wächst außerhalb der Gebärmutter. Es reagiert auf den Zyklus und reizt die Umgebung. Auch die Fruchtbarkeit kann leiden.",
+  "ursachen": [
+   {
+    "text": "Hormone und familiäre Veranlagung; die genaue Ursache ist nicht bekannt",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Regelmäßig bewegen; schon Spaziergänge können guttun.",
+   "Wärme und Entspannung ausprobieren."
+  ],
+  "mythos": "„Das sind normale Regelschmerzen.“ Starke Schmerzen, die den Alltag bestimmen, sollten abgeklärt werden.",
+  "behandlung": "Schmerzmittel, Hormone oder Entfernung der Herde bei einer Bauchspiegelung. Beschwerden kommen nach Hormonpausen oft wieder.",
+  "arzt": [
+   "Zur Frauenärztin bei zunehmenden Schmerzen, Schmerzen beim Sex oder unerfülltem Kinderwunsch.",
+   "112 bei plötzlichem stärkstem Schmerz mit Kreislaufschwäche."
+  ],
+  "vorbeugen": [
+   "Eine belegte Vorbeugung ist nicht bekannt."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Endometriose (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/endometriose.html"
+   },
+   {
+    "titel": "Mit Endometriose-Beschwerden umgehen (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/mit-endometriose-beschwerden-umgehen.html"
+   },
+   {
+    "titel": "Endometriose (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/endometriose"
+   }
+  ]
+ },
+ {
+  "id": "eileiterschwangerschaft",
+  "name": "Eileiterschwangerschaft",
+  "fachname": "Extrauteringravidität",
+  "region": "Becken (Frau)",
+  "ort": "Unterbauch, oft eine Seite, manchmal Schulter",
+  "art": "Organ",
+  "haeufigkeit": "selten",
+  "gefuehl": "Einseitiger Unterbauchschmerz und Schmierblutung in der Frühschwangerschaft. Schmerz an der Schulterspitze ist ein Warnzeichen für innere Blutung.",
+  "was_passiert": "Das befruchtete Ei nistet sich im Eileiter statt in der Gebärmutter ein. Es wächst, bis der Eileiter reißen kann. Dann droht eine lebensgefährliche Blutung in den Bauch.",
+  "ursachen": [
+   {
+    "text": "Frühere Unterleibsentzündung, zum Beispiel durch Chlamydien",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Frühere Eileiterschwangerschaft oder Eileiter-Operation, auch Sterilisation",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Rauchen und Unfruchtbarkeit",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Keine Selbsthilfe: sofort untersuchen lassen."
+  ],
+  "mythos": null,
+  "behandlung": "Je nach Befund Kontrolle, Medikament oder Operation; bei einem Riss sofortige Operation.",
+  "arzt": [
+   "112 bei plötzlichem starkem Unterbauchschmerz, Schulterschmerz, Schwindel oder Ohnmacht bei möglicher Schwangerschaft.",
+   "Noch am selben Tag zur Ärztin bei Schmerz oder Blutung in der Frühschwangerschaft."
+  ],
+  "vorbeugen": [
+   "Nicht sicher vermeidbar. Kondome senken das Risiko für Chlamydien, Nichtrauchen senkt ebenfalls das Risiko."
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Eileiterschwangerschaft (familienplanung.de)",
+    "url": "https://www.familienplanung.de/schwangerschaft/beschwerden-und-krankheiten/akute-erkrankungen-und-infektionen/eileiterschwangerschaft/"
+   },
+   {
+    "titel": "Ectopic pregnancy: Symptoms (NHS, englisch)",
+    "url": "https://www.nhs.uk/conditions/ectopic-pregnancy/symptoms/"
+   },
+   {
+    "titel": "Ektope Schwangerschaft (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/gesundheitsprobleme-von-frauen/erkrankungen-in-der-fr%C3%BChen-schwangerschaft/ektope-schwangerschaft"
+   }
+  ]
+ },
+ {
+  "id": "eierstockzyste",
+  "name": "Eierstockzyste",
+  "fachname": "Ovarialzyste",
+  "region": "Becken (Frau)",
+  "ort": "Unterbauch, eine Seite",
+  "art": "Organ",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Meist unbemerkt, manchmal dumpfer Druck im Unterbauch oder Zyklusstörungen.",
+  "was_passiert": "Am Eierstock bildet sich eine mit Flüssigkeit gefüllte Blase, meist durch normale Hormonschwankungen. Die meisten verschwinden von allein.",
+  "ursachen": [
+   {
+    "text": "Bleibt ein Eisprung aus, kann sich das Eibläschen mit Flüssigkeit füllen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Seltener andere gutartige Geschwulste",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Vereinbarte Kontrollen wahrnehmen."
+  ],
+  "mythos": null,
+  "behandlung": "Oft nur Beobachtung per Ultraschall, selten Operation.",
+  "arzt": [
+   "112 bei plötzlichem starkem einseitigem Schmerz mit Übelkeit: Der Eierstock kann sich verdreht haben.",
+   "Zur Frauenärztin bei anhaltendem Druck oder Zyklusstörungen."
+  ],
+  "vorbeugen": [
+   "Eine belegte Vorbeugung ist nicht bekannt."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Eierstockzysten (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/eierstockzysten-ovarialzysten.html"
+   },
+   {
+    "titel": "Eierstockzysten (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/eierstockzysten-ovarialzysten"
+   }
+  ]
+ },
+ {
+  "id": "eierstock-verdrehung",
+  "name": "Verdrehter Eierstock",
+  "fachname": "Ovarialtorsion / Adnextorsion",
+  "region": "Becken (Frau)",
+  "ort": "Unterbauch, eine Seite",
+  "art": "Organ",
+  "haeufigkeit": "selten",
+  "gefuehl": "Plötzlicher, heftiger, oft krampfender Schmerz auf einer Seite mit Übelkeit und Erbrechen.",
+  "was_passiert": "Der Eierstock dreht sich um seine Aufhängung und klemmt seine Blutgefäße ab. Ohne rasche Hilfe stirbt er ab.",
+  "ursachen": [
+   {
+    "text": "Vergrößerter Eierstock durch Zyste oder gutartige Geschwulst",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Schwangerschaft oder Hormonbehandlung bei Kinderwunsch",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Ruckartige Bewegungen bei größerer Zyste",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Keine Selbsthilfe: sofort in die Klinik."
+  ],
+  "mythos": null,
+  "behandlung": "Notoperation, bei der der Eierstock zurückgedreht wird.",
+  "arzt": [
+   "112 oder sofort Notaufnahme bei plötzlichem starkem einseitigem Unterbauchschmerz mit Erbrechen."
+  ],
+  "vorbeugen": [
+   "Nicht sicher vermeidbar. Größere Zysten kontrollieren lassen."
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Ovarialtorsion (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/gesundheitsprobleme-von-frauen/verschiedenartige-gyn%C3%A4kologische-abnormit%C3%A4ten/ovarialtorsion"
+   },
+   {
+    "titel": "Eierstockzysten (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/eierstockzysten-ovarialzysten"
+   }
+  ]
+ },
+ {
+  "id": "unterleibsentzuendung",
+  "name": "Unterleibsentzündung",
+  "fachname": "Pelvic Inflammatory Disease (Adnexitis)",
+  "region": "Becken (Frau)",
+  "ort": "Unterbauch, ein- oder beidseitig",
+  "art": "Entzündung",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Zunehmender Unterbauchschmerz, Ausfluss, Zwischenblutungen, Schmerz beim Sex, manchmal Fieber. Viele merken wenig.",
+  "was_passiert": "Keime steigen durch den Muttermund in Gebärmutter und Eileiter auf. Vernarben die Eileiter, drohen Unfruchtbarkeit, Dauerschmerz und Eileiterschwangerschaft.",
+  "ursachen": [
+   {
+    "text": "Häufig Chlamydien oder Gonokokken, beim Sex übertragen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Auch andere Bakterien",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Früh behandeln lassen und bis zum Ende der Behandlung keinen Sex; Partner mitbehandeln."
+  ],
+  "mythos": null,
+  "behandlung": "Antibiotika, bei schwerem Verlauf in der Klinik.",
+  "arzt": [
+   "Rasch zur Ärztin bei Unterbauchschmerz mit Ausfluss oder Fieber.",
+   "112 bei starkem Schmerz mit Erbrechen, hohem Fieber oder Ohnmacht."
+  ],
+  "vorbeugen": [
+   "Kondome richtig und jedes Mal benutzen.",
+   "Chlamydien-Test: In Deutschland für Frauen unter 25 einmal im Jahr kostenlos."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "About Pelvic Inflammatory Disease (CDC, englisch)",
+    "url": "https://www.cdc.gov/pid/about/index.html"
+   },
+   {
+    "titel": "Pelvic inflammatory disease (NHS, englisch)",
+    "url": "https://www.nhs.uk/conditions/pelvic-inflammatory-disease-pid/"
+   },
+   {
+    "titel": "Chlamydien (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/chlamydien"
+   }
+  ]
+ },
+ {
+  "id": "myome",
+  "name": "Myome der Gebärmutter",
+  "fachname": "Uterus myomatosus",
+  "region": "Becken (Frau)",
+  "ort": "Unterbauch",
+  "art": "Muskel",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Oft unbemerkt. Sonst starke oder lange Regelblutung, Druckgefühl, Harndrang oder Verstopfung.",
+  "was_passiert": "In der Muskelwand der Gebärmutter wachsen gutartige Knoten. Je nach Größe und Lage drücken sie auf Nachbarorgane oder verstärken Blutungen. Nach den Wechseljahren schrumpfen sie meist.",
+  "ursachen": [
+   {
+    "text": "Wachstum unter dem Einfluss weiblicher Hormone; warum sie entstehen, ist nicht geklärt",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Ohne Beschwerden ist meist nichts nötig."
+  ],
+  "mythos": null,
+  "behandlung": "Hormone, Verschluss der Gefäße oder Operation, je nach Beschwerden und Kinderwunsch.",
+  "arzt": [
+   "Zur Frauenärztin bei sehr starker Blutung, Blutarmut oder Druckgefühl.",
+   "112 bei plötzlichem stärkstem Schmerz: Ein gestieltes Myom kann sich verdrehen."
+  ],
+  "vorbeugen": [
+   "Eine belegte Vorbeugung ist nicht bekannt."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Myome der Gebärmutter (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/myome-der-gebaermutter.html"
+   },
+   {
+    "titel": "Hormonbehandlung bei Myomen (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/hormonbehandlung-bei-myomen.html"
+   },
+   {
+    "titel": "Uterusmyome (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/gesundheitsprobleme-von-frauen/myome/uterusmyome"
+   }
+  ]
+ },
+ {
+  "id": "vulvodynie",
+  "name": "Dauerschmerz an der Vulva",
+  "fachname": "Vulvodynie",
+  "region": "Becken (Frau)",
+  "ort": "äußerer Genitalbereich",
+  "art": "Nerv",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Brennen, Stechen oder Wundgefühl, dauernd oder nur bei Berührung. Die Haut sieht meist normal aus.",
+  "was_passiert": "Es findet sich weder eine Infektion noch eine Hautkrankheit. Vermutlich sind die Nerven überempfindlich, und die Beckenbodenmuskeln spannen sich dauerhaft an.",
+  "ursachen": [
+   {
+    "text": "Überempfindliche oder gereizte Nerven",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Frühere Infektionen, hormonelle Veränderungen, Störung der Beckenbodenmuskeln",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Reizungen meiden: Baumwollwäsche, keine parfümierten Produkte.",
+   "Gleitmittel nutzen."
+  ],
+  "mythos": "„Das ist nur Kopfsache.“ Nein, die Schmerzen sind echt und behandelbar.",
+  "behandlung": "Kombination aus Beckenboden-Physiotherapie, betäubenden Salben, Nervenschmerzmitteln und Psychotherapie.",
+  "arzt": [
+   "Zur Frauenärztin bei anhaltendem Brennen, um Infektionen und Hautkrankheiten auszuschließen."
+  ],
+  "vorbeugen": [
+   "Eine belegte Vorbeugung ist nicht bekannt."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Vulvodynia (NHS, englisch)",
+    "url": "https://www.nhs.uk/conditions/vulvodynia/"
+   },
+   {
+    "titel": "Vulvodynia FAQ (ACOG, englisch)",
+    "url": "https://www.acog.org/womens-health/faqs/vulvodynia"
+   }
+  ]
+ },
+ {
+  "id": "hodentorsion",
+  "name": "Verdrehter Hoden",
+  "fachname": "Hodentorsion",
+  "region": "Becken (Mann)",
+  "ort": "ein Hoden, manchmal Leiste oder Unterbauch",
+  "art": "Organ",
+  "haeufigkeit": "selten",
+  "gefuehl": "Plötzlicher, sehr starker Schmerz in einem Hoden mit Schwellung, oft mit Übelkeit und Erbrechen. Jungen klagen manchmal nur über Bauchweh.",
+  "was_passiert": "Der Hoden dreht sich um den Samenstrang und schnürt seine Blutgefäße ab. In den ersten 6 bis 8 Stunden lässt er sich meist retten, nach 12 Stunden kaum noch.",
+  "ursachen": [
+   {
+    "text": "Angeborene lockere Aufhängung des Hodens",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Am häufigsten zwischen 12 und 18 Jahren und bei Säuglingen, möglich in jedem Alter",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Keine Zeit verlieren: nichts essen, sofort in die Klinik."
+  ],
+  "mythos": "„Erst mal bis morgen abwarten.“ Gefährlich: Hier zählen Stunden.",
+  "behandlung": "Sofortige Operation: Der Hoden wird zurückgedreht und festgenäht.",
+  "arzt": [
+   "112 oder sofort Notaufnahme bei plötzlichem starkem Hodenschmerz, auch nachts.",
+   "Bei Jungen mit plötzlichem Unterbauchschmerz immer auch die Hoden prüfen lassen."
+  ],
+  "vorbeugen": [
+   "Nicht vermeidbar durch Verhalten. Nach einer Torsion wird meist auch der andere Hoden befestigt."
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Hodentorsion (MSD Manual, Profi-Ausgabe)",
+    "url": "https://www.msdmanuals.com/de/profi/urogenitaltrakt/penile-und-skrotale-krankheiten/hodentorsion"
+   },
+   {
+    "titel": "Testicular Torsion (MSD Manual, Ausgabe für Patienten, englisch)",
+    "url": "https://www.msdmanuals.com/home/men-s-health-issues/penile-and-testicular-disorders/testicular-torsion"
+   }
+  ]
+ },
+ {
+  "id": "nebenhodenentzuendung",
+  "name": "Nebenhodenentzündung",
+  "fachname": "Epididymitis",
+  "region": "Becken (Mann)",
+  "ort": "hinter dem Hoden",
+  "art": "Entzündung",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Der Schmerz nimmt über Stunden bis Tage zu, der Hodensack ist geschwollen und warm, manchmal mit Brennen beim Wasserlassen oder Fieber.",
+  "was_passiert": "Keime wandern aus der Harnröhre durch den Samenleiter in den Nebenhoden und entzünden ihn.",
+  "ursachen": [
+   {
+    "text": "Bei Jüngeren oft Chlamydien oder Gonokokken",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Bei Älteren meist Darmbakterien, etwa nach Harnwegsinfekt oder Katheter",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Hodensack hochlagern und kühlen, ausruhen."
+  ],
+  "mythos": null,
+  "behandlung": "Antibiotika und Schmerzmittel; Partner werden bei Geschlechtskrankheiten mitbehandelt.",
+  "arzt": [
+   "Sofort Notaufnahme, wenn der Schmerz plötzlich beginnt: Eine Hodentorsion muss ausgeschlossen werden.",
+   "Am selben Tag zum Arzt bei Schwellung und Fieber."
+  ],
+  "vorbeugen": [
+   "Kondome senken das Risiko für übertragbare Keime deutlich, schützen aber nicht vollständig.",
+   "Harnwegsinfekte behandeln lassen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Nebenhodenentzündung (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/gesundheitsprobleme-von-m%C3%A4nnern/penis-und-hodenerkrankungen/nebenhodenentz%C3%BCndung-und-nebenhoden-hoden-entz%C3%BCndung"
+   },
+   {
+    "titel": "Epididymitis (MSD Manual, Profi-Ausgabe)",
+    "url": "https://www.msdmanuals.com/de/profi/urogenitaltrakt/penile-und-skrotale-krankheiten/epididymitis"
+   },
+   {
+    "titel": "Chlamydien (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/chlamydien"
+   }
+  ]
+ },
+ {
+  "id": "prostatitis",
+  "name": "Prostataentzündung und Beckenschmerz",
+  "fachname": "Prostatitis / chronisches Beckenschmerzsyndrom",
+  "region": "Becken (Mann)",
+  "ort": "Damm, Unterbauch, Penis",
+  "art": "Entzündung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Schmerz oder Druck im Damm und Becken, Brennen beim Wasserlassen, Schmerz beim Samenerguss. Die akute Form macht hohes Fieber und Schüttelfrost.",
+  "was_passiert": "Bei einem kleineren Teil entzünden Bakterien die Prostata. Häufiger besteht ein Schmerz ohne Bakterien, bei dem Nerven und verkrampfte Beckenbodenmuskeln eine Rolle spielen.",
+  "ursachen": [
+   {
+    "text": "Bakterien bei der akuten und einem Teil der chronischen Form",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Verkrampfter Beckenboden, Nervenreizung, Fehlreaktion der Abwehr",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Wärme und Sitzbäder.",
+   "Beckenboden entspannen lernen, am besten mit Physiotherapie."
+  ],
+  "mythos": "„Antibiotika helfen immer.“ Ohne Bakterien ist ihr routinemäßiger Einsatz laut Cochrane nicht belegt.",
+  "behandlung": "Antibiotika bei Bakterien, sonst Schmerzmittel, Beckenbodentherapie, Wärme und eventuell weitere Medikamente.",
+  "arzt": [
+   "Sofort zum Arzt oder in die Notaufnahme bei Fieber, Schüttelfrost und Schmerzen beim Wasserlassen.",
+   "Notaufnahme, wenn kein Urin mehr kommt."
+  ],
+  "vorbeugen": [
+   "Eine belegte Vorbeugung ist nicht bekannt."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Prostatitis (NHS, englisch)",
+    "url": "https://www.nhs.uk/conditions/prostatitis/"
+   },
+   {
+    "titel": "Prostatitis und Beckenschmerzsyndrom (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/prostataentzuendung-und-schmerzsyndrom-des-beckens"
+   },
+   {
+    "titel": "Chronische abakterielle Prostatitis: Antibiotika und Alphablocker (Cochrane, englisch)",
+    "url": "https://www.cochrane.org/evidence/CD002080_little-evidence-antibiotics-or-alpha-blocker-drugs-help-relieve-chronic-abacterial-prostatitis-heat"
+   }
+  ]
+ },
+ {
+  "id": "guertelrose",
+  "name": "Gürtelrose",
+  "fachname": "Herpes zoster",
+  "region": "Haut",
+  "ort": "streifenförmig auf einer Körperseite, oft Rumpf, auch Gesicht",
+  "art": "Nerv",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Erst Brennen, Kribbeln oder Schmerz auf einer Körperseite, nach zwei bis drei Tagen ein Band aus kleinen Bläschen.",
+  "was_passiert": "Nach den Windpocken schlummert das Virus lebenslang in Nerven. Wird die Abwehr schwächer, wacht es auf und wandert den Nerv entlang in die Haut. Deshalb folgt der Ausschlag genau dem Gebiet eines Nervs.",
+  "ursachen": [
+   {
+    "text": "Reaktiviertes Windpockenvirus (Varizella-Zoster)",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Schwächere Abwehr durch Alter, Krankheit oder starken Stress",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Bläschen nicht kratzen und abdecken; Kontakt zu Schwangeren ohne Windpocken-Schutz und Abwehrgeschwächten meiden."
+  ],
+  "mythos": "„Schließt sich der Gürtel, stirbt man.“ Ein Aberglaube. Die Gürtelrose bleibt fast immer auf einer Seite.",
+  "behandlung": "Virushemmende Medikamente, möglichst innerhalb von 72 Stunden nach Beginn des Ausschlags, und Schmerzmittel.",
+  "arzt": [
+   "Sofort zum Arzt am ersten Tag des Ausschlags.",
+   "Noch am selben Tag zum (Augen-)Arzt bei Befall von Gesicht, Auge oder Ohr.",
+   "112 bei Verwirrtheit, steifem Nacken oder Lähmung."
+  ],
+  "vorbeugen": [
+   "Impfung: Die STIKO empfiehlt sie allen ab 60 Jahren. Laut MSD Manual schützt sie ab 50 zu rund 90 % vor Gürtelrose und zu gut 80 % vor Nervenschmerzen danach."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Gürtelrose (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/guertelrose.html"
+   },
+   {
+    "titel": "Gürtelrose: Fragen und Antworten zu Erkrankung und Impfung (RKI)",
+    "url": "https://www.rki.de/SharedDocs/FAQs/DE/Herpes_zoster/FAQ_Uebersicht_HZ.html"
+   },
+   {
+    "titel": "Gürtelrose (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/guertelrose"
+   },
+   {
+    "titel": "Impfstoff gegen Gürtelrose (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/infektionen/immunisierung/impfstoff-gegen-g%C3%BCrtelrose"
+   }
+  ]
+ },
+ {
+  "id": "post-zoster-neuralgie",
+  "name": "Nervenschmerz nach Gürtelrose",
+  "fachname": "Post-Zoster-Neuralgie",
+  "region": "Haut/Nerven",
+  "ort": "dort, wo der Ausschlag war",
+  "art": "Nerv",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Brennender oder einschießender Schmerz, der Monate nach der Gürtelrose bleibt. Schon Kleidung kann wehtun.",
+  "was_passiert": "Das Virus hat den Nerv geschädigt. Er sendet weiter Schmerzsignale, obwohl die Haut verheilt ist. Davon spricht man nach etwa drei Monaten.",
+  "ursachen": [
+   {
+    "text": "Nervenschaden durch das Windpockenvirus",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Höheres Alter erhöht das Risiko",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Weiche, lockere Kleidung tragen."
+  ],
+  "mythos": null,
+  "behandlung": "Medikamente gegen Nervenschmerzen und betäubende oder capsaicinhaltige Pflaster.",
+  "arzt": [
+   "Zum Arzt, wenn der Schmerz nach dem Abheilen bleibt oder den Schlaf stört."
+  ],
+  "vorbeugen": [
+   "Gürtelrose-Impfung ab 60.",
+   "Ob virushemmende Tabletten den späteren Nervenschmerz verhindern, ist nicht belegt; für Aciclovir fand Cochrane keinen Schutz."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Post-Zoster-Neuralgie (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/anhaltende-schmerzen-nach-einer-guertelrose-post-zoster-neuralgie.html"
+   },
+   {
+    "titel": "Postherpetische Neuralgie (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/infektionen/herpesvirusinfektionen/postherpetische-neuralgie"
+   },
+   {
+    "titel": "Herpes Zoster (MSD Manual, Profi-Ausgabe)",
+    "url": "https://www.msdmanuals.com/de-de/profi/infektionskrankheiten/herpesviren/herpes-zoster"
+   }
+  ]
+ },
+ {
+  "id": "sonnenbrand",
+  "name": "Sonnenbrand",
+  "fachname": "Dermatitis solaris",
+  "region": "Haut",
+  "ort": "sonnenbeschienene Haut",
+  "art": "Haut",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Heiße, rote, schmerzende Haut, Stunden nach der Sonne; manchmal Blasen.",
+  "was_passiert": "UV-Strahlen schädigen die Hautzellen. Der Körper antwortet mit einer Entzündung. Jeder Sonnenbrand trägt zum späteren Hautkrebs-Risiko bei.",
+  "ursachen": [
+   {
+    "text": "Zu viel UV-Strahlung aus Sonne oder Solarium",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Aus der Sonne gehen, mit kühlen feuchten Tüchern lindern.",
+   "Lotion auf Wasserbasis oder Aloe vera; bei schwerem Sonnenbrand keine Vaseline.",
+   "Blasen nicht öffnen, Haut mehrere Wochen vor Sonne schützen."
+  ],
+  "mythos": "„Im Wasser bekommt man keinen Sonnenbrand.“ Doch: UV-Strahlen dringen etwa 30 cm tief in klares Wasser ein.",
+  "behandlung": "Meist Kühlen und Schmerzmittel; bei großen Blasen ärztliche Wundversorgung.",
+  "arzt": [
+   "Zum Arzt bei Fieber, Schüttelfrost, großen Blasen oder wenn kleine Kinder betroffen sind.",
+   "112 bei Verwirrtheit oder Ohnmacht nach Hitze."
+  ],
+  "vorbeugen": [
+   "Mittagssonne meiden, dichte Kleidung, Hut und Sonnenbrille tragen.",
+   "Wasserfesten Sonnenschutz ab LSF 30 gegen UVA und UVB auftragen und etwa alle zwei Stunden erneuern."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Sonnenbrand (MSD Manual, Profi-Ausgabe)",
+    "url": "https://www.msdmanuals.com/de/profi/erkrankungen-der-haut/reaktionen-auf-sonnenlicht/sonnenbrand"
+   },
+   {
+    "titel": "Quick Facts: Sunburn (MSD Manual, Ausgabe für Patienten, englisch)",
+    "url": "https://www.msdmanuals.com/home/quick-facts-skin-disorders/sunlight-and-skin-damage/sunburn?ruleredirectid=743"
+   },
+   {
+    "titel": "Erste Hilfe bei Kindern (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/erste-hilfe-bei-kindern"
+   }
+  ]
+ },
+ {
+  "id": "verbrennung",
+  "name": "Verbrennung und Verbrühung",
+  "fachname": "Combustio",
+  "region": "Haut",
+  "ort": "betroffene Haut",
+  "art": "Verletzung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Starker brennender Schmerz, Rötung, oft Blasen. Sehr tiefe Verbrennungen tun manchmal kaum weh, weil die Nerven zerstört sind.",
+  "was_passiert": "Hitze zerstört Hautschichten. Die Haut verliert Wasser und ihren Schutz vor Keimen. Große Verbrennungen können einen Schock auslösen.",
+  "ursachen": [
+   {
+    "text": "Heiße Flüssigkeit, Feuer, heiße Gegenstände, Strom oder Chemikalien",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Mit fließendem kühlem Leitungswasser kühlen. Die NHS nennt mindestens 20 Minuten, das MSD Manual bei kleinen Stellen einige Minuten; große Flächen und kleine Kinder nicht auskühlen.",
+   "Kleidung und Schmuck entfernen, aber nichts abreißen, was festklebt.",
+   "Locker und sauber abdecken."
+  ],
+  "mythos": "„Butter, Mehl oder Zahnpasta auf die Brandwunde.“ Falsch: Das schadet. Auch Eis kann die Wunde vertiefen.",
+  "behandlung": "Wundreinigung und Verbände; tiefe Verbrennungen brauchen eine Spezialklinik, manchmal Hauttransplantation.",
+  "arzt": [
+   "112 bei großflächigen oder tiefen Verbrennungen, bei Rauch in der Lunge, Strom oder Chemikalien.",
+   "112 oder Klinik bei Kindern, im Gesicht, an Händen oder im Genitalbereich."
+  ],
+  "vorbeugen": [
+   "Heiße Getränke, Töpfe und Kabel außer Reichweite von Kindern halten; Rauchmelder nutzen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Burns: First aid and prevention (NHS Queen Victoria Hospital, englisch)",
+    "url": "https://www.qvh.nhs.uk/our-services/plastic-surgery-and-burns/burns/burns-first-aid-and-prevention/"
+   },
+   {
+    "titel": "Burns and scalds (NHS 111 Wales, englisch)",
+    "url": "https://111.wales.nhs.uk/burnsandscalds/"
+   },
+   {
+    "titel": "Verbrennungen (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de-de/heim/verletzungen-und-vergiftung/verbrennungen/verbrennungen"
+   }
+  ]
+ },
+ {
+  "id": "wundrose",
+  "name": "Wundrose",
+  "fachname": "Erysipel",
+  "region": "Haut",
+  "ort": "meist Unterschenkel oder Gesicht",
+  "art": "Entzündung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Scharf begrenzte, heiße, schmerzende Rötung mit Schwellung, dazu früh Fieber und Krankheitsgefühl.",
+  "was_passiert": "Bakterien dringen durch kleine Hautrisse ein und breiten sich in den oberen Hautschichten und Lymphbahnen aus.",
+  "ursachen": [
+   {
+    "text": "Meist Streptokokken",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Eintrittspforten wie Fußpilz oder kleine Wunden",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Bein hochlagern und kühlen, zusätzlich zur ärztlichen Behandlung."
+  ],
+  "mythos": null,
+  "behandlung": "Antibiotika, in leichteren Fällen als Tabletten, sonst als Infusion.",
+  "arzt": [
+   "Am selben Tag zum Arzt bei heißer, wachsender Rötung mit Fieber.",
+   "112 bei Verwirrtheit, schnellem Puls oder Atem, Schüttelfrost: Zeichen einer Blutvergiftung."
+  ],
+  "vorbeugen": [
+   "Fußpilz behandeln: Das hilft, Rückfälle zu verhindern.",
+   "Kleine Wunden sauber halten, trockene Haut pflegen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Wundrose und Phlegmone (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/wundrose-und-phlegmone.html"
+   },
+   {
+    "titel": "Erysipel (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/hauterkrankungen/bakterielle-hautinfektionen/erysipel"
+   }
+  ]
+ },
+ {
+  "id": "furunkel-abszess",
+  "name": "Furunkel und Abszess",
+  "fachname": "Furunkel, Karbunkel",
+  "region": "Haut",
+  "ort": "behaarte Haut: Nacken, Gesicht, Gesäß, Brust",
+  "art": "Entzündung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Pochender, harter, roter Knoten, in dem sich Eiter sammelt.",
+  "was_passiert": "Bakterien entzünden eine Haarwurzel. In der Tiefe stirbt Gewebe ab, es entsteht eine Eiterhöhle.",
+  "ursachen": [
+   {
+    "text": "Meist Staphylococcus aureus",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Diabetes, starkes Übergewicht und schwache Abwehr begünstigen Furunkel",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Feucht-warme Umschläge können die Reifung fördern.",
+   "Nicht ausdrücken, vor allem nicht im Gesicht."
+  ],
+  "mythos": "„Ausdrücken, dann ist es weg.“ Gefährlich: Dabei können sich Bakterien im Körper verteilen, bis hin zur Blutvergiftung.",
+  "behandlung": "Kleiner Schnitt zum Ablassen des Eiters; Antibiotika nur bei Fieber oder Ausbreitung.",
+  "arzt": [
+   "Zum Arzt bei Furunkel im Gesicht, großen, sehr schmerzhaften oder wiederkehrenden Furunkeln.",
+   "112 bei Schüttelfrost, Verwirrtheit oder schnellem Puls."
+  ],
+  "vorbeugen": [
+   "Bei häufigen Furunkeln können antiseptische Waschmittel helfen.",
+   "Nach Diabetes suchen lassen, wenn sie immer wiederkommen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Furunkel und Karbunkel (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/furunkel-und-karbunkel.html"
+   },
+   {
+    "titel": "Wie werden Furunkel behandelt? (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/wie-werden-furunkel-behandelt.html"
+   },
+   {
+    "titel": "Furunkel und Karbunkel (MSD Manual, Profi-Ausgabe)",
+    "url": "https://www.msdmanuals.com/de/profi/erkrankungen-der-haut/bakterielle-hautinfektionen/furunkel-und-karbunkel"
+   }
+  ]
+ },
+ {
+  "id": "nagelentzuendung",
+  "name": "Nagelfalz-Entzündung",
+  "fachname": "Paronychie / Panaritium",
+  "region": "Haut/Finger",
+  "ort": "Rand des Finger- oder Zehennagels",
+  "art": "Entzündung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Pochender Schmerz, Rötung und Schwellung am Nagelrand, manchmal Eiter.",
+  "was_passiert": "Durch kleine Verletzungen gelangen Bakterien unter die Haut. Breitet sich der Eiter in der Fingerkuppe aus, können Knochen, Gelenk oder Sehnen Schaden nehmen.",
+  "ursachen": [
+   {
+    "text": "Niednägel, Verletzungen am Nagelrand, viel Wasser- und Putzmittelkontakt",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Seltener Herpesviren",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Früh warme Bäder des Fingers."
+  ],
+  "mythos": null,
+  "behandlung": "Antibiotika; Eiter wird durch einen kleinen Schnitt entleert. Bei Herpes darf nicht geschnitten werden.",
+  "arzt": [
+   "Rasch zum Arzt bei Eiter, harter heißer Fingerkuppe, rotem Streifen am Arm oder Fieber."
+  ],
+  "vorbeugen": [
+   "Naheliegend, aber kaum untersucht: Nägel nicht kauen, Niednägel nicht abreißen, bei Nassarbeit Handschuhe tragen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Akute Paronychie (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/hauterkrankungen/nagelerkrankungen/akute-paronychie"
+   },
+   {
+    "titel": "Panaritium (MSD Manual, Profi-Ausgabe)",
+    "url": "https://www.msdmanuals.com/de-de/profi/erkrankungen-des-rheumatischen-formenkreises-und-des-bewegungsapparats/erkrankungen-der-hand/panaritium"
+   }
+  ]
+ },
+ {
+  "id": "druckgeschwuer",
+  "name": "Druckgeschwür (Wundliegen)",
+  "fachname": "Dekubitus",
+  "region": "Haut",
+  "ort": "über Knochen: Steiß, Fersen, Hüfte",
+  "art": "Haut",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Rötung, die auf Druck nicht verblasst, später offene, oft schmerzhafte Wunde.",
+  "was_passiert": "Dauerdruck drückt die Blutgefäße in der Haut ab. Ohne Sauerstoff stirbt das Gewebe, manchmal bis auf den Knochen.",
+  "ursachen": [
+   {
+    "text": "Langes Liegen oder Sitzen ohne Lagewechsel",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Reibung, Feuchtigkeit, Mangelernährung",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Lähmung, Diabetes und vermindertes Schmerzgefühl",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Lage oft wechseln; bei Bettlägerigen mindestens etwa alle zwei Stunden.",
+   "Druckentlastende Matratze oder Sitzkissen nutzen."
+  ],
+  "mythos": "„Einreiben und Eincremen beugt vor.“ Dafür gibt es laut IQWiG keinen Beleg.",
+  "behandlung": "Druck entlasten, Wunde versorgen, Schmerzen behandeln, gut ernähren; tiefe Wunden manchmal operieren.",
+  "arzt": [
+   "Zum Arzt oder Pflegedienst schon bei bleibender Rötung.",
+   "Rasch zum Arzt bei Eiter, Geruch oder Fieber."
+  ],
+  "vorbeugen": [
+   "Häufig umlagern, Bewegung fördern, Reibung beim Umlagern vermeiden, gut essen und trinken."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Druckgeschwür (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/druckgeschwuer-dekubitus.html"
+   },
+   {
+    "titel": "Druckgeschwüren vorbeugen (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/druckgeschwueren-vorbeugen.html"
+   },
+   {
+    "titel": "Dekubitus (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/druckgeschwuer-dekubitus"
+   }
+  ]
+ },
+ {
+  "id": "kontaktekzem",
+  "name": "Hautentzündung durch Kontakt",
+  "fachname": "Kontaktekzem / Handekzem",
+  "region": "Haut",
+  "ort": "oft Hände",
+  "art": "Haut",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Juckende, gerötete, trockene Haut, später schmerzhafte Risse.",
+  "was_passiert": "Reizstoffe greifen die Hautbarriere an, oder das Abwehrsystem reagiert allergisch auf einen Stoff. Die Haut entzündet sich dort, wo der Kontakt war.",
+  "ursachen": [
+   {
+    "text": "Seifen, Putzmittel, Lösungsmittel und häufiges Wasser (häufigste Form)",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Allergie, am häufigsten gegen Nickel",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Auslöser meiden und gut eincremen.",
+   "Bei Nassarbeit Handschuhe tragen, darunter Baumwolle, zwischendurch ausziehen."
+  ],
+  "mythos": null,
+  "behandlung": "Auslöser per Hauttest suchen, kortisonhaltige Creme für begrenzte Zeit.",
+  "arzt": [
+   "Zum Hautarzt, wenn es wochenlang bleibt oder den Beruf betrifft.",
+   "112 bei Atemnot oder anschwellendem Gesicht."
+  ],
+  "vorbeugen": [
+   "Hautkontakt mit Reizstoffen verringern, Hände pflegen, vor dem Spülen Ringe abnehmen.",
+   "Bei Nickelallergie nickelfreien Schmuck tragen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Kontaktallergie (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/kontaktallergie.html"
+   },
+   {
+    "titel": "Kontaktallergie (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/kontaktallergie"
+   },
+   {
+    "titel": "Contact dermatitis (NHS, englisch)",
+    "url": "https://www.nhs.uk/conditions/contact-dermatitis/"
+   }
+  ]
+ },
+ {
+  "id": "rheumatoide-arthritis",
+  "name": "Rheuma der Gelenke",
+  "fachname": "Rheumatoide Arthritis",
+  "region": "Ganzer Körper",
+  "ort": "meist beidseits kleine Finger- und Zehengelenke",
+  "art": "Gelenk",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Geschwollene, schmerzende Gelenke auf beiden Seiten, morgens oft über eine Stunde steif, dazu Müdigkeit.",
+  "was_passiert": "Das Abwehrsystem greift die Innenhaut der Gelenke an. Sie entzündet sich, wuchert und kann Knorpel und Knochen zerstören.",
+  "ursachen": [
+   {
+    "text": "Fehlsteuerung des Abwehrsystems bei Veranlagung; genaue Ursache unbekannt",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Rauchen erhöht das Risiko, laut Rheuma-Liga um etwa 40 %, und macht den Verlauf schwerer",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Gelenkschonend bewegen: Radfahren, Walking, Schwimmen, Gymnastik, leichtes Krafttraining.",
+   "Mit dem Rauchen aufhören."
+  ],
+  "mythos": "„Rheuma haben nur alte Leute, da kann man nichts machen.“ Es kann in jedem Alter beginnen, und früh behandelt lassen sich Schäden bremsen.",
+  "behandlung": "Früh Medikamente, die die Entzündung an der Wurzel bremsen, möglichst innerhalb der ersten sechs Monate.",
+  "arzt": [
+   "Rasch zum Arzt, wenn Gelenke länger als sechs Wochen geschwollen oder morgens lange steif sind.",
+   "Sofort zum Arzt bei einem einzelnen heißen, roten Gelenk mit Fieber."
+  ],
+  "vorbeugen": [
+   "Nicht rauchen: Nach etwa zehn rauchfreien Jahren ist das Risiko laut Rheuma-Liga wieder wie bei Nichtrauchern."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Rheumatoide Arthritis (Deutsche Rheuma-Liga)",
+    "url": "https://www.rheuma-liga.de/rheuma/krankheitsbilder/rheumatoide-arthritis"
+   },
+   {
+    "titel": "Rheumatoide Arthritis (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/rheumatoide-arthritis.html"
+   },
+   {
+    "titel": "Rauchen und Rheuma (Deutsche Rheuma-Liga)",
+    "url": "https://www.rheuma-liga.de/hilfebereich/rauchen"
+   },
+   {
+    "titel": "Rheumatoide Arthritis (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/rheumatoide-arthritis"
+   }
+  ]
+ },
+ {
+  "id": "gicht",
+  "name": "Gicht",
+  "fachname": "Arthritis urica",
+  "region": "Ganzer Körper",
+  "ort": "oft Großzehen-Grundgelenk, auch Knie, Sprunggelenk",
+  "art": "Gelenk",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Plötzlicher, meist nächtlicher heftiger Gelenkschmerz. Das Gelenk ist rot, heiß und verträgt nicht einmal die Bettdecke.",
+  "was_passiert": "Im Blut ist zu viel Harnsäure. Sie bildet nadelförmige Kristalle im Gelenk, und das Abwehrsystem reagiert mit einer heftigen Entzündung.",
+  "ursachen": [
+   {
+    "text": "Meist scheiden die Nieren zu wenig Harnsäure aus, oft erblich bedingt",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Bier, andere Alkoholika, viel Fleisch, Innereien, Meeresfrüchte und fruchtzuckerhaltige Getränke",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Übergewicht; Medikamente wie Entwässerungsmittel oder ASS",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Im Anfall: Gelenk hochlagern und kühlen.",
+   "Bier meiden (auch alkoholfreies enthält Purine), Fleisch und Meeresfrüchte einschränken.",
+   "Langsam abnehmen, denn Fasten kann Anfälle auslösen."
+  ],
+  "mythos": "„Mit der richtigen Diät braucht man keine Medikamente.“ Ernährung senkt die Harnsäure nur wenig. Und purinreiches Gemüse hat laut IQWiG kaum Einfluss auf Anfälle.",
+  "behandlung": "Im Anfall entzündungshemmende Mittel; bei häufigen Anfällen dauerhaft harnsäuresenkende Medikamente.",
+  "arzt": [
+   "Zum Arzt beim ersten Anfall.",
+   "Sofort zum Arzt bei heißem Gelenk mit Fieber: Es könnte eine bakterielle Gelenkentzündung sein."
+  ],
+  "vorbeugen": [
+   "Gesundes Gewicht, wenig Alkohol, wenig gesüßte Getränke.",
+   "Fettarme Milchprodukte gelten als eher günstig."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Gicht (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/gicht.html"
+   },
+   {
+    "titel": "Gichtanfällen vorbeugen (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/was-kann-ich-selbst-tun-um-gichtanfaellen-vorzubeugen.html"
+   },
+   {
+    "titel": "Gicht (Deutsche Rheuma-Liga)",
+    "url": "https://www.rheuma-liga.de/rheuma/krankheitsbilder/gicht"
+   },
+   {
+    "titel": "Gicht (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/knochen-gelenk-und-muskelerkrankungen/gicht-und-arthritis-mit-kalziumphosphat-kristallablagerung/gicht"
+   }
+  ]
+ },
+ {
+  "id": "fibromyalgie",
+  "name": "Fibromyalgie",
+  "fachname": "Fibromyalgie-Syndrom",
+  "region": "Ganzer Körper",
+  "ort": "viele Stellen, Muskeln und Sehnenansätze",
+  "art": "Sonstiges",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Dauerschmerz an vielen Körperstellen mit Erschöpfung, schlechtem Schlaf und Konzentrationsproblemen. Druck, Kälte, Licht und Lärm werden stärker empfunden.",
+  "was_passiert": "Muskeln und Gelenke sind nicht zerstört. Das Nervensystem verarbeitet Schmerz zu empfindlich, wie ein zu laut gestelltes Radio.",
+  "ursachen": [
+   {
+    "text": "Gestörte Schmerzverarbeitung im Gehirn und Rückenmark",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Schlechter Schlaf, Stress, seelische Belastungen und wenig Bewegung",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Angepasstes Ausdauertraining, langsam gesteigert; laut Deutscher Schmerzgesellschaft gut wirksam.",
+   "Wärme, sanftes Dehnen, Entspannung und regelmäßiger Schlaf."
+  ],
+  "mythos": "„Das ist eingebildet.“ Nein. Auch dass Schonung hilft, stimmt meist nicht.",
+  "behandlung": "Bewegung, Psychotherapie und zeitweise bestimmte Nervenmedikamente. Übliche Schmerzmittel helfen meist wenig.",
+  "arzt": [
+   "Zum Arzt bei Schmerzen über drei Monate, um andere Krankheiten auszuschließen.",
+   "Rasch zum Arzt bei Fieber, Gewichtsverlust oder geschwollenen Gelenken."
+  ],
+  "vorbeugen": [
+   "Eine belegte Vorbeugung ist nicht bekannt."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Fibromyalgie (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/fibromyalgie.html"
+   },
+   {
+    "titel": "Fibromyalgie-Syndrom (Deutsche Schmerzgesellschaft)",
+    "url": "https://www.schmerzgesellschaft.de/topnavi/patienteninformationen/schmerzerkrankungen/fibromyalgie-syndrom"
+   },
+   {
+    "titel": "Fibromyalgie (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/fibromyalgie"
+   }
+  ]
+ },
+ {
+  "id": "polyneuropathie",
+  "name": "Nervenschaden in Füßen und Händen",
+  "fachname": "Polyneuropathie",
+  "region": "Ganzer Körper",
+  "ort": "beginnt an den Füßen, wie Socken, später Hände",
+  "art": "Nerv",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Kribbeln, Taubheit, Brennen oder Gehen wie auf Watte, nachts oft schlimmer.",
+  "was_passiert": "Die langen feinen Nerven sind geschädigt und senden falsche oder keine Signale. Wunden am Fuß bleiben dadurch unbemerkt, und man wird unsicher beim Gehen.",
+  "ursachen": [
+   {
+    "text": "Diabetes als häufigste Ursache",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Viel Alkohol als zweithäufigste",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Vitamin-B12-Mangel, auch zu viel Vitamin B6",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Nieren- oder Schilddrüsenkrankheiten, Medikamente, Vererbung",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Füße täglich ansehen und gute Schuhe tragen.",
+   "Auf Alkohol verzichten."
+  ],
+  "mythos": "„Vitamin-B-Tabletten helfen immer.“ Nur bei Mangel. Zu viel B6 kann Nerven sogar schädigen.",
+  "behandlung": "Ursache behandeln, vor allem den Blutzucker; gegen Nervenschmerz bestimmte Antidepressiva oder Epilepsie-Mittel.",
+  "arzt": [
+   "Zum Arzt bei anhaltendem Kribbeln oder Taubheit.",
+   "Rasch zum Arzt bei Wunden am Fuß.",
+   "112 bei schnell aufsteigender Lähmung oder Atemnot."
+  ],
+  "vorbeugen": [
+   "Diabetes gut einstellen und Alkohol begrenzen.",
+   "Vitamin B12 prüfen lassen, etwa bei veganer Ernährung."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Polyneuropathie (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/polyneuropathie"
+   },
+   {
+    "titel": "Peripheral neuropathy (NHS, englisch)",
+    "url": "https://www.nhs.uk/conditions/peripheral-neuropathy/"
+   },
+   {
+    "titel": "Polyneuropathie (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/st%C3%B6rungen-der-hirn-r%C3%BCckenmarks-und-nervenfunktion/erkrankungen-der-peripheren-nerven-und-verwandte-erkrankungen/polyneuropathie"
+   }
+  ]
+ },
+ {
+  "id": "osteoporose",
+  "name": "Osteoporose (Knochenschwund)",
+  "fachname": "Osteoporose",
+  "region": "Ganzer Körper",
+  "ort": "Wirbel, Hüfte, Handgelenk",
+  "art": "Knochen",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Lange stumm. Ein Wirbelbruch kann plötzlich Rückenschmerz machen oder unbemerkt bleiben; man wird kleiner oder der Rücken rundet sich.",
+  "was_passiert": "Es wird mehr Knochen abgebaut als aufgebaut. Das Gerüst wird dünn und bricht schon bei leichten Stürzen oder sogar im Alltag.",
+  "ursachen": [
+   {
+    "text": "Höheres Alter und Hormonmangel nach den Wechseljahren",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Bewegungsmangel, Rauchen, viel Alkohol",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Mangel an Calcium und Vitamin D",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Lange Kortison-Einnahme",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Gehen, Treppen, Krafttraining und Gleichgewichtsübungen.",
+   "Stolperfallen beseitigen.",
+   "Calcium etwa 1000 mg am Tag, möglichst aus dem Essen."
+  ],
+  "mythos": "„Calcium- und Vitamin-D-Tabletten braucht jeder.“ Für die meisten Menschen ist laut IQWiG kein Nutzen belegt; Calciumpräparate erhöhen das Nierensteinrisiko. Sinnvoll sind sie bei Mangel oder im Rahmen einer Behandlung.",
+  "behandlung": "Knochendichtemessung und Medikamente, die den Abbau bremsen oder den Aufbau fördern.",
+  "arzt": [
+   "Zum Arzt bei plötzlichem Rückenschmerz im Alter, Größenverlust oder Bruch nach leichtem Sturz.",
+   "112 bei Rückenschmerz mit Lähmung oder Verlust der Blasenkontrolle."
+  ],
+  "vorbeugen": [
+   "Lebenslang bewegen, nicht rauchen, wenig Alkohol.",
+   "Genug Calcium aus der Nahrung und Vitamin D durch Tageslicht.",
+   "Stürzen vorbeugen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Osteoporose und Knochenbrüche (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/osteoporose-und-knochenbrueche.html"
+   },
+   {
+    "titel": "DVO-Leitlinie Osteoporose 2023, Kurzfassung (DVO)",
+    "url": "https://leitlinien.dv-osteologie.org/wp-content/uploads/2024/02/Druckversion-Kurzfassung-Leitlinie-2023-003.pdf"
+   },
+   {
+    "titel": "Osteoporose (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/osteoporose"
+   },
+   {
+    "titel": "Wirbelbruch (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/wirbelbruch"
+   }
+  ]
+ },
+ {
+  "id": "osteomalazie",
+  "name": "Knochenerweichung",
+  "fachname": "Osteomalazie",
+  "region": "Ganzer Körper",
+  "ort": "Becken, Beine, Rippen",
+  "art": "Knochen",
+  "haeufigkeit": "selten",
+  "gefuehl": "Dumpfe Knochenschmerzen, Druckschmerz und Muskelschwäche.",
+  "was_passiert": "Dem Knochen fehlt Mineral, er wird weich und biegsam. Meist liegt das an einem starken, langen Vitamin-D-Mangel.",
+  "ursachen": [
+   {
+    "text": "Anhaltender, ausgeprägter Vitamin-D-Mangel",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Auf Tageslicht achten; Vitamin D nach ärztlichem Rat."
+  ],
+  "mythos": null,
+  "behandlung": "Vitamin D und bei Bedarf Calcium unter ärztlicher Kontrolle.",
+  "arzt": [
+   "Zum Arzt bei anhaltenden Knochenschmerzen, Muskelschwäche oder wiederholten Rippenbrüchen."
+  ],
+  "vorbeugen": [
+   "Schweren Vitamin-D-Mangel vermeiden: Aufenthalt im Freien, bei Risikogruppen Präparate nach ärztlichem Rat."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Osteoporose (mit Abgrenzung zur Osteomalazie) (MSD Manual, Profi-Ausgabe)",
+    "url": "https://www.msdmanuals.com/de/profi/erkrankungen-des-rheumatischen-formenkreises-und-des-bewegungsapparats/osteoporose/osteoporose"
+   }
+  ]
+ },
+ {
+  "id": "muskelkater",
+  "name": "Muskelkater",
+  "fachname": "Delayed onset muscle soreness (DOMS)",
+  "region": "Ganzer Körper",
+  "ort": "beanspruchte Muskeln",
+  "art": "Muskel",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Dumpfer Druck- und Bewegungsschmerz, der erst ein bis zwei Tage nach ungewohnter Anstrengung kommt.",
+  "was_passiert": "Vermutlich entstehen durch ungewohnte, vor allem bremsende Bewegungen winzige Schäden im Muskel. Die Reparatur geht mit einer leichten Entzündung einher. Er vergeht von selbst.",
+  "ursachen": [
+   {
+    "text": "Feinste Muskelschäden nach ungewohnter, bremsender Belastung wie Bergabgehen",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Locker weiterbewegen, Belastung einige Tage senken."
+  ],
+  "mythos": "„Dehnen verhindert Muskelkater.“ Eine Cochrane-Übersicht zeigt: Dehnen vor oder nach dem Sport bringt keinen spürbaren Unterschied. Auch Milchsäure gilt heute nicht mehr als Ursache.",
+  "behandlung": "Keine Behandlung nötig.",
+  "arzt": [
+   "Zum Arzt, wenn der Schmerz schon während der Bewegung einschießt (Zerrung) oder länger als eine Woche bleibt.",
+   "Sofort in die Klinik bei dunklem, colafarbenem Urin und starker Schwäche: Muskelzerfall."
+  ],
+  "vorbeugen": [
+   "Training langsam steigern (allgemeine Empfehlung). Für Dehnen, Antioxidantien und Kältekammer ist kein klarer Nutzen belegt."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Dehnen gegen Muskelkater (Cochrane-Übersicht, PubMed, englisch)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21735398/"
+   },
+   {
+    "titel": "Antioxidantien gegen Muskelkater (Cochrane-Übersicht, PMC, englisch)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6486214/"
+   },
+   {
+    "titel": "Muskelzerrung und Muskelfaserriss (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/muskelzerrung-und-muskelfaserriss.html"
+   }
+  ]
+ },
+ {
+  "id": "muskelkraempfe",
+  "name": "Muskelkrämpfe und Wadenkrampf",
+  "fachname": "Krampi",
+  "region": "Ganzer Körper",
+  "ort": "meist Wade oder Fuß, oft nachts",
+  "art": "Muskel",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Plötzlicher, sehr harter und schmerzhafter Muskel, für Sekunden bis Minuten.",
+  "was_passiert": "Der Muskel zieht sich unwillkürlich zusammen und lässt nicht los. Meist ist das harmlos.",
+  "ursachen": [
+   {
+    "text": "Verspannte Wadenmuskeln, Anstrengung oder zu wenig Bewegung",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Flüssigkeits- oder Salzmangel",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Medikamente, Nerven- oder Schilddrüsenkrankheiten",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Schwangerschaft",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Im Krampf die Zehen zum Schienbein ziehen und den Muskel dehnen.",
+   "Vor dem Schlafen die Waden einige Minuten dehnen."
+  ],
+  "mythos": "„Magnesium hilft immer.“ Eine Cochrane-Übersicht fand bei älteren Menschen kaum Unterschied zu Placebo. Sinnvoll ist es bei nachgewiesenem Mangel.",
+  "behandlung": "Dehnen; der Arzt sucht nach Auslösern wie Medikamenten oder Mangel.",
+  "arzt": [
+   "Zum Arzt bei sehr häufigen Krämpfen, Schwäche, Taubheit oder geschwollenem Bein.",
+   "Bei Wadenschmerz, der beim Gehen kommt und in Ruhe geht: an Durchblutungsstörung denken."
+  ],
+  "vorbeugen": [
+   "Regelmäßig dehnen, vor allem abends; dafür gibt es eine Studie mit Älteren.",
+   "Genug trinken, besonders bei Hitze und Sport."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Magnesium for muscle cramps (Cochrane, englisch)",
+    "url": "https://www.cochrane.org/evidence/CD009402_magnesium-muscle-cramps"
+   },
+   {
+    "titel": "Muskelkrämpfe (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/st%C3%B6rungen-der-hirn-r%C3%BCckenmarks-und-nervenfunktion/symptome-von-st%C3%B6rungen-bzw-erkrankungen-des-gehirns-des-r%C3%BCckenmarks-und-der-nerven/muskelkr%C3%A4mpfe"
+   },
+   {
+    "titel": "Muskelkrämpfe (MSD Manual, Profi-Ausgabe)",
+    "url": "https://www.msdmanuals.com/de/profi/neurologische-krankheiten/symptome-bei-neurologischen-erkrankungen/muskelkr%C3%A4mpfe"
+   }
+  ]
+ },
+ {
+  "id": "polymyalgia-rheumatica",
+  "name": "Muskelrheuma im Alter",
+  "fachname": "Polymyalgia rheumatica",
+  "region": "Ganzer Körper",
+  "ort": "beide Schultern, Nacken, Hüften",
+  "art": "Entzündung",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Schmerzen und Steifigkeit in Schultern und Hüften, morgens über eine Stunde. Arme heben und Aufstehen fallen schwer.",
+  "was_passiert": "Vor allem Schleimbeutel und Umgebung der großen Gelenke sind entzündet, die Muskeln selbst sind nicht geschädigt. Ein Teil der Betroffenen hat zusätzlich eine Entzündung der Schläfenarterien.",
+  "ursachen": [
+   {
+    "text": "Fehlreaktion des Abwehrsystems; genaue Ursache unbekannt",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Fast nur ab 50 Jahren, Frauen häufiger",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "In Bewegung bleiben, sobald die Behandlung wirkt."
+  ],
+  "mythos": null,
+  "behandlung": "Kortison als Tabletten, das meist schnell hilft und langsam verringert wird.",
+  "arzt": [
+   "Sofort in die Klinik oder 112 bei neuem Kopfschmerz, Schmerz beim Kauen oder Sehstörung: Erblindung droht.",
+   "Zum Arzt bei neuer beidseitiger Schultersteife ab 50."
+  ],
+  "vorbeugen": [
+   "Eine belegte Vorbeugung ist nicht bekannt."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Polymyalgia rheumatica und Riesenzellarteriitis (Deutsche Rheuma-Liga)",
+    "url": "https://www.rheuma-liga.de/rheuma/krankheitsbilder/polymyalgia-rheumatica/riesenzellenarteriitis"
+   },
+   {
+    "titel": "Polymyalgia rheumatica (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/knochen-gelenk-und-muskelerkrankungen/entz%C3%BCndliche-erkrankungen-der-blutgef%C3%A4%C3%9Fe/polymyalgia-rheumatica"
+   }
+  ]
+ },
+ {
+  "id": "morbus-bechterew",
+  "name": "Morbus Bechterew",
+  "fachname": "Axiale Spondyloarthritis",
+  "region": "Ganzer Körper",
+  "ort": "unterer Rücken und Kreuz-Darmbein-Gelenke",
+  "art": "Gelenk",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Tiefer Rückenschmerz in der zweiten Nachthälfte und morgens, der durch Bewegung besser wird. Beginn meist vor dem 45. Lebensjahr.",
+  "was_passiert": "Die Gelenke zwischen Wirbelsäule und Becken entzünden sich. Der Körper bildet an diesen Stellen neuen Knochen, die Wirbelsäule kann versteifen.",
+  "ursachen": [
+   {
+    "text": "Erbliche Veranlagung, oft das Merkmal HLA-B27; nur etwa 5 % der Träger erkranken",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Täglich Bewegungsübungen; Bewegung ist ein fester Teil der Behandlung."
+  ],
+  "mythos": "„Bei Rückenschmerz hilft Ruhe.“ Bei Bechterew ist es umgekehrt: Ruhe verschlimmert, Bewegung lindert.",
+  "behandlung": "Bewegungstherapie und entzündungshemmende Schmerzmittel, sonst Biologika.",
+  "arzt": [
+   "Zum Arzt bei Rückenschmerz über drei Monate, der nachts weckt und vor 45 begann.",
+   "Sofort zum Augenarzt bei rotem, schmerzendem Auge."
+  ],
+  "vorbeugen": [
+   "Eine belegte Vorbeugung ist nicht bekannt. Bewegung und frühe Behandlung können die Versteifung bremsen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Morbus Bechterew (Deutsche Rheuma-Liga)",
+    "url": "https://www.rheuma-liga.de/rheuma/krankheitsbilder/morbus-bechterew"
+   },
+   {
+    "titel": "Morbus Bechterew (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/knochen-gelenk-und-muskelerkrankungen/gelenkerkrankungen/spondylitis-ankylosans-morbus-bechterew"
+   }
+  ]
+ },
+ {
+  "id": "psoriasis-arthritis",
+  "name": "Gelenkentzündung bei Schuppenflechte",
+  "fachname": "Psoriasis-Arthritis",
+  "region": "Ganzer Körper",
+  "ort": "Finger- und Zehenendgelenke, Knie, Wirbelsäule, Sehnenansätze",
+  "art": "Gelenk",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Schmerzende, steife Gelenke, oft nur auf einer Seite. Typisch ist ein ganzer geschwollener „Wurstfinger“.",
+  "was_passiert": "Das Abwehrsystem greift Haut, Gelenke und Sehnenansätze an. Die Haut ist oft Jahre vorher betroffen, manchmal nur versteckt an Kopfhaut oder Nabel.",
+  "ursachen": [
+   {
+    "text": "Fehlreaktion des Abwehrsystems bei erblicher Veranlagung",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Gelenkschonend bewegen, etwa Schwimmen oder Radfahren."
+  ],
+  "mythos": null,
+  "behandlung": "Entzündungshemmer und Medikamente, die das Abwehrsystem bremsen.",
+  "arzt": [
+   "Zum Arzt, wenn bei Schuppenflechte Gelenke, Ferse oder ganze Finger schmerzen und anschwellen."
+  ],
+  "vorbeugen": [
+   "Eine belegte Vorbeugung ist nicht bekannt."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Psoriasis-Arthritis (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/schuppenflechte-mit-gelenkentzuendung-psoriasis-arthritis.html"
+   },
+   {
+    "titel": "Psoriasis-Arthritis (Deutsche Rheuma-Liga)",
+    "url": "https://www.rheuma-liga.de/rheuma/krankheitsbilder/psoriasis-arthritis"
+   },
+   {
+    "titel": "Psoriasis-Arthritis (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/psoriasis-arthritis"
+   }
+  ]
+ },
+ {
+  "id": "lupus",
+  "name": "Lupus",
+  "fachname": "Systemischer Lupus erythematodes",
+  "region": "Ganzer Körper",
+  "ort": "Gelenke, Haut, Nieren und andere Organe",
+  "art": "Entzündung",
+  "haeufigkeit": "selten",
+  "gefuehl": "Gelenkschmerzen, starke Müdigkeit, Fieber und ein Ausschlag über Nase und Wangen, der durch Sonne schlimmer wird. Es verläuft in Schüben.",
+  "was_passiert": "Das Abwehrsystem greift körpereigenes Gewebe an vielen Stellen an. Auch Nieren, Rippenfell, Herzbeutel und Nerven können betroffen sein.",
+  "ursachen": [
+   {
+    "text": "Zusammenspiel aus Veranlagung, Hormonen und Umwelt; genaue Ursache unbekannt",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Manche Medikamente können einen Lupus auslösen, der nach Absetzen meist verschwindet",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Konsequent vor Sonne schützen: Kleidung und mindestens LSF 50."
+  ],
+  "mythos": null,
+  "behandlung": "Hydroxychloroquin als Grundlage, bei Organbefall stärkere Mittel gegen die Fehlabwehr.",
+  "arzt": [
+   "Zum Arzt bei Gelenkschmerz mit Ausschlag, Fieber oder schäumendem Urin.",
+   "112 bei Brustschmerz, Atemnot, Krampfanfall oder Verwirrtheit."
+  ],
+  "vorbeugen": [
+   "Der Krankheit lässt sich nicht vorbeugen, Hautschüben durch Sonnenschutz schon eher."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Systemischer Lupus erythematodes (Deutsche Rheuma-Liga)",
+    "url": "https://www.rheuma-liga.de/rheuma/krankheitsbilder/systemischer-lupus-erythematodes"
+   },
+   {
+    "titel": "Systemischer Lupus erythematodes (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/knochen-gelenk-und-muskelerkrankungen/systemische-rheumatische-erkrankungen/systemischer-lupus-erythematodes-sle"
+   }
+  ]
+ },
+ {
+  "id": "crps",
+  "name": "Schmerzsyndrom nach Verletzung",
+  "fachname": "Komplexes regionales Schmerzsyndrom (CRPS)",
+  "region": "Ganzer Körper",
+  "ort": "Hand, Arm, Fuß oder Bein nach Verletzung",
+  "art": "Nerv",
+  "haeufigkeit": "selten",
+  "gefuehl": "Brennender Schmerz, viel stärker als die Verletzung erwarten lässt. Die Stelle ist geschwollen, verfärbt, warm oder kalt und berührungsempfindlich.",
+  "was_passiert": "Nach einer Verletzung reagieren Nerven, Durchblutung und Entzündung überschießend. Der Schmerz verselbstständigt sich, das Glied wird steif.",
+  "ursachen": [
+   {
+    "text": "Meist Bruch, Operation oder Verstauchung, Beginn oft innerhalb eines Monats",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Fehlreaktion des Nervensystems; der genaue Grund ist unklar",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Das Glied behutsam und regelmäßig benutzen, statt es völlig ruhigzustellen, nach Anleitung."
+  ],
+  "mythos": null,
+  "behandlung": "Frühe Physiotherapie, Schmerzmedikamente und psychologische Begleitung.",
+  "arzt": [
+   "Rasch zum Arzt, wenn nach Bruch oder Operation der Schmerz zunimmt statt nachlässt.",
+   "Sofort, wenn unter einem Gips Finger oder Zehen taub, blau oder kalt werden."
+  ],
+  "vorbeugen": [
+   "In den gesichteten Quellen fand sich keine gesicherte Vorbeugung."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Komplexes regionales Schmerzsyndrom (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/st%C3%B6rungen-der-hirn-r%C3%BCckenmarks-und-nervenfunktion/schmerzen/komplexes-regionales-schmerzsyndrom"
+   },
+   {
+    "titel": "Complex regional pain syndrome: Symptoms (NHS, englisch)",
+    "url": "https://www.nhs.uk/conditions/complex-regional-pain-syndrome/symptoms/"
+   }
+  ]
+ },
+ {
+  "id": "chronischer-schmerz",
+  "name": "Chronischer Schmerz",
+  "fachname": "Chronisches Schmerzsyndrom",
+  "region": "Ganzer Körper",
+  "ort": "überall möglich",
+  "art": "Nerv",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Schmerz, der über Monate bleibt oder wiederkommt, auch wenn die Verletzung längst verheilt ist.",
+  "was_passiert": "Dauernde Schmerzreize machen das Nervensystem überempfindlich. Es meldet dann Schmerz schon bei kleinen Reizen oder ohne Schaden. Angst und Schonung können das verstärken.",
+  "ursachen": [
+   {
+    "text": "Überempfindlich gewordenes Nervensystem nach Verletzung oder Krankheit",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Angst kann das Schmerzempfinden verstärken",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Aktiv bleiben und langsam steigern: Bewegung setzt körpereigene schmerzlindernde Stoffe frei.",
+   "Entspannung üben."
+  ],
+  "mythos": "„Schmerz bedeutet immer, dass etwas kaputt ist.“ Bei chronischem Schmerz stimmt das oft nicht mehr. Der Schmerz ist trotzdem echt.",
+  "behandlung": "Kombination aus Bewegung, Schmerzbewältigung in der Psychotherapie und passenden Medikamenten.",
+  "arzt": [
+   "Zum Arzt, wenn Schmerz länger als drei Monate bleibt oder den Alltag bestimmt.",
+   "Rasch bei Lähmung, Fieber oder ungewolltem Gewichtsverlust."
+  ],
+  "vorbeugen": [
+   "Einen sicheren Schutz gibt es nicht. Empfohlen wird, trotz Schmerz in Bewegung zu bleiben."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Chronische Schmerzen verstehen (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/chronische-schmerzen-verstehen.html"
+   },
+   {
+    "titel": "Physiotherapie bei Schmerz (Deutsche Schmerzgesellschaft)",
+    "url": "https://www.schmerzgesellschaft.de/topnavi/patienteninformationen/medizinische-schmerzbehandlung/schmerz-und-physiotherapie"
+   }
+  ]
+ },
+ {
+  "id": "restless-legs",
+  "name": "Unruhige Beine",
+  "fachname": "Restless-Legs-Syndrom",
+  "region": "Ganzer Körper",
+  "ort": "Beine, seltener Arme",
+  "art": "Nerv",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Kribbeln oder Ziehen in den Beinen mit starkem Bewegungsdrang, vor allem abends und nachts in Ruhe. Umhergehen hilft kurz.",
+  "was_passiert": "Vermutlich ist im Gehirn der Haushalt von Eisen und dem Botenstoff Dopamin gestört. Der Schlaf leidet.",
+  "ursachen": [
+   {
+    "text": "Gestörter Eisenstoffwechsel im Gehirn und Dopamin-Haushalt",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Eisenmangel, Schwangerschaft, Nierenkrankheit und manche Medikamente",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Aufstehen, gehen, dehnen oder massieren.",
+   "Koffein meiden, feste Schlafzeiten."
+  ],
+  "mythos": null,
+  "behandlung": "Eisen bei niedrigen Speicherwerten, sonst bestimmte Medikamente für den Schlaf und die Nerven.",
+  "arzt": [
+   "Zum Arzt, wenn der Schlaf gestört ist; Eisenwerte prüfen lassen."
+  ],
+  "vorbeugen": [
+   "Keine sichere Vorbeugung bekannt; ein Eisenmangel sollte behandelt werden."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Restless-Legs-Syndrom (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/restless-legs-syndrom.html"
+   },
+   {
+    "titel": "Behandlungen bei Restless Legs (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/behandlungen-bei-einem-restless-legs-syndrom.html"
+   },
+   {
+    "titel": "Restless legs syndrome (NHS, englisch)",
+    "url": "https://www.nhs.uk/conditions/restless-legs-syndrome/"
+   }
+  ]
+ },
+ {
+  "id": "grippe-gliederschmerzen",
+  "name": "Gliederschmerzen bei Grippe",
+  "fachname": "Influenza",
+  "region": "Ganzer Körper",
+  "ort": "Muskeln, Kopf, Gelenke",
+  "art": "Entzündung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Plötzlich hohes Fieber, starkes Krankheitsgefühl, Kopf-, Muskel- und Gliederschmerzen, trockener Husten.",
+  "was_passiert": "Das Virus befällt die Atemwege. Die Botenstoffe der Abwehr machen Fieber und lassen den ganzen Körper schmerzen.",
+  "ursachen": [
+   {
+    "text": "Influenzaviren, übertragen durch Tröpfchen und Hände",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Ruhe und viel trinken."
+  ],
+  "mythos": "„Grippe ist nur eine starke Erkältung.“ Es sind andere Viren, und die Grippe verläuft oft deutlich schwerer. Und: Die übliche Totimpfung kann keine Grippe auslösen.",
+  "behandlung": "Meist lindernde Mittel; bei Risikopatienten manchmal Virusmittel.",
+  "arzt": [
+   "Zum Arzt bei Vorerkrankung, Schwangerschaft, hohem Alter oder Verschlechterung nach kurzer Besserung.",
+   "112 bei Atemnot, Brustschmerz oder Verwirrtheit."
+  ],
+  "vorbeugen": [
+   "Jährliche Grippeimpfung, empfohlen vor allem ab 60, für chronisch Kranke und andere Risikogruppen.",
+   "Hände waschen und Gesicht nicht berühren."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Schutzimpfung gegen Influenza: Fragen und Antworten (RKI)",
+    "url": "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Influenza/FAQ-Liste_gesamt.html"
+   },
+   {
+    "titel": "Erkältung (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/erkaeltung.html"
+   },
+   {
+    "titel": "Fragen und Antworten zur Grippeimpfung (infektionsschutz.de)",
+    "url": "https://www.infektionsschutz.de/themen/wir-kommen-der-grippe-zuvor/fragen-und-antworten-grippeimpfung/"
+   }
+  ]
+ },
+ {
+  "id": "me-cfs",
+  "name": "Schwere Erschöpfung mit Schmerzen",
+  "fachname": "ME/CFS (auch nach Covid)",
+  "region": "Ganzer Körper",
+  "ort": "Muskeln, Kopf, ganzer Körper",
+  "art": "Sonstiges",
+  "haeufigkeit": "selten",
+  "gefuehl": "Bleierne Erschöpfung, Schmerzen und Konzentrationsstörungen, die sich schon nach kleiner Anstrengung verschlechtern, oft erst Stunden oder Tage später.",
+  "was_passiert": "Der Körper verkraftet Belastung nicht mehr. Warum, ist noch nicht geklärt. Häufig beginnt es nach einem Virusinfekt.",
+  "ursachen": [
+   {
+    "text": "Nachwirkung einer Infektion, etwa Covid-19",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Störungen von Abwehr, Durchblutung oder Energiehaushalt der Muskeln",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Pacing: Kräfte einteilen und unter der eigenen Belastungsgrenze bleiben."
+  ],
+  "mythos": "„Man muss sich nur aufraffen und trainieren.“ Bei ME/CFS kann aktivierendes Training den Zustand verschlechtern.",
+  "behandlung": "Heilung ist bisher nicht möglich; Beschwerden wie Schmerz und Schlafstörung werden behandelt.",
+  "arzt": [
+   "Zum Arzt, wenn Erschöpfung nach einem Infekt über Wochen bleibt oder Belastung alles verschlimmert.",
+   "112 bei Brustschmerz oder starker Atemnot."
+  ],
+  "vorbeugen": [
+   "Eine belegte Vorbeugung ist nicht bekannt. Rückfällen kann man durch Pacing vorbeugen, die Forschung dazu läuft noch."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "ME/CFS (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/mecfs-myalgische-enzephalomyelitis-chronisches-fatigue-syndrom.html"
+   },
+   {
+    "titel": "Long COVID / Post-COVID (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/long-covid-post-covid"
+   },
+   {
+    "titel": "Wissenswertes für Erkrankte (Bundesgesundheitsministerium, Long COVID)",
+    "url": "https://www.bmg-longcovid.de/infobox/wissenswertes-fuer-erkrankte-und-interessierte"
+   }
+  ]
+ },
+ {
+  "id": "diabetes-typ-2",
+  "name": "Diabetes Typ 2 (oft stumm)",
+  "fachname": "Diabetes mellitus Typ 2",
+  "region": "Ganzer Körper",
+  "ort": "Blut, Adern, Nerven",
+  "art": "Sonstiges",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Oft jahrelang nichts. Später starker Durst, häufiges Wasserlassen, Müdigkeit und verschwommenes Sehen.",
+  "was_passiert": "Die Zellen sprechen schlechter auf Insulin an, und die Bauchspeicheldrüse kommt nicht mehr nach. Der Zucker bleibt im Blut und schädigt große und kleine Adern sowie Nerven. Folgen treffen Herz, Gehirn, Nieren, Augen und Füße.",
+  "ursachen": [
+   {
+    "text": "Übergewicht, vor allem am Bauch, macht unempfindlich für Insulin",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Bewegungsmangel, Rauchen, ballaststoffarme und zuckerreiche Kost",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Erbliche Veranlagung",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Regelmäßig bewegen, zum Beispiel täglich zügig gehen.",
+   "Bei Übergewicht abnehmen: Mit etwa 15 kg oder 15 % weniger Gewicht kann sich der Blutzucker bei manchen ohne Medikamente normalisieren (Remission). Das gelingt eher früh in der Krankheit; ob es dauerhaft hält, ist offen.",
+   "Ballaststoffreich essen, gesüßte Getränke weglassen."
+  ],
+  "mythos": "„Zucker essen allein macht Diabetes.“ Entscheidend sind meist Übergewicht, Bewegungsmangel und Veranlagung zusammen.",
+  "behandlung": "Ernährung und Bewegung als Grundlage, dazu Tabletten oder Spritzen je nach Werten.",
+  "arzt": [
+   "Zum Arzt bei starkem Durst, häufigem Wasserlassen oder schlecht heilenden Wunden.",
+   "112 bei Verwirrtheit, Bewusstlosigkeit oder tiefer, schneller Atmung."
+  ],
+  "vorbeugen": [
+   "Bei erhöhtem Risiko können 7 % weniger Gewicht und mindestens 150 Minuten Bewegung pro Woche das Auftreten laut MSD Manual mehr als halbieren.",
+   "Nicht rauchen und Blutzucker beim Check-up prüfen lassen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Diabetes Typ 2 (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/diabetes-typ-2.html"
+   },
+   {
+    "titel": "Diabetes Typ 2 (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/diabetes-typ-2"
+   },
+   {
+    "titel": "Was ist Diabetes Typ 2? (diabinfo.de, Helmholtz Munich/DDZ/DZD, englisch)",
+    "url": "https://www.diabinfo.de/en/living-with-diabetes/type-2-diabetes/basic-principles/pathology-and-symptoms.html"
+   },
+   {
+    "titel": "Diabetes mellitus Typ 2 (MSD Manual, Profi-Ausgabe)",
+    "url": "https://www.msdmanuals.com/de/profi/endokrine-und-metabolische-krankheiten/diabetes-mellitus-und-hypoglyk%C3%A4mie/diabetes-mellitus-typ-2"
+   }
+  ]
+ }
+]

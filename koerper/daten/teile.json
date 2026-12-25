@@ -1,0 +1,905 @@
+{
+"hirn": {
+"fein": ".*gyrus.*|.*gyri.*|.*sulcus.*|.*lobule.*|.*pole|cerebellum|pons|midbrain|medulla_oblongata|culmen|declive|precuneus|cuneus|lat_fis.*",
+"grob": "brain|cerebellum|brainstem",
+"winkel": 35
+},
+"schaedel": {
+"fein": "frontal_bone|parietal_bone|temporal_bone|occipital_bone",
+"grob": "skull",
+"winkel": 25
+},
+"schlaefenader": {
+"fein": "superficial_temporal_artery|frontal_branch_of_superficial_temporal_artery",
+"grob": "arteries_head",
+"winkel": 80
+},
+"trigeminus": {
+"fein": ".*trigeminal_nerve.*|ophthalmic_nerve|maxillary_nerve|.*mandibular_nerve|inferior_alveolar_nerve|mental_nerve|buccal_nerve|lingual_nerve",
+"grob": "cranial_nerves",
+"winkel": 50
+},
+"nackenmuskeln": {
+"fein": "descending_part_of_trapezius_muscle|splenius.*|semispinalis.*|levator_scapulae|.*capitis_muscle",
+"grob": "neck_muscles|trapezius",
+"winkel": 160
+},
+"hws": {
+"fein": "atlas_c1|axis_c2|vertebra_c.|intervertebral_disc_c.*",
+"grob": "spine_cervical",
+"winkel": 120
+},
+"nebenhoehlen": {
+"fein": "sinus_of_frontal_bone|.*cells_of_ethmoid_bone|sinus_of_sphenoid_bone|maxilla",
+"grob": "skull",
+"winkel": 15
+},
+"auge": {
+"fein": "sclera|cornea|iris|lens|retina|vitreous_body",
+"grob": "eye",
+"winkel": 10
+},
+"sehnerv": {
+"fein": "optic_nerve.*|optic_chiasm|retina|sclera",
+"grob": "eye|cranial_nerves",
+"winkel": 60
+},
+"traenen": {
+"fein": "lacrimal_gland|lacrimal_sac|sclera|cornea|iris|nasolacrimal_duct",
+"grob": "eye",
+"winkel": 15
+},
+"ohr": {
+"fein": "tympanic_membrane|malleus|incus|stapes|.*semicircular_canal|vestibule|scala.*|auditory_tube",
+"grob": "skull",
+"winkel": 80
+},
+"warzenbein": {
+"fein": "temporal_bone",
+"grob": "skull",
+"winkel": 85
+},
+"nase": {
+"fein": "nasal_bone|.*alar_cartilage|nasal_septal_cartilage|inferior_nasal_concha_bone",
+"grob": "skull",
+"winkel": 30
+},
+"zaehne": {
+"fein": ".*canine|.*incisor|.*molar.*|gingiva",
+"grob": "teeth",
+"winkel": 15
+},
+"kiefer": {
+"fein": "mandible|articular_disc_of_temporomandibular_joint|.*masseter|temporalis_muscle|.*pterygoid_muscle",
+"grob": "mandible",
+"winkel": 70
+},
+"zunge": {
+"fein": "tongue",
+"grob": "tongue",
+"winkel": 30
+},
+"speichel": {
+"fein": ".*parotid.*|sublingual_gland|submandibular.*",
+"grob": "salivary_glands",
+"winkel": 60
+},
+"rachen": {
+"fein": "laryngopharynx|nasopharynx|oropharynx|soft_palate|uvula_of_palate|.*pharyngeal_constrictor",
+"grob": "pharynx",
+"winkel": 50
+},
+"kehlkopf": {
+"fein": "thyroid_cartilage|cricoid_cartilage|arytenoid_cartilage|epiglottis",
+"grob": "larynx",
+"winkel": 25
+},
+"schilddruese": {
+"fein": "thyroid_gland",
+"grob": "larynx",
+"winkel": 10
+},
+"halsader": {
+"fein": ".*common_carotid_artery|internal_carotid_artery|vertebral_artery",
+"grob": "carotid",
+"winkel": 40
+},
+"halsmuskel": {
+"fein": "sternocleidomastoid_muscle",
+"grob": "neck_muscles",
+"winkel": 40
+},
+"bws": {
+"fein": "vertebra_t.*|intervertebral_disc_t.*",
+"grob": "spine_thoracic",
+"winkel": 155
+},
+"lws": {
+"fein": "vertebra_l.|intervertebral_disc_l.*",
+"grob": "spine_lumbar",
+"winkel": 155
+},
+"bandscheibe": {
+"fein": "intervertebral_disc_l4_l5|intervertebral_disc_l5_s1|sciatic_nerve|cauda_equina",
+"grob": "spine_lumbar|spinal_cord",
+"winkel": 150,
+"fokus": "intervertebral_disc_l4_l5|intervertebral_disc_l5_s1"
+},
+"wirbel": {
+"fein": "vertebra_.*|sacrum|atlas_c1|axis_c2|intervertebral_disc.*",
+"grob": "spine_.*",
+"winkel": 150
+},
+"isg": {
+"fein": "sacrum|.*sacro_iliac_ligament",
+"grob": "pelvis",
+"winkel": 175
+},
+"steissbein": {
+"fein": "coccyx",
+"grob": "pelvis",
+"winkel": 165
+},
+"rueckenmuskeln": {
+"fein": "erector.*|iliocostalis.*|longissimus.*|multifidus.*|rhomboid.*|transverse_part_of_trapezius_muscle",
+"grob": "back_muscles",
+"winkel": 180
+},
+"rautenmuskeln": {
+"fein": "rhomboid.*|transverse_part_of_trapezius_muscle|levator_scapulae",
+"grob": "back_muscles|trapezius",
+"winkel": 180
+},
+"rippennerv": {
+"fein": ".*rib|.*intercostal_nerve.*",
+"grob": "ribs|intercostals",
+"winkel": 40
+},
+"supraspinatus": {
+"fein": "supraspinatus_muscle|subacromial_bursa",
+"grob": "rotator_cuff",
+"winkel": 150,
+"nah": 1
+},
+"manschette": {
+"fein": "supraspinatus_muscle|infraspinatus_muscle|teres_minor_muscle|subscapularis_muscle",
+"grob": "rotator_cuff",
+"winkel": 150,
+"nah": 1
+},
+"schulterbeutel": {
+"fein": "subacromial_bursa|subdeltoid_bursa",
+"grob": "rotator_cuff",
+"winkel": 40,
+"nah": 1
+},
+"schultergelenk": {
+"fein": "humerus|articular_capsule_of_glenohumeral_joint|glenoid_labrum",
+"grob": "humerus|scapula",
+"winkel": 20,
+"nah": 1,
+"fokus": "articular_capsule_of_glenohumeral_joint|glenoid_labrum"
+},
+"ac": {
+"fein": ".*acromioclavicular.*|clavicle",
+"grob": "clavicle",
+"winkel": 15,
+"nah": 1
+},
+"schluesselbein": {
+"fein": "clavicle",
+"grob": "clavicle",
+"winkel": 5,
+"nah": 1
+},
+"schulterblatt": {
+"fein": "scapula",
+"grob": "scapula",
+"winkel": 180,
+"nah": 1
+},
+"bizeps": {
+"fein": ".*biceps_brachii",
+"grob": "upper_arm_muscles",
+"winkel": 15,
+"nah": 1
+},
+"trizeps": {
+"fein": ".*triceps_brachii",
+"grob": "upper_arm_muscles",
+"winkel": 180,
+"nah": 1
+},
+"oberarm": {
+"fein": "humerus",
+"grob": "humerus",
+"winkel": 10,
+"nah": 1
+},
+"armnerven": {
+"fein": ".*brachial_plexus|.*median_nerve|.*radial_nerve|.*ulnar_nerve",
+"grob": "neck_muscles",
+"winkel": 15
+},
+"radialis": {
+"fein": ".*radial_nerve|posterior_interosseous_nerve_of_forearm",
+"grob": "humerus",
+"winkel": 170,
+"nah": 1
+},
+"armvene": {
+"fein": "axillary_vein|subclavian_vein|brachial_veins|.*subclavian_vein",
+"grob": "veins_arm",
+"winkel": 10,
+"nah": 1
+},
+"tennis": {
+"fein": "extensor_carpi_radialis_.*|extensor_digitorum",
+"grob": "forearm_muscles",
+"winkel": 150,
+"nah": 1
+},
+"golfer": {
+"fein": "flexor_carpi_radialis|.*pronator_teres|palmaris_longus.*|.*flexor_carpi_ulnaris",
+"grob": "forearm_muscles",
+"winkel": 0,
+"nah": 1
+},
+"ulnaris": {
+"fein": ".*ulnar_nerve",
+"grob": "forearm",
+"winkel": 150,
+"nah": 1,
+"fokus": "annular_ligament_of_radius"
+},
+"medianus": {
+"fein": ".*median_nerve|flexor_retinaculum_of_wrist",
+"grob": "hand",
+"winkel": 5,
+"nah": 1,
+"fokus": "flexor_retinaculum_of_wrist"
+},
+"ellenbogen": {
+"fein": "ulna|radius|.*collateral_ligament|annular_ligament_of_radius|articular_capsule_of_elbow_joint",
+"grob": "forearm",
+"winkel": 10,
+"nah": 1,
+"fokus": "annular_ligament_of_radius"
+},
+"ellenhoecker": {
+"fein": "ulna",
+"grob": "forearm",
+"winkel": 180,
+"nah": 1,
+"fokus": "annular_ligament_of_radius"
+},
+"speiche": {
+"fein": "radius",
+"grob": "forearm",
+"winkel": 5,
+"nah": 1,
+"fokus": "scaphoid_bone"
+},
+"unterarm": {
+"fein": "ulna|radius",
+"grob": "forearm",
+"winkel": 5,
+"nah": 1
+},
+"unterarmmuskeln": {
+"fein": "flexor_.*|extensor_carpi.*|brachioradialis.*|extensor_digitorum",
+"grob": "forearm_muscles",
+"winkel": 10,
+"nah": 1
+},
+"daumensehnen": {
+"fein": "abductor_pollicis_longus|extensor_pollicis_brevis",
+"grob": "hand_muscles",
+"winkel": 150,
+"nah": 1
+},
+"beugesehnen": {
+"fein": "flexor_digitorum_profundus|.*flexor_digitorum_superficialis|flexor_pollicis_longus",
+"grob": "forearm_muscles",
+"winkel": 5,
+"nah": 1
+},
+"strecksehnen": {
+"fein": "extensor_digitorum|extensor_carpi.*|extensor_retinaculum_of_wrist",
+"grob": "forearm_muscles",
+"winkel": 180,
+"nah": 1
+},
+"handwurzel": {
+"fein": "scaphoid_bone|lunate_bone|triquetrum_bone|capitate_bone|hamate_bone|trapezium_bone|trapezoid_bone|pisiform_bone",
+"grob": "hand",
+"winkel": 180,
+"nah": 1
+},
+"kahnbein_hand": {
+"fein": "scaphoid_bone",
+"grob": "hand",
+"winkel": 10,
+"nah": 1
+},
+"mondbein": {
+"fein": "lunate_bone",
+"grob": "hand",
+"winkel": 175,
+"nah": 1
+},
+"haken": {
+"fein": "hamate_bone",
+"grob": "hand",
+"winkel": 5,
+"nah": 1
+},
+"slband": {
+"fein": "scaphoid_bone|lunate_bone",
+"grob": "hand",
+"winkel": 175,
+"nah": 1
+},
+"tfcc": {
+"fein": "articular_disc_of_distal_radio_ulnar_joint|triquetrum_bone|ulna",
+"grob": "hand",
+"winkel": 175,
+"nah": 1,
+"fokus": "articular_disc_of_distal_radio_ulnar_joint"
+},
+"finger": {
+"fein": ".*phalanx.*hand",
+"grob": "hand",
+"winkel": 175,
+"nah": 1
+},
+"daumensattel": {
+"fein": "trapezium_bone|first_metacarpal_bone",
+"grob": "hand",
+"winkel": 10,
+"nah": 1
+},
+"daumen": {
+"fein": ".*phalanx_of_first_finger_of_hand|first_metacarpal_bone",
+"grob": "hand",
+"winkel": 5,
+"nah": 1
+},
+"mittelhand": {
+"fein": ".*metacarpal_bone",
+"grob": "hand",
+"winkel": 175,
+"nah": 1
+},
+"hand": {
+"fein": ".*phalanx.*hand|.*metacarpal_bone|scaphoid_bone|lunate_bone|capitate_bone|hamate_bone",
+"grob": "hand",
+"winkel": 5,
+"nah": 1
+},
+"hohlhand": {
+"fein": "palmar_aponeurosis",
+"grob": "hand_muscles",
+"winkel": 5,
+"nah": 1
+},
+"herz": {
+"fein": "left_ventricle|right_ventricle|left_atrium|right_atrium|.*coronary_artery|anterior_interventricular_artery|circumflex_artery_of_heart",
+"grob": "heart|coronary_arteries",
+"winkel": 10
+},
+"kranz": {
+"fein": ".*coronary_artery|.*interventricular_artery|circumflex_artery_of_heart",
+"grob": "coronary_arteries",
+"winkel": 10
+},
+"aorta": {
+"fein": ".*aorta|aortic_arch",
+"grob": "aorta",
+"winkel": 20
+},
+"bauchaorta": {
+"fein": "abdominal_aorta",
+"grob": "aorta",
+"winkel": 10
+},
+"schlagadern": {
+"fein": ".*aorta|aortic_arch|.*common_carotid_artery|internal_carotid_artery|.*coronary_artery|.*iliac_artery|femoral_artery|popliteal_artery|.*tibial_artery|.*subclavian_artery|axillary_artery|brachial_artery|.*renal_artery",
+"grob": "aorta|carotid|coronary_arteries|arteries_.*",
+"winkel": 15
+},
+"beinschlagadern": {
+"fein": "femoral_artery|deep_femoral_artery|popliteal_artery|.*tibial_artery|fibular_artery|external_iliac_artery",
+"grob": "arteries_leg",
+"winkel": 15
+},
+"beinvenen": {
+"fein": "great_saphenous_vein|small_saphenous_vein|femoral_vein|popliteal_vein|.*tibial_veins|fibular_veins",
+"grob": "veins_leg",
+"winkel": 160
+},
+"hautvenen": {
+"fein": "great_saphenous_vein|small_saphenous_vein",
+"grob": "veins_leg",
+"winkel": 35
+},
+"rippenknorpel": {
+"fein": "costal_cartilage.*|.*sternum|xiphoid_process",
+"grob": "sternum|ribs",
+"winkel": 10
+},
+"rippen": {
+"fein": ".*_rib",
+"grob": "ribs",
+"winkel": 35
+},
+"lunge": {
+"fein": ".*lobe_of_.*_lung",
+"grob": "lung",
+"winkel": 10
+},
+"bronchien": {
+"fein": "trachea|.*bronchus.*",
+"grob": "bronchi|trachea",
+"winkel": 5
+},
+"lungenader": {
+"fein": ".*pulmonary_artery|pulmonary_trunk|.*artery_of_.*_lung",
+"grob": "pulmonary_vessels",
+"winkel": 10
+},
+"zwerchfell": {
+"fein": ".*diaphragm.*",
+"grob": "diaphragm",
+"winkel": 15
+},
+"speiseroehre": {
+"fein": "oesophagus|stomach",
+"grob": "esophagus|stomach",
+"winkel": 20
+},
+"magen": {
+"fein": "stomach",
+"grob": "stomach",
+"winkel": 10
+},
+"duenndarm": {
+"fein": "duodenum|jejunum|ileum|small_intestine",
+"grob": "small_intestine",
+"winkel": 5
+},
+"dickdarm": {
+"fein": ".*colon|rectum|caecum|vermiform_appendix",
+"grob": "colon",
+"winkel": 5
+},
+"darm": {
+"fein": "duodenum|jejunum|ileum|.*colon|rectum|caecum",
+"grob": "small_intestine|colon",
+"winkel": 5
+},
+"blinddarm": {
+"fein": "vermiform_appendix",
+"grob": "appendix",
+"winkel": 5
+},
+"sigma": {
+"fein": "sigmoid_colon|descending_colon",
+"grob": "colon",
+"winkel": 10
+},
+"enddarm": {
+"fein": "rectum|external_anal_sphincter|anal_canal",
+"grob": "colon|pelvic_floor",
+"winkel": 160
+},
+"galle": {
+"fein": "gallbladder|bile_duct",
+"grob": "gallbladder",
+"winkel": 5
+},
+"leber": {
+"fein": "liver",
+"grob": "liver",
+"winkel": 5
+},
+"pankreas": {
+"fein": "pancreas|.*pancreatic_duct",
+"grob": "pancreas",
+"winkel": 5
+},
+"milz": {
+"fein": "spleen",
+"grob": "spleen",
+"winkel": 150
+},
+"leistenband": {
+"fein": "inguinal_ligament",
+"grob": "pelvis",
+"winkel": 10
+},
+"darmader": {
+"fein": "superior_mesenteric_artery|ileocolic_artery|.*colic_artery",
+"grob": "arteries_abdomen",
+"winkel": 10
+},
+"nieren": {
+"fein": "kidney|renal_cortex|renal_pelvis|ureter|major_calices|minor_calices|hilum_of_kidney|renal_pyramids",
+"grob": "kidney|ureter",
+"winkel": 180
+},
+"blase": {
+"fein": "urinary_bladder|urethra",
+"grob": "bladder",
+"winkel": 10
+},
+"gebaermutter": {
+"fein": "",
+"grob": "uterus|ovary|fallopian_tubes",
+"winkel": 5
+},
+"eierstock": {
+"fein": "",
+"grob": "ovary|fallopian_tubes",
+"winkel": 5
+},
+"vagina": {
+"fein": "",
+"grob": "vagina",
+"winkel": 5
+},
+"prostata": {
+"fein": "prostate|urinary_bladder|seminal_gland",
+"grob": "",
+"winkel": 10
+},
+"samenleiter": {
+"fein": "ductus_deferens|prostate",
+"grob": "",
+"winkel": 10
+},
+"beckenboden": {
+"fein": "pubo_.*|ilio_coccygeus.*|coccygeus.*|external_anal_sphincter|puborectalis.*|iliococcygeus.*",
+"grob": "pelvic_floor",
+"winkel": 10
+},
+"hueftgelenk": {
+"fein": "femur|hip_bone|articular_capsule_of_hip_joint|acetabular_labrum",
+"grob": "femur|pelvis",
+"winkel": 15,
+"fokus": "acetabular_labrum|ligament_of_head_of_femur"
+},
+"hueftkopf": {
+"fein": "femur|ligament_of_head_of_femur",
+"grob": "femur",
+"winkel": 10,
+"fokus": "ligament_of_head_of_femur"
+},
+"rollhuegel": {
+"fein": "gluteus_medius_muscle|gluteus_minimus_muscle|.*trochanteric_bursa.*",
+"grob": "gluteal",
+"winkel": 90
+},
+"hueftbeuger": {
+"fein": "psoas_major|iliacus_muscle|iliopectineal_bursa",
+"grob": "iliopsoas",
+"winkel": 10
+},
+"adduktoren": {
+"fein": "adductor_.*|gracilis_muscle|pectineus_muscle",
+"grob": "adductors",
+"winkel": 10
+},
+"schambein": {
+"fein": "interpubic_disc|.*pubic_ligament|hip_bone",
+"grob": "pelvis",
+"winkel": 5
+},
+"piriformis": {
+"fein": "piriformis_muscle|sciatic_nerve",
+"grob": "gluteal",
+"winkel": 180,
+"fokus": "piriformis_muscle"
+},
+"ischias": {
+"fein": "sciatic_nerve|tibial_nerve|common_fibular_nerve",
+"grob": "hamstrings",
+"winkel": 180
+},
+"hamstring": {
+"fein": ".*biceps_femoris|semitendinosus_muscle|semimembranosus_muscle",
+"grob": "hamstrings",
+"winkel": 180
+},
+"sitzbein": {
+"fein": "hip_bone|sciatic_bursa.*",
+"grob": "pelvis",
+"winkel": 180
+},
+"quadrizeps": {
+"fein": "rectus_femoris_muscle|vastus_.*",
+"grob": "quadriceps",
+"winkel": 10
+},
+"meralgia": {
+"fein": "lateral_femoral_cutaneous_nerve",
+"grob": "quadriceps",
+"winkel": 40
+},
+"oberschenkel": {
+"fein": "femur",
+"grob": "femur",
+"winkel": 10
+},
+"knie": {
+"fein": "medial_meniscus|lateral_meniscus|patella|articular_capsule_of_knee_joint",
+"grob": "patella",
+"winkel": 20,
+"nah": 1
+},
+"meniskus": {
+"fein": "medial_meniscus|lateral_meniscus",
+"grob": "patella",
+"winkel": 15,
+"nah": 1
+},
+"kreuzband_v": {
+"fein": "anterior_cruciate_ligament",
+"grob": "patella",
+"winkel": 10,
+"nah": 1
+},
+"kreuzband_h": {
+"fein": "posterior_cruciate_ligament",
+"grob": "patella",
+"winkel": 170,
+"nah": 1
+},
+"seitenband": {
+"fein": ".*tibial_collateral_ligament|fibular_collateral_ligament",
+"grob": "patella",
+"winkel": 30,
+"nah": 1
+},
+"kniescheibe": {
+"fein": "patella",
+"grob": "patella",
+"winkel": 10,
+"nah": 1
+},
+"patellasehne": {
+"fein": "patella|patellar_ligament|.*patellar_retinaculum",
+"grob": "patella",
+"winkel": 15,
+"nah": 1
+},
+"schienbeinhoecker": {
+"fein": "tibia",
+"grob": "lower_leg",
+"winkel": 15,
+"nah": 1,
+"fokus": "patella|patellar_ligament"
+},
+"itb": {
+"fein": "fascia_lata|vastus_lateralis_muscle|iliotibial_tract",
+"grob": "quadriceps",
+"winkel": 80,
+"nah": 1
+},
+"baker": {
+"fein": "semimembranosus_bursa|.*bursa_of_gastrocnemius_muscle",
+"grob": "calf",
+"winkel": 180,
+"nah": 1,
+"fokus": "semimembranosus_bursa|patella"
+},
+"kniebeutel": {
+"fein": "subcutaneous_prepatellar_bursa|suprapatellar_bursa|.*infrapatellar_bursa|patella",
+"grob": "patella",
+"winkel": 25,
+"nah": 1
+},
+"gaensefuss": {
+"fein": "anserine_bursa|semitendinosus_muscle|gracilis_muscle|sartorius_muscle",
+"grob": "adductors",
+"winkel": -20,
+"nah": 1,
+"fokus": "patella|anserine_bursa"
+},
+"hoffa": {
+"fein": "infrapatellar_fat_pad|patella",
+"grob": "patella",
+"winkel": 30,
+"nah": 1
+},
+"schienbein": {
+"fein": "tibia|fibula",
+"grob": "lower_leg",
+"winkel": 15,
+"nah": 1
+},
+"schienbeinmuskeln": {
+"fein": "tibialis_anterior_muscle|tibialis_posterior_muscle|soleus_muscle",
+"grob": "shin_muscles",
+"winkel": 10,
+"nah": 1
+},
+"logen": {
+"fein": "tibialis_anterior_muscle|extensor_digitorum_longus|fibularis_.*_muscle|soleus_muscle|.*gastrocnemius",
+"grob": "shin_muscles|calf",
+"winkel": 60,
+"nah": 1
+},
+"wade": {
+"fein": ".*gastrocnemius|soleus_muscle",
+"grob": "calf",
+"winkel": 180,
+"nah": 1
+},
+"peroneus_nerv": {
+"fein": "common_fibular_nerve|.*deep_fibular_nerve|.*superficial_fibular_nerve",
+"grob": "shin_muscles",
+"winkel": 60,
+"nah": 1
+},
+"achilles": {
+"fein": "calcaneal_tendon",
+"grob": "calf",
+"winkel": 165,
+"nah": 1
+},
+"achilles_ansatz": {
+"fein": "calcaneal_tendon|calcaneus",
+"grob": "calf|foot",
+"winkel": 150,
+"nah": 1,
+"fokus": "calcaneus"
+},
+"achillesbeutel": {
+"fein": "subtendinous_calcaneal_bursa|calcaneal_tendon",
+"grob": "calf|foot",
+"winkel": 120,
+"nah": 1,
+"fokus": "subtendinous_calcaneal_bursa|calcaneus"
+},
+"aussenband": {
+"fein": "anterior_talofibular_ligament|calcaneofibular_ligament|posterior_talofibular_ligament",
+"grob": "foot",
+"winkel": 70,
+"nah": 1
+},
+"syndesmose": {
+"fein": ".*tibiofibular_ligament",
+"grob": "lower_leg",
+"winkel": 30,
+"nah": 1
+},
+"sprunggelenk": {
+"fein": "talus|tibia|fibula",
+"grob": "foot|lower_leg",
+"winkel": 35,
+"nah": 1,
+"fokus": "talus"
+},
+"sprungbein": {
+"fein": "talus",
+"grob": "foot",
+"winkel": 35,
+"nah": 1
+},
+"peronealsehnen": {
+"fein": "fibularis_longus_muscle|fibularis_brevis_muscle|.*fibular_retinaculum",
+"grob": "shin_muscles",
+"winkel": 90,
+"nah": 1
+},
+"tib_post": {
+"fein": "tibialis_posterior_muscle",
+"grob": "calf",
+"winkel": -60,
+"nah": 1
+},
+"tib_ant": {
+"fein": "tibialis_anterior_muscle",
+"grob": "shin_muscles",
+"winkel": 10,
+"nah": 1
+},
+"fhl": {
+"fein": "flexor_hallucis_longus",
+"grob": "calf",
+"winkel": -120,
+"nah": 1
+},
+"tarsaltunnel": {
+"fein": "tibial_nerve|flexor_retinaculum_of_ankle|.*plantar_nerve",
+"grob": "foot",
+"winkel": -80,
+"nah": 1,
+"fokus": "flexor_retinaculum_of_ankle"
+},
+"fussnerven": {
+"fein": ".*plantar_nerve|.*fibular_nerve|.*sural.*",
+"grob": "foot",
+"winkel": 40,
+"nah": 1
+},
+"plantarfaszie": {
+"fein": "plantar_aponeurosis|calcaneus",
+"grob": "foot_muscles",
+"winkel": -60,
+"nah": 1
+},
+"fersenbein": {
+"fein": "calcaneus",
+"grob": "foot",
+"winkel": 110,
+"nah": 1
+},
+"mittelfuss": {
+"fein": ".*metatarsal_bone",
+"grob": "foot",
+"winkel": 25,
+"nah": 1
+},
+"fuss": {
+"fein": ".*metatarsal_bone|navicular_bone|cuboid_bone|.*cuneiform_bone|talus|calcaneus",
+"grob": "foot",
+"winkel": 30,
+"nah": 1
+},
+"kahnbein_fuss": {
+"fein": "navicular_bone",
+"grob": "foot",
+"winkel": 10,
+"nah": 1
+},
+"grosszehe": {
+"fein": "first_metatarsal_bone|.*phalanx_of_first_finger_of_foot",
+"grob": "foot",
+"winkel": 10,
+"nah": 1
+},
+"sesam": {
+"fein": "sesamoid_bones_of_foot|first_metatarsal_bone",
+"grob": "foot",
+"winkel": 10,
+"nah": 1
+},
+"zehen": {
+"fein": ".*phalanx.*foot",
+"grob": "foot",
+"winkel": 10,
+"nah": 1
+},
+"knochen": {
+"fein": "femur|tibia|fibula|humerus|radius|ulna|hip_bone|vertebra_.*|.*_rib|sacrum|.*sternum|clavicle|scapula",
+"grob": "femur|lower_leg|humerus|forearm|pelvis|spine_.*|ribs|sternum|clavicle|scapula",
+"winkel": 15
+},
+"osteo": {
+"fein": "vertebra_.*|femur|radius",
+"grob": "spine_.*|femur|forearm",
+"winkel": 20
+},
+"muskeln": {
+"fein": "rectus_femoris_muscle|vastus_.*|.*gastrocnemius|soleus_muscle|.*biceps_brachii|.*deltoid_muscle|.*pectoralis_major_muscle|gluteus_maximus_muscle|rectus_abdominis_muscle|latissimus_dorsi_muscle|.*trapezius_muscle",
+"grob": "quadriceps|calf|upper_arm_muscles|deltoid|chest_muscles|gluteal|abdominal_muscles|back_muscles|trapezius",
+"winkel": 25
+},
+"gelenke": {
+"fein": ".*meniscus|patella|.*phalanx.*|.*metacarpal_bone|.*articular_capsule.*",
+"grob": "hand|foot|patella",
+"winkel": 10
+},
+"schultermuskeln": {
+"fein": ".*deltoid_muscle|descending_part_of_trapezius_muscle|gluteus_medius_muscle",
+"grob": "deltoid|trapezius|gluteal",
+"winkel": 160
+},
+"nerven": {
+"fein": "sciatic_nerve|tibial_nerve|.*median_nerve|.*ulnar_nerve|.*radial_nerve|femoral_nerve|common_fibular_nerve|.*brachial_plexus|spinal_cord|.*fibular_nerve|.*plantar_nerve",
+"grob": "spinal_cord",
+"winkel": 15
+}
+}

@@ -1,0 +1,15 @@
+// Wissensfragen: erste Antwort ist richtig. teil = Stelle im 3D-Körper
+export const FRAGEN = [
+  { frage: 'Verschwindet fester Kalk in den Adern durch die richtige Ernährung?', antworten: ['Nein, dafür gibt es keinen Beleg', 'Ja, nach etwa vier Wochen', 'Ja, mit viel Vitamin C'], weil: 'Gesunde Ernährung bremst neue Ablagerungen. Weiche Anteile können schrumpfen, wenn das LDL deutlich sinkt.', teil: 'schlagadern' },
+  { frage: 'Was senkt das Risiko für einen neuen Nierenstein am besten?', antworten: ['Viel trinken, über den Tag verteilt', 'Kein Kalzium mehr essen', 'Mehr Salz essen'], weil: 'Verdünnter Urin bildet seltener Kristalle. Normale Mengen Kalzium im Essen schützen sogar.', teil: 'nieren' },
+  { frage: 'Wodurch entsteht eine Erkältung?', antworten: ['Durch Viren', 'Durch nasse Haare', 'Durch Bakterien aus der Heizung'], weil: 'Kälte allein reicht nicht. Es braucht immer ein Virus.', teil: 'nase' },
+  { frage: 'Helfen Antibiotika gegen Schnupfen?', antworten: ['Nein, sie wirken nur gegen Bakterien', 'Ja, sie verkürzen ihn um die Hälfte', 'Ja, aber nur bei Kindern'], weil: 'Eine Erkältung wird durch Viren ausgelöst.', teil: 'nebenhoehlen' },
+  { frage: 'Was hilft bei Kniearthrose besonders?', antworten: ['Bewegung und Muskelaufbau', 'Möglichst viel liegen', 'Das Knie nie beugen'], weil: 'Kräftige Muskeln entlasten das Gelenk, und Bewegung versorgt den Knorpel.', teil: 'knie' },
+  { frage: 'Was ist bei gewöhnlichen Rückenschmerzen meistens richtig?', antworten: ['Im Alltag aktiv bleiben', 'Zwei Wochen Bettruhe', 'Sofort operieren'], weil: 'Lange Bettruhe verzögert die Besserung.', teil: 'rueckenmuskeln' },
+  { frage: 'Welche Nummer gilt bei Verdacht auf Herzinfarkt oder Schlaganfall?', antworten: ['112', '116 117', '110'], weil: 'Jede Minute zählt. Die 112 gilt in der ganzen EU.', teil: 'herz' },
+  { frage: 'Welche Sehne ist die kräftigste im Körper?', antworten: ['Die Achillessehne', 'Die Bizepssehne', 'Die Patellasehne'], weil: 'Sie überträgt die Kraft der Wade auf die Ferse.', teil: 'wade' },
+  { frage: 'Weiß man genau, warum sich in der Schulter Kalk bildet?', antworten: ['Nein, die Ursache ist nicht sicher geklärt', 'Ja, durch zu viel Milch', 'Ja, durch kalkhaltiges Wasser'], weil: 'Für einen Einfluss der Ernährung gibt es keinen Beleg. Oft baut der Körper den Kalk selbst wieder ab.', teil: 'supraspinatus' },
+  { frage: 'Welche Aufgabe haben die Menisken im Knie?', antworten: ['Sie verteilen das Gewicht', 'Sie strecken das Bein', 'Sie bilden Blut'], weil: 'Die halbmondförmigen Scheiben wirken als Stoßdämpfer.', teil: 'meniskus' },
+  { frage: 'Welcher Nerv wird beim Karpaltunnelsyndrom eingeengt?', antworten: ['Der Mittelarmnerv', 'Der Ischiasnerv', 'Der Gesichtsnerv'], weil: 'Er versorgt Daumen, Zeige- und Mittelfinger. Deshalb kribbeln sie, oft nachts.', teil: 'medianus' },
+  { frage: 'Woran erkennt man einen Schlaganfall oft?', antworten: ['Ein Mundwinkel hängt, ein Arm ist schwach, die Sprache ist gestört', 'Beide Beine kribbeln nach langem Sitzen', 'Die Nase läuft'], weil: 'Schon eines dieser Zeichen reicht, um 112 anzurufen.', teil: 'hirn' }
+];

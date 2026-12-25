@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Kompass Körper</title>
+<meta name="claude:search" content="Interaktive Lern-App über den menschlichen Körper auf Deutsch. Man dreht einen 3D-Körper, blendet Haut, Muskeln, Knochen, Organe, Adern und Nerven ein und tippt Stellen an. Dazu rund 400 Beschwerden und Krankheiten mit Ursachen, Vorbeugung und Quellen, ein Anatomie-Lexikon, geführte Rundgänge, eine animierte Lektion und ein Quiz. Anatomie-Atlas, Gesundheitslexikon.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Den Körper in 3D verstehen: Schmerzen, Krankheiten, Ursachen und Vorbeugung, einfach erklärt.">
+<meta name="theme-color" content="#0b1118">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<div id="app">
+  <nav id="nav" aria-label="Hauptbereiche"></nav>
+  <section id="buehne" aria-label="3D-Körper">
+    <div id="leinwand"></div>
+    <canvas id="film" hidden></canvas>
+    <header id="kopf"><b>Kompass Körper</b><span id="geschlecht" role="group" aria-label="Körper wählen"></span></header>
+    <div id="schichten" role="group" aria-label="Schicht wählen"></div>
+    <div id="blick"></div>
+    <p id="hinweis">Tippe auf die Stelle, die dich interessiert</p>
+    <div id="laden" role="status"><span>Körper wird geladen</span><i><u></u></i></div>
+  </section>
+  <main id="tafel" tabindex="-1"><h1>Wo tut es weh?</h1><p>Der 3D-Körper und die Inhalte werden geladen.</p></main>
+</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,4046 @@
+[
+ {
+  "id": "spannungskopfschmerz",
+  "name": "Spannungskopfschmerz",
+  "fachname": "Kopfschmerz vom Spannungstyp",
+  "region": "Kopf",
+  "ort": "Beidseits, oft wie ein Band um den Kopf",
+  "art": "Sonstiges",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Dumpfer, drückender oder ziehender Schmerz, meist auf beiden Seiten. Er ist in der Regel leicht bis mittelstark.",
+  "was_passiert": "Die genaue Entstehung ist nicht geklärt. Fachleute vermuten, dass die Schmerzschwelle bei Betroffenen niedriger liegt und Schmerzreize deshalb stärker wahrgenommen werden.",
+  "ursachen": [
+   {
+    "text": "Niedrige Schmerzschwelle",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Stress und Schlafprobleme als Auslöser",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Belastung von Nacken, Kiefer oder Augen als Auslöser",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Entspannungsübungen ausprobieren, zum Beispiel progressive Muskelentspannung",
+   "Regelmäßig leichten Ausdauersport treiben",
+   "Rezeptfreie Schmerzmittel nur gelegentlich nehmen und die Einnahmetage zählen"
+  ],
+  "vorbeugen": [
+   "Regelmäßiger leichter Ausdauersport",
+   "Entspannungsverfahren, nach Anleitung auch Biofeedback"
+  ],
+  "mythos": "Irrtum: Mehr Schmerztabletten helfen mehr. Richtig ist: Wer sie an zu vielen Tagen im Monat nimmt, kann davon selbst Dauerkopfschmerzen bekommen.",
+  "behandlung": "Bei seltenen Schmerzen genügen meist einfache Schmerzmittel. Bei chronischem Verlauf kommen vorbeugende Medikamente, Verhaltenstherapie oder eine kombinierte Schmerztherapie infrage.",
+  "arzt": [
+   "Plötzlicher, extrem starker Kopfschmerz, Lähmung, Sprachstörung oder Verwirrtheit: sofort 112",
+   "Kopfschmerzen mit Fieber und steifem Nacken",
+   "Kopfschmerzen, die neu sind, sich verändern oder immer häufiger werden"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Spannungskopfschmerzen – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/spannungskopfschmerzen.html"
+   },
+   {
+    "titel": "Spannungskopfschmerzen – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/st%C3%B6rungen-der-hirn-r%C3%BCckenmarks-und-nervenfunktion/kopfschmerzen/spannungskopfschmerzen"
+   },
+   {
+    "titel": "Überblick über Kopfschmerzen – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/st%C3%B6rungen-der-hirn-r%C3%BCckenmarks-und-nervenfunktion/kopfschmerzen/%C3%BCberblick-%C3%BCber-kopfschmerzen"
+   }
+  ]
+ },
+ {
+  "id": "migraene",
+  "name": "Migräne",
+  "fachname": "Migräne mit oder ohne Aura",
+  "region": "Kopf",
+  "ort": "Häufig einseitig",
+  "art": "Nerv",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Heftiger, pochender oder pulsierender Schmerz, der bei Bewegung stärker wird. Oft kommen Übelkeit, Licht- und Lärmempfindlichkeit dazu.",
+  "was_passiert": "Migräne ist eine Erkrankung des Gehirns. Während einer Attacke werden schmerzverarbeitende Bereiche aktiv und Botenstoffe freigesetzt, die Schmerz vermitteln. Ein Anfall dauert unbehandelt etwa 4 Stunden bis 3 Tage; bei einem Teil der Betroffenen geht eine Aura voraus, etwa Flimmersehen.",
+  "ursachen": [
+   {
+    "text": "Erbliche Veranlagung",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Veränderter Schlafrhythmus als Auslöser",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Stress, Hunger, Wetterwechsel oder starke Sinnesreize als Auslöser",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Alkohol als Auslöser",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Bei einer Attacke in einen ruhigen, dunklen Raum zurückziehen",
+   "Medikamente früh in der Attacke nehmen, wie ärztlich besprochen",
+   "Eigene Auslöser in einem Kopfschmerzkalender beobachten"
+  ],
+  "vorbeugen": [
+   "Regelmäßiger Ausdauersport (Leitlinien-Empfehlung)",
+   "Entspannungsverfahren wie progressive Muskelentspannung",
+   "Bei häufigen Attacken vorbeugende Medikamente nach ärztlichem Rat"
+  ],
+  "mythos": "Irrtum: Schokolade und andere Lebensmittel sind meist schuld. Richtig ist: Nahrungsmittel gelten nur eher selten als Auslöser; häufiger werden Schlafrhythmus, Stress und Alkohol genannt.",
+  "behandlung": "Im Anfall helfen Schmerzmittel oder spezielle Migränemittel (Triptane). Bei häufigen Attacken gibt es vorbeugende Medikamente, zum Beispiel Betablocker oder CGRP-Antikörper.",
+  "arzt": [
+   "Plötzlicher, extrem starker Kopfschmerz, Lähmung, Sprachstörung oder Verwirrtheit: sofort 112",
+   "Erste Aura oder Aura, die sich nicht wie gewohnt zurückbildet",
+   "Attacken werden häufiger oder die Mittel wirken nicht mehr"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Migräne – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/migraene.html"
+   },
+   {
+    "titel": "S1-Leitlinie Therapie der Migräneattacke und Prophylaxe der Migräne (2025) – AWMF",
+    "url": "https://register.awmf.org/assets/guidelines/030-057l_S1_Therapie-der-Migraeneattacke-Prophylaxe-der-Migraene_2025-11.pdf"
+   },
+   {
+    "titel": "Migräne: Diagnostik und Therapie – Deutsche Migräne- und Kopfschmerzgesellschaft",
+    "url": "https://www.dmkg.de/assets/uploads/dateien/diagnostik-und-therapie.pdf"
+   }
+  ]
+ },
+ {
+  "id": "clusterkopfschmerz",
+  "name": "Cluster-Kopfschmerz",
+  "fachname": "Cluster-Kopfschmerz",
+  "region": "Kopf",
+  "ort": "Streng einseitig, um Auge und Schläfe",
+  "art": "Nerv",
+  "haeufigkeit": "selten",
+  "gefuehl": "Extrem starker, einseitiger Schmerz in der Augen- und Schläfengegend. Die Attacken häufen sich in bestimmten Zeitabschnitten.",
+  "was_passiert": "Die Ursache ist unbekannt. Vermutet wird eine Überaktivität von Nervenzellen in Hirnbereichen, die den Tag-Nacht-Rhythmus steuern.",
+  "ursachen": [
+   {
+    "text": "Überaktive Nervenzellen in Hirnbereichen für den Tag-Nacht-Rhythmus",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Vererbung",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Alkohol löst während der aktiven Phasen Attacken aus",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Aufenthalt in großer Höhe als Auslöser",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "In Phasen mit Attacken auf Alkohol verzichten",
+   "Attacken notieren und mit einer neurologischen Praxis einen Notfallplan besprechen"
+  ],
+  "vorbeugen": [
+   "Während aktiver Phasen keinen Alkohol trinken",
+   "Vorbeugende Medikamente nach ärztlicher Verordnung"
+  ],
+  "mythos": "Irrtum: Ibuprofen oder Paracetamol reichen aus. Richtig ist: Diese Mittel wirken bei Cluster-Kopfschmerz nicht; er braucht eine eigene Behandlung.",
+  "behandlung": "Im Anfall helfen reiner Sauerstoff über eine Maske oder Triptane als Spritze oder Nasenspray. Zur Vorbeugung wird häufig Verapamil eingesetzt.",
+  "arzt": [
+   "Plötzlicher, extrem starker Kopfschmerz, Lähmung, Sprachstörung oder Verwirrtheit: sofort 112",
+   "Erstmals sehr starke einseitige Schmerzen am Auge",
+   "Schmerzattacken, die sich über Tage wiederholen"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Cluster-Kopfschmerzen – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/cluster-kopfschmerzen.html"
+   },
+   {
+    "titel": "Cluster headaches – gesund.bund.de",
+    "url": "https://gesund.bund.de/en/cluster-kopfschmerzen"
+   }
+  ]
+ },
+ {
+  "id": "medikamenten-kopfschmerz",
+  "name": "Kopfschmerz durch zu viele Schmerzmittel",
+  "fachname": "Kopfschmerz durch Medikamentenübergebrauch",
+  "region": "Kopf",
+  "ort": "Ganzer Kopf",
+  "art": "Sonstiges",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Kopfschmerz an den meisten Tagen, obwohl regelmäßig Tabletten genommen werden. Er ähnelt oft dem ursprünglichen Kopfschmerz.",
+  "was_passiert": "Werden Kopfschmerzmittel zu häufig genommen, können sie selbst Kopfschmerzen auslösen. Von Übergebrauch spricht man bei einfachen Schmerzmitteln ab 15 Einnahmetagen im Monat, bei Triptanen schon ab 10.",
+  "ursachen": [
+   {
+    "text": "Zu häufige Einnahme von Schmerz- oder Migränemitteln über Monate",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Bestehende Migräne oder Spannungskopfschmerzen, wegen derer die Mittel genommen werden",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Einnahmetage in einem Kalender zählen",
+   "Bei häufigem Gebrauch ärztlich eine Medikamentenpause planen, nicht einfach weiter steigern"
+  ],
+  "vorbeugen": [
+   "Einfache Schmerzmittel an weniger als 15, Triptane an weniger als 10 Tagen im Monat nehmen",
+   "Bei häufigen Kopfschmerzen früh eine vorbeugende Behandlung besprechen"
+  ],
+  "mythos": "Irrtum: Rezeptfreie Mittel kann man beliebig oft nehmen. Richtig ist: Auch Paracetamol, ASS und Ibuprofen können bei zu häufigem Gebrauch Kopfschmerzen verursachen.",
+  "behandlung": "Meist wird das Mittel für eine gewisse Zeit abgesetzt; der Schmerz kann anfangs stärker werden. Danach wird der ursprüngliche Kopfschmerz gezielt behandelt.",
+  "arzt": [
+   "Plötzlicher, extrem starker Kopfschmerz, Lähmung, Sprachstörung oder Verwirrtheit: sofort 112",
+   "Kopfschmerzen an mehr als 15 Tagen im Monat",
+   "Schmerzmittel werden an 10 oder mehr Tagen im Monat gebraucht"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Arzneimittelbedingte Kopfschmerzen – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/arzneimittelbedingte-kopfschmerzen.html"
+   }
+  ]
+ },
+ {
+  "id": "zervikogener-kopfschmerz",
+  "name": "Kopfschmerz vom Nacken",
+  "fachname": "Zervikogener Kopfschmerz",
+  "region": "Kopf",
+  "ort": "Vom Nacken ausgehend zum Hinterkopf",
+  "art": "Gelenk",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Schmerz, der im Nacken beginnt und in den Kopf zieht. Häufig ist der Nacken dabei schlecht beweglich.",
+  "was_passiert": "Die Schmerzquelle liegt in der Halswirbelsäule. Der Schmerz wird aber im Kopf gespürt, weil Nervenbahnen aus dem oberen Nacken und dem Kopf zusammenlaufen.",
+  "ursachen": [
+   {
+    "text": "Veränderungen oder Reizungen an Gelenken und Weichteilen der oberen Halswirbelsäule",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Nacken und Schultergürtel unter Anleitung kräftigen",
+   "Übungen langsam steigern, da sie den Kopfschmerz anfangs verstärken können"
+  ],
+  "vorbeugen": [
+   "Belegte Vorbeugung speziell für diesen Kopfschmerz fand sich nicht. Bei Nackenschmerzen allgemein spricht regelmäßige Bewegung für seltenere und kürzere Beschwerden."
+  ],
+  "mythos": null,
+  "behandlung": "Physiotherapie steht an erster Stelle, oft als Mischung aus Handgriffen und Kräftigung. Hilft das nicht, kommen Nervenblockaden infrage; eine Operation ist die letzte Möglichkeit.",
+  "arzt": [
+   "Plötzlicher, extrem starker Kopfschmerz, Lähmung, Sprachstörung oder Verwirrtheit: sofort 112",
+   "Kopf- oder Nackenschmerz nach einem Unfall",
+   "Taubheit oder Schwäche in Armen oder Beinen"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Cervicogenic Headache – StatPearls, NCBI Bookshelf",
+    "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK507862/"
+   },
+   {
+    "titel": "Conservative physical therapy for cervicogenic headache: systematic review – PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3649358/"
+   },
+   {
+    "titel": "Neck pain – Dynamic Health, NHS",
+    "url": "https://www.dynamichealth.nhs.uk/help-and-advice/neck-pain/"
+   }
+  ]
+ },
+ {
+  "id": "kaeltekopfschmerz",
+  "name": "Kältekopfschmerz (Eiskopfschmerz)",
+  "fachname": "Kopfschmerz durch Kältereiz",
+  "region": "Kopf",
+  "ort": "Stirn oder Schläfen",
+  "art": "Gefäß",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Kurzer, stechender Schmerz direkt nach Eis oder einem sehr kalten Getränk. Er verschwindet von allein.",
+  "was_passiert": "Der Kältereiz am Gaumen reizt vermutlich Nervenfasern des Gesichtsnervs (Trigeminus). Blutgefäße im Kopf ziehen sich zusammen und weiten sich danach wieder. Vollständig geklärt ist das noch nicht.",
+  "ursachen": [
+   {
+    "text": "Kälte am Gaumen, vor allem bei schnellem Essen oder Trinken",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Menschen mit aktiver Migräne sind häufiger betroffen",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Kurz abwarten, der Schmerz vergeht von selbst",
+   "Kaltes langsam essen und trinken"
+  ],
+  "vorbeugen": [
+   "Eis und kalte Getränke langsam zu sich nehmen",
+   "Direkten Kontakt mit dem Gaumen vermeiden",
+   "Bei äußerer Kälte den Kopf bedecken"
+  ],
+  "mythos": null,
+  "behandlung": "Eine Behandlung ist meist nicht nötig, weil der Schmerz schnell vorbeigeht.",
+  "arzt": [
+   "Kopfschmerz, der nach dem Kältereiz nicht wieder vergeht",
+   "Herzstolpern oder Brustbeschwerden nach kalten Getränken",
+   "Plötzlicher, extrem starker Kopfschmerz, Lähmung, Sprachstörung oder Verwirrtheit: sofort 112"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Hallmarks of primary headache: part 4 – PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12837522/"
+   },
+   {
+    "titel": "Ice cream evoked headaches study – PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC139031/"
+   }
+  ]
+ },
+ {
+  "id": "anstrengungskopfschmerz",
+  "name": "Kopfschmerz bei Husten, Sport oder Sex",
+  "fachname": "Primärer Husten-, Anstrengungs- und Sexualkopfschmerz",
+  "region": "Kopf",
+  "ort": "Hinterkopf oder ganzer Kopf",
+  "art": "Sonstiges",
+  "haeufigkeit": "selten",
+  "gefuehl": "Kopfschmerz, der genau bei Husten, körperlicher Anstrengung oder beim Sex auftritt. Er kann langsam ansteigen oder schlagartig einsetzen.",
+  "was_passiert": "Bei der gutartigen Form findet sich keine andere Krankheit als Grund. Da eine Hirnblutung oder ein Gefäßriss genauso beginnen kann, muss das beim ersten Auftreten ausgeschlossen werden.",
+  "ursachen": [
+   {
+    "text": "Husten, Pressen, Sport oder sexuelle Aktivität als Auslöser",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Die genaue Entstehung ist unklar",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Beim ersten Mal nicht abwarten, sondern sofort untersuchen lassen"
+  ],
+  "vorbeugen": [
+   "Belegt sind nur vorbeugende Medikamente nach ärztlicher Verordnung."
+  ],
+  "mythos": null,
+  "behandlung": "Zuerst wird mit Bildern vom Kopf eine Blutung ausgeschlossen. Ist der Schmerz gutartig, können bestimmte Schmerzmittel vorab oder vorbeugende Medikamente helfen.",
+  "arzt": [
+   "Schlagartiger, sehr starker Kopfschmerz bei Anstrengung oder Sex: 112",
+   "Erstmaliges Auftreten immer zügig abklären lassen",
+   "Kopfschmerz mit Nackensteife, Erbrechen oder Bewusstseinsstörung: 112"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Other primary headaches – thunderclap, cough, exertional and sexual headache – PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7184054/"
+   },
+   {
+    "titel": "Primary Headache Associated with Sexual Activity: Review – PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38367200/"
+   }
+  ]
+ },
+ {
+  "id": "postpunktioneller-kopfschmerz",
+  "name": "Kopfschmerz nach Rückenmarkspunktion",
+  "fachname": "Postpunktioneller Kopfschmerz",
+  "region": "Kopf",
+  "ort": "Ganzer Kopf, abhängig von der Körperlage",
+  "art": "Verletzung",
+  "haeufigkeit": "selten",
+  "gefuehl": "Kopfschmerz, der im Sitzen oder Stehen stärker wird und im Liegen nachlässt. Er beginnt in den ersten Tagen nach einem Eingriff am Rückenmarkskanal.",
+  "was_passiert": "Durch die kleine Einstichstelle in der Rückenmarkshaut tritt Nervenwasser aus. Dadurch sinkt der Druck im Kopf. Oft schließt sich das Loch innerhalb von etwa zwei Wochen von selbst.",
+  "ursachen": [
+   {
+    "text": "Einstich in die Rückenmarkshaut, etwa bei Lumbalpunktion oder rückenmarksnaher Betäubung",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Hinlegen, wenn es Erleichterung bringt",
+   "Die Klinik oder Praxis informieren, die den Eingriff gemacht hat"
+  ],
+  "vorbeugen": [
+   "Als Patient lässt sich kaum etwas tun; die geprüften Quellen nennen keine sicher belegte eigene Maßnahme."
+  ],
+  "mythos": null,
+  "behandlung": "Leichte Fälle werden mit Ruhe und Koffein behandelt. Bei stärkeren Beschwerden wird die Stelle mit etwas Eigenblut abgedichtet (Blutpatch).",
+  "arzt": [
+   "Fieber oder steifer Nacken nach dem Eingriff: sofort",
+   "Neue Lähmung, Krampfanfall oder Sehstörung: 112",
+   "Kopfschmerz, der nicht nachlässt"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Post-dural Puncture Headache: Pathophysiology, Prevention and Management – PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13148558/"
+   },
+   {
+    "titel": "Update on the Treatment of Postdural Puncture Headache – PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32323013/"
+   }
+  ]
+ },
+ {
+  "id": "gehirnerschuetterung",
+  "name": "Gehirnerschütterung",
+  "fachname": "Leichtes Schädel-Hirn-Trauma",
+  "region": "Kopf",
+  "ort": "Ganzer Kopf nach Stoß oder Sturz",
+  "art": "Verletzung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Kopfschmerz, Benommenheit und Schwindel nach einem Schlag auf den Kopf. Auch Übelkeit, Gedächtnislücken und Konzentrationsprobleme sind typisch.",
+  "was_passiert": "Durch den Stoß ist das Gehirn vorübergehend in seiner Funktion gestört. Die Beschwerden klingen meist wieder ab. Wichtig ist, eine Blutung nicht zu übersehen.",
+  "ursachen": [
+   {
+    "text": "Sturz, Unfall, Zusammenstoß oder Schlag gegen den Kopf",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Ein bis zwei Tage körperlich und geistig schonen, strenge Bettruhe ist nicht nötig",
+   "Handy, Computer und Fernsehen anfangs einschränken",
+   "Nach einer Kopfverletzung am selben Tag nicht weiterspielen",
+   "In der ersten Zeit nicht allein bleiben"
+  ],
+  "vorbeugen": [
+   "Zu früher Sport erhöht das Risiko einer weiteren Verletzung: erst zurückkehren, wenn alle Beschwerden weg sind",
+   "Weitere belegte Maßnahmen fanden sich in den geprüften Quellen nicht."
+  ],
+  "mythos": "Irrtum: Man muss tagelang streng im Bett liegen. Richtig ist: Ruhe für etwa ein bis zwei Tage reicht meist, danach steigert man sich schrittweise.",
+  "behandlung": "Ärzte prüfen Bewusstsein und Nervenfunktion und machen bei Verdacht auf Blutung ein CT. Danach folgen kurze Schonung und stufenweise Rückkehr in Alltag und Sport.",
+  "arzt": [
+   "Bewusstlosigkeit, zunehmende Schläfrigkeit oder Verwirrtheit: 112",
+   "Krampfanfall, wiederholtes Erbrechen oder Lähmung: 112",
+   "Kopfschmerzen, die immer stärker werden"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Behandlung einer Gehirnerschütterung – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/behandlung-einer-gehirnerschuetterung.html"
+   },
+   {
+    "titel": "Gehirnerschütterung – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/verletzungen-und-vergiftung/kopfverletzungen/gehirnersch%C3%BCtterung"
+   },
+   {
+    "titel": "Sportbedingte Gehirnerschütterungen – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/verletzungen-und-vergiftung/kopfverletzungen/sportbedingte-gehirnersch%C3%BCtterungen"
+   },
+   {
+    "titel": "Gehirnerschütterung bei Erwachsenen – gesund.bund.de",
+    "url": "https://gesund.bund.de/en/gehirnerschuetterung-erwachsene"
+   }
+  ]
+ },
+ {
+  "id": "subarachnoidalblutung",
+  "name": "Hirnblutung mit Donnerschlag-Kopfschmerz",
+  "fachname": "Subarachnoidalblutung",
+  "region": "Kopf",
+  "ort": "Ganzer Kopf, schlagartig",
+  "art": "Gefäß",
+  "haeufigkeit": "selten",
+  "gefuehl": "Schlagartiger, extrem starker Kopfschmerz, der in Sekunden seinen Höhepunkt erreicht. Manche verlieren kurz das Bewusstsein.",
+  "was_passiert": "Blut läuft in den Raum zwischen den Hirnhäuten, häufig weil eine Aussackung an einer Hirnarterie (Aneurysma) reißt. Innerhalb von etwa 24 Stunden kann der Nacken steif werden. Die Blutung ist lebensgefährlich.",
+  "ursachen": [
+   {
+    "text": "Riss eines Hirnaneurysmas",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Kopfverletzung",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Bluthochdruck und Rauchen erhöhen das Risiko",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Aneurysmen bei Eltern oder Geschwistern",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Sofort 112 rufen, nicht selbst fahren und nicht abwarten"
+  ],
+  "vorbeugen": [
+   "Nicht rauchen oder damit aufhören",
+   "Bluthochdruck behandeln lassen; Bewegung und Gewichtsabnahme können den Druck senken",
+   "Alkohol nur in Maßen"
+  ],
+  "mythos": "Irrtum: Wenn der Schmerz nachlässt, war es harmlos. Richtig ist: Eine kleine Vorblutung kann Minuten bis Wochen vor dem großen Riss auftreten und muss sofort untersucht werden.",
+  "behandlung": "In der Klinik werden CT und bei Bedarf Nervenwasser untersucht. Das geplatzte Gefäß wird verschlossen und der Patient überwacht.",
+  "arzt": [
+   "Plötzlicher, nie so erlebter Kopfschmerz: 112",
+   "Kopfschmerz mit Bewusstlosigkeit, Verwirrtheit oder Lähmung: 112"
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Subarachnoidalblutung – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/st%C3%B6rungen-der-hirn-r%C3%BCckenmarks-und-nervenfunktion/schlaganfall/subarachnoidalblutung"
+   },
+   {
+    "titel": "Hirnaneurysma – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/hirnaneurysma.html"
+   },
+   {
+    "titel": "Brain aneurysm – gesund.bund.de",
+    "url": "https://gesund.bund.de/en/hirnaneurysma"
+   }
+  ]
+ },
+ {
+  "id": "hirnhautentzuendung",
+  "name": "Hirnhautentzündung",
+  "fachname": "Meningitis",
+  "region": "Kopf",
+  "ort": "Ganzer Kopf und Nacken",
+  "art": "Entzündung",
+  "haeufigkeit": "selten",
+  "gefuehl": "Starke Kopfschmerzen mit Fieber und schmerzhaft steifem Nacken. Oft kommen Lichtempfindlichkeit, Erbrechen und Benommenheit dazu.",
+  "was_passiert": "Bakterien oder Viren entzünden die Häute um Gehirn und Rückenmark. Eine bakterielle Form kann innerhalb weniger Stunden lebensbedrohlich werden. Bei Säuglingen kann der steife Nacken fehlen.",
+  "ursachen": [
+   {
+    "text": "Bakterien, zum Beispiel Meningokokken und Pneumokokken",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Viren, zum Beispiel FSME nach einem Zeckenstich",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Sofort 112 rufen, schon beim Verdacht"
+  ],
+  "vorbeugen": [
+   "Von der STIKO empfohlene Impfungen nutzen: unter anderem Meningokokken B für Säuglinge",
+   "Pneumokokken-Impfung für Menschen ab 60 und Risikogruppen",
+   "FSME-Impfung kommt bei Zeckenrisiko infrage"
+  ],
+  "mythos": "Irrtum: Ohne steifen Nacken ist es keine Hirnhautentzündung. Richtig ist: Gerade bei Babys und Kleinkindern kann dieses Zeichen fehlen.",
+  "behandlung": "Bei Verdacht auf Bakterien beginnen Ärzte sofort mit Antibiotika im Krankenhaus. Zur Klärung werden Blut und Nervenwasser untersucht.",
+  "arzt": [
+   "Fieber mit starken Kopfschmerzen und steifem Nacken: 112",
+   "Fieber mit Benommenheit, Krämpfen oder auffälliger Schläfrigkeit: 112",
+   "Bei Babys: Fieber, Erbrechen, Reizbarkeit oder ungewöhnliche Schläfrigkeit"
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Meningokokken – infektionsschutz.de",
+    "url": "https://www.infektionsschutz.de/erregersteckbriefe/meningokokken/"
+   },
+   {
+    "titel": "Meningokokken-Impfung bei Kindern – infektionsschutz.de",
+    "url": "https://www.infektionsschutz.de/impfen/fuer-kinder-0-12-jahre/meningokokken-impfung-bei-kindern/"
+   },
+   {
+    "titel": "Pneumokokken-Impfung bei Erwachsenen – infektionsschutz.de",
+    "url": "https://www.infektionsschutz.de/impfen/fuer-erwachsene/pneumokokken-impfung-bei-erwachsenen/"
+   },
+   {
+    "titel": "FSME-Impfung bei Jugendlichen – infektionsschutz.de",
+    "url": "https://www.infektionsschutz.de/impfen/fuer-jugendliche-12-17-jahre/fsme-fruehsommer-meningoenzephalitis/"
+   },
+   {
+    "titel": "Akute bakterielle Meningitis – MSD Manual",
+    "url": "https://msdmanuals.com/de-de/profi/neurologische-krankheiten/meningitis/akute-bakterielle-meningitis"
+   }
+  ]
+ },
+ {
+  "id": "riesenzellarteriitis",
+  "name": "Schläfenarterien-Entzündung",
+  "fachname": "Riesenzellarteriitis (Arteriitis temporalis)",
+  "region": "Kopf",
+  "ort": "Schläfe",
+  "art": "Gefäß",
+  "haeufigkeit": "selten",
+  "gefuehl": "Neuer Kopfschmerz an der Schläfe, die Kopfhaut ist berührungsempfindlich. Typisch ist auch Schmerz im Kiefer beim Kauen.",
+  "was_passiert": "Die Wände größerer Arterien entzünden sich, oft an der Schläfe. Dadurch kann die Durchblutung des Auges leiden. Unbehandelt droht Erblindung.",
+  "ursachen": [
+   {
+    "text": "Entzündung der Gefäßwand durch das Immunsystem",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Warum sie beginnt, ist nicht genau bekannt",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Betroffen sind vor allem Menschen über 50 Jahre",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Nicht abwarten: noch am selben Tag ärztlich untersuchen lassen, bei Sehstörung 112"
+  ],
+  "vorbeugen": [
+   "In den geprüften Quellen fand sich keine belegte Maßnahme, die dieser Beschwerde sicher vorbeugt. Schnelle Behandlung kann aber Erblindung verhindern."
+  ],
+  "mythos": null,
+  "behandlung": "Schon beim begründeten Verdacht wird rasch Kortison gegeben, um das Augenlicht zu schützen. Die Diagnose kann mit einer Gewebeprobe der Schläfenarterie gesichert werden.",
+  "arzt": [
+   "Plötzliche Sehstörung oder Sehverlust: sofort Klinik oder 112",
+   "Neuer Kopfschmerz ab 50 mit empfindlicher Schläfe",
+   "Kieferschmerz beim Kauen, dazu Fieber oder Gewichtsverlust"
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Riesenzellarteriitis – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/knochen-gelenk-und-muskelerkrankungen/entz%C3%BCndliche-erkrankungen-der-blutgef%C3%A4%C3%9Fe/riesenzellarteriitis"
+   },
+   {
+    "titel": "Untersuchung des Kopfschmerzpatienten – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/profi/neurologische-krankheiten/kopfschmerz/untersuchung-des-kopfschmerzpatienten"
+   }
+  ]
+ },
+ {
+  "id": "hirnvenenthrombose",
+  "name": "Blutgerinnsel in den Hirnvenen",
+  "fachname": "Zerebrale Venen- und Sinusthrombose",
+  "region": "Kopf",
+  "ort": "Ganzer Kopf oder einseitig",
+  "art": "Gefäß",
+  "haeufigkeit": "selten",
+  "gefuehl": "Kopfschmerz, der oft über Tage zunimmt, manchmal aber schlagartig beginnt. Krampfanfälle, Sehstörungen oder Lähmungen können dazukommen.",
+  "was_passiert": "Ein Gerinnsel verstopft eine Vene, die Blut aus dem Gehirn ableitet. Das Blut staut sich und der Druck im Kopf steigt. Kopfschmerz ist das häufigste und manchmal das einzige Zeichen.",
+  "ursachen": [
+   {
+    "text": "Hormonelle Verhütung mit der Pille erhöht das sonst sehr kleine Risiko",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Schwangerschaft und Wochenbett",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Angeborene Gerinnungsneigung",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Infektionen, Krebs oder Kopfverletzung",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Bei Verdacht sofort in die Notaufnahme oder 112 rufen"
+  ],
+  "vorbeugen": [
+   "Bei bekannter Gerinnungsneigung oder früherer Thrombose die Verhütung ärztlich besprechen",
+   "Eine allgemein belegte Vorbeugung für alle fand sich nicht."
+  ],
+  "mythos": null,
+  "behandlung": "Die Diagnose stellt man mit CT oder MRT der Hirnvenen. Behandelt wird vor allem mit gerinnungshemmenden Mitteln.",
+  "arzt": [
+   "Kopfschmerz mit Krampfanfall, Lähmung oder Sehstörung: 112",
+   "Neuer, zunehmender Kopfschmerz in Schwangerschaft, Wochenbett oder unter der Pille"
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Cerebral venous thrombosis: clinical manifestations, diagnosis and management – PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9204114"
+   },
+   {
+    "titel": "Clinical Presentation, Imaging and Treatment of Cerebral Venous Thrombosis – PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3572523/"
+   }
+  ]
+ },
+ {
+  "id": "hirntumor-kopfschmerz",
+  "name": "Kopfschmerz bei Hirntumor",
+  "fachname": "Kopfschmerz bei intrakraniellem Tumor",
+  "region": "Kopf",
+  "ort": "Verschieden",
+  "art": "Sonstiges",
+  "haeufigkeit": "selten",
+  "gefuehl": "Kopfschmerz, der immer häufiger kommt und beim Aufwachen oft am stärksten ist. Erbrechen kann dazukommen.",
+  "was_passiert": "Ein wachsender Tumor kann den Druck im Schädel erhöhen. Druck und gereizte Hirnhäute lösen dann Schmerz aus. Die allermeisten Kopfschmerzen haben jedoch andere Gründe.",
+  "ursachen": [
+   {
+    "text": "Tumor im Gehirn oder Tochtergeschwulst eines anderen Krebses",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Warum Hirntumoren entstehen, ist meist unklar",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Neue oder veränderte Kopfschmerzen aufschreiben und ärztlich abklären lassen"
+  ],
+  "vorbeugen": [
+   "In den geprüften Quellen fand sich keine belegte Maßnahme, die dieser Beschwerde sicher vorbeugt."
+  ],
+  "mythos": "Irrtum: Häufige Kopfschmerzen bedeuten einen Hirntumor. Richtig ist: Das ist nur sehr selten der Grund.",
+  "behandlung": "Bei Verdacht wird ein MRT gemacht. Je nach Tumor kommen Operation, Bestrahlung oder Medikamente infrage.",
+  "arzt": [
+   "Erster Krampfanfall: 112",
+   "Neuer, stetig zunehmender Kopfschmerz, morgens am stärksten",
+   "Unerklärtes Erbrechen, Lähmung, Seh- oder Sprachstörung"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Hirntumoren – Krebsinformationsdienst (DKFZ)",
+    "url": "https://www.krebsinformationsdienst.de/hirntumor"
+   },
+   {
+    "titel": "Übersicht über Hirntumoren – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/krebs/tumoren-des-nervensystems/%C3%BCbersicht-%C3%BCber-hirntumoren"
+   }
+  ]
+ },
+ {
+  "id": "okzipitalisneuralgie",
+  "name": "Hinterkopf-Nervenschmerz",
+  "fachname": "Okzipitalisneuralgie",
+  "region": "Kopf",
+  "ort": "Hinterkopf, vom Nacken aufwärts",
+  "art": "Nerv",
+  "haeufigkeit": "selten",
+  "gefuehl": "Einschießender, stechender Schmerz am Hinterkopf in kurzen Anfällen. Die Haut dort kann überempfindlich sein.",
+  "was_passiert": "Ein Nerv, der die Haut am Hinterkopf versorgt, ist gereizt oder eingeengt. Meist ist der große Hinterkopfnerv betroffen.",
+  "ursachen": [
+   {
+    "text": "Einengung des Nervs durch Muskeln oder an der Nervenwurzel",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Verletzungen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Oft bleibt die genaue Ursache unklar",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Beschwerden ärztlich abklären lassen, weil Migräne und Nackenkopfschmerz ähnlich sein können"
+  ],
+  "vorbeugen": [
+   "In den geprüften Quellen fand sich keine belegte Maßnahme, die dieser Beschwerde sicher vorbeugt."
+  ],
+  "mythos": null,
+  "behandlung": "Eine örtliche Betäubung des Nervs hilft bei Diagnose und Linderung. Auch Medikamente gegen Nervenschmerzen werden eingesetzt; welche Methode am besten ist, ist nicht geklärt.",
+  "arzt": [
+   "Plötzlicher, extrem starker Kopfschmerz, Lähmung, Sprachstörung oder Verwirrtheit: sofort 112",
+   "Taubheit, Schwäche oder Gangstörung",
+   "Anhaltende oder zunehmende Schmerzanfälle"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Occipital Neuralgia – StatPearls, NCBI Bookshelf",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK538281/"
+   },
+   {
+    "titel": "Minimally Invasive Treatment Options for Occipital Neuralgia – PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7606364/"
+   }
+  ]
+ },
+ {
+  "id": "trigeminusneuralgie",
+  "name": "Trigeminusneuralgie",
+  "fachname": "Trigeminusneuralgie",
+  "region": "Gesicht",
+  "ort": "Eine Gesichtshälfte, meist Wange, Kiefer oder Zähne",
+  "art": "Nerv",
+  "haeufigkeit": "selten",
+  "gefuehl": "Blitzartig einschießender, sehr starker Schmerz auf einer Gesichtsseite. Ein Anfall dauert Sekunden bis etwa zwei Minuten.",
+  "was_passiert": "Der große Gesichtsnerv (Trigeminus) ist gereizt, meist weil ein Blutgefäß auf ihn drückt. Schon leichte Reize wie Berührung oder ein kühler Luftzug lösen dann Schmerz aus.",
+  "ursachen": [
+   {
+    "text": "Blutgefäß drückt auf den Nerv",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Seltener multiple Sklerose, Tumor, Zyste oder Verletzung",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Auslöser wie kalten Wind im Gesicht beobachten und meiden",
+   "Zahnärztlich prüfen lassen, ob nicht ein Zahn der Grund ist"
+  ],
+  "vorbeugen": [
+   "Der Krankheit selbst kann man nach den geprüften Quellen nicht vorbeugen; Anfälle lassen sich teils durch Meiden der Auslöser verringern."
+  ],
+  "mythos": "Irrtum: So ein Schmerz kommt immer von den Zähnen. Richtig ist: Er wird leicht mit Zahnschmerz verwechselt; Zähne sollten deshalb nicht vorschnell gezogen werden.",
+  "behandlung": "Übliche Schmerzmittel helfen kaum; zuerst wird meist ein Mittel gegen Nervenschmerzen (Carbamazepin) versucht. Reicht das nicht, kommen Eingriffe am Nerv infrage.",
+  "arzt": [
+   "Häufige oder anhaltende Gesichtsschmerzen",
+   "Taubheit im Gesicht, Hör- oder Sehstörungen",
+   "Plötzlich hängender Mundwinkel oder Sprachstörung: 112"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Trigeminal neuralgia – Symptoms – NHS",
+    "url": "https://www.nhs.uk/conditions/trigeminal-neuralgia/symptoms/"
+   },
+   {
+    "titel": "Trigeminal neuralgia (111 Wales) – NHS",
+    "url": "https://111.wales.nhs.uk/trigeminalneuralgia/"
+   },
+   {
+    "titel": "Trigeminal neuralgia and its management – PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1782012/"
+   }
+  ]
+ },
+ {
+  "id": "gesichtsschmerz-anhaltend",
+  "name": "Anhaltender Gesichtsschmerz ohne Befund",
+  "fachname": "Anhaltender idiopathischer Gesichtsschmerz",
+  "region": "Gesicht",
+  "ort": "Wange, Kiefer, oft schlecht abgrenzbar",
+  "art": "Nerv",
+  "haeufigkeit": "selten",
+  "gefuehl": "Dumpfer, drückender oder pochender Dauerschmerz im Gesicht. Er ist meist schwer genau zu zeigen.",
+  "was_passiert": "Trotz Untersuchung findet sich keine Schädigung, die den Schmerz erklärt. Vermutet wird eine gestörte Schmerzverarbeitung. Der Schmerz ist dennoch echt.",
+  "ursachen": [
+   {
+    "text": "Gestörte Verarbeitung von Schmerzreizen",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Beginn nach zahnärztlichen Eingriffen oder Verletzungen",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Keine wiederholten Zahneingriffe ohne klaren Befund",
+   "Schmerztagebuch führen"
+  ],
+  "vorbeugen": [
+   "In den geprüften Quellen fand sich keine belegte Maßnahme, die dieser Beschwerde sicher vorbeugt."
+  ],
+  "mythos": null,
+  "behandlung": "Oft wird ein Mittel aus der Gruppe der trizyklischen Antidepressiva versucht, ergänzt durch psychologische Schmerztherapie. Die Studienlage dazu ist dünn.",
+  "arzt": [
+   "Gesichtsschmerz, der länger anhält",
+   "Taubheit, Schwellung oder Gewichtsverlust",
+   "Sehstörung oder Schläfenschmerz ab 50: sofort"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Systematic review of pharmacotherapy for atypical facial pain – PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11912238/"
+   },
+   {
+    "titel": "Idiopathic Facial Pain Syndromes: An Overview – PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8192736/"
+   }
+  ]
+ },
+ {
+  "id": "nasennebenhoehlenentzuendung",
+  "name": "Nasennebenhöhlen-Entzündung",
+  "fachname": "Sinusitis / Rhinosinusitis",
+  "region": "Gesicht",
+  "ort": "Stirn, Wangen, um die Augen",
+  "art": "Entzündung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Druckschmerz in Stirn, Wangen oder hinter den Augen, oft stärker beim Vornüberbeugen. Die Nase ist verstopft und man riecht schlechter.",
+  "was_passiert": "Meist nach einer Erkältung schwillt die Schleimhaut an. Der Schleim kann aus den Nebenhöhlen nicht mehr gut abfließen und staut sich. Meist heilt das in ein bis zwei Wochen ab.",
+  "ursachen": [
+   {
+    "text": "Meist Viren im Rahmen einer Erkältung",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Seltener Bakterien",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Nase mit Salzwasser spülen",
+   "Warme feuchte Tücher auflegen und inhalieren",
+   "Abschwellendes Nasenspray nur wenige Tage nutzen"
+  ],
+  "vorbeugen": [
+   "Belegt speziell für die Nebenhöhlen fand sich in den geprüften Quellen nichts. Da meist eine Erkältung vorausgeht, ist Schutz vor Ansteckung naheliegend, aber nicht eigens belegt."
+  ],
+  "mythos": "Irrtum: Gelber oder grüner Schleim braucht ein Antibiotikum. Richtig ist: Antibiotika sind nur selten sinnvoll, weil die Entzündung meist von selbst abheilt.",
+  "behandlung": "Meist werden nur die Beschwerden gelindert, etwa mit Schmerzmitteln oder kortisonhaltigem Nasenspray. Antibiotika sind schweren oder langen Verläufen vorbehalten.",
+  "arzt": [
+   "Schwellung oder Rötung am Auge, Sehstörung: sofort",
+   "Hohes Fieber, steifer Nacken oder Benommenheit: 112",
+   "Beschwerden länger als 10 Tage oder erneute Verschlechterung"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Nasennebenhöhlenentzündung – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/nasennebenhoehlenentzuendung.html"
+   },
+   {
+    "titel": "Mittel gegen akute Nasennebenhöhlenentzündung – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/mittel-gegen-akute-nasennebenhoehlenentzuendung.html"
+   },
+   {
+    "titel": "Nasennebenhöhlenentzündung – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/hals-nasen-und-ohrenerkrankungen/erkrankungen-von-nase-und-nasennebenh%C3%B6hlen/nasennebenh%C3%B6hlenentz%C3%BCndung"
+   }
+  ]
+ },
+ {
+  "id": "guertelrose-gesicht",
+  "name": "Gürtelrose im Gesicht",
+  "fachname": "Herpes zoster im Trigeminusgebiet",
+  "region": "Gesicht",
+  "ort": "Eine Seite: Stirn, Auge, Wange oder Ohr",
+  "art": "Nerv",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Brennender, einseitiger Schmerz, danach erscheinen Bläschen in einem Streifen. Nach dem Abheilen kann der Nervenschmerz bleiben.",
+  "was_passiert": "Das Windpockenvirus ruht nach der Kindheitserkrankung in Nervenknoten und wird wieder aktiv. Es wandert am Nerv zur Haut. Am Auge kann es Netzhaut oder Sehnerv schädigen.",
+  "ursachen": [
+   {
+    "text": "Wiederaktivierung des Windpockenvirus (Varizella-Zoster-Virus)",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Höheres Alter und geschwächte Abwehr erhöhen das Risiko",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Früh zum Arzt, nicht erst die Bläschen abwarten",
+   "Bläschen nicht aufkratzen und abdecken"
+  ],
+  "vorbeugen": [
+   "Impfung mit dem Totimpfstoff: von der STIKO ab 60 Jahren empfohlen, bei erhöhtem Risiko schon ab 18",
+   "Die Impfung senkt auch das Risiko für bleibende Nervenschmerzen"
+  ],
+  "mythos": null,
+  "behandlung": "Früh gegebene Mittel gegen Viren und Schmerzmittel verkürzen und lindern die Erkrankung. Bei Augenbeteiligung behandelt eine Augenärztin mit.",
+  "arzt": [
+   "Bläschen an Stirn, Nase oder Auge, rotes Auge oder Sehstörung: sofort",
+   "Bläschen am Ohr mit Gesichtslähmung oder Hörverlust: sofort",
+   "Schmerz, der nach dem Abheilen weiterbesteht"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Gürtelrose: Antworten auf häufig gestellte Fragen – RKI",
+    "url": "https://www.rki.de/SharedDocs/FAQs/DE/Herpes_zoster/FAQ_Uebersicht_HZ.html"
+   },
+   {
+    "titel": "Post-Zoster-Neuralgie – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/anhaltende-schmerzen-nach-einer-guertelrose-post-zoster-neuralgie.html"
+   },
+   {
+    "titel": "Gürtelrose – gesund.bund.de",
+    "url": "https://gesund.bund.de/en/guertelrose"
+   }
+  ]
+ },
+ {
+  "id": "speichelsteine",
+  "name": "Speichelstein",
+  "fachname": "Sialolithiasis",
+  "region": "Gesicht",
+  "ort": "Unter dem Kiefer oder vor dem Ohr",
+  "art": "Organ",
+  "haeufigkeit": "selten",
+  "gefuehl": "Schmerzhafte Schwellung, die beim Essen entsteht und nach einigen Stunden wieder abklingt. Meist ist nur eine Seite betroffen.",
+  "was_passiert": "Ein Steinchen verstopft den Ausführungsgang einer Speicheldrüse. Beim Essen wird viel Speichel gebildet, der nicht abfließen kann. Die Drüse schwillt an.",
+  "ursachen": [
+   {
+    "text": "Ablagerungen aus Salzen im Speichel, vor allem bei wenig Speichelfluss",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Zu wenig trinken oder Medikamente, die entwässern oder den Speichel verringern",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Rauchen, Gicht und Zahnfleischerkrankungen gelten als Risikofaktoren",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Viel trinken",
+   "Drüse sanft massieren und warme Umschläge auflegen",
+   "Saure Bonbons oder Zitrone regen den Speichelfluss an"
+  ],
+  "vorbeugen": [
+   "Ausreichend trinken: Flüssigkeitsmangel erhöht das Risiko; dass Trinken Steine sicher verhindert, ist nicht belegt"
+  ],
+  "mythos": null,
+  "behandlung": "Kleine Steine gehen oft von selbst oder mit Massage ab. Sonst werden sie aus dem Gang entfernt.",
+  "arzt": [
+   "Fieber, Eiter oder zunehmende Rötung",
+   "Schwellung, die nicht zurückgeht",
+   "Atem- oder Schluckprobleme: 112"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Speichelsteine – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/profi/hals-nasen-ohren-krankheiten/oropharyngeale-st%C3%B6rungen/speichelsteine"
+   },
+   {
+    "titel": "Speichelsteine – gesund.bund.de",
+    "url": "https://gesund.bund.de/en/speichelsteine"
+   },
+   {
+    "titel": "Salivary gland stones – NHS",
+    "url": "https://www.nhs.uk/conditions/salivary-gland-stones/"
+   }
+  ]
+ },
+ {
+  "id": "mumps",
+  "name": "Mumps (Ziegenpeter)",
+  "fachname": "Parotitis epidemica",
+  "region": "Gesicht",
+  "ort": "Vor und unter den Ohren",
+  "art": "Entzündung",
+  "haeufigkeit": "selten",
+  "gefuehl": "Schmerzhaft geschwollene Wangen, oft auf beiden Seiten. Kauen, Schlucken und saure Getränke tun besonders weh.",
+  "was_passiert": "Mumpsviren entzünden die Ohrspeicheldrüsen. Zuerst fühlt man sich krank, kurz danach schwellen die Drüsen an. Auch Hirnhäute, Gehör oder Hoden können betroffen sein.",
+  "ursachen": [
+   {
+    "text": "Ansteckung mit dem Mumpsvirus",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Ausruhen und viel trinken, Saures meiden",
+   "Weiche Kost essen",
+   "Zu Hause bleiben, um andere nicht anzustecken"
+  ],
+  "vorbeugen": [
+   "Zwei MMR-Impfungen im Kindesalter; sie verhindern die meisten, aber nicht alle Erkrankungen",
+   "Ungeschützte sollten nach Kontakt rasch ihren Impfschutz prüfen lassen"
+  ],
+  "mythos": "Irrtum: Mumps ist eine harmlose Kinderkrankheit. Richtig ist: Komplikationen wie Hirnhaut- oder Hodenentzündung kommen vor und werden mit dem Alter häufiger.",
+  "behandlung": "Ein Mittel gegen das Virus gibt es nicht; behandelt werden Schmerzen und Fieber.",
+  "arzt": [
+   "Starke Kopfschmerzen, steifer Nacken oder Benommenheit: 112",
+   "Hodenschmerz oder plötzlicher Hörverlust",
+   "Starke Bauchschmerzen mit Erbrechen"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Mumps – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/mumps.html"
+   },
+   {
+    "titel": "Schutzimpfung gegen Mumps: Fragen und Antworten – RKI",
+    "url": "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/MMR/FAQ-Liste_Mumps_Impfung.html"
+   },
+   {
+    "titel": "Mumps-Impfung bei Kindern – infektionsschutz.de",
+    "url": "https://www.infektionsschutz.de/impfen/fuer-kinder-0-12-jahre/mumps-impfung-bei-kindern/"
+   }
+  ]
+ },
+ {
+  "id": "glaukomanfall",
+  "name": "Glaukomanfall (akuter Grüner Star)",
+  "fachname": "Akuter Winkelblock",
+  "region": "Augen",
+  "ort": "Ein Auge und umliegender Kopf",
+  "art": "Organ",
+  "haeufigkeit": "selten",
+  "gefuehl": "Plötzlich sehr starke Augenschmerzen mit rotem Auge und schlechtem Sehen. Man sieht farbige Ringe um Lichter; oft kommen Kopfschmerz und Erbrechen dazu.",
+  "was_passiert": "Der Abfluss des Augenwassers ist plötzlich versperrt. Der Druck im Auge steigt stark an und schädigt den Sehnerv. Das Sehvermögen kann schon nach wenigen Stunden verloren gehen.",
+  "ursachen": [
+   {
+    "text": "Enger Winkel zwischen Iris und Hornhaut, der sich verschließt",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Erweiterte Pupille kann bei engem Winkel einen Anfall auslösen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Weitsichtigkeit erhöht das Risiko",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Sofort in eine Augenklinik oder 112 rufen, nicht abwarten"
+  ],
+  "vorbeugen": [
+   "Nach einem Anfall wird meist auch das andere Auge gelasert, um dort einen Anfall zu verhindern",
+   "Für Menschen ohne bekannten engen Winkel ist keine eigene Vorbeugung belegt"
+  ],
+  "mythos": "Irrtum: Übelkeit und Kopfweh sprechen für Magen oder Migräne. Richtig ist: Bei einem roten, schmerzenden Auge kann ein Glaukomanfall dahinterstecken.",
+  "behandlung": "Der Druck wird sofort mit Tropfen und Medikamenten gesenkt. Danach schafft meist ein Laser eine kleine Öffnung in der Iris.",
+  "arzt": [
+   "Starker Augenschmerz mit rotem Auge und schlechtem Sehen: sofort",
+   "Farbige Ringe um Lichter mit Übelkeit oder Erbrechen: sofort"
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Glaukom (Grüner Star) – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/augenkrankheiten/glaukom-gr%C3%BCner-star/glaukom-gr%C3%BCner-star"
+   },
+   {
+    "titel": "Winkelblockglaukom – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/profi/augenkrankheiten/glaukom/winkelblockglaukom"
+   },
+   {
+    "titel": "Glaucoma – gesund.bund.de",
+    "url": "https://gesund.bund.de/en/glaukom"
+   },
+   {
+    "titel": "Weitsichtigkeit (Hyperopie) – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/weitsichtigkeit-hyperopie.html"
+   }
+  ]
+ },
+ {
+  "id": "gerstenkorn",
+  "name": "Gerstenkorn",
+  "fachname": "Hordeolum",
+  "region": "Augen",
+  "ort": "Rand des Augenlids",
+  "art": "Entzündung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Schmerzhafter, roter, geschwollener Knubbel am Lidrand. Er fühlt sich an wie ein Pickel.",
+  "was_passiert": "Bakterien entzünden eine Drüse am Lidrand und es bildet sich etwas Eiter. Meist öffnet sich das Gerstenkorn nach einigen Tagen von selbst und heilt ab.",
+  "ursachen": [
+   {
+    "text": "Bakterielle Entzündung einer Liddrüse",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Warme Kompressen auflegen",
+   "Nicht ausdrücken",
+   "Hände waschen, wenn man das Auge berührt hat"
+  ],
+  "vorbeugen": [
+   "In den geprüften Quellen fand sich keine belegte Maßnahme, die dieser Beschwerde sicher vorbeugt."
+  ],
+  "mythos": "Irrtum: Man sollte ein Gerstenkorn ausdrücken. Richtig ist: Lieber in Ruhe lassen, damit sich die Entzündung nicht ausbreitet.",
+  "behandlung": "Meist ist keine Behandlung nötig. Hält es sich, kann eine Augenärztin es mit einem kleinen Schnitt öffnen.",
+  "arzt": [
+   "Keine Heilung nach etwa zwei Wochen",
+   "Fieber oder starke Schwellung des ganzen Lids",
+   "Sehstörung oder Schmerz bei Augenbewegung: sofort"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Was tun bei einem Gersten- oder Hagelkorn? – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/was-tun-bei-einem-gersten-oder-hagelkorn.html"
+   },
+   {
+    "titel": "Hagelkorn und Gerstenkorn – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/augenkrankheiten/erkrankungen-der-augenlider-und-tr%C3%A4nendr%C3%BCsen/hagelkorn-chalazion-und-gerstenkorn-hordeolum"
+   }
+  ]
+ },
+ {
+  "id": "bindehautentzuendung",
+  "name": "Bindehautentzündung",
+  "fachname": "Konjunktivitis",
+  "region": "Augen",
+  "ort": "Augenweiß und Lidinnenseite",
+  "art": "Entzündung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Rotes, tränendes Auge, das brennt oder juckt. Morgens können die Lider verklebt sein.",
+  "was_passiert": "Die dünne Haut über dem Augenweiß ist gereizt und stärker durchblutet. Formen durch Viren und Bakterien sind ansteckend und heilen meist von allein.",
+  "ursachen": [
+   {
+    "text": "Viren",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Bakterien",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Allergien",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Kühle oder warme Auflagen, künstliche Tränen",
+   "Hände oft waschen und eigenes Handtuch benutzen",
+   "Statt Kontaktlinsen eine Brille tragen"
+  ],
+  "vorbeugen": [
+   "Hände gründlich mit Seife waschen, besonders nach Berühren des Auges",
+   "Handtücher nicht teilen"
+  ],
+  "mythos": "Irrtum: Es braucht immer antibiotische Tropfen. Richtig ist: Sie wirken nur gegen Bakterien; oft heilt die Entzündung auch ohne sie.",
+  "behandlung": "Je nach Ursache reichen lindernde Mittel. Bei Bakterien sind antibiotische Tropfen möglich, bei Allergie Antihistaminika.",
+  "arzt": [
+   "Starke Augenschmerzen, Lichtscheu oder schlechteres Sehen: sofort",
+   "Rotes Auge bei Kontaktlinsenträgern",
+   "Neugeborene mit entzündetem Auge",
+   "Starke Kopfschmerzen, Übelkeit oder Erbrechen dazu: sofort"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Bindehautentzündung – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/bindehautentzuendung.html"
+   },
+   {
+    "titel": "Wie wird eine Bindehautentzündung behandelt? – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/wie-wird-eine-bindehautentzuendung-behandelt.html"
+   }
+  ]
+ },
+ {
+  "id": "trockenes-auge",
+  "name": "Trockenes Auge",
+  "fachname": "Keratokonjunktivitis sicca",
+  "region": "Augen",
+  "ort": "Augenoberfläche, meist beidseits",
+  "art": "Organ",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Brennen, Reizung und das Gefühl, etwas im Auge zu haben. Auch ein Druck hinter dem Auge ist möglich.",
+  "was_passiert": "Es werden zu wenig Tränen gebildet oder sie verdunsten zu schnell. Die Oberfläche des Auges trocknet aus und wird gereizt.",
+  "ursachen": [
+   {
+    "text": "Zu wenig Tränenflüssigkeit",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Zu schnelle Verdunstung der Tränen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Trockene, zugige Luft und Rauch verschlimmern es",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Künstliche Tränen benutzen",
+   "Trockene, zugige und verrauchte Räume meiden"
+  ],
+  "vorbeugen": [
+   "Zugluft, trockene Luft und Rauch meiden, um die Beschwerden zu verringern"
+  ],
+  "mythos": "Irrtum: Omega-3-Kapseln helfen sicher. Richtig ist: Die meisten Untersuchungen zeigen keine Besserung.",
+  "behandlung": "Hauptsächlich werden künstliche Tränen verwendet. Bei stärkerer Entzündung kommen Tropfen mit Ciclosporin infrage.",
+  "arzt": [
+   "Plötzliche Sehverschlechterung oder Sehverlust: sofort Augenklinik",
+   "Starke Schmerzen oder Lichtempfindlichkeit",
+   "Dauerhaft trockene Augen zusammen mit trockenem Mund"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Keratokonjunktivitis sicca – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/augenkrankheiten/erkrankungen-der-hornhaut/keratokonjunktivitis-sicca"
+   }
+  ]
+ },
+ {
+  "id": "hornhautabschuerfung",
+  "name": "Kratzer auf der Hornhaut",
+  "fachname": "Erosio corneae / Hornhautabschürfung",
+  "region": "Augen",
+  "ort": "Vorderfläche des Auges",
+  "art": "Verletzung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Plötzlicher Schmerz und starkes Fremdkörpergefühl. Das Auge tränt, ist rot und lichtempfindlich.",
+  "was_passiert": "Die oberste Schicht der Hornhaut ist verletzt. Sie enthält viele Nerven und schmerzt deshalb stark. Meist heilt sie in wenigen Tagen.",
+  "ursachen": [
+   {
+    "text": "Fremdkörper wie Staub oder Splitter",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Kontaktlinsen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Kratzer, zum Beispiel durch Fingernägel oder Zweige",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Nicht reiben",
+   "Lose Teilchen mit sauberem Wasser ausspülen",
+   "Kontaktlinsen weglassen, bis alles verheilt ist"
+  ],
+  "vorbeugen": [
+   "Schutzbrille tragen, wenn Splitter oder Staub fliegen können",
+   "Kontaktlinsen vorsichtig einsetzen und nicht damit schlafen",
+   "Beim Schminken am Auge vorsichtig sein"
+  ],
+  "mythos": null,
+  "behandlung": "Ein Fremdkörper wird entfernt. Meist wird eine antibiotische Salbe gegeben, um eine Infektion zu verhindern; gute Studien zum Nutzen fehlen.",
+  "arzt": [
+   "Verdacht auf Metall- oder Glassplitter im Auge: sofort",
+   "Chemikalie im Auge: sofort lange spülen und 112",
+   "Plötzliche Sehverschlechterung oder Sehverlust: sofort Augenklinik",
+   "Keine Besserung nach einem Tag"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Hornhautabschürfungen und Fremdkörper – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/verletzungen-und-vergiftung/augenverletzungen/hornhautabsch%C3%BCrfungen-und-fremdk%C3%B6rper-auf-der-hornhaut"
+   },
+   {
+    "titel": "Augenschmerzen – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/augenkrankheiten/symptome-von-augenkrankheiten/augenschmerzen"
+   }
+  ]
+ },
+ {
+  "id": "hornhautgeschwuer",
+  "name": "Hornhautgeschwür",
+  "fachname": "Hornhautulkus / infektiöse Keratitis",
+  "region": "Augen",
+  "ort": "Vorderfläche des Auges",
+  "art": "Entzündung",
+  "haeufigkeit": "selten",
+  "gefuehl": "Starker Augenschmerz, Rötung, Tränen und Lichtscheu. Das Sehen kann sich trüben.",
+  "was_passiert": "Keime, meist Bakterien, dringen in die Hornhaut ein und es entsteht eine offene Stelle. Ohne schnelle Behandlung drohen Narben und Sehverlust.",
+  "ursachen": [
+   {
+    "text": "Infektion, meist mit Bakterien",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Kontaktlinsen, besonders über Nacht oder schlecht gereinigt",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Kontaktlinsen sofort herausnehmen und Behälter zur Untersuchung mitnehmen",
+   "Noch am selben Tag zur Augenärztin oder Augenklinik"
+  ],
+  "vorbeugen": [
+   "Kontaktlinsen nicht über Nacht tragen",
+   "Vor dem Anfassen Hände waschen und mit sauberem Tuch trocknen",
+   "Linsen nie mit Leitungswasser reinigen und beim Schwimmen herausnehmen"
+  ],
+  "mythos": null,
+  "behandlung": "Es werden sofort und häufig Tropfen gegen den Erreger gegeben. In schweren Fällen kann eine Hornhautübertragung nötig sein.",
+  "arzt": [
+   "Verdacht auf ein Hornhautgeschwür ist ein Augennotfall: sofort in augenärztliche Behandlung",
+   "Schmerz und rotes Auge bei Kontaktlinsenträgern: am selben Tag",
+   "Weißer Fleck auf der Hornhaut: sofort",
+   "Plötzliche Sehverschlechterung oder Sehverlust: sofort Augenklinik"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Hornhautgeschwür – gesund.bund.de",
+    "url": "https://gesund.bund.de/en/hornhautgeschwuer"
+   },
+   {
+    "titel": "Hornhautulkus – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/profi/augenkrankheiten/hornhauterkrankungen/hornhautulkus"
+   },
+   {
+    "titel": "Kontaktlinsen – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/profi/augenkrankheiten/refraktionsfehler/kontaktlinsen"
+   }
+  ]
+ },
+ {
+  "id": "uveitis",
+  "name": "Entzündung im Augeninneren",
+  "fachname": "Uveitis (z. B. Regenbogenhautentzündung)",
+  "region": "Augen",
+  "ort": "Augeninneres, um die Iris",
+  "art": "Entzündung",
+  "haeufigkeit": "selten",
+  "gefuehl": "Schmerzendes, rotes und lichtempfindliches Auge. Das Sehen kann verschwommen sein.",
+  "was_passiert": "Die mittlere Augenhaut ist entzündet, oft die Regenbogenhaut. Ohne Behandlung können Verklebungen, Grauer oder Grüner Star entstehen.",
+  "ursachen": [
+   {
+    "text": "Autoimmunerkrankungen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Infektionen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Augenverletzung",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Bei etwa der Hälfte bleibt die Ursache unklar",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Rasch augenärztlich untersuchen lassen, keine alten Tropfen selbst anwenden"
+  ],
+  "vorbeugen": [
+   "In den geprüften Quellen fand sich keine belegte Maßnahme, die dieser Beschwerde sicher vorbeugt."
+  ],
+  "mythos": null,
+  "behandlung": "Üblich sind kortisonhaltige Augentropfen und Tropfen, die die Pupille weiten. Bei Infektionen wird der Erreger behandelt.",
+  "arzt": [
+   "Rotes, schmerzendes und lichtscheues Auge: am selben Tag",
+   "Plötzliche Sehverschlechterung oder Sehverlust: sofort Augenklinik",
+   "Wiederkehrende Augenentzündung mit Rücken- oder Gelenkschmerzen"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Uveitis – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/augenkrankheiten/uveitis-und-%C3%A4hnliche-erkrankungen/uveitis"
+   },
+   {
+    "titel": "Uveitis (111 Wales) – NHS",
+    "url": "https://111.wales.nhs.uk/encyclopaedia/u/article/uveitis/"
+   }
+  ]
+ },
+ {
+  "id": "skleritis",
+  "name": "Entzündung der Lederhaut",
+  "fachname": "Skleritis",
+  "region": "Augen",
+  "ort": "Augenweiß, tief im Auge",
+  "art": "Entzündung",
+  "haeufigkeit": "selten",
+  "gefuehl": "Tiefer, bohrender und oft sehr starker Augenschmerz. Das Augenweiß ist rot bis violett verfärbt.",
+  "was_passiert": "Die feste weiße Hülle des Auges ist entzündet. Sie kann dabei dünner werden, was die Sehkraft bedroht.",
+  "ursachen": [
+   {
+    "text": "Häufig zusammen mit Autoimmunerkrankungen wie rheumatoider Arthritis",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Seltener eine Infektion",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Rasch augenärztlich untersuchen lassen"
+  ],
+  "vorbeugen": [
+   "In den geprüften Quellen fand sich keine belegte Maßnahme, die dieser Beschwerde sicher vorbeugt."
+  ],
+  "mythos": null,
+  "behandlung": "Leichte Fälle werden mit entzündungshemmenden Tabletten behandelt, sonst mit Kortison oder Mitteln, die das Immunsystem dämpfen.",
+  "arzt": [
+   "Bohrender Augenschmerz mit rotem Auge: am selben Tag",
+   "Plötzliche Sehverschlechterung oder Sehverlust: sofort Augenklinik"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Skleritis – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/augenkrankheiten/erkrankungen-der-bindehaut-und-sklera/skleritis"
+   },
+   {
+    "titel": "Skleritis (Kurzinformation) – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/kurzinformationen-augenkrankheiten/erkrankungen-der-bindehaut-und-sklera/skleritis"
+   }
+  ]
+ },
+ {
+  "id": "sehnerventzuendung",
+  "name": "Sehnerv-Entzündung",
+  "fachname": "Optikusneuritis",
+  "region": "Augen",
+  "ort": "Hinter dem Auge, meist einseitig",
+  "art": "Nerv",
+  "haeufigkeit": "selten",
+  "gefuehl": "Leichter Schmerz hinter dem Auge, der beim Bewegen der Augen zunimmt. Gleichzeitig sieht man schlechter und Farben wirken blass.",
+  "was_passiert": "Der Sehnerv ist entzündet und leitet Bilder schlechter weiter. Häufig ist das ein Zeichen einer multiplen Sklerose. In typischen Fällen bessert sich das Sehen in zwei bis drei Monaten deutlich.",
+  "ursachen": [
+   {
+    "text": "Häufig multiple Sklerose",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Seltener andere Autoimmunkrankheiten oder Infektionen",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Rasch augenärztlich oder neurologisch untersuchen lassen"
+  ],
+  "vorbeugen": [
+   "In den geprüften Quellen fand sich keine belegte Maßnahme, die dieser Beschwerde sicher vorbeugt."
+  ],
+  "mythos": null,
+  "behandlung": "Ein MRT hilft bei der Suche nach der Ursache. Hoch dosiertes Kortison kann die Erholung beschleunigen, verbessert das Sehen langfristig aber nicht sicher.",
+  "arzt": [
+   "Schlechteres Sehen mit Schmerz bei Augenbewegung: am selben Tag",
+   "Taubheit, Lähmung oder Gangstörung dazu",
+   "Plötzliche Sehverschlechterung oder Sehverlust: sofort Augenklinik"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Optikusneuritis – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/augenkrankheiten/erkrankungen-des-sehnervs/optikusneuritis"
+   },
+   {
+    "titel": "Optikusneuritis (Profi-Ausgabe) – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/profi/augenkrankheiten/krankheiten-des-sehnervs/optikusneuritis"
+   }
+  ]
+ },
+ {
+  "id": "mittelohrentzuendung",
+  "name": "Mittelohrentzündung",
+  "fachname": "Akute Otitis media",
+  "region": "Ohren",
+  "ort": "Hinter dem Trommelfell",
+  "art": "Entzündung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Starke, oft pochende Ohrenschmerzen, häufig mit Fieber und schlechterem Hören. Kleine Kinder sind unruhig und fassen sich ans Ohr.",
+  "was_passiert": "Bei einer Erkältung schwillt die Verbindung zwischen Rachen und Mittelohr zu. Flüssigkeit staut sich und drückt auf das Trommelfell. Meist wird es nach zwei bis drei Tagen besser.",
+  "ursachen": [
+   {
+    "text": "Viren oder Bakterien, meist bei einer Erkältung",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Passivrauchen erhöht das Risiko bei Kindern",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Geeignete Schmerzmittel nach Beratung nehmen",
+   "Ruhe und Beobachtung in den ersten Tagen",
+   "Abschwellendes Nasenspray nur kurz; ein Nutzen für die Heilung ist nicht belegt"
+  ],
+  "vorbeugen": [
+   "Rauchfreie Umgebung für Kinder",
+   "Empfohlene Impfungen, vor allem gegen Pneumokokken",
+   "Schnuller seltener geben und Kinder nicht mit der Flasche einschlafen lassen"
+  ],
+  "mythos": "Irrtum: Jede Mittelohrentzündung braucht ein Antibiotikum. Richtig ist: Die meisten heilen ohne, Antibiotika sind nur in bestimmten Fällen nötig.",
+  "behandlung": "Meist werden nur Schmerzen und Fieber behandelt. Antibiotika gibt es zum Beispiel bei eitrigem Ausfluss oder schwerem Verlauf.",
+  "arzt": [
+   "Schwellung oder Rötung hinter dem Ohr: sofort",
+   "Steifer Nacken, Benommenheit oder Gesichtslähmung: 112",
+   "Kleine Säuglinge, hohes Fieber oder keine Besserung nach 2 bis 3 Tagen",
+   "Ausfluss aus dem Ohr"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Mittelohrentzündung – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/mittelohrentzuendung.html"
+   },
+   {
+    "titel": "Wie kann man einer Mittelohrentzündung vorbeugen? – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/wie-kann-man-einer-mittelohrentzuendung-vorbeugen.html"
+   },
+   {
+    "titel": "Akute Mittelohrentzündung – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/hals-nasen-und-ohrenerkrankungen/erkrankungen-des-mittelohrs/akute-mittelohrentz%C3%BCndung"
+   }
+  ]
+ },
+ {
+  "id": "gehoergangsentzuendung",
+  "name": "Gehörgangsentzündung",
+  "fachname": "Otitis externa",
+  "region": "Ohren",
+  "ort": "Äußerer Gehörgang",
+  "art": "Entzündung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Jucken und Schmerz im Ohr. Es tut besonders weh, wenn man am Ohr zieht oder drückt.",
+  "was_passiert": "Die Haut im Gehörgang ist verletzt oder aufgeweicht. Keime, meist Bakterien, können eindringen und sie entzünden.",
+  "ursachen": [
+   {
+    "text": "Meist Bakterien",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Häufig Wasser im Ohr, etwa beim Schwimmen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Verletzung durch Wattestäbchen oder andere Gegenstände",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Ohr trocken halten",
+   "Nichts in den Gehörgang stecken",
+   "Bei Bedarf Schmerzmittel nehmen"
+  ],
+  "vorbeugen": [
+   "Keine Wattestäbchen oder Ohrreiniger benutzen",
+   "Nach dem Baden Wasser herauslaufen lassen, Kopf zur Seite neigen",
+   "Wer dazu neigt: Ohrstöpsel und In-Ear-Kopfhörer seltener tragen"
+  ],
+  "mythos": "Irrtum: Ohren muss man mit Wattestäbchen reinigen. Richtig ist: Das Ohr reinigt sich selbst; Stäbchen können die Haut verletzen.",
+  "behandlung": "Der Gehörgang wird gereinigt und mit verordneten Tropfen behandelt, die Antibiotika oder Kortison enthalten können.",
+  "arzt": [
+   "Starke oder zunehmende Schmerzen, Fieber",
+   "Entzündung bei Diabetes oder geschwächter Abwehr",
+   "Hörverlust oder Schwellung hinter dem Ohr"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Gehörgangsentzündung – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/gehoergangsentzuendung.html"
+   },
+   {
+    "titel": "Welche Ohrentropfen helfen bei akuter Gehörgangsentzündung? – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/welche-ohrentropfen-helfen-bei-akuter-gehoergangsentzuendung.html"
+   }
+  ]
+ },
+ {
+  "id": "ohrenschmalzpfropf",
+  "name": "Ohrenschmalz-Pfropf",
+  "fachname": "Cerumen obturans",
+  "region": "Ohren",
+  "ort": "Äußerer Gehörgang",
+  "art": "Sonstiges",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Das Ohr fühlt sich verstopft und dumpf an, manchmal schmerzt es. Nach dem Duschen wird es oft schlimmer.",
+  "was_passiert": "Ohrenschmalz sammelt sich und wird nicht mehr nach außen befördert. Kommt Wasser dazu, quillt der Pfropf auf und verschließt den Gehörgang.",
+  "ursachen": [
+   {
+    "text": "Gestörter Abtransport des Ohrenschmalzes",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Wattestäbchen schieben das Schmalz tiefer",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Nur bei gesundem Trommelfell: Ohrentropfen, Salzlösung oder Öl zum Aufweichen",
+   "Nicht mit Stäbchen oder spitzen Dingen stochern"
+  ],
+  "vorbeugen": [
+   "Auf Wattestäbchen im Gehörgang verzichten"
+  ],
+  "mythos": "Irrtum: Ohrenschmalz ist Schmutz. Richtig ist: Es schützt und reinigt den Gehörgang.",
+  "behandlung": "In der Praxis wird der Pfropf gespült, abgesaugt oder mit Instrumenten entfernt.",
+  "arzt": [
+   "Starke Schmerzen, Ausfluss oder Schwindel",
+   "Plötzlicher Hörverlust",
+   "Bekanntes Loch im Trommelfell: nicht selbst behandeln"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Ohrenschmalz-Pfropf – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/ohrenschmalz-pfropf.html"
+   },
+   {
+    "titel": "Was hilft, wenn sich Ohrenschmalz ansammelt? – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/was-hilft-wenn-sich-ohrenschmalz-ansammelt.html"
+   }
+  ]
+ },
+ {
+  "id": "barotrauma-ohr",
+  "name": "Druckschmerz beim Fliegen oder Tauchen",
+  "fachname": "Barotrauma des Ohrs",
+  "region": "Ohren",
+  "ort": "Mittelohr und Trommelfell",
+  "art": "Verletzung",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Druck und Schmerz im Ohr beim Landeanflug oder Abtauchen. Man hört vorübergehend dumpf.",
+  "was_passiert": "Der Druck außen ändert sich schneller als der im Mittelohr. Ist die Ohrtrompete verstopft, kann sich der Druck nicht ausgleichen und das Trommelfell wird gedehnt.",
+  "ursachen": [
+   {
+    "text": "Schneller Druckwechsel bei Flug oder Tauchen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Erkältung oder Allergie verstopft die Ohrtrompete",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Schlucken, gähnen oder Kaugummi kauen",
+   "Nase zuhalten und sanft dagegen ausatmen",
+   "Beim Tauchen bei Schmerz nicht tiefer gehen"
+  ],
+  "vorbeugen": [
+   "Abschwellendes Nasenspray vor Start oder Sinkflug kann helfen",
+   "Beim Tauchen keine Ohrstöpsel verwenden",
+   "Mit verstopfter Nase möglichst nicht tauchen oder fliegen"
+  ],
+  "mythos": null,
+  "behandlung": "Meist klingt es von selbst ab. Bei Riss oder Innenohrschaden behandelt eine HNO-Praxis, selten ist ein Eingriff nötig.",
+  "arzt": [
+   "Starker Schwindel oder Hörverlust beim Tauchen: sofort",
+   "Blut oder Flüssigkeit aus dem Ohr",
+   "Beschwerden, die nach einigen Tagen nicht weg sind"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Barotrauma des Ohrs – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/hals-nasen-und-ohrenerkrankungen/erkrankungen-des-mittelohrs/barotrauma-des-ohrs"
+   },
+   {
+    "titel": "Barotrauma – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/verletzungen-und-vergiftung/tauchverletzungen-und-verletzungen-durch-druckluft/barotrauma"
+   }
+  ]
+ },
+ {
+  "id": "trommelfellriss",
+  "name": "Riss im Trommelfell",
+  "fachname": "Trommelfellperforation",
+  "region": "Ohren",
+  "ort": "Trommelfell",
+  "art": "Verletzung",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Plötzlicher starker Ohrenschmerz, manchmal mit etwas Blut. Danach hört man schlechter oder hat Ohrgeräusche.",
+  "was_passiert": "Das dünne Trommelfell hat ein Loch. Bei einer Mittelohrentzündung lässt der Schmerz nach dem Riss oft nach, weil Eiter abfließt. Viele kleine Löcher heilen von selbst.",
+  "ursachen": [
+   {
+    "text": "Mittelohrentzündung",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Gegenstände im Ohr, etwa Wattestäbchen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Ohrfeige, Knall oder starker Druckwechsel",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Ohr trocken halten, nicht schwimmen",
+   "Keine Tropfen ohne ärztlichen Rat"
+  ],
+  "vorbeugen": [
+   "Keine Gegenstände ins Ohr stecken",
+   "Beim Fliegen und Tauchen auf Druckausgleich achten"
+  ],
+  "mythos": null,
+  "behandlung": "Oft genügen Abwarten und Trockenhalten. Heilt das Loch nach etwa zwei Monaten nicht, kann es operiert werden.",
+  "arzt": [
+   "Drehschwindel, starker Hörverlust oder Gesichtslähmung: sofort",
+   "Blut aus dem Ohr nach Kopfverletzung: 112",
+   "Eitriger Ausfluss oder Fieber"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Trommelfellperforation – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/hals-nasen-und-ohrenerkrankungen/erkrankungen-des-mittelohrs/trommelfellperforation"
+   },
+   {
+    "titel": "Traumatische Trommelfellperforation – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/profi/hals-nasen-ohren-krankheiten/mittelohr-und-trommelfellerkrankungen/traumatische-trommelfellperforation"
+   }
+  ]
+ },
+ {
+  "id": "mastoiditis",
+  "name": "Entzündung des Knochens hinter dem Ohr",
+  "fachname": "Mastoiditis",
+  "region": "Ohren",
+  "ort": "Knochen hinter dem Ohr",
+  "art": "Knochen",
+  "haeufigkeit": "selten",
+  "gefuehl": "Pochender Schmerz hinter dem Ohr mit Rötung und Schwellung. Meist besteht Fieber.",
+  "was_passiert": "Eine Mittelohrentzündung greift auf den Warzenfortsatz über. Der Knochen kann dabei zerstört werden. Unbehandelt drohen Taubheit, Blutvergiftung oder Hirnhautentzündung.",
+  "ursachen": [
+   {
+    "text": "Nicht ausgeheilte Mittelohrentzündung, meist durch Bakterien",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Sofort ärztlich untersuchen lassen, nicht selbst behandeln"
+  ],
+  "vorbeugen": [
+   "Mittelohrentzündungen beobachten und bei fehlender Besserung ärztlich behandeln lassen"
+  ],
+  "mythos": null,
+  "behandlung": "Im Krankenhaus werden Antibiotika über die Vene gegeben. Bei einem Eiterherd wird operiert.",
+  "arzt": [
+   "Schwellung hinter dem Ohr oder abstehendes Ohr: sofort in die Klinik",
+   "Fieber mit steifem Nacken oder Benommenheit: 112"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Mastoiditis – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/hals-nasen-und-ohrenerkrankungen/erkrankungen-des-mittelohrs/mastoiditis"
+   }
+  ]
+ },
+ {
+  "id": "karies-pulpitis",
+  "name": "Zahnschmerz durch Karies und Zahnmarkentzündung",
+  "fachname": "Karies / Pulpitis",
+  "region": "Zähne und Kiefer",
+  "ort": "Einzelner Zahn",
+  "art": "Entzündung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Anfangs kurzer Schmerz bei Kaltem oder Süßem. Ist das Zahnmark stark entzündet, schmerzt der Zahn von allein und länger, oft bei Hitze.",
+  "was_passiert": "Säuren aus Bakterien lösen den Zahn auf. Erreicht das Loch das Innere, entzündet sich das Zahnmark mit seinem Nerv. Anfangs kann es sich erholen, später stirbt es ab.",
+  "ursachen": [
+   {
+    "text": "Bakterienbelag zusammen mit häufigem Zucker",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Seltener Verletzung oder umfangreiche Zahnbehandlung",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Bald einen Zahnarzttermin machen",
+   "Bis dahin sehr Heißes, Kaltes und Süßes meiden",
+   "Bei Bedarf ein geeignetes Schmerzmittel nehmen"
+  ],
+  "vorbeugen": [
+   "Mindestens zweimal täglich mit fluoridhaltiger Zahnpasta putzen",
+   "Zuckerhaltiges selten essen und trinken",
+   "Regelmäßig zur Kontrolle gehen"
+  ],
+  "mythos": "Irrtum: Wenn der Schmerz aufhört, ist der Zahn wieder gesund. Richtig ist: Das Zahnmark kann abgestorben sein und sich weiter entzünden.",
+  "behandlung": "Kleine Löcher werden gefüllt. Ist das Zahnmark nicht mehr zu retten, folgt eine Wurzelkanalbehandlung oder der Zahn wird gezogen.",
+  "arzt": [
+   "Schmerz von allein, nachts oder über Minuten",
+   "Geschwollene Wange oder Fieber: am selben Tag",
+   "Schwellung zum Auge oder Hals, Atem- oder Schluckprobleme: 112"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Karies – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/karies.html"
+   },
+   {
+    "titel": "Caries – gesund.bund.de",
+    "url": "https://gesund.bund.de/en/karies"
+   },
+   {
+    "titel": "Pulpitis – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/profi/zahn-mund-kieferkrankheiten/h%C3%A4ufige-erkrankungen-der-z%C3%A4hne-und-des-zahnhalteapparats/pulpitis"
+   },
+   {
+    "titel": "Zahnschmerzen – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/mund-und-zahnerkrankungen/symptome-oraler-und-dentaler-st%C3%B6rungen/zahnschmerzen"
+   }
+  ]
+ },
+ {
+  "id": "zahnabszess",
+  "name": "Eiter am Zahn",
+  "fachname": "Zahnabszess",
+  "region": "Zähne und Kiefer",
+  "ort": "Zahnwurzel und Zahnfleisch",
+  "art": "Entzündung",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Anhaltender, starker Zahnschmerz, der beim Kauen zunimmt. Zahnfleisch oder Wange können anschwellen, manchmal mit Fieber.",
+  "was_passiert": "Bakterien haben sich bis an die Zahnwurzel ausgebreitet und dort sammelt sich Eiter. Unbehandelt kann sich die Infektion in Kiefer oder Nebenhöhlen ausbreiten, selten bis ins Gehirn.",
+  "ursachen": [
+   {
+    "text": "Tiefe Karies mit abgestorbenem Zahnmark",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Entzündete Zahnfleischtasche",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Am selben Tag zahnärztliche Hilfe suchen, auch Notdienst",
+   "Nicht selbst aufstechen"
+  ],
+  "vorbeugen": [
+   "Karies früh behandeln lassen",
+   "Zähne mit fluoridhaltiger Zahnpasta putzen und wenig Zucker essen"
+  ],
+  "mythos": "Irrtum: Antibiotika allein lösen das Problem. Richtig ist: Der Eiter muss abfließen und der Zahn behandelt werden.",
+  "behandlung": "Der Eiter wird abgeleitet und der Zahn wurzelbehandelt oder gezogen. Antibiotika kommen je nach Ausbreitung dazu.",
+  "arzt": [
+   "Fieber oder zunehmende Schwellung: sofort",
+   "Schwellung zum Auge oder Hals, Atem- oder Schluckprobleme: 112",
+   "Mund lässt sich kaum öffnen"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Zahnabszess – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/kurzinformationen-mund-und-zahnerkrankungen/zahnerkrankungen/zahnabszess"
+   },
+   {
+    "titel": "Zahnschmerzen – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/mund-und-zahnerkrankungen/symptome-oraler-und-dentaler-st%C3%B6rungen/zahnschmerzen"
+   },
+   {
+    "titel": "Karies – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/karies.html"
+   }
+  ]
+ },
+ {
+  "id": "parodontitis",
+  "name": "Zahnfleischentzündung und Parodontitis",
+  "fachname": "Gingivitis / Parodontitis",
+  "region": "Zähne und Kiefer",
+  "ort": "Zahnfleisch und Zahnhalt",
+  "art": "Entzündung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Rotes, geschwollenes Zahnfleisch, das beim Putzen blutet. Parodontitis tut oft lange nicht weh; später schmerzt das Kauen und Zähne wackeln.",
+  "was_passiert": "Bakterienbelag entzündet das Zahnfleisch. Bleibt das bestehen, bilden sich Taschen und der Knochen, der den Zahn hält, wird abgebaut.",
+  "ursachen": [
+   {
+    "text": "Bakterienbelag an den Zähnen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Rauchen, Diabetes und Schwangerschaft gehen häufiger mit Zahnfleischentzündungen einher",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Zähne gründlich, aber sanft putzen, auch wenn es etwas blutet",
+   "Zahnzwischenräume vorsichtig reinigen"
+  ],
+  "vorbeugen": [
+   "Täglich gründlich Zähne putzen",
+   "Zahnseide oder Zwischenraumbürsten können Entzündungen vorbeugen",
+   "Regelmäßige zahnärztliche Kontrolle",
+   "Nicht rauchen und Diabetes gut einstellen lassen"
+  ],
+  "mythos": "Irrtum: Blutet das Zahnfleisch, sollte man dort nicht putzen. Richtig ist: Belag verursacht die Entzündung und muss weg.",
+  "behandlung": "Beläge werden über und unter dem Zahnfleischrand entfernt. Danach folgen regelmäßige Kontrollen, in schweren Fällen ein Eingriff.",
+  "arzt": [
+   "Zahnfleischbluten über mehrere Tage",
+   "Lockere Zähne, Eiter oder Mundgeruch",
+   "Schwellung zum Auge oder Hals, Atem- oder Schluckprobleme: 112"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Zahnfleischentzündung und Parodontitis – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/zahnfleischentzuendung-und-parodontitis.html"
+   },
+   {
+    "titel": "Gingivitis and periodontitis – gesund.bund.de",
+    "url": "https://gesund.bund.de/en/zahnfleischentzuendung-parodontitis"
+   },
+   {
+    "titel": "Preventive dental care and oral hygiene – gesund.bund.de",
+    "url": "https://gesund.bund.de/en/zahnvorsorge-mundhygiene"
+   }
+  ]
+ },
+ {
+  "id": "empfindliche-zahnhaelse",
+  "name": "Empfindliche Zähne",
+  "fachname": "Dentinüberempfindlichkeit",
+  "region": "Zähne und Kiefer",
+  "ort": "Freiliegende Zahnhälse",
+  "art": "Nerv",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Kurzer, scharfer Schmerz bei Kaltem, Heißem, Süßem oder Berührung. Er ist weg, sobald der Reiz aufhört.",
+  "was_passiert": "Das Zahnbein liegt frei, weil Zahnfleisch zurückgeht oder Schmelz fehlt. Durch feine Kanälchen gelangt der Reiz zum Nerv.",
+  "ursachen": [
+   {
+    "text": "Zurückgehendes Zahnfleisch, auch durch Parodontitis",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Zu starkes oder falsches Putzen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Säure aus Getränken, Essen oder dem Magen",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Weiche Bürste und wenig scheuernde Zahnpasta benutzen",
+   "Zahnpasta für empfindliche Zähne einige Wochen anwenden",
+   "Nach Saurem mit dem Putzen warten"
+  ],
+  "vorbeugen": [
+   "Mit wenig Druck und weicher Bürste putzen",
+   "Saure Getränke begrenzen",
+   "Zahnfleischentzündung behandeln lassen"
+  ],
+  "mythos": null,
+  "behandlung": "Zuerst wird prüfend eine Karies ausgeschlossen. Danach helfen Fluoridlack oder das Versiegeln freier Stellen.",
+  "arzt": [
+   "Schmerz hält länger als wenige Sekunden an",
+   "Schmerz nur an einem Zahn oder beim Zubeißen",
+   "Keine Besserung nach etwa vier Wochen"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Dentin hypersensitivity: Recent trends in management – PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3010026/"
+   },
+   {
+    "titel": "Dentin hypersensitivity: evidence-based overview – PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7409672/"
+   },
+   {
+    "titel": "Zahnfleischentzündung und Parodontitis – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/zahnfleischentzuendung-und-parodontitis.html"
+   }
+  ]
+ },
+ {
+  "id": "weisheitszahn",
+  "name": "Schmerz am Weisheitszahn",
+  "fachname": "Perikoronitis / Dentitio difficilis",
+  "region": "Zähne und Kiefer",
+  "ort": "Ganz hinten im Kiefer",
+  "art": "Entzündung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Dumpfer Dauerschmerz hinten im Kiefer, stärker beim Kauen. Das Zahnfleisch ist rot und dick, der Mund geht manchmal schlecht auf.",
+  "was_passiert": "Der Zahn ist nur teilweise durchgebrochen. Unter der Zahnfleischkappe sammeln sich Speisereste und Bakterien und lösen eine Entzündung aus.",
+  "ursachen": [
+   {
+    "text": "Teilweise durchgebrochener Weisheitszahn mit Entzündung der Zahnfleischkappe",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Mund mit Salzwasser spülen",
+   "Vorsichtig weiterputzen",
+   "Zahnarzttermin machen"
+  ],
+  "vorbeugen": [
+   "Bereich hinter den letzten Zähnen sauber halten",
+   "Weisheitszähne zahnärztlich kontrollieren lassen",
+   "Vorsorgliches Ziehen ist nicht für alle belegt"
+  ],
+  "mythos": "Irrtum: Weisheitszähne müssen immer raus. Richtig ist: Machen sie keine Probleme und sind keine absehbar, können sie oft bleiben.",
+  "behandlung": "Die Stelle wird gespült, bei Fieber oder Ausbreitung gibt es Antibiotika. Bei wiederkehrenden Entzündungen wird der Zahn meist gezogen.",
+  "arzt": [
+   "Fieber oder geschwollene Wange: am selben Tag",
+   "Mund geht kaum noch auf",
+   "Schwellung zum Auge oder Hals, Atem- oder Schluckprobleme: 112"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Weisheitszähne – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/weisheitszaehne.html"
+   },
+   {
+    "titel": "Weisheitszähne entfernen: Ja oder nein? – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/weisheitszaehne-entfernen-ja-oder-nein.html"
+   },
+   {
+    "titel": "Zahnschmerzen – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/mund-und-zahnerkrankungen/symptome-oraler-und-dentaler-st%C3%B6rungen/zahnschmerzen"
+   }
+  ]
+ },
+ {
+  "id": "trockene-alveole",
+  "name": "Schmerz nach dem Zahnziehen",
+  "fachname": "Alveolitis sicca (trockene Alveole)",
+  "region": "Zähne und Kiefer",
+  "ort": "Wunde des gezogenen Zahns",
+  "art": "Knochen",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Starker, pochender Schmerz, der einige Tage nach dem Zahnziehen beginnt. Oft kommen schlechter Geschmack und Mundgeruch dazu.",
+  "was_passiert": "Der Blutpfropf, der die Wunde schützt, fehlt oder löst sich zu früh. Der Knochen liegt frei und wird gereizt.",
+  "ursachen": [
+   {
+    "text": "Verlust des schützenden Blutpfropfs",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Rauchen erhöht das Risiko nach den meisten Studien deutlich",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Schwierige Zahnentfernung und schlechte Mundhygiene",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Zahnarztpraxis anrufen, die den Zahn gezogen hat",
+   "Nicht rauchen, bis die Wunde verheilt ist"
+  ],
+  "vorbeugen": [
+   "Vor und mindestens zwei Wochen nach dem Eingriff nicht rauchen",
+   "In den ersten 24 Stunden nicht kräftig spülen",
+   "Chlorhexidin kann das Risiko senken – nach Anweisung der Praxis"
+  ],
+  "mythos": null,
+  "behandlung": "Die Wunde wird gespült und mit einer schmerzstillenden Einlage versorgt. Dazu gibt es Schmerzmittel.",
+  "arzt": [
+   "Zunehmender Schmerz einige Tage nach dem Ziehen",
+   "Fieber, Eiter oder starke Schwellung",
+   "Blutung, die nicht aufhört"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Alveolar Osteitis – StatPearls, NCBI Bookshelf",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK582137/"
+   },
+   {
+    "titel": "Smoking as a Risk Factor for Dry Socket: Systematic Review – PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9317683/"
+   },
+   {
+    "titel": "Dry Socket, Prevention and Management – Frimley Health NHS",
+    "url": "https://guidelines.fhft.nhs.uk/OMFS_and_Orthodontics-Dry_Socket_Prevention_and_Management"
+   }
+  ]
+ },
+ {
+  "id": "cmd",
+  "name": "Kiefergelenk-Schmerz",
+  "fachname": "Craniomandibuläre Dysfunktion (CMD)",
+  "region": "Zähne und Kiefer",
+  "ort": "Kiefergelenk vor dem Ohr und Kaumuskeln",
+  "art": "Gelenk",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Schmerz am Kiefergelenk oder in den Kaumuskeln, oft beim Kauen. Der Kiefer kann knacken oder klemmen; Schmerz strahlt in Ohr oder Schläfe.",
+  "was_passiert": "Kaumuskeln sind überlastet oder das Kiefergelenk arbeitet nicht reibungslos. Meist wirken mehrere Dinge zusammen. Oft bessert es sich von selbst.",
+  "ursachen": [
+   {
+    "text": "Verspannte, überlastete Kaumuskeln",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Veränderungen im Kiefergelenk",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Stress und seelische Belastung",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Einige Tage weiche Kost",
+   "Zähne im Ruhezustand nicht aufeinanderpressen",
+   "Wärme oder kurz Kälte, sanfte Massage der Kaumuskeln",
+   "Kein Kaugummi, nicht an Nägeln kauen, nicht weit gähnen"
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den geprüften Quellen nicht belegt. Pressen und dauerndes Kaugummikauen zu lassen, gehört zur empfohlenen Selbsthilfe."
+  ],
+  "mythos": null,
+  "behandlung": "Üblich sind Beratung, Physiotherapie, Schmerzmittel und eine Kunststoffschiene. Operationen sind selten nötig.",
+  "arzt": [
+   "Mund lässt sich nicht mehr öffnen oder schließen",
+   "Essen und Trinken gehen kaum noch",
+   "Kieferschmerz mit Druck auf der Brust: 112",
+   "Kieferschmerz beim Kauen mit Sehstörung ab 50: sofort"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Temporomandibular disorder – NHS",
+    "url": "https://www.nhs.uk/conditions/temporomandibular-disorder-tmd/"
+   },
+   {
+    "titel": "Kiefergelenkerkrankungen (CMD) – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/mund-und-zahnerkrankungen/kiefergelenkerkrankungen/kiefergelenkerkrankungen-cmd"
+   },
+   {
+    "titel": "S2k-Leitlinie Okklusionsschienen bei craniomandibulären Dysfunktionen (2024) – AWMF",
+    "url": "https://register.awmf.org/assets/guidelines/083-051l_S2k_Okklusionsschienen-Behandlung-craniomandibulere-Dysfunktionen-praeprothetischen-Therapie_2024-07.pdf"
+   }
+  ]
+ },
+ {
+  "id": "zaehneknirschen",
+  "name": "Zähneknirschen und Pressen",
+  "fachname": "Bruxismus",
+  "region": "Zähne und Kiefer",
+  "ort": "Kaumuskeln, Zähne, Schläfen",
+  "art": "Muskel",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Müde oder schmerzende Kaumuskeln, oft morgens. Auch Kopfschmerz und empfindliche Zähne sind möglich.",
+  "was_passiert": "Die Kaumuskeln pressen oder reiben die Zähne aufeinander, meist unbemerkt im Schlaf. Das kann Zahnschmelz abschleifen und Muskeln überlasten.",
+  "ursachen": [
+   {
+    "text": "Stress und Angst",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Schlafstörungen, auch Atemaussetzer im Schlaf",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Alkohol, Koffein, Rauchen und manche Medikamente",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Tagsüber bewusst den Kiefer locker lassen",
+   "Entspannung und guter Schlafrhythmus",
+   "Auf Kaugummi und sehr Hartes verzichten"
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist nicht belegt; Entspannung, guter Schlaf sowie weniger Alkohol, Koffein und Nikotin werden empfohlen."
+  ],
+  "mythos": "Irrtum: Schiefe Zähne sind der Hauptgrund. Richtig ist: Die Zahnstellung spielt nach der Leitlinie nur eine Nebenrolle.",
+  "behandlung": "Eine Schiene schützt die Zähne in der Nacht, heilt das Knirschen aber nicht. Begleitend helfen Entspannung und das Bewusstmachen am Tag.",
+  "arzt": [
+   "Abgenutzte, gebrochene oder lockere Zähne",
+   "Anhaltende Schmerzen in Kiefer, Gesicht oder Ohr",
+   "Lautes Schnarchen mit Atempausen"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "S3-Leitlinie Diagnostik und Behandlung von Bruxismus (2026) – AWMF",
+    "url": "https://register.awmf.org/assets/guidelines/083-027l_S3_Diagnostik-Behandlung-Bruxismus_2026-05_1.pdf"
+   },
+   {
+    "titel": "Teeth grinding (bruxism) – NHS",
+    "url": "https://www.nhs.uk/symptoms/teeth-grinding/"
+   },
+   {
+    "titel": "Zähneknirschen – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/mund-und-zahnerkrankungen/symptome-oraler-und-dentaler-st%C3%B6rungen/z%C3%A4hneknirschen"
+   }
+  ]
+ },
+ {
+  "id": "aphthen",
+  "name": "Aphthen",
+  "fachname": "Aphthöse Stomatitis",
+  "region": "Mund",
+  "ort": "Wangeninnenseite, Lippe, Zunge",
+  "art": "Haut",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Kleine, brennende wunde Stelle im Mund. Essen und Sprechen können wehtun.",
+  "was_passiert": "Ein kleines Stück Mundschleimhaut ist entzündet und offen. Nach einigen Tagen lässt der Schmerz nach, nach etwa einer Woche ist die Stelle meist weg.",
+  "ursachen": [
+   {
+    "text": "Die genaue Ursache ist nicht geklärt; eine Veranlagung wird vermutet",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Kleine Verletzungen im Mund, Stress oder hormonelle Schwankungen als Auslöser",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Eisen- oder Vitamin-B-Mangel",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Scharfes, Saures und Hartes meiden",
+   "Betäubende oder schützende Mittel aus der Apotheke können lindern"
+  ],
+  "vorbeugen": [
+   "Sicher verhindern lassen sich Aphthen derzeit nicht",
+   "Wer empfindlich reagiert, kann eine Zahnpasta ohne Natriumlaurylsulfat ausprobieren"
+  ],
+  "mythos": null,
+  "behandlung": "Meist ist keine Behandlung nötig. Bei starken oder häufigen Aphthen gibt es entzündungshemmende Mittel zum Auftragen.",
+  "arzt": [
+   "Stelle heilt nach zwei Wochen nicht ab",
+   "Sehr große, viele oder ständig wiederkehrende Aphthen",
+   "Fieber, Bauchbeschwerden oder wunde Stellen auch im Genitalbereich"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Aphthen – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/aphthen.html"
+   },
+   {
+    "titel": "Canker sores – gesund.bund.de",
+    "url": "https://gesund.bund.de/en/aphthen"
+   },
+   {
+    "titel": "Rezidivierende Stomatitis aphthosa – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/mund-und-zahnerkrankungen/symptome-oraler-und-dentaler-st%C3%B6rungen/rezidivierende-stomatitis-aphthosa"
+   },
+   {
+    "titel": "Was tun bei Aphthen? – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/was-tun-bei-aphthen.html"
+   }
+  ]
+ },
+ {
+  "id": "zungenbrennen",
+  "name": "Zungenbrennen",
+  "fachname": "Burning-Mouth-Syndrom",
+  "region": "Mund",
+  "ort": "Zunge, auch Gaumen und Lippen",
+  "art": "Nerv",
+  "haeufigkeit": "selten",
+  "gefuehl": "Brennender Schmerz im Mund, täglich und über Monate. Im Mund ist dabei nichts Auffälliges zu sehen.",
+  "was_passiert": "Eine sichtbare Schädigung findet sich nicht. Bevor man von diesem Syndrom spricht, müssen andere Gründe wie Mangel an Vitaminen oder Eisen, Diabetes oder ein Pilz ausgeschlossen sein.",
+  "ursachen": [
+   {
+    "text": "Die Ursache des eigentlichen Syndroms ist unbekannt",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Ähnliches Brennen kommt bei Vitamin-B12- oder Eisenmangel, Diabetes, Pilzbefall und Allergien vor",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Kalte Getränke, Eiswürfel oder zuckerfreier Kaugummi",
+   "Tabak, Alkohol, Scharfes und Saures meiden"
+  ],
+  "vorbeugen": [
+   "In den geprüften Quellen fand sich keine belegte Maßnahme, die dieser Beschwerde sicher vorbeugt."
+  ],
+  "mythos": null,
+  "behandlung": "Zuerst werden Mängel und Krankheiten gesucht und behandelt. Bleibt das Brennen, werden die Beschwerden gelindert; das ist oft schwierig.",
+  "arzt": [
+   "Brennen über mehr als zwei Wochen",
+   "Weiße, rote oder offene Stellen, die nicht heilen",
+   "Müdigkeit und Blässe dazu"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Burning-Mouth-Syndrom – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/profi/zahn-mund-kieferkrankheiten/lippen-und-zungenerkrankungen/burning-mouth-syndrom"
+   }
+  ]
+ },
+ {
+  "id": "rachenentzuendung",
+  "name": "Halsschmerzen",
+  "fachname": "Akute Pharyngitis",
+  "region": "Hals",
+  "ort": "Rachen",
+  "art": "Entzündung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Kratzen, Brennen und Schmerz im Hals, vor allem beim Schlucken. Oft kommen Schnupfen und Husten dazu.",
+  "was_passiert": "Krankheitserreger, meist Erkältungsviren, entzünden die Rachenschleimhaut. Sie schwillt an und wird empfindlich. Oft ist es nach etwa einer Woche vorbei.",
+  "ursachen": [
+   {
+    "text": "Meist Viren, zum Beispiel bei einer Erkältung",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Seltener Bakterien wie Streptokokken",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Lutschbonbons, warme Getränke oder ein Halswickel können guttun",
+   "Gurgeln mit Salzwasser ist möglich, die Wirkung ist aber umstritten",
+   "Bei Bedarf Schmerzmittel nehmen"
+  ],
+  "vorbeugen": [
+   "Regelmäßig gründlich Hände mit Seife waschen",
+   "Abstand zu ansteckend Erkrankten halten"
+  ],
+  "mythos": "Irrtum: Antibiotika machen schnell gesund. Richtig ist: Gegen Viren wirken sie gar nicht, und selbst sonst verkürzen sie Halsschmerzen im Schnitt nur um einen halben bis einen Tag.",
+  "behandlung": "Meist genügt Linderung. Bei Verdacht auf Streptokokken wird ein Abstrich gemacht und eventuell ein Antibiotikum verordnet.",
+  "arzt": [
+   "Atemnot, Speichelfluss oder pfeifendes Einatmen: 112",
+   "Starker einseitiger Schmerz oder Mund geht kaum auf: sofort",
+   "Hohes Fieber, Hautausschlag oder keine Besserung nach einer Woche"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Verschwinden Halsschmerzen schneller durch Antibiotika? – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/verschwinden-halsschmerzen-schneller-durch-antibiotika.html"
+   },
+   {
+    "titel": "Schnupfen, Husten und Halsschmerzen lindern – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/schnupfen-husten-und-halsschmerzen-lindern.html"
+   },
+   {
+    "titel": "Rachenentzündung – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/hals-nasen-und-ohrenerkrankungen/erkrankungen-von-mund-und-rachen/rachenentz%C3%BCndung"
+   },
+   {
+    "titel": "Scharlach – infektionsschutz.de",
+    "url": "https://infektionsschutz.de/erregersteckbriefe/scharlach"
+   }
+  ]
+ },
+ {
+  "id": "mandelentzuendung",
+  "name": "Mandelentzündung",
+  "fachname": "Akute Tonsillitis",
+  "region": "Hals",
+  "ort": "Gaumenmandeln",
+  "art": "Entzündung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Starke Halsschmerzen und Schluckbeschwerden mit Fieber. Die Mandeln sind rot, dick und können gelblich belegt sein.",
+  "was_passiert": "Viren oder Bakterien entzünden die Gaumenmandeln. Meist klingt das in ein bis zwei Wochen ab. Gelegentlich bildet sich daneben Eiter.",
+  "ursachen": [
+   {
+    "text": "Viren",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Bakterien, vor allem Streptokokken",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Ausruhen, viel trinken, weiche Kost",
+   "Schmerz- und fiebersenkende Mittel nach Beratung"
+  ],
+  "vorbeugen": [
+   "Hände waschen und Abstand zu Erkrankten halten, da die Erreger über Tröpfchen übertragen werden",
+   "Bei sehr häufigen Entzündungen kann eine Mandeloperation weitere verhindern"
+  ],
+  "mythos": "Irrtum: Belag auf den Mandeln heißt immer Antibiotikum. Richtig ist: Auch Viren machen Beläge; Antibiotika helfen nur gegen Bakterien.",
+  "behandlung": "Meist werden Schmerzen und Fieber behandelt, bei Bakterien auch mit Antibiotika. Bei sehr häufigen Entzündungen kann eine Mandeloperation erwogen werden.",
+  "arzt": [
+   "Atemnot, Speichelfluss oder pfeifendes Einatmen: 112",
+   "Einseitig starker Schmerz, kloßige Sprache oder Kieferklemme: sofort",
+   "Trinken geht nicht mehr",
+   "Fieber über mehrere Tage oder Hautausschlag"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Mandelentzündung – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/mandelentzuendung.html"
+   },
+   {
+    "titel": "Tonsillitis – gesund.bund.de",
+    "url": "https://gesund.bund.de/en/mandelentzuendung"
+   },
+   {
+    "titel": "Scharlach – infektionsschutz.de",
+    "url": "https://infektionsschutz.de/erregersteckbriefe/scharlach"
+   }
+  ]
+ },
+ {
+  "id": "peritonsillarabszess",
+  "name": "Eiter neben der Mandel",
+  "fachname": "Peritonsillarabszess",
+  "region": "Hals",
+  "ort": "Neben einer Gaumenmandel, meist einseitig",
+  "art": "Entzündung",
+  "haeufigkeit": "selten",
+  "gefuehl": "Sehr starker, meist einseitiger Halsschmerz mit hohem Fieber. Der Mund geht schlecht auf und die Sprache klingt kloßig.",
+  "was_passiert": "Nach einer Mandelentzündung sammelt sich Eiter im Gewebe neben der Mandel. Die Schwellung drückt in den Rachen und kann sich ausbreiten.",
+  "ursachen": [
+   {
+    "text": "Ausbreitung einer Mandelentzündung mit Bakterien",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Sofort in eine HNO-Praxis oder Klinik"
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist nicht belegt. Bei Rückfällen kann das Entfernen der Mandeln weitere Abszesse verhindern."
+  ],
+  "mythos": null,
+  "behandlung": "Der Eiter wird mit einer Nadel oder einem kleinen Schnitt entleert, dazu gibt es Antibiotika. Bei Rückfällen können die Mandeln entfernt werden.",
+  "arzt": [
+   "Einseitiger Halsschmerz mit Kieferklemme: sofort",
+   "Atemnot, Speichelfluss oder pfeifendes Einatmen: 112",
+   "Schwellung am Hals oder Schüttelfrost"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Peritonsillitis und Tonsillarabszess – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/hals-nasen-und-ohrenerkrankungen/erkrankungen-von-mund-und-rachen/peritonsillitis-und-tonsillarabszess"
+   },
+   {
+    "titel": "Tonsillitis – gesund.bund.de",
+    "url": "https://gesund.bund.de/en/mandelentzuendung"
+   }
+  ]
+ },
+ {
+  "id": "pfeiffersches-druesenfieber",
+  "name": "Pfeiffersches Drüsenfieber",
+  "fachname": "Infektiöse Mononukleose",
+  "region": "Hals",
+  "ort": "Rachen und Halslymphknoten",
+  "art": "Entzündung",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Starke Halsschmerzen, geschwollene Lymphknoten und große Müdigkeit. Fieber ist häufig.",
+  "was_passiert": "Das Epstein-Barr-Virus befällt Rachen und Abwehrzellen. Lymphknoten und bei etwa der Hälfte auch die Milz schwellen an. Eine große Milz kann bei Stößen reißen.",
+  "ursachen": [
+   {
+    "text": "Ansteckung mit dem Epstein-Barr-Virus, meist über Speichel",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Schonen und viel trinken",
+   "Vier bis sechs Wochen keinen Sport",
+   "Schmerzmittel nach Beratung"
+  ],
+  "vorbeugen": [
+   "Belegt ist nur der Übertragungsweg: Wer Speichelkontakt mit Erkrankten meidet, verringert die Ansteckung. Eine Vorbeugung mit Medikamenten nennen die Quellen nicht."
+  ],
+  "mythos": null,
+  "behandlung": "Ein Mittel gegen das Virus gibt es nicht. Behandelt werden Schmerzen und Fieber, bei bedrohlicher Schwellung mit Kortison.",
+  "arzt": [
+   "Plötzlicher Schmerz im linken Oberbauch: 112",
+   "Atemnot, Speichelfluss oder pfeifendes Einatmen: 112",
+   "Müdigkeit oder Fieber über mehrere Wochen"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Glandular fever (mononucleosis) – gesund.bund.de",
+    "url": "https://gesund.bund.de/en/pfeiffersches-druesenfieber"
+   },
+   {
+    "titel": "Infektiöse Mononukleose – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/kurzinformationen-infektionen/herpesvirusinfektionen/infekti%C3%B6se-mononukleose-pfeiffersches-dr%C3%BCsenfieber"
+   }
+  ]
+ },
+ {
+  "id": "epiglottitis",
+  "name": "Kehldeckel-Entzündung",
+  "fachname": "Epiglottitis",
+  "region": "Hals",
+  "ort": "Kehldeckel über der Luftröhre",
+  "art": "Entzündung",
+  "haeufigkeit": "selten",
+  "gefuehl": "Sehr starke Halsschmerzen, Fieber und Speichelfluss, weil Schlucken kaum geht. Die Stimme klingt gedämpft und das Atmen fällt schwer.",
+  "was_passiert": "Bakterien entzünden den Kehldeckel. Er schwillt an und kann die Atemwege verschließen. Bei Kindern geht das innerhalb weniger Stunden.",
+  "ursachen": [
+   {
+    "text": "Bakterielle Infektion, früher vor allem durch Haemophilus influenzae Typ b (Hib)",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Sofort 112 rufen",
+   "Aufrecht sitzen lassen und beruhigen",
+   "Nicht in den Mund schauen und nichts hineinstecken"
+  ],
+  "vorbeugen": [
+   "Hib-Impfung im Säuglingsalter; sie hat die Krankheit deutlich seltener gemacht"
+  ],
+  "mythos": "Irrtum: Das ist nur Krupp. Richtig ist: Bellender Husten spricht eher für Krupp; Speichelfluss ohne bellenden Husten ist ein Warnzeichen für eine Epiglottitis.",
+  "behandlung": "In der Klinik werden die Atemwege gesichert, oft mit einem Beatmungsschlauch, und Antibiotika gegeben.",
+  "arzt": [
+   "Halsschmerz mit Speichelfluss oder Atemnot: 112",
+   "Pfeifendes Geräusch beim Einatmen: 112"
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Epiglottitis – gesund.bund.de",
+    "url": "https://gesund.bund.de/en/epiglottitis"
+   },
+   {
+    "titel": "Kehldeckelentzündung – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/hals-nasen-und-ohrenerkrankungen/erkrankungen-von-mund-und-rachen/kehldeckelentz%C3%BCndung"
+   },
+   {
+    "titel": "Epiglottitis – NHS",
+    "url": "https://www.nhs.uk/conditions/epiglottitis/"
+   }
+  ]
+ },
+ {
+  "id": "kehlkopfentzuendung",
+  "name": "Kehlkopfentzündung",
+  "fachname": "Laryngitis",
+  "region": "Hals",
+  "ort": "Kehlkopf und Stimmlippen",
+  "art": "Entzündung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Heisere oder weggebliebene Stimme mit Kratzen und Reiz im Hals. Sprechen kann wehtun.",
+  "was_passiert": "Die Schleimhaut im Kehlkopf ist entzündet und die Stimmlippen sind geschwollen. Sie schwingen nicht mehr frei. Meist dauert es ein bis drei Wochen.",
+  "ursachen": [
+   {
+    "text": "Meist Viren",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Überlastung der Stimme",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Reizstoffe wie Rauch und Alkohol",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Stimme schonen, möglichst wenig sprechen",
+   "Nicht flüstern",
+   "Viel trinken und inhalieren",
+   "Nicht rauchen"
+  ],
+  "vorbeugen": [
+   "Nicht rauchen und wenig Alkohol",
+   "Bei viel Sprechen regelmäßig Stimmpausen machen"
+  ],
+  "mythos": "Irrtum: Flüstern schont die Stimme. Richtig ist: Es trocknet die Stimmlippen aus und belastet sie zusätzlich.",
+  "behandlung": "Meist reicht Schonung. Antibiotika gibt es nur bei bakterieller Infektion.",
+  "arzt": [
+   "Atemnot, Speichelfluss oder pfeifendes Einatmen: 112",
+   "Heiserkeit länger als zwei bis drei Wochen: Kehlkopf untersuchen lassen",
+   "Blut im Auswurf oder Schluckstörung"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Kehlkopfentzündung (Laryngitis) – gesund.bund.de",
+    "url": "https://gesund.bund.de/en/kehlkopfentzuendung-laryngitis"
+   },
+   {
+    "titel": "Kehlkopfentzündung – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/hals-nasen-und-ohrenerkrankungen/erkrankungen-des-kehlkopfs/kehlkopfentz%C3%BCndung"
+   },
+   {
+    "titel": "Vocal cord nodules – gesund.bund.de",
+    "url": "https://gesund.bund.de/en/stimmlippenknoetchen"
+   }
+  ]
+ },
+ {
+  "id": "schilddruesenentzuendung",
+  "name": "Schmerzhafte Schilddrüsen-Entzündung",
+  "fachname": "Subakute Thyreoiditis de Quervain",
+  "region": "Hals",
+  "ort": "Vorderer Hals unter dem Kehlkopf",
+  "art": "Organ",
+  "haeufigkeit": "selten",
+  "gefuehl": "Schmerz vorn am Hals, der zu Kiefer und Ohren zieht und beim Schlucken zunimmt. Man fühlt sich müde und hat leichtes Fieber.",
+  "was_passiert": "Die Schilddrüse ist entzündet, oft nach einem Infekt der Atemwege. Dabei werden erst zu viele Hormone frei, danach manchmal zu wenige. Meist normalisiert es sich in einigen Monaten.",
+  "ursachen": [
+   {
+    "text": "Folge einer Virusinfektion der Atemwege",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Ärztlich abklären lassen und bis dahin schonen"
+  ],
+  "vorbeugen": [
+   "In den geprüften Quellen fand sich keine belegte Maßnahme, die dieser Beschwerde sicher vorbeugt."
+  ],
+  "mythos": null,
+  "behandlung": "Zuerst werden entzündungshemmende Schmerzmittel gegeben, bei starken Beschwerden Kortison. Herzrasen kann mit Betablockern gelindert werden.",
+  "arzt": [
+   "Schmerz und Druckempfindlichkeit vorn am Hals mit Fieber",
+   "Herzrasen, Zittern oder starke Schwäche",
+   "Atemnot, Speichelfluss oder pfeifendes Einatmen: 112"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Subakute Thyreoiditis – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/hormon-und-stoffwechselerkrankungen/schilddr%C3%BCsenerkrankungen/subakute-thyreoiditis"
+   },
+   {
+    "titel": "De Quervain Thyroiditis – StatPearls, NCBI Bookshelf",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK526066/"
+   }
+  ]
+ },
+ {
+  "id": "lymphknoten-hals",
+  "name": "Schmerzhafte Lymphknoten am Hals",
+  "fachname": "Zervikale Lymphadenopathie / Lymphadenitis",
+  "region": "Hals",
+  "ort": "Seitlich am Hals und unter dem Kiefer",
+  "art": "Entzündung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Druckempfindliche Knoten am Hals. Sie lassen sich meist gut verschieben.",
+  "was_passiert": "Lymphknoten filtern Krankheitserreger und schwellen bei der Abwehr an. Meist liegt eine Infektion in der Nähe vor, etwa im Rachen oder an einem Zahn.",
+  "ursachen": [
+   {
+    "text": "Infekte von Rachen oder Atemwegen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Zahninfektionen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Pfeiffersches Drüsenfieber",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Seltener andere Krankheiten, auch Krebs",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Bei gutem Befinden etwa eine Woche beobachten",
+   "Nicht ständig daran drücken"
+  ],
+  "vorbeugen": [
+   "Eine eigene Vorbeugung ist nicht belegt; die Schwellung ist meist nur Folge einer Infektion."
+  ],
+  "mythos": "Irrtum: Schmerzhafte Knoten bedeuten Krebs. Richtig ist: Schmerz spricht eher für eine Infektion; verdächtig sind eher harte, schmerzlose Knoten.",
+  "behandlung": "Behandelt wird die Ursache. Bleibt sie unklar, folgen Ultraschall, Bluttest und eventuell eine Gewebeprobe.",
+  "arzt": [
+   "Harter, unverschieblicher oder über 2,5 cm großer Knoten",
+   "Schwellung ohne Grund länger als drei bis vier Wochen",
+   "Gewichtsverlust, Nachtschweiß oder Fieber",
+   "Sehr starker Schmerz oder Eiter: sofort"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Geschwollene Lymphknoten – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/herz-und-gef%C3%A4%C3%9Fkrankheiten/erkrankungen-des-lymphsystems/geschwollene-lymphknoten"
+   },
+   {
+    "titel": "Hodgkin's lymphoma – gesund.bund.de",
+    "url": "https://gesund.bund.de/en/hodgkin-lymphom"
+   }
+  ]
+ },
+ {
+  "id": "halsschlagader-dissektion",
+  "name": "Riss in der Halsschlagader",
+  "fachname": "Karotis- oder Vertebralisdissektion",
+  "region": "Hals",
+  "ort": "Eine Seite von Hals, Gesicht oder Kopf",
+  "art": "Gefäß",
+  "haeufigkeit": "selten",
+  "gefuehl": "Neuer, einseitiger Schmerz an Hals, Auge oder Kopf. Dazu kann ein Augenlid hängen und die Pupille enger sein.",
+  "was_passiert": "In der Wand der Schlagader entsteht ein Riss, Blut dringt in die Wand ein. Das Gefäß verengt sich und es können sich Gerinnsel bilden. Stunden bis Tage später droht ein Schlaganfall.",
+  "ursachen": [
+   {
+    "text": "Verletzung des Halses, auch kleinere, zum Beispiel durch starkes Überstrecken oder Drehen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Bestimmte erbliche Bindegewebs- und Gefäßkrankheiten",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Einrenken am Hals: Die Studienlage ist widersprüchlich",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Sofort 112 rufen, Hals nicht massieren oder einrenken lassen"
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist nicht belegt. Wer schon eine Dissektion hatte, sollte sich den Hals nicht einrenken lassen."
+  ],
+  "mythos": null,
+  "behandlung": "Die Diagnose stellt man mit CT oder MRT der Gefäße. Mittel gegen Gerinnsel sollen einen Schlaganfall verhindern.",
+  "arzt": [
+   "Halsschmerz mit hängendem Lid, Sehstörung oder Lähmung: 112",
+   "Neuer einseitiger Hals- und Kopfschmerz nach Unfall oder Ruck: sofort"
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Carotid Artery Dissection – StatPearls, NCBI Bookshelf",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK430835/"
+   },
+   {
+    "titel": "Headaches attributed to cranial and cervical artery dissections – PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11800537/"
+   },
+   {
+    "titel": "Cervical Artery Dissections: Etiopathogenesis and Management – PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9447449/"
+   },
+   {
+    "titel": "Risk factors for cervical artery dissection: systematic review – PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13359515/"
+   }
+  ]
+ },
+ {
+  "id": "nackenschmerzen",
+  "name": "Nackenschmerzen und Verspannung",
+  "fachname": "Unspezifisches HWS-Syndrom (Zervikalgie)",
+  "region": "Nacken",
+  "ort": "Nacken bis zu den Schultern",
+  "art": "Muskel",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Ziehender Schmerz und Steifheit im Nacken. Den Kopf zu drehen oder zu neigen tut weh.",
+  "was_passiert": "Meist sind Muskeln verspannt, ohne dass etwas Ernstes kaputt ist. Die Beschwerden bessern sich häufig innerhalb weniger Wochen.",
+  "ursachen": [
+   {
+    "text": "Muskelverspannungen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Verschleiß der Halswirbelsäule, der aber auch ohne Schmerzen vorkommt",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Stress und lange einseitige Haltung",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "In Bewegung bleiben und den Nacken sanft bewegen",
+   "Wärme ausprobieren",
+   "Dehn- und Kräftigungsübungen machen"
+  ],
+  "vorbeugen": [
+   "Regelmäßige Bewegung: Beschwerden kommen seltener und dauern kürzer",
+   "Nackenübungen einige Wochen weiterführen"
+  ],
+  "mythos": "Irrtum: Der Nacken braucht Ruhe und eine Halskrause. Richtig ist: Sanfte Bewegung ist besser; eine Halskrause wird in der Regel nicht empfohlen.",
+  "behandlung": "Empfohlen werden Bewegung, Physiotherapie und kurzzeitig Schmerzmittel. Für viele andere Verfahren fehlen gute Belege.",
+  "arzt": [
+   "Lähmung, unsicherer Gang oder Blasen- und Darmstörung: 112",
+   "Fieber mit steifem Nacken und Kopfschmerz: 112",
+   "Taubheit oder Schwäche im Arm",
+   "Schmerz nach Unfall oder über mehrere Wochen"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Nackenschmerzen – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/nackenschmerzen.html"
+   },
+   {
+    "titel": "Neck pain – Dynamic Health, NHS",
+    "url": "https://www.dynamichealth.nhs.uk/help-and-advice/neck-pain/"
+   }
+  ]
+ },
+ {
+  "id": "hws-bandscheibe",
+  "name": "Nervenschmerz vom Nacken in den Arm",
+  "fachname": "Zervikale Radikulopathie",
+  "region": "Nacken",
+  "ort": "Nacken bis in Arm und Finger",
+  "art": "Nerv",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Schmerz, der vom Nacken in Arm oder Hand zieht. Es kribbelt oder ist taub, manchmal ist der Arm schwach.",
+  "was_passiert": "Eine Nervenwurzel an der Halswirbelsäule wird gedrückt oder gereizt. Die meisten frischen Fälle bessern sich in etwa 8 bis 12 Wochen.",
+  "ursachen": [
+   {
+    "text": "Bandscheibenvorfall, eher bei Jüngeren",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Verschleiß mit engen Nervenkanälen, eher bei Älteren",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Im erträglichen Rahmen aktiv bleiben",
+   "Haltungen meiden, die den Armschmerz auslösen"
+  ],
+  "vorbeugen": [
+   "In den geprüften Quellen fand sich keine belegte Maßnahme, die dieser Beschwerde sicher vorbeugt."
+  ],
+  "mythos": null,
+  "behandlung": "Meist helfen Schmerzmittel und Physiotherapie, manchmal eine Spritze an den Nerv. Operiert wird bei zunehmender Lähmung oder fehlender Besserung.",
+  "arzt": [
+   "Zunehmende Schwäche im Arm oder in der Hand: sofort",
+   "Lähmung, unsicherer Gang oder Blasen- und Darmstörung: 112",
+   "Ungeschickte Hände"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Cervical Radiculopathy – StatPearls, NCBI Bookshelf",
+    "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK441828/"
+   },
+   {
+    "titel": "Bandscheibenvorfall an der Halswirbelsäule – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/profi/erkrankungen-des-rheumatischen-formenkreises-und-des-bewegungsapparats/nacken-und-r%C3%BCckenschmerzen/bandscheibenvorfall-an-der-halswirbels%C3%A4ule"
+   }
+  ]
+ },
+ {
+  "id": "schleudertrauma",
+  "name": "Schleudertrauma",
+  "fachname": "HWS-Distorsion",
+  "region": "Nacken",
+  "ort": "Ganzer Nacken, oft bis Schultern",
+  "art": "Verletzung",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Schmerz und Steifheit im Nacken, oft erst Stunden nach dem Unfall. Kopfschmerz und Schwindel sind möglich.",
+  "was_passiert": "Der Kopf wird ruckartig hin- und hergeworfen. Muskeln und Bänder werden dabei gezerrt. Meist wird es in zwei bis drei Monaten wieder gut.",
+  "ursachen": [
+   {
+    "text": "Auffahrunfall",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Sturz oder heftiger Ruck, etwa beim Sport",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Normale Tätigkeiten möglichst fortführen",
+   "Nacken sanft bewegen",
+   "Anfangs Kälte, später Wärme"
+  ],
+  "vorbeugen": [
+   "Kopfstütze im Auto richtig einstellen: Oberkante etwa auf Höhe des Scheitels"
+  ],
+  "mythos": "Irrtum: Eine Halskrause beschleunigt die Heilung. Richtig ist: Sie hilft meist nicht; Bewegung ist besser.",
+  "behandlung": "Ein Bruch wird bei Verdacht mit Bildern ausgeschlossen. Danach helfen Schmerzmittel, Bewegung und Übungen.",
+  "arzt": [
+   "Taubheit, Schwäche oder Gehprobleme nach dem Unfall: 112",
+   "Sehr starker Nackenschmerz direkt nach dem Unfall: nicht bewegen, 112",
+   "Beschwerden länger als vier bis sechs Wochen"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Whiplash – NHS",
+    "url": "https://www.nhs.uk/conditions/whiplash/"
+   },
+   {
+    "titel": "Whiplash – The Princess Alexandra Hospital NHS Trust",
+    "url": "https://www.pah.nhs.uk/resources/whiplash/"
+   },
+   {
+    "titel": "Some observations on whiplash injuries – PubMed",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1435666/"
+   }
+  ]
+ },
+ {
+  "id": "schiefhals",
+  "name": "Akuter Schiefhals",
+  "fachname": "Akuter Torticollis",
+  "region": "Nacken",
+  "ort": "Eine Nackenseite",
+  "art": "Muskel",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Der Hals ist morgens plötzlich steif und schief. Drehen zu einer Seite tut stark weh.",
+  "was_passiert": "Nackenmuskeln verkrampfen sich, oft nach ungünstigem Liegen. Das zieht den Kopf zur Seite. Meist ist es nach etwa einer Woche vorbei.",
+  "ursachen": [
+   {
+    "text": "Ungünstige Schlaf- oder Sitzhaltung",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Kleine Muskelzerrung",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Seltener Infekte mit geschwollenen Halslymphknoten, Probleme der Wirbelsäule oder Medikamente",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Sanfte Nackenbewegungen",
+   "Wärme, mit einem Tuch zwischen Haut und Wärmequelle",
+   "Bei Bedarf Schmerzmittel"
+  ],
+  "vorbeugen": [
+   "Belegte Vorbeugung fand sich nicht. Vermutet wird, dass günstige Schlaf- und Sitzhaltung hilft."
+  ],
+  "mythos": null,
+  "behandlung": "Meist reichen Bewegung und Schmerzmittel. Dauert es länger oder gab es einen Unfall, wird die Ursache gesucht.",
+  "arzt": [
+   "Fieber, Speichelfluss oder Schluckprobleme: sofort",
+   "Schiefhals nach einer Verletzung: sofort",
+   "Taubheit oder Schwäche in Armen oder Beinen: sofort",
+   "Keine Besserung nach einigen Tagen"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Acute torticollis (wry neck) – Royal Berkshire NHS",
+    "url": "https://www.royalberkshire.nhs.uk/media/ufzl1bno/acute-torticollis-wry-neck-_jun24.pdf"
+   },
+   {
+    "titel": "Torticollis – Alder Hey Children's Hospital NHS",
+    "url": "https://www.alderhey.nhs.uk/conditions/patient-information-leaflets/torticollis-advice-leaflet/"
+   },
+   {
+    "titel": "Torticollis – Leeds Teaching Hospitals NHS",
+    "url": "https://www.leedsth.nhs.uk/patients/resources/torticollis/"
+   }
+  ]
+ },
+ {
+  "id": "zervikale-myelopathie",
+  "name": "Druck auf das Rückenmark im Nacken",
+  "fachname": "Zervikale Myelopathie",
+  "region": "Nacken",
+  "ort": "Halswirbelsäule mit Wirkung auf Hände und Beine",
+  "art": "Nerv",
+  "haeufigkeit": "selten",
+  "gefuehl": "Nackenschmerz ist möglich, oft fallen aber ungeschickte Hände und unsicherer Gang auf. Es wird meist langsam schlechter.",
+  "was_passiert": "Der Kanal für das Rückenmark im Nacken ist zu eng. Das Rückenmark wird gedrückt und leitet Signale schlechter. Schäden können bleiben.",
+  "ursachen": [
+   {
+    "text": "Verschleiß mit Knochenanbauten und verdickten Bändern",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Bandscheibenvorfall",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Früh neurologisch oder orthopädisch untersuchen lassen"
+  ],
+  "vorbeugen": [
+   "In den geprüften Quellen fand sich keine belegte Maßnahme, die dieser Beschwerde sicher vorbeugt."
+  ],
+  "mythos": "Irrtum: Zittrige, ungeschickte Hände sind nur das Alter. Richtig ist: Zusammen mit unsicherem Gang sollte das Rückenmark geprüft werden.",
+  "behandlung": "Ein MRT zeigt die Enge. Bei mittlerer und schwerer Form wird meist früh operiert, bei leichter kann zunächst beobachtet und trainiert werden.",
+  "arzt": [
+   "Lähmung, unsicherer Gang oder Blasen- und Darmstörung: 112",
+   "Knöpfe schließen oder Schreiben fällt zunehmend schwer",
+   "Unsicherer Gang oder häufiges Stolpern"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Cervical Myelopathy – StatPearls, NCBI Bookshelf",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK482312/"
+   },
+   {
+    "titel": "Zervikale Spinalkanalstenose – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/profi/erkrankungen-des-rheumatischen-formenkreises-und-des-bewegungsapparats/nacken-und-r%C3%BCckenschmerzen/zervikale-spinalkanalstenose"
+   }
+  ]
+ },
+ {
+  "id": "oberer-ruecken-verspannung",
+  "name": "Muskelverspannung im oberen Rücken",
+  "fachname": "Myofasziales Schmerzsyndrom",
+  "region": "Brustwirbelsäule",
+  "ort": "Zwischen Schulterblättern, Schulter-Nacken-Linie",
+  "art": "Muskel",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Dumpfer, tiefer Muskelschmerz mit harten, druckempfindlichen Stellen. Drückt man darauf, kann der Schmerz in Schulter oder Kopf ziehen.",
+  "was_passiert": "In überlasteten Muskeln bilden sich schmerzhafte Punkte. Wie genau sie entstehen, ist noch nicht geklärt. Frische Beschwerden vergehen meist von selbst oder mit einfachen Mitteln.",
+  "ursachen": [
+   {
+    "text": "Über- oder Unterlastung der Muskeln",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Ungünstige Haltung",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Verletzung oder wiederholte kleine Überlastung",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Bewegen und dehnen",
+   "Wärme anwenden"
+  ],
+  "vorbeugen": [
+   "Sichere Vorbeugung ist nicht belegt; Überlastung und langes Verharren zu vermeiden ist naheliegend."
+  ],
+  "mythos": null,
+  "behandlung": "Möglich sind Physiotherapie, Druckbehandlung der Punkte oder feine Nadelstiche. Der Nutzen ist für kurze bis mittlere Zeit belegt.",
+  "arzt": [
+   "Schmerz in der Brust, Atemnot oder kalter Schweiß: 112",
+   "Plötzlich reißender Schmerz zwischen den Schulterblättern: 112",
+   "Dauernder Schmerz im oberen Rücken, nachts oder mit Fieber oder Gewichtsverlust"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Myofascial Pain Syndrome – StatPearls, NCBI Bookshelf",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK499882/"
+   },
+   {
+    "titel": "Trigger Point Injection – StatPearls, NCBI Bookshelf",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK542196/"
+   },
+   {
+    "titel": "Thoracic Spine – NHS Devon Formulary and Referral",
+    "url": "https://southwest.devonformularyguidance.nhs.uk/referral-guidance/south-devon-torbay/musculoskeletal-joint-disorders/thoracic-spine"
+   }
+  ]
+ },
+ {
+  "id": "interkostalneuralgie",
+  "name": "Nervenschmerz zwischen den Rippen",
+  "fachname": "Interkostalneuralgie",
+  "region": "Brustwirbelsäule",
+  "ort": "Gürtelförmig um den Brustkorb",
+  "art": "Nerv",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Brennender oder stechender Schmerz, der wie ein Band um den Brustkorb zieht. Die Haut kann taub sein oder kribbeln.",
+  "was_passiert": "Ein Nerv zwischen zwei Rippen ist gereizt oder verletzt. Weil Herz und Lunge ähnlich schmerzen können, müssen diese zuerst ausgeschlossen werden.",
+  "ursachen": [
+   {
+    "text": "Gürtelrose",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Operationen am Brustkorb",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Seltener Bandscheibenvorfall an der Brustwirbelsäule",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Brustschmerz nicht selbst als Nervenschmerz deuten, sondern abklären lassen",
+   "Auf Hautbläschen achten"
+  ],
+  "vorbeugen": [
+   "Gegen die Form durch Gürtelrose schützt die Zoster-Impfung (STIKO: ab 60, bei Risiko ab 18)"
+  ],
+  "mythos": "Irrtum: Stechen beim Bewegen ist nie das Herz. Richtig ist: Nur eine Untersuchung kann das sicher klären.",
+  "behandlung": "Behandelt wird die Ursache, dazu gibt es Mittel gegen Nervenschmerzen oder eine örtliche Betäubung des Nervs.",
+  "arzt": [
+   "Druck auf der Brust, Atemnot, Schweiß oder Ausstrahlung in Arm und Kiefer: 112",
+   "Bläschen in einem Hautstreifen: innerhalb von Tagen zum Arzt",
+   "Schwäche in den Beinen: sofort"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Intercostal Neuralgia – StatPearls, NCBI Bookshelf",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK560865/"
+   },
+   {
+    "titel": "Gürtelrose: Antworten auf häufig gestellte Fragen – RKI",
+    "url": "https://www.rki.de/SharedDocs/FAQs/DE/Herpes_zoster/FAQ_Uebersicht_HZ.html"
+   }
+  ]
+ },
+ {
+  "id": "morbus-scheuermann",
+  "name": "Morbus Scheuermann",
+  "fachname": "Juvenile Kyphose / Osteochondrose",
+  "region": "Brustwirbelsäule",
+  "ort": "Mittlerer Rücken, Jugendliche",
+  "art": "Knochen",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Rückenschmerz bei Jugendlichen zusammen mit einem Rundrücken, der sich nicht ganz aufrichten lässt.",
+  "was_passiert": "Während des Wachstums entwickeln sich die Wirbelkörper vorn weniger als hinten. Sie werden keilförmig und der Rücken krümmt sich.",
+  "ursachen": [
+   {
+    "text": "Die genaue Ursache ist nicht geklärt; sie kommt teils in Familien gehäuft vor",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Wiederholte Belastung durch Sport oder Arbeit wird diskutiert",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Bei Schmerzen schweres Heben und stark belastende Sportarten einschränken",
+   "Mit der Praxis klären, welche Bewegung gut ist"
+  ],
+  "vorbeugen": [
+   "In den geprüften Quellen fand sich keine belegte Maßnahme, die dieser Beschwerde sicher vorbeugt."
+  ],
+  "mythos": "Irrtum: Der Rundrücken kommt nur vom krummen Sitzen. Richtig ist: Hier sind die Wirbel selbst verändert.",
+  "behandlung": "Leichte Fälle werden beobachtet, weniger belastet und mit Physiotherapie behandelt. Bei zunehmender Krümmung hilft ein Korsett, selten eine Operation.",
+  "arzt": [
+   "Rundrücken nimmt sichtbar zu",
+   "Anhaltende Schmerzen bei Jugendlichen",
+   "Schwäche oder Taubheit in den Beinen: sofort"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Morbus Scheuermann – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/profi/p%C3%A4diatrie/knochenerkrankungen-bei-kindern/morbus-scheuermann"
+   },
+   {
+    "titel": "Kyphose – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/gesundheitsprobleme-von-kindern/knochenerkrankungen-bei-kindern/kyphose"
+   }
+  ]
+ },
+ {
+  "id": "wirbelbruch-osteoporose",
+  "name": "Wirbelbruch bei Osteoporose",
+  "fachname": "Osteoporotische Wirbelkörperfraktur",
+  "region": "Brustwirbelsäule",
+  "ort": "Mittlerer und unterer Rücken",
+  "art": "Knochen",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Plötzlicher Schmerz an einer Stelle des Rückens, stärker beim Stehen und Gehen. Viele Brüche bleiben aber unbemerkt.",
+  "was_passiert": "Bei Osteoporose ist der Knochen porös. Ein Wirbel kann schon bei geringer Belastung einsinken. Mehrere Brüche machen kleiner und führen zum Rundrücken.",
+  "ursachen": [
+   {
+    "text": "Osteoporose",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Seltener Unfall oder Tumor im Knochen",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Nach ärztlicher Freigabe früh wieder bewegen",
+   "Schweres Heben, starkes Vorbeugen und Drehen meiden"
+  ],
+  "vorbeugen": [
+   "Muskeln regelmäßig kräftigen und in Bewegung bleiben",
+   "Stürzen vorbeugen: Stolperfallen weg, gutes Licht, Haltegriffe",
+   "Osteoporose behandeln lassen"
+  ],
+  "mythos": "Irrtum: Calcium- und Vitamin-D-Tabletten schützen alle vor Brüchen. Richtig ist: Für die meisten Menschen ist kein Nutzen belegt; Ausnahmen sind etwa Menschen in Pflegeheimen.",
+  "behandlung": "Schmerzmittel und Physiotherapie stehen vorn, dazu Mittel gegen Osteoporose. Für Knochenzement ist langfristig kein Vorteil nachgewiesen.",
+  "arzt": [
+   "Lähmung, Taubheit oder Blasenstörung: 112",
+   "Plötzlicher Rückenschmerz im Alter, auch ohne Sturz",
+   "Körpergröße nimmt ab oder Rücken wird rund"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Kompressionsfrakturen der Wirbelsäule – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/verletzungen-und-vergiftung/frakturen/kompressionsfrakturen-der-wirbels%C3%A4ule"
+   },
+   {
+    "titel": "Osteoporose und Knochenbrüche – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/osteoporose-und-knochenbrueche.html"
+   },
+   {
+    "titel": "Wirbelbruch – gesund.bund.de",
+    "url": "https://gesund.bund.de/en/wirbelbruch"
+   },
+   {
+    "titel": "Osteoporosis – gesund.bund.de",
+    "url": "https://gesund.bund.de/en/osteoporose"
+   },
+   {
+    "titel": "Bewegung und Sport bei Osteoporose – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/bewegung-und-sport-bei-osteoporose.html"
+   }
+  ]
+ },
+ {
+  "id": "aortendissektion",
+  "name": "Riss in der Hauptschlagader",
+  "fachname": "Aortendissektion",
+  "region": "Brustwirbelsäule",
+  "ort": "Zwischen den Schulterblättern oder in der Brust",
+  "art": "Gefäß",
+  "haeufigkeit": "selten",
+  "gefuehl": "Plötzlicher, unerträglicher Schmerz, reißend oder stechend. Er kann vom Brustkorb in den Rücken wandern.",
+  "was_passiert": "Die innere Wand der Hauptschlagader reißt ein und Blut drängt sich zwischen die Schichten. Organe werden schlechter durchblutet und die Ader kann platzen. Es besteht Lebensgefahr.",
+  "ursachen": [
+   {
+    "text": "Bluthochdruck, bei mehr als zwei Dritteln der Betroffenen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Angeborene Bindegewebskrankheiten wie das Marfan-Syndrom",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Plötzliche Blutdruckspitzen, etwa durch Kokain oder sehr schweres Heben",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Sofort 112 rufen, nicht selbst fahren"
+  ],
+  "vorbeugen": [
+   "Bluthochdruck behandeln lassen, denn er ist der wichtigste beeinflussbare Risikofaktor"
+  ],
+  "mythos": "Irrtum: Schmerz im Rücken kommt nie von Herz oder Adern. Richtig ist: Ein plötzlicher, reißender Schmerz kann von der Hauptschlagader kommen.",
+  "behandlung": "Ein CT sichert die Diagnose. Der Blutdruck wird sofort gesenkt; je nach Ort des Risses wird operiert.",
+  "arzt": [
+   "Plötzlicher reißender Schmerz in Brust oder Rücken: 112",
+   "Schmerz mit Ohnmacht, Lähmung oder Atemnot: 112"
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Aortendissektion – MSD Manual",
+    "url": "https://www.msdmanuals.com/de-de/heim/herz-und-gef%C3%A4%C3%9Fkrankheiten/aneurysmen-und-aortendissektion/aortendissektion"
+   },
+   {
+    "titel": "Aortendissektion – gesund.bund.de",
+    "url": "https://gesund.bund.de/en/aortendissektion"
+   },
+   {
+    "titel": "Aortic Dissection (Consumer Version) – MSD Manual",
+    "url": "https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/diseases-of-the-aorta-and-its-branches/aortic-dissection?ruleredirectid=746autoredirectid%3D25832"
+   }
+  ]
+ },
+ {
+  "id": "kreuzschmerzen",
+  "name": "Kreuzschmerzen (Hexenschuss)",
+  "fachname": "Unspezifischer Kreuzschmerz / Lumbago",
+  "region": "Lendenwirbelsäule",
+  "ort": "Unterer Rücken zwischen Rippen und Gesäß",
+  "art": "Muskel",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Ziehender oder einschießender Schmerz im unteren Rücken. Bücken und Aufrichten fallen schwer.",
+  "was_passiert": "Meist findet sich keine eindeutige Schädigung. Muskeln und Bänder können überlastet oder verspannt sein. Der Rücken ist deshalb in der Regel nicht kaputt.",
+  "ursachen": [
+   {
+    "text": "Zerrung oder Überlastung von Muskeln und Bändern",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Wenig Bewegung und einseitige Belastung",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Stress und seelische Belastung verlängern die Schmerzen",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Im Alltag möglichst aktiv bleiben",
+   "Wärme nutzen, wenn sie guttut",
+   "Kräftigung, Yoga oder Pilates – was man gern und regelmäßig macht"
+  ],
+  "vorbeugen": [
+   "Regelmäßig bewegen: Training senkt das Risiko für neue Kreuzschmerzen, auch Spazierengehen hilft",
+   "Dranbleiben zählt mehr als die Sportart",
+   "Für Einlagen fehlen ausreichende Belege"
+  ],
+  "mythos": "Irrtum: Bei Rückenschmerzen gehört man ins Bett. Richtig ist: Bettruhe verzögert die Heilung; Bewegung hilft.",
+  "behandlung": "Ärzte schließen zuerst Warnzeichen aus; Bilder sind meist nicht nötig. Empfohlen werden Bewegung, zeitweise Schmerzmittel und bei längerem Verlauf ein kombiniertes Programm.",
+  "arzt": [
+   "Taubheit im Schritt, Blasen- oder Darmstörung oder Beinlähmung: 112",
+   "Rückenschmerz mit Fieber, Gewichtsverlust oder bekannter Krebserkrankung",
+   "Schmerz nach Sturz oder Unfall",
+   "Starker Schmerz, der nachts oder in Ruhe nicht nachlässt"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Rücken- und Kreuzschmerzen – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/ruecken-und-kreuzschmerzen.html"
+   },
+   {
+    "titel": "Warum Bewegung bei Rückenschmerzen wichtig ist – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/warum-bewegung-bei-rueckenschmerzen-wichtig-ist.html"
+   },
+   {
+    "titel": "Patientenleitlinie Kreuzschmerz – Nationale VersorgungsLeitlinie",
+    "url": "https://www.leitlinien.de/medien/kreuzschmerz/pdf/kreuzschmerz-2aufl-vers1-pll.pdf"
+   },
+   {
+    "titel": "NVL Kreuzschmerz, Kapitel Prävention – leitlinien.de",
+    "url": "https://leitlinien.de/nvl/html/kreuzschmerz/kapitel-8"
+   }
+  ]
+ },
+ {
+  "id": "bandscheibenvorfall-ischias",
+  "name": "Bandscheibenvorfall und Ischias-Schmerz",
+  "fachname": "Lumbaler Bandscheibenvorfall / Ischialgie",
+  "region": "Lendenwirbelsäule",
+  "ort": "Unterer Rücken, Gesäß bis ins Bein",
+  "art": "Nerv",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Schmerz, der vom Rücken über das Gesäß ins Bein schießt. Es kann kribbeln oder taub sein.",
+  "was_passiert": "Der äußere Ring der Bandscheibe reißt ein, weiches Inneres tritt aus und drückt auf einen Nerv. Oft bildet sich der Vorfall von selbst zurück; die meisten spüren nach Wochen Besserung.",
+  "ursachen": [
+   {
+    "text": "Bandscheibenvorfall ist der häufigste Grund für Ischias-Schmerzen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Verschleiß der Bandscheibe",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Bei Älteren auch Wirbelkanal-Enge oder Wirbelgleiten",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "So bald wie möglich wieder aktiv werden",
+   "Eine Haltung suchen, die das Bein entlastet",
+   "Übungen aus der Physiotherapie zu Hause fortführen"
+  ],
+  "vorbeugen": [
+   "Regelmäßig bewegen: Training senkt das Risiko für neue Kreuzschmerzen, auch Spazierengehen hilft",
+   "Speziell gegen Bandscheibenvorfälle ist keine sichere Vorbeugung belegt"
+  ],
+  "mythos": "Irrtum: Ein Bandscheibenvorfall muss operiert werden. Richtig ist: Die meisten heilen ohne Operation.",
+  "behandlung": "Schmerzmittel und Physiotherapie, manchmal eine Kortisonspritze. Operiert wird bei Lähmung oder wenn die Beschwerden nach etwa 6 bis 12 Wochen noch stark sind.",
+  "arzt": [
+   "Taubheit im Schritt, Blasen- oder Darmstörung oder Beinlähmung: 112",
+   "Schwäche im Fuß oder Bein: sofort",
+   "Schmerz ohne Besserung nach einigen Wochen"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Ischias-Schmerzen (Ischialgie) – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/ischias-schmerzen-ischialgie.html"
+   },
+   {
+    "titel": "Was hilft bei Ischias-Schmerzen? – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/was-hilft-bei-ischias-schmerzen.html"
+   },
+   {
+    "titel": "Bandscheibenvorfall – gesund.bund.de",
+    "url": "https://gesund.bund.de/en/bandscheibenvorfall"
+   },
+   {
+    "titel": "Rücken- und Kreuzschmerzen – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/ruecken-und-kreuzschmerzen.html"
+   }
+  ]
+ },
+ {
+  "id": "spinalkanalstenose",
+  "name": "Enger Wirbelkanal im unteren Rücken",
+  "fachname": "Lumbale Spinalkanalstenose",
+  "region": "Lendenwirbelsäule",
+  "ort": "Unterer Rücken und beide Beine",
+  "art": "Nerv",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Beim Gehen und Stehen schmerzen Rücken und Beine oder werden schwer. Hinsetzen oder Vorbeugen bringt Erleichterung.",
+  "was_passiert": "Der Kanal für die Nerven wird mit dem Alter enger. Beim Aufrichten ist der Platz am kleinsten, beim Vorbeugen größer.",
+  "ursachen": [
+   {
+    "text": "Alterungsbedingter Verschleiß von Bandscheiben, Bändern und Wirbelgelenken",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Seltener angeborene Enge oder Wirbelgleiten",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Radfahren oder Gehen in leicht gebeugter Haltung",
+   "Pausen im Sitzen einplanen",
+   "Rumpf unter Anleitung kräftigen"
+  ],
+  "vorbeugen": [
+   "Dem Altersverschleiß kann man nach den geprüften Quellen nicht sicher vorbeugen."
+  ],
+  "mythos": null,
+  "behandlung": "Zuerst Physiotherapie, Bewegung und Schmerzmittel. Reicht das nicht, kann der Kanal operativ erweitert werden.",
+  "arzt": [
+   "Taubheit im Schritt, Blasen- oder Darmstörung oder Beinlähmung: 112",
+   "Gehstrecke wird rasch kürzer",
+   "Schwäche oder Taubheit in den Beinen"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Spinalkanalstenose im unteren Rücken – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/spinalkanalstenose-im-unteren-ruecken.html"
+   },
+   {
+    "titel": "Eine Spinalkanalstenose ohne OP behandeln – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/eine-spinalkanalstenose-ohne-op-behandeln.html"
+   }
+  ]
+ },
+ {
+  "id": "facettensyndrom",
+  "name": "Schmerz der kleinen Wirbelgelenke",
+  "fachname": "Facettensyndrom / Spondylarthrose",
+  "region": "Lendenwirbelsäule",
+  "ort": "Neben der Wirbelsäule, bis Gesäß oder Oberschenkel",
+  "art": "Gelenk",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Dumpfer Schmerz im unteren Rücken, stärker beim Zurücklehnen und Drehen. Er reicht meist nicht unter das Knie und ist morgens oft schlimmer.",
+  "was_passiert": "Die kleinen Gelenke zwischen den Wirbeln nutzen sich ab und werden gereizt. Auf Bildern sieht man das oft auch bei Menschen ohne Schmerzen.",
+  "ursachen": [
+   {
+    "text": "Verschleiß der Wirbelgelenke, der mit dem Alter zunimmt",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Wie viel davon den Schmerz erklärt, ist umstritten",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Rumpfmuskeln kräftigen",
+   "In Bewegung bleiben, langes Ruhen meiden"
+  ],
+  "vorbeugen": [
+   "Speziell für die Wirbelgelenke ist keine Vorbeugung belegt; allgemein beugt Bewegung Kreuzschmerzen vor."
+  ],
+  "mythos": "Irrtum: Verschleiß im Röntgenbild erklärt den Schmerz. Richtig ist: Bild und Beschwerden passen oft nicht zusammen.",
+  "behandlung": "Zuerst Physiotherapie und Schmerzmittel. Danach kann eine Testbetäubung und eine Verödung feiner Nerven versucht werden; die Wirkung lässt mit der Zeit nach.",
+  "arzt": [
+   "Taubheit im Schritt, Blasen- oder Darmstörung oder Beinlähmung: 112",
+   "Schmerz zieht mit Taubheit unter das Knie",
+   "Fieber oder Gewichtsverlust dazu"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Lumbar Facet Arthropathy – StatPearls, NCBI Bookshelf",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK538228/"
+   },
+   {
+    "titel": "Lumbosacral Facet Syndrome – StatPearls, NCBI Bookshelf",
+    "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK441906/"
+   },
+   {
+    "titel": "Warum Bewegung bei Rückenschmerzen wichtig ist – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/warum-bewegung-bei-rueckenschmerzen-wichtig-ist.html"
+   }
+  ]
+ },
+ {
+  "id": "wirbelgleiten",
+  "name": "Wirbelgleiten",
+  "fachname": "Spondylolisthese",
+  "region": "Lendenwirbelsäule",
+  "ort": "Unterer Rücken, teils bis in die Beine",
+  "art": "Knochen",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Schmerz im unteren Rücken, stärker beim Stehen oder Zurücklehnen. Er kann in ein oder beide Beine ziehen; leichte Formen spürt man oft nicht.",
+  "was_passiert": "Ein Wirbel verschiebt sich gegen den darunterliegenden. Werden dabei Nerven eingeengt, entstehen Beinschmerzen oder Taubheit.",
+  "ursachen": [
+   {
+    "text": "Verschleiß bei Erwachsenen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Ermüdungsbruch im Wirbelbogen bei Jugendlichen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Seltener Verletzung oder Tumor",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Rumpf mit Stabilisierungsübungen kräftigen",
+   "Nur kurz schonen, längere Bettruhe schwächt die Muskeln"
+  ],
+  "vorbeugen": [
+   "In den geprüften Quellen fand sich keine belegte Maßnahme, die dieser Beschwerde sicher vorbeugt."
+  ],
+  "mythos": null,
+  "behandlung": "Meist genügen Physiotherapie und Schmerzmittel. Bei Nervenausfällen oder anhaltenden Schmerzen kann operiert werden.",
+  "arzt": [
+   "Taubheit im Schritt, Blasen- oder Darmstörung oder Beinlähmung: 112",
+   "Schwäche oder Taubheit in den Beinen",
+   "Rückenschmerz bei Jugendlichen über mehrere Wochen"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Wirbelgleiten – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/wirbelgleiten.html"
+   },
+   {
+    "titel": "Spondylolisthese – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/knochen-gelenk-und-muskelerkrankungen/kreuz-und-nackenschmerzen/spondylolisthese"
+   },
+   {
+    "titel": "Overview: Spondylolisthesis – InformedHealth.org, NCBI Bookshelf",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK618440/"
+   },
+   {
+    "titel": "Spondylolisthesis (Profi-Ausgabe) – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/profi/erkrankungen-des-rheumatischen-formenkreises-und-des-bewegungsapparats/nacken-und-r%C3%BCckenschmerzen/spondylolisthesis"
+   }
+  ]
+ },
+ {
+  "id": "axiale-spondyloarthritis",
+  "name": "Morbus Bechterew",
+  "fachname": "Axiale Spondyloarthritis / Spondylitis ankylosans",
+  "region": "Lendenwirbelsäule",
+  "ort": "Tiefer Rücken und Kreuzbein-Darmbein-Gelenke",
+  "art": "Entzündung",
+  "haeufigkeit": "selten",
+  "gefuehl": "Tiefer Rückenschmerz, der nachts und morgens am stärksten ist. Der Rücken ist morgens steif und wird durch Bewegung besser.",
+  "was_passiert": "Das Immunsystem entzündet Wirbelsäule und Kreuzbeingelenke. Über Jahre kann der Rücken versteifen. Meist beginnt die Krankheit vor dem 40. Lebensjahr.",
+  "ursachen": [
+   {
+    "text": "Entzündung durch das Immunsystem; was sie auslöst, ist nicht genau bekannt",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Erbliche Veranlagung, vor allem das Merkmal HLA-B27; viele Träger werden aber nie krank",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Täglich bewegen und dehnen, zum Beispiel Schwimmen, Yoga oder Pilates",
+   "Nicht rauchen"
+  ],
+  "vorbeugen": [
+   "Die Krankheit selbst lässt sich nach den geprüften Quellen nicht verhindern. Regelmäßige Bewegung wirkt der Versteifung entgegen."
+  ],
+  "mythos": "Irrtum: Bei Rückenschmerz hilft vor allem Ruhe. Richtig ist: Hier wird der Schmerz in Ruhe schlimmer und durch Bewegung besser.",
+  "behandlung": "Bewegungstherapie und entzündungshemmende Schmerzmittel sind die Grundlage. Reicht das nicht, gibt es Biologika oder JAK-Hemmer.",
+  "arzt": [
+   "Rückenschmerz vor dem 40. Lebensjahr über drei Monate mit Morgensteife",
+   "Rotes, schmerzendes Auge: am selben Tag",
+   "Taubheit im Schritt, Blasen- oder Darmstörung oder Beinlähmung: 112"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Spondylitis ankylosans (Morbus Bechterew) – MSD Manual",
+    "url": "https://www.msdmanuals.com/de-de/heim/knochen-,-gelenk-und-muskelerkrankungen/gelenkerkrankungen/spondylitis-ankylosans-morbus-bechterew"
+   },
+   {
+    "titel": "Ankylosing spondylitis – NHS",
+    "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/"
+   },
+   {
+    "titel": "Axial spondyloarthritis – advice and exercises, ESNEFT NHS",
+    "url": "https://www.esneft.nhs.uk/leaflet/axial-spondyloarthritis-axial-spa-advice-and-exercises/"
+   },
+   {
+    "titel": "Ankylosing spondylitis – Causes – NHS",
+    "url": "https://www.nhs.uk/conditions/ankylosing-spondylitis/causes/"
+   }
+  ]
+ },
+ {
+  "id": "skoliose",
+  "name": "Rückenschmerz bei Skoliose",
+  "fachname": "Skoliose bei Erwachsenen (degenerativ oder adoleszent)",
+  "region": "Lendenwirbelsäule",
+  "ort": "Entlang der Wirbelsäule",
+  "art": "Knochen",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Schmerz und Müdigkeit im Rücken, oft auf einer Seite stärker. Er kann in Gesäß oder Beine ziehen.",
+  "was_passiert": "Die Wirbelsäule ist seitlich gekrümmt und verdreht. Muskeln müssen mehr arbeiten, um den Körper aufrecht zu halten. Wird ein Nerv gedrückt, kommen Beinschmerz und Kribbeln dazu.",
+  "ursachen": [
+   {
+    "text": "Verschleiß der Bandscheiben im Alter",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Skoliose aus der Jugend",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Wirbelbrüche bei Osteoporose",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Seltener Nerven- oder Muskelkrankheiten",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Rumpfmuskeln kräftigen",
+   "Ausdauer trainieren, zum Beispiel Schwimmen, Walking oder Radfahren"
+  ],
+  "vorbeugen": [
+   "Der Krümmung selbst kann man nach den geprüften Quellen nicht vorbeugen. Bei Jugendlichen kann ein Korsett die Zunahme bremsen."
+  ],
+  "mythos": "Irrtum: Übungen machen die Wirbelsäule wieder gerade. Richtig ist: Sie können Beschwerden lindern, die Krümmung aber nicht beseitigen.",
+  "behandlung": "Meist Physiotherapie und zeitweise Schmerzmittel. Eine Operation kommt bei starker Einschränkung oder Nervenproblemen infrage; gute Vergleichsstudien fehlen.",
+  "arzt": [
+   "Taubheit im Schritt, Blasen- oder Darmstörung oder Beinlähmung: 112",
+   "Krümmung bei Kindern oder Jugendlichen fällt neu auf",
+   "Zunehmende Schwäche im Bein"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Skoliose bei Erwachsenen – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/skoliose-bei-erwachsenen.html"
+   },
+   {
+    "titel": "Skoliose bei Erwachsenen ohne Operation behandeln – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/skoliose-bei-erwachsenen-ohne-operation-behandeln.html"
+   },
+   {
+    "titel": "Skoliose im Jugendalter – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/skoliose-im-jugendalter.html"
+   }
+  ]
+ },
+ {
+  "id": "kaudasyndrom",
+  "name": "Kaudasyndrom",
+  "fachname": "Cauda-equina-Syndrom",
+  "region": "Lendenwirbelsäule",
+  "ort": "Unterer Rücken, Schritt, beide Beine",
+  "art": "Nerv",
+  "haeufigkeit": "selten",
+  "gefuehl": "Rückenschmerz mit Taubheit im Schritt, wie bei einer Reithose. Wasserlassen oder Stuhlgang funktionieren plötzlich nicht richtig, die Beine werden schwach.",
+  "was_passiert": "Das Nervenbündel am unteren Ende des Rückenmarks wird stark gedrückt. Ohne schnelle Entlastung können Lähmung und Inkontinenz bleiben.",
+  "ursachen": [
+   {
+    "text": "Großer Bandscheibenvorfall ist der häufigste Grund",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Tumor, Abszess oder Blutung im Wirbelkanal",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Sofort 112 rufen, nicht bis zum nächsten Tag warten"
+  ],
+  "vorbeugen": [
+   "Vorbeugen lässt sich kaum. Entscheidend ist, die Warnzeichen zu kennen und sofort zu handeln."
+  ],
+  "mythos": "Irrtum: Taubheit im Schritt vergeht mit dem Rückenschmerz. Richtig ist: Sie ist ein Notfallzeichen, bei dem jede Stunde zählt.",
+  "behandlung": "Ein MRT wird sofort gemacht. Danach wird der Druck meist umgehend durch eine Operation beseitigt.",
+  "arzt": [
+   "Taubheit an Gesäß, Damm oder Genitalien: 112",
+   "Harnverhalt oder ungewollter Urin- oder Stuhlabgang: 112",
+   "Schwäche in beiden Beinen: 112"
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Kauda-Syndrom – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/st%C3%B6rungen-der-hirn-r%C3%BCckenmarks-und-nervenfunktion/erkrankungen-des-r%C3%BCckenmarks/kauda-syndrom"
+   },
+   {
+    "titel": "Cauda-equina-Syndrom – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/profi/neurologische-krankheiten/erkrankungen-des-r%C3%BCckenmarks/cauda-equina-syndrom"
+   },
+   {
+    "titel": "Rückenschmerzen: Wann zur Ärztin oder zum Arzt? – gesundheitsinformation.de (IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/rueckenschmerzen-wann-zur-aerztin-oder-zum-arzt.html"
+   }
+  ]
+ },
+ {
+  "id": "wirbelsaeulen-infektion",
+  "name": "Eitrige Entzündung an der Wirbelsäule",
+  "fachname": "Spondylodiszitis / spinaler Epiduralabszess",
+  "region": "Lendenwirbelsäule",
+  "ort": "Ein Abschnitt der Wirbelsäule",
+  "art": "Entzündung",
+  "haeufigkeit": "selten",
+  "gefuehl": "Starker, dauernder Rückenschmerz an einer Stelle, die beim Klopfen wehtut. Fieber kommt oft, aber nicht immer dazu.",
+  "was_passiert": "Keime siedeln sich in Bandscheibe, Wirbel oder Wirbelkanal an, meist über das Blut. Eiter kann auf das Rückenmark drücken und Lähmungen verursachen.",
+  "ursachen": [
+   {
+    "text": "Bakterien, am häufigsten Staphylokokken",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Ausbreitung von einer anderen Infektion im Körper",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Bei einem Teil bleibt die Quelle unklar",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Sofort in eine Klinik, bei Lähmung oder Benommenheit 112"
+  ],
+  "vorbeugen": [
+   "In den geprüften Quellen fand sich keine belegte Maßnahme, die dieser Beschwerde sicher vorbeugt."
+  ],
+  "mythos": "Irrtum: Ohne Fieber ist es keine Infektion. Richtig ist: Bei vielen Betroffenen fehlt das Fieber.",
+  "behandlung": "Ein MRT sichert die Diagnose. Antibiotika werden über längere Zeit gegeben, bei Druck auf Nerven wird operiert.",
+  "arzt": [
+   "Rückenschmerz mit Fieber oder Schüttelfrost: sofort",
+   "Taubheit im Schritt, Blasen- oder Darmstörung oder Beinlähmung: 112",
+   "Neuer starker Rückenschmerz nach einer Infektion oder einem Eingriff"
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Epiduralabszess in der Wirbelsäule – MSD Manual",
+    "url": "https://www.msdmanuals.com/de/heim/st%C3%B6rungen-der-hirn-r%C3%BCckenmarks-und-nervenfunktion/erkrankungen-des-r%C3%BCckenmarks/epiduralabszess-in-der-wirbels%C3%A4ule"
+   },
+   {
+    "titel": "Imaging in spinal infections – PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10562850/"
+   },
+   {
+    "titel": "Internal differential diagnoses in acute back pain – PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9894948/"
+   }
+  ]
+ },
+ {
+  "id": "wirbelsaeulen-metastasen",
+  "name": "Rückenschmerz durch Krebs-Absiedlungen",
+  "fachname": "Wirbelsäulenmetastasen / metastatische Rückenmarkkompression",
+  "region": "Wirbelsäule",
+  "ort": "Überall, häufig auch im Brustbereich",
+  "art": "Knochen",
+  "haeufigkeit": "selten",
+  "gefuehl": "Neuer, zunehmender Rückenschmerz, der auch nachts und im Liegen quält. Er kann wie ein enges Band um Brust oder Bauch liegen.",
+  "was_passiert": "Krebszellen haben sich in Wirbeln angesiedelt und schwächen den Knochen. Drücken sie auf das Rückenmark, drohen schnell bleibende Lähmungen.",
+  "ursachen": [
+   {
+    "text": "Absiedlungen einer Krebserkrankung in den Wirbeln",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Bei bekannter Krebserkrankung neuen Rückenschmerz sofort melden",
+   "Bei Lähmung oder Blasenstörung 112 rufen"
+  ],
+  "vorbeugen": [
+   "In den geprüften Quellen fand sich keine belegte Maßnahme, die dieser Beschwerde sicher vorbeugt."
+  ],
+  "mythos": "Irrtum: Nächtlicher Rückenschmerz bedeutet Krebs. Richtig ist: Meist nicht; bei früherer oder bestehender Krebserkrankung muss er aber schnell geprüft werden.",
+  "behandlung": "Ein MRT der Wirbelsäule wird rasch gemacht. Behandelt wird mit Kortison, Bestrahlung oder Operation.",
+  "arzt": [
+   "Schwäche, Taubheit oder unsicherer Gang: 112",
+   "Blasen- oder Darmstörung: 112",
+   "Neuer Rückenschmerz bei Krebs: innerhalb von 24 Stunden"
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Metastatic spinal cord compression – South Tees Hospitals NHS",
+    "url": "https://www.southtees.nhs.uk/services/cancer-institute/radiotherapy/patient-information-for-radiotherapy/metastatic-spinal-cord-compression-information-for-patients/"
+   },
+   {
+    "titel": "Metastatic Spinal Cord Compression – North Tees and Hartlepool NHS",
+    "url": "https://www.nth.nhs.uk/resources/metastatic-spinal-cord-compression-mscc/"
+   }
+  ]
+ },
+ {
+  "id": "isg-schmerz",
+  "name": "Schmerz am Kreuzbein-Darmbein-Gelenk",
+  "fachname": "ISG-Syndrom / Sakroiliakalgelenk-Schmerz",
+  "region": "Kreuzbein und ISG",
+  "ort": "Tief am Rücken, seitlich über dem Gesäß",
+  "art": "Gelenk",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Meist einseitiger Schmerz tief über dem Gesäß. Er kann in Gesäß, Leiste oder Oberschenkel ziehen.",
+  "was_passiert": "Das straffe Gelenk zwischen Kreuzbein und Becken ist gereizt. Es soll etwa 16 bis 30 Prozent der länger dauernden mechanischen Kreuzschmerzen erklären. Auf Bildern lässt es sich nicht sicher als Ursache erkennen.",
+  "ursachen": [
+   {
+    "text": "Sturz oder Verletzung",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Schwangerschaft",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Frühere Versteifungsoperation der Wirbelsäule",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Entzündung des Gelenks, etwa bei Morbus Bechterew",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "In Bewegung bleiben",
+   "Becken- und Rumpfmuskeln kräftigen"
+  ],
+  "vorbeugen": [
+   "In den geprüften Quellen fand sich keine belegte Maßnahme, die dieser Beschwerde sicher vorbeugt."
+  ],
+  "mythos": "Irrtum: Das Gelenk ist ausgerenkt und muss eingerenkt werden. Richtig ist: Es ist sehr straff; meist ist es gereizt und nicht verschoben.",
+  "behandlung": "Zuerst Physiotherapie und Schmerzmittel. Eine Spritze ins Gelenk kann bei Diagnose und Linderung helfen.",
+  "arzt": [
+   "Taubheit im Schritt, Blasen- oder Darmstörung oder Beinlähmung: 112",
+   "Fieber dazu: sofort",
+   "Nächtlicher Schmerz mit langer Morgensteife bei jungen Menschen"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Successful Diagnosis of Sacroiliac Joint Dysfunction – PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8517984/"
+   },
+   {
+    "titel": "Sacroiliitis: Review on Anatomy, Diagnosis, and Treatment – PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9812593/"
+   },
+   {
+    "titel": "Sacroiliac Joint Injury – StatPearls, NCBI Bookshelf",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK557881/"
+   }
+  ]
+ },
+ {
+  "id": "beckenschmerz-schwangerschaft",
+  "name": "Becken- und Kreuzschmerz in der Schwangerschaft",
+  "fachname": "Schwangerschaftsbedingter Beckengürtelschmerz",
+  "region": "Kreuzbein und ISG",
+  "ort": "Kreuzbein, Becken und Schambein",
+  "art": "Gelenk",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Schmerz hinten am Becken oder am Schambein. Er ist beim Gehen, Treppensteigen und Umdrehen im Bett stärker.",
+  "was_passiert": "Die Gelenke des Beckens werden in der Schwangerschaft anders belastet. Dadurch werden Gelenke, Bänder und Muskeln gereizt.",
+  "ursachen": [
+   {
+    "text": "Veränderte Belastung von Becken und Rücken in der Schwangerschaft",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Hormonelle Lockerung der Bänder",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Beschwerdefreie Bewegung, etwa Spaziergänge oder Schwimmen",
+   "Knie beim Umdrehen zusammenhalten, Kissen zwischen die Knie",
+   "Treppen Stufe für Stufe, Wege aufteilen"
+  ],
+  "vorbeugen": [
+   "Sicher verhindern lässt es sich nach den geprüften Quellen nicht; Übungen und schonende Bewegungen können Beschwerden verringern."
+  ],
+  "mythos": null,
+  "behandlung": "Physiotherapie mit Übungen für Becken und Beckenboden, manchmal ein Stützgürtel. Medikamente nur nach ärztlicher Absprache.",
+  "arzt": [
+   "Blutung, regelmäßige Bauchschmerzen oder Fruchtwasserabgang: sofort in die Klinik",
+   "Taubheit im Schritt, Blasen- oder Darmstörung oder Beinlähmung: 112",
+   "Fieber oder Brennen beim Wasserlassen",
+   "Einseitig geschwollenes, schmerzendes Bein: sofort"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Pelvic girdle pain in pregnancy – Dynamic Health, NHS",
+    "url": "https://www.dynamichealth.nhs.uk/help-and-advice/pelvic-health/pelvic-girdle-pain-in-pregnancy/"
+   },
+   {
+    "titel": "Pelvic girdle pain (PGP) in pregnancy – Cambridge University Hospitals NHS",
+    "url": "https://www.cuh.nhs.uk/patient-information/pelvic-girdle-pain-pgp-in-pregnancy/"
+   }
+  ]
+ },
+ {
+  "id": "steissbeinschmerz",
+  "name": "Steißbeinschmerz",
+  "fachname": "Kokzygodynie",
+  "region": "Steißbein",
+  "ort": "Unterste Spitze der Wirbelsäule",
+  "art": "Knochen",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Punktgenauer Schmerz am Steißbein, vor allem beim Sitzen. Beim Aufstehen sticht es oft besonders.",
+  "was_passiert": "Das Steißbein oder seine Bänder sind gereizt, häufig nach einem Sturz. Oft bewegt es sich beim Sitzen stärker als normal.",
+  "ursachen": [
+   {
+    "text": "Sturz auf das Gesäß",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Geburt",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Abnorme Beweglichkeit des Steißbeins",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Manchmal findet sich kein Grund",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Langes oder ungünstiges Sitzen, auch beim Autofahren oder Radfahren",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Sitzkissen benutzen, das das Steißbein entlastet",
+   "Öfter aufstehen und Sitzposition wechseln"
+  ],
+  "vorbeugen": [
+   "Sichere Vorbeugung ist nicht belegt. Da langes Sitzen ein Auslöser sein kann, sind Pausen und Aufstehen sinnvoll."
+  ],
+  "mythos": null,
+  "behandlung": "Meist genügen Kissen, Schmerzmittel und Physiotherapie. Bei hartnäckigem Schmerz kommen Spritzen, selten eine Operation infrage.",
+  "arzt": [
+   "Rote, warme Schwellung oder Eiter",
+   "Fieber oder Gewichtsverlust dazu",
+   "Taubheit im Schritt, Blasen- oder Darmstörung oder Beinlähmung: 112",
+   "Schmerz über mehrere Wochen"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Diagnosis and management of sacrococcygeal pain – PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7807997/"
+   },
+   {
+    "titel": "Contemporary Management of Coccydynia – PubMed Central",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13152700/"
+   },
+   {
+    "titel": "Tailbone (coccyx) pain, 111 Wales – NHS",
+    "url": "https://111.wales.nhs.uk/coccydynia/"
+   }
+  ]
+ },
+ {
+  "id": "steissbeinfistel",
+  "name": "Steißbeinfistel und Abszess",
+  "fachname": "Sinus pilonidalis",
+  "region": "Steißbein",
+  "ort": "Oberes Ende der Gesäßfalte",
+  "art": "Haut",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Schmerzhafte, rote Schwellung in der Gesäßfalte. Manchmal nässt eine kleine Öffnung; ohne Entzündung spürt man oft nichts.",
+  "was_passiert": "Durch Reibung in der Gesäßfalte bohren sich abgebrochene Haare in die Haut. Es entsteht ein kleiner Gang. Entzündet er sich, sammelt sich Eiter.",
+  "ursachen": [
+   {
+    "text": "Abgebrochene Haare, die sich in die Haut bohren",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Starke Behaarung und starkes Schwitzen begünstigen es",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Bereich sauber und trocken halten",
+   "Nicht selbst ausdrücken oder aufstechen"
+  ],
+  "vorbeugen": [
+   "Lose Haare regelmäßig durch Duschen oder Baden aus der Gesäßfalte entfernen",
+   "Nach einer Operation kann Laser-Haarentfernung Rückfälle verringern; empfohlen wird das vor allem bei jungen Menschen unter 22 Jahren"
+  ],
+  "mythos": "Irrtum: Jede Steißbeinfistel muss operiert werden. Richtig ist: Ohne Beschwerden ist laut Leitlinie keine Behandlung nötig.",
+  "behandlung": "Ein Abszess wird zeitnah geöffnet. Eine bleibende Fistel wird später operiert; je nach Methode sind Rückfälle verschieden häufig.",
+  "arzt": [
+   "Starker Schmerz, Schwellung oder Eiter: am selben Tag",
+   "Fieber oder schnell größer werdende Rötung: sofort"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "S3-Leitlinie Sinus pilonidalis, Patientenfassung (2026) – AWMF",
+    "url": "https://register.awmf.org/assets/guidelines/081-009p1_S3_Sinus_pilonidalis_2026-04.pdf"
+   },
+   {
+    "titel": "Pilonidal sinus – NHS",
+    "url": "https://www.nhs.uk/conditions/pilonidal-sinus/"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1477 @@
+[
+[
+"(first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth)_metatarsal_bone",
+"$1. Mittelfußknochen",
+"Mittelfußknochen"
+],
+[
+"(first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth)_metacarpal_bone",
+"$1. Mittelhandknochen",
+"Mittelhandknochen"
+],
+[
+"distal_phalanx_of_first_finger_of_foot",
+"Endglied der Großzehe",
+"Zehenendglieder"
+],
+[
+"proximal_phalanx_of_first_finger_of_foot",
+"Grundglied der Großzehe",
+"Zehengrundglieder"
+],
+[
+"distal_phalanx_of_(first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth)_finger_of_foot",
+"Endglied der $1. Zehe",
+"Zehenendglieder"
+],
+[
+"distal_phalanx_of_first_finger_of_hand",
+"Endglied des Daumens",
+"Fingerendglieder"
+],
+[
+"distal_phalanx_of_second_finger_of_hand",
+"Endglied des Zeigefingers",
+"Fingerendglieder"
+],
+[
+"distal_phalanx_of_third_finger_of_hand",
+"Endglied des Mittelfingers",
+"Fingerendglieder"
+],
+[
+"distal_phalanx_of_fourth_finger_of_hand",
+"Endglied des Ringfingers",
+"Fingerendglieder"
+],
+[
+"distal_phalanx_of_fifth_finger_of_hand",
+"Endglied des kleinen Fingers",
+"Fingerendglieder"
+],
+[
+"distal_phalanx_of_first_finger_of_foot",
+"Endglied der Großzehe",
+"Zehenendglieder"
+],
+[
+"proximal_phalanx_of_first_finger_of_foot",
+"Grundglied der Großzehe",
+"Zehengrundglieder"
+],
+[
+"middle_phalanx_of_(first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth)_finger_of_foot",
+"Mittelglied der $1. Zehe",
+"Zehenmittelglieder"
+],
+[
+"middle_phalanx_of_first_finger_of_hand",
+"Mittelglied des Daumens",
+"Fingermittelglieder"
+],
+[
+"middle_phalanx_of_second_finger_of_hand",
+"Mittelglied des Zeigefingers",
+"Fingermittelglieder"
+],
+[
+"middle_phalanx_of_third_finger_of_hand",
+"Mittelglied des Mittelfingers",
+"Fingermittelglieder"
+],
+[
+"middle_phalanx_of_fourth_finger_of_hand",
+"Mittelglied des Ringfingers",
+"Fingermittelglieder"
+],
+[
+"middle_phalanx_of_fifth_finger_of_hand",
+"Mittelglied des kleinen Fingers",
+"Fingermittelglieder"
+],
+[
+"distal_phalanx_of_first_finger_of_foot",
+"Endglied der Großzehe",
+"Zehenendglieder"
+],
+[
+"proximal_phalanx_of_first_finger_of_foot",
+"Grundglied der Großzehe",
+"Zehengrundglieder"
+],
+[
+"proximal_phalanx_of_(first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth)_finger_of_foot",
+"Grundglied der $1. Zehe",
+"Zehengrundglieder"
+],
+[
+"proximal_phalanx_of_first_finger_of_hand",
+"Grundglied des Daumens",
+"Fingergrundglieder"
+],
+[
+"proximal_phalanx_of_second_finger_of_hand",
+"Grundglied des Zeigefingers",
+"Fingergrundglieder"
+],
+[
+"proximal_phalanx_of_third_finger_of_hand",
+"Grundglied des Mittelfingers",
+"Fingergrundglieder"
+],
+[
+"proximal_phalanx_of_fourth_finger_of_hand",
+"Grundglied des Ringfingers",
+"Fingergrundglieder"
+],
+[
+"proximal_phalanx_of_fifth_finger_of_hand",
+"Grundglied des kleinen Fingers",
+"Fingergrundglieder"
+],
+[
+"sesamoid_bones_of_foot",
+"Sesambeine am Fuß",
+null
+],
+[
+"talus",
+"Sprungbein",
+null
+],
+[
+"femur",
+"Oberschenkelknochen",
+null
+],
+[
+"ethmoid_bone",
+"Siebbein",
+null
+],
+[
+".*cells_of_ethmoid_bone",
+"Siebbeinzellen",
+"Siebbein"
+],
+[
+"sphenoid_bone",
+"Keilbein (Schädel)",
+null
+],
+[
+"sinus_of_frontal_bone",
+"Stirnhöhle",
+"Stirnbein"
+],
+[
+"sinus_of_sphenoid_bone",
+"Keilbeinhöhle",
+"Keilbein (Schädel)"
+],
+[
+"arytenoid_cartilage",
+"Stellknorpel",
+"Kehlkopf"
+],
+[
+"corniculate_cartilage",
+"Hörnchenknorpel",
+"Kehlkopf"
+],
+[
+"cricoid_cartilage",
+"Ringknorpel",
+"Kehlkopf"
+],
+[
+"thyroid_cartilage",
+"Schildknorpel",
+"Kehlkopf"
+],
+[
+"major_alar_cartilage",
+"Nasenflügelknorpel",
+null
+],
+[
+"nasal_septal_cartilage",
+"Nasenscheidewand-Knorpel",
+null
+],
+[
+"lower_canine",
+"Unterer Eckzahn",
+null
+],
+[
+"lower_(lateral|medial)_incisor",
+"Unterer Schneidezahn",
+null
+],
+[
+"lower_(first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth)_molar_tooth",
+"Unterer $1. Backenzahn",
+null
+],
+[
+"lower_(first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth)_premolar",
+"Unterer $1. Vormahlzahn",
+null
+],
+[
+"upper_canine",
+"Oberer Eckzahn",
+null
+],
+[
+"upper_(lateral|medial)_incisor",
+"Oberer Schneidezahn",
+null
+],
+[
+"upper_(first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth)_molar_tooth",
+"Oberer $1. Backenzahn",
+null
+],
+[
+"upper_(first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth)_premolar",
+"Oberer $1. Vormahlzahn",
+null
+],
+[
+"(first)_rib",
+"$1. Rippe",
+"Echte Rippen (1 bis 7)"
+],
+[
+"(second)_rib",
+"$1. Rippe",
+"Echte Rippen (1 bis 7)"
+],
+[
+"(third)_rib",
+"$1. Rippe",
+"Echte Rippen (1 bis 7)"
+],
+[
+"(fourth)_rib",
+"$1. Rippe",
+"Echte Rippen (1 bis 7)"
+],
+[
+"(fifth)_rib",
+"$1. Rippe",
+"Echte Rippen (1 bis 7)"
+],
+[
+"(sixth)_rib",
+"$1. Rippe",
+"Echte Rippen (1 bis 7)"
+],
+[
+"(seventh)_rib",
+"$1. Rippe",
+"Echte Rippen (1 bis 7)"
+],
+[
+"(eighth|ninth|tenth)_rib",
+"$1. Rippe",
+"Falsche Rippen (8 bis 10)"
+],
+[
+"(eleventh|twelfth)_rib",
+"$1. Rippe",
+"Freie Rippen (11 und 12)"
+],
+[
+"costal_cartilage_of_(first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth)_rib",
+"Knorpel der $1. Rippe",
+null
+],
+[
+"body_of_sternum",
+"Brustbeinkörper",
+"Brustbein"
+],
+[
+"manubrium_of_sternum",
+"Handgriff des Brustbeins",
+"Brustbein"
+],
+[
+"xiphoid_process",
+"Schwertfortsatz",
+"Brustbein"
+],
+[
+"vertebra_c(\\d)",
+"$1. Halswirbel",
+"Halswirbel 3 bis 7"
+],
+[
+"vertebra_t(\\d+)",
+"$1. Brustwirbel",
+"Brustwirbel"
+],
+[
+"vertebra_l(\\d)",
+"$1. Lendenwirbel",
+"Lendenwirbel"
+],
+[
+"intervertebral_disc_(\\w+)_(\\w+)",
+"Bandscheibe $1/$2",
+"Bandscheibe"
+],
+[
+"nucleus_pulposus_(\\w+)_(\\w+)",
+"Bandscheibenkern $1/$2",
+"Bandscheibe"
+],
+[
+"(anterior|posterior|transverse)_tibiofibular_ligament",
+"Syndesmosenband",
+"Oberes Sprunggelenk"
+],
+[
+"posterior_talofibular_ligament",
+"Hinteres Außenband am Sprunggelenk",
+"Oberes Sprunggelenk"
+],
+[
+"anterior_talofibular_ligament",
+"Vorderes Außenband am Sprunggelenk",
+null
+],
+[
+"(posterior_tibiotalar|tibiocalcaneal|tibionavicular)_ligament",
+"Teil des Deltabandes",
+"Innenband am Sprunggelenk (Deltaband)"
+],
+[
+"acetabular_labrum",
+"Gelenklippe der Hüfte",
+"Hüftgelenk"
+],
+[
+"articular_capsule_of_hip_joint",
+"Kapsel des Hüftgelenks",
+"Hüftgelenk"
+],
+[
+".*iliofemoral_ligament",
+"Darmbein-Schenkel-Band",
+null
+],
+[
+"ligament_of_head_of_femur",
+"Hüftkopfband",
+"Hüftgelenk"
+],
+[
+"articular_capsule_of_knee_joint",
+"Kapsel des Kniegelenks",
+"Kniegelenk"
+],
+[
+"infrapatellar_fat_pad",
+"Hoffa-Fettkörper",
+"Kniegelenk"
+],
+[
+"posterior_cruciate_ligament",
+"Hinteres Kreuzband",
+null
+],
+[
+"anterior_cruciate_ligament",
+"Vorderes Kreuzband",
+null
+],
+[
+".*tibial_collateral_ligament",
+"Innenband des Knies",
+null
+],
+[
+".*menisc.*ligament.*|transverse_ligament_of_knee",
+"Halteband des Meniskus",
+"Kniegelenk"
+],
+[
+"long_plantar_ligament",
+"Langes Sohlenband",
+null
+],
+[
+"plantar_calcaneonavicular_ligament",
+"Pfannenband",
+null
+],
+[
+".*sacro_iliac_ligament",
+"Band am Kreuzbein-Darmbein-Gelenk",
+"Kreuzbein-Darmbein-Gelenk"
+],
+[
+"iliolumbar_ligament",
+"Darmbein-Lenden-Band",
+null
+],
+[
+"sacrospinous_ligament",
+"Kreuzbein-Sitzbeinstachel-Band",
+null
+],
+[
+"interpubic_disc",
+"Scheibe der Schambeinfuge",
+"Schambeinfuge"
+],
+[
+"(inferior|superior)_pubic_ligament",
+"Band der Schambeinfuge",
+"Schambeinfuge"
+],
+[
+"articular_capsule_of_temporomandibular_joint",
+"Kapsel des Kiefergelenks",
+"Kiefergelenk"
+],
+[
+"articular_disc_of_temporomandibular_joint",
+"Knorpelscheibe des Kiefergelenks",
+"Kiefergelenk"
+],
+[
+"articular_disc_of_distal_radio_ulnar_joint",
+"Knorpelscheibe am Handgelenk",
+"Handgelenk (körpernah)"
+],
+[
+"annular_ligament_of_radius",
+"Ringband der Speiche",
+"Ellenbogengelenk"
+],
+[
+"articular_capsule_of_elbow_joint",
+"Kapsel des Ellenbogengelenks",
+"Ellenbogengelenk"
+],
+[
+"radial_collateral_ligament",
+"Außenband am Ellenbogen",
+"Ellenbogengelenk"
+],
+[
+"ulnar_collateral_ligament",
+"Innenband am Ellenbogen",
+"Ellenbogengelenk"
+],
+[
+"articular_capsule_of_glenohumeral_joint",
+"Kapsel des Schultergelenks",
+"Schultergelenk"
+],
+[
+"glenoid_labrum",
+"Gelenklippe der Schulter",
+"Schultergelenk"
+],
+[
+"coraco_acromial_ligament",
+"Schulterdachband",
+null
+],
+[
+"(conoid|trapezoid)_ligament",
+"Rabenschnabel-Schlüsselbein-Band",
+null
+],
+[
+".*_glenohumeral_ligament",
+"Vordere Kapselbänder der Schulter",
+null
+],
+[
+"acromioclavicular_ligament|articular_.*acromioclavicular_joint",
+"Schultereckgelenk",
+null
+],
+[
+".*sternoclavicular_(joint|ligament)",
+"Inneres Schlüsselbeingelenk",
+null
+],
+[
+"scapholunate_interosseous_ligament",
+"Kahnbein-Mondbein-Band (SL-Band)",
+null
+],
+[
+"ligamenta_flava",
+"Gelbe Bänder",
+"Gelbes Band"
+],
+[
+"nuchal_ligament",
+"Nackenband",
+null
+],
+[
+"interspinous_ligaments",
+"Zwischendornbänder",
+null
+],
+[
+"supraspinous_ligament",
+"Dornspitzenband",
+null
+],
+[
+"radial_collateral_ligament_of_wrist_joint",
+"Äußeres Seitenband des Handgelenks",
+null
+],
+[
+"ulnar_collateral_ligament_of_wrist_joint",
+"Inneres Seitenband des Handgelenks",
+null
+],
+[
+"linea_alba",
+"Weiße Linie der Bauchwand",
+"Gerader Bauchmuskel"
+],
+[
+"pyramidalis_muscle",
+"Pyramidenmuskel",
+null
+],
+[
+"deep_part_of_masseter",
+"Kaumuskel (Masseter)",
+"Kaumuskel (Masseter)"
+],
+[
+"superficial_part_of_masseter",
+"Kaumuskel (Masseter)",
+"Kaumuskel (Masseter)"
+],
+[
+"frontalis_muscle",
+"Stirnmuskel",
+"Stirnmuskel"
+],
+[
+"occipitalis_muscle",
+"Hinterhauptmuskel",
+null
+],
+[
+"nasalis_muscle",
+"Nasenmuskel",
+null
+],
+[
+"splenius_colli_muscle",
+"Riemenmuskel des Halses",
+null
+],
+[
+"rhomboid_major_muscle",
+"Großer Rautenmuskel",
+"Großer und kleiner Rautenmuskel"
+],
+[
+"rhomboid_minor_muscle",
+"Kleiner Rautenmuskel",
+"Großer und kleiner Rautenmuskel"
+],
+[
+"ascending_part_of_trapezius_muscle",
+"Kapuzenmuskel, unterer Teil",
+"Kapuzenmuskel"
+],
+[
+"descending_part_of_trapezius_muscle",
+"Kapuzenmuskel, oberer Teil",
+"Kapuzenmuskel"
+],
+[
+"transverse_part_of_trapezius_muscle",
+"Kapuzenmuskel, mittlerer Teil",
+"Kapuzenmuskel"
+],
+[
+"subacromial_bursa",
+"Schleimbeutel unter dem Schulterdach",
+null
+],
+[
+"subdeltoid_bursa",
+"Schleimbeutel unter dem Deltamuskel",
+null
+],
+[
+"anserine_bursa",
+"Gänsefuß-Schleimbeutel",
+null
+],
+[
+"subcutaneous_prepatellar_bursa",
+"Schleimbeutel vor der Kniescheibe",
+null
+],
+[
+"suprapatellar_bursa",
+"Schleimbeutel über der Kniescheibe",
+null
+],
+[
+"deep_infrapatellar_bursa",
+"Schleimbeutel unter der Kniescheibe",
+null
+],
+[
+"subcutaneous_infrapatellar_bursa",
+"Schleimbeutel unter der Kniescheibe",
+null
+],
+[
+"subtendinous_calcaneal_bursa",
+"Schleimbeutel vor der Achillessehne",
+null
+],
+[
+"subcutaneous_calcaneal_bursa",
+"Schleimbeutel an der Ferse",
+null
+],
+[
+"iliopectineal_bursa",
+"Hüftbeuger-Schleimbeutel",
+null
+],
+[
+"flexor_retinaculum_of_wrist",
+"Halteband der Handbeuger",
+"Halteband der Handbeuger"
+],
+[
+"extensor_retinaculum_of_wrist",
+"Halteband der Handstrecker",
+null
+],
+[
+"flexor_retinaculum_of_ankle",
+"Halteband am Innenknöchel",
+null
+],
+[
+"palmar_aponeurosis",
+"Sehnenplatte der Hohlhand",
+null
+],
+[
+"plantar_aponeurosis",
+"Plantarfaszie",
+"Plantarfaszie"
+],
+[
+"external_anal_sphincter",
+"Äußerer Afterschließmuskel",
+"Äußerer Afterschließmuskel"
+],
+[
+"pubo_analis_muscle",
+"Beckenbodenmuskel",
+null
+],
+[
+"subclavius_muscle",
+"Unterschlüsselbeinmuskel",
+null
+],
+[
+".*trochanteric_bursa.*",
+"Schleimbeutel am großen Rollhügel",
+null
+],
+[
+".*bursa.*of_(.*)",
+"Schleimbeutel",
+null
+],
+[
+"intertubercular_tendon_sheath",
+"Sehnenscheide der langen Bizepssehne",
+"Lange Bizepssehne"
+],
+[
+"(common_|plantar_)?tendon_sheath.*|common_flexor_tendon_sheath|synovial_sheaths.*",
+"Sehnenscheide",
+null
+],
+[
+"extensor_digitorum_longus|tendon_of_extensor_digitorum_longus",
+"Langer Zehenstrecker",
+null
+],
+[
+"extensor_hallucis_longus",
+"Langer Großzehenstrecker",
+null
+],
+[
+"(inferior|superior)_gemellus_muscle",
+"Zwillingsmuskeln",
+null
+],
+[
+"obturator_internus",
+"Innerer Hüftlochmuskel",
+null
+],
+[
+"obturator_externus",
+"Äußerer Hüftlochmuskel",
+null
+],
+[
+".*_adductor_hallucis",
+"Großzehenanzieher",
+null
+],
+[
+"extensor_(digitorum|hallucis)_brevis",
+"Kurzer Zehenstrecker",
+null
+],
+[
+"flexor_digitorum_brevis",
+"Kurzer Zehenbeuger",
+null
+],
+[
+".*flexor_hallucis_brevis",
+"Kurzer Großzehenbeuger",
+null
+],
+[
+"flexor_hallucis_longus",
+"Langer Großzehenbeuger",
+null
+],
+[
+".*_head_of_gastrocnemius",
+"Zwillingswadenmuskel",
+null
+],
+[
+".*_head_of_biceps_femoris",
+"Zweiköpfiger Schenkelmuskel",
+null
+],
+[
+".*_head_of_biceps_brachii",
+"Zweiköpfiger Armmuskel (Bizeps)",
+null
+],
+[
+".*_head_of_triceps_brachii",
+"Dreiköpfiger Armmuskel (Trizeps)",
+null
+],
+[
+"flexor_digitorum_profundus",
+"Tiefer Fingerbeuger",
+null
+],
+[
+".*flexor_digitorum_superficialis",
+"Oberflächlicher Fingerbeuger",
+null
+],
+[
+"flexor_pollicis_longus",
+"Langer Daumenbeuger",
+null
+],
+[
+".*pronator_teres",
+"Runder Einwärtsdreher",
+null
+],
+[
+"flexor_carpi_radialis",
+"Speichenseitiger Handbeuger",
+null
+],
+[
+".*flexor_carpi_ulnaris",
+"Ellenseitiger Handbeuger",
+null
+],
+[
+"abductor_pollicis_brevis",
+"Kurzer Daumenabspreizer",
+null
+],
+[
+"abductor_pollicis_longus",
+"Langer Daumenabspreizer",
+null
+],
+[
+".*flexor_pollicis_brevis",
+"Kurzer Daumenbeuger",
+null
+],
+[
+".*adductor_pollicis",
+"Daumenanzieher",
+null
+],
+[
+"flexor_digiti_minimi_of_hand",
+"Kurzer Kleinfingerbeuger (Hand)",
+null
+],
+[
+"opponens_digiti_minimi_muscle_of_hand",
+"Kleinfingergegensteller",
+null
+],
+[
+"extensor_pollicis_brevis",
+"Kurzer Daumenstrecker",
+null
+],
+[
+"extensor_pollicis_longus",
+"Langer Daumenstrecker",
+null
+],
+[
+"extensor_carpi_radialis_brevis",
+"Kurzer speichenseitiger Handstrecker",
+null
+],
+[
+"extensor_carpi_radialis_longus",
+"Langer speichenseitiger Handstrecker",
+null
+],
+[
+".*extensor_carpi_ulnaris",
+"Ellenseitiger Handstrecker",
+null
+],
+[
+".*_part_of_deltoid_muscle",
+"Deltamuskel",
+null
+],
+[
+".*pectoralis_major_muscle",
+"Großer Brustmuskel",
+null
+],
+[
+"iliocostalis_.*",
+"Darmbein-Rippen-Muskel",
+null
+],
+[
+"longissimus_.*",
+"Längster Rückenmuskel",
+null
+],
+[
+"multifidus_.*",
+"Vielgefiederter Rückenmuskel",
+null
+],
+[
+"(rectus_posterior|obliquus).*capitis_muscle",
+"Kurze Nackenmuskeln",
+null
+],
+[
+".*_belly_of_digastric_muscle|intermediate_tendon_of_digastric_muscle",
+"Zweibäuchiger Muskel",
+null
+],
+[
+".*lateral_pterygoid_muscle",
+"Äußerer Flügelmuskel",
+null
+],
+[
+".*part_of_orbicularis_oculi",
+"Augenringmuskel",
+null
+],
+[
+"lateral_rectus_muscle",
+"Äußerer gerader Augenmuskel",
+null
+],
+[
+"superior_oblique_muscle",
+"Oberer schräger Augenmuskel",
+null
+],
+[
+"inferior_oblique_muscle",
+"Unterer schräger Augenmuskel",
+null
+],
+[
+"ascending_colon",
+"Aufsteigender Dickdarm",
+"Dickdarm"
+],
+[
+"descending_colon",
+"Absteigender Dickdarm",
+"Dickdarm"
+],
+[
+"sigmoid_colon",
+"S-förmiger Dickdarm (Sigma)",
+"Dickdarm"
+],
+[
+"transverse_colon",
+"Querdickdarm",
+"Dickdarm"
+],
+[
+"duodenum",
+"Zwölffingerdarm",
+"Dünndarm"
+],
+[
+"jejunum",
+"Leerdarm",
+"Dünndarm"
+],
+[
+"bile_duct",
+"Gallengang",
+"Gallenblase"
+],
+[
+"gingiva",
+"Zahnfleisch",
+null
+],
+[
+".*parotid_gland",
+"Ohrspeicheldrüse",
+null
+],
+[
+"sublingual_gland",
+"Unterzungendrüse",
+null
+],
+[
+"submandibular_gland",
+"Unterkieferdrüse",
+null
+],
+[
+"soft_palate",
+"Weicher Gaumen",
+null
+],
+[
+"tongue",
+"Zunge",
+null
+],
+[
+"uvula_of_palate",
+"Zäpfchen",
+null
+],
+[
+".*pancreatic_duct",
+"Gang der Bauchspeicheldrüse",
+"Bauchspeicheldrüse"
+],
+[
+"laryngopharynx|nasopharynx|oropharynx",
+"Rachen",
+null
+],
+[
+"(adeno|neuro)hypophysis",
+"Hirnanhangdrüse",
+null
+],
+[
+".*_parathyroid_gland",
+"Nebenschilddrüsen",
+null
+],
+[
+"pineal_gland",
+"Zirbeldrüse",
+null
+],
+[
+"thyroid_gland",
+"Schilddrüse",
+null
+],
+[
+"epiglottis",
+"Kehldeckel",
+"Kehlkopf"
+],
+[
+"superior_lobe_of_(left|right)_lung",
+"Oberer Lungenlappen",
+"Lunge"
+],
+[
+"middle_lobe_of_right_lung",
+"Mittlerer Lungenlappen",
+"Lunge"
+],
+[
+"inferior_lobe_of_(left|right)_lung",
+"Unterer Lungenlappen",
+"Lunge"
+],
+[
+".*bronchus.*",
+"Bronchie (Ast der Luftröhre)",
+"Luftröhre"
+],
+[
+"renal_cortex",
+"Nierenrinde",
+"Niere"
+],
+[
+"renal_pyramids|renal_papillae|renal_columns",
+"Nierenmark",
+"Niere"
+],
+[
+"hilum_of_kidney",
+"Nierenpforte",
+"Niere"
+],
+[
+"renal_pelvis|major_calices|minor_calices",
+"Nierenbecken und Nierenkelche",
+"Niere"
+],
+[
+"urethra",
+"Harnröhre",
+null
+],
+[
+"medulla_oblongata|pons|midbrain",
+"Hirnstamm",
+"Gehirn"
+],
+[
+"hypothalamus",
+"Hypothalamus",
+"Gehirn"
+],
+[
+"thalamus",
+"Thalamus",
+"Gehirn"
+],
+[
+"hippocampus",
+"Hippocampus (Gedächtnis)",
+"Gehirn"
+],
+[
+"cornea",
+"Hornhaut",
+"Auge"
+],
+[
+"iris",
+"Regenbogenhaut",
+"Auge"
+],
+[
+"lens",
+"Augenlinse",
+"Auge"
+],
+[
+"retina",
+"Netzhaut",
+"Auge"
+],
+[
+"sclera",
+"Lederhaut",
+"Auge"
+],
+[
+"vitreous_body",
+"Glaskörper",
+"Auge"
+],
+[
+"lacrimal_gland",
+"Tränendrüse",
+null
+],
+[
+"tympanic_membrane",
+"Trommelfell",
+"Ohr"
+],
+[
+".*semicircular_canal",
+"Bogengang (Gleichgewicht)",
+"Ohr"
+],
+[
+"auditory_tube",
+"Ohrtrompete",
+"Ohr"
+],
+[
+"central_canal.*|anterior_horn.*|posterior_horn.*|.*spinothalamic_tract|.*corticospinal_tract|cuneate_fasciculus|gracile_fasciculus|.*_fasciculus_proprius|.*spinal_tract|.*spinocerebellar_tract|spinotectal_tract|posterolateral_tract|intermedio.*|nucleus_proprius|lateral_intermediate_substance|spinal_reticular_process",
+"Rückenmark",
+null
+],
+[
+"sympathetic_trunk|ganglia_of_sympathetic_trunk|sympathetic_nerves",
+"Grenzstrang (Sympathikus)",
+null
+],
+[
+"cauda_equina",
+"Pferdeschweif (Cauda equina)",
+"Rückenmark"
+],
+[
+"spinal_ganglion|(anterior|posterior)_root_of_spinal_nerve",
+"Nervenwurzel am Rückenmark",
+"Rückenmark"
+],
+[
+"ophthalmic_nerve",
+"Augenast des Drillingsnervs",
+"Drillingsnerv (V)"
+],
+[
+"maxillary_nerve",
+"Oberkieferast des Drillingsnervs",
+"Drillingsnerv (V)"
+],
+[
+"inferior_alveolar_nerve",
+"Unterkiefernerv",
+"Drillingsnerv (V)"
+],
+[
+".*ulnar_nerve",
+"Ellennerv",
+null
+],
+[
+".*median_nerve",
+"Mittelnerv",
+null
+],
+[
+".*radial_nerve",
+"Speichennerv",
+null
+],
+[
+"posterior_interosseous_nerve_of_forearm",
+"Hinterer Zwischenknochennerv",
+null
+],
+[
+"anterior_interosseous_nerve_of_forearm",
+"Vorderer Zwischenknochennerv",
+null
+],
+[
+".*axillary_nerve",
+"Achselnerv",
+null
+],
+[
+"(lateral|medial)_pectoral_nerve",
+"Brustmuskelnerven",
+null
+],
+[
+".*subscapular_nerve",
+"Unterschulterblattnerven",
+null
+],
+[
+".*brachial_plexus",
+"Armgeflecht",
+null
+],
+[
+".*genitofemoral_nerve",
+"Scham-Schenkel-Nerv",
+null
+],
+[
+".*obturator_nerve",
+"Hüftlochnerv",
+null
+],
+[
+".*branches_of_femoral_nerve",
+"Oberschenkelnerv",
+null
+],
+[
+".*saphenous_nerve",
+"Rosennerv",
+null
+],
+[
+"lateral_femoral_cutaneous_nerve",
+"Seitlicher Oberschenkelhautnerv",
+null
+],
+[
+".*posterior_femoral_cutaneous_nerve",
+"Hinterer Oberschenkelhautnerv",
+null
+],
+[
+"pudendal_nerve",
+"Schamnerv",
+null
+],
+[
+".*deep_fibular_nerve",
+"Tiefer Wadenbeinnerv",
+null
+],
+[
+".*superficial_fibular_nerve|.*dorsal_cutaneous_nerve_of_foot",
+"Oberflächlicher Wadenbeinnerv",
+null
+],
+[
+".*sural.*",
+"Wadennerv",
+null
+],
+[
+".*lateral_plantar_nerve",
+"Äußerer Fußsohlennerv",
+null
+],
+[
+".*medial_plantar_nerve",
+"Innerer Fußsohlennerv",
+null
+],
+[
+"anterior_interventricular_artery|septal_branches_of_anterior.*|circumflex_artery_of_heart|(left|right)_coronary_artery|right_inferolateral.*",
+"Herzkranzgefäß",
+"Herzkranzgefäße"
+],
+[
+"left_atrium",
+"Linker Herzvorhof",
+"Herz"
+],
+[
+"right_atrium",
+"Rechter Herzvorhof",
+"Herz"
+],
+[
+"left_ventricle",
+"Linke Herzkammer",
+"Herz"
+],
+[
+"right_ventricle",
+"Rechte Herzkammer",
+"Herz"
+],
+[
+".*papillary_muscle.*",
+"Papillarmuskel im Herz",
+"Herz"
+],
+[
+".*leaflet.*",
+"Herzklappe",
+"Herz"
+],
+[
+".*pulmonary_artery|pulmonary_trunk|bifurcation_of_pulmonary_trunk|.*artery_of_(left|right)_lung",
+"Lungenarterie",
+null
+],
+[
+".*pulmonary_vein|.*vein_of_(left|right)_lung",
+"Lungenvene",
+null
+],
+[
+"aortic_arch",
+"Aortenbogen",
+"Hauptschlagader"
+],
+[
+"ascending_aorta",
+"Aufsteigende Hauptschlagader",
+"Hauptschlagader"
+],
+[
+"thoracic_aorta",
+"Hauptschlagader im Brustkorb",
+"Hauptschlagader"
+],
+[
+"abdominal_aorta",
+"Bauchschlagader",
+"Hauptschlagader"
+],
+[
+"(external|internal)_iliac_artery|.*division_of_internal_iliac_artery",
+"Beckenarterie",
+null
+],
+[
+"(left|right)_renal_artery|.*branch_of_renal_artery|intrarenal.*",
+"Nierenarterie",
+null
+],
+[
+"(left|right)_common_carotid_artery",
+"Gemeinsame Halsschlagader",
+null
+],
+[
+"internal_carotid_artery",
+"Innere Halsschlagader",
+null
+],
+[
+"external_carotid_artery",
+"Äußere Halsschlagader",
+null
+],
+[
+"(left|right)_subclavian_artery",
+"Schlüsselbeinarterie",
+null
+],
+[
+"axillary_artery",
+"Achselarterie",
+null
+],
+[
+"ulnar_artery",
+"Ellenarterie",
+null
+],
+[
+"coeliac_trunk",
+"Eingeweidestamm",
+null
+],
+[
+"superior_mesenteric_artery",
+"Obere Eingeweidearterie",
+null
+],
+[
+"inferior_mesenteric_artery",
+"Untere Eingeweidearterie",
+null
+],
+[
+"splenic_artery",
+"Milzarterie",
+null
+],
+[
+".*hepatic_artery",
+"Leberarterie",
+null
+],
+[
+"anterior_tibial_artery",
+"Vordere Schienbeinarterie",
+null
+],
+[
+"posterior_tibial_artery",
+"Hintere Schienbeinarterie",
+null
+],
+[
+"fibular_artery",
+"Wadenbeinarterie",
+null
+],
+[
+"deep_femoral_artery",
+"Tiefe Oberschenkelarterie",
+null
+],
+[
+"superficial_temporal_artery",
+"Schläfenarterie",
+null
+],
+[
+"basilar_artery",
+"Basisarterie des Gehirns",
+null
+],
+[
+"(anterior|middle|posterior)_cerebral_artery.*",
+"Hirnarterie",
+null
+],
+[
+"posterior_intercostal_arteries",
+"Zwischenrippenarterien",
+null
+],
+[
+"internal_thoracic_artery",
+"Innere Brustkorbarterie",
+null
+],
+[
+"popliteal_vein",
+"Kniekehlenvene",
+null
+],
+[
+".*sinus",
+"Hirnvenenleiter",
+null
+]
+]

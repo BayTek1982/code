@@ -1,0 +1,4308 @@
+[
+ {
+  "id": "kalkschulter",
+  "name": "Kalkschulter",
+  "fachname": "Tendinosis calcarea",
+  "region": "Schulter",
+  "ort": "Sehnenansatz unter dem Schulterdach, meist Supraspinatussehne; Schmerz vorn oder seitlich",
+  "art": "Sehne",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Schmerz und Druckempfindlichkeit vorn oder seitlich an der Schulter, oft auch ein Steifheitsgefühl. Der Schmerz kann plötzlich und ohne Verletzung sehr stark werden; manche spüren aber gar nichts.",
+  "was_passiert": "In einer Sehne der Rotatorenmanschette lagern sich Kalkkristalle (Hydroxylapatit) ab. Fachleute beschreiben mehrere Phasen: Die Sehne verändert sich, Kalk bildet sich, der Körper baut ihn wieder ab, danach erholt sich die Sehne. Die Ablagerung kann eine Entzündung auslösen und am Schulterdach reiben; nicht jeder durchläuft alle Phasen.",
+  "ursachen": [
+   {
+    "text": "Kalkkristalle in der Sehne sind die direkte Ursache. Warum sie entstehen, ist nicht vollständig geklärt.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Am häufigsten zwischen etwa 30 und 60 Jahren und bei Frauen öfter als bei Männern (Risikomerkmale, keine Ursachen).",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Umbau von Sehnengewebe in knorpelähnliches Gewebe, das verkalkt (aktiver Zellvorgang).",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Alterung und Verschleiß der Sehne mit verminderter Durchblutung.",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Überlastung der Sehne.",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Diabetes, Schilddrüsen- und andere Hormonstörungen: In Beobachtungsstudien kommen sie zusammen vor. Ein ursächlicher Zusammenhang ist nicht bewiesen.",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Erbliche Veranlagung.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Bewegungen meiden, die den Schmerz auslösen, zum Beispiel Arbeiten über Kopf.",
+   "Den Arm im schmerzarmen Bereich weiter bewegen; Übungen in der Physiotherapie lernen und zu Hause fortführen.",
+   "Geduld haben: Viele Beschwerden bessern sich über Wochen bis Monate ohne Operation, und der Körper kann den Kalk selbst abbauen.",
+   "Zur Ernährung fand diese Recherche keinen Beleg, dass Essen die Kalkablagerung auflöst."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist nicht belegt, weil die Ursache nicht geklärt ist. Es gibt auch keinen Nachweis, dass eine bestimmte Ernährung schützt."
+  ],
+  "mythos": "Irrtum: Der Kalk muss immer entfernt werden. Richtig ist: Er findet sich auch bei Menschen ohne Beschwerden (je nach Studie etwa 3 bis 20 von 100) und kann von selbst verschwinden. Wie viel Kalk bei einer Spülung herauskommt, sagt laut einer Übersicht wenig über den Erfolg aus.",
+  "behandlung": "Zuerst Schonung, Schmerzmittel, Physiotherapie, manchmal eine Kortisonspritze. Möglich sind auch Stoßwellen (Nutzen laut IGeL-Monitor „unklar“, Fachübersichten urteilen teils günstiger) oder das Anstechen und Spülen unter Ultraschall; eine Operation kommt erst infrage, wenn das nicht hilft.",
+  "arzt": [
+   "Starke Schmerzen oder ein sehr schwacher Arm",
+   "Schulter ist rot, warm oder geschwollen",
+   "Beschwerden nach einem Unfall",
+   "Taubheit oder Lähmung",
+   "Heißes, geschwollenes Gelenk mit Fieber: sofort abklären lassen, es kann eine Gelenkinfektion sein"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Calcific Tendinitis of the Shoulder (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/calcific-tendinitis-of-the-shoulder/"
+   },
+   {
+    "titel": "Hydroxylapatit-Ablagerungskrankheit (MSD Manual)",
+    "url": "https://msdmanuals.com/de/heim/knochen-gelenk-und-muskelerkrankungen/gicht-und-arthritis-mit-kalziumphosphat-kristallablagerung/hydroxylapatit-ablagerungskrankheit"
+   },
+   {
+    "titel": "IGeL-Monitor bewertet Stoßwellentherapie bei Kalkschulter und Tennisarm mit „unklar“ (Pressemitteilung 08/2025)",
+    "url": "https://igel-monitor.de/presse/pressemitteilungen/2025-08-19-igel-monitor-bewertet-stosswellentherapie-bei-der-kalkschulter-und-beim-tennisarm-mit-unklar.html"
+   },
+   {
+    "titel": "Evidenzbericht Stoßwellentherapie der Kalkschulter (IGeL-Monitor, PDF)",
+    "url": "https://igel-monitor.de/fileadmin/user_upload/Evidenzbericht_ausfuehrlich_ESWT_Kalkschulter.pdf"
+   },
+   {
+    "titel": "Calcified vs. Non-Calcified Tendinopathy of the Rotator Cuff (Review)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12416917/"
+   },
+   {
+    "titel": "Calcific tendinopathy of the shoulder: mechanisms, pathogenesis, and treatment",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6209365/"
+   },
+   {
+    "titel": "Diagnosis and treatment of calcific tendinitis of the shoulder",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7726362/"
+   },
+   {
+    "titel": "Therapeutic options in rotator cuff calcific tendinopathy",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11841982/"
+   },
+   {
+    "titel": "Pathogenesis of Shoulder Calcific Tendinopathy",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12984370/"
+   },
+   {
+    "titel": "Calcific tendinitis: natural history and association with endocrine disorders (Harvie et al., Univ. Oxford)",
+    "url": "https://www.ndorms.ox.ac.uk/publications/103871"
+   },
+   {
+    "titel": "Shock wave therapy for rotator cuff disease with or without calcification (Cochrane Review)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7059880/"
+   },
+   {
+    "titel": "Schulterschmerzen (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/schulterschmerzen.html"
+   }
+  ]
+ },
+ {
+  "id": "impingement-schulter",
+  "name": "Engpass-Syndrom der Schulter",
+  "fachname": "Subakromiales Schmerzsyndrom (Impingement)",
+  "region": "Schulter",
+  "ort": "Vorn und seitlich, unter dem Schulterdach",
+  "art": "Sehne",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Schmerz vorn oder seitlich beim Anheben des Arms und beim Greifen nach oben. Nachts ist er oft am stärksten.",
+  "was_passiert": "Beim Heben des Arms wird der Raum zwischen Schulterdach und Sehnen enger. Sehnen und Schleimbeutel werden dabei gereizt. Die genaue Schmerzquelle lässt sich oft nicht sicher bestimmen, denn ähnliche Bildbefunde haben auch Menschen ohne Beschwerden.",
+  "ursachen": [
+   {
+    "text": "Gereizte Sehnen der Rotatorenmanschette und gereizter Schleimbeutel, oft bei häufigem Arbeiten oder Sport über Kopf.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Knochensporne oder die Form des Schulterdachs engen den Raum ein.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Belastende Armbewegungen vorübergehend meiden, aber nicht ganz stillhalten.",
+   "Angeleitete Kräftigungsübungen lernen und regelmäßig zu Hause machen.",
+   "Kühlen kann kurzfristig lindern."
+  ],
+  "vorbeugen": [
+   "Für Überkopfsport: In einer Studie mit Handballern senkte ein Kräftigungs- und Beweglichkeitsprogramm im Aufwärmen Schulterprobleme um 28 %. Insgesamt ist die Beleglage noch dünn.",
+   "Für den Alltag ist keine sichere Vorbeugung belegt."
+  ],
+  "mythos": "Irrtum: Man muss mehr Platz unter dem Schulterdach schaffen. In zwei aussagekräftigen Studien half das Abfräsen von Knochen nicht besser als eine Scheinoperation.",
+  "behandlung": "Übungen, Schmerzmittel und manchmal eine Kortisonspritze. Eine Operation zur Erweiterung des Raums bringt laut Studien meist keinen Vorteil.",
+  "arzt": [
+   "Starke Schmerzen oder ein sehr schwacher Arm",
+   "Schulter ist rot, warm oder geschwollen",
+   "Beschwerden nach einem Unfall",
+   "Taubheit oder Lähmung"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Schulterschmerzen (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/schulterschmerzen.html"
+   },
+   {
+    "titel": "Was hilft bei Schulterschmerzen? (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/was-hilft-bei-schulterschmerzen.html"
+   },
+   {
+    "titel": "Shoulder Impingement/Rotator Cuff Tendinitis (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/shoulder-impingementrotator-cuff-tendinitis/"
+   },
+   {
+    "titel": "Preventing overuse shoulder injuries among throwing athletes: RCT in 660 handball players",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27313171/"
+   },
+   {
+    "titel": "Effectiveness of shoulder injury prevention programs in an overhead athletic population (Systematic Review)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34560586/"
+   }
+  ]
+ },
+ {
+  "id": "rotatorenmanschettenriss",
+  "name": "Riss der Rotatorenmanschette",
+  "fachname": "Rotatorenmanschettenruptur",
+  "region": "Schulter",
+  "ort": "Oben und seitlich, bis in den Oberarm",
+  "art": "Sehne",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Schmerz beim Heben des Arms und Kraftverlust. Anfangs tut es vor allem bei Tätigkeiten über Kopfhöhe weh.",
+  "was_passiert": "Die Rotatorenmanschette besteht aus Muskeln und Sehnen, die den Oberarmkopf in der Pfanne halten. Eine Sehne reißt ganz oder teilweise. Meist geschieht das durch langsamen Verschleiß, seltener plötzlich.",
+  "ursachen": [
+   {
+    "text": "Alterung und Verschleiß der Sehne (häufigster Grund).",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Sturz auf den ausgestreckten Arm oder ruckartiges Heben schwerer Lasten.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Immer gleiche Schulterbewegungen in Beruf oder Sport.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Tätigkeiten über Kopf und schweres Heben reduzieren.",
+   "Kräftigungsübungen nach Anleitung machen."
+  ],
+  "vorbeugen": [
+   "Altersbedingter Verschleiß lässt sich nicht sicher verhindern. Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": "Irrtum: Jeder Riss muss genäht werden. Bildbefunde finden sich auch bei Menschen ohne Beschwerden; oft wird zuerst ohne Operation behandelt.",
+  "behandlung": "Meist zuerst Ruhe bei starken Schmerzen, Übungen, Schmerzmittel, eventuell eine Kortisonspritze. Eine Operation wird vor allem bei Rissen erwogen, wenn keine Besserung eintritt.",
+  "arzt": [
+   "Arm lässt sich nach einem Unfall plötzlich nicht mehr heben",
+   "Starke Schmerzen oder ein sehr schwacher Arm",
+   "Schulter ist rot, warm oder geschwollen",
+   "Beschwerden nach einem Unfall"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Rotator Cuff Tears (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/rotator-cuff-tears/"
+   },
+   {
+    "titel": "Verletzung der Rotatorenmanschette/Subakromiale Bursitis (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de/heim/verletzungen-und-vergiftung/sportverletzungen/verletzung-der-rotatorenmanschette-subakromiale-bursitis"
+   },
+   {
+    "titel": "Schulterschmerzen (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/schulterschmerzen.html"
+   },
+   {
+    "titel": "Was hilft bei Schulterschmerzen? (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/was-hilft-bei-schulterschmerzen.html"
+   }
+  ]
+ },
+ {
+  "id": "schleimbeutelentzuendung-schulter",
+  "name": "Schleimbeutelentzündung der Schulter",
+  "fachname": "Bursitis subacromialis",
+  "region": "Schulter",
+  "ort": "Unter dem Schulterdach, seitlich",
+  "art": "Entzündung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Schmerz seitlich an der Schulter, vor allem beim Heben des Arms, oft auch beim Liegen auf der Seite.",
+  "was_passiert": "Der Schleimbeutel ist ein kleines Polster zwischen Sehnen und Schulterdach. Wird er dauerhaft gereizt, entzündet er sich und schwillt an. Oft sind zugleich die Sehnen gereizt.",
+  "ursachen": [
+   {
+    "text": "Dauernde Reizung oder Überlastung.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Begleitend bei Erkrankungen der Rotatorenmanschette.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Diabetes oder Rheuma können die Heilung erschweren.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Belastung reduzieren und Druck auf die Schulter vermeiden.",
+   "Kühlen.",
+   "Nach dem Abklingen langsam wieder bewegen und kräftigen."
+  ],
+  "vorbeugen": [
+   "Auch nach dem Abklingen Überlastung vermeiden; das empfiehlt gesundheitsinformation.de gegen Rückfälle."
+  ],
+  "mythos": null,
+  "behandlung": "Schonung, entzündungshemmende Schmerzmittel und Übungen, manchmal eine Kortisonspritze.",
+  "arzt": [
+   "Rötung, Überwärmung oder Fieber: Verdacht auf eine bakterielle Entzündung, rasch abklären",
+   "Starke Schmerzen oder ein sehr schwacher Arm",
+   "Beschwerden nach einem Unfall",
+   "Taubheit oder Lähmung"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Schleimbeutelentzündung (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/schleimbeutelentzuendung.html"
+   },
+   {
+    "titel": "Verletzung der Rotatorenmanschette/Subakromiale Bursitis (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de/heim/verletzungen-und-vergiftung/sportverletzungen/verletzung-der-rotatorenmanschette-subakromiale-bursitis"
+   },
+   {
+    "titel": "Shoulder Impingement/Rotator Cuff Tendinitis (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/shoulder-impingementrotator-cuff-tendinitis/"
+   },
+   {
+    "titel": "Schulterschmerzen (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/schulterschmerzen.html"
+   }
+  ]
+ },
+ {
+  "id": "frozen-shoulder",
+  "name": "Schultersteife",
+  "fachname": "Adhäsive Kapsulitis (Frozen Shoulder)",
+  "region": "Schulter",
+  "ort": "Ganze Schulter, tief im Gelenk",
+  "art": "Gelenk",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Erst nehmen die Schmerzen zu, oft auch nachts. Dann wird die Schulter immer steifer, bis selbst Anziehen oder Kämmen schwerfällt.",
+  "was_passiert": "Die Gelenkkapsel verdickt sich, schrumpft und verklebt. Die Erkrankung verläuft in drei Phasen, die ineinander übergehen: zunehmender Schmerz, Steifheit, langsame Lösung.",
+  "ursachen": [
+   {
+    "text": "Häufiger bei Diabetes (etwa 10 bis 20 von 100 Menschen mit Diabetes).",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Längeres Ruhigstellen nach Operation, Bruch oder Verletzung.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Entzündung der Kapsel ohne bekannten Auslöser.",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Schilddrüsen- und Herzkrankheiten sowie Parkinson als Risikofaktoren.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Behutsam dehnen und bewegen, ohne in starken Schmerz hineinzugehen.",
+   "In der sehr schmerzhaften Phase nichts erzwingen."
+  ],
+  "vorbeugen": [
+   "Für die spontane Form ist keine Vorbeugung belegt.",
+   "Nach Verletzung oder Operation mit dem Behandlungsteam klären, wann die Schulter wieder bewegt werden darf, weil langes Ruhigstellen ein Risikofaktor ist."
+  ],
+  "mythos": "Irrtum: Man muss die Schulter mit Gewalt losreißen. Zu forsche Übungen können die Schmerzen verstärken; meist bessert sich die Schulter in ein bis zwei Jahren, manchmal dauert es länger.",
+  "behandlung": "Kortison (Spritze oder Tabletten) gegen den Schmerz, dazu Dehnübungen und Physiotherapie. Eine Operation war in den aussagekräftigsten Studien nicht besser.",
+  "arzt": [
+   "Schulter wird ohne Unfall immer steifer",
+   "Diabetes ist bekannt: vor Kortison mit dem Arzt sprechen",
+   "Schulter ist rot, warm oder geschwollen",
+   "Beschwerden nach einem Unfall",
+   "Taubheit oder Lähmung"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Schultersteife (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/schultersteife.html"
+   },
+   {
+    "titel": "Was hilft bei Schultersteife? (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/was-hilft-bei-schultersteife.html"
+   },
+   {
+    "titel": "Schultersteife / Frozen shoulder (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/schultersteife"
+   },
+   {
+    "titel": "Frozen Shoulder (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/frozen-shoulder"
+   },
+   {
+    "titel": "Schulterschmerzen (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/schulterschmerzen.html"
+   }
+  ]
+ },
+ {
+  "id": "schulterarthrose",
+  "name": "Arthrose im Schultergelenk",
+  "fachname": "Omarthrose",
+  "region": "Schulter",
+  "ort": "Tief im Hauptgelenk",
+  "art": "Gelenk",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Tiefer Schmerz bei Bewegung, zunehmende Steifheit und manchmal Knirschen.",
+  "was_passiert": "Der schützende Knorpel im Hauptgelenk der Schulter nutzt sich ab. Dadurch gleiten die Gelenkflächen schlechter und das Gelenk wird steif.",
+  "ursachen": [
+   {
+    "text": "Knorpelabbau mit zunehmendem Alter.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Frühere Verletzung wie Bruch oder Verrenkung (posttraumatische Arthrose).",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Familiäre Veranlagung.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "In Bewegung bleiben, ohne das Gelenk zu überlasten.",
+   "Schmerzhafte Tätigkeiten anpassen."
+  ],
+  "vorbeugen": [
+   "Gelenkverletzungen möglichst vermeiden, weil sie Arthrose begünstigen.",
+   "Übergewicht vermeiden und sich regelmäßig bewegen (allgemein für Arthrose empfohlen, nicht speziell für die Schulter belegt)."
+  ],
+  "mythos": null,
+  "behandlung": "Zuerst ohne Operation mit Schmerzmitteln, Bewegung und eventuell Spritzen. Bei starken, anhaltenden Beschwerden kann ein künstliches Gelenk eingesetzt werden.",
+  "arzt": [
+   "Starke Schmerzen oder ein sehr schwacher Arm",
+   "Schulter ist rot, warm oder geschwollen",
+   "Beschwerden nach einem Unfall"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Arthritis of the Shoulder (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/arthritis-of-the-shoulder"
+   },
+   {
+    "titel": "Arthrose (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/arthrose.html"
+   },
+   {
+    "titel": "Arthrose (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de/heim/knochen-gelenk-und-muskelerkrankungen/gelenkerkrankungen/arthrose-oa"
+   },
+   {
+    "titel": "Schulterschmerzen (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/schulterschmerzen.html"
+   }
+  ]
+ },
+ {
+  "id": "ac-gelenk-arthrose",
+  "name": "Arthrose im Schultereckgelenk",
+  "fachname": "AC-Gelenk-Arthrose / Osteolyse des seitlichen Schlüsselbeins",
+  "region": "Schulter",
+  "ort": "Oben auf der Schulter, am Ende des Schlüsselbeins",
+  "art": "Gelenk",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Dumpfer, langsam zunehmender Schmerz und Druckschmerz oben auf der Schulter, zum Beispiel beim Bankdrücken.",
+  "was_passiert": "Das kleine Gelenk zwischen Schlüsselbein und Schulterdach verschleißt. Bei Kraftsportlern kann sich durch wiederholte Belastung das Ende des Schlüsselbeins auflösen (Osteolyse). Auf Röntgenbildern ist die Arthrose oft sichtbar, ohne dass sie wehtut.",
+  "ursachen": [
+   {
+    "text": "Verschleiß des Gelenks.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Wiederholte hohe Belastung, etwa Bankdrücken und Gewichte über Kopf (Osteolyse).",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Auslösende Übungen pausieren oder verändern."
+  ],
+  "vorbeugen": [
+   "Keine Vorbeugung sicher belegt; bei ersten Schmerzen die auslösende Kraftübung zu verändern gehört zur Behandlung."
+  ],
+  "mythos": "Irrtum: Eine Arthrose im Röntgenbild erklärt immer den Schmerz. An diesem Gelenk macht sie oft kaum oder keine Beschwerden.",
+  "behandlung": "Belastung anpassen, Schmerzmittel, Physiotherapie. Hilft das nicht, kann ein kleines Stück vom Ende des Schlüsselbeins entfernt werden.",
+  "arzt": [
+   "Starke Schmerzen oder ein sehr schwacher Arm",
+   "Schulter ist rot, warm oder geschwollen",
+   "Beschwerden nach einem Unfall"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Arthritis of the Shoulder (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/arthritis-of-the-shoulder"
+   },
+   {
+    "titel": "Distal Clavicular Osteolysis (StatPearls)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK582148/"
+   },
+   {
+    "titel": "Schulterschmerzen (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/schulterschmerzen.html"
+   }
+  ]
+ },
+ {
+  "id": "schultereckgelenksprengung",
+  "name": "Schultereckgelenksprengung",
+  "fachname": "AC-Gelenk-Verletzung",
+  "region": "Schulter",
+  "ort": "Oben auf der Schulter",
+  "art": "Verletzung",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Plötzlicher Schmerz oben auf der Schulter nach einem Sturz. Manchmal steht dort eine Beule hervor.",
+  "was_passiert": "Die Bänder zwischen Schlüsselbein und Schulterdach werden gedehnt oder reißen. Je nach Schwere verschieben sich die Knochen; Ärzte teilen in sechs Grade ein.",
+  "ursachen": [
+   {
+    "text": "Sturz direkt auf die Schulter (häufigste Ursache).",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Schulter kühlen und ruhig halten.",
+   "Nach ärztlicher Freigabe früh und schonend üben."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": "Irrtum: Eine sichtbare Beule muss immer operiert werden. Die meisten Verletzungen dieser Art werden ohne Operation behandelt.",
+  "behandlung": "Meist Schlinge, Kühlung, Schmerzmittel und Übungen. Eine Operation ist nur bei einem Teil der schweren Fälle nötig.",
+  "arzt": [
+   "Schulter ist rot, warm oder geschwollen",
+   "Beschwerden nach einem Unfall",
+   "Taubheit oder Lähmung",
+   "Sichtbare Verformung nach einem Sturz"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Shoulder Separation (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/shoulder-separation/"
+   },
+   {
+    "titel": "Schulterschmerzen (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/schulterschmerzen.html"
+   }
+  ]
+ },
+ {
+  "id": "schulterverrenkung",
+  "name": "Ausgekugelte Schulter",
+  "fachname": "Schulterluxation",
+  "region": "Schulter",
+  "ort": "Schultergelenk, meist nach vorn",
+  "art": "Verletzung",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Sehr starker Schmerz, die Schulter sieht verformt aus und lässt sich kaum bewegen. Teile von Schulter oder Arm können taub sein.",
+  "was_passiert": "Der Oberarmkopf springt aus der Pfanne. Dabei können Kapsel, Gelenklippe, Sehnen, Knochen oder Nerven verletzt werden.",
+  "ursachen": [
+   {
+    "text": "Sturz, Unfall oder starker Schlag.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Frühere Verrenkung: Danach passiert es leichter wieder.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Angeborene lockere Bänder.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Nicht selbst einrenken und niemanden daran ziehen lassen.",
+   "Arm in bequemer Haltung ruhig halten und kühlen, bis Hilfe da ist."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": "Irrtum: Man kann sie wie im Film einfach selbst einrenken. Dabei können weitere Verletzungen entstehen.",
+  "behandlung": "Der Arzt renkt die Schulter ein, meist ohne Operation und mit Schmerzmitteln, und kontrolliert mit Röntgen. Danach folgen Schlinge und Übungen.",
+  "arzt": [
+   "Immer sofort in die Notaufnahme",
+   "Bei tauber, kalter oder blasser Hand oder starken Schmerzen: 112"
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Schulterverrenkung (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de/heim/verletzungen-und-vergiftung/luxationen/schulterverrenkung"
+   },
+   {
+    "titel": "Shoulder Dislocation (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/dislocated-shoulder"
+   },
+   {
+    "titel": "Chronic Shoulder Instability and Dislocation (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/chronic-shoulder-instability/"
+   }
+  ]
+ },
+ {
+  "id": "schulterinstabilitaet",
+  "name": "Instabile Schulter",
+  "fachname": "Chronische Schulterinstabilität",
+  "region": "Schulter",
+  "ort": "Schultergelenk",
+  "art": "Gelenk",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Gefühl, dass die Schulter wegrutscht oder nicht hält, dazu Schmerzen und wiederholtes Auskugeln.",
+  "was_passiert": "Bänder, Kapsel oder Gelenklippe halten den Oberarmkopf nicht mehr fest genug. Er rutscht teilweise oder ganz aus der Pfanne, manchmal ohne Unfall.",
+  "ursachen": [
+   {
+    "text": "Frühere Verrenkung mit Schäden an Gelenklippe und Bändern.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Wiederholte Überkopfbelastung.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Angeborene lockere Bänder.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Auslösende Armstellungen meiden.",
+   "Schultermuskeln nach Anleitung kräftigen."
+  ],
+  "vorbeugen": [
+   "Für Wurfsportler gibt es Hinweise auf einen Nutzen von Kräftigung im Aufwärmen; gezielt gegen Instabilität ist das nicht sicher belegt."
+  ],
+  "mythos": null,
+  "behandlung": "Meist zuerst Physiotherapie und angepasste Belastung. Bei wiederholtem Auskugeln kann eine Operation die Bänder und die Gelenklippe befestigen.",
+  "arzt": [
+   "Schulter fühlt sich instabil an oder war ausgekugelt",
+   "Beschwerden nach einem Unfall",
+   "Taubheit oder Lähmung"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Chronic Shoulder Instability and Dislocation (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/chronic-shoulder-instability/"
+   },
+   {
+    "titel": "Schulterschmerzen (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/schulterschmerzen.html"
+   },
+   {
+    "titel": "Preventing overuse shoulder injuries among throwing athletes: RCT in 660 handball players",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27313171/"
+   },
+   {
+    "titel": "Effectiveness of shoulder injury prevention programs in an overhead athletic population (Systematic Review)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34560586/"
+   }
+  ]
+ },
+ {
+  "id": "slap-riss",
+  "name": "Riss der oberen Gelenklippe",
+  "fachname": "SLAP-Läsion",
+  "region": "Schulter",
+  "ort": "Tief oben im Gelenk, am Ansatz der Bizepssehne",
+  "art": "Verletzung",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Tiefer Schmerz bei bestimmten Bewegungen, vor allem über Kopf, manchmal mit Klicken oder Blockieren.",
+  "was_passiert": "Die Gelenklippe ist ein Ring aus festem Gewebe am Rand der Pfanne. Oben, wo die Bizepssehne ansetzt, franst sie aus oder reißt.",
+  "ursachen": [
+   {
+    "text": "Sturz auf den ausgestreckten Arm, Unfall oder Verrenkung.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Wiederholte Überkopfbewegungen, etwa beim Werfen oder Gewichtheben.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Alterung: Ausfransen gilt ab etwa 30 bis 40 Jahren als normaler Vorgang.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Überkopfbelastung reduzieren.",
+   "Kräftigungs- und Beweglichkeitsübungen nach Anleitung."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": "Irrtum: Ein Riss im MRT ist immer krankhaft. Ab dem mittleren Alter gehört das Ausfransen oft zum normalen Altern.",
+  "behandlung": "Meist zuerst ohne Operation mit Schmerzmitteln und Physiotherapie. Hilft das nicht, wird per Gelenkspiegelung behandelt.",
+  "arzt": [
+   "Starke Schmerzen oder ein sehr schwacher Arm",
+   "Schulter ist rot, warm oder geschwollen",
+   "Beschwerden nach einem Unfall",
+   "Taubheit oder Lähmung"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "SLAP Tears in the Shoulder (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/slap-tears/"
+   },
+   {
+    "titel": "Schulterschmerzen (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/schulterschmerzen.html"
+   }
+  ]
+ },
+ {
+  "id": "bizepssehnenreizung",
+  "name": "Reizung der langen Bizepssehne",
+  "fachname": "Bizepssehnen-Tendinitis",
+  "region": "Schulter",
+  "ort": "Vorderseite der Schulter",
+  "art": "Sehne",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Schmerz und Schwäche vorn an der Schulter, beim Heben und bei Arbeiten über Kopf.",
+  "was_passiert": "Die obere Bizepssehne ist gereizt oder entzündet. Das tritt meist zusammen mit anderen Schulterproblemen auf, etwa einem Sehnenriss oder Arthrose.",
+  "ursachen": [
+   {
+    "text": "Überlastung durch wiederholte Bewegungen.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Begleitend bei anderen Schultererkrankungen.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Überkopfarbeit pausieren und kühlen.",
+   "Danach langsam dehnen und kräftigen."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": null,
+  "behandlung": "Ruhe, Kühlung, Schmerzmittel und Übungen helfen den meisten. Selten ist eine Operation nötig.",
+  "arzt": [
+   "Starke Schmerzen oder ein sehr schwacher Arm",
+   "Schulter ist rot, warm oder geschwollen",
+   "Beschwerden nach einem Unfall"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Biceps Tendinitis (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/biceps-tendinitis/"
+   },
+   {
+    "titel": "Schulterschmerzen (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/schulterschmerzen.html"
+   }
+  ]
+ },
+ {
+  "id": "bizepssehnenriss-schulter",
+  "name": "Riss der langen Bizepssehne an der Schulter",
+  "fachname": "Ruptur der langen Bizepssehne",
+  "region": "Schulter",
+  "ort": "Vorn an der Schulter und am Oberarm",
+  "art": "Verletzung",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Oft ein plötzlicher scharfer Schmerz im Oberarm. Danach kann der Muskel als Beule nach unten rutschen („Popeye-Arm“).",
+  "was_passiert": "Die lange Bizepssehne reißt an der Schulter, meist nach langem Verschleiß. Der Muskel hat dort zwei Sehnen, daher bleibt der Arm meist gut brauchbar.",
+  "ursachen": [
+   {
+    "text": "Langsamer Verschleiß und Überlastung.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Verletzung, etwa durch schweres Heben.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Alter, Rauchen und Kortison-Medikamente als Risikofaktoren.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Anfangs kühlen und schonen, dann wieder beweglich und kräftig werden."
+  ],
+  "vorbeugen": [
+   "Nicht rauchen und Überlastung vermeiden: Beides sind bekannte Risikofaktoren. Ob das Risse sicher verhindert, ist nicht untersucht."
+  ],
+  "mythos": "Irrtum: Eine gerissene Sehne muss immer genäht werden. Dieser Riss braucht nur selten eine Operation.",
+  "behandlung": "Meist einfache Maßnahmen und Übungen. Eine Operation ist selten nötig, zum Beispiel bei hohem Kraftbedarf.",
+  "arzt": [
+   "Plötzlicher Knall oder neue Beule am Oberarm",
+   "Starke Schmerzen oder ein sehr schwacher Arm",
+   "Taubheit oder Lähmung"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Biceps Tendon Tear at the Shoulder (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/biceps-tendon-tear-at-the-shoulder/"
+   },
+   {
+    "titel": "Schulterschmerzen (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/schulterschmerzen.html"
+   }
+  ]
+ },
+ {
+  "id": "oberarmkopfnekrose",
+  "name": "Absterben des Oberarmkopfs",
+  "fachname": "Humeruskopfnekrose (Osteonekrose)",
+  "region": "Schulter",
+  "ort": "Tief im Schultergelenk",
+  "art": "Knochen",
+  "haeufigkeit": "selten",
+  "gefuehl": "Tiefer Schulterschmerz, der langsam zunimmt, dazu später weniger Beweglichkeit.",
+  "was_passiert": "Die Durchblutung des Oberarmkopfs ist gestört, und Knochengewebe stirbt ab. Im späteren Verlauf kann der Kopf einbrechen und das Gelenk verschleißen.",
+  "ursachen": [
+   {
+    "text": "Verletzung, vor allem Brüche des Oberarmkopfs.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Kortisonbehandlung (häufigster Auslöser ohne Verletzung).",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Starker Alkoholkonsum, Sichelzellkrankheit und einige andere Erkrankungen als Risikofaktoren.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Belastung anpassen und Alkohol reduzieren.",
+   "Kortison niemals eigenmächtig absetzen, sondern mit dem Arzt sprechen."
+  ],
+  "vorbeugen": [
+   "Risikofaktoren klein halten: wenig Alkohol, Kortison nur so viel wie ärztlich nötig. Ein sicherer Schutz ist nicht belegt."
+  ],
+  "mythos": null,
+  "behandlung": "Früh oft Physiotherapie, Schmerzmittel und weniger Belastung; später gelenkerhaltende Eingriffe oder ein künstliches Gelenk.",
+  "arzt": [
+   "Tiefer Schulterschmerz, der bleibt, besonders unter Kortison",
+   "Starke Schmerzen oder ein sehr schwacher Arm",
+   "Schulter ist rot, warm oder geschwollen",
+   "Beschwerden nach einem Unfall"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Atraumatic osteonecrosis of the humeral head",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10426613/"
+   },
+   {
+    "titel": "Humeral head avascular necrosis: etiology, diagnosis, and management",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12698347/"
+   },
+   {
+    "titel": "Schulterschmerzen (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/schulterschmerzen.html"
+   }
+  ]
+ },
+ {
+  "id": "oberarmkopfbruch",
+  "name": "Bruch des Oberarmkopfs",
+  "fachname": "Proximale Humerusfraktur",
+  "region": "Schulter",
+  "ort": "Oberer Oberarm am Schultergelenk",
+  "art": "Knochen",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Starker Schmerz und Schwellung an Schulter und Oberarm. Der Arm lässt sich kaum heben.",
+  "was_passiert": "Der Oberarmknochen bricht nahe am Schultergelenk. Oft bleiben die Teile an ihrem Platz, manchmal verschieben oder zersplittern sie.",
+  "ursachen": [
+   {
+    "text": "Sturz oder Unfall.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Bei Osteoporose reicht oft schon ein leichterer Sturz.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Arm ruhig halten und kühlen.",
+   "Nach ärztlicher Freigabe früh mit Bewegungsübungen beginnen, damit die Schulter nicht steif wird."
+  ],
+  "vorbeugen": [
+   "Stürzen vorbeugen: Muskelkraft und Gleichgewicht trainieren, Stolperfallen beseitigen, für gutes Licht und feste Schuhe sorgen.",
+   "Knochen stark halten: regelmäßig bewegen, genug Calcium über die Nahrung, nicht rauchen, wenig Alkohol."
+  ],
+  "mythos": "Irrtum: Jeder Bruch gehört operiert. Die meisten Oberarmbrüche werden mit einer Schlinge behandelt.",
+  "behandlung": "Meist Schlinge und frühe Übungen. Bei stark verschobenen Brüchen Platten, Schrauben oder ein künstliches Gelenk.",
+  "arzt": [
+   "Verdacht auf Bruch: noch am selben Tag röntgen lassen",
+   "Taube, kalte oder blasse Finger: sofort in die Notaufnahme",
+   "Knochen ist durch die Haut sichtbar: 112"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Oberarmfrakturen (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de/heim/verletzungen-und-vergiftung/frakturen/oberarmfrakturen"
+   },
+   {
+    "titel": "Shoulder Trauma (Fractures and Dislocations) (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/shoulder-trauma-fractures-and-dislocations/"
+   },
+   {
+    "titel": "Was ältere Menschen tun können, um Stürzen vorzubeugen (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/was-aeltere-menschen-tun-koennen-um-stuerzen-vorzubeugen.html"
+   },
+   {
+    "titel": "Die Knochen stärken und Brüchen vorbeugen (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/die-knochen-staerken-und-bruechen-vorbeugen.html"
+   }
+  ]
+ },
+ {
+  "id": "nervus-suprascapularis-engpass",
+  "name": "Eingeengter Nerv am Schulterblatt",
+  "fachname": "Suprascapularis-Neuropathie",
+  "region": "Schulter",
+  "ort": "Oben und hinten an der Schulter",
+  "art": "Nerv",
+  "haeufigkeit": "selten",
+  "gefuehl": "Dumpfer, ziehender Schmerz oben oder hinten an der Schulter, der in Arm oder Nacken ausstrahlen kann. Abspreizen und Außendrehen werden schwächer.",
+  "was_passiert": "Der Nerv, der zwei Muskeln am Schulterblatt steuert, wird gedrückt oder gezerrt. Die Muskeln können dünner werden.",
+  "ursachen": [
+   {
+    "text": "Druck durch eine Zyste (Ganglion) oder andere Raumforderung.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Verletzung oder Zug am Nerv.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Häufige Überkopfbewegungen.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Auslösende Überkopfbewegungen pausieren.",
+   "Übungen nach Anleitung."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": null,
+  "behandlung": "Zuerst Schmerzmittel, angepasste Belastung und Physiotherapie. Drückt eine Zyste oder bessert es sich nicht, wird der Nerv entlastet.",
+  "arzt": [
+   "Sichtbarer Muskelschwund am Schulterblatt",
+   "Starke Schmerzen oder ein sehr schwacher Arm",
+   "Taubheit oder Lähmung"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Suprascapular Nerve Injury (StatPearls)",
+    "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK559151/"
+   },
+   {
+    "titel": "Suprascapular Nerve Compression Secondary to a Spinoglenoid Ganglion Cyst",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10085573/"
+   },
+   {
+    "titel": "Schulterschmerzen (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/schulterschmerzen.html"
+   }
+  ]
+ },
+ {
+  "id": "neuralgische-amyotrophie",
+  "name": "Nervenentzündung der Schulter",
+  "fachname": "Neuralgische Amyotrophie (Parsonage-Turner-Syndrom)",
+  "region": "Schulter",
+  "ort": "Schulter, Nacken und Arm, meist einseitig",
+  "art": "Nerv",
+  "haeufigkeit": "selten",
+  "gefuehl": "Plötzlich sehr starker Schulterschmerz, der sich auf Nacken und Arm ausbreitet. Danach werden Muskeln schwach.",
+  "was_passiert": "Vermutlich entzündet sich das Nervengeflecht zwischen Hals und Arm. Erst kommt der Schmerz, dann können Muskeln schwach oder gelähmt sein.",
+  "ursachen": [
+   {
+    "text": "Seltene erbliche Form mit genetischer Veranlagung.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Fehlreaktion des Immunsystems, etwa nach einem Virusinfekt.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Wärme und angepasste Bewegung können begleitend helfen."
+  ],
+  "vorbeugen": [
+   "Die Ursache ist weitgehend unbekannt, deshalb ist keine Vorbeugung bekannt."
+  ],
+  "mythos": null,
+  "behandlung": "Behandelt werden die Beschwerden: Schmerzmittel, Kortison, Wärme und Physiotherapie. Meist bessert es sich in ein bis drei Jahren.",
+  "arzt": [
+   "Plötzlicher heftiger Schulterschmerz",
+   "Neue Schwäche oder Lähmung im Arm: rasch abklären; mit hängendem Mundwinkel oder Sprachstörung sofort 112"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Neuralgische Amyotrophie (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/neuralgische-amyotrophie"
+   },
+   {
+    "titel": "Plexusschäden (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de/heim/st%C3%B6rungen-der-hirn-r%C3%BCckenmarks-und-nervenfunktion/erkrankungen-der-peripheren-nerven-und-verwandte-erkrankungen/plexussch%C3%A4den"
+   }
+  ]
+ },
+ {
+  "id": "thoracic-outlet-syndrom",
+  "name": "Engpass zwischen Hals und Brustkorb",
+  "fachname": "Thoracic-outlet-Syndrom",
+  "region": "Schulter",
+  "ort": "Vom Nacken oder der Schulter an der Innenseite des Arms bis in die Hand",
+  "art": "Nerv",
+  "haeufigkeit": "selten",
+  "gefuehl": "Schmerz und Kribbeln, die im Nacken oder an der Schulter beginnen und zur Innenseite von Arm und Hand ziehen.",
+  "was_passiert": "Nerven und manchmal Blutgefäße werden auf dem Weg vom Hals zum Arm eingeengt, zwischen Halsmuskeln und erster Rippe. Häufig bleibt unklar, was genau drückt.",
+  "ursachen": [
+   {
+    "text": "Einengung des unteren Nervengeflechts und eventuell der Gefäße an der oberen Brustkorböffnung.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Physiotherapeutische Übungen regelmäßig machen."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": null,
+  "behandlung": "Meist Physiotherapie, Schmerzmittel und bestimmte schmerzlindernde Medikamente. Eine Operation ist schweren Fällen vorbehalten.",
+  "arzt": [
+   "Zunehmende Schwäche der Hand",
+   "Arm ist plötzlich geschwollen, blau, blass oder kalt: sofort in die Notaufnahme"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Thoracic-outlet-Syndrom (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de/heim/st%C3%B6rungen-der-hirn-r%C3%BCckenmarks-und-nervenfunktion/erkrankungen-der-peripheren-nerven-und-verwandte-erkrankungen/thoracic-outlet-syndrom-tos"
+   },
+   {
+    "titel": "Thoracic-outlet-Syndrome (MSD Manual Profi)",
+    "url": "https://www.msdmanuals.com/de/profi/neurologische-krankheiten/st%C3%B6rungen-des-peripheren-nervensystems-und-der-motorischen-einheit/thoracic-outlet-syndrome-engpass-syndrome-der-oberen-thoraxapertur-tos"
+   },
+   {
+    "titel": "Paget-Schroetter Syndrome (StatPearls)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK482416/"
+   }
+  ]
+ },
+ {
+  "id": "armvenenthrombose",
+  "name": "Blutgerinnsel in der Armvene",
+  "fachname": "Paget-Schroetter-Syndrom (Thrombose der Schlüsselbein- oder Achselvene)",
+  "region": "Schulter",
+  "ort": "Ganzer Arm, oft einseitig",
+  "art": "Gefäß",
+  "haeufigkeit": "selten",
+  "gefuehl": "Der Arm schwillt an, fühlt sich schwer an und schmerzt dumpf, oft innerhalb von 24 Stunden nach Anstrengung. Er kann bläulich werden, Venen treten hervor.",
+  "was_passiert": "In der Vene unter dem Schlüsselbein bildet sich ein Gerinnsel, oft weil sie dort eingeengt ist. Teile davon können in die Lunge gelangen (Lungenembolie).",
+  "ursachen": [
+   {
+    "text": "Enge Stelle an der oberen Brustkorböffnung zusammen mit starker oder wiederholter Armbelastung.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Nicht abwarten und nicht als Zerrung abtun."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": "Irrtum: Ein dicker Arm nach dem Training ist nur eine Zerrung. Genau diese Verwechslung verzögert laut Übersicht oft die Diagnose.",
+  "behandlung": "Ultraschall zur Klärung, Blutverdünner und je nach Fall Auflösen des Gerinnsels und Entlastung der Engstelle.",
+  "arzt": [
+   "Einseitig geschwollener, verfärbter oder schwerer Arm: sofort in die Notaufnahme",
+   "Zusätzlich Atemnot oder Brustschmerz: 112"
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Paget-Schroetter Syndrome (StatPearls)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK482416/"
+   },
+   {
+    "titel": "Paget-Schrotter Syndrome in the Primary Care Setting (Scoping Review)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13604958"
+   }
+  ]
+ },
+ {
+  "id": "polymyalgia-schulter",
+  "name": "Rheuma beider Schultern im Alter",
+  "fachname": "Polymyalgia rheumatica",
+  "region": "Schulter",
+  "ort": "Beide Schultern, Nacken und Hüften",
+  "art": "Entzündung",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Schmerz und Steifheit auf beiden Seiten, vor allem morgens und länger als eine Stunde. Man fühlt sich schwach, die Muskeln sind aber nicht geschädigt.",
+  "was_passiert": "Es ist eine entzündliche Erkrankung. Die Schulterschmerzen kommen laut MSD Manual meist von entzündeten Schleimbeuteln, und Entzündungswerte im Blut sind in der Regel erhöht. Sie tritt häufig zusammen mit einer Riesenzellarteriitis auf, einer Entzündung der Blutgefäße.",
+  "ursachen": [
+   {
+    "text": "Die genaue Ursache ist unbekannt.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Neue Kopf- oder Sehbeschwerden sofort melden."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": null,
+  "behandlung": "Ärzte behandeln in der Regel mit Kortison und kontrollieren regelmäßig.",
+  "arzt": [
+   "Morgens über eine Stunde steif in beiden Schultern",
+   "Neue Kopfschmerzen, Schmerzen beim Kauen oder empfindliche Kopfhaut: noch am selben Tag zum Arzt",
+   "Sehstörung oder Sehverlust: sofort Notaufnahme oder 112, Erblindung droht"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Polymyalgia rheumatica (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de/heim/knochen-gelenk-und-muskelerkrankungen/entz%C3%BCndliche-erkrankungen-der-blutgef%C3%A4%C3%9Fe/polymyalgia-rheumatica"
+   },
+   {
+    "titel": "Polymyalgia rheumatica (MSD Manual Profi)",
+    "url": "https://www.msdmanuals.com/de/profi/erkrankungen-des-rheumatischen-formenkreises-und-des-bewegungsapparats/vaskulitis/polymyalgia-rheumatica"
+   }
+  ]
+ },
+ {
+  "id": "eitrige-gelenkentzuendung-schulter",
+  "name": "Eitrige Gelenkentzündung",
+  "fachname": "Septische (infektiöse) Arthritis",
+  "region": "Schulter",
+  "ort": "Meist ein einzelnes Gelenk; an Schulter, Ellenbogen oder Hand möglich",
+  "art": "Entzündung",
+  "haeufigkeit": "selten",
+  "gefuehl": "Das Gelenk ist innerhalb von Stunden bis Tagen heiß, geschwollen und stark schmerzhaft. Oft kommt Fieber dazu, es kann aber fehlen.",
+  "was_passiert": "Krankheitserreger gelangen ins Gelenk und lösen eine heftige Entzündung aus. Sie kann das Gelenk schnell zerstören und sich im Körper ausbreiten (Sepsis).",
+  "ursachen": [
+   {
+    "text": "Infektion des Gelenks mit Krankheitserregern, meist Bakterien.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Nicht abwarten und nicht selbst behandeln, sondern sofort Hilfe holen."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": null,
+  "behandlung": "Der Arzt entnimmt Gelenkflüssigkeit, gibt sofort Antibiotika und lässt den Eiter ab.",
+  "arzt": [
+   "Heißes, geschwollenes, stark schmerzendes Gelenk: sofort in die Notaufnahme",
+   "Mit Schüttelfrost, Verwirrtheit, Atemnot oder starkem Krankheitsgefühl: 112"
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Infektiöse Arthritis (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de/heim/knochen-gelenk-und-muskelerkrankungen/infektionen-von-knochen-und-gelenken/infekti%C3%B6se-arthritis"
+   },
+   {
+    "titel": "Gelenkschmerzen: Einzelnes Gelenk (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de/heim/knochen-gelenk-und-muskelerkrankungen/symptome-bei-erkrankungen-des-bewegungsapparats/gelenkschmerzen-einzelnes-gelenk"
+   }
+  ]
+ },
+ {
+  "id": "herzinfarkt-armschmerz",
+  "name": "Arm- oder Schulterschmerz beim Herzinfarkt",
+  "fachname": "Ausstrahlender Schmerz bei Myokardinfarkt",
+  "region": "Schulter",
+  "ort": "Linker oder rechter Arm, Schulterblätter, Hals, Kiefer",
+  "art": "Gefäß",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Schmerz, Druck oder Enge im Brustkorb, die in Arme, Schulterblätter, Hals, Kiefer oder Oberbauch ausstrahlen können. Oft über fünf Minuten lang und in Ruhe nicht besser, dazu Atemnot, Übelkeit oder kalter Schweiß.",
+  "was_passiert": "Ein Herzkranzgefäß ist verschlossen, und ein Teil des Herzmuskels bekommt kein Blut mehr. Der Schmerz wird auch an anderen Stellen gespürt, obwohl Arm und Schulter gesund sind.",
+  "ursachen": [
+   {
+    "text": "Plötzlicher Verschluss eines Herzkranzgefäßes.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Sofort 112 rufen und nicht selbst ins Krankenhaus fahren."
+  ],
+  "vorbeugen": [
+   "Zur Vorbeugung von Herzinfarkten siehe die Herz-Kreislauf-Themen; für diesen Eintrag wurde sie nicht eigens recherchiert."
+  ],
+  "mythos": "Irrtum: Ein Herzinfarkt macht immer starke Brustschmerzen links. Vor allem Frauen, ältere Menschen und Menschen mit Diabetes haben oft eher Atemnot, Übelkeit oder Erbrechen.",
+  "behandlung": "Im Krankenhaus wird das verschlossene Gefäß so schnell wie möglich wieder geöffnet.",
+  "arzt": [
+   "Schon beim Verdacht sofort 112 rufen"
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Anzeichen eines Herzinfarkts (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/anzeichen-eines-herzinfarkts.html"
+   },
+   {
+    "titel": "Herzinfarkt: Ursachen, Behandlung, Rehabilitation (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/herzinfarkt"
+   }
+  ]
+ },
+ {
+  "id": "nackenwurzel-armschmerz",
+  "name": "Armschmerz vom Nacken",
+  "fachname": "Zervikale Radikulopathie",
+  "region": "Schulter",
+  "ort": "Vom Nacken über Schulter und Arm bis in die Finger",
+  "art": "Nerv",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Schmerz zieht vom Nacken in den Arm, oft mit Kribbeln, Taubheit oder Schwäche. Bestimmte Kopfbewegungen verstärken ihn.",
+  "was_passiert": "Eine Nervenwurzel an der Halswirbelsäule wird gedrückt oder gereizt. Der Schmerz ist dort zu spüren, wo der Nerv hinzieht, etwa in Daumen, Zeige- oder Mittelfinger.",
+  "ursachen": [
+   {
+    "text": "Bandscheibenvorfall (häufigste Ursache).",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Knöcherne Veränderungen durch Verschleiß.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "In Bewegung bleiben und schmerzverstärkende Kopfhaltungen meiden."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": "Irrtum: Ein Bandscheibenvorfall im MRT erklärt immer die Schmerzen. Viele Menschen haben einen Vorfall ohne Beschwerden.",
+  "behandlung": "Meist zuerst ohne Operation mit Schmerzmitteln und Physiotherapie. Bei deutlichen Ausfällen kann eine Operation nötig sein.",
+  "arzt": [
+   "Schwäche oder anhaltende Taubheit in Arm oder Hand",
+   "Unsicherer Gang oder schwache Beine: rasch abklären",
+   "Probleme mit Blase oder Darm: sofort Notaufnahme"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Erkrankungen der Nervenwurzeln (MSD Manual Profi)",
+    "url": "https://www.msdmanuals.com/de/profi/neurologische-krankheiten/st%C3%B6rungen-des-peripheren-nervensystems-und-der-motorischen-einheit/erkrankungen-der-nervenwurzeln"
+   },
+   {
+    "titel": "Cervical Radiculopathy (Pinched Nerve) (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/cervical-radiculopathy-pinched-nerve"
+   }
+  ]
+ },
+ {
+  "id": "schulterschmerz-nach-schlaganfall",
+  "name": "Schulterschmerz nach Schlaganfall",
+  "fachname": "Hemiplegischer Schulterschmerz",
+  "region": "Schulter",
+  "ort": "Schulter der gelähmten Seite",
+  "art": "Sonstiges",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Schmerz in der Schulter des geschwächten Arms, vor allem beim Bewegen oder Umlagern.",
+  "was_passiert": "Die Muskeln halten die Schulter nach dem Schlaganfall nicht mehr richtig. Das Gelenk kann nach unten rutschen; später können Kapselsteife oder verkrampfte Muskeln dazukommen.",
+  "ursachen": [
+   {
+    "text": "Muskelschwäche oder Spastik mit fehlendem Halt der Schulter.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Kapselentzündung, Sehnenschäden oder ein zentraler Nervenschmerz als Mitursachen.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Den Arm beim Sitzen und Gehen abstützen.",
+   "Angeleitet regelmäßig sanft durchbewegen."
+  ],
+  "vorbeugen": [
+   "Den schwachen Arm von Anfang an richtig lagern und stützen.",
+   "Nie am gelähmten Arm ziehen, auch nicht beim Umsetzen."
+  ],
+  "mythos": null,
+  "behandlung": "Sanfte Bewegungsübungen, richtige Lagerung und Schmerzmittel, bei Bedarf Elektrostimulation oder Spritzen.",
+  "arzt": [
+   "Neue Schmerzen nach einem Schlaganfall dem Behandlungsteam melden",
+   "Neue Lähmung oder Sprachstörung: 112"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Poststroke shoulder pain",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11382817/"
+   },
+   {
+    "titel": "Management of shoulder pain in patients with stroke",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1742144/"
+   }
+  ]
+ },
+ {
+  "id": "triggerpunkte-schulter",
+  "name": "Muskelverspannung mit Triggerpunkten",
+  "fachname": "Myofasziales Schmerzsyndrom",
+  "region": "Schulter",
+  "ort": "Schulter-Nacken-Muskeln und Muskeln am Schulterblatt",
+  "art": "Muskel",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Druckempfindliche, harte Stellen im Muskel. Der Schmerz strahlt oft an andere Stellen aus, etwa in den Oberarm.",
+  "was_passiert": "In verspannten Muskelsträngen finden sich tastbare Knötchen, die bei Druck wehtun. Eine Theorie ist, dass überlastete Muskelfasern dort zu wenig Sauerstoff bekommen.",
+  "ursachen": [
+   {
+    "text": "Überlastung oder direkte Verletzung des Muskels.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Örtlicher Sauerstoffmangel in überlasteten Muskelfasern.",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Ungünstige Körperhaltung.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Einseitige Belastung unterbrechen und die Schulter bewegen."
+  ],
+  "vorbeugen": [
+   "Überlastung meiden ist naheliegend, eine sichere Vorbeugung ist aber nicht belegt."
+  ],
+  "mythos": null,
+  "behandlung": "Physiotherapie mit Dehnen und Druckbehandlung der Punkte, manchmal Nadeln oder Spritzen in den Triggerpunkt. Die Beleglage ist begrenzt.",
+  "arzt": [
+   "Starke Schmerzen oder ein sehr schwacher Arm",
+   "Schulter ist rot, warm oder geschwollen",
+   "Beschwerden nach einem Unfall",
+   "Taubheit oder Lähmung",
+   "Schmerz mit Druck auf der Brust oder Atemnot: 112"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Myofascial Pain Syndrome (StatPearls)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK499882/"
+   },
+   {
+    "titel": "Treatment of myofascial trigger points in chronic shoulder pain (RCT)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3039607/"
+   },
+   {
+    "titel": "Schulterschmerzen (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/schulterschmerzen.html"
+   }
+  ]
+ },
+ {
+  "id": "schluesselbeinbruch",
+  "name": "Schlüsselbeinbruch",
+  "fachname": "Klavikulafraktur",
+  "region": "Schlüsselbein",
+  "ort": "Zwischen Brustbein und Schulter",
+  "art": "Knochen",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Starker Schmerz und Schwellung, oft eine sichtbare Beule. Die Schulter hängt, und das Heben des Arms tut weh.",
+  "was_passiert": "Das Schlüsselbein verbindet Brustbein und Schulter. Bei einem Sturz bricht es, und die Enden können sich verschieben.",
+  "ursachen": [
+   {
+    "text": "Sturz auf die Schulter oder den ausgestreckten Arm.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Direkter Schlag auf Schulter oder Schlüsselbein.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Arm in der Schlinge ruhig halten und kühlen.",
+   "Finger, Hand und Ellenbogen nach Anweisung bewegen."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": null,
+  "behandlung": "Meist genügt eine Schlinge für etwa vier bis sechs Wochen. Bei stark verschobenen Enden wird operiert.",
+  "arzt": [
+   "Verdacht auf Bruch: noch am selben Tag röntgen lassen",
+   "Taube, kalte oder blasse Finger: sofort in die Notaufnahme",
+   "Knochen ist durch die Haut sichtbar: 112",
+   "Atemnot nach dem Unfall: 112"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Schlüsselbeinfrakturen (MSD Manual)",
+    "url": "https://msdmanuals.com/de-de/heim/verletzungen-und-vergiftung/frakturen/schl%C3%BCsselbeinfrakturen"
+   },
+   {
+    "titel": "Clavicle Fracture (Broken Collarbone) (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/clavicle-fracture-broken-collarbone/"
+   }
+  ]
+ },
+ {
+  "id": "sternoklavikulargelenk",
+  "name": "Schmerz am Brustbein-Schlüsselbein-Gelenk",
+  "fachname": "Erkrankungen des Sternoklavikulargelenks",
+  "region": "Schlüsselbein",
+  "ort": "Wo das Schlüsselbein auf das Brustbein trifft",
+  "art": "Gelenk",
+  "haeufigkeit": "selten",
+  "gefuehl": "Schmerz und Schwellung oben neben dem Brustbein, manchmal mit Knirschen. Der Arm ist weniger beweglich.",
+  "was_passiert": "Das kleine Gelenk zwischen Schlüsselbein und Brustbein ist verschlissen, verletzt oder entzündet. Verrutscht das Schlüsselbein nach hinten, kann es auf Luftröhre und große Gefäße drücken.",
+  "ursachen": [
+   {
+    "text": "Arthrose, vor allem ab 50 Jahren.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Unfall mit großer Wucht, etwa Auto oder Kontaktsport.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Rheuma oder Infektion.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Belastung anpassen."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": null,
+  "behandlung": "Meist ohne Operation mit Schmerzmitteln, Schlinge oder Spritze. Ein ausgerenktes Schlüsselbein wird eingerichtet.",
+  "arzt": [
+   "Rötung mit Fieber, Schüttelfrost oder Nachtschweiß: umgehend zum Arzt",
+   "Nach einem Unfall Atemnot, Schluckbeschwerden oder ein blauer Arm: 112"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Sternoclavicular (SC) Joint Disorders (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/sternoclavicular-sc-joint-disorders"
+   }
+  ]
+ },
+ {
+  "id": "schulterblatt-fehlbewegung",
+  "name": "Abstehendes Schulterblatt",
+  "fachname": "Skapuladyskinesie / Scapula alata",
+  "region": "Schulterblatt",
+  "ort": "Innenrand des Schulterblatts",
+  "art": "Muskel",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Schmerz rund um das Schulterblatt und ein schwaches Gefühl beim Heben des Arms. Der Innenrand steht sichtbar ab.",
+  "was_passiert": "Die Muskeln führen das Schulterblatt nicht mehr richtig am Brustkorb. Es verändert seine Ruhelage oder bewegt sich ungewohnt.",
+  "ursachen": [
+   {
+    "text": "Schwache, verkürzte oder unausgeglichene Muskeln.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Verletzung der Nerven, die diese Muskeln steuern.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Verletzung von Knochen oder Schultergelenk.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Schulterblattmuskeln nach Anleitung kräftigen und dehnen."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": null,
+  "behandlung": "Meist Physiotherapie und Schmerzmittel. Operiert wird vor allem, wenn eine Verletzung im Schultergelenk dahintersteckt.",
+  "arzt": [
+   "Schulterblatt steht plötzlich ab oder der Arm ist schwach: Nerv prüfen lassen",
+   "Starke Schmerzen oder ein sehr schwacher Arm",
+   "Schulter ist rot, warm oder geschwollen",
+   "Beschwerden nach einem Unfall"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Scapular (Shoulder Blade) Disorders (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/scapular-shoulder-blade-disorders"
+   },
+   {
+    "titel": "Schulterschmerzen (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/schulterschmerzen.html"
+   }
+  ]
+ },
+ {
+  "id": "schulterblatt-knacken",
+  "name": "Knackendes Schulterblatt",
+  "fachname": "Snapping-Scapula-Syndrom / skapulothorakale Bursitis",
+  "region": "Schulterblatt",
+  "ort": "Innenrand und obere Ecke des Schulterblatts",
+  "art": "Gelenk",
+  "haeufigkeit": "selten",
+  "gefuehl": "Hör- und spürbares Knacken oder Reiben unter dem Schulterblatt, teils schmerzhaft, vor allem bei Bewegungen über Kopf.",
+  "was_passiert": "Das Schulterblatt gleitet nicht glatt über die Rippen. Dabei können Schleimbeutel gereizt oder Muskeln und Knochen verändert sein.",
+  "ursachen": [
+   {
+    "text": "Überlastung oder Verletzung.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Besonderheiten von Knochen, Muskeln oder Geschwülste zwischen Schulterblatt und Rippen.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Runder Rücken und unausgeglichene Muskeln.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Schulterblatt- und Rumpfmuskeln kräftigen und an der Haltung arbeiten."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": "Irrtum: Knacken ist immer krankhaft. Es kommt auch bei Menschen ohne Beschwerden häufig vor und muss dann nicht behandelt werden.",
+  "behandlung": "Meist drei bis sechs Monate Übungen, dazu Schmerzmittel oder Spritzen. Nur bei hartnäckigen Beschwerden wird operiert; die Beleglage ist schwach.",
+  "arzt": [
+   "Tastbare Schwellung unter dem Schulterblatt",
+   "Starke Schmerzen oder ein sehr schwacher Arm",
+   "Schulter ist rot, warm oder geschwollen",
+   "Beschwerden nach einem Unfall"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Diagnosis and Treatment of Snapping Scapula Syndrome: A Scoping Review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9109590/"
+   },
+   {
+    "titel": "Snapping scapula syndrome: current concepts review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3711706/"
+   },
+   {
+    "titel": "Schulterschmerzen (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/schulterschmerzen.html"
+   }
+  ]
+ },
+ {
+  "id": "schulterblattbruch",
+  "name": "Schulterblattbruch",
+  "fachname": "Skapulafraktur",
+  "region": "Schulterblatt",
+  "ort": "Rücken hinter der Schulter",
+  "art": "Knochen",
+  "haeufigkeit": "selten",
+  "gefuehl": "Starker Schmerz hinten an der Schulter, der beim Bewegen des Arms zunimmt.",
+  "was_passiert": "Das Schulterblatt ist gut durch Muskeln geschützt und bricht nur bei großer Gewalt. Es macht weniger als ein Prozent aller Knochenbrüche aus.",
+  "ursachen": [
+   {
+    "text": "Schwerer Unfall, etwa im Verkehr oder ein Sturz aus der Höhe.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Nicht bewegen und Rettungsdienst rufen."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": null,
+  "behandlung": "Meist Schlinge und spätere Übungen; der Bruch heilt in etwa drei bis vier Monaten. Bei Beteiligung des Gelenks oft Operation.",
+  "arzt": [
+   "Nach schwerem Unfall immer 112, weil weitere Verletzungen möglich sind",
+   "Atemnot oder Brustschmerz: 112"
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Scapula (Shoulder Blade) Fractures (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/scapula-shoulder-blade-fractures/"
+   }
+  ]
+ },
+ {
+  "id": "oberarmschaftbruch",
+  "name": "Bruch des Oberarmschafts",
+  "fachname": "Humerusschaftfraktur",
+  "region": "Oberarm",
+  "ort": "Mitte des Oberarms",
+  "art": "Knochen",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Starker Schmerz und Schwellung am Oberarm. Manchmal lässt sich die Hand nicht mehr anheben.",
+  "was_passiert": "Der lange Oberarmknochen bricht in der Mitte. Dicht am Knochen verläuft der Speichennerv; bei etwa 12 von 100 dieser Brüche ist er mitverletzt.",
+  "ursachen": [
+   {
+    "text": "Sturz oder Unfall.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Arm ruhig halten, kühlen und Hilfe holen."
+  ],
+  "vorbeugen": [
+   "Stürzen vorbeugen: Muskelkraft und Gleichgewicht trainieren, Stolperfallen beseitigen, für gutes Licht und feste Schuhe sorgen.",
+   "Knochen stark halten: regelmäßig bewegen, genug Calcium über die Nahrung, nicht rauchen, wenig Alkohol."
+  ],
+  "mythos": "Irrtum: Ein gelähmter Nerv nach dem Bruch bleibt für immer. In einer großen Übersicht erholte sich die Lähmung bei rund 85 von 100 Betroffenen von selbst.",
+  "behandlung": "Häufig Schiene oder Schlinge, bei verschobenen oder offenen Brüchen Operation.",
+  "arzt": [
+   "Verdacht auf Bruch: noch am selben Tag röntgen lassen",
+   "Taube, kalte oder blasse Finger: sofort in die Notaufnahme",
+   "Knochen ist durch die Haut sichtbar: 112",
+   "Hand oder Finger lassen sich nicht mehr strecken"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Radial Nerve Palsies in Humeral Shaft Fractures: A Systematic Review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7736027/"
+   },
+   {
+    "titel": "Oberarmfrakturen (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de/heim/verletzungen-und-vergiftung/frakturen/oberarmfrakturen"
+   },
+   {
+    "titel": "Was ältere Menschen tun können, um Stürzen vorzubeugen (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/was-aeltere-menschen-tun-koennen-um-stuerzen-vorzubeugen.html"
+   },
+   {
+    "titel": "Die Knochen stärken und Brüchen vorbeugen (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/die-knochen-staerken-und-bruechen-vorbeugen.html"
+   }
+  ]
+ },
+ {
+  "id": "radialislaehmung",
+  "name": "Fallhand",
+  "fachname": "Radialislähmung („Parkbanklähmung“)",
+  "region": "Oberarm",
+  "ort": "Außenseite des Oberarms; Wirkung an Handgelenk und Fingern",
+  "art": "Nerv",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Die Hand hängt schlaff herab und lässt sich nicht strecken. Der Handrücken kann taub sein; Schmerz steht meist nicht im Vordergrund.",
+  "was_passiert": "Der Speichennerv wurde länger gedrückt, zum Beispiel im tiefen Schlaf mit dem Arm über einer Lehne. Er leitet dann keine Signale mehr an die Strecker von Hand und Fingern.",
+  "ursachen": [
+   {
+    "text": "Längerer Druck auf den Oberarm.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Oberarmbruch.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Druck auf den Arm sofort beenden.",
+   "Handgelenk nach ärztlicher Anweisung mit einer Schiene stützen."
+  ],
+  "vorbeugen": [
+   "Langen Druck auf den Oberarm vermeiden, zum Beispiel nicht mit dem Arm über einer Lehne schlafen."
+  ],
+  "mythos": null,
+  "behandlung": "Meist abwarten, Schiene und Physiotherapie; nach Druck erholt sich der Nerv in der Regel.",
+  "arzt": [
+   "Plötzliche Schwäche der Hand immer abklären",
+   "Mit Sprachstörung, hängendem Mundwinkel oder schwachem Bein: 112 (Schlaganfall)"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Mononeuropathie (MSD Manual)",
+    "url": "https://msdmanuals.com/de-de/heim/st%C3%B6rungen-der-hirn-,-r%C3%BCckenmarks-und-nervenfunktion/erkrankungen-der-peripheren-nerven-und-verwandte-erkrankungen/mononeuropathie"
+   },
+   {
+    "titel": "Radial Nerve Palsies in Humeral Shaft Fractures: A Systematic Review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7736027/"
+   }
+  ]
+ },
+ {
+  "id": "muskelkater-arm",
+  "name": "Muskelkater",
+  "fachname": "Delayed Onset Muscle Soreness (DOMS)",
+  "region": "Oberarm",
+  "ort": "Beanspruchte Muskeln, hier Bizeps, Trizeps und Schulter",
+  "art": "Muskel",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Ziehender, dumpfer Schmerz bei Bewegung und Druck. Er kommt verzögert, meist 24 bis 72 Stunden nach der Belastung.",
+  "was_passiert": "Ungewohnte oder bremsende Bewegungen verursachen winzige Schäden in den Muskelfasern. Darauf folgt eine örtliche Entzündungsreaktion.",
+  "ursachen": [
+   {
+    "text": "Ungewohnte Belastung oder starkes Abbremsen von Gewichten (exzentrische Arbeit).",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Den Muskel ein paar Tage weniger belasten und locker bewegen."
+  ],
+  "vorbeugen": [
+   "Naheliegend ist, neue Belastungen langsam zu steigern, weil ungewohnte Belastung der Auslöser ist. Einen sicheren Schutz nennt die gefundene Übersicht nicht."
+  ],
+  "mythos": null,
+  "behandlung": "Eine Behandlung ist meist nicht nötig. Wärme, Kälte und Massage wurden untersucht; ein klarer Sieger geht aus der gefundenen Übersicht nicht hervor.",
+  "arzt": [
+   "Sehr starke Schmerzen mit Schwellung, Schwäche oder dunklem Urin: sofort zum Arzt",
+   "Schmerz begann plötzlich mitten in der Bewegung: mögliche Zerrung"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Advances in Delayed-Onset Muscle Soreness, Part I: Pathogenesis and Diagnostics",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30537791/"
+   },
+   {
+    "titel": "Advances in Delayed-Onset Muscle Soreness, Part II: Treatment and Prevention",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30865998"
+   }
+  ]
+ },
+ {
+  "id": "tennisarm",
+  "name": "Tennisarm",
+  "fachname": "Epicondylopathia humeri lateralis",
+  "region": "Ellenbogen",
+  "ort": "Außenseite",
+  "art": "Sehne",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Schmerz außen am Ellenbogen beim Greifen, Heben oder Drehen, der in den Unterarm zieht.",
+  "was_passiert": "Die Sehnen der Handstrecker setzen außen am Ellenbogen an. Durch Belastung entstehen dort vermutlich kleine Verletzungen und Verschleiß.",
+  "ursachen": [
+   {
+    "text": "Einseitige oder starke Belastung des Unterarms in Handwerk, Haushalt, Beruf oder Sport.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Kleine Verletzungen und Verschleiß am Sehnenansatz.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Schmerzauslösende Tätigkeiten vorübergehend verringern.",
+   "Langsame, bremsende (exzentrische) Kräftigungsübungen über ein bis drei Monate; leichte Schmerzen dabei sind in Ordnung.",
+   "Geduld: Die Beschwerden verschwinden oft nach einigen Monaten."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": "Irrtum: Eine Kortisonspritze heilt den Tennisarm. Sie lindert nur vorübergehend und kann die Heilung stören; in einer Studie hatten Behandelte später mehr Schmerzen.",
+  "behandlung": "Belastung anpassen, Übungen und bei Bedarf Schmerzmittel. Für Stoßwellen, Eigenblut, Laser oder Botox ist ein Nutzen nicht nachgewiesen; eine Operation ist selten nötig.",
+  "arzt": [
+   "Starke Schmerzen, Schwellung oder Verformung nach einem Sturz",
+   "Taubheit oder Schwäche in der Hand",
+   "Rötung, Überwärmung oder Fieber",
+   "Keine Besserung nach mehreren Wochen"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Tennisarm und Golferarm (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/tennisarm-und-golferarm.html"
+   },
+   {
+    "titel": "Wie werden Tennisarm und Golferarm behandelt? (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/wie-werden-tennisarm-und-golferarm-behandelt.html"
+   },
+   {
+    "titel": "Tennisarm: Kraft- und Dehnübungen (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/tennisarm-kraft-und-dehnuebungen.html"
+   },
+   {
+    "titel": "Tennisarm (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/tennisarm"
+   },
+   {
+    "titel": "Tennis Elbow (Lateral Epicondylitis) (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/tennis-elbow-lateral-epicondylitis/"
+   },
+   {
+    "titel": "IGeL-Monitor bewertet Stoßwellentherapie bei Kalkschulter und Tennisarm mit „unklar“ (Pressemitteilung 08/2025)",
+    "url": "https://igel-monitor.de/presse/pressemitteilungen/2025-08-19-igel-monitor-bewertet-stosswellentherapie-bei-der-kalkschulter-und-beim-tennisarm-mit-unklar.html"
+   }
+  ]
+ },
+ {
+  "id": "golferarm",
+  "name": "Golferarm",
+  "fachname": "Epicondylopathia humeri medialis",
+  "region": "Ellenbogen",
+  "ort": "Innenseite",
+  "art": "Sehne",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Schmerz innen am Ellenbogen beim Greifen, Beugen der Hand oder Werfen.",
+  "was_passiert": "Die Sehnen der Handbeuger sind am inneren Ellenbogen überlastet. Es ist das Gegenstück zum Tennisarm.",
+  "ursachen": [
+   {
+    "text": "Wiederholte Belastung, etwa Werfen, Tennis, Gewichtheben, Handwerk oder Golf.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Kleine Verletzungen und Verschleiß am Sehnenansatz.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Auslösende Tätigkeiten verringern.",
+   "Bremsende (exzentrische) Kräftigungsübungen nach Anleitung."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": "Irrtum: Den Golferarm bekommen nur Golfer. Viele Betroffene spielen nie Golf.",
+  "behandlung": "Meist Schonung, Übungen und Schmerzmittel. Eine Operation wird erst nach vielen Monaten ohne Besserung erwogen.",
+  "arzt": [
+   "Starke Schmerzen, Schwellung oder Verformung nach einem Sturz",
+   "Taubheit oder Schwäche in der Hand",
+   "Rötung, Überwärmung oder Fieber"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Tennisarm und Golferarm (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/tennisarm-und-golferarm.html"
+   },
+   {
+    "titel": "Wie werden Tennisarm und Golferarm behandelt? (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/wie-werden-tennisarm-und-golferarm-behandelt.html"
+   },
+   {
+    "titel": "Medial Epicondylitis (Golfer's Elbow) (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/medial-epicondylitis-golfers-elbow"
+   }
+  ]
+ },
+ {
+  "id": "schleimbeutelentzuendung-ellenbogen",
+  "name": "Schleimbeutelentzündung am Ellenbogen",
+  "fachname": "Bursitis olecrani",
+  "region": "Ellenbogen",
+  "ort": "Spitze, hinten",
+  "art": "Entzündung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Weiche Schwellung an der Ellenbogenspitze, die beim Aufstützen wehtut. Oft fällt zuerst nur die Schwellung auf.",
+  "was_passiert": "Der Schleimbeutel über der Ellenbogenspitze füllt sich mit Flüssigkeit. Er kann gereizt oder durch Bakterien infiziert sein.",
+  "ursachen": [
+   {
+    "text": "Langes Aufstützen auf harte Flächen.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Schlag oder Sturz auf den Ellenbogen.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Infektion über eine Hautwunde.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Nicht aufstützen, ein Polster tragen und kühlen."
+  ],
+  "vorbeugen": [
+   "Den Ellenbogen nicht lange hart aufstützen und bei der Arbeit polstern."
+  ],
+  "mythos": null,
+  "behandlung": "Polster, Druck meiden und Schmerzmittel, manchmal Abziehen der Flüssigkeit. Bei Bakterien Antibiotika und eventuell eine Operation.",
+  "arzt": [
+   "Rötung, Hitze, starke Schmerzen oder Fieber: noch am selben Tag zum Arzt",
+   "Offene Wunde über der Schwellung"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Elbow (Olecranon) Bursitis (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/elbow-olecranon-bursitis/"
+   },
+   {
+    "titel": "Schleimbeutelentzündung (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/schleimbeutelentzuendung.html"
+   }
+  ]
+ },
+ {
+  "id": "kubitaltunnelsyndrom",
+  "name": "Eingeklemmter Ellennerv am Ellenbogen",
+  "fachname": "Kubitaltunnelsyndrom",
+  "region": "Ellenbogen",
+  "ort": "Innenseite („Musikantenknochen“)",
+  "art": "Nerv",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Kribbeln und Taubheit im kleinen Finger und in der Hälfte des Ringfingers, oft bei gebeugtem Arm oder nachts. Später wird die Hand schwächer.",
+  "was_passiert": "Der Ellennerv läuft innen am Ellenbogen durch einen engen Kanal. Druck oder langes Beugen reizt ihn.",
+  "ursachen": [
+   {
+    "text": "Druck auf die Innenseite des Ellenbogens, etwa durch Aufstützen.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Langes oder häufiges Beugen des Arms.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Ellenbogen nicht aufstützen, auch nicht auf Armlehne oder Autofenster.",
+   "Nachts den Arm gestreckt halten, zum Beispiel mit einem locker umgewickelten Handtuch."
+  ],
+  "vorbeugen": [
+   "Langes Aufstützen und dauernd stark gebeugte Ellenbogen vermeiden (ärztliche Empfehlung; Studien zur Vorbeugung wurden nicht gefunden)."
+  ],
+  "mythos": null,
+  "behandlung": "Belastung ändern und nachts eine Schiene. Bei Schwäche oder fehlender Besserung wird der Nerv operativ entlastet.",
+  "arzt": [
+   "Dauerhafte Taubheit",
+   "Schwächere Hand oder dünner werdende Handmuskeln: bald zum Arzt"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Cubital Tunnel Syndrome (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/ulnar-nerve-entrapment-at-the-elbow/"
+   },
+   {
+    "titel": "Mononeuropathie (MSD Manual)",
+    "url": "https://msdmanuals.com/de-de/heim/st%C3%B6rungen-der-hirn-,-r%C3%BCckenmarks-und-nervenfunktion/erkrankungen-der-peripheren-nerven-und-verwandte-erkrankungen/mononeuropathie"
+   }
+  ]
+ },
+ {
+  "id": "ellenbogenarthrose",
+  "name": "Arthrose im Ellenbogen",
+  "fachname": "Kubitalarthrose",
+  "region": "Ellenbogen",
+  "ort": "Ganzes Gelenk",
+  "art": "Gelenk",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Schmerz und Steifheit; der Arm lässt sich nicht mehr ganz strecken oder beugen.",
+  "was_passiert": "Der Knorpel im Ellenbogen nutzt sich ab. Es können Knochensporne und lose Teilchen entstehen, die das Gelenk blockieren.",
+  "ursachen": [
+   {
+    "text": "Verschleiß, meist ab etwa 50 Jahren.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Frühere Verletzung des Gelenks.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Belastung anpassen und beweglich bleiben."
+  ],
+  "vorbeugen": [
+   "Gelenkverletzungen vermeiden, weil sie Arthrose begünstigen. Mehr ist für den Ellenbogen nicht belegt."
+  ],
+  "mythos": null,
+  "behandlung": "Zuerst Schmerzmittel, Übungen und eventuell Spritzen. Bei Bedarf werden Sporne und lose Teile per Gelenkspiegelung entfernt.",
+  "arzt": [
+   "Gelenk blockiert plötzlich",
+   "Starke Schmerzen, Schwellung oder Verformung nach einem Sturz",
+   "Taubheit oder Schwäche in der Hand",
+   "Rötung, Überwärmung oder Fieber"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Osteoarthritis of the Elbow (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/osteoarthritis-of-the-elbow"
+   },
+   {
+    "titel": "Arthrose (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/arthrose.html"
+   }
+  ]
+ },
+ {
+  "id": "bizepssehnenriss-ellenbogen",
+  "name": "Riss der Bizepssehne am Ellenbogen",
+  "fachname": "Distale Bizepssehnenruptur",
+  "region": "Ellenbogen",
+  "ort": "Vorderseite, Ellenbeuge",
+  "art": "Verletzung",
+  "haeufigkeit": "selten",
+  "gefuehl": "Plötzlicher Schmerz in der Ellenbeuge, dann Bluterguss und Schwellung. Beugen und vor allem das Drehen der Handfläche nach oben werden schwach.",
+  "was_passiert": "Die Sehne reißt meist vollständig vom Speichenknochen ab. Anders als an der Schulter gibt es dort keine zweite Sehne als Ersatz.",
+  "ursachen": [
+   {
+    "text": "Plötzliche schwere Last bei gebeugtem Arm.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Rauchen sowie Kortison oder Anabolika schwächen Sehnen (Risikofaktoren).",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Arm schonen, kühlen und rasch zum Arzt gehen."
+  ],
+  "vorbeugen": [
+   "Nicht rauchen und keine Anabolika nehmen, weil beides als Risikofaktor gilt."
+  ],
+  "mythos": null,
+  "behandlung": "Für volle Kraft wird meist operiert, am besten früh. Ohne Operation bleibt oft Schwäche, was für manche ausreicht.",
+  "arzt": [
+   "Knall oder plötzlicher Schmerz in der Ellenbeuge: innerhalb weniger Tage abklären",
+   "Taube Hand"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Biceps Tendon Tear at the Elbow (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/biceps-tendon-tear-at-the-elbow/"
+   }
+  ]
+ },
+ {
+  "id": "trizepssehnenriss",
+  "name": "Riss der Trizepssehne",
+  "fachname": "Trizepssehnenruptur",
+  "region": "Ellenbogen",
+  "ort": "Rückseite über der Spitze",
+  "art": "Verletzung",
+  "haeufigkeit": "selten",
+  "gefuehl": "Plötzlicher scharfer Schmerz hinten am Ellenbogen, dann Schwellung und Bluterguss. Den Arm gegen Widerstand zu strecken gelingt kaum.",
+  "was_passiert": "Die Sehne des Armstreckers reißt ganz oder teilweise am Ellenbogen ab.",
+  "ursachen": [
+   {
+    "text": "Plötzliche Belastung, etwa beim Drücken einer schweren Last.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Schonen, kühlen und bald untersuchen lassen."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": null,
+  "behandlung": "Kleine Teilrisse werden geschient und beübt. Bei vollständigem Riss oder deutlicher Schwäche wird meist operiert.",
+  "arzt": [
+   "Arm lässt sich nicht mehr aktiv strecken",
+   "Starke Schmerzen, Schwellung oder Verformung nach einem Sturz",
+   "Taubheit oder Schwäche in der Hand"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Triceps Tendon Tear at the Elbow (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/triceps-tendon-tear-at-the-elbow/"
+   }
+  ]
+ },
+ {
+  "id": "speichenkoepfchenbruch",
+  "name": "Bruch des Speichenköpfchens",
+  "fachname": "Radiuskopffraktur",
+  "region": "Ellenbogen",
+  "ort": "Außenseite",
+  "art": "Knochen",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Schmerz außen am Ellenbogen und Schwellung. Beugen und Drehen des Unterarms tun weh.",
+  "was_passiert": "Der Kopf der Speiche am Ellenbogen bricht oder bekommt einen Riss. Das passiert auch oft beim Ausrenken des Ellenbogens.",
+  "ursachen": [
+   {
+    "text": "Sturz auf den ausgestreckten Arm.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Arm ruhig halten und kühlen.",
+   "Nach Freigabe früh bewegen, damit der Ellenbogen nicht steif wird."
+  ],
+  "vorbeugen": [
+   "Stürzen vorbeugen: Muskelkraft und Gleichgewicht trainieren, Stolperfallen beseitigen, für gutes Licht und feste Schuhe sorgen.",
+   "Knochen stark halten: regelmäßig bewegen, genug Calcium über die Nahrung, nicht rauchen, wenig Alkohol."
+  ],
+  "mythos": null,
+  "behandlung": "Bei kleinen Rissen kurz eine Schlinge und frühe Bewegung. Schwere Brüche werden verschraubt, oder das Köpfchen wird ersetzt.",
+  "arzt": [
+   "Verdacht auf Bruch: noch am selben Tag röntgen lassen",
+   "Taube, kalte oder blasse Finger: sofort in die Notaufnahme",
+   "Knochen ist durch die Haut sichtbar: 112"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Radial Head Fractures of the Elbow (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/radial-head-fractures-of-the-elbow"
+   },
+   {
+    "titel": "Was ältere Menschen tun können, um Stürzen vorzubeugen (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/was-aeltere-menschen-tun-koennen-um-stuerzen-vorzubeugen.html"
+   },
+   {
+    "titel": "Die Knochen stärken und Brüchen vorbeugen (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/die-knochen-staerken-und-bruechen-vorbeugen.html"
+   }
+  ]
+ },
+ {
+  "id": "ellenbogenspitzenbruch",
+  "name": "Bruch der Ellenbogenspitze",
+  "fachname": "Olekranonfraktur",
+  "region": "Ellenbogen",
+  "ort": "Hinten an der Spitze",
+  "art": "Knochen",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Plötzlicher starker Schmerz und Schwellung an der Ellenbogenspitze. Strecken geht oft nicht.",
+  "was_passiert": "Die knöcherne Spitze der Elle bricht. Sie liegt direkt unter der Haut, und dort zieht der Armstrecker.",
+  "ursachen": [
+   {
+    "text": "Sturz direkt auf den Ellenbogen oder ein harter Schlag.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Arm ruhig halten und kühlen."
+  ],
+  "vorbeugen": [
+   "Stürzen vorbeugen: Muskelkraft und Gleichgewicht trainieren, Stolperfallen beseitigen, für gutes Licht und feste Schuhe sorgen.",
+   "Knochen stark halten: regelmäßig bewegen, genug Calcium über die Nahrung, nicht rauchen, wenig Alkohol."
+  ],
+  "mythos": null,
+  "behandlung": "Unverschobene Brüche werden geschient, verschobene meist mit Schrauben, Drähten oder Platte operiert. Danach hilft Physiotherapie gegen Steifheit.",
+  "arzt": [
+   "Verdacht auf Bruch: noch am selben Tag röntgen lassen",
+   "Taube, kalte oder blasse Finger: sofort in die Notaufnahme",
+   "Knochen ist durch die Haut sichtbar: 112"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Elbow (Olecranon) Fractures (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/elbow-olecranon-fractures/"
+   },
+   {
+    "titel": "Was ältere Menschen tun können, um Stürzen vorzubeugen (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/was-aeltere-menschen-tun-koennen-um-stuerzen-vorzubeugen.html"
+   },
+   {
+    "titel": "Die Knochen stärken und Brüchen vorbeugen (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/die-knochen-staerken-und-bruechen-vorbeugen.html"
+   }
+  ]
+ },
+ {
+  "id": "ellenbogennaher-oberarmbruch",
+  "name": "Oberarmbruch am Ellenbogen",
+  "fachname": "Distale Humerusfraktur",
+  "region": "Ellenbogen",
+  "ort": "Unteres Ende des Oberarms",
+  "art": "Knochen",
+  "haeufigkeit": "selten",
+  "gefuehl": "Sehr starker Schmerz, Schwellung und Bluterguss. Der Ellenbogen lässt sich nicht bewegen oder fühlt sich an, als springe er heraus.",
+  "was_passiert": "Das untere Ende des Oberarmknochens bricht direkt am Gelenk.",
+  "ursachen": [
+   {
+    "text": "Sturz auf den Ellenbogen oder starker Schlag.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Osteoporose: Bei älteren Menschen reicht ein kleiner Sturz.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Nicht bewegen und in die Notaufnahme."
+  ],
+  "vorbeugen": [
+   "Stürzen vorbeugen: Muskelkraft und Gleichgewicht trainieren, Stolperfallen beseitigen, für gutes Licht und feste Schuhe sorgen.",
+   "Knochen stark halten: regelmäßig bewegen, genug Calcium über die Nahrung, nicht rauchen, wenig Alkohol."
+  ],
+  "mythos": null,
+  "behandlung": "Je nach Bruch Schiene oder häufig Operation, dann Physiotherapie.",
+  "arzt": [
+   "Verdacht auf Bruch: noch am selben Tag röntgen lassen",
+   "Taube, kalte oder blasse Finger: sofort in die Notaufnahme",
+   "Knochen ist durch die Haut sichtbar: 112"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Distal Humerus Fractures of the Elbow (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/distal-humerus-fractures-of-the-elbow/"
+   },
+   {
+    "titel": "Was ältere Menschen tun können, um Stürzen vorzubeugen (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/was-aeltere-menschen-tun-koennen-um-stuerzen-vorzubeugen.html"
+   },
+   {
+    "titel": "Die Knochen stärken und Brüchen vorbeugen (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/die-knochen-staerken-und-bruechen-vorbeugen.html"
+   }
+  ]
+ },
+ {
+  "id": "ellenbogenverrenkung",
+  "name": "Ausgekugelter Ellenbogen",
+  "fachname": "Ellenbogenluxation",
+  "region": "Ellenbogen",
+  "ort": "Ganzes Gelenk",
+  "art": "Verletzung",
+  "haeufigkeit": "selten",
+  "gefuehl": "Heftiger Schmerz, und der Ellenbogen ist sichtbar verformt.",
+  "was_passiert": "Die Gelenkflächen von Ober- und Unterarm verlieren den Kontakt. Bänder, Knochen, Nerven und Gefäße können mitverletzt sein.",
+  "ursachen": [
+   {
+    "text": "Sturz auf die ausgestreckte Hand oder ein Unfall.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Nicht selbst einrenken, ruhig halten und Hilfe holen."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": null,
+  "behandlung": "Der Arzt renkt den Ellenbogen ein und stellt ihn ein bis drei Wochen ruhig; danach folgen Übungen. Bei Brüchen wird oft operiert.",
+  "arzt": [
+   "Immer sofort in die Notaufnahme",
+   "Kalte, blasse oder taube Hand: 112"
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Elbow Dislocation (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/elbow-dislocation?webid=2FDEE455"
+   },
+   {
+    "titel": "Ellenbogenluxation (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de/heim/verletzungen-und-vergiftung/luxationen/ellenbogenluxation"
+   }
+  ]
+ },
+ {
+  "id": "werferellenbogen",
+  "name": "Werferellenbogen",
+  "fachname": "Verletzung des ulnaren Seitenbands (UCL)",
+  "region": "Ellenbogen",
+  "ort": "Innenseite",
+  "art": "Verletzung",
+  "haeufigkeit": "selten",
+  "gefuehl": "Schmerz innen am Ellenbogen beim Werfen, weniger Wurfkraft und ein instabiles Gefühl.",
+  "was_passiert": "Das innere Seitenband wird durch viele kräftige Würfe überdehnt oder reißt.",
+  "ursachen": [
+   {
+    "text": "Wiederholtes kräftiges Werfen, selten ein Unfall.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Mit dem Werfen pausieren, oft 6 bis 12 Wochen."
+  ],
+  "vorbeugen": [
+   "Für junge Werfer empfiehlt OrthoInfo begrenzte Wurfzahlen, Ruhetage und gute Wurftechnik."
+  ],
+  "mythos": null,
+  "behandlung": "Pause, Kräftigung und langsamer Wiederbeginn. Bei hohem sportlichem Anspruch kann das Band ersetzt werden.",
+  "arzt": [
+   "Knall innen am Ellenbogen beim Wurf",
+   "Taubheit oder Schwäche in der Hand"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Ulnar Collateral Ligament (UCL) Injury (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/ulnar-collateral-ligament-ucl-injury"
+   },
+   {
+    "titel": "Throwing Injuries in the Elbow in Children (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/throwing-injuries-in-the-elbow-in-children"
+   }
+  ]
+ },
+ {
+  "id": "osteochondrosis-ellenbogen",
+  "name": "Knorpel-Knochen-Schaden bei jungen Sportlern",
+  "fachname": "Osteochondrosis dissecans des Capitulum humeri",
+  "region": "Ellenbogen",
+  "ort": "Außenseite",
+  "art": "Knochen",
+  "haeufigkeit": "selten",
+  "gefuehl": "Schleichender Schmerz außen am Ellenbogen bei Belastung, manchmal mit Klicken oder Blockieren.",
+  "was_passiert": "Ein kleines Stück Knochen mit Knorpel wird geschädigt und kann sich lösen. Betroffen sind vor allem Jugendliche, die turnen oder werfen.",
+  "ursachen": [
+   {
+    "text": "Wiederholte Belastung zusammen mit schwacher Durchblutung dieser Stelle.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Sport mit Belastung des Ellenbogens sofort pausieren."
+  ],
+  "vorbeugen": [
+   "Keine sichere Vorbeugung belegt. Für junge Werfer werden begrenzte Wurfzahlen und Ruhetage empfohlen."
+  ],
+  "mythos": null,
+  "behandlung": "Stabile Schäden heilen oft mit konsequenter Pause. Lockere Teile werden meist operiert.",
+  "arzt": [
+   "Kind oder Jugendlicher mit Ellenbogenschmerz beim Sport",
+   "Gelenk blockiert"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Osteochondritis dissecans of the elbow",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4896885/"
+   },
+   {
+    "titel": "Osteochondritis Dissecans of the Elbow: Current Diagnosis and Management",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41649841/"
+   },
+   {
+    "titel": "Throwing Injuries in the Elbow in Children (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/throwing-injuries-in-the-elbow-in-children"
+   }
+  ]
+ },
+ {
+  "id": "kindermaedchen-ellenbogen",
+  "name": "Kindermädchen-Ellenbogen",
+  "fachname": "Radiuskopf-Subluxation (Chassaignac)",
+  "region": "Ellenbogen",
+  "ort": "Kinder von etwa 1 bis 4 Jahren",
+  "art": "Verletzung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Das Kind weint kurz und bewegt den Arm danach nicht mehr. Schwellung fehlt meist.",
+  "was_passiert": "Durch Zug am Arm rutscht das Speichenköpfchen teilweise aus seinem Halteband.",
+  "ursachen": [
+   {
+    "text": "Ruck oder Zug an Hand oder Arm des Kindes, etwa beim Hochziehen.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Arm nicht selbst einrenken, sondern zum Kinderarzt oder in die Notaufnahme."
+  ],
+  "vorbeugen": [
+   "Kinder unter den Achseln hochheben, nicht an Händen oder Armen.",
+   "Nicht am Arm ziehen oder das Kind daran schwingen. Nach dem ersten Mal passiert es leicht wieder."
+  ],
+  "mythos": null,
+  "behandlung": "Der Arzt bringt den Knochen mit einem kurzen Handgriff zurück; meist geht das ohne Operation.",
+  "arzt": [
+   "Kind bewegt den Arm nicht: noch am selben Tag zum Arzt",
+   "Schwellung, Verformung oder Sturz: Bruch ausschließen"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Nursemaid's Elbow (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/nursemaids-elbow/"
+   }
+  ]
+ },
+ {
+  "id": "radialtunnelsyndrom",
+  "name": "Eingeengter Speichennerv am Unterarm",
+  "fachname": "Radialtunnelsyndrom",
+  "region": "Unterarm",
+  "ort": "Außen, einige Zentimeter unterhalb des Ellenbogens",
+  "art": "Nerv",
+  "haeufigkeit": "selten",
+  "gefuehl": "Tiefer Schmerz außen am oberen Unterarm, ähnlich wie beim Tennisarm. Schwäche entsteht eher durch den Schmerz.",
+  "was_passiert": "Ein Ast des Speichennervs wird vermutlich zwischen den Muskeln unterhalb des Ellenbogens gedrückt.",
+  "ursachen": [
+   {
+    "text": "Druck auf den Nerv, oft bei wiederholtem Drehen des Unterarms.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Auslösende Dreh- und Streckbewegungen verringern."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": null,
+  "behandlung": "Zuerst lange ohne Operation behandeln, oft bis zu einem Jahr. Die Erfolgsraten einer Operation schwanken in Studien stark (67 bis 92 %).",
+  "arzt": [
+   "Finger oder Handgelenk lassen sich nicht mehr strecken",
+   "Taubheit oder Schwäche in der Hand"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Radial Tunnel Syndrome",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8137767/"
+   },
+   {
+    "titel": "Nerve entrapment around elbow",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8190494/"
+   }
+  ]
+ },
+ {
+  "id": "pronator-syndrom",
+  "name": "Eingeengter Mittelnerv am Unterarm",
+  "fachname": "Pronator-teres-Syndrom / Interosseus-anterior-Syndrom",
+  "region": "Unterarm",
+  "ort": "Vorderseite des oberen Unterarms",
+  "art": "Nerv",
+  "haeufigkeit": "selten",
+  "gefuehl": "Schmerz im vorderen Unterarm, oft mit Taubheit in der Hand. Bei einer Sonderform gelingt der Spitzgriff zwischen Daumen und Zeigefinger nicht mehr.",
+  "was_passiert": "Der Mittelnerv (Medianus) wird am Unterarm zwischen Muskeln und Sehnen gedrückt. Bei der Sonderform ist nur ein Ast betroffen, der Muskeln steuert; das Gefühl bleibt dann erhalten.",
+  "ursachen": [
+   {
+    "text": "Druck auf den Mittelnerv oder seinen Ast am Unterarm.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Häufiges kraftvolles Drehen und Greifen.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Auslösende Tätigkeiten pausieren."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": null,
+  "behandlung": "Zuerst mindestens sechs Wochen Schonung und Übungen. Die Sonderform bildet sich oft von selbst zurück; sonst kommt eine Operation infrage.",
+  "arzt": [
+   "Der Kreis aus Daumen und Zeigefinger gelingt nicht mehr",
+   "Zunehmende Schwäche oder Taubheit"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Pronator Teres Syndrome (StatPearls)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK526090/"
+   },
+   {
+    "titel": "Anterior Interosseous Syndrome (StatPearls)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK525956/"
+   }
+  ]
+ },
+ {
+  "id": "intersektionssyndrom",
+  "name": "Ruderer-Handgelenk",
+  "fachname": "Intersektionssyndrom",
+  "region": "Unterarm",
+  "ort": "Handrückenseite, etwa 4 bis 6 cm oberhalb des Handgelenks",
+  "art": "Sehne",
+  "haeufigkeit": "selten",
+  "gefuehl": "Schmerz und Schwellung auf dem unteren Unterarm. Beim Strecken von Handgelenk und Daumen knarrt oder quietscht es spürbar.",
+  "was_passiert": "Zwei Gruppen von Strecksehnen kreuzen sich dort und reizen sich bei vielen Wiederholungen.",
+  "ursachen": [
+   {
+    "text": "Häufiges Beugen und Strecken des Handgelenks, etwa beim Rudern.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Belastung pausieren und das Handgelenk vorübergehend schienen."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": null,
+  "behandlung": "Schonung, Schiene und Schmerzmittel; bei Bedarf eine Kortisonspritze. Eine Operation ist selten nötig.",
+  "arzt": [
+   "Keine Besserung nach einigen Wochen",
+   "Taubheit oder Schwäche in der Hand",
+   "Rötung, Überwärmung oder Fieber"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Intersection Syndrome (StatPearls)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK430899/"
+   },
+   {
+    "titel": "Synthesis of evidence for the treatment of intersection syndrome",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5565493/"
+   }
+  ]
+ },
+ {
+  "id": "unterarmbruch",
+  "name": "Unterarmbruch",
+  "fachname": "Unterarmschaftfraktur (Elle und/oder Speiche)",
+  "region": "Unterarm",
+  "ort": "Mitte des Unterarms",
+  "art": "Knochen",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Starker Schmerz, Schwellung und oft ein Bluterguss oder eine sichtbare Verformung.",
+  "was_passiert": "Elle, Speiche oder beide Knochen brechen. Beide arbeiten beim Drehen des Unterarms zusammen, deshalb ist die genaue Stellung wichtig.",
+  "ursachen": [
+   {
+    "text": "Direkter Schlag, Sturz auf den ausgestreckten Arm oder Unfall.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Arm ruhig lagern, Ringe abnehmen und Hilfe holen."
+  ],
+  "vorbeugen": [
+   "Stürzen vorbeugen: Muskelkraft und Gleichgewicht trainieren, Stolperfallen beseitigen, für gutes Licht und feste Schuhe sorgen.",
+   "Knochen stark halten: regelmäßig bewegen, genug Calcium über die Nahrung, nicht rauchen, wenig Alkohol."
+  ],
+  "mythos": null,
+  "behandlung": "Der Knochen wird eingerichtet und mit Schiene oder Gips gehalten; bei komplizierten Brüchen wird operiert.",
+  "arzt": [
+   "Verdacht auf Bruch: noch am selben Tag röntgen lassen",
+   "Taube, kalte oder blasse Finger: sofort in die Notaufnahme",
+   "Knochen ist durch die Haut sichtbar: 112",
+   "Stark zunehmender Schmerz oder Druck im Arm: Kompartmentsyndrom, 112"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Frakturen des mittleren Unterarms (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de/heim/verletzungen-und-vergiftung/frakturen/frakturen-des-mittleren-unterarms"
+   },
+   {
+    "titel": "Adult Forearm Fractures (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/adult-forearm-fractures/"
+   },
+   {
+    "titel": "Was ältere Menschen tun können, um Stürzen vorzubeugen (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/was-aeltere-menschen-tun-koennen-um-stuerzen-vorzubeugen.html"
+   },
+   {
+    "titel": "Die Knochen stärken und Brüchen vorbeugen (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/die-knochen-staerken-und-bruechen-vorbeugen.html"
+   },
+   {
+    "titel": "Kompartment-Syndrom (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de/heim/verletzungen-und-vergiftung/frakturen/kompartment-syndrom"
+   }
+  ]
+ },
+ {
+  "id": "kompartmentsyndrom-unterarm",
+  "name": "Druckanstieg im Unterarm",
+  "fachname": "Akutes Kompartmentsyndrom",
+  "region": "Unterarm",
+  "ort": "Muskellogen des Unterarms",
+  "art": "Muskel",
+  "haeufigkeit": "selten",
+  "gefuehl": "Stärker werdender Schmerz, viel heftiger als für die Verletzung zu erwarten; Schmerzmittel helfen kaum. Das Bewegen der Finger tut weh, später wird die Hand taub.",
+  "was_passiert": "Nach einer Verletzung schwillt der Muskel in seiner festen Hülle an. Der Druck drosselt die Durchblutung, und schon nach wenigen Stunden kann Gewebe absterben.",
+  "ursachen": [
+   {
+    "text": "Knochenbruch (etwa drei Viertel der Fälle).",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Quetschung, Verbrennung oder zu enger Gips oder Verband.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Nicht abwarten und keine weiteren Schmerzmittel ausprobieren, sondern sofort 112 rufen."
+  ],
+  "vorbeugen": [
+   "Bei Gips oder engem Verband früh melden, wenn Schmerz oder Schwellung zunehmen. Eine sichere Vorbeugung gibt es nicht."
+  ],
+  "mythos": null,
+  "behandlung": "Enge Verbände werden sofort geöffnet. Reicht das nicht, wird die Muskelhülle in einer Notoperation gespalten.",
+  "arzt": [
+   "Immer Notfall: 112",
+   "Besonders bei Gips: zunehmender Schmerz, Taubheit, blasse oder kalte Finger"
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Kompartment-Syndrom (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de/heim/verletzungen-und-vergiftung/frakturen/kompartment-syndrom"
+   },
+   {
+    "titel": "Kompartmentsyndrom: Therapie und Verlauf (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/kompartmentsyndrom"
+   }
+  ]
+ },
+ {
+  "id": "karpaltunnelsyndrom",
+  "name": "Karpaltunnelsyndrom",
+  "fachname": "Kompression des Nervus medianus im Karpaltunnel",
+  "region": "Handgelenk",
+  "ort": "Innenseite; Daumen, Zeige-, Mittel- und halber Ringfinger",
+  "art": "Nerv",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Die Hand schläft nachts ein, kribbelt oder schmerzt. Später sind Finger dauernd taub, und feine Griffe fallen schwer.",
+  "was_passiert": "Der Mittelnerv läuft durch einen engen Tunnel am Handgelenk. Schwillt das Gewebe dort an, wird der Nerv gedrückt.",
+  "ursachen": [
+   {
+    "text": "Druck auf den Mittelnerv; warum er entsteht, bleibt meist unklar.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Häufiger bei Diabetes, Schilddrüsenunterfunktion, Schwangerschaft und rheumatoider Arthritis.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Starke, häufig wiederholte Handarbeit und Vibrationen: ein Zusammenhang ist gezeigt, ob sie allein die Ursache sind, ist umstritten.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Nachts eine Handgelenksschiene tragen, die das Handgelenk gerade hält.",
+   "Starkes Abknicken des Handgelenks vermeiden."
+  ],
+  "vorbeugen": [
+   "Pausen, Abwechslung und ergonomisches Werkzeug werden empfohlen. Eine Übersicht fand aber keinen sicheren Beweis, dass sie das Karpaltunnelsyndrom verhindern."
+  ],
+  "mythos": null,
+  "behandlung": "Zuerst nachts eine Schiene, eventuell eine Kortisonspritze, die nur für einige Wochen besser wirkt als ein Scheinmittel. Bei anhaltenden oder schweren Beschwerden wird das Karpalband durchtrennt.",
+  "arzt": [
+   "Dauernde Taubheit",
+   "Schwacher Daumen oder dünner Daumenballen: bald zum Arzt",
+   "Plötzliche starke Beschwerden nach Verletzung: sofort"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Karpaltunnelsyndrom (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/karpaltunnelsyndrom.html"
+   },
+   {
+    "titel": "Karpaltunnelsyndrom: Wann ist eine Operation sinnvoll oder notwendig? (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/wann-ist-eine-operation-sinnvoll-oder-notwendig.html"
+   },
+   {
+    "titel": "S3-Leitlinie Diagnostik und Therapie des Karpaltunnelsyndroms (AWMF 005-003, PDF)",
+    "url": "https://register.awmf.org/assets/guidelines/005-003l_S3_Diagnostik-Therapie-Karpaltunnelsyndrom-KTS_2022-04_01.pdf"
+   },
+   {
+    "titel": "Interventions for the primary prevention of work-related carpal tunnel syndrome (Review)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10793280/"
+   },
+   {
+    "titel": "Carpal tunnel syndrome: The role of occupational factors",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3145125/"
+   }
+  ]
+ },
+ {
+  "id": "guyon-logen-syndrom",
+  "name": "Eingeengter Ellennerv am Handgelenk",
+  "fachname": "Guyon-Logen-Syndrom",
+  "region": "Handgelenk",
+  "ort": "Kleinfingerseite der Handfläche",
+  "art": "Nerv",
+  "haeufigkeit": "selten",
+  "gefuehl": "Kribbeln und Taubheit im kleinen Finger und außen am Ringfinger. Kneifen und Greifen werden schwächer.",
+  "was_passiert": "Der Ellennerv wird in einem engen Kanal am Handgelenk gedrückt, etwa durch eine Zyste oder äußeren Druck.",
+  "ursachen": [
+   {
+    "text": "Druck auf den Ellennerv am Handgelenk.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Wiederholter äußerer Druck auf den Handballen, zum Beispiel durch Werkzeug.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Druck auf den Handballen meiden und polstern."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": null,
+  "behandlung": "Schmerzmittel, kurzzeitig eine Schiene und weniger Druck. Drückt etwas auf den Nerv oder wird die Hand schwach, wird operiert.",
+  "arzt": [
+   "Zunehmende Schwäche oder Muskelschwund der Hand",
+   "Dauernde Taubheit"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Ulnar Tunnel Syndrome of the Wrist (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/ulnar-tunnel-syndrome-of-the-wrist"
+   }
+  ]
+ },
+ {
+  "id": "wartenberg-syndrom",
+  "name": "Taubheit am Daumenrücken",
+  "fachname": "Wartenberg-Syndrom (Cheiralgia paraesthetica)",
+  "region": "Handgelenk",
+  "ort": "Daumenseite des Handrückens",
+  "art": "Nerv",
+  "haeufigkeit": "selten",
+  "gefuehl": "Brennen, Kribbeln oder Taubheit auf dem Handrücken an der Daumenseite.",
+  "was_passiert": "Ein reiner Gefühlsnerv wird am unteren Unterarm eingeengt. Die Muskelkraft bleibt erhalten.",
+  "ursachen": [
+   {
+    "text": "Druck von außen, etwa durch enge Uhr, Armband, Schiene oder Gips.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Enge Uhr, Armbänder oder Bandagen ablegen."
+  ],
+  "vorbeugen": [
+   "Uhren, Armbänder und Schienen nicht zu eng tragen, weil Druck von außen ein Auslöser ist."
+  ],
+  "mythos": null,
+  "behandlung": "Druckquelle entfernen und abwarten, bei Bedarf Schmerzmittel. Selten ist eine Operation nötig.",
+  "arzt": [
+   "Kraftverlust in der Hand",
+   "Taubheit bleibt trotz Entlastung"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Cheiralgia Paresthetica / Wartenberg Syndrome (StatPearls)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK545200/?report=printable"
+   }
+  ]
+ },
+ {
+  "id": "sehnenscheidenentzuendung",
+  "name": "Sehnenscheidenentzündung",
+  "fachname": "Tendovaginitis",
+  "region": "Handgelenk",
+  "ort": "Handgelenk, Unterarm oder Finger",
+  "art": "Sehne",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Schmerz bei Bewegung, Schwellung und Druckschmerz, manchmal ein fühlbares Reiben oder Knarren.",
+  "was_passiert": "Sehnen gleiten in einer Hülle, der Sehnenscheide. Bei Überlastung reizt sie sich, und die Sehne gleitet nicht mehr glatt. Bakterien spielen meist keine Rolle.",
+  "ursachen": [
+   {
+    "text": "Ungewohnte oder oft wiederholte Bewegungen, etwa am Computer, beim Musizieren oder Tippen am Handy.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Rheuma, Gicht, Diabetes, Schwangerschaft und Stillzeit erhöhen das Risiko.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Belastung reduzieren und eventuell kurz eine Schiene tragen.",
+   "Bewegungsabläufe ändern und danach langsam kräftigen."
+  ],
+  "vorbeugen": [
+   "Überlastung vermeiden und den Arbeitsplatz anpassen, etwa mit einer ergonomischen Maus; das wird gegen Rückfälle empfohlen."
+  ],
+  "mythos": null,
+  "behandlung": "Schonung, Schmerzmittel, Schiene und Übungen; bei stärkeren Beschwerden eine Kortisonspritze. Eine Operation ist selten nötig.",
+  "arzt": [
+   "Rötung, Hitze oder Fieber, besonders nach einer Stich- oder Bisswunde: sofort zum Arzt",
+   "Keine Besserung nach einigen Wochen"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Sehnenscheidenentzündung (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/sehnenscheidenentzuendung.html"
+   },
+   {
+    "titel": "Wie kann eine Sehnenscheidenentzündung behandelt werden? (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/wie-kann-eine-sehnenscheidenentzuendung-behandelt-werden.html"
+   },
+   {
+    "titel": "Sehnenscheidenentzündung (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/sehnenscheidenentzuendung"
+   }
+  ]
+ },
+ {
+  "id": "de-quervain",
+  "name": "Daumen-Sehnenscheidenentzündung",
+  "fachname": "Tendovaginitis stenosans de Quervain",
+  "region": "Handgelenk",
+  "ort": "Daumenseite des Handgelenks",
+  "art": "Sehne",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Schmerz am Handgelenk auf der Daumenseite beim Greifen, Heben oder Abspreizen des Daumens.",
+  "was_passiert": "Zwei Daumensehnen laufen durch einen engen Kanal. Sind sie gereizt, verdickt sich die Hülle, und jede Bewegung schmerzt.",
+  "ursachen": [
+   {
+    "text": "Wiederholtes Abspreizen und Strecken des Daumens, etwa beim Tippen am Handy oder Tragen eines Kindes.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Hormonelle Umstellung in Schwangerschaft und Stillzeit.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Daumen schonen, Kind anders heben und eventuell eine Daumenschiene tragen."
+  ],
+  "vorbeugen": [
+   "Einseitige Daumenbelastung verringern; das wird gegen Rückfälle empfohlen, Studien zur Vorbeugung wurden nicht gefunden."
+  ],
+  "mythos": null,
+  "behandlung": "Schiene und Schmerzmittel, bei Bedarf Kortisonspritze. Hilft das nicht, wird der Sehnenkanal gespalten.",
+  "arzt": [
+   "Rötung, Hitze oder Fieber",
+   "Keine Besserung nach einigen Wochen"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "De Quervain's Tenosynovitis (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/de-quervains-tendinosis/"
+   },
+   {
+    "titel": "Sehnenscheidenentzündung (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/sehnenscheidenentzuendung.html"
+   },
+   {
+    "titel": "Sehnenscheidenentzündung (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/sehnenscheidenentzuendung"
+   }
+  ]
+ },
+ {
+  "id": "ecu-sehnenreizung",
+  "name": "Sehnenreizung an der Kleinfingerseite",
+  "fachname": "Extensor-carpi-ulnaris-Tendinopathie",
+  "region": "Handgelenk",
+  "ort": "Kleinfingerseite, Handrücken",
+  "art": "Sehne",
+  "haeufigkeit": "selten",
+  "gefuehl": "Schmerz außen am Handgelenk auf der Kleinfingerseite, vor allem beim Schlagen oder Drehen.",
+  "was_passiert": "Die Strecksehne auf der Kleinfingerseite ist überlastet. Bei manchen springt sie aus ihrer Führung.",
+  "ursachen": [
+   {
+    "text": "Wiederholte Belastung bei Schläger- und Stockspielen wie Tennis oder Golf.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Schlagsport pausieren und später langsam steigern."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": null,
+  "behandlung": "Schonung, Schiene, Schmerzmittel und aufbauende Kräftigung. Springt die Sehne heraus, wird oft operiert.",
+  "arzt": [
+   "Sehne schnappt spürbar über den Knochen",
+   "Starke Schmerzen, Schwellung oder Verformung nach einem Sturz",
+   "Taubheit oder Schwäche in der Hand"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Extensor Carpi Ulnaris Tendinopathy in Athletes (Review)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11067837/"
+   }
+  ]
+ },
+ {
+  "id": "ganglion-handgelenk",
+  "name": "Überbein",
+  "fachname": "Ganglion",
+  "region": "Handgelenk",
+  "ort": "Meist Handrücken, auch Beugeseite und Finger",
+  "art": "Gelenk",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Pralle Beule unter der Haut, oft schmerzlos. Drückt sie auf Nerven oder Gewebe, kann sie wehtun oder kribbeln.",
+  "was_passiert": "Eine kleine, mit Flüssigkeit gefüllte Blase wächst aus dem Gewebe um ein Gelenk. Sie ist gutartig.",
+  "ursachen": [
+   {
+    "text": "Die genaue Ursache ist nicht bekannt.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Abwarten ist erlaubt: Mehr als die Hälfte verschwindet von selbst.",
+   "Handgelenk bei Schmerzen schonen."
+  ],
+  "vorbeugen": [
+   "Keine Vorbeugung bekannt."
+  ],
+  "mythos": "Irrtum: Ein Überbein muss immer weg. Es ist gutartig, und viele verschwinden ohne Behandlung.",
+  "behandlung": "Oft nur beobachten. Bei Beschwerden wird die Flüssigkeit abgesaugt oder das Ganglion herausoperiert; es kann aber wiederkommen.",
+  "arzt": [
+   "Unklare Beule immer einmal ansehen lassen",
+   "Taubheit, Schwäche oder schnelles Wachstum"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Ganglion Cyst of the Wrist and Hand (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/ganglion-cyst-of-the-wrist-and-hand/"
+   }
+  ]
+ },
+ {
+  "id": "tfcc-schaden",
+  "name": "Riss der Knorpelscheibe am Handgelenk",
+  "fachname": "TFCC-Läsion (Discus triangularis)",
+  "region": "Handgelenk",
+  "ort": "Kleinfingerseite",
+  "art": "Gelenk",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Schmerz auf der Kleinfingerseite, vor allem beim Drehen und Aufstützen, oft mit Klicken und schwächerem Griff.",
+  "was_passiert": "Eine Platte aus Knorpel und Bändern puffert das Handgelenk auf der Kleinfingerseite. Sie reißt oder nutzt sich ab.",
+  "ursachen": [
+   {
+    "text": "Sturz auf die ausgestreckte Hand oder starkes Abknicken, etwa beim Schwingen eines Schlägers.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Verschleiß durch wiederholten Druck; eine längere Elle erhöht das Risiko.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Aufstützen und kraftvolles Drehen meiden."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": "Irrtum: Jeder Riss tut weh. In einer Studie waren solche Schäden bei Menschen mit und ohne Schmerzen ähnlich häufig.",
+  "behandlung": "Schonung, Physiotherapie und eventuell eine Kortisonspritze. Bei Instabilität oder ausbleibender Besserung wird operiert.",
+  "arzt": [
+   "Instabiles Gefühl oder Schmerz nach einem Sturz, der bleibt",
+   "Taubheit oder Schwäche in der Hand",
+   "Rötung, Überwärmung oder Fieber"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Triangular Fibrocartilage Complex (StatPearls)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK537055/"
+   },
+   {
+    "titel": "Anatomy: Triangular Fibrocartilage Complex (StatPearls)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK554564/"
+   }
+  ]
+ },
+ {
+  "id": "skapholunaeres-band",
+  "name": "Bänderriss im Handgelenk",
+  "fachname": "Skapholunäre Bandläsion",
+  "region": "Handgelenk",
+  "ort": "Mitte des Handrückens, Daumenseite",
+  "art": "Verletzung",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Schmerz nach einem Sturz auf die Hand, Klicken und schwacher Griff. Oft wirkt es wie eine harmlose Verstauchung.",
+  "was_passiert": "Das Band zwischen Kahnbein und Mondbein reißt. Bleibt das unbehandelt, können sich die Knochen verschieben, und es kann Arthrose entstehen.",
+  "ursachen": [
+   {
+    "text": "Sturz auf die ausgestreckte Hand.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Handgelenk ruhigstellen, kühlen und ärztlich prüfen lassen."
+  ],
+  "vorbeugen": [
+   "Handgelenkschützer verringern beim Snowboarden Handgelenksverletzungen insgesamt; speziell für dieses Band gibt es keinen Beleg."
+  ],
+  "mythos": "Irrtum: Das ist nur verstaucht, das wird schon. Bei etwa einer von 20 Verstauchungen ist laut Übersicht dieses Band mitverletzt, und das erste Röntgenbild kann normal sein.",
+  "behandlung": "Teilrisse werden geschient und beübt. Vollständige Risse werden am besten in den ersten vier bis sechs Wochen genäht.",
+  "arzt": [
+   "Schmerz, der nach einer Verstauchung nicht schnell besser wird",
+   "Starke Schmerzen, Schwellung oder Verformung nach einem Sturz",
+   "Taubheit oder Schwäche in der Hand"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Scapholunate ligament injuries: a review of current concepts",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3653000/"
+   },
+   {
+    "titel": "Treatment of scapholunate ligament injury: Current concepts",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5644424/"
+   },
+   {
+    "titel": "Wrist Sprains (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/wrist-sprains/"
+   },
+   {
+    "titel": "The effect of wrist guards on wrist and arm injuries among snowboarders: systematic review",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17414485/"
+   }
+  ]
+ },
+ {
+  "id": "speichenbruch",
+  "name": "Handgelenksbruch",
+  "fachname": "Distale Radiusfraktur",
+  "region": "Handgelenk",
+  "ort": "Unteres Ende der Speiche",
+  "art": "Knochen",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Sofort Schmerz, Schwellung und Bluterguss. Das Handgelenk kann abgeknickt aussehen.",
+  "was_passiert": "Die Speiche bricht kurz vor dem Handgelenk. Die Teile können an ihrem Platz bleiben oder sich verschieben.",
+  "ursachen": [
+   {
+    "text": "Sturz auf die Hand.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Osteoporose erhöht das Risiko deutlich.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Ringe sofort abnehmen, ruhigstellen und kühlen.",
+   "Finger später nach Anleitung bewegen."
+  ],
+  "vorbeugen": [
+   "Stürzen vorbeugen: Muskelkraft und Gleichgewicht trainieren, Stolperfallen beseitigen, für gutes Licht und feste Schuhe sorgen.",
+   "Knochen stark halten: regelmäßig bewegen, genug Calcium über die Nahrung, nicht rauchen, wenig Alkohol.",
+   "Beim Snowboarden Handgelenkschützer tragen: Eine Übersicht fand damit weniger Brüche und Verstauchungen."
+  ],
+  "mythos": null,
+  "behandlung": "Der Knochen wird eingerichtet und mit Gips oder Schiene gehalten. Lässt er sich nicht halten, wird operiert; volle Erholung kann ein Jahr dauern.",
+  "arzt": [
+   "Verdacht auf Bruch: noch am selben Tag röntgen lassen",
+   "Taube, kalte oder blasse Finger: sofort in die Notaufnahme",
+   "Knochen ist durch die Haut sichtbar: 112"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Distal Radius Fractures (Broken Wrist) (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/distal-radius-fractures-broken-wrist/"
+   },
+   {
+    "titel": "Handgelenksfrakturen (MSD Manual)",
+    "url": "https://msdmanuals.com/de-de/heim/verletzungen-und-vergiftung/frakturen/handgelenksfrakturen"
+   },
+   {
+    "titel": "Was ältere Menschen tun können, um Stürzen vorzubeugen (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/was-aeltere-menschen-tun-koennen-um-stuerzen-vorzubeugen.html"
+   },
+   {
+    "titel": "Die Knochen stärken und Brüchen vorbeugen (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/die-knochen-staerken-und-bruechen-vorbeugen.html"
+   },
+   {
+    "titel": "The effect of wrist guards on wrist and arm injuries among snowboarders: systematic review",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17414485/"
+   }
+  ]
+ },
+ {
+  "id": "kahnbeinbruch-hand",
+  "name": "Kahnbeinbruch der Hand",
+  "fachname": "Skaphoidfraktur",
+  "region": "Handgelenk",
+  "ort": "Daumenseite, Grube am Daumenansatz",
+  "art": "Knochen",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Schmerz und Schwellung auf der Daumenseite, stärker beim Greifen. Manchmal ist der Schmerz mild und wirkt wie eine Verstauchung.",
+  "was_passiert": "Das Kahnbein ist der am häufigsten verletzte Handwurzelknochen. Weil seine Durchblutung gestört werden kann, heilt es langsam, und Knochen kann absterben.",
+  "ursachen": [
+   {
+    "text": "Sturz auf die ausgestreckte Hand.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Handgelenk ruhigstellen und auch bei mildem Schmerz untersuchen lassen."
+  ],
+  "vorbeugen": [
+   "Beim Snowboarden Handgelenkschützer tragen: Sie verringern Handgelenksbrüche insgesamt."
+  ],
+  "mythos": "Irrtum: Wenn das Röntgenbild nichts zeigt, ist nichts gebrochen. Dieser Bruch ist anfangs oft unsichtbar und wird bei Verdacht nach etwa einer Woche nachkontrolliert.",
+  "behandlung": "Unverschobene Brüche werden sechs bis acht Wochen oder länger ruhiggestellt, andere verschraubt.",
+  "arzt": [
+   "Schmerz an der Daumenseite nach einem Sturz",
+   "Schmerz hält trotz unauffälligem Röntgen an"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Scaphoid Fracture of the Wrist (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/scaphoid-fracture-of-the-wrist/"
+   },
+   {
+    "titel": "Frakturen des Os naviculare (MSD Manual Profi)",
+    "url": "https://www.msdmanuals.com/de/profi/verletzungen-vergiftungen/frakturen/frakturen-des-os-naviculare"
+   },
+   {
+    "titel": "The effect of wrist guards on wrist and arm injuries among snowboarders: systematic review",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17414485/"
+   }
+  ]
+ },
+ {
+  "id": "hakenbeinbruch",
+  "name": "Hakenbeinbruch",
+  "fachname": "Fraktur des Hamulus ossis hamati",
+  "region": "Handgelenk",
+  "ort": "Kleinfingerseite der Handfläche",
+  "art": "Knochen",
+  "haeufigkeit": "selten",
+  "gefuehl": "Schmerz in der Handfläche nahe dem kleinen Finger, stärker beim Zugreifen. Er kann eher mild sein.",
+  "was_passiert": "Ein kleiner Knochenhaken in der Handwurzel bricht. Sehnen, Nerv und Schlagader liegen direkt daneben und können Schaden nehmen.",
+  "ursachen": [
+   {
+    "text": "Schlag durch den Griff von Schläger oder Stock oder ein Sturz auf die Hand.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Nicht greifen oder aufstützen, untersuchen lassen."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": null,
+  "behandlung": "Gips oder Schiene, häufig wird das Bruchstück entfernt. Ohne Operation heilt der Bruch oft nicht zusammen.",
+  "arzt": [
+   "Schmerz in der Handfläche länger als einen Tag nach einer Verletzung",
+   "Taubheit im kleinen Finger",
+   "Finger lassen sich nicht beugen"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Hook of the Hamate Fracture of the Wrist (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/hook-of-the-hamate-fracture-of-the-wrist/"
+   }
+  ]
+ },
+ {
+  "id": "mondbeinnekrose",
+  "name": "Absterben des Mondbeins",
+  "fachname": "Morbus Kienböck (Lunatumnekrose)",
+  "region": "Handgelenk",
+  "ort": "Mitte des Handgelenks",
+  "art": "Knochen",
+  "haeufigkeit": "selten",
+  "gefuehl": "Langsam zunehmender Schmerz und Steifheit mitten im Handgelenk, dazu ein schwächerer Griff.",
+  "was_passiert": "Das Mondbein wird nicht mehr richtig durchblutet und stirbt ab. Später kann es einbrechen und Arthrose verursachen.",
+  "ursachen": [
+   {
+    "text": "Unterbrochene Blutversorgung des Mondbeins.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Warum das geschieht, ist nicht sicher geklärt.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Handgelenk schonen und bald abklären lassen."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": null,
+  "behandlung": "Früh Ruhigstellung und Schmerzmittel. Später gibt es je nach Stadium verschiedene Operationen.",
+  "arzt": [
+   "Handgelenkschmerz ohne Unfall, der über Wochen bleibt"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Kienböck's Disease (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/kienbocks-disease"
+   },
+   {
+    "titel": "Arthritis of the Wrist (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/arthritis-of-the-wrist/"
+   }
+  ]
+ },
+ {
+  "id": "handgelenksarthrose",
+  "name": "Arthrose im Handgelenk",
+  "fachname": "Radiokarpalarthrose",
+  "region": "Handgelenk",
+  "ort": "Ganzes Handgelenk",
+  "art": "Gelenk",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Dumpfer Schmerz und Steifheit, stärker beim Heben, Greifen und Aufstützen.",
+  "was_passiert": "Der Knorpel im Handgelenk nutzt sich ab. Häufig geht eine alte Verletzung voraus.",
+  "ursachen": [
+   {
+    "text": "Alterung.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Früherer Bruch oder Bänderriss (posttraumatische Arthrose).",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Rheuma oder ein abgestorbenes Mondbein.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Belastung anpassen und bei Schmerzen kurze Zeit eine Schiene tragen."
+  ],
+  "vorbeugen": [
+   "Handgelenksverletzungen früh behandeln lassen, weil unbehandelte Schäden zu Arthrose führen können."
+  ],
+  "mythos": null,
+  "behandlung": "Schmerzmittel, Schiene und Spritzen. Reicht das nicht, wird das Gelenk teilweise oder ganz versteift oder ersetzt.",
+  "arzt": [
+   "Rotes, heißes Gelenk",
+   "Zunehmende Taubheit oder Schwäche"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Arthritis of the Wrist (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/arthritis-of-the-wrist/"
+   },
+   {
+    "titel": "Arthrose (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/arthrose.html"
+   },
+   {
+    "titel": "Scapholunate ligament injuries: a review of current concepts",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3653000/"
+   }
+  ]
+ },
+ {
+  "id": "crps-hand",
+  "name": "Schmerzkrankheit nach Verletzung",
+  "fachname": "Komplexes regionales Schmerzsyndrom (CRPS, früher Morbus Sudeck)",
+  "region": "Hand",
+  "ort": "Hand oder ganzer Arm, oft nach Bruch",
+  "art": "Nerv",
+  "haeufigkeit": "selten",
+  "gefuehl": "Anhaltender, brennender Schmerz und Schwellung, viel stärker als für die Verletzung zu erwarten.",
+  "was_passiert": "Nach einer Verletzung bleibt eine Schmerzkrankheit bestehen. Bei CRPS 1 ist kein Nerv eindeutig verletzt, bei CRPS 2 schon.",
+  "ursachen": [
+   {
+    "text": "Auslöser ist meist eine Verletzung oder Operation, etwa ein Handgelenksbruch.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Warum der Körper so reagiert, ist nicht vollständig geklärt.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Hand nach Anleitung sanft weiter benutzen.",
+   "Früh melden, wenn der Schmerz nach einem Bruch zunimmt."
+  ],
+  "vorbeugen": [
+   "Vitamin C nach einem Handgelenksbruch schützte in einer größeren Studie, andere Auswertungen fanden keinen sicheren Nutzen. Nur nach ärztlicher Rücksprache."
+  ],
+  "mythos": null,
+  "behandlung": "Mehrere Bausteine zusammen: vor allem Physio- und Ergotherapie, Schmerzmittel, seltener Nervenblockaden, dazu seelische Unterstützung.",
+  "arzt": [
+   "Brennender, zunehmender Schmerz nach Bruch oder Operation: bald zum Arzt",
+   "Schmerz unter dem Gips mit tauben oder blassen Fingern: sofort Notaufnahme"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Complex Regional Pain Syndrome (MSD Manual Professional)",
+    "url": "https://www.msdmanuals.com/professional/neurologic-disorders/pain/complex-regional-pain-syndrome-crps"
+   },
+   {
+    "titel": "Can vitamin C prevent CRPS in patients with wrist fractures? (RCT)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17606778/"
+   },
+   {
+    "titel": "Testing the validity of preventing chronic regional pain syndrome with vitamin C after distal radius fracture",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4785877/"
+   },
+   {
+    "titel": "Risk Factors and Prevention Strategies for CRPS Following Fractures: Scoping Review",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13275197/"
+   },
+   {
+    "titel": "Kompartment-Syndrom (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de/heim/verletzungen-und-vergiftung/frakturen/kompartment-syndrom"
+   }
+  ]
+ },
+ {
+  "id": "schnappfinger",
+  "name": "Schnappfinger",
+  "fachname": "Tendovaginitis stenosans (Triggerfinger)",
+  "region": "Finger",
+  "ort": "Handfläche am Fingeransatz; oft Ringfinger oder Daumen",
+  "art": "Sehne",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Der Finger klemmt beim Strecken und schnappt dann plötzlich auf. Am Fingeransatz tut es weh, oft ist er steif.",
+  "was_passiert": "An der Beugesehne oder ihrer Hülle bildet sich eine Verdickung. Sie bleibt an einem engen Ringband hängen.",
+  "ursachen": [
+   {
+    "text": "Verdickte Beugesehne oder Sehnenscheide.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Diabetes und Übergewicht als Risikofaktoren.",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Häufiges kräftiges Greifen.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Kräftiges Greifen verringern und eventuell nachts eine Schiene tragen."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": null,
+  "behandlung": "Schiene, Schmerzmittel oder Kortisonspritze. Hilft das nicht, wird das enge Ringband in einem kleinen Eingriff gespalten.",
+  "arzt": [
+   "Finger lässt sich gar nicht mehr strecken oder beugen",
+   "Rötung, Hitze oder Fieber: sofort"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Trigger Finger - Trigger Thumb (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/trigger-finger/"
+   },
+   {
+    "titel": "Sehnenscheidenentzündung (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/sehnenscheidenentzuendung"
+   },
+   {
+    "titel": "Sehnenscheidenentzündung (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/sehnenscheidenentzuendung.html"
+   }
+  ]
+ },
+ {
+  "id": "dupuytren",
+  "name": "Dupuytren-Krankheit",
+  "fachname": "Dupuytren-Kontraktur",
+  "region": "Hand",
+  "ort": "Handfläche, oft Ring- und Kleinfinger",
+  "art": "Sonstiges",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Knoten und Stränge in der Handfläche, die meist wenig schmerzen. Mit der Zeit lassen sich Finger nicht mehr ganz strecken.",
+  "was_passiert": "Das Bindegewebe unter der Haut der Handfläche verdickt sich und bildet Stränge. Sie ziehen die Finger langsam zur Handfläche.",
+  "ursachen": [
+   {
+    "text": "Vererbung spielt eine große Rolle.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Diabetes und hoher Alkoholkonsum erhöhen das Risiko.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Rauchen: Studien widersprechen sich.",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Langjährige Arbeit mit vibrierenden Werkzeugen.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Beobachten: Lässt sich die Hand noch flach auf den Tisch legen?"
+  ],
+  "vorbeugen": [
+   "Die Veranlagung lässt sich nicht ändern. Wenig Alkohol zu trinken senkt einen bekannten Risikofaktor; ein Schutz ist damit nicht bewiesen."
+  ],
+  "mythos": null,
+  "behandlung": "Abwarten, solange die Hand gut funktioniert. Sonst wird der Strang mit Nadel, Enzym oder Operation gelöst; er kann wiederkommen.",
+  "arzt": [
+   "Hand lässt sich nicht mehr flach auf den Tisch legen",
+   "Finger bleibt gebeugt"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Dupuytren's Disease (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/dupuytrens-disease/"
+   },
+   {
+    "titel": "Dupuytren Contracture (StatPearls)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK526074/"
+   },
+   {
+    "titel": "Metabolic factors and the risk of Dupuytren's disease: 30,000 individuals",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8289914"
+   }
+  ]
+ },
+ {
+  "id": "fingerarthrose",
+  "name": "Fingerarthrose",
+  "fachname": "Heberden- und Bouchard-Arthrose",
+  "region": "Finger",
+  "ort": "End- und Mittelgelenke",
+  "art": "Gelenk",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Schmerz und Steifheit in den Fingergelenken, dazu harte Knoten. Kräftiges Greifen fällt schwer.",
+  "was_passiert": "Der Knorpel in den kleinen Gelenken baut sich ab, und der Knochen bildet Höcker. Am Endgelenk heißen sie Heberden-Knoten, am Mittelgelenk Bouchard-Knoten.",
+  "ursachen": [
+   {
+    "text": "Alterung; ältere Frauen sind häufiger betroffen.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Starkes Übergewicht erhöht das Risiko auch an den Fingern.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Familiäre Veranlagung.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Regelmäßig Fingerübungen machen, gern in warmem Wasser.",
+   "Hilfsmittel wie dicke Griffe und Dosenöffner nutzen."
+  ],
+  "vorbeugen": [
+   "Starkes Übergewicht vermeiden oder abbauen, weil es auch Fingerarthrose begünstigt. Ein gezielter Schutz für die Finger ist nicht belegt."
+  ],
+  "mythos": "Irrtum: Bei Arthrose soll man die Hände ruhig halten. Zu lange Ruhigstellung kann die Gelenke versteifen; Übungen helfen ein wenig.",
+  "behandlung": "Übungen, zeitweise Schiene, Schmerzgel oder Tabletten, manchmal eine Spritze. Selten wird operiert.",
+  "arzt": [
+   "Rote, heiße oder stark geschwollene Gelenke",
+   "Morgens länger als eine Stunde steif: Rheuma abklären"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Arthrose der Hand (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de/heim/knochen-gelenk-und-muskelerkrankungen/erkrankungen-der-h%C3%A4nde/arthrose-der-hand"
+   },
+   {
+    "titel": "Arthrose der Hand (MSD Manual Profi)",
+    "url": "https://www.msdmanuals.com/de/profi/erkrankungen-des-rheumatischen-formenkreises-und-des-bewegungsapparats/erkrankungen-der-hand/arthrose-der-hand"
+   },
+   {
+    "titel": "Exercise for hand osteoarthritis (Cochrane Review)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6464796/"
+   },
+   {
+    "titel": "Arthrose (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/arthrose.html"
+   },
+   {
+    "titel": "Arthrose (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de/heim/knochen-gelenk-und-muskelerkrankungen/gelenkerkrankungen/arthrose-oa"
+   }
+  ]
+ },
+ {
+  "id": "rhizarthrose",
+  "name": "Daumensattelgelenk-Arthrose",
+  "fachname": "Rhizarthrose",
+  "region": "Daumen",
+  "ort": "Daumenansatz am Handgelenk",
+  "art": "Gelenk",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Schmerz an der Daumenwurzel beim Drehen von Deckeln, Schlüsseln oder beim Zukneifen. Der Griff wird schwächer.",
+  "was_passiert": "Der Knorpel im Sattelgelenk des Daumens ist abgenutzt. Dieses Gelenk ist sehr beweglich und wird bei jedem Griff belastet.",
+  "ursachen": [
+   {
+    "text": "Alterung.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Frühere Verletzung oder Entzündung des Gelenks.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Kraftgriffe vermeiden und Hilfsmittel nutzen.",
+   "Zeitweise eine Daumenschiene tragen und Handübungen machen."
+  ],
+  "vorbeugen": [
+   "Für den Daumen ist keine sichere Vorbeugung belegt."
+  ],
+  "mythos": null,
+  "behandlung": "Schiene, Übungen, Schmerzmittel und eventuell eine Kortisonspritze. Bei starken Beschwerden wird operiert.",
+  "arzt": [
+   "Daumen wird zunehmend schwach oder verformt",
+   "Rotes, heißes Gelenk"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Arthritis of the Thumb (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/arthritis-of-the-thumb/"
+   },
+   {
+    "titel": "Glossar: Rhizarthrose (gesund.bund.de)",
+    "url": "https://gesund.bund.de/glossar/rhizarthrose"
+   },
+   {
+    "titel": "Arthrose der Hand (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de/heim/knochen-gelenk-und-muskelerkrankungen/erkrankungen-der-h%C3%A4nde/arthrose-der-hand"
+   }
+  ]
+ },
+ {
+  "id": "rheumatoide-arthritis-hand",
+  "name": "Rheuma an den Händen",
+  "fachname": "Rheumatoide Arthritis",
+  "region": "Hand",
+  "ort": "Fingergrund- und Mittelgelenke, Handgelenke, meist beidseitig",
+  "art": "Entzündung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Geschwollene, schmerzende Gelenke auf beiden Seiten. Morgens sind die Hände oft länger als eine Stunde steif, dazu kommt Müdigkeit.",
+  "was_passiert": "Das Immunsystem greift die Gelenke an. Unbehandelt können Knorpel und Knochen zerstört werden, und die Finger verformen sich.",
+  "ursachen": [
+   {
+    "text": "Fehlgeleitete Immunreaktion.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Erbliche Veranlagung und Rauchen als Risikofaktoren.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Weitere Umwelteinflüsse als Auslöser.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Nicht rauchen.",
+   "Hände beweglich halten; Wärme kann die Steifheit lindern."
+  ],
+  "vorbeugen": [
+   "Nicht rauchen, denn Rauchen begünstigt die Krankheit und verschlechtert ihren Verlauf. Sicher verhindern lässt sie sich nicht."
+  ],
+  "mythos": null,
+  "behandlung": "Früh Medikamente, die die Krankheit bremsen (Basistherapie), dazu Physio- und Ergotherapie. Heilbar ist sie derzeit nicht, aber gut behandelbar.",
+  "arzt": [
+   "Mehrere geschwollene Gelenke oder lange Morgensteifheit: möglichst bald zum Rheumatologen",
+   "Unter Rheuma-Medikamenten mit Fieber: sofort zum Arzt"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Rheumatoide Arthritis (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de/heim/knochen-gelenk-und-muskelerkrankungen/gelenkerkrankungen/rheumatoide-arthritis-ra"
+   },
+   {
+    "titel": "Rheumatoide Arthritis: Ursachen und Therapie (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/rheumatoide-arthritis"
+   }
+  ]
+ },
+ {
+  "id": "psoriasis-arthritis-finger",
+  "name": "Wurstfinger bei Schuppenflechte",
+  "fachname": "Psoriasis-Arthritis (Daktylitis)",
+  "region": "Finger",
+  "ort": "Ganzer Finger, oft einseitig; auch Zehen",
+  "art": "Entzündung",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Ein ganzer Finger schwillt schmerzhaft an wie eine Wurst. Oft bestehen Schuppenflechte und kleine Dellen in den Nägeln.",
+  "was_passiert": "Bei manchen Menschen mit Schuppenflechte entzünden sich auch Gelenke und Sehnen. Sind die Beugesehnen entzündet, schwillt der ganze Finger an.",
+  "ursachen": [
+   {
+    "text": "Entzündung durch das Immunsystem im Rahmen einer Schuppenflechte.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Haut- und Nagelveränderungen dem Arzt zeigen.",
+   "Finger beweglich halten."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": null,
+  "behandlung": "Entzündungshemmende Schmerzmittel, Spritzen ins Gelenk und je nach Schwere Medikamente, die das Immunsystem bremsen.",
+  "arzt": [
+   "Dicker, schmerzender Finger bei Schuppenflechte: bald zum Arzt",
+   "Zusätzlich Fieber oder Wunde: Infektion ausschließen, sofort"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Psoriasisarthritis (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de/heim/knochen-gelenk-und-muskelerkrankungen/gelenkerkrankungen/psoriasisarthritis"
+   },
+   {
+    "titel": "Psoriasisarthritis (MSD Manual Profi)",
+    "url": "https://www.msdmanuals.com/de/profi/erkrankungen-des-rheumatischen-formenkreises-und-des-bewegungsapparats/gelenkerkrankungen/psoriasisarthritis"
+   },
+   {
+    "titel": "Psoriasis-Arthritis (gesund.bund.de)",
+    "url": "https://gesund.bund.de/en/psoriasis-arthritis"
+   }
+  ]
+ },
+ {
+  "id": "gicht-hand",
+  "name": "Gicht und Pseudogicht an Hand und Ellenbogen",
+  "fachname": "Arthritis urica / CPPD-Arthritis",
+  "region": "Hand",
+  "ort": "Finger, Handgelenk, Ellenbogen; Pseudogicht oft Handgelenk",
+  "art": "Entzündung",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Plötzlich, oft nachts, wird ein Gelenk rot, heiß und extrem schmerzhaft.",
+  "was_passiert": "Bei Gicht lagern sich Kristalle aus Harnsäure im Gelenk ab, bei Pseudogicht Kristalle aus Calciumpyrophosphat. Sie lösen eine heftige Entzündung aus. Ein Gichtanfall klingt meist in ein bis zwei Wochen ab.",
+  "ursachen": [
+   {
+    "text": "Gicht: zu viel Harnsäure im Blut, oft weil die Nieren zu wenig ausscheiden.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Alkohol, besonders Bier, sowie viel Fleisch und Meeresfrüchte begünstigen Gichtanfälle.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Pseudogicht: Calciumpyrophosphat-Kristalle im Gelenk.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Gelenk schonen und kühlen.",
+   "Bei Gicht weniger Alkohol, Fleisch, Fisch und Meeresfrüchte."
+  ],
+  "vorbeugen": [
+   "Gegen Gichtanfälle: wenig Alkohol, vor allem wenig Bier, und weniger Fleisch und Meeresfrüchte.",
+   "Für Pseudogicht ist keine Vorbeugung durch Ernährung belegt."
+  ],
+  "mythos": "Irrtum: Hülsenfrüchte und Spinat sind bei Gicht verboten. Pflanzliche Purine erhöhen das Risiko in Studien kaum. Für Kirschen gibt es keinen Beleg.",
+  "behandlung": "Im Anfall entzündungshemmende Schmerzmittel, Kortison oder Colchicin. Bei häufigen Anfällen senken Medikamente dauerhaft die Harnsäure.",
+  "arzt": [
+   "Erstes heißes, geschwollenes Gelenk: sofort klären lassen, denn eine Infektion sieht gleich aus",
+   "Fieber oder Schüttelfrost: Notaufnahme"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Gicht (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/gicht.html"
+   },
+   {
+    "titel": "Was kann ich selbst tun, um Gichtanfällen vorzubeugen? (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/was-kann-ich-selbst-tun-um-gichtanfaellen-vorzubeugen.html"
+   },
+   {
+    "titel": "Gicht (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de/heim/knochen-gelenk-und-muskelerkrankungen/gicht-und-arthritis-mit-kalziumphosphat-kristallablagerung/gicht"
+   },
+   {
+    "titel": "CPPD-Ablagerungskrankheit (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de/heim/knochen-gelenk-und-muskelerkrankungen/gicht-und-arthritis-mit-kalziumphosphat-kristallablagerung/kalziumpyrophosphat-arthropathie-cppd"
+   },
+   {
+    "titel": "Gelenkschmerzen: Einzelnes Gelenk (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de/heim/knochen-gelenk-und-muskelerkrankungen/symptome-bei-erkrankungen-des-bewegungsapparats/gelenkschmerzen-einzelnes-gelenk"
+   }
+  ]
+ },
+ {
+  "id": "hammerfinger",
+  "name": "Hammerfinger",
+  "fachname": "Mallet-Finger (Strecksehnenabriss am Endglied)",
+  "region": "Finger",
+  "ort": "Endgelenk",
+  "art": "Verletzung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Die Fingerspitze hängt herab und lässt sich nicht aktiv strecken. Dazu kommen Schmerz und Schwellung am Endgelenk.",
+  "was_passiert": "Die dünne Strecksehne am Endglied reißt oder reißt ein Stück Knochen mit ab.",
+  "ursachen": [
+   {
+    "text": "Stoß auf die Fingerspitze, meist durch einen Ball.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Fingerspitze gestreckt halten und bald zum Arzt.",
+   "Schiene durchgehend tragen."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": null,
+  "behandlung": "Schiene in Streckung für sechs bis acht Wochen. Bei größerem Knochenabriss oder verrutschtem Gelenk wird operiert.",
+  "arzt": [
+   "Fingerspitze hängt nach einem Stoß",
+   "Offene Wunde oder Nagelverletzung"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Hammerfinger (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de/heim/verletzungen-und-vergiftung/verstauchungen-und-andere-weichteilverletzungen/hammerfinger"
+   },
+   {
+    "titel": "Mallet Finger (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/mallet-finger-baseball-finger/"
+   }
+  ]
+ },
+ {
+  "id": "knopflochdeformitaet",
+  "name": "Knopflochfinger",
+  "fachname": "Boutonnière-Deformität",
+  "region": "Finger",
+  "ort": "Mittelgelenk",
+  "art": "Verletzung",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Das Mittelgelenk bleibt gebeugt und schmerzt, während die Fingerspitze nach hinten zeigt.",
+  "was_passiert": "Die Strecksehne über dem Mittelgelenk ist verletzt. Das Gelenk schiebt sich wie ein Knopf durch den Spalt in der Sehne.",
+  "ursachen": [
+   {
+    "text": "Stoß, Schnitt oder Verrenkung.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Rheumatoide Arthritis oder Arthrose.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Finger früh schienen lassen."
+  ],
+  "vorbeugen": [
+   "Früh behandeln lassen, damit die Fehlstellung nicht bleibt. Die Verletzung selbst lässt sich nicht sicher verhindern."
+  ],
+  "mythos": null,
+  "behandlung": "Meist eine Schiene, die das Mittelgelenk etwa sechs Wochen streckt. Nach vielen Wochen mit Narben wirkt sie weniger gut, dann kommt eine Operation infrage.",
+  "arzt": [
+   "Mittelgelenk lässt sich nach einer Verletzung nicht strecken: in den ersten Tagen zum Arzt",
+   "Schnittwunde über dem Gelenk"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Knopflochdeformation (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de/heim/knochen-gelenk-und-muskelerkrankungen/erkrankungen-der-h%C3%A4nde/knopflochdeformation"
+   },
+   {
+    "titel": "Boutonnière Deformity (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/boutonniere-deformity/"
+   }
+  ]
+ },
+ {
+  "id": "beugesehnenriss",
+  "name": "Beugesehnenriss am Finger",
+  "fachname": "Jersey-Finger / Beugesehnenverletzung",
+  "region": "Finger",
+  "ort": "Beugeseite, oft Ringfinger",
+  "art": "Verletzung",
+  "haeufigkeit": "selten",
+  "gefuehl": "Plötzlicher Schmerz, und die Fingerspitze lässt sich nicht mehr beugen.",
+  "was_passiert": "Die Beugesehne wird durchtrennt oder vom Knochen gerissen. Die Sehnenenden können sich in die Hand zurückziehen.",
+  "ursachen": [
+   {
+    "text": "Finger bleibt im Trikot des Gegners hängen und wird ruckartig gezogen.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Schnittverletzung.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Nicht testen oder ziehen, Finger schienen und sofort untersuchen lassen."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": null,
+  "behandlung": "Fast immer eine Operation, am besten innerhalb von sieben bis zehn Tagen, danach Handtherapie.",
+  "arzt": [
+   "Fingerspitze lässt sich nicht beugen: am selben Tag zum Arzt",
+   "Tiefe Schnittwunde oder tauber Finger: Notaufnahme"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Flexor Tendon Injuries (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/flexor-tendon-injuries/"
+   },
+   {
+    "titel": "Jersey Finger (StatPearls)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK545291/"
+   }
+  ]
+ },
+ {
+  "id": "ringbandriss",
+  "name": "Kletterfinger",
+  "fachname": "Ringbandruptur",
+  "region": "Finger",
+  "ort": "Beugeseite des Fingergrundglieds, oft Ring- oder Mittelfinger",
+  "art": "Verletzung",
+  "haeufigkeit": "selten",
+  "gefuehl": "Plötzlicher Schmerz an der Beugeseite, manchmal mit Knall. Danach ist der Finger geschwollen und druckempfindlich.",
+  "was_passiert": "Ringbänder halten die Beugesehne am Knochen. Bei hoher Last auf gebeugten Fingern reißt eines ein.",
+  "ursachen": [
+   {
+    "text": "Klettern mit aufgestellten Fingern oder an kleinen Griffen.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Sofort aufhören zu klettern und kühlen."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt. Da die Verletzung vor allem bei aufgestellten Fingern entsteht, ist es naheliegend, diesen Griff sparsam zu nutzen."
+  ],
+  "mythos": null,
+  "behandlung": "Einzelne Risse heilen meist mit Schiene, Ringschutz und langsamem Aufbau. Mehrere gerissene Bänder werden operiert.",
+  "arzt": [
+   "Sehne wölbt sich beim Beugen vor",
+   "Knall mit Schwellung"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Pulley injuries in rock climbers",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12825883/?dopt=Abstract"
+   },
+   {
+    "titel": "Climber's finger",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18098354/"
+   },
+   {
+    "titel": "Flexor Tendon Injuries (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/flexor-tendon-injuries/"
+   }
+  ]
+ },
+ {
+  "id": "skidaumen",
+  "name": "Skidaumen",
+  "fachname": "Ruptur des ulnaren Seitenbands am Daumengrundgelenk",
+  "region": "Daumen",
+  "ort": "Innenseite des Grundgelenks",
+  "art": "Verletzung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Schmerz und Schwellung innen am Daumengrundgelenk. Kneifen fällt schwer, und der Daumen fühlt sich instabil an.",
+  "was_passiert": "Das Band auf der Innenseite wird überdehnt oder reißt, wenn der Daumen kräftig abgespreizt wird.",
+  "ursachen": [
+   {
+    "text": "Sturz auf die Hand mit abgespreiztem Daumen, etwa mit dem Skistock.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Daumen kühlen und ruhigstellen."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": null,
+  "behandlung": "Dehnungen werden geschient oder eingegipst. Reißt das Band ganz ab, wird es oft operativ befestigt.",
+  "arzt": [
+   "Daumen wackelt oder der Kneifgriff ist schwach: innerhalb weniger Tage zum Arzt"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Sprained Thumb (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/sprained-thumb"
+   }
+  ]
+ },
+ {
+  "id": "fingerverrenkung",
+  "name": "Ausgerenkter Finger",
+  "fachname": "Fingerluxation",
+  "region": "Finger",
+  "ort": "Meist Mittelgelenk",
+  "art": "Verletzung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Der Finger steht schief, schmerzt und schwillt an.",
+  "was_passiert": "Zwei Fingerknochen verschieben sich gegeneinander. Dabei können Bänder und Kapsel reißen oder Knochen brechen.",
+  "ursachen": [
+   {
+    "text": "Überstrecken, etwa durch einen Ball oder Sturz.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Ringe abnehmen, kühlen und nicht selbst einrenken."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": "Irrtum: Einfach selbst ziehen. Es kann ein Bruch dabei sein; deshalb wird geröntgt.",
+  "behandlung": "Der Arzt betäubt den Finger, renkt ihn ein und legt für etwa drei Wochen eine Schiene an.",
+  "arzt": [
+   "Schiefer Finger: am selben Tag zum Arzt",
+   "Offene Wunde, tauber oder weißer Finger: Notaufnahme"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Fingerluxationen (MSD Manual)",
+    "url": "https://msdmanuals.com/de-de/heim/verletzungen-und-vergiftung/luxationen/fingerluxationen"
+   },
+   {
+    "titel": "Finger Fractures (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/finger-fractures/"
+   }
+  ]
+ },
+ {
+  "id": "fingerbruch",
+  "name": "Fingerbruch",
+  "fachname": "Phalanxfraktur",
+  "region": "Finger",
+  "ort": "Fingerglieder",
+  "art": "Knochen",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Schmerz, Schwellung und Bluterguss. Der Finger lässt sich nicht voll bewegen, manchmal ist er verdreht.",
+  "was_passiert": "Einer der kleinen Fingerknochen bricht. Sehnen, Bänder und Nerven können mitverletzt sein.",
+  "ursachen": [
+   {
+    "text": "Finger in der Tür eingeklemmt, harter Ball oder Schlag gegen etwas Hartes.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Ringe abnehmen, hochlagern und kühlen.",
+   "Nach Freigabe täglich üben, damit der Finger nicht steif bleibt."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": "Irrtum: Ein Finger, der sich noch bewegt, ist nicht gebrochen. Manche Brüche werden mit einer Verstauchung verwechselt.",
+  "behandlung": "Einrichten und etwa drei Wochen Schiene. Brüche nahe am Gelenk brauchen oft eine Operation.",
+  "arzt": [
+   "Finger ist verdreht oder schief",
+   "Offene Wunde oder Taubheit: Notaufnahme"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Finger Fractures (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/finger-fractures/"
+   }
+  ]
+ },
+ {
+  "id": "mittelhandbruch",
+  "name": "Mittelhandbruch",
+  "fachname": "Metakarpalfraktur („Boxerfraktur“)",
+  "region": "Hand",
+  "ort": "Mittelhand, oft am kleinen Finger",
+  "art": "Knochen",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Schmerz und Schwellung über dem Handrücken. Der Knöchel wirkt eingesunken oder schief.",
+  "was_passiert": "Ein Mittelhandknochen bricht, sehr oft der am kleinen Finger. Etwa ein Drittel der Handbrüche bei Erwachsenen sind solche Boxerfrakturen.",
+  "ursachen": [
+   {
+    "text": "Schlag mit der Faust gegen etwas Hartes.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Sturz oder Quetschung.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Ringe abnehmen, kühlen und hochlagern."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": null,
+  "behandlung": "Meist Gips oder Schiene für drei bis sechs Wochen, bei starker Fehlstellung Operation.",
+  "arzt": [
+   "Wunde am Knöchel nach einem Schlag auf Zähne: sofort zum Arzt, hohe Infektionsgefahr",
+   "Verdacht auf Bruch: noch am selben Tag röntgen lassen",
+   "Taube, kalte oder blasse Finger: sofort in die Notaufnahme"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Hand Fractures (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/hand-fractures"
+   },
+   {
+    "titel": "Finger Fractures (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/finger-fractures/"
+   },
+   {
+    "titel": "Human and Mammal Bites (MSD Manual)",
+    "url": "https://www.msdmanuals.com/professional/injuries-poisoning/bites-and-stings/human-and-mammal-bites"
+   }
+  ]
+ },
+ {
+  "id": "nagelfalzentzuendung",
+  "name": "Nagelbettentzündung",
+  "fachname": "Paronychie (Umlauf)",
+  "region": "Finger",
+  "ort": "Haut am Nagelrand",
+  "art": "Entzündung",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Der Nagelrand ist rot, geschwollen und pocht. Manchmal sammelt sich Eiter.",
+  "was_passiert": "Bakterien dringen durch einen kleinen Riss am Nagel ein. Eine chronische Form entsteht eher durch ständige Nässe und Reizung.",
+  "ursachen": [
+   {
+    "text": "Kleine Verletzung am Nagel, etwa ein eingerissener Niednagel.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Bakterien, meist Staphylokokken oder Streptokokken.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Chronische Form: häufige Nässe und geschädigte Nagelhaut.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Finger mehrmals täglich in warmem Wasser baden.",
+   "Nicht selbst aufstechen."
+  ],
+  "vorbeugen": [
+   "Die Nagelhaut unverletzt lassen und bei häufigem Kontakt mit Wasser Handschuhe oder Schutzcreme benutzen (vor allem für die chronische Form empfohlen)."
+  ],
+  "mythos": null,
+  "behandlung": "Warme Bäder und bei Bedarf Antibiotika. Hat sich Eiter gesammelt, öffnet der Arzt die Stelle.",
+  "arzt": [
+   "Eiter, starke Schmerzen oder Ausbreitung",
+   "Roter Streifen am Arm, Fieber oder Diabetes: sofort"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Akute Paronychie (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de-de/heim/hauterkrankungen/nagelerkrankungen/akute-paronychie"
+   },
+   {
+    "titel": "Chronische Paronychie (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de/heim/hauterkrankungen/nagelerkrankungen/chronische-paronychie"
+   }
+  ]
+ },
+ {
+  "id": "panaritium",
+  "name": "Eitrige Entzündung der Fingerkuppe",
+  "fachname": "Panaritium (Felon)",
+  "region": "Finger",
+  "ort": "Fingerkuppe, Beugeseite",
+  "art": "Entzündung",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Die Fingerkuppe ist prall, rot und klopft stark.",
+  "was_passiert": "Eiter sammelt sich in den kleinen, straffen Kammern der Fingerkuppe. Knochen, Gelenk oder Sehne können angesteckt werden.",
+  "ursachen": [
+   {
+    "text": "Bakterien, meist Staphylokokken oder Streptokokken, etwa über einen Stich oder eine Nagelentzündung.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Nicht selbst öffnen und noch am selben Tag zum Arzt."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": null,
+  "behandlung": "Der Arzt öffnet die Kuppe, lässt den Eiter ab und gibt Antibiotika.",
+  "arzt": [
+   "Pralle, klopfende Fingerkuppe: am selben Tag",
+   "Finger lässt sich nicht strecken oder Fieber: sofort Notaufnahme"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Panaritium (MSD Manual Profi)",
+    "url": "https://www.msdmanuals.com/de/profi/erkrankungen-des-rheumatischen-formenkreises-und-des-bewegungsapparats/erkrankungen-der-hand/panaritium"
+   },
+   {
+    "titel": "Akute Paronychie (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de-de/heim/hauterkrankungen/nagelerkrankungen/akute-paronychie"
+   }
+  ]
+ },
+ {
+  "id": "beugesehnen-infektion",
+  "name": "Eitrige Sehnenscheidenentzündung",
+  "fachname": "Infektiöse Beugesehnen-Tenosynovitis",
+  "region": "Finger",
+  "ort": "Beugeseite des ganzen Fingers",
+  "art": "Entzündung",
+  "haeufigkeit": "selten",
+  "gefuehl": "Der ganze Finger ist geschwollen, leicht gebeugt und an der Beugeseite druckempfindlich. Strecken tut heftig weh.",
+  "was_passiert": "Bakterien vermehren sich in der engen Sehnenscheide. Druck und Eiter können die Sehne rasch schädigen.",
+  "ursachen": [
+   {
+    "text": "Bakterien nach Stich, Schnitt oder Biss.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Nicht abwarten, sondern sofort in die Notaufnahme."
+  ],
+  "vorbeugen": [
+   "Wunden an der Hand, vor allem Bisse, sofort gründlich reinigen und ärztlich prüfen lassen."
+  ],
+  "mythos": "Irrtum: Eine Sehnenscheidenentzündung ist immer nur Überlastung. Nach einer Wunde kann sie eine gefährliche Infektion sein.",
+  "behandlung": "Operation zum Spülen und Antibiotika.",
+  "arzt": [
+   "Geschwollener, gebeugter Finger nach einer Wunde: sofort Notaufnahme"
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Infektiöse Beugertenosynovitis (MSD Manual Profi)",
+    "url": "https://www.msdmanuals.com/de/profi/erkrankungen-des-rheumatischen-formenkreises-und-des-bewegungsapparats/erkrankungen-der-hand/infekti%C3%B6se-beugertenosynovitis?ruleredirectid=740"
+   },
+   {
+    "titel": "Human and Mammal Bites (MSD Manual)",
+    "url": "https://www.msdmanuals.com/professional/injuries-poisoning/bites-and-stings/human-and-mammal-bites"
+   }
+  ]
+ },
+ {
+  "id": "herpes-finger",
+  "name": "Herpes am Finger",
+  "fachname": "Herpetische Nagelbettinfektion (Herpes Whitlow)",
+  "region": "Finger",
+  "ort": "Fingerkuppe",
+  "art": "Entzündung",
+  "haeufigkeit": "selten",
+  "gefuehl": "Brennender Schmerz und kleine Bläschen an der Fingerkuppe. Die Kuppe ist nicht so prall wie bei Eiter.",
+  "was_passiert": "Herpesviren gelangen über kleine Hautrisse in den Finger. Die Entzündung wird leicht mit einer eitrigen verwechselt.",
+  "ursachen": [
+   {
+    "text": "Ansteckung mit Herpes-simplex-Viren.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Bläschen abdecken und nicht aufstechen."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist in den gefundenen Quellen nicht belegt."
+  ],
+  "mythos": "Irrtum: Man muss die Bläschen aufschneiden. Laut MSD Manual darf dieser Finger nicht eingeschnitten werden.",
+  "behandlung": "Der Arzt unterscheidet zuerst zwischen Herpes und Eiter; danach klingt die Infektion meist ab, manchmal mit einem Virusmittel.",
+  "arzt": [
+   "Bläschen mit starken Schmerzen",
+   "Geschwächtes Immunsystem, Fieber oder Ausbreitung"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Herpetische Nagelbettinfektion (MSD Manual Profi)",
+    "url": "https://www.msdmanuals.com/de/profi/erkrankungen-des-rheumatischen-formenkreises-und-des-bewegungsapparats/erkrankungen-der-hand/herpetische-nagelbettinfektion"
+   }
+  ]
+ },
+ {
+  "id": "bisswunde-hand",
+  "name": "Bisswunde an der Hand",
+  "fachname": "Infizierte Bissverletzung",
+  "region": "Hand",
+  "ort": "Hand und Finger, auch Knöchel nach Faustschlag",
+  "art": "Verletzung",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Oft nur kleine Löcher in der Haut. Stunden später kann die Stelle rot, dick und heiß werden und pochen.",
+  "was_passiert": "Beim Biss gelangen viele Keime tief ins Gewebe. An der Hand liegen Sehnen und Gelenke direkt unter der Haut und infizieren sich leicht.",
+  "ursachen": [
+   {
+    "text": "Biss von Hund, Katze oder Mensch.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Faustschlag auf Zähne („Fight Bite“), besonders gefährlich.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Sofort gründlich mit Seife und Wasser spülen und sauber abdecken.",
+   "Wunde nicht in den Mund nehmen."
+  ],
+  "vorbeugen": [
+   "Gründliches Auswaschen ist laut MSD Manual der wichtigste Schutz vor einer Infektion. An der Hand senken vorbeugende Antibiotika das Risiko."
+  ],
+  "mythos": "Irrtum: Kleine Löcher sind harmlos. Gerade an der Hand entzünden sich Bisse leicht.",
+  "behandlung": "Gründliche Reinigung, Kontrolle auf tiefe Verletzungen und an der Hand oft vorbeugend Antibiotika; Tetanus- und Tollwutschutz werden geprüft.",
+  "arzt": [
+   "Jeden Biss an der Hand innerhalb von 24 Stunden zeigen, besser sofort",
+   "Schwellung, Eiter, Fieber oder steifer Finger: Notaufnahme"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Human and Mammal Bites (MSD Manual)",
+    "url": "https://www.msdmanuals.com/professional/injuries-poisoning/bites-and-stings/human-and-mammal-bites"
+   },
+   {
+    "titel": "Human Bites (OrthoInfo, AAOS)",
+    "url": "https://orthoinfo.aaos.org/en/diseases--conditions/human-bites"
+   },
+   {
+    "titel": "Animal and Human Bite Wounds",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4558873/"
+   }
+  ]
+ },
+ {
+  "id": "raynaud",
+  "name": "Weiße Finger bei Kälte",
+  "fachname": "Raynaud-Syndrom",
+  "region": "Finger",
+  "ort": "Finger, manchmal Zehen",
+  "art": "Gefäß",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Finger werden bei Kälte oder Stress plötzlich weiß, dann oft blau und rot. Sie sind taub, kribbeln oder schmerzen.",
+  "was_passiert": "Die kleinen Arterien ziehen sich übermäßig zusammen, und es kommt kurz kaum Blut in die Finger. Meist ist das harmlos, manchmal steckt eine andere Krankheit dahinter.",
+  "ursachen": [
+   {
+    "text": "Kälte oder Stress löst die Gefäßkrämpfe aus.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Andere Krankheiten (etwa Sklerodermie, Lupus), manche Medikamente wie Betablocker oder Vibration.",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Hände warm halten und im Anfall langsam aufwärmen.",
+   "Nicht rauchen."
+  ],
+  "vorbeugen": [
+   "Anfällen vorbeugen: Kälte und Stress meiden, Handschuhe tragen, nicht rauchen."
+  ],
+  "mythos": null,
+  "behandlung": "Meist genügt Schutz vor Kälte. Bei starken Beschwerden helfen gefäßerweiternde Medikamente; sonst wird die Grundkrankheit behandelt.",
+  "arzt": [
+   "Nur eine Hand betroffen oder Beginn im mittleren Alter",
+   "Wunden an den Fingerspitzen",
+   "Finger bleibt weiß, kalt und schmerzt: sofort Notaufnahme"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Raynaud-Syndrom (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de/heim/herz-und-gef%C3%A4%C3%9Fkrankheiten/periphere-arterielle-verschlusskrankheit/raynaud-syndrom"
+   },
+   {
+    "titel": "Raynaud Phenomenon (MSD Manual Professional)",
+    "url": "https://msdmanuals.com/professional/cardiovascular-disorders/peripheral-arterial-disorders/raynaud-syndrome"
+   }
+  ]
+ },
+ {
+  "id": "frostbeulen-finger",
+  "name": "Frostbeulen",
+  "fachname": "Perniones (Pernio)",
+  "region": "Finger",
+  "ort": "Fingerrücken, auch Zehen",
+  "art": "Haut",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Juckende, brennende, rot-bläuliche Schwellungen, meist 12 bis 24 Stunden nach Kälte.",
+  "was_passiert": "Die Haut reagiert auf feuchte Kälte mit einer Entzündung der kleinen Gefäße. Es ist keine Erfrierung; meist heilt es wieder ab.",
+  "ursachen": [
+   {
+    "text": "Kälte, besonders feuchte Kälte.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Zugrunde liegende Krankheit wie Lupus bei häufigen oder schweren Schüben.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Langsam aufwärmen, nicht direkt an die Heizung halten.",
+   "Trocken und warm halten und nicht kratzen."
+  ],
+  "vorbeugen": [
+   "Warme Handschuhe tragen, feuchte Kälte und schnelle Temperaturwechsel meiden, nicht rauchen."
+  ],
+  "mythos": null,
+  "behandlung": "Wärme und Schutz; manchmal Kortisoncreme (begrenzt belegt), bei hartnäckigen Fällen ein gefäßerweiterndes Medikament.",
+  "arzt": [
+   "Offene Stellen, Blasen oder Zeichen einer Infektion",
+   "Wiederkehrende oder schwere Schübe"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Gewebeverletzungen ohne Erfrierungen (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de/heim/verletzungen-und-vergiftung/k%C3%A4ltesch%C3%A4den/gewebeverletzungen-ohne-erfrierungen"
+   },
+   {
+    "titel": "Pernio (StatPearls)",
+    "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK549842/"
+   },
+   {
+    "titel": "Chilblains, Patientenblatt (Oxford Health NHS, PDF)",
+    "url": "https://www.oxfordhealth.nhs.uk/wp-content/uploads/sites/44/2024/02/OH-003.24-Podiatry-Chilblains.pdf"
+   }
+  ]
+ },
+ {
+  "id": "glomustumor",
+  "name": "Glomustumor unter dem Nagel",
+  "fachname": "Glomustumor",
+  "region": "Finger",
+  "ort": "Unter dem Fingernagel",
+  "art": "Gefäß",
+  "haeufigkeit": "selten",
+  "gefuehl": "Stechender Schmerz an einem winzigen Punkt, der bei Kälte einschießt. Schon ein kaltes Glas kann ihn auslösen.",
+  "was_passiert": "Ein sehr kleiner, meist gutartiger Knoten wächst aus Zellen, die die Hautdurchblutung regeln. Oft sieht der Finger normal aus, deshalb wird er manchmal erst nach Jahren gefunden.",
+  "ursachen": [
+   {
+    "text": "Gutartiges Wachstum von Glomuszellen.",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Warum er entsteht, ist meist unklar; bei Neurofibromatose Typ 1 kommt er häufiger vor.",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Kälte an der Stelle meiden, bis geklärt ist, was dahintersteckt."
+  ],
+  "vorbeugen": [
+   "Keine Vorbeugung bekannt."
+  ],
+  "mythos": null,
+  "behandlung": "MRT zur Suche und kleine Operation. Wird er vollständig entfernt, verschwindet der Schmerz meist.",
+  "arzt": [
+   "Punktgenauer Nagelschmerz bei Kälte",
+   "Bläulicher Fleck oder Veränderung unter dem Nagel"
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "The hidden cause of chronic finger pain: Glomus Tumor",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6527404/"
+   },
+   {
+    "titel": "Glomus tumor of the fingertips: A frequently missed diagnosis",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6482761/"
+   }
+  ]
+ }
+]

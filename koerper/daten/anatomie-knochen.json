@@ -1,0 +1,592 @@
+{
+ "quellen": [
+  {
+   "titel": "DocCheck Flexikon: Knochen",
+   "url": "https://flexikon.doccheck.com/de/Knochen"
+  },
+  {
+   "titel": "StatPearls: Anatomy, Appendicular Skeleton",
+   "url": "https://www.statpearls.com/point-of-care/17785"
+  },
+  {
+   "titel": "SEER Training: Divisions of the Skeleton",
+   "url": "https://www.training.seer.cancer.gov/anatomy/skeletal/divisions/"
+  },
+  {
+   "titel": "OpenStax: Divisions of the Skeletal System",
+   "url": "https://openstax.org/books/anatomy-and-physiology/pages/7-1-divisions-of-the-skeletal-system"
+  },
+  {
+   "titel": "Kenhub: Das Skelett des Menschen",
+   "url": "https://www.kenhub.com/de/library/anatomie/das-skelett-des-menschen"
+  },
+  {
+   "titel": "DocCheck Flexikon: Handwurzelknochen",
+   "url": "https://flexikon.doccheck.com/de/Handwurzelknochen"
+  },
+  {
+   "titel": "DocCheck Flexikon: Tarsus (Fuß)",
+   "url": "https://flexikon.doccheck.com/de/Tarsus_(Fu%C3%9F)"
+  }
+ ],
+ "eintraege": [
+  {
+   "id": "kn-stirnbein",
+   "name": "Stirnbein",
+   "latein": "Os frontale",
+   "region": "Schädel",
+   "anzahl": 1,
+   "funktion": "Bildet die Stirn und das Dach der Augenhöhlen, schützt das Stirnhirn.",
+   "wissenswert": "Enthält meist zwei luftgefüllte Stirnhöhlen. Bei Babys besteht es noch aus zwei Hälften."
+  },
+  {
+   "id": "kn-scheitelbein",
+   "name": "Scheitelbein",
+   "latein": "Os parietale",
+   "region": "Schädel",
+   "anzahl": 2,
+   "funktion": "Bildet links und rechts das Dach und die Seiten des Schädels.",
+   "wissenswert": "Beide Scheitelbeine treffen sich in der Mitte an der Pfeilnaht."
+  },
+  {
+   "id": "kn-hinterhauptbein",
+   "name": "Hinterhauptbein",
+   "latein": "Os occipitale",
+   "region": "Schädel",
+   "anzahl": 1,
+   "funktion": "Schützt Kleinhirn und Hinterhaupt und trägt den Kopf auf dem ersten Halswirbel.",
+   "wissenswert": "Durch sein großes Loch (Foramen magnum) geht das verlängerte Mark ins Rückenmark über."
+  },
+  {
+   "id": "kn-schlaefenbein",
+   "name": "Schläfenbein",
+   "latein": "Os temporale",
+   "region": "Schädel",
+   "anzahl": 2,
+   "funktion": "Schützt das Innenohr und bildet die Pfanne des Kiefergelenks.",
+   "wissenswert": "Sein Felsenbein gehört zu den härtesten Knochen des Körpers."
+  },
+  {
+   "id": "kn-keilbein-schaedel",
+   "name": "Keilbein (Schädel)",
+   "latein": "Os sphenoidale",
+   "region": "Schädel",
+   "anzahl": 1,
+   "funktion": "Verbindet als Mittelstück der Schädelbasis viele Schädelknochen miteinander.",
+   "wissenswert": "Es sieht aus wie ein Schmetterling. In einer Mulde, dem Türkensattel, liegt die Hirnanhangdrüse."
+  },
+  {
+   "id": "kn-siebbein",
+   "name": "Siebbein",
+   "latein": "Os ethmoidale",
+   "region": "Schädel",
+   "anzahl": 1,
+   "funktion": "Trennt Nasenhöhle und Gehirn und bildet Teile von Nasenscheidewand und Augenhöhle.",
+   "wissenswert": "Durch die feinen Löcher seiner Siebplatte ziehen die Riechfasern ins Gehirn."
+  },
+  {
+   "id": "kn-oberkiefer",
+   "name": "Oberkiefer",
+   "latein": "Maxilla",
+   "region": "Gesicht",
+   "anzahl": 2,
+   "funktion": "Trägt die oberen Zähne und bildet Teile von Gaumen, Nase und Augenhöhle.",
+   "wissenswert": "Enthält die Kieferhöhle, die größte Nasennebenhöhle."
+  },
+  {
+   "id": "kn-jochbein",
+   "name": "Jochbein",
+   "latein": "Os zygomaticum",
+   "region": "Gesicht",
+   "anzahl": 2,
+   "funktion": "Formt die Wange und den seitlichen Rand der Augenhöhle.",
+   "wissenswert": "Zusammen mit einem Fortsatz des Schläfenbeins bildet es den Jochbogen."
+  },
+  {
+   "id": "kn-nasenbein",
+   "name": "Nasenbein",
+   "latein": "Os nasale",
+   "region": "Gesicht",
+   "anzahl": 2,
+   "funktion": "Bildet den knöchernen Nasenrücken.",
+   "wissenswert": "Der untere, bewegliche Teil der Nase besteht aus Knorpel, nicht aus Knochen."
+  },
+  {
+   "id": "kn-traenenbein",
+   "name": "Tränenbein",
+   "latein": "Os lacrimale",
+   "region": "Gesicht",
+   "anzahl": 2,
+   "funktion": "Bildet einen kleinen Teil der inneren Augenhöhlenwand.",
+   "wissenswert": "Es ist der kleinste Knochen des Gesichts und bildet eine Rinne für den Tränensack."
+  },
+  {
+   "id": "kn-gaumenbein",
+   "name": "Gaumenbein",
+   "latein": "Os palatinum",
+   "region": "Gesicht",
+   "anzahl": 2,
+   "funktion": "Bildet den hinteren Teil des harten Gaumens.",
+   "wissenswert": "Es ist L-förmig und reicht bis in die Augenhöhle."
+  },
+  {
+   "id": "kn-untere-nasenmuschel",
+   "name": "Untere Nasenmuschel",
+   "latein": "Concha nasalis inferior",
+   "region": "Gesicht",
+   "anzahl": 2,
+   "funktion": "Verwirbelt die Atemluft, damit sie erwärmt und befeuchtet wird.",
+   "wissenswert": "Mittlere und obere Nasenmuschel gehören dagegen zum Siebbein."
+  },
+  {
+   "id": "kn-pflugscharbein",
+   "name": "Pflugscharbein",
+   "latein": "Vomer",
+   "region": "Gesicht",
+   "anzahl": 1,
+   "funktion": "Bildet den hinteren unteren Teil der Nasenscheidewand.",
+   "wissenswert": "Den Namen hat es von seiner Form, die an eine Pflugschar erinnert."
+  },
+  {
+   "id": "kn-unterkiefer",
+   "name": "Unterkiefer",
+   "latein": "Mandibula",
+   "region": "Gesicht",
+   "anzahl": 1,
+   "funktion": "Trägt die unteren Zähne und ermöglicht Kauen und Sprechen.",
+   "wissenswert": "Er ist, abgesehen von den Gehörknöchelchen, der einzige frei bewegliche Knochen des Schädels."
+  },
+  {
+   "id": "kn-hammer",
+   "name": "Hammer",
+   "latein": "Malleus",
+   "region": "Ohr",
+   "anzahl": 2,
+   "funktion": "Überträgt die Schwingungen des Trommelfells auf den Amboss.",
+   "wissenswert": "Sein Griff ist mit dem Trommelfell verwachsen."
+  },
+  {
+   "id": "kn-amboss",
+   "name": "Amboss",
+   "latein": "Incus",
+   "region": "Ohr",
+   "anzahl": 2,
+   "funktion": "Leitet den Schall vom Hammer an den Steigbügel weiter.",
+   "wissenswert": "Er ist das mittlere der drei Gehörknöchelchen."
+  },
+  {
+   "id": "kn-steigbuegel",
+   "name": "Steigbügel",
+   "latein": "Stapes",
+   "region": "Ohr",
+   "anzahl": 2,
+   "funktion": "Gibt den Schall am ovalen Fenster an das Innenohr weiter.",
+   "wissenswert": "Er ist der kleinste Knochen des Körpers."
+  },
+  {
+   "id": "kn-zungenbein",
+   "name": "Zungenbein",
+   "latein": "Os hyoideum",
+   "region": "Hals",
+   "anzahl": 1,
+   "funktion": "Dient Zungen-, Mundboden- und Halsmuskeln als Ansatz und hilft beim Schlucken.",
+   "wissenswert": "Es hat keine Gelenkverbindung zu einem anderen Knochen, sondern hängt an Muskeln und Bändern."
+  },
+  {
+   "id": "kn-atlas-1-halswirbel",
+   "name": "Atlas (1. Halswirbel)",
+   "latein": "Atlas, Vertebra cervicalis I",
+   "region": "Wirbelsäule",
+   "anzahl": 1,
+   "funktion": "Trägt den Kopf und ermöglicht vor allem das Nicken.",
+   "wissenswert": "Er hat keinen Wirbelkörper, sondern ist ringförmig."
+  },
+  {
+   "id": "kn-axis-2-halswirbel",
+   "name": "Axis (2. Halswirbel)",
+   "latein": "Axis, Vertebra cervicalis II",
+   "region": "Wirbelsäule",
+   "anzahl": 1,
+   "funktion": "Ermöglicht zusammen mit dem Atlas die Drehung des Kopfes.",
+   "wissenswert": "Um seinen Zahn (Dens axis) dreht sich der Atlas."
+  },
+  {
+   "id": "kn-halswirbel-3-bis-7",
+   "name": "Halswirbel 3 bis 7",
+   "latein": "Vertebrae cervicales III–VII",
+   "region": "Wirbelsäule",
+   "anzahl": 5,
+   "funktion": "Tragen und bewegen den Hals und schützen das Rückenmark.",
+   "wissenswert": "Der Dornfortsatz des 7. Halswirbels ist meist gut am Nacken tastbar."
+  },
+  {
+   "id": "kn-brustwirbel",
+   "name": "Brustwirbel",
+   "latein": "Vertebrae thoracicae",
+   "region": "Wirbelsäule",
+   "anzahl": 12,
+   "funktion": "Tragen die Rippen und stabilisieren den Brustkorb.",
+   "wissenswert": "Jeder Brustwirbel ist mit einem Rippenpaar verbunden."
+  },
+  {
+   "id": "kn-lendenwirbel",
+   "name": "Lendenwirbel",
+   "latein": "Vertebrae lumbales",
+   "region": "Wirbelsäule",
+   "anzahl": 5,
+   "funktion": "Tragen den größten Teil des Oberkörpergewichts.",
+   "wissenswert": "Sie haben die größten Wirbelkörper der Wirbelsäule."
+  },
+  {
+   "id": "kn-kreuzbein",
+   "name": "Kreuzbein",
+   "latein": "Os sacrum",
+   "region": "Becken",
+   "anzahl": 1,
+   "funktion": "Überträgt das Gewicht des Oberkörpers auf das Becken.",
+   "wissenswert": "Es entsteht aus fünf Wirbeln, die bis ins junge Erwachsenenalter zusammenwachsen."
+  },
+  {
+   "id": "kn-steissbein",
+   "name": "Steißbein",
+   "latein": "Os coccygis",
+   "region": "Becken",
+   "anzahl": 1,
+   "funktion": "Dient Bändern und Beckenbodenmuskeln als Ansatz.",
+   "wissenswert": "Es ist der Rest einer Schwanzwirbelsäule und besteht meist aus drei bis fünf verschmolzenen Wirbeln."
+  },
+  {
+   "id": "kn-echte-rippen-1-bis-7",
+   "name": "Echte Rippen (1 bis 7)",
+   "latein": "Costae verae",
+   "region": "Brustkorb",
+   "anzahl": 14,
+   "funktion": "Schützen Herz und Lunge und heben sich beim Einatmen.",
+   "wissenswert": "Sie heißen echt, weil jede über eigenen Knorpel direkt mit dem Brustbein verbunden ist."
+  },
+  {
+   "id": "kn-falsche-rippen-8-bis-10",
+   "name": "Falsche Rippen (8 bis 10)",
+   "latein": "Costae spuriae",
+   "region": "Brustkorb",
+   "anzahl": 6,
+   "funktion": "Schützen Lunge und Oberbauchorgane und bewegen sich beim Atmen mit.",
+   "wissenswert": "Ihr Knorpel legt sich an den Knorpel der darüberliegenden Rippe und erreicht das Brustbein nur indirekt."
+  },
+  {
+   "id": "kn-freie-rippen-11-und-12",
+   "name": "Freie Rippen (11 und 12)",
+   "latein": "Costae fluctuantes",
+   "region": "Brustkorb",
+   "anzahl": 4,
+   "funktion": "Schützen hinten den Bereich der Nieren und dienen Muskeln als Ansatz.",
+   "wissenswert": "Sie enden frei in der Bauchwand. Oft werden sie zu den falschen Rippen gezählt."
+  },
+  {
+   "id": "kn-brustbein",
+   "name": "Brustbein",
+   "latein": "Sternum",
+   "region": "Brustkorb",
+   "anzahl": 1,
+   "funktion": "Verbindet die Rippen vorne und schützt das Herz.",
+   "wissenswert": "Es besteht aus Handgriff, Körper und Schwertfortsatz."
+  },
+  {
+   "id": "kn-schluesselbein",
+   "name": "Schlüsselbein",
+   "latein": "Clavicula",
+   "region": "Schulter",
+   "anzahl": 2,
+   "funktion": "Verbindet Schulterblatt und Brustbein und hält die Schulter auf Abstand zum Brustkorb.",
+   "wissenswert": "Es ist die einzige knöcherne Verbindung zwischen Arm und Rumpf und bricht vergleichsweise häufig."
+  },
+  {
+   "id": "kn-schulterblatt",
+   "name": "Schulterblatt",
+   "latein": "Scapula",
+   "region": "Schulter",
+   "anzahl": 2,
+   "funktion": "Bildet die Gelenkpfanne der Schulter und gibt vielen Muskeln Halt.",
+   "wissenswert": "Es gleitet auf dem Brustkorb und wird vor allem von Muskeln gehalten."
+  },
+  {
+   "id": "kn-oberarmknochen",
+   "name": "Oberarmknochen",
+   "latein": "Humerus",
+   "region": "Oberarm",
+   "anzahl": 2,
+   "funktion": "Verbindet Schulter und Ellenbogen.",
+   "wissenswert": "Der sogenannte Musikantenknochen ist kein Knochen, sondern der Ellennerv, der hier in einer Rinne liegt."
+  },
+  {
+   "id": "kn-speiche",
+   "name": "Speiche",
+   "latein": "Radius",
+   "region": "Unterarm",
+   "anzahl": 2,
+   "funktion": "Trägt den Hauptteil der Last zwischen Handgelenk und Unterarm und ermöglicht die Drehung der Hand.",
+   "wissenswert": "Sie liegt auf der Daumenseite. Ihr Bruch nahe am Handgelenk ist eine typische Sturzverletzung."
+  },
+  {
+   "id": "kn-elle",
+   "name": "Elle",
+   "latein": "Ulna",
+   "region": "Unterarm",
+   "anzahl": 2,
+   "funktion": "Bildet mit dem Oberarmknochen das Scharnier des Ellenbogens.",
+   "wissenswert": "Sie liegt auf der Kleinfingerseite. Ihr oberes Ende ist die tastbare Ellenbogenspitze."
+  },
+  {
+   "id": "kn-kahnbein-hand",
+   "name": "Kahnbein (Hand)",
+   "latein": "Os scaphoideum",
+   "region": "Hand",
+   "anzahl": 2,
+   "funktion": "Verbindet beide Reihen der Handwurzel und überträgt Kraft auf die Speiche.",
+   "wissenswert": "Es ist der am häufigsten gebrochene Handwurzelknochen. Der Bruch heilt wegen der Blutversorgung oft langsam."
+  },
+  {
+   "id": "kn-mondbein",
+   "name": "Mondbein",
+   "latein": "Os lunatum",
+   "region": "Hand",
+   "anzahl": 2,
+   "funktion": "Bildet mit Speiche und Kahnbein die Mitte des Handgelenks.",
+   "wissenswert": "Beim Morbus Kienböck stirbt Gewebe dieses Knochens durch gestörte Durchblutung ab."
+  },
+  {
+   "id": "kn-dreiecksbein",
+   "name": "Dreiecksbein",
+   "latein": "Os triquetrum",
+   "region": "Hand",
+   "anzahl": 2,
+   "funktion": "Stabilisiert das Handgelenk auf der Kleinfingerseite.",
+   "wissenswert": "Auf seiner Handflächenseite sitzt das Erbsenbein."
+  },
+  {
+   "id": "kn-erbsenbein",
+   "name": "Erbsenbein",
+   "latein": "Os pisiforme",
+   "region": "Hand",
+   "anzahl": 2,
+   "funktion": "Liegt in der Sehne des ellenseitigen Handbeugers und verbessert deren Hebel.",
+   "wissenswert": "Es ist ein Sesambein und am Handballen der Kleinfingerseite tastbar."
+  },
+  {
+   "id": "kn-grosses-vieleckbein",
+   "name": "Großes Vieleckbein",
+   "latein": "Os trapezium",
+   "region": "Hand",
+   "anzahl": 2,
+   "funktion": "Bildet mit dem ersten Mittelhandknochen das Daumensattelgelenk.",
+   "wissenswert": "Hier entsteht oft Arthrose, die sogenannte Rhizarthrose."
+  },
+  {
+   "id": "kn-kleines-vieleckbein",
+   "name": "Kleines Vieleckbein",
+   "latein": "Os trapezoideum",
+   "region": "Hand",
+   "anzahl": 2,
+   "funktion": "Stützt den Mittelhandknochen des Zeigefingers.",
+   "wissenswert": "Es ist der kleinste Knochen der körperfernen Handwurzelreihe."
+  },
+  {
+   "id": "kn-kopfbein",
+   "name": "Kopfbein",
+   "latein": "Os capitatum",
+   "region": "Hand",
+   "anzahl": 2,
+   "funktion": "Bildet das Zentrum der Handwurzel und stützt den Mittelfingerstrahl.",
+   "wissenswert": "Es ist der größte Handwurzelknochen."
+  },
+  {
+   "id": "kn-hakenbein",
+   "name": "Hakenbein",
+   "latein": "Os hamatum",
+   "region": "Hand",
+   "anzahl": 2,
+   "funktion": "Stützt die Mittelhandknochen von Ring- und Kleinfinger.",
+   "wissenswert": "Sein Haken begrenzt die Guyon-Loge, durch die der Ellennerv zieht."
+  },
+  {
+   "id": "kn-mittelhandknochen",
+   "name": "Mittelhandknochen",
+   "latein": "Ossa metacarpi",
+   "region": "Hand",
+   "anzahl": 10,
+   "funktion": "Bilden die Handfläche und verbinden Handwurzel und Finger.",
+   "wissenswert": "Der Bruch am Hals des fünften heißt Boxerfraktur."
+  },
+  {
+   "id": "kn-fingergrundglieder",
+   "name": "Fingergrundglieder",
+   "latein": "Phalanges proximales manus",
+   "region": "Hand",
+   "anzahl": 10,
+   "funktion": "Bilden den ersten, handnahen Abschnitt der Finger und des Daumens.",
+   "wissenswert": "In den Fingern selbst liegen kaum Muskelbäuche, sie werden über Sehnen bewegt."
+  },
+  {
+   "id": "kn-fingermittelglieder",
+   "name": "Fingermittelglieder",
+   "latein": "Phalanges mediae manus",
+   "region": "Hand",
+   "anzahl": 8,
+   "funktion": "Bilden den mittleren Abschnitt der vier langen Finger.",
+   "wissenswert": "Der Daumen hat kein Mittelglied, deshalb sind es nur acht."
+  },
+  {
+   "id": "kn-fingerendglieder",
+   "name": "Fingerendglieder",
+   "latein": "Phalanges distales manus",
+   "region": "Hand",
+   "anzahl": 10,
+   "funktion": "Tragen Fingerkuppen und Nägel.",
+   "wissenswert": "Ihre verbreiterte Spitze stützt die Fingerkuppe beim Greifen."
+  },
+  {
+   "id": "kn-hueftbein",
+   "name": "Hüftbein",
+   "latein": "Os coxae",
+   "region": "Becken",
+   "anzahl": 2,
+   "funktion": "Bildet mit dem Kreuzbein den Beckenring und trägt die Hüftpfanne.",
+   "wissenswert": "Es entsteht aus Darmbein, Sitzbein und Schambein, die in der Jugend verschmelzen."
+  },
+  {
+   "id": "kn-oberschenkelknochen",
+   "name": "Oberschenkelknochen",
+   "latein": "Femur",
+   "region": "Oberschenkel",
+   "anzahl": 2,
+   "funktion": "Überträgt das Körpergewicht von der Hüfte auf das Knie.",
+   "wissenswert": "Er ist der längste und schwerste Knochen des Körpers."
+  },
+  {
+   "id": "kn-kniescheibe",
+   "name": "Kniescheibe",
+   "latein": "Patella",
+   "region": "Knie",
+   "anzahl": 2,
+   "funktion": "Verbessert den Hebel des Oberschenkelstreckers und schützt das Knie vorne.",
+   "wissenswert": "Sie ist das größte Sesambein des Körpers."
+  },
+  {
+   "id": "kn-schienbein",
+   "name": "Schienbein",
+   "latein": "Tibia",
+   "region": "Unterschenkel",
+   "anzahl": 2,
+   "funktion": "Trägt das Gewicht vom Knie zum Sprunggelenk.",
+   "wissenswert": "Seine Vorderkante liegt direkt unter der Haut, deshalb tut ein Stoß dort so weh."
+  },
+  {
+   "id": "kn-wadenbein",
+   "name": "Wadenbein",
+   "latein": "Fibula",
+   "region": "Unterschenkel",
+   "anzahl": 2,
+   "funktion": "Bildet den Außenknöchel und dient vielen Muskeln als Ursprung.",
+   "wissenswert": "Es trägt nur einen kleinen Teil des Körpergewichts."
+  },
+  {
+   "id": "kn-sprungbein",
+   "name": "Sprungbein",
+   "latein": "Talus",
+   "region": "Fuß",
+   "anzahl": 2,
+   "funktion": "Überträgt das Körpergewicht vom Unterschenkel auf den Fuß.",
+   "wissenswert": "An ihm setzt kein einziger Muskel an."
+  },
+  {
+   "id": "kn-fersenbein",
+   "name": "Fersenbein",
+   "latein": "Calcaneus",
+   "region": "Fuß",
+   "anzahl": 2,
+   "funktion": "Bildet die Ferse und dient der Achillessehne als Ansatz.",
+   "wissenswert": "Es ist der größte Fußknochen."
+  },
+  {
+   "id": "kn-kahnbein-fuss",
+   "name": "Kahnbein (Fuß)",
+   "latein": "Os naviculare",
+   "region": "Fuß",
+   "anzahl": 2,
+   "funktion": "Ist ein wichtiger Baustein des Fußlängsgewölbes.",
+   "wissenswert": "Hier setzt ein großer Teil der Sehne des hinteren Schienbeinmuskels an."
+  },
+  {
+   "id": "kn-inneres-keilbein-fuss",
+   "name": "Inneres Keilbein (Fuß)",
+   "latein": "Os cuneiforme mediale",
+   "region": "Fuß",
+   "anzahl": 2,
+   "funktion": "Verbindet das Kahnbein mit dem ersten Mittelfußknochen.",
+   "wissenswert": "Es ist das größte der drei Keilbeine."
+  },
+  {
+   "id": "kn-mittleres-keilbein-fuss",
+   "name": "Mittleres Keilbein (Fuß)",
+   "latein": "Os cuneiforme intermedium",
+   "region": "Fuß",
+   "anzahl": 2,
+   "funktion": "Stützt den zweiten Mittelfußknochen und das Quergewölbe.",
+   "wissenswert": "Es ist das kleinste der drei Keilbeine."
+  },
+  {
+   "id": "kn-aeusseres-keilbein-fuss",
+   "name": "Äußeres Keilbein (Fuß)",
+   "latein": "Os cuneiforme laterale",
+   "region": "Fuß",
+   "anzahl": 2,
+   "funktion": "Stützt den dritten Mittelfußknochen.",
+   "wissenswert": "Es liegt zwischen mittlerem Keilbein und Würfelbein."
+  },
+  {
+   "id": "kn-wuerfelbein",
+   "name": "Würfelbein",
+   "latein": "Os cuboideum",
+   "region": "Fuß",
+   "anzahl": 2,
+   "funktion": "Stützt den äußeren Fußrand und verbindet Fersenbein und Mittelfuß.",
+   "wissenswert": "An seiner Unterseite verläuft in einer Rinne die Sehne des langen Wadenbeinmuskels."
+  },
+  {
+   "id": "kn-mittelfussknochen",
+   "name": "Mittelfußknochen",
+   "latein": "Ossa metatarsi",
+   "region": "Fuß",
+   "anzahl": 10,
+   "funktion": "Verbinden Fußwurzel und Zehen und tragen beim Abrollen das Gewicht.",
+   "wissenswert": "Sie sind eine typische Stelle für Ermüdungsbrüche."
+  },
+  {
+   "id": "kn-zehengrundglieder",
+   "name": "Zehengrundglieder",
+   "latein": "Phalanges proximales pedis",
+   "region": "Fuß",
+   "anzahl": 10,
+   "funktion": "Bilden den ersten Abschnitt der Zehen.",
+   "wissenswert": "Am Grundgelenk der Großzehe entsteht der Ballenzeh (Hallux valgus)."
+  },
+  {
+   "id": "kn-zehenmittelglieder",
+   "name": "Zehenmittelglieder",
+   "latein": "Phalanges mediae pedis",
+   "region": "Fuß",
+   "anzahl": 8,
+   "funktion": "Bilden den mittleren Abschnitt der zweiten bis fünften Zehe.",
+   "wissenswert": "Die Großzehe hat kein Mittelglied. Bei der kleinen Zehe sind Mittel- und Endglied oft verwachsen."
+  },
+  {
+   "id": "kn-zehenendglieder",
+   "name": "Zehenendglieder",
+   "latein": "Phalanges distales pedis",
+   "region": "Fuß",
+   "anzahl": 10,
+   "funktion": "Tragen Zehenkuppen und Nägel.",
+   "wissenswert": "Das Endglied der Großzehe hilft beim Abstoßen vom Boden."
+  }
+ ]
+}

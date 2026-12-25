@@ -1,0 +1,558 @@
+{
+ "quellen": [
+  {
+   "titel": "MSD Manual: Überblick über Hirnnerven",
+   "url": "https://www.msdmanuals.com/de/heim/störungen-der-hirn-rückenmarks-und-nervenfunktion/erkrankungen-der-hirnnerven/überblick-über-hirnnerven"
+  },
+  {
+   "titel": "gesundheit.gv.at: Hirnnerven",
+   "url": "https://www.gesundheit.gv.at/lexikon/h/hirnnerven"
+  },
+  {
+   "titel": "DocCheck Flexikon: Plexus brachialis",
+   "url": "https://flexikon.doccheck.com/de/Plexus_brachialis"
+  },
+  {
+   "titel": "DocCheck Flexikon: Plexus lumbosacralis",
+   "url": "https://flexikon.doccheck.com/de/Plexus_lumbosacralis"
+  },
+  {
+   "titel": "DocCheck Flexikon: Plexus lumbalis",
+   "url": "https://flexikon.doccheck.com/de/Plexus_lumbalis"
+  },
+  {
+   "titel": "AAFP: Peripheral Nerve Entrapment and Injury in the Upper Extremity",
+   "url": "https://www.aafp.org/pubs/afp/issues/2021/0301/p275.html"
+  },
+  {
+   "titel": "DocCheck Flexikon: Nervus ilioinguinalis",
+   "url": "https://flexikon.doccheck.com/de/Nervus_ilioinguinalis"
+  },
+  {
+   "titel": "Kenhub: Nervus iliohypogastricus",
+   "url": "https://www.kenhub.com/de/library/anatomie/nervus-iliohypogastricus"
+  },
+  {
+   "titel": "StatPearls: Pudendal Nerve",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK554736/"
+  },
+  {
+   "titel": "StatPearls: Meralgia Paresthetica",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557735/"
+  },
+  {
+   "titel": "StatPearls: Tarsal Tunnel Syndrome",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30020645/"
+  },
+  {
+   "titel": "Übersicht Fibularis-Engpass (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10647627/"
+  }
+ ],
+ "eintraege": [
+  {
+   "id": "ne-riechnerv-i",
+   "name": "Riechnerv (I)",
+   "latein": "Nervus olfactorius",
+   "verlauf": "Von der Riechschleimhaut oben in der Nase durch die Siebplatte zum Gehirn",
+   "versorgt": "Geruchssinn",
+   "engstelle": "Siebplatte (kann bei Schädelverletzung abscheren)",
+   "ausfall": "Riechverlust, Essen schmeckt fad"
+  },
+  {
+   "id": "ne-sehnerv-ii",
+   "name": "Sehnerv (II)",
+   "latein": "Nervus opticus",
+   "verlauf": "Vom Auge durch den Sehnervkanal zur Sehnervkreuzung",
+   "versorgt": "Sehen, Meldung von Licht für die Pupillenreaktion",
+   "engstelle": "Sehnervkanal (Canalis opticus)",
+   "ausfall": "Sehverschlechterung oder Gesichtsfeldausfall, gestörte Pupillenreaktion"
+  },
+  {
+   "id": "ne-augenbewegungsnerv-iii",
+   "name": "Augenbewegungsnerv (III)",
+   "latein": "Nervus oculomotorius",
+   "verlauf": "Vom Mittelhirn durch die obere Augenhöhlenspalte",
+   "versorgt": "Die meisten Augenmuskeln, Oberlidheber, Verengung der Pupille",
+   "engstelle": "Rand des Kleinhirnzelts bei Hirndruck, Nähe zu Hirngefäßen",
+   "ausfall": "Hängendes Lid, Auge steht nach unten außen, weite Pupille, Doppelbilder. Plötzliches Auftreten ist ein Notfall"
+  },
+  {
+   "id": "ne-augenrollnerv-iv",
+   "name": "Augenrollnerv (IV)",
+   "latein": "Nervus trochlearis",
+   "verlauf": "Tritt als einziger Hirnnerv hinten am Hirnstamm aus und zieht zur Augenhöhle",
+   "versorgt": "Oberer schräger Augenmuskel",
+   "engstelle": null,
+   "ausfall": "Doppelbilder beim Blick nach unten, etwa beim Treppabgehen oder Lesen"
+  },
+  {
+   "id": "ne-drillingsnerv-v",
+   "name": "Drillingsnerv (V)",
+   "latein": "Nervus trigeminus",
+   "verlauf": "Vom Hirnstamm mit drei Ästen (V1 Auge, V2 Oberkiefer, V3 Unterkiefer) ins Gesicht",
+   "versorgt": "Gefühl in Gesicht, Zähnen und vorderer Zunge, Kaumuskeln",
+   "engstelle": "Austrittsstelle am Hirnstamm, wo ein Gefäß drücken kann (Trigeminusneuralgie)",
+   "ausfall": "Taubheit im Gesicht, schwaches Kauen. Bei Reizung blitzartiger Schmerz"
+  },
+  {
+   "id": "ne-augenabziehnerv-vi",
+   "name": "Augenabziehnerv (VI)",
+   "latein": "Nervus abducens",
+   "verlauf": "Langer Weg entlang der Schädelbasis zur Augenhöhle",
+   "versorgt": "Äußerer gerader Augenmuskel",
+   "engstelle": "Knochenspitze des Felsenbeins, empfindlich bei erhöhtem Hirndruck",
+   "ausfall": "Auge kann nicht nach außen schauen, Doppelbilder beim Seitblick"
+  },
+  {
+   "id": "ne-gesichtsnerv-vii",
+   "name": "Gesichtsnerv (VII)",
+   "latein": "Nervus facialis",
+   "verlauf": "Durch einen engen Knochenkanal im Schläfenbein, dann durch die Ohrspeicheldrüse ins Gesicht",
+   "versorgt": "Mimik, Geschmack der vorderen zwei Drittel der Zunge, Tränen- und Speicheldrüsen",
+   "engstelle": "Knochenkanal im Felsenbein (Canalis facialis)",
+   "ausfall": "Hängender Mundwinkel, Lid schließt nicht, Stirn bleibt glatt. Plötzliche Gesichtslähmung sofort abklären, es kann ein Schlaganfall sein"
+  },
+  {
+   "id": "ne-hoer-und-gleichgewichtsnerv-viii",
+   "name": "Hör- und Gleichgewichtsnerv (VIII)",
+   "latein": "Nervus vestibulocochlearis",
+   "verlauf": "Vom Innenohr durch den inneren Gehörgang zum Hirnstamm",
+   "versorgt": "Hören und Gleichgewicht",
+   "engstelle": "Innerer Gehörgang",
+   "ausfall": "Schwerhörigkeit, Ohrgeräusch, Drehschwindel"
+  },
+  {
+   "id": "ne-zungen-rachen-nerv-ix",
+   "name": "Zungen-Rachen-Nerv (IX)",
+   "latein": "Nervus glossopharyngeus",
+   "verlauf": "Durch das Drosselloch der Schädelbasis zum Rachen",
+   "versorgt": "Gefühl und Geschmack im hinteren Drittel der Zunge, Rachen, Ohrspeicheldrüse",
+   "engstelle": "Drosselloch (Foramen jugulare)",
+   "ausfall": "Schluckstörung, fehlender Würgereiz, Geschmacksausfall hinten auf der Zunge"
+  },
+  {
+   "id": "ne-vagusnerv-x",
+   "name": "Vagusnerv (X)",
+   "latein": "Nervus vagus",
+   "verlauf": "Vom Hirnstamm durch das Drosselloch über Hals und Brust bis in den Bauch",
+   "versorgt": "Rachen und Kehlkopf, Herz, Lunge, Magen und große Teile des Darms",
+   "engstelle": "Drosselloch (Foramen jugulare)",
+   "ausfall": "Heiserkeit, Schluckstörung, schief hängendes Gaumensegel"
+  },
+  {
+   "id": "ne-beinerv-xi",
+   "name": "Beinerv (XI)",
+   "latein": "Nervus accessorius",
+   "verlauf": "Durch das Drosselloch am seitlichen Hals entlang",
+   "versorgt": "Kopfwender und Kapuzenmuskel",
+   "engstelle": "Seitliches Halsdreieck, zum Beispiel bei Lymphknotenoperationen",
+   "ausfall": "Schulter hängt, Arm lässt sich schlecht über die Waagerechte heben, schwache Kopfdrehung"
+  },
+  {
+   "id": "ne-unterzungennerv-xii",
+   "name": "Unterzungennerv (XII)",
+   "latein": "Nervus hypoglossus",
+   "verlauf": "Durch einen eigenen Kanal der Schädelbasis zur Zunge",
+   "versorgt": "Muskeln der Zunge (außer dem Musculus palatoglossus)",
+   "engstelle": "Canalis nervi hypoglossi",
+   "ausfall": "Zunge weicht beim Herausstrecken zur kranken Seite ab, undeutliche Sprache"
+  },
+  {
+   "id": "ne-halsgeflecht",
+   "name": "Halsgeflecht",
+   "latein": "Plexus cervicalis",
+   "verlauf": "Aus den Nervenwurzeln C1 bis C4 seitlich am Hals",
+   "versorgt": "Haut an Hals, Ohr und Schulter, vordere Halsmuskeln, über den N. phrenicus das Zwerchfell",
+   "engstelle": "Punkt am Hinterrand des Kopfwenders (Punctum nervosum)",
+   "ausfall": "Taubheit an Hals oder Ohr, bei Beteiligung des N. phrenicus Atembeschwerden"
+  },
+  {
+   "id": "ne-armgeflecht",
+   "name": "Armgeflecht",
+   "latein": "Plexus brachialis",
+   "verlauf": "Aus den Nervenwurzeln C5 bis Th1 zwischen den Treppenmuskeln und unter dem Schlüsselbein zur Achsel",
+   "versorgt": "Schulter, Arm und Hand",
+   "engstelle": "Skalenuslücke, Raum zwischen erster Rippe und Schlüsselbein (Thoracic outlet)",
+   "ausfall": "Oberer Schaden: Schulterheben und Armbeugen schwach. Unterer Schaden: Handmuskeln schwach"
+  },
+  {
+   "id": "ne-lendengeflecht",
+   "name": "Lendengeflecht",
+   "latein": "Plexus lumbalis",
+   "verlauf": "Aus den Nervenwurzeln Th12 bis L4 im großen Lendenmuskel",
+   "versorgt": "Untere Bauchwand, Leiste, Vorder- und Innenseite des Oberschenkels",
+   "engstelle": "Großer Lendenmuskel, etwa bei Bluterguss oder Abszess",
+   "ausfall": "Schwaches Hüftbeugen und Kniestrecken, Taubheit am vorderen Oberschenkel"
+  },
+  {
+   "id": "ne-kreuzgeflecht",
+   "name": "Kreuzgeflecht",
+   "latein": "Plexus sacralis",
+   "verlauf": "Aus den Nervenwurzeln L4 bis S4 vor dem Kreuzbein im kleinen Becken",
+   "versorgt": "Gesäß, Rückseite des Oberschenkels, Unterschenkel, Fuß, Beckenboden",
+   "engstelle": "Kleines Becken, zum Beispiel bei Tumoren oder schwierigen Geburten",
+   "ausfall": "Schwäche in Gesäß, Bein und Fuß, Taubheit am hinteren Bein"
+  },
+  {
+   "id": "ne-zwerchfellnerv",
+   "name": "Zwerchfellnerv",
+   "latein": "Nervus phrenicus",
+   "verlauf": "Aus C3 bis C5 vor dem vorderen Treppenmuskel durch den Brustraum zum Zwerchfell",
+   "versorgt": "Zwerchfell, Gefühl an Brustfell, Herzbeutel und Bauchfell unter dem Zwerchfell",
+   "engstelle": null,
+   "ausfall": "Zwerchfellhochstand, Atemnot bei Belastung oder im Liegen. Reizung kann in die Schulter ausstrahlen"
+  },
+  {
+   "id": "ne-grosser-hinterhauptnerv",
+   "name": "Großer Hinterhauptnerv",
+   "latein": "Nervus occipitalis major",
+   "verlauf": "Hinterer Ast von C2, zieht durch die Nackenmuskeln zum Hinterkopf",
+   "versorgt": "Haut am Hinterkopf bis zum Scheitel",
+   "engstelle": "Durchtritt durch Nackenmuskeln und Sehnenplatte am Hinterhaupt",
+   "ausfall": "Stechender Schmerz oder Taubheit am Hinterkopf"
+  },
+  {
+   "id": "ne-grosser-ohrnerv",
+   "name": "Großer Ohrnerv",
+   "latein": "Nervus auricularis magnus",
+   "verlauf": "Aus C2 und C3 um den Hinterrand des Kopfwenders zum Ohr",
+   "versorgt": "Haut an Ohrläppchen, unterer Ohrmuschel und Kieferwinkel",
+   "engstelle": null,
+   "ausfall": "Taubes Ohrläppchen, zum Beispiel nach Operation der Ohrspeicheldrüse"
+  },
+  {
+   "id": "ne-ruecklaeufiger-kehlkopfnerv",
+   "name": "Rückläufiger Kehlkopfnerv",
+   "latein": "Nervus laryngeus recurrens",
+   "verlauf": "Ast des Vagus, links um die Aorta, rechts um die Schlüsselbeinarterie zurück zum Kehlkopf",
+   "versorgt": "Fast alle inneren Kehlkopfmuskeln",
+   "engstelle": "Nähe zur Schilddrüse",
+   "ausfall": "Heiserkeit, bei beidseitigem Schaden Atemnot"
+  },
+  {
+   "id": "ne-schulterblattnerv",
+   "name": "Schulterblattnerv",
+   "latein": "Nervus dorsalis scapulae",
+   "verlauf": "Meist aus C5 durch den mittleren Treppenmuskel zum Innenrand des Schulterblatts",
+   "versorgt": "Rautenmuskeln, Schulterblattheber",
+   "engstelle": "Mittlerer Treppenmuskel",
+   "ausfall": "Schulterblatt steht leicht ab, dumpfer Schmerz zwischen den Schulterblättern"
+  },
+  {
+   "id": "ne-langer-brustkorbnerv",
+   "name": "Langer Brustkorbnerv",
+   "latein": "Nervus thoracicus longus",
+   "verlauf": "Aus C5 bis C7 an der Seite des Brustkorbs abwärts",
+   "versorgt": "Vorderer Sägemuskel",
+   "engstelle": "Seitlicher Brustkorb und Hals, etwa durch Rucksackdruck",
+   "ausfall": "Abstehendes Schulterblatt (Scapula alata), schwaches Armheben"
+  },
+  {
+   "id": "ne-oberer-schulterblattnerv",
+   "name": "Oberer Schulterblattnerv",
+   "latein": "Nervus suprascapularis",
+   "verlauf": "Aus C5 und C6 durch eine Kerbe am Oberrand des Schulterblatts",
+   "versorgt": "Obergräten- und Untergrätenmuskel, Schultergelenk",
+   "engstelle": "Schulterblattkerbe (Incisura scapulae) unter einem Band, Kerbe neben der Schulterblattgräte",
+   "ausfall": "Tiefer Schulterschmerz, schwaches Abspreizen und Außendrehen"
+  },
+  {
+   "id": "ne-unterschulterblattnerven",
+   "name": "Unterschulterblattnerven",
+   "latein": "Nervi subscapulares",
+   "verlauf": "Vom hinteren Bündel des Armgeflechts zur Vorderseite des Schulterblatts",
+   "versorgt": "Unterschulterblattmuskel, großer Rundmuskel",
+   "engstelle": null,
+   "ausfall": "Schwache Innendrehung des Arms"
+  },
+  {
+   "id": "ne-brustkorb-ruecken-nerv",
+   "name": "Brustkorb-Rücken-Nerv",
+   "latein": "Nervus thoracodorsalis",
+   "verlauf": "Aus C6 bis C8 an der hinteren Achselwand abwärts",
+   "versorgt": "Breiter Rückenmuskel",
+   "engstelle": "Achsel, zum Beispiel bei Lymphknotenoperationen",
+   "ausfall": "Schwäche beim Herunterziehen des Arms"
+  },
+  {
+   "id": "ne-brustmuskelnerven",
+   "name": "Brustmuskelnerven",
+   "latein": "Nervi pectorales medialis et lateralis",
+   "verlauf": "Vom Armgeflecht unter dem Schlüsselbein nach vorne",
+   "versorgt": "Großer und kleiner Brustmuskel",
+   "engstelle": null,
+   "ausfall": "Schwäche beim Heranführen des Arms"
+  },
+  {
+   "id": "ne-achselnerv",
+   "name": "Achselnerv",
+   "latein": "Nervus axillaris",
+   "verlauf": "Aus C5 und C6 um den Hals des Oberarmknochens",
+   "versorgt": "Deltamuskel, kleiner Rundmuskel, Haut außen an der Schulter",
+   "engstelle": "Viereckige Achsellücke, Oberarmhals bei Schulterverrenkung",
+   "ausfall": "Arm lässt sich kaum seitlich heben, Taubheit außen an der Schulter"
+  },
+  {
+   "id": "ne-muskel-haut-nerv",
+   "name": "Muskel-Haut-Nerv",
+   "latein": "Nervus musculocutaneus",
+   "verlauf": "Aus C5 bis C7 durch den Musculus coracobrachialis zum Unterarm",
+   "versorgt": "Bizeps, Oberarmmuskel, Musculus coracobrachialis, Haut an der Daumenseite des Unterarms",
+   "engstelle": "Durchtritt durch den Musculus coracobrachialis",
+   "ausfall": "Schwache Ellenbogenbeugung, Taubheit am äußeren Unterarm"
+  },
+  {
+   "id": "ne-mittelnerv",
+   "name": "Mittelnerv",
+   "latein": "Nervus medianus",
+   "verlauf": "Aus C5 bis Th1 innen am Oberarm, durch die Mitte des Unterarms und den Karpaltunnel zur Hand",
+   "versorgt": "Die meisten Beuger am Unterarm, Daumenballen, Gefühl an Daumen, Zeige-, Mittel- und halbem Ringfinger",
+   "engstelle": "Karpaltunnel am Handgelenk, Musculus pronator teres am Ellenbogen",
+   "ausfall": "Kribbeln und Taubheit in Daumen bis Ringfinger, oft nachts, schwacher Daumen. Hoher Schaden: Schwurhand beim Faustschluss"
+  },
+  {
+   "id": "ne-vorderer-zwischenknochennerv",
+   "name": "Vorderer Zwischenknochennerv",
+   "latein": "Nervus interosseus anterior",
+   "verlauf": "Ast des N. medianus auf der Zwischenknochenmembran des Unterarms",
+   "versorgt": "Langer Daumenbeuger, tiefer Fingerbeuger für Zeige- und Mittelfinger, viereckiger Einwärtsdreher",
+   "engstelle": "Unter dem Musculus pronator teres und dem oberflächlichen Fingerbeuger",
+   "ausfall": "Kein runder O-Griff zwischen Daumen und Zeigefinger, Gefühl bleibt erhalten"
+  },
+  {
+   "id": "ne-ellennerv",
+   "name": "Ellennerv",
+   "latein": "Nervus ulnaris",
+   "verlauf": "Aus C8 und Th1 hinter dem inneren Ellenbogenhöcker zum Handgelenk",
+   "versorgt": "Die meisten kleinen Handmuskeln, zwei Beuger am Unterarm, Gefühl an kleinem und halbem Ringfinger",
+   "engstelle": "Kubitaltunnel am Ellenbogen, Guyon-Loge am Handgelenk",
+   "ausfall": "Kribbeln in Klein- und Ringfinger, schwaches Fingerspreizen, Krallenhand"
+  },
+  {
+   "id": "ne-speichennerv",
+   "name": "Speichennerv",
+   "latein": "Nervus radialis",
+   "verlauf": "Aus C5 bis Th1 spiralförmig hinten um den Oberarmknochen, dann außen am Ellenbogen",
+   "versorgt": "Trizeps, alle Hand- und Fingerstrecker, Haut am Handrücken der Daumenseite",
+   "engstelle": "Achsel, Rinne am Oberarmknochen (Parkbanklähmung), Supinatortunnel",
+   "ausfall": "Fallhand: Handgelenk und Finger lassen sich nicht strecken"
+  },
+  {
+   "id": "ne-hinterer-zwischenknochennerv",
+   "name": "Hinterer Zwischenknochennerv",
+   "latein": "Nervus interosseus posterior",
+   "verlauf": "Fortsetzung des tiefen Radialisastes durch den Musculus supinator",
+   "versorgt": "Finger- und Daumenstrecker",
+   "engstelle": "Sehnenbogen am Musculus supinator (Frohse-Arkade)",
+   "ausfall": "Fingerstrecken schwach, Handgelenk bleibt streckbar, kein Taubheitsgefühl"
+  },
+  {
+   "id": "ne-innerer-unterarmhautnerv",
+   "name": "Innerer Unterarmhautnerv",
+   "latein": "Nervus cutaneus antebrachii medialis",
+   "verlauf": "Vom inneren Bündel des Armgeflechts innen am Arm abwärts",
+   "versorgt": "Haut an der Kleinfingerseite des Unterarms",
+   "engstelle": null,
+   "ausfall": "Taubheit an der Innenseite des Unterarms"
+  },
+  {
+   "id": "ne-zwischenrippennerven",
+   "name": "Zwischenrippennerven",
+   "latein": "Nervi intercostales",
+   "verlauf": "Vordere Äste der Brustnerven Th1 bis Th11 am Unterrand der Rippen",
+   "versorgt": "Zwischenrippenmuskeln, Bauchmuskeln, Haut an Brust und Bauch",
+   "engstelle": "Durchtritt durch die Bauchwandmuskeln",
+   "ausfall": "Gürtelförmiger Schmerz oder Taubheit, auch bei Gürtelrose"
+  },
+  {
+   "id": "ne-unterrippennerv",
+   "name": "Unterrippennerv",
+   "latein": "Nervus subcostalis",
+   "verlauf": "Vorderer Ast von Th12 unter der 12. Rippe",
+   "versorgt": "Bauchmuskeln, Haut an Unterbauch und oberer Hüfte",
+   "engstelle": null,
+   "ausfall": "Taubheit am Unterbauch oder seitlich an der Hüfte"
+  },
+  {
+   "id": "ne-darmbein-unterbauch-nerv",
+   "name": "Darmbein-Unterbauch-Nerv",
+   "latein": "Nervus iliohypogastricus",
+   "verlauf": "Aus Th12 und L1 durch den großen Lendenmuskel zur Bauchwand",
+   "versorgt": "Untere Bauchmuskeln, Haut über der Schambeinfuge und an der seitlichen Hüfte",
+   "engstelle": "Bauchwand bei Operationsnarben",
+   "ausfall": "Schmerz oder Taubheit über der Schambeinfuge"
+  },
+  {
+   "id": "ne-darmbein-leisten-nerv",
+   "name": "Darmbein-Leisten-Nerv",
+   "latein": "Nervus ilioinguinalis",
+   "verlauf": "Aus L1 durch die Bauchwand in den Leistenkanal",
+   "versorgt": "Untere Bauchmuskeln, Haut an Leiste, vorderem Hodensack oder großen Schamlippen",
+   "engstelle": "Leistenkanal, zum Beispiel nach Leistenbruchoperation",
+   "ausfall": "Brennender Leistenschmerz mit Ausstrahlung in den Genitalbereich"
+  },
+  {
+   "id": "ne-scham-schenkel-nerv",
+   "name": "Scham-Schenkel-Nerv",
+   "latein": "Nervus genitofemoralis",
+   "verlauf": "Aus L1 und L2 durch den großen Lendenmuskel",
+   "versorgt": "Hodenheber, Haut am Genital und oben am vorderen Oberschenkel",
+   "engstelle": "Leistenregion nach Operationen",
+   "ausfall": "Leistenschmerz, abgeschwächter Hodenheberreflex"
+  },
+  {
+   "id": "ne-seitlicher-oberschenkelhautnerv",
+   "name": "Seitlicher Oberschenkelhautnerv",
+   "latein": "Nervus cutaneus femoris lateralis",
+   "verlauf": "Aus L2 und L3 unter dem Leistenband nahe dem vorderen Darmbeinstachel",
+   "versorgt": "Haut an der Außenseite des Oberschenkels",
+   "engstelle": "Leistenband, etwa durch enge Kleidung oder Übergewicht (Meralgia paraesthetica)",
+   "ausfall": "Brennen und Taubheit außen am Oberschenkel, keine Muskelschwäche"
+  },
+  {
+   "id": "ne-oberschenkelnerv",
+   "name": "Oberschenkelnerv",
+   "latein": "Nervus femoralis",
+   "verlauf": "Aus L2 bis L4 unter dem Leistenband zum vorderen Oberschenkel",
+   "versorgt": "Oberschenkelstrecker, Darmbeinmuskel, Schneidermuskel, Haut am vorderen Oberschenkel",
+   "engstelle": "Leistenband und Darmbeinmuskel (Lacuna musculorum)",
+   "ausfall": "Knie knickt ein, Treppensteigen schwer, Kniesehnenreflex schwach"
+  },
+  {
+   "id": "ne-rosennerv",
+   "name": "Rosennerv",
+   "latein": "Nervus saphenus",
+   "verlauf": "Hautast des N. femoralis durch den Adduktorenkanal bis zum Innenknöchel",
+   "versorgt": "Haut an der Innenseite von Knie, Unterschenkel und Fußrand",
+   "engstelle": "Adduktorenkanal",
+   "ausfall": "Schmerz oder Taubheit innen an Knie und Unterschenkel"
+  },
+  {
+   "id": "ne-hueftlochnerv",
+   "name": "Hüftlochnerv",
+   "latein": "Nervus obturatorius",
+   "verlauf": "Aus L2 bis L4 durch das Hüftloch zur Innenseite des Oberschenkels",
+   "versorgt": "Schenkelanzieher, Haut innen am Oberschenkel",
+   "engstelle": "Kanal im Hüftloch (Canalis obturatorius)",
+   "ausfall": "Schwaches Heranziehen des Beins, Taubheit innen am Oberschenkel"
+  },
+  {
+   "id": "ne-oberer-gesaessnerv",
+   "name": "Oberer Gesäßnerv",
+   "latein": "Nervus gluteus superior",
+   "verlauf": "Aus L4 bis S1 oberhalb des Musculus piriformis",
+   "versorgt": "Mittlerer und kleiner Gesäßmuskel, Schenkelbindenspanner",
+   "engstelle": "Gesäß, etwa bei Spritzen oder Hüftoperation",
+   "ausfall": "Becken sinkt beim Gehen zur Gegenseite ab (Trendelenburg-Zeichen)"
+  },
+  {
+   "id": "ne-unterer-gesaessnerv",
+   "name": "Unterer Gesäßnerv",
+   "latein": "Nervus gluteus inferior",
+   "verlauf": "Aus L5 bis S2 unterhalb des Musculus piriformis",
+   "versorgt": "Großer Gesäßmuskel",
+   "engstelle": null,
+   "ausfall": "Treppensteigen und Aufstehen fallen schwer"
+  },
+  {
+   "id": "ne-hinterer-oberschenkelhautnerv",
+   "name": "Hinterer Oberschenkelhautnerv",
+   "latein": "Nervus cutaneus femoris posterior",
+   "verlauf": "Aus S1 bis S3 unter dem großen Gesäßmuskel abwärts",
+   "versorgt": "Haut an unterem Gesäß und hinterem Oberschenkel",
+   "engstelle": null,
+   "ausfall": "Taubheit oder Schmerz hinten am Oberschenkel"
+  },
+  {
+   "id": "ne-ischiasnerv",
+   "name": "Ischiasnerv",
+   "latein": "Nervus ischiadicus",
+   "verlauf": "Aus L4 bis S3 meist unterhalb des Musculus piriformis durch das Gesäß, teilt sich meist oberhalb der Kniekehle",
+   "versorgt": "Hintere Oberschenkelmuskeln, über seine Äste Unterschenkel und Fuß",
+   "engstelle": "Bereich des Musculus piriformis. Ischiasschmerz entsteht meist weiter oben an den Nervenwurzeln",
+   "ausfall": "Schwäche beim Kniebeugen und im Fuß, Taubheit an Unterschenkel und Fuß"
+  },
+  {
+   "id": "ne-schienbeinnerv",
+   "name": "Schienbeinnerv",
+   "latein": "Nervus tibialis",
+   "verlauf": "Durch Kniekehle und Wade hinter den Innenknöchel",
+   "versorgt": "Wadenmuskeln, Fuß- und Zehenbeuger, über Äste die Fußsohle",
+   "engstelle": "Tarsaltunnel hinter dem Innenknöchel",
+   "ausfall": "Zehenstand nicht möglich, Taubheit oder Brennen an der Fußsohle"
+  },
+  {
+   "id": "ne-gemeinsamer-wadenbeinnerv",
+   "name": "Gemeinsamer Wadenbeinnerv",
+   "latein": "Nervus fibularis communis",
+   "verlauf": "Aus dem N. ischiadicus außen um das Wadenbeinköpfchen",
+   "versorgt": "Teilt sich in oberflächlichen und tiefen Ast für Fußheber und Wadenbeinmuskeln",
+   "engstelle": "Wadenbeinköpfchen, zum Beispiel durch Gips oder langes Übereinanderschlagen der Beine",
+   "ausfall": "Fallfuß: Fußspitze hängt, Taubheit an Unterschenkel außen und Fußrücken"
+  },
+  {
+   "id": "ne-oberflaechlicher-wadenbeinnerv",
+   "name": "Oberflächlicher Wadenbeinnerv",
+   "latein": "Nervus fibularis superficialis",
+   "verlauf": "Zwischen den Wadenbeinmuskeln zum Fußrücken",
+   "versorgt": "Langer und kurzer Wadenbeinmuskel, Haut am Fußrücken",
+   "engstelle": "Durchtritt durch die Unterschenkelfaszie",
+   "ausfall": "Äußerer Fußrand lässt sich schlecht heben, Taubheit am Fußrücken"
+  },
+  {
+   "id": "ne-tiefer-wadenbeinnerv",
+   "name": "Tiefer Wadenbeinnerv",
+   "latein": "Nervus fibularis profundus",
+   "verlauf": "Vorne am Unterschenkel unter dem Halteband zum Fußrücken",
+   "versorgt": "Fuß- und Zehenheber, Haut zwischen erster und zweiter Zehe",
+   "engstelle": "Vorderer Tarsaltunnel am Fußrücken, vordere Muskelloge",
+   "ausfall": "Schwache Fußhebung, Taubheit zwischen großer und zweiter Zehe"
+  },
+  {
+   "id": "ne-wadennerv",
+   "name": "Wadennerv",
+   "latein": "Nervus suralis",
+   "verlauf": "Aus Ästen von N. tibialis und N. fibularis communis hinter dem Außenknöchel",
+   "versorgt": "Haut an hinterer Wade und äußerem Fußrand",
+   "engstelle": "Hinter dem Außenknöchel, etwa bei Verletzungen",
+   "ausfall": "Taubheit am äußeren Fußrand, keine Muskelschwäche"
+  },
+  {
+   "id": "ne-innerer-fusssohlennerv",
+   "name": "Innerer Fußsohlennerv",
+   "latein": "Nervus plantaris medialis",
+   "verlauf": "Aus dem N. tibialis innen an der Fußsohle",
+   "versorgt": "Großzehenabspreizer, kurzer Zehenbeuger, Haut unter den inneren dreieinhalb Zehen",
+   "engstelle": "Unter dem Großzehenabspreizer",
+   "ausfall": "Brennen oder Taubheit innen an der Fußsohle"
+  },
+  {
+   "id": "ne-aeusserer-fusssohlennerv",
+   "name": "Äußerer Fußsohlennerv",
+   "latein": "Nervus plantaris lateralis",
+   "verlauf": "Aus dem N. tibialis quer zur Außenseite der Fußsohle",
+   "versorgt": "Die meisten kleinen Fußmuskeln, Haut unter den äußeren eineinhalb Zehen",
+   "engstelle": "Unter dem Großzehenabspreizer nahe der Ferse",
+   "ausfall": "Taubheit außen an der Fußsohle, bei Reizung eines Astes Fersenschmerz"
+  },
+  {
+   "id": "ne-zehennerven-der-fusssohle",
+   "name": "Zehennerven der Fußsohle",
+   "latein": "Nervi digitales plantares communes",
+   "verlauf": "Zwischen den Mittelfußköpfchen zu den Zehen",
+   "versorgt": "Haut der Zehen und Zehenzwischenräume",
+   "engstelle": "Zwischen den Mittelfußköpfchen, meist dritter Zwischenraum (Morton-Neurom)",
+   "ausfall": "Brennender Vorfußschmerz, Gefühl eines Steinchens im Schuh, taube Zehen"
+  },
+  {
+   "id": "ne-schamnerv",
+   "name": "Schamnerv",
+   "latein": "Nervus pudendus",
+   "verlauf": "Aus S2 bis S4 um den Sitzbeinstachel in den Alcock-Kanal",
+   "versorgt": "Dammmuskeln, Schließmuskeln von After und Harnröhre, Haut an Damm und Genital",
+   "engstelle": "Zwischen Ligamentum sacrospinale und sacrotuberale, Alcock-Kanal",
+   "ausfall": "Dammschmerz vor allem im Sitzen, Taubheit im Genitalbereich, Inkontinenz"
+  }
+ ]
+}

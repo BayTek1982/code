@@ -1,0 +1,1854 @@
+{
+ "quellen": [
+  {
+   "titel": "StatPearls: Rotatorenmanschette",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK441844/"
+  },
+  {
+   "titel": "StatPearls: Pelvic Floor",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482200/"
+  },
+  {
+   "titel": "DocCheck Flexikon: Musculus coccygeus",
+   "url": "https://flexikon.doccheck.com/de/Musculus_coccygeus"
+  },
+  {
+   "titel": "DocCheck Flexikon: Musculus transversus perinei profundus",
+   "url": "https://flexikon.doccheck.com/de/Musculus_transversus_perinei_profundus"
+  },
+  {
+   "titel": "Kenhub: Musculus bulbospongiosus",
+   "url": "https://www.kenhub.com/de/library/anatomie/musculus-bulbospongiosus"
+  },
+  {
+   "titel": "StatPearls: Hand Muscles",
+   "url": "https://statpearls.com/point-of-care/22523"
+  },
+  {
+   "titel": "Kenhub: The hypothenar muscles",
+   "url": "https://www.kenhub.com/en/library/anatomy/the-hypothenar-muscles"
+  },
+  {
+   "titel": "StatPearls: Foot Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK539705/"
+  },
+  {
+   "titel": "StatPearls: Facial Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK493209/"
+  },
+  {
+   "titel": "DocCheck Flexikon: Mimische Muskulatur",
+   "url": "https://flexikon.doccheck.com/de/Mimische_Muskulatur"
+  },
+  {
+   "titel": "DocCheck Flexikon: Kaumuskulatur",
+   "url": "https://flexikon.doccheck.com/de/Kaumuskulatur"
+  },
+  {
+   "titel": "Extraocular Muscles (EyeWiki, AAO)",
+   "url": "https://eyewiki.aao.org/Extraocular_Muscles"
+  },
+  {
+   "titel": "Radiopaedia: Muscles of the tongue",
+   "url": "https://radiopaedia.org/articles/muscles-of-the-tongue"
+  },
+  {
+   "titel": "Kenhub: Suprahyoid muscles",
+   "url": "https://kenhub.com/en/library/anatomy/suprahyoid-muscles"
+  },
+  {
+   "titel": "Kenhub: Infrahyoid muscles",
+   "url": "https://kenhub.com/en/library/anatomy/infrahyoid-muscles"
+  },
+  {
+   "titel": "Kenhub: Musculi scaleni",
+   "url": "https://www.kenhub.com/de/library/anatomie/musculi-scaleni"
+  },
+  {
+   "titel": "DocCheck Flexikon: Musculus sternocleidomastoideus",
+   "url": "https://flexikon.doccheck.com/de/Musculus_sternocleidomastoideus"
+  },
+  {
+   "titel": "StatPearls: Back Muscles",
+   "url": "https://ncbi.nlm.nih.gov/books/NBK537074"
+  },
+  {
+   "titel": "StatPearls: Suboccipital Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK567762/"
+  },
+  {
+   "titel": "Kenhub: Bauchwand",
+   "url": "https://www.kenhub.com/de/library/anatomie/bauchwand"
+  },
+  {
+   "titel": "UAMS: Muscles of the Thorax",
+   "url": "https://medicine.uams.edu/neuroscience/education/medical-school-courses/human-structure-module/anatomy-tables/muscle-tables/muscles-of-the-thorax/"
+  },
+  {
+   "titel": "StatPearls: Upper Limb Muscles",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK482410/"
+  },
+  {
+   "titel": "Kenhub: Gluteal muscles",
+   "url": "https://www.kenhub.com/en/library/anatomy/gluteal-muscles"
+  },
+  {
+   "titel": "StatPearls: Arm Muscles",
+   "url": "https://www.statpearls.com/point-of-care/32383"
+  },
+  {
+   "titel": "Revisiting the brachialis muscle (PubMed)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30820647/"
+  },
+  {
+   "titel": "StatPearls: Forearm Muscles",
+   "url": "https://www.statpearls.com/point-of-care/32406"
+  },
+  {
+   "titel": "StatPearls: Iliopsoas Muscle",
+   "url": "https://statpearls.com/point-of-care/23367"
+  },
+  {
+   "titel": "DocCheck Flexikon: Musculus piriformis",
+   "url": "https://flexikon.doccheck.com/de/Musculus_piriformis"
+  },
+  {
+   "titel": "StatPearls: Gemelli Muscles",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32491352/"
+  },
+  {
+   "titel": "StatPearls: Thigh Muscles",
+   "url": "https://statpearls.com/point-of-care/24169"
+  },
+  {
+   "titel": "DocCheck Flexikon: Musculus sartorius",
+   "url": "https://flexikon.doccheck.com/de/Musculus_sartorius"
+  },
+  {
+   "titel": "Kenhub: Musculus tensor fasciae latae",
+   "url": "https://www.kenhub.com/de/library/anatomie/musculus-tensor-fasciae-latae"
+  },
+  {
+   "titel": "StatPearls: Leg Posterior Compartment",
+   "url": "https://statpearls.com/point-of-care/36325"
+  }
+ ],
+ "eintraege": [
+  {
+   "id": "mu-stirnmuskel",
+   "name": "Stirnmuskel",
+   "latein": "Venter frontalis musculi occipitofrontalis",
+   "region": "Gesicht",
+   "ursprung": "Kopfschwarte (Galea aponeurotica)",
+   "ansatz": "Haut der Augenbrauen und der Stirn",
+   "funktion": "Hebt die Augenbrauen und legt die Stirn in Querfalten",
+   "nerv": "N. facialis (VII)",
+   "schmerz": "Druckempfindliche Stirn bei Spannungskopfschmerz"
+  },
+  {
+   "id": "mu-augenringmuskel",
+   "name": "Augenringmuskel",
+   "latein": "Musculus orbicularis oculi",
+   "region": "Gesicht",
+   "ursprung": "Innerer Rand der Augenhöhle, inneres Lidband, Tränenbein",
+   "ansatz": "Haut rund um das Auge, Lidplatten",
+   "funktion": "Schließt das Auge, verteilt Tränenflüssigkeit",
+   "nerv": "N. facialis (VII)",
+   "schmerz": "Lidzucken, bei Lähmung unvollständiger Lidschluss"
+  },
+  {
+   "id": "mu-augenbrauenrunzler",
+   "name": "Augenbrauenrunzler",
+   "latein": "Musculus corrugator supercilii",
+   "region": "Gesicht",
+   "ursprung": "Innerer Augenbrauenbogen des Stirnbeins",
+   "ansatz": "Haut der Augenbrauenmitte",
+   "funktion": "Zieht die Augenbrauen zusammen (Zornesfalte)",
+   "nerv": "N. facialis (VII)",
+   "schmerz": null
+  },
+  {
+   "id": "mu-oberlippenheber",
+   "name": "Oberlippenheber",
+   "latein": "Musculus levator labii superioris",
+   "region": "Gesicht",
+   "ursprung": "Unterer Rand der Augenhöhle am Oberkiefer",
+   "ansatz": "Oberlippe",
+   "funktion": "Hebt die Oberlippe",
+   "nerv": "N. facialis (VII)",
+   "schmerz": null
+  },
+  {
+   "id": "mu-mundwinkelheber",
+   "name": "Mundwinkelheber",
+   "latein": "Musculus levator anguli oris",
+   "region": "Gesicht",
+   "ursprung": "Grube des Oberkiefers (Fossa canina)",
+   "ansatz": "Mundwinkel",
+   "funktion": "Hebt den Mundwinkel",
+   "nerv": "N. facialis (VII)",
+   "schmerz": null
+  },
+  {
+   "id": "mu-grosser-jochbeinmuskel",
+   "name": "Großer Jochbeinmuskel",
+   "latein": "Musculus zygomaticus major",
+   "region": "Gesicht",
+   "ursprung": "Jochbein",
+   "ansatz": "Mundwinkel",
+   "funktion": "Zieht den Mundwinkel nach oben außen, der wichtigste Lachmuskel",
+   "nerv": "N. facialis (VII)",
+   "schmerz": null
+  },
+  {
+   "id": "mu-kleiner-jochbeinmuskel",
+   "name": "Kleiner Jochbeinmuskel",
+   "latein": "Musculus zygomaticus minor",
+   "region": "Gesicht",
+   "ursprung": "Jochbein",
+   "ansatz": "Oberlippe",
+   "funktion": "Hebt die Oberlippe nach oben außen",
+   "nerv": "N. facialis (VII)",
+   "schmerz": null
+  },
+  {
+   "id": "mu-lachmuskel",
+   "name": "Lachmuskel",
+   "latein": "Musculus risorius",
+   "region": "Gesicht",
+   "ursprung": "Faszie über Ohrspeicheldrüse und Kaumuskel",
+   "ansatz": "Mundwinkel",
+   "funktion": "Zieht den Mundwinkel zur Seite",
+   "nerv": "N. facialis (VII)",
+   "schmerz": null
+  },
+  {
+   "id": "mu-mundringmuskel",
+   "name": "Mundringmuskel",
+   "latein": "Musculus orbicularis oris",
+   "region": "Gesicht",
+   "ursprung": "Muskelfasern rund um den Mund, Ober- und Unterkiefer",
+   "ansatz": "Haut und Schleimhaut der Lippen",
+   "funktion": "Schließt und spitzt die Lippen",
+   "nerv": "N. facialis (VII)",
+   "schmerz": null
+  },
+  {
+   "id": "mu-wangenmuskel",
+   "name": "Wangenmuskel",
+   "latein": "Musculus buccinator",
+   "region": "Gesicht",
+   "ursprung": "Zahnfächerfortsätze von Ober- und Unterkiefer im Backenzahnbereich, Band zwischen Flügelfortsatz und Unterkiefer (Raphe pterygomandibularis)",
+   "ansatz": "Mundwinkel und Mundringmuskel",
+   "funktion": "Drückt die Wange an die Zähne, hilft beim Kauen und Blasen",
+   "nerv": "N. facialis (VII)",
+   "schmerz": "Häufiges Beißen in die Wange bei Gesichtslähmung"
+  },
+  {
+   "id": "mu-mundwinkelsenker",
+   "name": "Mundwinkelsenker",
+   "latein": "Musculus depressor anguli oris",
+   "region": "Gesicht",
+   "ursprung": "Unterrand des Unterkiefers",
+   "ansatz": "Mundwinkel",
+   "funktion": "Zieht den Mundwinkel nach unten",
+   "nerv": "N. facialis (VII)",
+   "schmerz": null
+  },
+  {
+   "id": "mu-unterlippensenker",
+   "name": "Unterlippensenker",
+   "latein": "Musculus depressor labii inferioris",
+   "region": "Gesicht",
+   "ursprung": "Unterrand des Unterkiefers",
+   "ansatz": "Unterlippe",
+   "funktion": "Zieht die Unterlippe nach unten",
+   "nerv": "N. facialis (VII)",
+   "schmerz": null
+  },
+  {
+   "id": "mu-kinnmuskel",
+   "name": "Kinnmuskel",
+   "latein": "Musculus mentalis",
+   "region": "Gesicht",
+   "ursprung": "Vorderseite des Unterkiefers unter den Schneidezähnen",
+   "ansatz": "Haut des Kinns",
+   "funktion": "Hebt die Kinnhaut und schiebt die Unterlippe vor",
+   "nerv": "N. facialis (VII)",
+   "schmerz": null
+  },
+  {
+   "id": "mu-halshautmuskel",
+   "name": "Halshautmuskel",
+   "latein": "Platysma",
+   "region": "Hals",
+   "ursprung": "Haut und Faszie über oberer Brust und Schlüsselbein",
+   "ansatz": "Unterkieferrand, Haut des unteren Gesichts",
+   "funktion": "Spannt die Haut des Halses, zieht den Mundwinkel nach unten",
+   "nerv": "N. facialis (VII)",
+   "schmerz": null
+  },
+  {
+   "id": "mu-oberlidheber",
+   "name": "Oberlidheber",
+   "latein": "Musculus levator palpebrae superioris",
+   "region": "Auge",
+   "ursprung": "Kleiner Keilbeinflügel über dem Sehnervkanal",
+   "ansatz": "Oberlid (Lidplatte und Haut)",
+   "funktion": "Hebt das Oberlid",
+   "nerv": "N. oculomotorius (III)",
+   "schmerz": "Hängendes Oberlid (Ptosis)"
+  },
+  {
+   "id": "mu-oberer-gerader-augenmuskel",
+   "name": "Oberer gerader Augenmuskel",
+   "latein": "Musculus rectus superior",
+   "region": "Auge",
+   "ursprung": "Sehnenring hinten in der Augenhöhle (Anulus tendineus communis)",
+   "ansatz": "Oben vorne am Augapfel",
+   "funktion": "Hebt den Blick",
+   "nerv": "N. oculomotorius (III)",
+   "schmerz": "Doppelbilder bei Lähmung"
+  },
+  {
+   "id": "mu-unterer-gerader-augenmuskel",
+   "name": "Unterer gerader Augenmuskel",
+   "latein": "Musculus rectus inferior",
+   "region": "Auge",
+   "ursprung": "Sehnenring hinten in der Augenhöhle",
+   "ansatz": "Unten vorne am Augapfel",
+   "funktion": "Senkt den Blick",
+   "nerv": "N. oculomotorius (III)",
+   "schmerz": "Doppelbilder bei Lähmung oder Einklemmung nach Bruch des Augenhöhlenbodens"
+  },
+  {
+   "id": "mu-innerer-gerader-augenmuskel",
+   "name": "Innerer gerader Augenmuskel",
+   "latein": "Musculus rectus medialis",
+   "region": "Auge",
+   "ursprung": "Sehnenring hinten in der Augenhöhle",
+   "ansatz": "Innenseite des Augapfels vorne",
+   "funktion": "Bewegt das Auge zur Nase hin",
+   "nerv": "N. oculomotorius (III)",
+   "schmerz": "Doppelbilder bei Lähmung"
+  },
+  {
+   "id": "mu-aeusserer-gerader-augenmuskel",
+   "name": "Äußerer gerader Augenmuskel",
+   "latein": "Musculus rectus lateralis",
+   "region": "Auge",
+   "ursprung": "Sehnenring hinten in der Augenhöhle",
+   "ansatz": "Außenseite des Augapfels vorne",
+   "funktion": "Bewegt das Auge nach außen",
+   "nerv": "N. abducens (VI)",
+   "schmerz": "Doppelbilder beim Blick zur Seite bei Lähmung"
+  },
+  {
+   "id": "mu-oberer-schraeger-augenmuskel",
+   "name": "Oberer schräger Augenmuskel",
+   "latein": "Musculus obliquus superior",
+   "region": "Auge",
+   "ursprung": "Keilbeinkörper, die Sehne läuft über eine Umlenkrolle (Trochlea)",
+   "ansatz": "Oben hinten außen am Augapfel",
+   "funktion": "Senkt den Blick bei nach innen gewandtem Auge und rollt das Auge einwärts",
+   "nerv": "N. trochlearis (IV)",
+   "schmerz": "Doppelbilder beim Treppabgehen oder Lesen bei Lähmung"
+  },
+  {
+   "id": "mu-unterer-schraeger-augenmuskel",
+   "name": "Unterer schräger Augenmuskel",
+   "latein": "Musculus obliquus inferior",
+   "region": "Auge",
+   "ursprung": "Vorderer innerer Boden der Augenhöhle (Oberkiefer)",
+   "ansatz": "Hinten außen am Augapfel",
+   "funktion": "Hebt den Blick bei nach innen gewandtem Auge und rollt das Auge auswärts",
+   "nerv": "N. oculomotorius (III)",
+   "schmerz": "Doppelbilder bei Lähmung"
+  },
+  {
+   "id": "mu-kaumuskel-masseter",
+   "name": "Kaumuskel (Masseter)",
+   "latein": "Musculus masseter",
+   "region": "Kiefer",
+   "ursprung": "Jochbogen",
+   "ansatz": "Außenseite des Kieferwinkels (Tuberositas masseterica) und des Unterkieferastes",
+   "funktion": "Schließt den Kiefer kräftig",
+   "nerv": "N. massetericus aus dem N. mandibularis (V3)",
+   "schmerz": "Kieferschmerz und Verspannung bei Zähneknirschen"
+  },
+  {
+   "id": "mu-schlaefenmuskel",
+   "name": "Schläfenmuskel",
+   "latein": "Musculus temporalis",
+   "region": "Kiefer",
+   "ursprung": "Schläfengrube und Schläfenfaszie",
+   "ansatz": "Kronenfortsatz des Unterkiefers (Processus coronoideus)",
+   "funktion": "Schließt den Kiefer, hintere Fasern ziehen ihn zurück",
+   "nerv": "Nn. temporales profundi aus dem N. mandibularis (V3)",
+   "schmerz": "Schläfenschmerz bei Zähneknirschen und Kiefergelenkbeschwerden"
+  },
+  {
+   "id": "mu-innerer-fluegelmuskel",
+   "name": "Innerer Flügelmuskel",
+   "latein": "Musculus pterygoideus medialis",
+   "region": "Kiefer",
+   "ursprung": "Grube und äußere Platte des Flügelfortsatzes am Keilbein, kleiner Anteil am Oberkiefer",
+   "ansatz": "Innenseite des Kieferwinkels (Tuberositas pterygoidea)",
+   "funktion": "Schließt den Kiefer",
+   "nerv": "N. pterygoideus medialis aus dem N. mandibularis (V3)",
+   "schmerz": "Tiefer Kieferschmerz beim Kauen"
+  },
+  {
+   "id": "mu-aeusserer-fluegelmuskel",
+   "name": "Äußerer Flügelmuskel",
+   "latein": "Musculus pterygoideus lateralis",
+   "region": "Kiefer",
+   "ursprung": "Großer Keilbeinflügel und äußere Platte des Flügelfortsatzes",
+   "ansatz": "Gelenkfortsatz des Unterkiefers (Fovea pterygoidea), Scheibe und Kapsel des Kiefergelenks",
+   "funktion": "Öffnet den Kiefer und schiebt ihn vor, einseitig zur Gegenseite",
+   "nerv": "N. pterygoideus lateralis aus dem N. mandibularis (V3)",
+   "schmerz": "Schmerz vor dem Ohr bei Kiefergelenkbeschwerden"
+  },
+  {
+   "id": "mu-kinn-zungen-muskel",
+   "name": "Kinn-Zungen-Muskel",
+   "latein": "Musculus genioglossus",
+   "region": "Zunge und Rachen",
+   "ursprung": "Innenseite des Unterkiefers am Kinn (Spina mentalis superior)",
+   "ansatz": "Zunge auf ganzer Länge, Zungenbeinkörper",
+   "funktion": "Streckt die Zunge heraus und hält den Atemweg offen",
+   "nerv": "N. hypoglossus (XII)",
+   "schmerz": "Erschlafft im Schlaf und kann zu Schnarchen und Atemaussetzern beitragen"
+  },
+  {
+   "id": "mu-zungenbein-zungen-muskel",
+   "name": "Zungenbein-Zungen-Muskel",
+   "latein": "Musculus hyoglossus",
+   "region": "Zunge und Rachen",
+   "ursprung": "Körper und großes Horn des Zungenbeins",
+   "ansatz": "Seite der Zunge",
+   "funktion": "Zieht die Zunge nach unten und zurück",
+   "nerv": "N. hypoglossus (XII)",
+   "schmerz": null
+  },
+  {
+   "id": "mu-griffel-zungen-muskel",
+   "name": "Griffel-Zungen-Muskel",
+   "latein": "Musculus styloglossus",
+   "region": "Zunge und Rachen",
+   "ursprung": "Griffelfortsatz des Schläfenbeins",
+   "ansatz": "Seite der Zunge",
+   "funktion": "Zieht die Zunge nach hinten oben",
+   "nerv": "N. hypoglossus (XII)",
+   "schmerz": null
+  },
+  {
+   "id": "mu-gaumensegelheber",
+   "name": "Gaumensegelheber",
+   "latein": "Musculus levator veli palatini",
+   "region": "Zunge und Rachen",
+   "ursprung": "Felsenbein und Knorpel der Ohrtrompete",
+   "ansatz": "Sehnenplatte des weichen Gaumens",
+   "funktion": "Hebt das Gaumensegel und verschließt beim Schlucken den Nasenraum",
+   "nerv": "N. vagus (X) über das Rachengeflecht (Plexus pharyngeus)",
+   "schmerz": null
+  },
+  {
+   "id": "mu-zweibaeuchiger-muskel",
+   "name": "Zweibäuchiger Muskel",
+   "latein": "Musculus digastricus",
+   "region": "Hals",
+   "ursprung": "Hinterer Bauch: Rinne am Warzenfortsatz (Incisura mastoidea). Vorderer Bauch: Innenseite des Unterkiefers am Kinn (Fossa digastrica)",
+   "ansatz": "Zwischensehne, die am Zungenbein befestigt ist",
+   "funktion": "Hebt das Zungenbein und hilft beim Öffnen des Mundes",
+   "nerv": "Vorderer Bauch: N. mylohyoideus (V3). Hinterer Bauch: N. facialis (VII)",
+   "schmerz": null
+  },
+  {
+   "id": "mu-kieferzungenbeinmuskel",
+   "name": "Kieferzungenbeinmuskel",
+   "latein": "Musculus mylohyoideus",
+   "region": "Hals",
+   "ursprung": "Innenseite des Unterkiefers (Linea mylohyoidea)",
+   "ansatz": "Zungenbeinkörper und Mittelnaht (Raphe)",
+   "funktion": "Bildet den Mundboden, hebt Zungenbein und Mundboden beim Schlucken",
+   "nerv": "N. mylohyoideus aus dem N. mandibularis (V3)",
+   "schmerz": null
+  },
+  {
+   "id": "mu-kinnzungenbeinmuskel",
+   "name": "Kinnzungenbeinmuskel",
+   "latein": "Musculus geniohyoideus",
+   "region": "Hals",
+   "ursprung": "Innenseite des Unterkiefers am Kinn (Spina mentalis inferior)",
+   "ansatz": "Zungenbeinkörper",
+   "funktion": "Zieht das Zungenbein nach vorne oben",
+   "nerv": "Fasern aus C1, die mit dem N. hypoglossus laufen",
+   "schmerz": null
+  },
+  {
+   "id": "mu-brustbein-zungenbein-muskel",
+   "name": "Brustbein-Zungenbein-Muskel",
+   "latein": "Musculus sternohyoideus",
+   "region": "Hals",
+   "ursprung": "Handgriff des Brustbeins und inneres Ende des Schlüsselbeins",
+   "ansatz": "Zungenbeinkörper",
+   "funktion": "Senkt das Zungenbein nach dem Schlucken",
+   "nerv": "Ansa cervicalis (C1–C3)",
+   "schmerz": null
+  },
+  {
+   "id": "mu-schulter-zungenbein-muskel",
+   "name": "Schulter-Zungenbein-Muskel",
+   "latein": "Musculus omohyoideus",
+   "region": "Hals",
+   "ursprung": "Oberrand des Schulterblatts",
+   "ansatz": "Zungenbeinkörper",
+   "funktion": "Senkt das Zungenbein und spannt die Halsfaszie",
+   "nerv": "Ansa cervicalis (C1–C3)",
+   "schmerz": null
+  },
+  {
+   "id": "mu-kopfwender",
+   "name": "Kopfwender",
+   "latein": "Musculus sternocleidomastoideus",
+   "region": "Hals",
+   "ursprung": "Handgriff des Brustbeins und inneres Drittel des Schlüsselbeins",
+   "ansatz": "Warzenfortsatz des Schläfenbeins und obere Nackenlinie",
+   "funktion": "Neigt den Kopf zur gleichen Seite und dreht ihn zur Gegenseite, hilft beim Einatmen",
+   "nerv": "N. accessorius (XI) und Äste des Plexus cervicalis",
+   "schmerz": "Schiefhals, Hals- und Kopfschmerz"
+  },
+  {
+   "id": "mu-vorderer-treppenmuskel",
+   "name": "Vorderer Treppenmuskel",
+   "latein": "Musculus scalenus anterior",
+   "region": "Hals",
+   "ursprung": "Querfortsätze der Halswirbel 3 bis 6",
+   "ansatz": "Erste Rippe",
+   "funktion": "Hebt die erste Rippe beim Einatmen, neigt den Hals zur Seite",
+   "nerv": "Vordere Äste der Spinalnerven C5–C7 (je nach Quelle ab C4)",
+   "schmerz": "Kann beim Thoracic-outlet-Syndrom zur Enge für Armnerven beitragen"
+  },
+  {
+   "id": "mu-mittlerer-treppenmuskel",
+   "name": "Mittlerer Treppenmuskel",
+   "latein": "Musculus scalenus medius",
+   "region": "Hals",
+   "ursprung": "Querfortsätze der Halswirbel 2 bis 7",
+   "ansatz": "Erste Rippe hinter dem vorderen Treppenmuskel",
+   "funktion": "Hebt die erste Rippe, neigt den Hals zur Seite",
+   "nerv": "Vordere Äste der Spinalnerven C3–C8",
+   "schmerz": "Kann beim Thoracic-outlet-Syndrom zur Enge für Armnerven beitragen"
+  },
+  {
+   "id": "mu-hinterer-treppenmuskel",
+   "name": "Hinterer Treppenmuskel",
+   "latein": "Musculus scalenus posterior",
+   "region": "Hals",
+   "ursprung": "Querfortsätze der unteren Halswirbel (etwa 4 bis 7)",
+   "ansatz": "Zweite Rippe",
+   "funktion": "Hebt die zweite Rippe, neigt den Hals zur Seite",
+   "nerv": "Vordere Äste der unteren Halsnerven (etwa C6–C8)",
+   "schmerz": null
+  },
+  {
+   "id": "mu-langer-halsmuskel",
+   "name": "Langer Halsmuskel",
+   "latein": "Musculus longus colli",
+   "region": "Hals",
+   "ursprung": "Wirbelkörper und Querfortsätze der unteren Hals- und oberen Brustwirbel",
+   "ansatz": "Vorderer Atlasbogen, Wirbelkörper und Querfortsätze der Halswirbel",
+   "funktion": "Beugt die Halswirbelsäule und stabilisiert sie von vorne",
+   "nerv": "Vordere Äste der Spinalnerven C2–C6",
+   "schmerz": "Oft geschwächt bei Nackenschmerz und nach Schleudertrauma"
+  },
+  {
+   "id": "mu-kurze-nackenmuskeln",
+   "name": "Kurze Nackenmuskeln",
+   "latein": "Musculi suboccipitales",
+   "region": "Nacken",
+   "ursprung": "Atlas und Axis (Dorn- und Querfortsätze)",
+   "ansatz": "Hinterhauptbein, ein Muskel am Querfortsatz des Atlas",
+   "funktion": "Stellen den Kopf fein ein, strecken und drehen ihn",
+   "nerv": "N. suboccipitalis (hinterer Ast von C1)",
+   "schmerz": "Kopfschmerz vom Nacken her"
+  },
+  {
+   "id": "mu-riemenmuskel-des-kopfes",
+   "name": "Riemenmuskel des Kopfes",
+   "latein": "Musculus splenius capitis",
+   "region": "Nacken",
+   "ursprung": "Nackenband, Dornfortsätze des 7. Hals- bis etwa 3. Brustwirbels",
+   "ansatz": "Warzenfortsatz und obere Nackenlinie",
+   "funktion": "Streckt den Kopf und dreht ihn zur gleichen Seite",
+   "nerv": "Hintere Äste der mittleren Halsnerven",
+   "schmerz": "Nackenverspannung"
+  },
+  {
+   "id": "mu-halbdornmuskel-des-kopfes",
+   "name": "Halbdornmuskel des Kopfes",
+   "latein": "Musculus semispinalis capitis",
+   "region": "Nacken",
+   "ursprung": "Querfortsätze der oberen Brust- und unteren Halswirbel",
+   "ansatz": "Hinterhauptbein zwischen oberer und unterer Nackenlinie",
+   "funktion": "Streckt den Kopf und hält ihn aufrecht",
+   "nerv": "Hintere Äste der Halsnerven",
+   "schmerz": "Nackenschmerz bei langer Vorbeuge des Kopfes"
+  },
+  {
+   "id": "mu-kapuzenmuskel",
+   "name": "Kapuzenmuskel",
+   "latein": "Musculus trapezius",
+   "region": "Rücken",
+   "ursprung": "Hinterhaupt, Nackenband, Dornfortsätze bis zum 12. Brustwirbel",
+   "ansatz": "Äußeres Drittel des Schlüsselbeins, Schulterhöhe (Acromion), Schulterblattgräte",
+   "funktion": "Hebt, senkt, dreht und zieht das Schulterblatt zur Wirbelsäule",
+   "nerv": "N. accessorius (XI) und Äste des Plexus cervicalis",
+   "schmerz": "Nacken- und Schulterverspannung"
+  },
+  {
+   "id": "mu-breiter-rueckenmuskel",
+   "name": "Breiter Rückenmuskel",
+   "latein": "Musculus latissimus dorsi",
+   "region": "Rücken",
+   "ursprung": "Dornfortsätze ab dem 6. oder 7. Brustwirbel, Lendenrückenfaszie, Beckenkamm, untere Rippen",
+   "ansatz": "Furche am Oberarmknochen (Sulcus intertubercularis, Kleinhöckerleiste)",
+   "funktion": "Zieht den Arm nach unten hinten und dreht ihn einwärts",
+   "nerv": "N. thoracodorsalis (C6–C8)",
+   "schmerz": null
+  },
+  {
+   "id": "mu-grosser-und-kleiner-rautenmuskel",
+   "name": "Großer und kleiner Rautenmuskel",
+   "latein": "Musculi rhomboidei major et minor",
+   "region": "Rücken",
+   "ursprung": "Dornfortsätze des 7. Halswirbels bis 5. Brustwirbels",
+   "ansatz": "Innenrand des Schulterblatts",
+   "funktion": "Ziehen das Schulterblatt zur Wirbelsäule",
+   "nerv": "N. dorsalis scapulae",
+   "schmerz": "Schmerz zwischen den Schulterblättern"
+  },
+  {
+   "id": "mu-schulterblattheber",
+   "name": "Schulterblattheber",
+   "latein": "Musculus levator scapulae",
+   "region": "Nacken",
+   "ursprung": "Querfortsätze der Halswirbel 1 bis 4",
+   "ansatz": "Oberer Winkel des Schulterblatts",
+   "funktion": "Hebt das Schulterblatt",
+   "nerv": "N. dorsalis scapulae und Äste aus C3/C4",
+   "schmerz": "Steifer Nacken"
+  },
+  {
+   "id": "mu-darmbein-rippen-muskel",
+   "name": "Darmbein-Rippen-Muskel",
+   "latein": "Musculus iliocostalis",
+   "region": "Rücken",
+   "ursprung": "Kreuzbein, Beckenkamm, Lendenrückenfaszie, Rippen",
+   "ansatz": "Rippenwinkel, Querfortsätze der unteren Halswirbel",
+   "funktion": "Streckt den Rücken und neigt ihn zur Seite",
+   "nerv": "Hintere Äste der Spinalnerven",
+   "schmerz": "Verspannung im unteren Rücken"
+  },
+  {
+   "id": "mu-laengster-rueckenmuskel",
+   "name": "Längster Rückenmuskel",
+   "latein": "Musculus longissimus",
+   "region": "Rücken",
+   "ursprung": "Kreuzbein, Beckenkamm, Dorn- und Querfortsätze der Wirbel",
+   "ansatz": "Querfortsätze, Rippen, oben der Warzenfortsatz",
+   "funktion": "Streckt Wirbelsäule und Kopf",
+   "nerv": "Hintere Äste der Spinalnerven",
+   "schmerz": "Unspezifischer Kreuzschmerz"
+  },
+  {
+   "id": "mu-vielgefiederter-rueckenmuskel",
+   "name": "Vielgefiederter Rückenmuskel",
+   "latein": "Musculus multifidus",
+   "region": "Rücken",
+   "ursprung": "Kreuzbein, Darmbein, Quer- und Gelenkfortsätze der Wirbel",
+   "ansatz": "Dornfortsätze zwei bis vier Wirbel höher",
+   "funktion": "Stabilisiert die Wirbel gegeneinander",
+   "nerv": "Hintere Äste der Spinalnerven (innerer Ast)",
+   "schmerz": "Bei länger bestehendem Kreuzschmerz oft geschwächt"
+  },
+  {
+   "id": "mu-quadratischer-lendenmuskel",
+   "name": "Quadratischer Lendenmuskel",
+   "latein": "Musculus quadratus lumborum",
+   "region": "Rücken",
+   "ursprung": "Beckenkamm und Band zum 5. Lendenwirbel (Ligamentum iliolumbale)",
+   "ansatz": "12. Rippe und Querfortsätze der Lendenwirbel 1 bis 4",
+   "funktion": "Neigt den Rumpf zur Seite und hält die 12. Rippe beim Atmen",
+   "nerv": "N. subcostalis und Äste des Plexus lumbalis",
+   "schmerz": "Seitlicher Schmerz im unteren Rücken"
+  },
+  {
+   "id": "mu-zwerchfell",
+   "name": "Zwerchfell",
+   "latein": "Diaphragma",
+   "region": "Atmung",
+   "ursprung": "Schwertfortsatz, untere sechs Rippen, Lendenwirbel (Zwerchfellschenkel)",
+   "ansatz": "Zentrale Sehnenplatte (Centrum tendineum)",
+   "funktion": "Wichtigster Atemmuskel, senkt sich beim Einatmen",
+   "nerv": "N. phrenicus (C3–C5)",
+   "schmerz": "Seitenstechen (Beteiligung vermutet), Schluckauf"
+  },
+  {
+   "id": "mu-aeussere-zwischenrippenmuskeln",
+   "name": "Äußere Zwischenrippenmuskeln",
+   "latein": "Musculi intercostales externi",
+   "region": "Atmung",
+   "ursprung": "Unterrand der oberen Rippe",
+   "ansatz": "Oberrand der nächsttieferen Rippe",
+   "funktion": "Heben die Rippen beim Einatmen",
+   "nerv": "Nn. intercostales",
+   "schmerz": "Muskelkater oder Zerrung nach starkem Husten"
+  },
+  {
+   "id": "mu-innere-zwischenrippenmuskeln",
+   "name": "Innere Zwischenrippenmuskeln",
+   "latein": "Musculi intercostales interni",
+   "region": "Atmung",
+   "ursprung": "Oberrand der unteren Rippe",
+   "ansatz": "Unterrand der nächsthöheren Rippe",
+   "funktion": "Senken die Rippen beim kräftigen Ausatmen",
+   "nerv": "Nn. intercostales",
+   "schmerz": "Muskelkater oder Zerrung nach starkem Husten"
+  },
+  {
+   "id": "mu-querer-brustkorbmuskel",
+   "name": "Querer Brustkorbmuskel",
+   "latein": "Musculus transversus thoracis",
+   "region": "Atmung",
+   "ursprung": "Innenseite des unteren Brustbeins und Schwertfortsatzes",
+   "ansatz": "Innenseite der Rippenknorpel 2 bis 6",
+   "funktion": "Senkt die Rippen beim kräftigen Ausatmen",
+   "nerv": "Nn. intercostales",
+   "schmerz": null
+  },
+  {
+   "id": "mu-grosser-brustmuskel",
+   "name": "Großer Brustmuskel",
+   "latein": "Musculus pectoralis major",
+   "region": "Brust",
+   "ursprung": "Inneres Schlüsselbein, Brustbein, Rippenknorpel, Rektusscheide",
+   "ansatz": "Großhöckerleiste des Oberarmknochens (Crista tuberculi majoris)",
+   "funktion": "Führt den Arm an den Körper und dreht ihn einwärts",
+   "nerv": "Nn. pectorales medialis und lateralis",
+   "schmerz": "Zerrung oder Sehnenriss beim Bankdrücken"
+  },
+  {
+   "id": "mu-kleiner-brustmuskel",
+   "name": "Kleiner Brustmuskel",
+   "latein": "Musculus pectoralis minor",
+   "region": "Brust",
+   "ursprung": "Dritte bis fünfte Rippe",
+   "ansatz": "Rabenschnabelfortsatz des Schulterblatts (Processus coracoideus)",
+   "funktion": "Zieht das Schulterblatt nach vorne unten",
+   "nerv": "N. pectoralis medialis, oft auch N. pectoralis lateralis",
+   "schmerz": "Kann beim Thoracic-outlet-Syndrom zur Enge beitragen"
+  },
+  {
+   "id": "mu-vorderer-saegemuskel",
+   "name": "Vorderer Sägemuskel",
+   "latein": "Musculus serratus anterior",
+   "region": "Brust",
+   "ursprung": "Erste bis achte oder neunte Rippe",
+   "ansatz": "Innenrand des Schulterblatts, von vorne",
+   "funktion": "Hält das Schulterblatt am Brustkorb und dreht es beim Armheben",
+   "nerv": "N. thoracicus longus (C5–C7)",
+   "schmerz": "Abstehendes Schulterblatt bei Lähmung"
+  },
+  {
+   "id": "mu-gerader-bauchmuskel",
+   "name": "Gerader Bauchmuskel",
+   "latein": "Musculus rectus abdominis",
+   "region": "Bauch",
+   "ursprung": "Rippenknorpel 5 bis 7, Schwertfortsatz",
+   "ansatz": "Schambein und Schambeinfuge (manche Quellen nennen Ursprung und Ansatz umgekehrt)",
+   "funktion": "Beugt den Rumpf nach vorne und spannt die Bauchwand",
+   "nerv": "Untere Nn. intercostales und N. subcostalis (Th7–Th12)",
+   "schmerz": "Zerrung, Auseinanderweichen der Muskelbäuche in der Schwangerschaft (Rektusdiastase)"
+  },
+  {
+   "id": "mu-aeusserer-schraeger-bauchmuskel",
+   "name": "Äußerer schräger Bauchmuskel",
+   "latein": "Musculus obliquus externus abdominis",
+   "region": "Bauch",
+   "ursprung": "Außenfläche der 5. bis 12. Rippe",
+   "ansatz": "Linea alba, Schambeinhöcker, Beckenkamm",
+   "funktion": "Dreht den Rumpf zur Gegenseite und neigt ihn zur gleichen Seite",
+   "nerv": "Untere Nn. intercostales und N. subcostalis",
+   "schmerz": "Seitliche Bauchmuskelzerrung"
+  },
+  {
+   "id": "mu-innerer-schraeger-bauchmuskel",
+   "name": "Innerer schräger Bauchmuskel",
+   "latein": "Musculus obliquus internus abdominis",
+   "region": "Bauch",
+   "ursprung": "Lendenrückenfaszie, Beckenkamm, äußeres Leistenband",
+   "ansatz": "Untere drei Rippen, Linea alba",
+   "funktion": "Dreht und neigt den Rumpf zur gleichen Seite",
+   "nerv": "Untere Nn. intercostales, N. subcostalis, N. iliohypogastricus, N. ilioinguinalis",
+   "schmerz": "Seitliche Bauchmuskelzerrung"
+  },
+  {
+   "id": "mu-querer-bauchmuskel",
+   "name": "Querer Bauchmuskel",
+   "latein": "Musculus transversus abdominis",
+   "region": "Bauch",
+   "ursprung": "Rippenknorpel 7 bis 12, Lendenrückenfaszie, Beckenkamm, äußeres Leistenband",
+   "ansatz": "Linea alba, Schambein",
+   "funktion": "Spannt den Bauch wie ein Gürtel und stützt die Wirbelsäule",
+   "nerv": "Untere Nn. intercostales, N. subcostalis, N. iliohypogastricus, N. ilioinguinalis",
+   "schmerz": null
+  },
+  {
+   "id": "mu-schambein-enddarm-muskel",
+   "name": "Schambein-Enddarm-Muskel",
+   "latein": "Musculus puborectalis",
+   "region": "Beckenboden",
+   "ursprung": "Schambein nahe der Schambeinfuge",
+   "ansatz": "Schlinge hinter dem Enddarm, verbunden mit der Gegenseite",
+   "funktion": "Knickt den Enddarm ab und hält den Stuhl zurück",
+   "nerv": "Direkte Äste des Plexus sacralis (S3–S4), Anteile des N. pudendus",
+   "schmerz": "Beckenbodenschmerz oder Entleerungsstörung bei Verkrampfung"
+  },
+  {
+   "id": "mu-schambein-steissbein-muskel",
+   "name": "Schambein-Steißbein-Muskel",
+   "latein": "Musculus pubococcygeus",
+   "region": "Beckenboden",
+   "ursprung": "Hinterseite des Schambeins, vordere Faszie des inneren Hüftlochmuskels",
+   "ansatz": "Band zwischen After und Steißbein, Steißbein",
+   "funktion": "Trägt die Beckenorgane",
+   "nerv": "Direkte Äste des Plexus sacralis (S3–S4), Anteile des N. pudendus",
+   "schmerz": "Schwäche kann zu Harnverlust oder Senkung beitragen"
+  },
+  {
+   "id": "mu-darmbein-steissbein-muskel",
+   "name": "Darmbein-Steißbein-Muskel",
+   "latein": "Musculus iliococcygeus",
+   "region": "Beckenboden",
+   "ursprung": "Sehnenbogen an der Beckenwand, Sitzbeinstachel",
+   "ansatz": "Band zwischen After und Steißbein, Steißbein",
+   "funktion": "Trägt die Beckenorgane",
+   "nerv": "Direkte Äste des Plexus sacralis (S3–S4), Anteile des N. pudendus",
+   "schmerz": "Tiefer Beckenbodenschmerz"
+  },
+  {
+   "id": "mu-steissbeinmuskel",
+   "name": "Steißbeinmuskel",
+   "latein": "Musculus coccygeus (ischiococcygeus)",
+   "region": "Beckenboden",
+   "ursprung": "Sitzbeinstachel und Ligamentum sacrospinale",
+   "ansatz": "Seitenrand von unterem Kreuzbein und Steißbein",
+   "funktion": "Stützt den Beckenboden hinten",
+   "nerv": "Vordere Äste der Sakralnerven (etwa S3–S5, Angaben schwanken)",
+   "schmerz": "Schmerz am Steißbein"
+  },
+  {
+   "id": "mu-tiefer-querer-dammmuskel",
+   "name": "Tiefer querer Dammmuskel",
+   "latein": "Musculus transversus perinei profundus",
+   "region": "Beckenboden",
+   "ursprung": "Unterer Ast des Sitzbeins (und Schambeins)",
+   "ansatz": "Dammzentrum (Centrum perinei)",
+   "funktion": "Stützt den Damm und den Beckenausgang",
+   "nerv": "N. pudendus (S2–S4)",
+   "schmerz": null
+  },
+  {
+   "id": "mu-schwellkoerper-zwiebel-muskel",
+   "name": "Schwellkörper-Zwiebel-Muskel",
+   "latein": "Musculus bulbospongiosus",
+   "region": "Beckenboden",
+   "ursprung": "Dammzentrum, beim Mann auch Mittelnaht des Penis",
+   "ansatz": "Mann: Schwellkörper des Penis. Frau: Klitoris und Schambogen",
+   "funktion": "Mann: entleert die Harnröhre. Frau: verengt den Scheideneingang",
+   "nerv": "N. pudendus (S2–S4)",
+   "schmerz": "Schmerz am Scheideneingang bei Verkrampfung"
+  },
+  {
+   "id": "mu-sitzbein-schwellkoerper-muskel",
+   "name": "Sitzbein-Schwellkörper-Muskel",
+   "latein": "Musculus ischiocavernosus",
+   "region": "Beckenboden",
+   "ursprung": "Sitzbeinhöcker und Sitzbeinast",
+   "ansatz": "Schenkel des Schwellkörpers von Penis oder Klitoris",
+   "funktion": "Unterstützt die Erektion",
+   "nerv": "N. pudendus (S2–S4)",
+   "schmerz": null
+  },
+  {
+   "id": "mu-aeusserer-afterschliessmuskel",
+   "name": "Äußerer Afterschließmuskel",
+   "latein": "Musculus sphincter ani externus",
+   "region": "Beckenboden",
+   "ursprung": "Dammzentrum",
+   "ansatz": "Ringförmig um den Analkanal, Band zum Steißbein",
+   "funktion": "Verschließt den After willentlich",
+   "nerv": "N. pudendus (Nn. rectales inferiores)",
+   "schmerz": "Stuhlinkontinenz bei Schädigung"
+  },
+  {
+   "id": "mu-aeusserer-harnroehrenschliessmuskel",
+   "name": "Äußerer Harnröhrenschließmuskel",
+   "latein": "Musculus sphincter urethrae externus",
+   "region": "Beckenboden",
+   "ursprung": "Ringförmig um die Harnröhre, Bindegewebe des Dammes",
+   "ansatz": "Harnröhre",
+   "funktion": "Verschließt die Harnröhre willentlich",
+   "nerv": "N. pudendus (S2–S4)",
+   "schmerz": "Belastungsinkontinenz bei Schwäche"
+  },
+  {
+   "id": "mu-deltamuskel",
+   "name": "Deltamuskel",
+   "latein": "Musculus deltoideus",
+   "region": "Schulter",
+   "ursprung": "Äußeres Schlüsselbein, Acromion, Schulterblattgräte",
+   "ansatz": "Außenseite des Oberarmknochens (Tuberositas deltoidea)",
+   "funktion": "Hebt den Arm, hilft beim Vor- und Rückführen",
+   "nerv": "N. axillaris (C5–C6)",
+   "schmerz": "Schulterschmerz wird oft hier gespürt, auch wenn die Ursache tiefer liegt"
+  },
+  {
+   "id": "mu-obergraetenmuskel",
+   "name": "Obergrätenmuskel",
+   "latein": "Musculus supraspinatus",
+   "region": "Schulter (Rotatorenmanschette)",
+   "ursprung": "Grube oberhalb der Schulterblattgräte (Fossa supraspinata)",
+   "ansatz": "Großer Höcker des Oberarmknochens (Tuberculum majus)",
+   "funktion": "Leitet das seitliche Heben des Arms ein und zentriert den Oberarmkopf",
+   "nerv": "N. suprascapularis (C5–C6)",
+   "schmerz": "Am häufigsten betroffene Sehne bei Rotatorenmanschettenriss und Kalkschulter"
+  },
+  {
+   "id": "mu-untergraetenmuskel",
+   "name": "Untergrätenmuskel",
+   "latein": "Musculus infraspinatus",
+   "region": "Schulter (Rotatorenmanschette)",
+   "ursprung": "Grube unterhalb der Schulterblattgräte (Fossa infraspinata)",
+   "ansatz": "Großer Höcker des Oberarmknochens (Tuberculum majus)",
+   "funktion": "Dreht den Arm nach außen",
+   "nerv": "N. suprascapularis (C5–C6)",
+   "schmerz": "Schmerz bei Außendrehung, hintere Schulter"
+  },
+  {
+   "id": "mu-kleiner-rundmuskel",
+   "name": "Kleiner Rundmuskel",
+   "latein": "Musculus teres minor",
+   "region": "Schulter (Rotatorenmanschette)",
+   "ursprung": "Außenrand des Schulterblatts",
+   "ansatz": "Großer Höcker des Oberarmknochens, unterer Teil",
+   "funktion": "Dreht den Arm nach außen",
+   "nerv": "N. axillaris (C5–C6)",
+   "schmerz": "Seltener betroffen, Schmerz an der hinteren Schulter"
+  },
+  {
+   "id": "mu-unterschulterblattmuskel",
+   "name": "Unterschulterblattmuskel",
+   "latein": "Musculus subscapularis",
+   "region": "Schulter (Rotatorenmanschette)",
+   "ursprung": "Vorderfläche des Schulterblatts (Fossa subscapularis)",
+   "ansatz": "Kleiner Höcker des Oberarmknochens (Tuberculum minus)",
+   "funktion": "Dreht den Arm nach innen",
+   "nerv": "Nn. subscapulares (C5–C6)",
+   "schmerz": "Schmerz vorne an der Schulter, Schwäche beim Griff hinter den Rücken"
+  },
+  {
+   "id": "mu-grosser-rundmuskel",
+   "name": "Großer Rundmuskel",
+   "latein": "Musculus teres major",
+   "region": "Schulter",
+   "ursprung": "Unterer Winkel des Schulterblatts",
+   "ansatz": "Kleinhöckerleiste des Oberarmknochens (Crista tuberculi minoris)",
+   "funktion": "Zieht den Arm nach hinten innen und dreht ihn einwärts",
+   "nerv": "N. subscapularis inferior (C5–C6)",
+   "schmerz": null
+  },
+  {
+   "id": "mu-zweikoepfiger-armmuskel-bizeps",
+   "name": "Zweiköpfiger Armmuskel (Bizeps)",
+   "latein": "Musculus biceps brachii",
+   "region": "Oberarm",
+   "ursprung": "Langer Kopf: oberhalb der Schulterpfanne. Kurzer Kopf: Rabenschnabelfortsatz",
+   "ansatz": "Rauigkeit der Speiche (Tuberositas radii) und Sehnenplatte am Unterarm",
+   "funktion": "Beugt den Ellenbogen und dreht die Handfläche nach oben",
+   "nerv": "N. musculocutaneus",
+   "schmerz": "Reizung oder Riss der langen Bizepssehne"
+  },
+  {
+   "id": "mu-oberarmmuskel",
+   "name": "Oberarmmuskel",
+   "latein": "Musculus brachialis",
+   "region": "Oberarm",
+   "ursprung": "Vorderseite der unteren Hälfte des Oberarmknochens",
+   "ansatz": "Rauigkeit der Elle (Tuberositas ulnae)",
+   "funktion": "Kräftigster Beuger des Ellenbogens",
+   "nerv": "N. musculocutaneus, außen oft auch N. radialis",
+   "schmerz": null
+  },
+  {
+   "id": "mu-rabenschnabel-oberarm-muskel",
+   "name": "Rabenschnabel-Oberarm-Muskel",
+   "latein": "Musculus coracobrachialis",
+   "region": "Oberarm",
+   "ursprung": "Rabenschnabelfortsatz des Schulterblatts",
+   "ansatz": "Innenseite der Mitte des Oberarmknochens",
+   "funktion": "Führt den Arm nach vorne und an den Körper",
+   "nerv": "N. musculocutaneus",
+   "schmerz": null
+  },
+  {
+   "id": "mu-dreikoepfiger-armmuskel-trizeps",
+   "name": "Dreiköpfiger Armmuskel (Trizeps)",
+   "latein": "Musculus triceps brachii",
+   "region": "Oberarm",
+   "ursprung": "Langer Kopf: unterhalb der Schulterpfanne. Seitlicher und innerer Kopf: Rückseite des Oberarmknochens",
+   "ansatz": "Ellenbogenspitze (Olecranon)",
+   "funktion": "Streckt den Ellenbogen",
+   "nerv": "N. radialis",
+   "schmerz": "Sehnenreizung an der Ellenbogenspitze"
+  },
+  {
+   "id": "mu-ellenbogenhoeckermuskel",
+   "name": "Ellenbogenhöckermuskel",
+   "latein": "Musculus anconeus",
+   "region": "Unterarm",
+   "ursprung": "Äußerer Knochenvorsprung am Ellenbogen (Epicondylus lateralis)",
+   "ansatz": "Ellenbogenspitze und obere Rückseite der Elle",
+   "funktion": "Hilft beim Strecken und stabilisiert den Ellenbogen",
+   "nerv": "N. radialis",
+   "schmerz": null
+  },
+  {
+   "id": "mu-runder-einwaertsdreher",
+   "name": "Runder Einwärtsdreher",
+   "latein": "Musculus pronator teres",
+   "region": "Unterarm",
+   "ursprung": "Innerer Knochenvorsprung am Ellenbogen (Epicondylus medialis), Elle",
+   "ansatz": "Außenseite der Speiche in der Mitte",
+   "funktion": "Dreht die Handfläche nach unten",
+   "nerv": "N. medianus",
+   "schmerz": "Kann den N. medianus einengen (Pronator-teres-Syndrom)"
+  },
+  {
+   "id": "mu-speichenseitiger-handbeuger",
+   "name": "Speichenseitiger Handbeuger",
+   "latein": "Musculus flexor carpi radialis",
+   "region": "Unterarm",
+   "ursprung": "Epicondylus medialis",
+   "ansatz": "Basis des zweiten Mittelhandknochens (oft auch des dritten)",
+   "funktion": "Beugt das Handgelenk und kippt es zur Daumenseite",
+   "nerv": "N. medianus",
+   "schmerz": "Golferellenbogen"
+  },
+  {
+   "id": "mu-langer-hohlhandmuskel",
+   "name": "Langer Hohlhandmuskel",
+   "latein": "Musculus palmaris longus",
+   "region": "Unterarm",
+   "ursprung": "Epicondylus medialis",
+   "ansatz": "Sehnenplatte der Hohlhand (Palmaraponeurose)",
+   "funktion": "Spannt die Hohlhand und beugt das Handgelenk",
+   "nerv": "N. medianus",
+   "schmerz": "Fehlt bei manchen Menschen ohne Nachteil"
+  },
+  {
+   "id": "mu-ellenseitiger-handbeuger",
+   "name": "Ellenseitiger Handbeuger",
+   "latein": "Musculus flexor carpi ulnaris",
+   "region": "Unterarm",
+   "ursprung": "Epicondylus medialis und Ellenbogenspitze",
+   "ansatz": "Erbsenbein, weiter zu Hakenbein und fünftem Mittelhandknochen",
+   "funktion": "Beugt das Handgelenk und kippt es zur Kleinfingerseite",
+   "nerv": "N. ulnaris",
+   "schmerz": "Golferellenbogen, Enge des N. ulnaris am Ellenbogen"
+  },
+  {
+   "id": "mu-oberflaechlicher-fingerbeuger",
+   "name": "Oberflächlicher Fingerbeuger",
+   "latein": "Musculus flexor digitorum superficialis",
+   "region": "Unterarm",
+   "ursprung": "Epicondylus medialis, Elle, Speiche",
+   "ansatz": "Mittelglieder der Finger 2 bis 5",
+   "funktion": "Beugt die Mittelgelenke der Finger",
+   "nerv": "N. medianus",
+   "schmerz": "Schnellender Finger, Sehnenscheidenentzündung"
+  },
+  {
+   "id": "mu-tiefer-fingerbeuger",
+   "name": "Tiefer Fingerbeuger",
+   "latein": "Musculus flexor digitorum profundus",
+   "region": "Unterarm",
+   "ursprung": "Vorderseite der Elle und Zwischenknochenmembran",
+   "ansatz": "Endglieder der Finger 2 bis 5",
+   "funktion": "Beugt die Endgelenke der Finger",
+   "nerv": "N. interosseus anterior aus dem N. medianus (Finger 2 und 3), N. ulnaris (Finger 4 und 5)",
+   "schmerz": "Sehnenabriss am Endglied (Jersey-Finger)"
+  },
+  {
+   "id": "mu-langer-daumenbeuger",
+   "name": "Langer Daumenbeuger",
+   "latein": "Musculus flexor pollicis longus",
+   "region": "Unterarm",
+   "ursprung": "Vorderseite der Speiche und Zwischenknochenmembran",
+   "ansatz": "Endglied des Daumens",
+   "funktion": "Beugt das Daumenendgelenk",
+   "nerv": "N. interosseus anterior aus dem N. medianus",
+   "schmerz": "Schnellender Daumen"
+  },
+  {
+   "id": "mu-viereckiger-einwaertsdreher",
+   "name": "Viereckiger Einwärtsdreher",
+   "latein": "Musculus pronator quadratus",
+   "region": "Unterarm",
+   "ursprung": "Unteres Viertel der Elle, Vorderseite",
+   "ansatz": "Unteres Viertel der Speiche, Vorderseite",
+   "funktion": "Dreht die Handfläche nach unten",
+   "nerv": "N. interosseus anterior aus dem N. medianus",
+   "schmerz": null
+  },
+  {
+   "id": "mu-oberarm-speichen-muskel",
+   "name": "Oberarm-Speichen-Muskel",
+   "latein": "Musculus brachioradialis",
+   "region": "Unterarm",
+   "ursprung": "Außenkante des unteren Oberarmknochens",
+   "ansatz": "Griffelfortsatz der Speiche",
+   "funktion": "Beugt den Ellenbogen, vor allem mit dem Daumen nach oben",
+   "nerv": "N. radialis",
+   "schmerz": null
+  },
+  {
+   "id": "mu-langer-speichenseitiger-handstrecker",
+   "name": "Langer speichenseitiger Handstrecker",
+   "latein": "Musculus extensor carpi radialis longus",
+   "region": "Unterarm",
+   "ursprung": "Außenkante des unteren Oberarmknochens über dem Epicondylus lateralis",
+   "ansatz": "Basis des zweiten Mittelhandknochens",
+   "funktion": "Streckt das Handgelenk und kippt es zur Daumenseite",
+   "nerv": "N. radialis",
+   "schmerz": "Tennisellenbogen"
+  },
+  {
+   "id": "mu-kurzer-speichenseitiger-handstrecker",
+   "name": "Kurzer speichenseitiger Handstrecker",
+   "latein": "Musculus extensor carpi radialis brevis",
+   "region": "Unterarm",
+   "ursprung": "Epicondylus lateralis",
+   "ansatz": "Basis des dritten Mittelhandknochens",
+   "funktion": "Streckt das Handgelenk",
+   "nerv": "N. radialis, meist tiefer Ast (Verlauf variabel)",
+   "schmerz": "Hauptbeteiligter beim Tennisellenbogen"
+  },
+  {
+   "id": "mu-fingerstrecker",
+   "name": "Fingerstrecker",
+   "latein": "Musculus extensor digitorum",
+   "region": "Unterarm",
+   "ursprung": "Epicondylus lateralis",
+   "ansatz": "Streckseite der Finger 2 bis 5 (Mittel- und Endglieder)",
+   "funktion": "Streckt die Finger und das Handgelenk",
+   "nerv": "N. interosseus posterior aus dem N. radialis",
+   "schmerz": "Tennisellenbogen"
+  },
+  {
+   "id": "mu-kleinfingerstrecker",
+   "name": "Kleinfingerstrecker",
+   "latein": "Musculus extensor digiti minimi",
+   "region": "Unterarm",
+   "ursprung": "Epicondylus lateralis",
+   "ansatz": "Streckseite des Kleinfingers",
+   "funktion": "Streckt den kleinen Finger",
+   "nerv": "N. interosseus posterior aus dem N. radialis",
+   "schmerz": null
+  },
+  {
+   "id": "mu-ellenseitiger-handstrecker",
+   "name": "Ellenseitiger Handstrecker",
+   "latein": "Musculus extensor carpi ulnaris",
+   "region": "Unterarm",
+   "ursprung": "Epicondylus lateralis und Elle",
+   "ansatz": "Basis des fünften Mittelhandknochens",
+   "funktion": "Streckt das Handgelenk und kippt es zur Kleinfingerseite",
+   "nerv": "N. interosseus posterior aus dem N. radialis",
+   "schmerz": "Sehnenschmerz an der Kleinfingerseite des Handgelenks"
+  },
+  {
+   "id": "mu-auswaertsdreher",
+   "name": "Auswärtsdreher",
+   "latein": "Musculus supinator",
+   "region": "Unterarm",
+   "ursprung": "Epicondylus lateralis und obere Elle",
+   "ansatz": "Oberes Drittel der Speiche",
+   "funktion": "Dreht die Handfläche nach oben",
+   "nerv": "Tiefer Ast des N. radialis",
+   "schmerz": "Engstelle für den tiefen Ast des N. radialis (Supinatortunnel)"
+  },
+  {
+   "id": "mu-langer-daumenabspreizer",
+   "name": "Langer Daumenabspreizer",
+   "latein": "Musculus abductor pollicis longus",
+   "region": "Unterarm",
+   "ursprung": "Rückseite von Elle, Speiche und Zwischenknochenmembran",
+   "ansatz": "Basis des ersten Mittelhandknochens",
+   "funktion": "Spreizt den Daumen ab",
+   "nerv": "N. interosseus posterior aus dem N. radialis",
+   "schmerz": "Sehnenscheidenreizung am Daumen (de Quervain)"
+  },
+  {
+   "id": "mu-kurzer-daumenstrecker",
+   "name": "Kurzer Daumenstrecker",
+   "latein": "Musculus extensor pollicis brevis",
+   "region": "Unterarm",
+   "ursprung": "Rückseite der Speiche und Zwischenknochenmembran",
+   "ansatz": "Grundglied des Daumens",
+   "funktion": "Streckt das Daumengrundgelenk",
+   "nerv": "N. interosseus posterior aus dem N. radialis",
+   "schmerz": "Sehnenscheidenreizung am Daumen (de Quervain)"
+  },
+  {
+   "id": "mu-langer-daumenstrecker",
+   "name": "Langer Daumenstrecker",
+   "latein": "Musculus extensor pollicis longus",
+   "region": "Unterarm",
+   "ursprung": "Rückseite der Elle und Zwischenknochenmembran",
+   "ansatz": "Endglied des Daumens",
+   "funktion": "Streckt das Daumenendgelenk",
+   "nerv": "N. interosseus posterior aus dem N. radialis",
+   "schmerz": "Sehnenriss, manchmal nach Speichenbruch"
+  },
+  {
+   "id": "mu-zeigefingerstrecker",
+   "name": "Zeigefingerstrecker",
+   "latein": "Musculus extensor indicis",
+   "region": "Unterarm",
+   "ursprung": "Untere Rückseite der Elle und Zwischenknochenmembran",
+   "ansatz": "Streckseite des Zeigefingers",
+   "funktion": "Streckt den Zeigefinger unabhängig von den anderen",
+   "nerv": "N. interosseus posterior aus dem N. radialis",
+   "schmerz": null
+  },
+  {
+   "id": "mu-kurzer-daumenabspreizer",
+   "name": "Kurzer Daumenabspreizer",
+   "latein": "Musculus abductor pollicis brevis",
+   "region": "Hand",
+   "ursprung": "Halteband der Beuger (Retinaculum flexorum), Kahnbein, großes Vieleckbein",
+   "ansatz": "Grundglied des Daumens, Außenseite",
+   "funktion": "Spreizt den Daumen von der Handfläche ab",
+   "nerv": "N. medianus",
+   "schmerz": "Muskelschwund am Daumenballen bei Karpaltunnelsyndrom"
+  },
+  {
+   "id": "mu-kurzer-daumenbeuger",
+   "name": "Kurzer Daumenbeuger",
+   "latein": "Musculus flexor pollicis brevis",
+   "region": "Hand",
+   "ursprung": "Retinaculum flexorum, großes Vieleckbein, tiefer Kopf weiter in der Handwurzel",
+   "ansatz": "Grundglied des Daumens",
+   "funktion": "Beugt das Daumengrundgelenk",
+   "nerv": "Oberflächlicher Kopf N. medianus, tiefer Kopf N. ulnaris",
+   "schmerz": null
+  },
+  {
+   "id": "mu-daumengegensteller",
+   "name": "Daumengegensteller",
+   "latein": "Musculus opponens pollicis",
+   "region": "Hand",
+   "ursprung": "Retinaculum flexorum und großes Vieleckbein",
+   "ansatz": "Außenrand des ersten Mittelhandknochens",
+   "funktion": "Stellt den Daumen den Fingern gegenüber",
+   "nerv": "N. medianus",
+   "schmerz": "Schwäche beim Greifen bei Karpaltunnelsyndrom"
+  },
+  {
+   "id": "mu-daumenanzieher",
+   "name": "Daumenanzieher",
+   "latein": "Musculus adductor pollicis",
+   "region": "Hand",
+   "ursprung": "Kopfbein, zweiter und dritter Mittelhandknochen",
+   "ansatz": "Grundglied des Daumens, Innenseite",
+   "funktion": "Zieht den Daumen an die Hand",
+   "nerv": "N. ulnaris, tiefer Ast",
+   "schmerz": "Schwacher Schlüsselgriff bei Schaden des N. ulnaris (Froment-Zeichen)"
+  },
+  {
+   "id": "mu-kleinfingerabspreizer-hand",
+   "name": "Kleinfingerabspreizer (Hand)",
+   "latein": "Musculus abductor digiti minimi manus",
+   "region": "Hand",
+   "ursprung": "Erbsenbein",
+   "ansatz": "Grundglied des Kleinfingers, Außenkante der Hand",
+   "funktion": "Spreizt den kleinen Finger ab",
+   "nerv": "N. ulnaris, tiefer Ast",
+   "schmerz": null
+  },
+  {
+   "id": "mu-kurzer-kleinfingerbeuger-hand",
+   "name": "Kurzer Kleinfingerbeuger (Hand)",
+   "latein": "Musculus flexor digiti minimi brevis manus",
+   "region": "Hand",
+   "ursprung": "Haken des Hakenbeins und Retinaculum flexorum",
+   "ansatz": "Grundglied des Kleinfingers",
+   "funktion": "Beugt das Grundgelenk des kleinen Fingers",
+   "nerv": "N. ulnaris, tiefer Ast",
+   "schmerz": null
+  },
+  {
+   "id": "mu-kleinfingergegensteller",
+   "name": "Kleinfingergegensteller",
+   "latein": "Musculus opponens digiti minimi",
+   "region": "Hand",
+   "ursprung": "Haken des Hakenbeins und Retinaculum flexorum",
+   "ansatz": "Außenkante des fünften Mittelhandknochens",
+   "funktion": "Bringt den kleinen Finger zum Daumen hin",
+   "nerv": "N. ulnaris, tiefer Ast",
+   "schmerz": null
+  },
+  {
+   "id": "mu-wurmmuskeln-hand",
+   "name": "Wurmmuskeln (Hand)",
+   "latein": "Musculi lumbricales manus",
+   "region": "Hand",
+   "ursprung": "Sehnen des tiefen Fingerbeugers",
+   "ansatz": "Streckhaube der Finger 2 bis 5, Daumenseite",
+   "funktion": "Beugen die Grundgelenke und strecken die übrigen Fingergelenke",
+   "nerv": "Finger 2 und 3: N. medianus. Finger 4 und 5: N. ulnaris",
+   "schmerz": null
+  },
+  {
+   "id": "mu-hohlhandseitige-zwischenknochenmuskeln",
+   "name": "Hohlhandseitige Zwischenknochenmuskeln",
+   "latein": "Musculi interossei palmares",
+   "region": "Hand",
+   "ursprung": "Mittelhandknochen 2, 4 und 5",
+   "ansatz": "Grundglieder und Streckhaube der Finger 2, 4 und 5",
+   "funktion": "Führen die Finger zur Mitte hin zusammen",
+   "nerv": "N. ulnaris, tiefer Ast",
+   "schmerz": null
+  },
+  {
+   "id": "mu-handrueckenseitige-zwischenknochenmuskeln",
+   "name": "Handrückenseitige Zwischenknochenmuskeln",
+   "latein": "Musculi interossei dorsales manus",
+   "region": "Hand",
+   "ursprung": "Einander zugewandte Seiten der Mittelhandknochen 1 bis 5",
+   "ansatz": "Grundglieder und Streckhaube der Finger 2 bis 4",
+   "funktion": "Spreizen die Finger",
+   "nerv": "N. ulnaris, tiefer Ast",
+   "schmerz": "Muskelschwund zwischen den Mittelhandknochen bei Schaden des N. ulnaris"
+  },
+  {
+   "id": "mu-grosser-lendenmuskel",
+   "name": "Großer Lendenmuskel",
+   "latein": "Musculus psoas major",
+   "region": "Hüfte",
+   "ursprung": "Wirbelkörper und Bandscheiben vom 12. Brust- bis 4. oder 5. Lendenwirbel, Querfortsätze der Lendenwirbel",
+   "ansatz": "Kleiner Rollhügel des Oberschenkelknochens (Trochanter minor)",
+   "funktion": "Beugt die Hüfte kräftig",
+   "nerv": "Direkte Äste des Plexus lumbalis (L1–L3)",
+   "schmerz": "Leistenschmerz, schnappende Hüfte"
+  },
+  {
+   "id": "mu-darmbeinmuskel",
+   "name": "Darmbeinmuskel",
+   "latein": "Musculus iliacus",
+   "region": "Hüfte",
+   "ursprung": "Innenfläche der Darmbeinschaufel (Fossa iliaca)",
+   "ansatz": "Kleiner Rollhügel des Oberschenkelknochens",
+   "funktion": "Beugt die Hüfte",
+   "nerv": "N. femoralis (L2–L4)",
+   "schmerz": "Leistenschmerz"
+  },
+  {
+   "id": "mu-grosser-gesaessmuskel",
+   "name": "Großer Gesäßmuskel",
+   "latein": "Musculus gluteus maximus",
+   "region": "Hüfte",
+   "ursprung": "Rückseite von Darmbein, Kreuzbein und Steißbein, Ligamentum sacrotuberale",
+   "ansatz": "Tractus iliotibialis und Rückseite des Oberschenkelknochens (Tuberositas glutea)",
+   "funktion": "Streckt die Hüfte, wichtig beim Treppensteigen und Aufstehen",
+   "nerv": "N. gluteus inferior (L5–S2)",
+   "schmerz": "Gesäßschmerz"
+  },
+  {
+   "id": "mu-mittlerer-gesaessmuskel",
+   "name": "Mittlerer Gesäßmuskel",
+   "latein": "Musculus gluteus medius",
+   "region": "Hüfte",
+   "ursprung": "Außenfläche der Darmbeinschaufel",
+   "ansatz": "Großer Rollhügel des Oberschenkelknochens (Trochanter major)",
+   "funktion": "Hält das Becken beim Gehen gerade und spreizt das Bein ab",
+   "nerv": "N. gluteus superior (L4–S1)",
+   "schmerz": "Schmerz an der Außenseite der Hüfte"
+  },
+  {
+   "id": "mu-kleiner-gesaessmuskel",
+   "name": "Kleiner Gesäßmuskel",
+   "latein": "Musculus gluteus minimus",
+   "region": "Hüfte",
+   "ursprung": "Außenfläche der Darmbeinschaufel, tiefer gelegen",
+   "ansatz": "Großer Rollhügel, Vorderseite",
+   "funktion": "Hält das Becken gerade und spreizt das Bein ab",
+   "nerv": "N. gluteus superior (L4–S1)",
+   "schmerz": "Schmerz an der Außenseite der Hüfte"
+  },
+  {
+   "id": "mu-schenkelbindenspanner",
+   "name": "Schenkelbindenspanner",
+   "latein": "Musculus tensor fasciae latae",
+   "region": "Hüfte",
+   "ursprung": "Vorderer oberer Darmbeinstachel und Beckenkamm",
+   "ansatz": "Über den Tractus iliotibialis am äußeren Schienbein",
+   "funktion": "Beugt die Hüfte, spreizt das Bein ab und spannt die Oberschenkelfaszie",
+   "nerv": "N. gluteus superior (L4–S1)",
+   "schmerz": "Schmerz außen an Hüfte oder Oberschenkel"
+  },
+  {
+   "id": "mu-birnenfoermiger-muskel",
+   "name": "Birnenförmiger Muskel",
+   "latein": "Musculus piriformis",
+   "region": "Hüfte",
+   "ursprung": "Vorderfläche des Kreuzbeins",
+   "ansatz": "Spitze des großen Rollhügels",
+   "funktion": "Dreht das Bein nach außen, spreizt es bei gebeugter Hüfte ab",
+   "nerv": "N. musculi piriformis bzw. Äste des Plexus sacralis (S1–S2)",
+   "schmerz": "Gesäßschmerz mit Ausstrahlung (Piriformis-Syndrom)"
+  },
+  {
+   "id": "mu-innerer-hueftlochmuskel",
+   "name": "Innerer Hüftlochmuskel",
+   "latein": "Musculus obturatorius internus",
+   "region": "Hüfte",
+   "ursprung": "Innenseite der Membran über dem Hüftloch und angrenzende Knochen",
+   "ansatz": "Großer Rollhügel, Innenseite",
+   "funktion": "Dreht das Bein nach außen",
+   "nerv": "N. musculi obturatorii interni (L5–S2)",
+   "schmerz": "Tiefer Gesäß- oder Beckenschmerz"
+  },
+  {
+   "id": "mu-aeusserer-hueftlochmuskel",
+   "name": "Äußerer Hüftlochmuskel",
+   "latein": "Musculus obturatorius externus",
+   "region": "Hüfte",
+   "ursprung": "Außenseite der Membran über dem Hüftloch und angrenzende Knochen",
+   "ansatz": "Grube am großen Rollhügel (Fossa trochanterica)",
+   "funktion": "Dreht das Bein nach außen",
+   "nerv": "N. obturatorius",
+   "schmerz": null
+  },
+  {
+   "id": "mu-zwillingsmuskeln",
+   "name": "Zwillingsmuskeln",
+   "latein": "Musculi gemelli superior et inferior",
+   "region": "Hüfte",
+   "ursprung": "Oberer: Sitzbeinstachel. Unterer: Sitzbeinhöcker",
+   "ansatz": "Großer Rollhügel, zusammen mit dem inneren Hüftlochmuskel",
+   "funktion": "Drehen das Bein nach außen",
+   "nerv": "Oberer: N. musculi obturatorii interni. Unterer: N. musculi quadrati femoris",
+   "schmerz": null
+  },
+  {
+   "id": "mu-quadratischer-schenkelmuskel",
+   "name": "Quadratischer Schenkelmuskel",
+   "latein": "Musculus quadratus femoris",
+   "region": "Hüfte",
+   "ursprung": "Außenrand des Sitzbeinhöckers",
+   "ansatz": "Knochenleiste zwischen den Rollhügeln (Crista intertrochanterica)",
+   "funktion": "Dreht das Bein nach außen",
+   "nerv": "N. musculi quadrati femoris (L4–S1)",
+   "schmerz": "Tiefer Schmerz bei Enge zwischen Sitzbein und Oberschenkelknochen"
+  },
+  {
+   "id": "mu-schneidermuskel",
+   "name": "Schneidermuskel",
+   "latein": "Musculus sartorius",
+   "region": "Oberschenkel",
+   "ursprung": "Vorderer oberer Darmbeinstachel (Spina iliaca anterior superior)",
+   "ansatz": "Innenseite des oberen Schienbeins (Pes anserinus)",
+   "funktion": "Beugt Hüfte und Knie, wie im Schneidersitz",
+   "nerv": "N. femoralis",
+   "schmerz": "Schmerz am Pes anserinus innen unter dem Knie"
+  },
+  {
+   "id": "mu-gerader-schenkelmuskel",
+   "name": "Gerader Schenkelmuskel",
+   "latein": "Musculus rectus femoris",
+   "region": "Oberschenkel",
+   "ursprung": "Vorderer unterer Darmbeinstachel und Oberrand der Hüftpfanne",
+   "ansatz": "Über Kniescheibe und Kniescheibensehne am Schienbein (Tuberositas tibiae)",
+   "funktion": "Streckt das Knie und beugt die Hüfte",
+   "nerv": "N. femoralis",
+   "schmerz": "Muskelzerrung beim Sprint oder Schuss"
+  },
+  {
+   "id": "mu-aeusserer-schenkelmuskel",
+   "name": "Äußerer Schenkelmuskel",
+   "latein": "Musculus vastus lateralis",
+   "region": "Oberschenkel",
+   "ursprung": "Großer Rollhügel und Rückseite des Oberschenkelknochens (Linea aspera, äußere Lippe)",
+   "ansatz": "Über Kniescheibe und Kniescheibensehne am Schienbein",
+   "funktion": "Streckt das Knie",
+   "nerv": "N. femoralis",
+   "schmerz": "Schmerz vorne außen am Knie"
+  },
+  {
+   "id": "mu-innerer-schenkelmuskel",
+   "name": "Innerer Schenkelmuskel",
+   "latein": "Musculus vastus medialis",
+   "region": "Oberschenkel",
+   "ursprung": "Rückseite des Oberschenkelknochens (Linea aspera, innere Lippe)",
+   "ansatz": "Über Kniescheibe und Kniescheibensehne am Schienbein",
+   "funktion": "Streckt das Knie und führt die Kniescheibe",
+   "nerv": "N. femoralis",
+   "schmerz": "Wird nach Knieverletzungen oft rasch dünner"
+  },
+  {
+   "id": "mu-mittlerer-schenkelmuskel",
+   "name": "Mittlerer Schenkelmuskel",
+   "latein": "Musculus vastus intermedius",
+   "region": "Oberschenkel",
+   "ursprung": "Vorderseite des Oberschenkelknochens",
+   "ansatz": "Über Kniescheibe und Kniescheibensehne am Schienbein",
+   "funktion": "Streckt das Knie",
+   "nerv": "N. femoralis",
+   "schmerz": null
+  },
+  {
+   "id": "mu-kammmuskel",
+   "name": "Kammmuskel",
+   "latein": "Musculus pectineus",
+   "region": "Oberschenkel",
+   "ursprung": "Schambeinkamm (Pecten ossis pubis)",
+   "ansatz": "Rückseite des Oberschenkelknochens oben (Linea pectinea)",
+   "funktion": "Führt das Bein heran und beugt die Hüfte",
+   "nerv": "N. femoralis, oft auch N. obturatorius",
+   "schmerz": "Leistenzerrung"
+  },
+  {
+   "id": "mu-langer-schenkelanzieher",
+   "name": "Langer Schenkelanzieher",
+   "latein": "Musculus adductor longus",
+   "region": "Oberschenkel",
+   "ursprung": "Schambein unterhalb des Schambeinhöckers",
+   "ansatz": "Mitte der Linea aspera am Oberschenkelknochen",
+   "funktion": "Zieht das Bein zur Mitte",
+   "nerv": "N. obturatorius",
+   "schmerz": "Häufigster Ort der Leistenzerrung bei Fußballern"
+  },
+  {
+   "id": "mu-kurzer-schenkelanzieher",
+   "name": "Kurzer Schenkelanzieher",
+   "latein": "Musculus adductor brevis",
+   "region": "Oberschenkel",
+   "ursprung": "Unterer Schambeinast",
+   "ansatz": "Oberer Teil der Linea aspera",
+   "funktion": "Zieht das Bein zur Mitte",
+   "nerv": "N. obturatorius",
+   "schmerz": "Leistenzerrung"
+  },
+  {
+   "id": "mu-grosser-schenkelanzieher",
+   "name": "Großer Schenkelanzieher",
+   "latein": "Musculus adductor magnus",
+   "region": "Oberschenkel",
+   "ursprung": "Unterer Schambeinast, Sitzbeinast und Sitzbeinhöcker",
+   "ansatz": "Linea aspera und innerer Höcker am unteren Oberschenkelknochen (Tuberculum adductorium)",
+   "funktion": "Zieht das Bein zur Mitte, hinterer Teil streckt die Hüfte",
+   "nerv": "N. obturatorius, hinterer Teil Tibialisanteil des N. ischiadicus",
+   "schmerz": "Leistenzerrung"
+  },
+  {
+   "id": "mu-schlanker-muskel",
+   "name": "Schlanker Muskel",
+   "latein": "Musculus gracilis",
+   "region": "Oberschenkel",
+   "ursprung": "Unterer Schambeinast neben der Schambeinfuge",
+   "ansatz": "Innenseite des oberen Schienbeins (Pes anserinus)",
+   "funktion": "Zieht das Bein zur Mitte und beugt das Knie",
+   "nerv": "N. obturatorius",
+   "schmerz": "Schmerz am Pes anserinus"
+  },
+  {
+   "id": "mu-zweikoepfiger-schenkelmuskel",
+   "name": "Zweiköpfiger Schenkelmuskel",
+   "latein": "Musculus biceps femoris",
+   "region": "Oberschenkel",
+   "ursprung": "Langer Kopf: Sitzbeinhöcker. Kurzer Kopf: Linea aspera",
+   "ansatz": "Wadenbeinköpfchen",
+   "funktion": "Beugt das Knie und dreht den Unterschenkel nach außen, langer Kopf streckt die Hüfte",
+   "nerv": "Langer Kopf: Tibialisanteil, kurzer Kopf: Fibularisanteil des N. ischiadicus",
+   "schmerz": "Häufigste Zerrung der hinteren Oberschenkelmuskeln beim Sprint"
+  },
+  {
+   "id": "mu-halbsehnenmuskel",
+   "name": "Halbsehnenmuskel",
+   "latein": "Musculus semitendinosus",
+   "region": "Oberschenkel",
+   "ursprung": "Sitzbeinhöcker",
+   "ansatz": "Innenseite des oberen Schienbeins (Pes anserinus)",
+   "funktion": "Beugt das Knie, streckt die Hüfte",
+   "nerv": "N. ischiadicus, Tibialisanteil",
+   "schmerz": "Zerrung hinten am Oberschenkel, Sehnenreizung am Pes anserinus"
+  },
+  {
+   "id": "mu-halbmembranoeser-muskel",
+   "name": "Halbmembranöser Muskel",
+   "latein": "Musculus semimembranosus",
+   "region": "Oberschenkel",
+   "ursprung": "Sitzbeinhöcker",
+   "ansatz": "Innerer Schienbeinkopf, Rückseite",
+   "funktion": "Beugt das Knie, streckt die Hüfte",
+   "nerv": "N. ischiadicus, Tibialisanteil",
+   "schmerz": "Zerrung hinten am Oberschenkel"
+  },
+  {
+   "id": "mu-vorderer-schienbeinmuskel",
+   "name": "Vorderer Schienbeinmuskel",
+   "latein": "Musculus tibialis anterior",
+   "region": "Unterschenkel",
+   "ursprung": "Außenfläche des Schienbeins, Zwischenknochenmembran",
+   "ansatz": "Inneres Keilbein und Basis des ersten Mittelfußknochens",
+   "funktion": "Hebt den Fuß und den inneren Fußrand",
+   "nerv": "N. fibularis profundus",
+   "schmerz": "Schmerz vorne außen am Schienbein bei Überlastung"
+  },
+  {
+   "id": "mu-langer-grosszehenstrecker",
+   "name": "Langer Großzehenstrecker",
+   "latein": "Musculus extensor hallucis longus",
+   "region": "Unterschenkel",
+   "ursprung": "Mitte des Wadenbeins und Zwischenknochenmembran",
+   "ansatz": "Endglied der Großzehe",
+   "funktion": "Streckt die Großzehe und hebt den Fuß",
+   "nerv": "N. fibularis profundus",
+   "schmerz": "Schwäche ist ein typisches Zeichen bei Reizung der Nervenwurzel L5"
+  },
+  {
+   "id": "mu-langer-zehenstrecker",
+   "name": "Langer Zehenstrecker",
+   "latein": "Musculus extensor digitorum longus",
+   "region": "Unterschenkel",
+   "ursprung": "Äußerer Schienbeinkopf, Vorderkante des Wadenbeins",
+   "ansatz": "Mittel- und Endglieder der Zehen 2 bis 5",
+   "funktion": "Streckt die Zehen und hebt den Fuß",
+   "nerv": "N. fibularis profundus",
+   "schmerz": "Sehnenreizung am Fußrücken durch enge Schuhe"
+  },
+  {
+   "id": "mu-langer-wadenbeinmuskel",
+   "name": "Langer Wadenbeinmuskel",
+   "latein": "Musculus fibularis longus",
+   "region": "Unterschenkel",
+   "ursprung": "Wadenbeinköpfchen und oberes Wadenbein",
+   "ansatz": "Unterseite von innerem Keilbein und erstem Mittelfußknochen",
+   "funktion": "Hebt den äußeren Fußrand, senkt den Fuß, stützt das Quergewölbe",
+   "nerv": "N. fibularis superficialis",
+   "schmerz": "Schmerz hinter dem Außenknöchel"
+  },
+  {
+   "id": "mu-kurzer-wadenbeinmuskel",
+   "name": "Kurzer Wadenbeinmuskel",
+   "latein": "Musculus fibularis brevis",
+   "region": "Unterschenkel",
+   "ursprung": "Untere zwei Drittel des Wadenbeins",
+   "ansatz": "Basis des fünften Mittelfußknochens",
+   "funktion": "Hebt den äußeren Fußrand und schützt vor dem Umknicken",
+   "nerv": "N. fibularis superficialis",
+   "schmerz": "Schmerz am äußeren Fußrand nach Umknicken"
+  },
+  {
+   "id": "mu-zwillingswadenmuskel",
+   "name": "Zwillingswadenmuskel",
+   "latein": "Musculus gastrocnemius",
+   "region": "Unterschenkel",
+   "ursprung": "Rückseite der beiden Gelenkknorren des Oberschenkelknochens",
+   "ansatz": "Über die Achillessehne am Fersenbein",
+   "funktion": "Hebt die Ferse und beugt das Knie",
+   "nerv": "N. tibialis",
+   "schmerz": "Wadenkrampf, Muskelfaserriss (Tennis leg)"
+  },
+  {
+   "id": "mu-schollenmuskel",
+   "name": "Schollenmuskel",
+   "latein": "Musculus soleus",
+   "region": "Unterschenkel",
+   "ursprung": "Wadenbeinköpfchen, Rückseite von Wadenbein und Schienbein (Linea musculi solei)",
+   "ansatz": "Über die Achillessehne am Fersenbein",
+   "funktion": "Hebt die Ferse, hält beim Stehen das Gleichgewicht",
+   "nerv": "N. tibialis",
+   "schmerz": "Tiefer Wadenschmerz bei Läufern"
+  },
+  {
+   "id": "mu-sohlenspanner",
+   "name": "Sohlenspanner",
+   "latein": "Musculus plantaris",
+   "region": "Unterschenkel",
+   "ursprung": "Oberhalb des äußeren Gelenkknorrens am Oberschenkelknochen",
+   "ansatz": "Mit langer dünner Sehne an Achillessehne oder Fersenbein",
+   "funktion": "Schwacher Helfer der Wadenmuskeln",
+   "nerv": "N. tibialis",
+   "schmerz": null
+  },
+  {
+   "id": "mu-kniekehlenmuskel",
+   "name": "Kniekehlenmuskel",
+   "latein": "Musculus popliteus",
+   "region": "Unterschenkel",
+   "ursprung": "Äußerer Gelenkknorren des Oberschenkelknochens",
+   "ansatz": "Rückseite des oberen Schienbeins",
+   "funktion": "Löst die Endstreckung des Knies",
+   "nerv": "N. tibialis",
+   "schmerz": "Schmerz außen hinten am Knie"
+  },
+  {
+   "id": "mu-hinterer-schienbeinmuskel",
+   "name": "Hinterer Schienbeinmuskel",
+   "latein": "Musculus tibialis posterior",
+   "region": "Unterschenkel",
+   "ursprung": "Rückseite von Schienbein, Wadenbein und Zwischenknochenmembran",
+   "ansatz": "Kahnbein, Keilbeine, Mittelfußknochen 2 bis 4 (Fußsohle)",
+   "funktion": "Senkt den Fuß, hebt den inneren Fußrand, trägt das Längsgewölbe",
+   "nerv": "N. tibialis",
+   "schmerz": "Schmerz hinter dem Innenknöchel, erworbener Plattfuß"
+  },
+  {
+   "id": "mu-langer-zehenbeuger",
+   "name": "Langer Zehenbeuger",
+   "latein": "Musculus flexor digitorum longus",
+   "region": "Unterschenkel",
+   "ursprung": "Rückseite des Schienbeins",
+   "ansatz": "Endglieder der Zehen 2 bis 5",
+   "funktion": "Beugt die Zehen",
+   "nerv": "N. tibialis",
+   "schmerz": "Schmerz an der Innenkante des Schienbeins"
+  },
+  {
+   "id": "mu-langer-grosszehenbeuger",
+   "name": "Langer Großzehenbeuger",
+   "latein": "Musculus flexor hallucis longus",
+   "region": "Unterschenkel",
+   "ursprung": "Untere zwei Drittel der Wadenbeinrückseite",
+   "ansatz": "Endglied der Großzehe",
+   "funktion": "Beugt die Großzehe, wichtig beim Abstoßen",
+   "nerv": "N. tibialis",
+   "schmerz": "Schmerz hinter dem Innenknöchel, etwa bei Tänzern"
+  },
+  {
+   "id": "mu-grosszehenabspreizer",
+   "name": "Großzehenabspreizer",
+   "latein": "Musculus abductor hallucis",
+   "region": "Fuß",
+   "ursprung": "Fersenbeinhöcker, innere Seite",
+   "ansatz": "Grundglied der Großzehe, Innenseite",
+   "funktion": "Spreizt die Großzehe ab und stützt das Längsgewölbe",
+   "nerv": "N. plantaris medialis",
+   "schmerz": "Oft geschwächt bei Hallux valgus"
+  },
+  {
+   "id": "mu-kurzer-zehenbeuger",
+   "name": "Kurzer Zehenbeuger",
+   "latein": "Musculus flexor digitorum brevis",
+   "region": "Fuß",
+   "ursprung": "Fersenbeinhöcker und Plantarfaszie",
+   "ansatz": "Mittelglieder der Zehen 2 bis 5",
+   "funktion": "Beugt die Zehen",
+   "nerv": "N. plantaris medialis",
+   "schmerz": null
+  },
+  {
+   "id": "mu-kleinzehenabspreizer",
+   "name": "Kleinzehenabspreizer",
+   "latein": "Musculus abductor digiti minimi pedis",
+   "region": "Fuß",
+   "ursprung": "Fersenbeinhöcker",
+   "ansatz": "Grundglied der kleinen Zehe, Außenseite",
+   "funktion": "Spreizt die kleine Zehe ab",
+   "nerv": "N. plantaris lateralis",
+   "schmerz": null
+  },
+  {
+   "id": "mu-quadratischer-sohlenmuskel",
+   "name": "Quadratischer Sohlenmuskel",
+   "latein": "Musculus quadratus plantae",
+   "region": "Fuß",
+   "ursprung": "Unterseite des Fersenbeins",
+   "ansatz": "Sehne des langen Zehenbeugers",
+   "funktion": "Unterstützt den langen Zehenbeuger",
+   "nerv": "N. plantaris lateralis",
+   "schmerz": null
+  },
+  {
+   "id": "mu-wurmmuskeln-fuss",
+   "name": "Wurmmuskeln (Fuß)",
+   "latein": "Musculi lumbricales pedis",
+   "region": "Fuß",
+   "ursprung": "Sehnen des langen Zehenbeugers",
+   "ansatz": "Grundglieder und Streckhaube der Zehen 2 bis 5, Innenseite",
+   "funktion": "Beugen die Grundgelenke der Zehen",
+   "nerv": "Erster: N. plantaris medialis. Zweiter bis vierter: N. plantaris lateralis",
+   "schmerz": null
+  },
+  {
+   "id": "mu-kurzer-grosszehenbeuger",
+   "name": "Kurzer Großzehenbeuger",
+   "latein": "Musculus flexor hallucis brevis",
+   "region": "Fuß",
+   "ursprung": "Keilbeine und Würfelbein, Fußsohlenseite",
+   "ansatz": "Grundglied der Großzehe, mit zwei Sesambeinen",
+   "funktion": "Beugt das Großzehengrundgelenk",
+   "nerv": "N. plantaris medialis (äußerer Kopf nach manchen Quellen N. plantaris lateralis)",
+   "schmerz": "Schmerz unter dem Großzehenballen bei Reizung der Sesambeine"
+  },
+  {
+   "id": "mu-grosszehenanzieher",
+   "name": "Großzehenanzieher",
+   "latein": "Musculus adductor hallucis",
+   "region": "Fuß",
+   "ursprung": "Schräger Kopf: Basis der Mittelfußknochen 2 bis 4. Querer Kopf: Bänder der Zehengrundgelenke 3 bis 5",
+   "ansatz": "Grundglied der Großzehe, Außenseite",
+   "funktion": "Zieht die Großzehe zu den anderen Zehen und stützt das Quergewölbe",
+   "nerv": "N. plantaris lateralis, tiefer Ast",
+   "schmerz": "Verstärkt die Fehlstellung bei Hallux valgus"
+  },
+  {
+   "id": "mu-sohlenseitige-zwischenknochenmuskeln",
+   "name": "Sohlenseitige Zwischenknochenmuskeln",
+   "latein": "Musculi interossei plantares",
+   "region": "Fuß",
+   "ursprung": "Mittelfußknochen 3 bis 5, Innenseite",
+   "ansatz": "Grundglieder der Zehen 3 bis 5, Innenseite",
+   "funktion": "Führen die Zehen zusammen",
+   "nerv": "N. plantaris lateralis",
+   "schmerz": null
+  },
+  {
+   "id": "mu-fussrueckenseitige-zwischenknochenmuskeln",
+   "name": "Fußrückenseitige Zwischenknochenmuskeln",
+   "latein": "Musculi interossei dorsales pedis",
+   "region": "Fuß",
+   "ursprung": "Einander zugewandte Seiten der Mittelfußknochen 1 bis 5",
+   "ansatz": "Grundglieder der Zehen 2 bis 4",
+   "funktion": "Spreizen die Zehen",
+   "nerv": "N. plantaris lateralis",
+   "schmerz": null
+  },
+  {
+   "id": "mu-kurzer-zehenstrecker",
+   "name": "Kurzer Zehenstrecker",
+   "latein": "Musculus extensor digitorum brevis",
+   "region": "Fuß",
+   "ursprung": "Oberseite des Fersenbeins",
+   "ansatz": "Sehnen des langen Zehenstreckers zu den Zehen 2 bis 4",
+   "funktion": "Streckt die Zehen",
+   "nerv": "N. fibularis profundus",
+   "schmerz": null
+  }
+ ]
+}

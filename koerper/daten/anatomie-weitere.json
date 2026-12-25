@@ -1,0 +1,1022 @@
+{
+ "quellen": [
+  {
+   "titel": "StatPearls: Knee",
+   "url": "https://www.statpearls.com/sp/md/95/23913/"
+  },
+  {
+   "titel": "Cleveland Clinic: Knee Ligaments",
+   "url": "https://my.clevelandclinic.org/health/body/21596-knee-ligaments"
+  },
+  {
+   "titel": "Golanó et al.: Anatomy of the ankle ligaments (PMC)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2855022"
+  },
+  {
+   "titel": "StatPearls: Hip Joint",
+   "url": "https://www.statpearls.com/point-of-care/32237"
+  },
+  {
+   "titel": "StatPearls: Glenohumeral Joint",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK537018/"
+  },
+  {
+   "titel": "Radiopaedia: Shoulder ligaments",
+   "url": "https://radiopaedia.org/articles/shoulder-ligaments"
+  },
+  {
+   "titel": "Radiopaedia: Ligamentum flavum",
+   "url": "https://radiopaedia.org/articles/ligamentum-flavum"
+  },
+  {
+   "titel": "Kenhub: Arterien, Venen und Nerven des Körpers",
+   "url": "https://www.kenhub.com/de/library/anatomie/anatomie-der-grossen-arterien-venen-und-nerven-des-korpers"
+  },
+  {
+   "titel": "Kenhub: Aorta",
+   "url": "https://www.kenhub.com/de/library/anatomie/anatomie-aorta"
+  },
+  {
+   "titel": "gesundheit.gv.at: Vena cava",
+   "url": "https://www.gesundheit.gv.at/lexikon/v/lexikon-vena-cava"
+  },
+  {
+   "titel": "DocCheck Flexikon: Arteria femoralis",
+   "url": "https://flexikon.doccheck.com/de/Arteria_femoralis"
+  },
+  {
+   "titel": "DocCheck Flexikon: Vena femoralis",
+   "url": "https://flexikon.doccheck.com/de/Vena_femoralis"
+  },
+  {
+   "titel": "DocCheck Flexikon: Vena saphena magna",
+   "url": "https://flexikon.doccheck.com/de/Vena_saphena_magna"
+  },
+  {
+   "titel": "gesundheitsinformation.de: Schilddrüse",
+   "url": "https://www.gesundheitsinformation.de/wie-funktioniert-die-schilddruese.html"
+  },
+  {
+   "titel": "gesundheitsinformation.de: Harnsystem",
+   "url": "https://www.gesundheitsinformation.de/wie-funktioniert-das-harnsystem.html"
+  },
+  {
+   "titel": "gesundheitsinformation.de: Hirnanhangdrüse",
+   "url": "https://www.gesundheitsinformation.de/wie-funktioniert-die-hirnanhangdruese-hypophyse.html"
+  },
+  {
+   "titel": "gesundheitsinformation.de: Leber",
+   "url": "https://www.gesundheitsinformation.de/wie-funktioniert-die-leber.html"
+  },
+  {
+   "titel": "gesundheitsinformation.de: Darm",
+   "url": "https://www.gesundheitsinformation.de/wie-funktioniert-der-darm.html"
+  },
+  {
+   "titel": "gesundheitsinformation.de: Bauchspeicheldrüse",
+   "url": "https://www.gesundheitsinformation.de/wie-funktioniert-die-bauchspeicheldruese.html"
+  },
+  {
+   "titel": "DocCheck Flexikon: Milz",
+   "url": "https://flexikon.doccheck.com/de/Milz"
+  }
+ ],
+ "eintraege": [
+  {
+   "id": "an-kiefergelenk",
+   "typ": "Gelenk",
+   "name": "Kiefergelenk",
+   "latein": "Articulatio temporomandibularis",
+   "region": "Kiefer",
+   "funktion": "Verbindet Unterkiefer und Schläfenbein, dreht und gleitet beim Öffnen des Mundes.",
+   "wissenswert": "Eine Knorpelscheibe teilt das Gelenk in zwei Kammern. Knacken ohne Schmerz ist meist harmlos."
+  },
+  {
+   "id": "an-oberes-kopfgelenk",
+   "typ": "Gelenk",
+   "name": "Oberes Kopfgelenk",
+   "latein": "Articulatio atlantooccipitalis",
+   "region": "Hals",
+   "funktion": "Verbindet Schädel und Atlas, vor allem für das Nicken.",
+   "wissenswert": "Es liegt etwa auf Höhe der Ohrläppchen."
+  },
+  {
+   "id": "an-unteres-kopfgelenk",
+   "typ": "Gelenk",
+   "name": "Unteres Kopfgelenk",
+   "latein": "Articulatio atlantoaxialis",
+   "region": "Hals",
+   "funktion": "Verbindet Atlas und Axis, vor allem für die Drehung des Kopfes.",
+   "wissenswert": "Etwa die Hälfte der Kopfdrehung geschieht hier."
+  },
+  {
+   "id": "an-wirbelbogengelenke-facettengelenke",
+   "typ": "Gelenk",
+   "name": "Wirbelbogengelenke (Facettengelenke)",
+   "latein": "Articulationes zygapophysiales",
+   "region": "Wirbelsäule",
+   "funktion": "Führen die Bewegung zwischen benachbarten Wirbeln.",
+   "wissenswert": "Sie können verschleißen und dann Rückenschmerzen auslösen."
+  },
+  {
+   "id": "an-bandscheibe",
+   "typ": "Knorpel",
+   "name": "Bandscheibe",
+   "latein": "Discus intervertebralis",
+   "region": "Wirbelsäule",
+   "funktion": "Federt Stöße ab und macht die Wirbelsäule beweglich.",
+   "wissenswert": "Der Mensch hat 23 Bandscheiben. Zwischen Schädel, Atlas und Axis gibt es keine."
+  },
+  {
+   "id": "an-kreuzbein-darmbein-gelenk",
+   "typ": "Gelenk",
+   "name": "Kreuzbein-Darmbein-Gelenk",
+   "latein": "Articulatio sacroiliaca",
+   "region": "Becken",
+   "funktion": "Überträgt die Last der Wirbelsäule auf das Becken.",
+   "wissenswert": "Es bewegt sich nur sehr wenig und wird von kräftigen Bändern gehalten."
+  },
+  {
+   "id": "an-schambeinfuge",
+   "typ": "Gelenk",
+   "name": "Schambeinfuge",
+   "latein": "Symphysis pubica",
+   "region": "Becken",
+   "funktion": "Verbindet beide Schambeine durch Faserknorpel.",
+   "wissenswert": "In der Schwangerschaft wird sie durch Hormone lockerer."
+  },
+  {
+   "id": "an-inneres-schluesselbeingelenk",
+   "typ": "Gelenk",
+   "name": "Inneres Schlüsselbeingelenk",
+   "latein": "Articulatio sternoclavicularis",
+   "region": "Schulter",
+   "funktion": "Verbindet Schlüsselbein und Brustbein.",
+   "wissenswert": "Es ist das einzige echte Gelenk zwischen Arm und Rumpf."
+  },
+  {
+   "id": "an-schultereckgelenk",
+   "typ": "Gelenk",
+   "name": "Schultereckgelenk",
+   "latein": "Articulatio acromioclavicularis",
+   "region": "Schulter",
+   "funktion": "Verbindet Schlüsselbein und Schulterdach.",
+   "wissenswert": "Beim Sturz auf die Schulter kann es ausgerenkt werden, das Schlüsselbein steht dann hoch."
+  },
+  {
+   "id": "an-schultergelenk",
+   "typ": "Gelenk",
+   "name": "Schultergelenk",
+   "latein": "Articulatio glenohumeralis",
+   "region": "Schulter",
+   "funktion": "Bewegt den Arm in alle Richtungen.",
+   "wissenswert": "Es ist das beweglichste Gelenk des Körpers, aber auch das, das am häufigsten auskugelt."
+  },
+  {
+   "id": "an-ellenbogengelenk",
+   "typ": "Gelenk",
+   "name": "Ellenbogengelenk",
+   "latein": "Articulatio cubiti",
+   "region": "Ellenbogen",
+   "funktion": "Beugt und streckt den Arm und erlaubt die Drehung des Unterarms.",
+   "wissenswert": "Es besteht aus drei Teilgelenken in einer gemeinsamen Kapsel."
+  },
+  {
+   "id": "an-handgelenk-koerpernah",
+   "typ": "Gelenk",
+   "name": "Handgelenk (körpernah)",
+   "latein": "Articulatio radiocarpalis",
+   "region": "Hand",
+   "funktion": "Verbindet Speiche und Handwurzel für Beugen, Strecken und Seitneigen.",
+   "wissenswert": "Die Elle ist durch eine Knorpelscheibe von der Handwurzel getrennt."
+  },
+  {
+   "id": "an-daumensattelgelenk",
+   "typ": "Gelenk",
+   "name": "Daumensattelgelenk",
+   "latein": "Articulatio carpometacarpalis pollicis",
+   "region": "Hand",
+   "funktion": "Ermöglicht, den Daumen den Fingern gegenüberzustellen.",
+   "wissenswert": "Verschleiß in diesem Gelenk heißt Rhizarthrose."
+  },
+  {
+   "id": "an-fingergrundgelenke",
+   "typ": "Gelenk",
+   "name": "Fingergrundgelenke",
+   "latein": "Articulationes metacarpophalangeae",
+   "region": "Hand",
+   "funktion": "Beugen, strecken und spreizen die Finger.",
+   "wissenswert": "Sie sind bei rheumatoider Arthritis oft früh betroffen."
+  },
+  {
+   "id": "an-fingermittel-und-fingerendgelenke",
+   "typ": "Gelenk",
+   "name": "Fingermittel- und Fingerendgelenke",
+   "latein": "Articulationes interphalangeae manus",
+   "region": "Hand",
+   "funktion": "Beugen und strecken die Finger wie ein Scharnier.",
+   "wissenswert": "Arthrose der Endgelenke mit Knötchen heißt Heberden-Arthrose, an den Mittelgelenken Bouchard-Arthrose."
+  },
+  {
+   "id": "an-hueftgelenk",
+   "typ": "Gelenk",
+   "name": "Hüftgelenk",
+   "latein": "Articulatio coxae",
+   "region": "Hüfte",
+   "funktion": "Verbindet Becken und Oberschenkel und trägt den Oberkörper.",
+   "wissenswert": "Hüftschmerz wird häufig in der Leiste oder sogar im Knie gespürt."
+  },
+  {
+   "id": "an-kniegelenk",
+   "typ": "Gelenk",
+   "name": "Kniegelenk",
+   "latein": "Articulatio genus",
+   "region": "Knie",
+   "funktion": "Beugt und streckt das Bein, bei gebeugtem Knie ist auch Drehung möglich.",
+   "wissenswert": "Es ist das größte Gelenk des Körpers."
+  },
+  {
+   "id": "an-kniescheibengelenk",
+   "typ": "Gelenk",
+   "name": "Kniescheibengelenk",
+   "latein": "Articulatio femoropatellaris",
+   "region": "Knie",
+   "funktion": "Lässt die Kniescheibe in einer Rinne des Oberschenkelknochens gleiten.",
+   "wissenswert": "Beim Treppensteigen und in der Hocke steigt der Druck hier stark an."
+  },
+  {
+   "id": "an-innenmeniskus",
+   "typ": "Knorpel",
+   "name": "Innenmeniskus",
+   "latein": "Meniscus medialis",
+   "region": "Knie",
+   "funktion": "Verteilt den Druck, dämpft Stöße und stabilisiert die Innenseite des Knies.",
+   "wissenswert": "Er ist mit dem Innenband verwachsen und reißt häufiger als der Außenmeniskus."
+  },
+  {
+   "id": "an-aussenmeniskus",
+   "typ": "Knorpel",
+   "name": "Außenmeniskus",
+   "latein": "Meniscus lateralis",
+   "region": "Knie",
+   "funktion": "Verteilt den Druck und stabilisiert die Außenseite des Knies.",
+   "wissenswert": "Er ist beweglicher als der Innenmeniskus."
+  },
+  {
+   "id": "an-oberes-sprunggelenk",
+   "typ": "Gelenk",
+   "name": "Oberes Sprunggelenk",
+   "latein": "Articulatio talocruralis",
+   "region": "Fuß",
+   "funktion": "Hebt und senkt den Fuß.",
+   "wissenswert": "Die Knöchelgabel aus Schien- und Wadenbein umfasst das Sprungbein."
+  },
+  {
+   "id": "an-unteres-sprunggelenk",
+   "typ": "Gelenk",
+   "name": "Unteres Sprunggelenk",
+   "latein": "Articulatio subtalaris und Articulatio talocalcaneonavicularis",
+   "region": "Fuß",
+   "funktion": "Kippt den Fuß nach innen und außen und gleicht unebenen Boden aus.",
+   "wissenswert": "Es besteht aus zwei getrennten Gelenkkammern."
+  },
+  {
+   "id": "an-grosszehengrundgelenk",
+   "typ": "Gelenk",
+   "name": "Großzehengrundgelenk",
+   "latein": "Articulatio metatarsophalangealis hallucis",
+   "region": "Fuß",
+   "funktion": "Ermöglicht das Abrollen beim Gehen.",
+   "wissenswert": "Hier beginnt oft ein Gichtanfall. Arthrose an dieser Stelle heißt Hallux rigidus."
+  },
+  {
+   "id": "an-vorderes-kreuzband",
+   "typ": "Band",
+   "name": "Vorderes Kreuzband",
+   "latein": "Ligamentum cruciatum anterius",
+   "region": "Knie",
+   "funktion": "Verhindert, dass das Schienbein nach vorne gleitet, und bremst Drehungen.",
+   "wissenswert": "Es reißt oft ohne Gegner beim Drehen oder Landen."
+  },
+  {
+   "id": "an-hinteres-kreuzband",
+   "typ": "Band",
+   "name": "Hinteres Kreuzband",
+   "latein": "Ligamentum cruciatum posterius",
+   "region": "Knie",
+   "funktion": "Verhindert, dass das Schienbein nach hinten gleitet.",
+   "wissenswert": "Es ist kräftiger als das vordere und reißt seltener."
+  },
+  {
+   "id": "an-innenband-des-knies",
+   "typ": "Band",
+   "name": "Innenband des Knies",
+   "latein": "Ligamentum collaterale tibiale",
+   "region": "Knie",
+   "funktion": "Schützt das Knie vor dem Abknicken in X-Stellung.",
+   "wissenswert": "Es ist mit dem Innenmeniskus verbunden."
+  },
+  {
+   "id": "an-aussenband-des-knies",
+   "typ": "Band",
+   "name": "Außenband des Knies",
+   "latein": "Ligamentum collaterale fibulare",
+   "region": "Knie",
+   "funktion": "Schützt das Knie vor dem Abknicken in O-Stellung.",
+   "wissenswert": "Es zieht zum Wadenbeinköpfchen und ist nicht mit dem Meniskus verwachsen."
+  },
+  {
+   "id": "an-vorderes-aussenband-am-sprunggelenk",
+   "typ": "Band",
+   "name": "Vorderes Außenband am Sprunggelenk",
+   "latein": "Ligamentum talofibulare anterius",
+   "region": "Fuß",
+   "funktion": "Hält das Sprungbein am Außenknöchel.",
+   "wissenswert": "Es ist beim Umknicken am häufigsten verletzt."
+  },
+  {
+   "id": "an-fersenbein-wadenbein-band",
+   "typ": "Band",
+   "name": "Fersenbein-Wadenbein-Band",
+   "latein": "Ligamentum calcaneofibulare",
+   "region": "Fuß",
+   "funktion": "Stabilisiert die Außenseite von oberem und unterem Sprunggelenk.",
+   "wissenswert": "Es reißt meist erst bei stärkerem Umknicken zusätzlich zum vorderen Außenband."
+  },
+  {
+   "id": "an-innenband-am-sprunggelenk-deltaband",
+   "typ": "Band",
+   "name": "Innenband am Sprunggelenk (Deltaband)",
+   "latein": "Ligamentum deltoideum",
+   "region": "Fuß",
+   "funktion": "Stabilisiert die Innenseite des Sprunggelenks.",
+   "wissenswert": "Es ist sehr kräftig und deshalb seltener verletzt als die Außenbänder."
+  },
+  {
+   "id": "an-pfannenband",
+   "typ": "Band",
+   "name": "Pfannenband",
+   "latein": "Ligamentum calcaneonaviculare plantare",
+   "region": "Fuß",
+   "funktion": "Stützt den Kopf des Sprungbeins und das Längsgewölbe.",
+   "wissenswert": "Im Englischen heißt es Spring ligament."
+  },
+  {
+   "id": "an-plantarfaszie",
+   "typ": "Band",
+   "name": "Plantarfaszie",
+   "latein": "Aponeurosis plantaris",
+   "region": "Fuß",
+   "funktion": "Spannt das Längsgewölbe von der Ferse bis zu den Zehen.",
+   "wissenswert": "Überlastung am Ansatz des Fersenbeins führt zu Fersenschmerz, oft bei den ersten Schritten am Morgen."
+  },
+  {
+   "id": "an-darmbein-schenkel-band",
+   "typ": "Band",
+   "name": "Darmbein-Schenkel-Band",
+   "latein": "Ligamentum iliofemorale",
+   "region": "Hüfte",
+   "funktion": "Bremst das Überstrecken der Hüfte und hilft beim aufrechten Stehen.",
+   "wissenswert": "Es gilt als stärkstes Band des Körpers."
+  },
+  {
+   "id": "an-sitzbein-schenkel-band",
+   "typ": "Band",
+   "name": "Sitzbein-Schenkel-Band",
+   "latein": "Ligamentum ischiofemorale",
+   "region": "Hüfte",
+   "funktion": "Bremst vor allem die Innendrehung der Hüfte.",
+   "wissenswert": "Es verstärkt die Gelenkkapsel hinten."
+  },
+  {
+   "id": "an-schambein-schenkel-band",
+   "typ": "Band",
+   "name": "Schambein-Schenkel-Band",
+   "latein": "Ligamentum pubofemorale",
+   "region": "Hüfte",
+   "funktion": "Bremst Abspreizen und Überstrecken der Hüfte.",
+   "wissenswert": "Es verstärkt die Gelenkkapsel vorne unten."
+  },
+  {
+   "id": "an-kreuzbein-sitzbeinhoecker-band",
+   "typ": "Band",
+   "name": "Kreuzbein-Sitzbeinhöcker-Band",
+   "latein": "Ligamentum sacrotuberale",
+   "region": "Becken",
+   "funktion": "Hält das Kreuzbein im Beckenring.",
+   "wissenswert": "Zwischen ihm und dem Kreuzbein-Sitzbeinstachel-Band zieht der Schamnerv hindurch."
+  },
+  {
+   "id": "an-leistenband",
+   "typ": "Band",
+   "name": "Leistenband",
+   "latein": "Ligamentum inguinale",
+   "region": "Leiste",
+   "funktion": "Spannt sich vom vorderen Darmbeinstachel zum Schambeinhöcker.",
+   "wissenswert": "Unter ihm ziehen Beinarterie, Beinvene und Oberschenkelnerv ins Bein."
+  },
+  {
+   "id": "an-vorderes-laengsband",
+   "typ": "Band",
+   "name": "Vorderes Längsband",
+   "latein": "Ligamentum longitudinale anterius",
+   "region": "Wirbelsäule",
+   "funktion": "Verläuft vorne an den Wirbelkörpern und bremst das Überstrecken.",
+   "wissenswert": "Es ist breiter und kräftiger als das hintere Längsband."
+  },
+  {
+   "id": "an-hinteres-laengsband",
+   "typ": "Band",
+   "name": "Hinteres Längsband",
+   "latein": "Ligamentum longitudinale posterius",
+   "region": "Wirbelsäule",
+   "funktion": "Verläuft hinten an den Wirbelkörpern im Wirbelkanal.",
+   "wissenswert": "Es ist schmal, deshalb treten Bandscheibenvorfälle meist seitlich daneben aus."
+  },
+  {
+   "id": "an-gelbes-band",
+   "typ": "Band",
+   "name": "Gelbes Band",
+   "latein": "Ligamentum flavum",
+   "region": "Wirbelsäule",
+   "funktion": "Verbindet benachbarte Wirbelbögen und hilft beim Aufrichten.",
+   "wissenswert": "Seine gelbe Farbe kommt von elastischen Fasern. Wird es dicker, kann der Wirbelkanal enger werden."
+  },
+  {
+   "id": "an-schulterdachband",
+   "typ": "Band",
+   "name": "Schulterdachband",
+   "latein": "Ligamentum coracoacromiale",
+   "region": "Schulter",
+   "funktion": "Bildet mit Acromion und Rabenschnabelfortsatz das Schulterdach.",
+   "wissenswert": "Darunter liegen Schleimbeutel und Obergrätensehne."
+  },
+  {
+   "id": "an-rabenschnabel-schluesselbein-band",
+   "typ": "Band",
+   "name": "Rabenschnabel-Schlüsselbein-Band",
+   "latein": "Ligamentum coracoclaviculare",
+   "region": "Schulter",
+   "funktion": "Hält das Schlüsselbein am Schulterblatt.",
+   "wissenswert": "Es besteht aus zwei Teilen und reißt bei schweren Verletzungen des Schultereckgelenks."
+  },
+  {
+   "id": "an-vordere-kapselbaender-der-schulter",
+   "typ": "Band",
+   "name": "Vordere Kapselbänder der Schulter",
+   "latein": "Ligamenta glenohumeralia",
+   "region": "Schulter",
+   "funktion": "Verstärken die Schulterkapsel vorne und bremsen das Auskugeln.",
+   "wissenswert": "Sie können beim Auskugeln überdehnt werden oder abreißen."
+  },
+  {
+   "id": "an-halteband-der-handbeuger",
+   "typ": "Band",
+   "name": "Halteband der Handbeuger",
+   "latein": "Retinaculum musculorum flexorum manus",
+   "region": "Hand",
+   "funktion": "Bildet das Dach des Karpaltunnels.",
+   "wissenswert": "Beim Karpaltunnelsyndrom wird es operativ gespalten, um dem Mittelnerv Platz zu geben."
+  },
+  {
+   "id": "an-achillessehne",
+   "typ": "Sehne",
+   "name": "Achillessehne",
+   "latein": "Tendo calcaneus",
+   "region": "Unterschenkel",
+   "funktion": "Überträgt die Kraft der Wadenmuskeln auf das Fersenbein.",
+   "wissenswert": "Sie ist die kräftigste Sehne des Körpers. Risse geschehen oft einige Zentimeter über der Ferse."
+  },
+  {
+   "id": "an-kniescheibensehne",
+   "typ": "Sehne",
+   "name": "Kniescheibensehne",
+   "latein": "Ligamentum patellae",
+   "region": "Knie",
+   "funktion": "Überträgt die Kraft des Oberschenkelstreckers auf das Schienbein.",
+   "wissenswert": "Reizung durch viel Springen heißt Springerknie. Beim Reflextest wird auf sie geklopft."
+  },
+  {
+   "id": "an-quadrizepssehne",
+   "typ": "Sehne",
+   "name": "Quadrizepssehne",
+   "latein": "Tendo musculi quadricipitis femoris",
+   "region": "Knie",
+   "funktion": "Verbindet den vierköpfigen Oberschenkelmuskel mit der Kniescheibe.",
+   "wissenswert": "Sie reißt eher bei Menschen über 40, die Kniescheibensehne eher bei jüngeren."
+  },
+  {
+   "id": "an-gaensefuss",
+   "typ": "Sehne",
+   "name": "Gänsefuß",
+   "latein": "Pes anserinus superficialis",
+   "region": "Knie",
+   "funktion": "Gemeinsamer Sehnenansatz von Schneidermuskel, Gracilis und Semitendinosus innen am Schienbein.",
+   "wissenswert": "Den Namen hat er von der Form. Darunter liegt ein Schleimbeutel, der sich entzünden kann."
+  },
+  {
+   "id": "an-iliotibialband",
+   "typ": "Sehne",
+   "name": "Iliotibialband",
+   "latein": "Tractus iliotibialis",
+   "region": "Oberschenkel",
+   "funktion": "Stabilisiert Hüfte und Knie an der Außenseite.",
+   "wissenswert": "Reizung bei Läufern außen am Knie heißt Läuferknie."
+  },
+  {
+   "id": "an-rotatorenmanschette",
+   "typ": "Sehne",
+   "name": "Rotatorenmanschette",
+   "latein": "Sehnen der Musculi supraspinatus, infraspinatus, teres minor und subscapularis",
+   "region": "Schulter",
+   "funktion": "Vier Sehnen, die den Oberarmkopf in der Pfanne halten.",
+   "wissenswert": "Risse werden mit dem Alter häufiger und machen nicht immer Beschwerden."
+  },
+  {
+   "id": "an-lange-bizepssehne",
+   "typ": "Sehne",
+   "name": "Lange Bizepssehne",
+   "latein": "Tendo capitis longi musculi bicipitis brachii",
+   "region": "Schulter",
+   "funktion": "Zieht durch das Schultergelenk zum oberen Pfannenrand.",
+   "wissenswert": "Beim Riss rutscht der Muskelbauch nach unten (Popeye-Zeichen)."
+  },
+  {
+   "id": "an-gemeinsame-strecksehne-am-ellenbogen",
+   "typ": "Sehne",
+   "name": "Gemeinsame Strecksehne am Ellenbogen",
+   "latein": "Ursprungssehne am Epicondylus lateralis humeri",
+   "region": "Ellenbogen",
+   "funktion": "Verankert die Hand- und Fingerstrecker am Oberarmknochen.",
+   "wissenswert": "Überlastung führt zum Tennisellenbogen, meist ganz ohne Tennis."
+  },
+  {
+   "id": "an-hauptschlagader",
+   "typ": "Arterie",
+   "name": "Hauptschlagader",
+   "latein": "Aorta",
+   "region": "Brust und Bauch",
+   "funktion": "Verteilt sauerstoffreiches Blut vom Herzen in den ganzen Körper.",
+   "wissenswert": "Sie ist die größte Arterie. Eine krankhafte Erweiterung heißt Aneurysma."
+  },
+  {
+   "id": "an-herzkranzgefaesse",
+   "typ": "Arterie",
+   "name": "Herzkranzgefäße",
+   "latein": "Arteriae coronariae",
+   "region": "Brust",
+   "funktion": "Versorgen den Herzmuskel mit Blut.",
+   "wissenswert": "Verschließt sich eines, entsteht ein Herzinfarkt. Das ist ein Notfall (112)."
+  },
+  {
+   "id": "an-gemeinsame-halsschlagader",
+   "typ": "Arterie",
+   "name": "Gemeinsame Halsschlagader",
+   "latein": "Arteria carotis communis",
+   "region": "Hals",
+   "funktion": "Versorgt Kopf und Hals und teilt sich in innere und äußere Halsschlagader.",
+   "wissenswert": "An der Teilungsstelle lagern sich Ablagerungen besonders oft an. Dort sitzen auch Messfühler für den Blutdruck."
+  },
+  {
+   "id": "an-innere-halsschlagader",
+   "typ": "Arterie",
+   "name": "Innere Halsschlagader",
+   "latein": "Arteria carotis interna",
+   "region": "Hals und Kopf",
+   "funktion": "Versorgt große Teile von Gehirn und Auge.",
+   "wissenswert": "Verengungen können einen Schlaganfall verursachen."
+  },
+  {
+   "id": "an-wirbelarterie",
+   "typ": "Arterie",
+   "name": "Wirbelarterie",
+   "latein": "Arteria vertebralis",
+   "region": "Hals",
+   "funktion": "Versorgt Hirnstamm, Kleinhirn und hintere Hirnteile.",
+   "wissenswert": "Sie zieht durch Löcher in den Querfortsätzen der Halswirbel."
+  },
+  {
+   "id": "an-schluesselbeinarterie",
+   "typ": "Arterie",
+   "name": "Schlüsselbeinarterie",
+   "latein": "Arteria subclavia",
+   "region": "Schulter",
+   "funktion": "Versorgt den Arm und Teile von Hals und Brustwand.",
+   "wissenswert": "Unterhalb des Schlüsselbeins heißt sie Achselarterie."
+  },
+  {
+   "id": "an-oberarmarterie",
+   "typ": "Arterie",
+   "name": "Oberarmarterie",
+   "latein": "Arteria brachialis",
+   "region": "Oberarm",
+   "funktion": "Versorgt den Arm.",
+   "wissenswert": "An ihr wird der Blutdruck mit der Manschette gemessen."
+  },
+  {
+   "id": "an-speichenarterie",
+   "typ": "Arterie",
+   "name": "Speichenarterie",
+   "latein": "Arteria radialis",
+   "region": "Unterarm",
+   "funktion": "Versorgt Unterarm und Hand auf der Daumenseite.",
+   "wissenswert": "An ihr wird meist der Puls gefühlt. Sie dient auch als Zugang für Herzkatheter."
+  },
+  {
+   "id": "an-lungenarterie",
+   "typ": "Arterie",
+   "name": "Lungenarterie",
+   "latein": "Truncus pulmonalis und Arteriae pulmonales",
+   "region": "Brust",
+   "funktion": "Bringt sauerstoffarmes Blut vom Herzen zur Lunge.",
+   "wissenswert": "Ein Blutgerinnsel darin heißt Lungenembolie und ist ein Notfall (112)."
+  },
+  {
+   "id": "an-nierenarterie",
+   "typ": "Arterie",
+   "name": "Nierenarterie",
+   "latein": "Arteria renalis",
+   "region": "Bauch",
+   "funktion": "Versorgt die Niere.",
+   "wissenswert": "Eine Verengung kann Bluthochdruck auslösen."
+  },
+  {
+   "id": "an-obere-eingeweidearterie",
+   "typ": "Arterie",
+   "name": "Obere Eingeweidearterie",
+   "latein": "Arteria mesenterica superior",
+   "region": "Bauch",
+   "funktion": "Versorgt den Dünndarm und einen Teil des Dickdarms.",
+   "wissenswert": "Ein plötzlicher Verschluss macht heftigste Bauchschmerzen und ist ein Notfall."
+  },
+  {
+   "id": "an-beckenarterie",
+   "typ": "Arterie",
+   "name": "Beckenarterie",
+   "latein": "Arteria iliaca communis",
+   "region": "Becken",
+   "funktion": "Versorgt Becken und Bein.",
+   "wissenswert": "Hier teilt sich die Aorta, etwa auf Höhe des Bauchnabels."
+  },
+  {
+   "id": "an-oberschenkelarterie",
+   "typ": "Arterie",
+   "name": "Oberschenkelarterie",
+   "latein": "Arteria femoralis",
+   "region": "Oberschenkel",
+   "funktion": "Versorgt das Bein.",
+   "wissenswert": "Ihr Puls ist in der Leiste tastbar. Verengungen führen zur Schaufensterkrankheit."
+  },
+  {
+   "id": "an-kniekehlenarterie",
+   "typ": "Arterie",
+   "name": "Kniekehlenarterie",
+   "latein": "Arteria poplitea",
+   "region": "Knie",
+   "funktion": "Führt die Oberschenkelarterie in der Kniekehle fort und versorgt Knie und Unterschenkel.",
+   "wissenswert": "Sie liegt tief, der Puls ist deshalb schwer zu tasten."
+  },
+  {
+   "id": "an-fussrueckenarterie",
+   "typ": "Arterie",
+   "name": "Fußrückenarterie",
+   "latein": "Arteria dorsalis pedis",
+   "region": "Fuß",
+   "funktion": "Versorgt den Fußrücken.",
+   "wissenswert": "Ihr Puls wird geprüft, um die Durchblutung des Beins zu beurteilen."
+  },
+  {
+   "id": "an-obere-hohlvene",
+   "typ": "Vene",
+   "name": "Obere Hohlvene",
+   "latein": "Vena cava superior",
+   "region": "Brust",
+   "funktion": "Bringt Blut aus Kopf, Armen und Brustkorb zum rechten Herzvorhof.",
+   "wissenswert": "Sie besitzt keine Venenklappen."
+  },
+  {
+   "id": "an-untere-hohlvene",
+   "typ": "Vene",
+   "name": "Untere Hohlvene",
+   "latein": "Vena cava inferior",
+   "region": "Bauch",
+   "funktion": "Bringt Blut aus Beinen, Becken und Bauch zum rechten Herzvorhof.",
+   "wissenswert": "In der späten Schwangerschaft kann das Kind sie in Rückenlage zusammendrücken."
+  },
+  {
+   "id": "an-innere-drosselvene",
+   "typ": "Vene",
+   "name": "Innere Drosselvene",
+   "latein": "Vena jugularis interna",
+   "region": "Hals",
+   "funktion": "Führt Blut aus Gehirn, Gesicht und Hals zurück.",
+   "wissenswert": "Sie verläuft neben der Halsschlagader unter dem Kopfwender."
+  },
+  {
+   "id": "an-pfortader",
+   "typ": "Vene",
+   "name": "Pfortader",
+   "latein": "Vena portae hepatis",
+   "region": "Bauch",
+   "funktion": "Bringt nährstoffreiches Blut aus Magen, Darm und Milz zur Leber.",
+   "wissenswert": "Zu hoher Druck darin, etwa bei Leberzirrhose, kann Krampfadern in der Speiseröhre verursachen."
+  },
+  {
+   "id": "an-grosse-rosenvene",
+   "typ": "Vene",
+   "name": "Große Rosenvene",
+   "latein": "Vena saphena magna",
+   "region": "Bein",
+   "funktion": "Größte oberflächliche Beinvene, läuft innen vom Fuß bis zur Leiste.",
+   "wissenswert": "Sie ist oft von Krampfadern betroffen und wird für Bypass-Operationen genutzt."
+  },
+  {
+   "id": "an-kleine-rosenvene",
+   "typ": "Vene",
+   "name": "Kleine Rosenvene",
+   "latein": "Vena saphena parva",
+   "region": "Unterschenkel",
+   "funktion": "Sammelt oberflächliches Blut an der Rückseite der Wade.",
+   "wissenswert": "Sie mündet meist in der Kniekehle in die tiefe Vene."
+  },
+  {
+   "id": "an-oberschenkelvene",
+   "typ": "Vene",
+   "name": "Oberschenkelvene",
+   "latein": "Vena femoralis",
+   "region": "Oberschenkel",
+   "funktion": "Führt den größten Teil des Blutes aus dem Bein zurück.",
+   "wissenswert": "Sie gehört zu den tiefen Venen. Ein Gerinnsel hier heißt tiefe Beinvenenthrombose."
+  },
+  {
+   "id": "an-gehirn",
+   "typ": "Organ",
+   "name": "Gehirn",
+   "latein": "Encephalon",
+   "region": "Kopf",
+   "funktion": "Steuert Denken, Fühlen, Bewegung und lebenswichtige Abläufe.",
+   "wissenswert": "Das Hirngewebe selbst empfindet keinen Schmerz, wohl aber die Hirnhäute und Gefäße."
+  },
+  {
+   "id": "an-rueckenmark",
+   "typ": "Organ",
+   "name": "Rückenmark",
+   "latein": "Medulla spinalis",
+   "region": "Wirbelsäule",
+   "funktion": "Leitet Signale zwischen Gehirn und Körper und schaltet Reflexe.",
+   "wissenswert": "Es endet beim Erwachsenen etwa am ersten bis zweiten Lendenwirbel."
+  },
+  {
+   "id": "an-auge",
+   "typ": "Organ",
+   "name": "Auge",
+   "latein": "Oculus",
+   "region": "Kopf",
+   "funktion": "Wandelt Licht in Nervensignale um.",
+   "wissenswert": "Die schärfste Sicht liefert nur eine kleine Stelle der Netzhaut, der gelbe Fleck."
+  },
+  {
+   "id": "an-ohr",
+   "typ": "Organ",
+   "name": "Ohr",
+   "latein": "Auris",
+   "region": "Kopf",
+   "funktion": "Dient dem Hören und dem Gleichgewicht.",
+   "wissenswert": "Das Gleichgewichtsorgan liegt im Innenohr direkt neben der Hörschnecke."
+  },
+  {
+   "id": "an-hirnanhangdruese",
+   "typ": "Organ",
+   "name": "Hirnanhangdrüse",
+   "latein": "Hypophysis",
+   "region": "Kopf",
+   "funktion": "Steuert über Hormone andere Drüsen wie die Schilddrüse.",
+   "wissenswert": "Sie ist nur etwa so groß wie eine Erbse."
+  },
+  {
+   "id": "an-schilddruese",
+   "typ": "Organ",
+   "name": "Schilddrüse",
+   "latein": "Glandula thyroidea",
+   "region": "Hals",
+   "funktion": "Bildet Hormone, die den Stoffwechsel steuern.",
+   "wissenswert": "Für ihre Hormone braucht sie Jod."
+  },
+  {
+   "id": "an-nebenschilddruesen",
+   "typ": "Organ",
+   "name": "Nebenschilddrüsen",
+   "latein": "Glandulae parathyroideae",
+   "region": "Hals",
+   "funktion": "Regeln mit ihrem Hormon den Kalziumspiegel im Blut.",
+   "wissenswert": "Meist sind es vier. Eine Überfunktion kann Nierensteine und Knochenschwund fördern."
+  },
+  {
+   "id": "an-kehlkopf",
+   "typ": "Organ",
+   "name": "Kehlkopf",
+   "latein": "Larynx",
+   "region": "Hals",
+   "funktion": "Bildet die Stimme und schützt die Luftröhre beim Schlucken.",
+   "wissenswert": "Der Adamsapfel ist die Vorderkante des Schildknorpels."
+  },
+  {
+   "id": "an-luftroehre",
+   "typ": "Organ",
+   "name": "Luftröhre",
+   "latein": "Trachea",
+   "region": "Hals und Brust",
+   "funktion": "Leitet Atemluft zu den Bronchien.",
+   "wissenswert": "Hufeisenförmige Knorpelspangen halten sie offen."
+  },
+  {
+   "id": "an-lunge",
+   "typ": "Organ",
+   "name": "Lunge",
+   "latein": "Pulmo",
+   "region": "Brust",
+   "funktion": "Nimmt Sauerstoff auf und gibt Kohlendioxid ab.",
+   "wissenswert": "Die rechte Lunge hat drei Lappen, die linke nur zwei."
+  },
+  {
+   "id": "an-herz",
+   "typ": "Organ",
+   "name": "Herz",
+   "latein": "Cor",
+   "region": "Brust",
+   "funktion": "Pumpt das Blut durch Körper und Lunge.",
+   "wissenswert": "In Ruhe pumpt es etwa fünf Liter Blut pro Minute."
+  },
+  {
+   "id": "an-thymus",
+   "typ": "Organ",
+   "name": "Thymus",
+   "latein": "Thymus",
+   "region": "Brust",
+   "funktion": "Hier reifen wichtige Abwehrzellen, die T-Zellen.",
+   "wissenswert": "Er ist in der Kindheit am aktivsten und wird danach größtenteils zu Fettgewebe."
+  },
+  {
+   "id": "an-speiseroehre",
+   "typ": "Organ",
+   "name": "Speiseröhre",
+   "latein": "Oesophagus",
+   "region": "Brust",
+   "funktion": "Befördert Nahrung vom Rachen in den Magen.",
+   "wissenswert": "Steigt Magensäure hinein, entsteht Sodbrennen."
+  },
+  {
+   "id": "an-magen",
+   "typ": "Organ",
+   "name": "Magen",
+   "latein": "Gaster",
+   "region": "Bauch",
+   "funktion": "Sammelt und zersetzt Nahrung mit Säure und Enzymen.",
+   "wissenswert": "Eine Schleimschicht schützt ihn vor der eigenen Säure."
+  },
+  {
+   "id": "an-duenndarm",
+   "typ": "Organ",
+   "name": "Dünndarm",
+   "latein": "Intestinum tenue",
+   "region": "Bauch",
+   "funktion": "Nimmt die meisten Nährstoffe ins Blut auf.",
+   "wissenswert": "Er besteht aus Zwölffingerdarm, Leerdarm und Krummdarm. Falten und Zotten vergrößern seine Oberfläche stark."
+  },
+  {
+   "id": "an-dickdarm",
+   "typ": "Organ",
+   "name": "Dickdarm",
+   "latein": "Intestinum crassum",
+   "region": "Bauch",
+   "funktion": "Entzieht dem Darminhalt Wasser und beherbergt Darmbakterien.",
+   "wissenswert": "Er umrahmt den Dünndarm wie ein Bogen."
+  },
+  {
+   "id": "an-wurmfortsatz",
+   "typ": "Organ",
+   "name": "Wurmfortsatz",
+   "latein": "Appendix vermiformis",
+   "region": "Bauch",
+   "funktion": "Enthält viel Abwehrgewebe.",
+   "wissenswert": "Die sogenannte Blinddarmentzündung betrifft genau genommen diesen Fortsatz."
+  },
+  {
+   "id": "an-leber",
+   "typ": "Organ",
+   "name": "Leber",
+   "latein": "Hepar",
+   "region": "Bauch",
+   "funktion": "Verarbeitet Nährstoffe, baut Giftstoffe ab und bildet Galle.",
+   "wissenswert": "Sie ist die größte Drüse des Körpers und kann sich zum Teil erneuern."
+  },
+  {
+   "id": "an-gallenblase",
+   "typ": "Organ",
+   "name": "Gallenblase",
+   "latein": "Vesica biliaris",
+   "region": "Bauch",
+   "funktion": "Speichert Galle und gibt sie bei fettem Essen ab.",
+   "wissenswert": "Man kann ohne sie leben. Gallensteine bleiben oft unbemerkt."
+  },
+  {
+   "id": "an-bauchspeicheldruese",
+   "typ": "Organ",
+   "name": "Bauchspeicheldrüse",
+   "latein": "Pancreas",
+   "region": "Bauch",
+   "funktion": "Bildet Verdauungsenzyme und die Hormone Insulin und Glukagon.",
+   "wissenswert": "Sie liegt quer hinter dem Magen, deshalb strahlt Schmerz oft in den Rücken aus."
+  },
+  {
+   "id": "an-milz",
+   "typ": "Organ",
+   "name": "Milz",
+   "latein": "Splen (Lien)",
+   "region": "Bauch",
+   "funktion": "Filtert Blut, baut alte Blutzellen ab und hilft bei der Abwehr.",
+   "wissenswert": "Gesund ist sie von außen meist nicht tastbar. Nach einem Unfall kann sie stark bluten."
+  },
+  {
+   "id": "an-niere",
+   "typ": "Organ",
+   "name": "Niere",
+   "latein": "Ren (Nephros)",
+   "region": "Bauch",
+   "funktion": "Filtert das Blut, bildet Urin und regelt Wasser, Salze und Blutdruck.",
+   "wissenswert": "Das gesamte Blut fließt etwa 300-mal am Tag durch die Nieren."
+  },
+  {
+   "id": "an-nebenniere",
+   "typ": "Organ",
+   "name": "Nebenniere",
+   "latein": "Glandula suprarenalis",
+   "region": "Bauch",
+   "funktion": "Bildet Hormone wie Kortisol, Aldosteron und Adrenalin.",
+   "wissenswert": "Sie sitzt wie eine Kappe auf der Niere, hat aber eine ganz andere Aufgabe."
+  },
+  {
+   "id": "an-harnleiter",
+   "typ": "Organ",
+   "name": "Harnleiter",
+   "latein": "Ureter",
+   "region": "Bauch",
+   "funktion": "Befördert Urin von der Niere in die Blase.",
+   "wissenswert": "Bleibt hier ein Nierenstein stecken, entsteht eine schmerzhafte Kolik."
+  },
+  {
+   "id": "an-harnblase",
+   "typ": "Organ",
+   "name": "Harnblase",
+   "latein": "Vesica urinaria",
+   "region": "Becken",
+   "funktion": "Speichert Urin bis zum Wasserlassen.",
+   "wissenswert": "Harndrang entsteht meist lange, bevor sie ganz voll ist."
+  },
+  {
+   "id": "an-gebaermutter",
+   "typ": "Organ",
+   "name": "Gebärmutter",
+   "latein": "Uterus",
+   "region": "Becken",
+   "funktion": "In ihr wächst das Kind während der Schwangerschaft heran.",
+   "wissenswert": "Ihre Muskelschicht zieht sich auch bei der Regelblutung zusammen, das kann krampfartig schmerzen."
+  },
+  {
+   "id": "an-eierstoecke",
+   "typ": "Organ",
+   "name": "Eierstöcke",
+   "latein": "Ovaria",
+   "region": "Becken",
+   "funktion": "Lassen Eizellen reifen und bilden Hormone.",
+   "wissenswert": "Eine Verdrehung des Eierstocks macht plötzlich starke Schmerzen und ist ein Notfall."
+  },
+  {
+   "id": "an-prostata",
+   "typ": "Organ",
+   "name": "Prostata",
+   "latein": "Prostata",
+   "region": "Becken",
+   "funktion": "Bildet einen Teil der Samenflüssigkeit.",
+   "wissenswert": "Sie umgibt die Harnröhre. Eine Vergrößerung kann deshalb das Wasserlassen erschweren."
+  },
+  {
+   "id": "an-hoden",
+   "typ": "Organ",
+   "name": "Hoden",
+   "latein": "Testes",
+   "region": "Genitalbereich",
+   "funktion": "Bilden Samenzellen und das Hormon Testosteron.",
+   "wissenswert": "Plötzlicher starker Hodenschmerz ist ein Notfall, weil der Hoden verdreht sein kann."
+  },
+  {
+   "id": "an-haut",
+   "typ": "Organ",
+   "name": "Haut",
+   "latein": "Cutis",
+   "region": "Ganzer Körper",
+   "funktion": "Schützt vor Keimen, Austrocknung und Sonne, regelt die Wärme und fühlt.",
+   "wissenswert": "Mit etwa eineinhalb bis zwei Quadratmetern ist sie eines der größten Organe."
+  }
+ ]
+}
