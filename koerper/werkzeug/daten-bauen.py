@@ -3,7 +3,7 @@
 import json,glob,re,pathlib,collections
 D=pathlib.Path(__file__).resolve().parent.parent/'daten'
 roh=[]
-for f in ['kopf-ruecken','schulter-hand','huefte-fuss','organe-ganzkoerper','alltag']: roh+=[dict(x,_f=f) for x in json.load(open(D/f'beschwerden-{f}.json'))]
+for f in ['kopf-ruecken','schulter-hand','huefte-fuss','organe-ganzkoerper','alltag','neu-nerven-herz','neu-augen-krebs','neu-psyche-hormone']: roh+=[dict(x,_f=f) for x in json.load(open(D/f'beschwerden-{f}.json'))]
 # gleiche Sache, andere id  (weg → bleibt)
 GLEICH={'axiale-spondyloarthritis':'morbus-bechterew','muskelkater-arm':'muskelkater','trockenes-auge':'trockene-augen','rachenentzuendung':'halsschmerzen','magen-darm-infekt-norovirus':'magen-darm-infekt','polymyalgia-schulter':'polymyalgia-rheumatica','wadenkrampf':'muskelkraempfe','parodontitis':'zahnfleischentzuendung','gicht-zeh':'gicht','karies-pulpitis':'karies'}
 NICHT_ZUSAMMEN={'gicht-zeh','karies-pulpitis','parodontitis','wadenkrampf'}  # eigener Blickwinkel, bleiben eigenständig
@@ -54,6 +54,9 @@ R=[ # Regel auf id → Teil(e); erste passende gilt
 ('knoechel-verst|knoechel-inst|sinus-tarsi','aussenband'),('syndesm','syndesmose'),('knorpelschaden-spr|impingement-kn|koalition','sprungbein'),('knoechelbruch|sprunggelenkarth','sprunggelenk'),('peroneals','peronealsehnen'),('tibialis-post','tib_post'),('tibialis-ant','tib_ant'),('fhl','fhl'),('tarsaltunnel|baxter','tarsaltunnel'),('plantarf','plantarfaszie'),('fersen','fersenbein'),('morton|polyneuropathie-f','fussnerven'),('metatars|mittelfuss|freiberg|ermued','mittelfuss'),('koehler-k','kahnbein_fuss'),('hallux|gicht|turf','grosszehe'),('sesam','sesam'),('zeh|nagel$|huehner|nagelpilz|fusspilz','zehen'),('lisfranc|charcot','fuss'),
 ('osteoporose','osteo'),('osteomal|vitamin-d|eisenm','knochen'),('rheumatoide|psoriasis-ar|lupus','gelenke'),('polymyal','schultermuskeln'),('fibro|muskelkater|gliederschm|erschoepf','muskeln'),('polyneurop|post-zoster|^guertelrose|crps|chronischer','nerven')]
 R=[(re.compile(a),c) for a,c in R]
+# neue Einträge: id → (Zone, 3D-Teil)
+FEST={'schlaganfall':('kopf','hirn'),'tia':('kopf','hirn'),'sepsis':('ganz',None),'herzschwaeche':('herz','herz'),'uebergewicht':('ganz',None),'schlafapnoe':('hals','rachen'),'demenz':('kopf','hirn'),'parkinson':('kopf','hirn'),'epilepsie':('kopf','hirn'),'multiple-sklerose':('kopf','hirn'),'grauer-star':('auge','auge'),'gruener-star':('auge','sehnerv'),'makuladegeneration':('auge','auge'),'brustkrebs':('brust',None),'prostatakrebs':('becken','prostata'),'schwarzer-hautkrebs':('haut',None),'weisser-hautkrebs':('haut',None),'lungenkrebs':('lunge','lunge'),'gebaermutterhalskrebs':('becken','gebaermutter'),'nasenbluten':('nase','nase'),'wechseljahre':('ganz','eierstock'),'pcos':('becken','eierstock'),'prostatavergroesserung':('becken','prostata'),'erektionsstoerung':('becken',None),'blasenschwaeche':('becken','blase'),'ohnmacht':('ganz',None)}
+PSYCHE={'depression','angststoerung','panikstoerung','burnout','alkoholabhaengigkeit','panikattacke-brust','schlafstoerungen'}
 ohne=[];aus=[]
 idx=json.load(open(D.parent/'modelle/mann/index.json'))['strukturen'];frau=set(json.load(open(D.parent/'modelle/frau-namen.json')))
 for k,(f,g,w) in T.items():
@@ -65,6 +68,9 @@ for i,x in b.items():
     t=next((c for a,c in R if a.search(i)),None)
     if not t and z not in('haut','ganz'): ohne.append(i)
     x['zone']=z;x['bereich']=BEREICH[z];x['teil']=t
+    if i in FEST: z,t=FEST[i]
+    if i in PSYCHE and i!='schlafstoerungen': z='ganz';t=t if 'brust' in i else None
+    x['zone']=z;x['bereich']='psyche' if i in PSYCHE else BEREICH[z];x['teil']=t
     x.pop('_f');aus.append(x)
 aus.sort(key=lambda x:({'häufig':0,'gelegentlich':1,'selten':2}[x['haeufigkeit']],x['name']))
 print(len(aus),'Beschwerden; ohne 3D-Teil:',ohne);print(collections.Counter(x['bereich'] for x in aus))

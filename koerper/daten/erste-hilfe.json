@@ -1,0 +1,946 @@
+[
+ {
+  "id": "wiederbelebung",
+  "name": "Wiederbelebung bei Erwachsenen",
+  "kurz": "Prüfen, 112 rufen, fest und schnell drücken.",
+  "notruf": true,
+  "erkennen": [
+   "Die Person reagiert nicht auf Ansprechen und Schütteln an den Schultern.",
+   "Sie atmet nicht oder nicht normal.",
+   "Schnappatmung zählt nicht als Atmung: Einzelne, langsame, mühsame Atemzüge sind ein Zeichen für einen Herzstillstand."
+  ],
+  "schritte": [
+   {
+    "titel": "Prüfen: Reagiert die Person?",
+    "text": "Sprich sie laut an und schüttle sie vorsichtig an den Schultern."
+   },
+   {
+    "titel": "Rufen: 112 auf Lautsprecher",
+    "text": "Reagiert sie nicht, ruf sofort die 112 an und stell das Handy auf laut. Bitte andere laut um Hilfe."
+   },
+   {
+    "titel": "Atmung prüfen",
+    "text": "Neige den Kopf leicht nach hinten und schau, hör und fühl höchstens 10 Sekunden. Die 112 hilft dir dabei, im Zweifel fang an zu drücken."
+   },
+   {
+    "titel": "Hände auf die Brustmitte",
+    "text": "Knie dich neben die Person und mach den Brustkorb frei. Leg einen Handballen auf die Mitte der Brust, die andere Hand darüber, und streck die Arme."
+   },
+   {
+    "titel": "Drücken: 100 bis 120 Mal pro Minute",
+    "text": "Drück 5 bis 6 cm tief. Lass den Brustkorb danach jedes Mal ganz hochkommen und mach möglichst keine Pausen."
+   },
+   {
+    "titel": "Beatmen nur, wenn du es gelernt hast",
+    "text": "Dann gilt: 30-mal drücken, 2-mal beatmen. Sonst drückst du einfach ohne Pause weiter."
+   },
+   {
+    "titel": "Defibrillator (AED) holen lassen",
+    "text": "Eine zweite Person holt das Gerät. Einschalten, Elektroden wie abgebildet auf die nackte Brust kleben und den Ansagen folgen."
+   },
+   {
+    "titel": "Abwechseln und weitermachen",
+    "text": "Wechselt euch möglichst alle 2 Minuten ab. Hör erst auf, wenn die Person normal atmet, der Rettungsdienst übernimmt oder du nicht mehr kannst."
+   }
+  ],
+  "nicht": [
+   "Nicht warten, weil du Angst hast, etwas falsch zu machen. Nichts zu tun ist der größere Fehler.",
+   "Nicht lange nach dem Puls suchen.",
+   "Das Drücken nicht unterbrechen, um selbst einen Defibrillator zu holen.",
+   "Die Person nicht berühren, während das Gerät den Herzschlag prüft oder einen Schock abgibt."
+  ],
+  "quellen": [
+   {
+    "titel": "ERC/GRC-Leitlinien 2025, deutsche Kurzfassung (Notfall + Rettungsmedizin)",
+    "url": "https://link.springer.com/article/10.1007/s10049-025-01642-0"
+   },
+   {
+    "titel": "Neue Leitlinien zur Wiederbelebung 2025 (Deutscher Rat für Wiederbelebung, GRC)",
+    "url": "https://www.grc-org.de/files/Pressreleases/document/GRC_Pressemitteilung_Leitlinien_final.pdf"
+   },
+   {
+    "titel": "Keine Scheu vor der Wiederbelebung (Deutsche Herzstiftung)",
+    "url": "https://herzstiftung.de/service-und-aktuelles/presse/pressemitteilungen/wiederbelebung-herzdruckmassage"
+   },
+   {
+    "titel": "Atemkontrolle (DRK)",
+    "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/atmung/atemkontrolle/"
+   }
+  ]
+ },
+ {
+  "id": "wiederbelebung-kind",
+  "name": "Wiederbelebung bei Säugling und Kind",
+  "kurz": "112 rufen, 5-mal beatmen, dann 30 zu 2 im Wechsel.",
+  "notruf": true,
+  "erkennen": [
+   "Das Kind reagiert nicht.",
+   "Es atmet nicht, nicht normal oder nur einzeln und schnappend.",
+   "Bei Kindern fehlt am Anfang oft der Sauerstoff. Darum ist Beatmen hier besonders wichtig."
+  ],
+  "schritte": [
+   {
+    "titel": "Ansprechen und 112 rufen",
+    "text": "Sprich das Kind an und berühr es. Reagiert es nicht, ruf sofort die 112 an und stell das Handy auf laut."
+   },
+   {
+    "titel": "Atemwege frei machen, Atmung prüfen",
+    "text": "Heb das Kinn an und neige den Kopf nach hinten, bei einem Säugling (unter 1 Jahr) nur leicht. Schau, hör und fühl höchstens 10 Sekunden."
+   },
+   {
+    "titel": "5-mal beatmen",
+    "text": "Beim Säugling umschließt dein Mund Mund und Nase, beim Kind hältst du die Nase zu. Jedes Mal etwa 1 Sekunde, bis sich die Brust hebt."
+   },
+   {
+    "titel": "Säugling: mit zwei Daumen drücken",
+    "text": "Umfass den Brustkorb mit beiden Händen und leg die Daumen auf die untere Hälfte des Brustbeins. Drück ein Drittel der Brusttiefe, etwa 4 cm."
+   },
+   {
+    "titel": "Kind ab 1 Jahr: mit dem Handballen",
+    "text": "Drück mit einer oder zwei Händen auf die untere Hälfte des Brustbeins. Ein Drittel der Brusttiefe, etwa 5 cm, nie mehr als 6 cm."
+   },
+   {
+    "titel": "Tempo und Wechsel",
+    "text": "Drück 100 bis 120 Mal pro Minute und lass die Brust immer ganz hochkommen. Wechsle: 30-mal drücken, 2-mal beatmen."
+   },
+   {
+    "titel": "Allein und ohne Telefon?",
+    "text": "Hilf zuerst etwa 1 Minute lang. Hol danach Hilfe."
+   },
+   {
+    "titel": "Defibrillator (AED)",
+    "text": "Ist eine zweite Person da, holt sie das Gerät. Nimm für jüngere Kinder möglichst Kinder-Elektroden und folge den Ansagen."
+   },
+   {
+    "titel": "Weitermachen",
+    "text": "Hör erst auf, wenn das Kind normal atmet, der Rettungsdienst übernimmt oder du nicht mehr kannst."
+   }
+  ],
+  "nicht": [
+   "Ein Baby nie schütteln.",
+   "Den Kopf eines Säuglings nicht stark nach hinten beugen.",
+   "Nicht zu viel Luft geben. Es reicht, wenn sich die Brust sichtbar hebt.",
+   "Nicht aufgeben, wenn Beatmen nicht klappt. Dann drückst du ohne Beatmung weiter."
+  ],
+  "quellen": [
+   {
+    "titel": "Lebenserhaltende Maßnahmen bei Kindern, Leitlinie 2025 (Notfall + Rettungsmedizin)",
+    "url": "https://link.springer.com/article/10.1007/s10049-025-01652-y"
+   },
+   {
+    "titel": "Leitlinie 2025: Wiederbelebung bei Kindern (ERC, englisch)",
+    "url": "https://www.erc.edu/media/03xnpjmj/gl2025-09-pls-e.pdf"
+   },
+   {
+    "titel": "Laienreanimation bei Kindern (Deutsche Herzstiftung)",
+    "url": "https://herzstiftung.de/system/files/2025-09/Kinderreanimation-kompakt.pdf"
+   },
+   {
+    "titel": "Reanimation bei Säuglingen (Johanniter)",
+    "url": "https://acht.johanniter.de/erste-hilfe/schritt-fuer-schritt-reanimation-bei-saeuglingen/"
+   }
+  ]
+ },
+ {
+  "id": "bewusstlos",
+  "name": "Bewusstlos, atmet aber normal",
+  "kurz": "112 rufen und in die stabile Seitenlage bringen.",
+  "notruf": true,
+  "erkennen": [
+   "Die Person reagiert nicht auf Ansprechen und Schütteln an den Schultern.",
+   "Sie atmet normal: Die Brust hebt und senkt sich regelmäßig.",
+   "Atmet sie nicht normal, geh sofort zur Wiederbelebung."
+  ],
+  "schritte": [
+   {
+    "titel": "112 rufen",
+    "text": "Ruf sofort die 112 an und stell das Handy auf laut."
+   },
+   {
+    "titel": "Atmung prüfen",
+    "text": "Neige den Kopf leicht nach hinten und schau, hör und fühl höchstens 10 Sekunden. Keine normale Atmung: Wiederbelebung beginnen."
+   },
+   {
+    "titel": "Nahen Arm anwinkeln",
+    "text": "Knie dich daneben und streck die Beine der Person. Leg den nahen Arm angewinkelt nach oben, die Handfläche zeigt nach oben."
+   },
+   {
+    "titel": "Hand an die Wange legen",
+    "text": "Führ den fernen Arm über die Brust und leg den Handrücken an die Wange. Halt die Hand dort fest."
+   },
+   {
+    "titel": "Zu dir drehen",
+    "text": "Fass den fernen Oberschenkel, beug das Bein und zieh die Person zu dir herüber. Das obere Bein liegt im rechten Winkel."
+   },
+   {
+    "titel": "Kopf nach hinten, Mund auf",
+    "text": "Neige den Kopf nach hinten und öffne den Mund leicht. Der Mund soll der tiefste Punkt sein, damit Erbrochenes ablaufen kann."
+   },
+   {
+    "titel": "Zudecken und dabeibleiben",
+    "text": "Prüf die Atmung immer wieder. Atmet die Person nicht mehr normal, dreh sie auf den Rücken und beginn mit der Wiederbelebung."
+   },
+   {
+    "titel": "Bei Babys und nach Unfällen",
+    "text": "Neige den Kopf eines Babys nur leicht nach hinten. Bei einem Baby oder nach einem schweren Unfall frag die 112, wie du die Person lagern sollst."
+   }
+  ],
+  "nicht": [
+   "Nicht allein lassen.",
+   "Nichts zu essen oder zu trinken geben.",
+   "Bei Schnappatmung nicht in die Seitenlage bringen, sondern wiederbeleben."
+  ],
+  "quellen": [
+   {
+    "titel": "Stabile Seitenlage (DRK)",
+    "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/stabile-seitenlage/"
+   },
+   {
+    "titel": "Atemkontrolle (DRK)",
+    "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/atmung/atemkontrolle/"
+   },
+   {
+    "titel": "Leitlinie 2025: Erste Hilfe (ERC, englisch)",
+    "url": "https://www.erc.edu/media/i2vllpae/gl2025-12-faid-e.pdf"
+   },
+   {
+    "titel": "ERC/GRC-Leitlinien 2025, deutsche Kurzfassung (Notfall + Rettungsmedizin)",
+    "url": "https://link.springer.com/article/10.1007/s10049-025-01642-0"
+   }
+  ]
+ },
+ {
+  "id": "verschlucken",
+  "name": "Verschlucken: etwas steckt in den Atemwegen",
+  "kurz": "Husten lassen. Geht das nicht: 5-mal auf den Rücken.",
+  "notruf": true,
+  "erkennen": [
+   "Plötzlich Atemnot oder Husten, oft beim Essen oder Spielen.",
+   "Solange jemand kräftig husten, sprechen oder weinen kann, kommt noch Luft durch.",
+   "Gefährlich: kein Ton, kein wirksames Husten, keine Luft."
+  ],
+  "schritte": [
+   {
+    "titel": "Zum Husten ermutigen",
+    "text": "Kann die Person kräftig husten, lass sie husten und bleib dabei. Greif erst ein, wenn das Husten nicht geht oder nicht mehr hilft."
+   },
+   {
+    "titel": "112 rufen lassen",
+    "text": "Bekommt sie keine Luft, soll sofort jemand die 112 rufen. Bist du allein, stell das Handy auf laut und hilf weiter."
+   },
+   {
+    "titel": "Ab 1 Jahr: 5-mal auf den Rücken",
+    "text": "Beug die Person nach vorn. Schlag mit dem Handballen bis zu 5-mal kräftig zwischen die Schulterblätter und prüf jedes Mal, ob es sich gelöst hat."
+   },
+   {
+    "titel": "Ab 1 Jahr: 5-mal in den Oberbauch",
+    "text": "Stell oder knie dich dahinter und leg eine Faust zwischen Nabel und Brustbein. Fass sie mit der anderen Hand und zieh bis zu 5-mal kräftig nach innen und oben."
+   },
+   {
+    "titel": "Schwangere und sehr starkes Übergewicht",
+    "text": "Drück nicht auf den Bauch, sondern in gleicher Haltung auf die Mitte der Brust."
+   },
+   {
+    "titel": "Baby unter 1 Jahr: 5-mal auf den Rücken",
+    "text": "Leg das Baby bäuchlings auf deinen Unterarm, den Kopf tiefer als die Brust, und stütz den Kopf. Gib bis zu 5 Schläge zwischen die Schulterblätter."
+   },
+   {
+    "titel": "Baby unter 1 Jahr: 5-mal auf die Brust",
+    "text": "Dreh es auf den Rücken und umfass die Brust mit beiden Händen. Drück bis zu 5-mal mit beiden Daumen auf die untere Hälfte des Brustbeins."
+   },
+   {
+    "titel": "Abwechseln",
+    "text": "Wechsle zwischen 5 Schlägen auf den Rücken und 5 Mal drücken. Hör auf, sobald die Person hustet, atmet oder weint."
+   },
+   {
+    "titel": "Bewusstlos? Wiederbelebung",
+    "text": "Reagiert die Person nicht mehr, beginn sofort mit der Wiederbelebung."
+   },
+   {
+    "titel": "Danach zum Arzt",
+    "text": "Wer auf Bauch oder Brust gedrückt wurde, muss ärztlich untersucht werden. Es kann innere Verletzungen geben."
+   }
+  ],
+  "nicht": [
+   "Bei Babys unter 1 Jahr nie auf den Bauch drücken.",
+   "Nicht blind mit dem Finger im Mund suchen. Hol nur heraus, was du gut siehst.",
+   "Nicht auf den Rücken schlagen, solange die Person kräftig husten kann."
+  ],
+  "quellen": [
+   {
+    "titel": "ERC/GRC-Leitlinien 2025, deutsche Kurzfassung (Notfall + Rettungsmedizin)",
+    "url": "https://link.springer.com/article/10.1007/s10049-025-01642-0"
+   },
+   {
+    "titel": "Leitlinie 2025: Wiederbelebung bei Kindern (ERC, englisch)",
+    "url": "https://www.erc.edu/media/03xnpjmj/gl2025-09-pls-e.pdf"
+   },
+   {
+    "titel": "Ersticken (DRK)",
+    "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/ersticken/"
+   },
+   {
+    "titel": "Wiederherstellen und Sichern der Atemwege (MSD Manual, Profi-Ausgabe)",
+    "url": "https://msdmanuals.com/de-de/profi/intensivmedizin/atemstillstand/wiederherstellen-und-sichern-der-atemwege"
+   }
+  ]
+ },
+ {
+  "id": "schlaganfall-hilfe",
+  "name": "Schlaganfall: schnell helfen",
+  "kurz": "Gesicht, Arme, Sprache prüfen. Sofort 112.",
+  "notruf": true,
+  "erkennen": [
+   "Gesicht: Beim Lächeln hängt ein Mundwinkel.",
+   "Arme: Beide Arme nach vorn heben, die Handflächen nach oben. Ein Arm sinkt oder dreht sich.",
+   "Sprache: Ein einfacher Satz klingt verwaschen oder gelingt nicht.",
+   "Auch möglich: plötzliche Sehstörung, Taubheit, Schwindel oder sehr starker Kopfschmerz."
+  ],
+  "schritte": [
+   {
+    "titel": "Kurz testen",
+    "text": "Bitte die Person zu lächeln, beide Arme zu heben und einen Satz nachzusprechen. Klappt eines davon plötzlich nicht, denk an einen Schlaganfall."
+   },
+   {
+    "titel": "112 rufen",
+    "text": "Sag am Telefon: „Verdacht auf Schlaganfall“. Ruf auch an, wenn die Zeichen wieder verschwinden."
+   },
+   {
+    "titel": "Uhrzeit merken",
+    "text": "Merk dir, wann es begann oder wann die Person zuletzt gesund war. Das ist wichtig für die Behandlung."
+   },
+   {
+    "titel": "Bequem lagern",
+    "text": "Ist die Person wach, lagere den Oberkörper etwas erhöht. Öffne enge Kleidung und beruhige sie."
+   },
+   {
+    "titel": "Bewusstlos?",
+    "text": "Atmet sie normal, bring sie in die stabile Seitenlage. Atmet sie nicht normal, beginn mit der Wiederbelebung."
+   }
+  ],
+  "nicht": [
+   "Nichts zu essen oder zu trinken geben, auch keine Tabletten. Schlucken kann gestört sein.",
+   "Nicht abwarten, ob es besser wird.",
+   "Nicht allein lassen.",
+   "Nicht selbst ins Krankenhaus fahren."
+  ],
+  "quellen": [
+   {
+    "titel": "Verhalten im Notfall (Stiftung Deutsche Schlaganfall-Hilfe)",
+    "url": "https://www.schlaganfall-hilfe.de/de/verstehen-vermeiden/verhalten-im-notfall"
+   },
+   {
+    "titel": "Der FAST-Test (Stiftung Deutsche Schlaganfall-Hilfe)",
+    "url": "https://www.schlaganfall-hilfe.de/fileadmin/files/user_upload/Flyer_Notfall.pdf"
+   },
+   {
+    "titel": "Schlaganfall: Erste Hilfe (DRK)",
+    "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/schlaganfall/"
+   }
+  ]
+ },
+ {
+  "id": "herzinfarkt-hilfe",
+  "name": "Herzinfarkt: schnell helfen",
+  "kurz": "Brustschmerz über 5 Minuten? Sofort 112.",
+  "notruf": true,
+  "erkennen": [
+   "Druck, Enge, Brennen oder Schmerz in der Brust, länger als 5 Minuten.",
+   "Der Schmerz kann in Arme, Rücken, Hals, Kiefer oder Oberbauch ziehen.",
+   "Oft dabei: Atemnot, kalter Schweiß, Übelkeit, Angst.",
+   "Manchmal fehlt der starke Brustschmerz, bei Frauen häufiger. Dann fallen eher Atemnot, Übelkeit, Schwindel oder ungewöhnliche Müdigkeit auf."
+  ],
+  "schritte": [
+   {
+    "titel": "112 rufen",
+    "text": "Ruf sofort an, auch wenn du nicht sicher bist. Sag: „Verdacht auf Herzinfarkt“."
+   },
+   {
+    "titel": "Oberkörper hoch",
+    "text": "Lagere die Person bequem mit erhöhtem Oberkörper. Sie soll sich nicht anstrengen."
+   },
+   {
+    "titel": "Kleidung öffnen, beruhigen",
+    "text": "Öffne enge Kleidung, halt Neugierige fern und sprich ruhig mit ihr."
+   },
+   {
+    "titel": "Defibrillator suchen lassen",
+    "text": "Ist noch jemand da, soll er schauen, wo der nächste Defibrillator (AED) hängt."
+   },
+   {
+    "titel": "Bewusstlos und keine normale Atmung?",
+    "text": "Beginn sofort mit der Herzdruckmassage: 100 bis 120 Mal pro Minute, 5 bis 6 cm tief."
+   }
+  ],
+  "nicht": [
+   "Nicht selbst ins Krankenhaus fahren und auch kein Taxi nehmen.",
+   "Nicht auf den Hausarzt oder die 116 117 warten.",
+   "Nicht allein lassen. Das Herz kann plötzlich stehen bleiben.",
+   "Keine Medikamente auf eigene Faust geben. Ob Acetylsalicylsäure sinnvoll ist, klärst du mit der 112."
+  ],
+  "quellen": [
+   {
+    "titel": "Erste Hilfe bei Herzinfarkt und Herzstillstand (Deutsche Herzstiftung)",
+    "url": "https://herzstiftung.de/infos-zu-herzerkrankungen/herzinfarkt/erste-hilfe"
+   },
+   {
+    "titel": "Bei Herzinfarkt-Verdacht unbedingt Notruf 112 (Deutsche Herzstiftung)",
+    "url": "https://herzstiftung.de/service-und-aktuelles/presse/pressemitteilungen/notruf112"
+   },
+   {
+    "titel": "Herzinfarkt: Symptome und Erste Hilfe (DRK)",
+    "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/herzinfarkt/"
+   },
+   {
+    "titel": "Leitlinie 2025: Erste Hilfe (ERC, englisch)",
+    "url": "https://www.erc.edu/media/i2vllpae/gl2025-12-faid-e.pdf"
+   }
+  ]
+ },
+ {
+  "id": "blutung",
+  "name": "Starke Blutung",
+  "kurz": "Fest auf die Wunde drücken und 112 rufen.",
+  "notruf": true,
+  "erkennen": [
+   "Blut spritzt, fließt stark oder tränkt schnell Stoff und Kleidung.",
+   "Warnzeichen für hohen Blutverlust: blass, kalter Schweiß, unruhig, benommen."
+  ],
+  "schritte": [
+   {
+    "titel": "Sofort fest drücken",
+    "text": "Drück mit einem sauberen Tuch oder der Hand direkt und fest auf die Wunde. Zieh Handschuhe an, wenn welche da sind."
+   },
+   {
+    "titel": "112 rufen",
+    "text": "Ruf die 112 oder lass jemanden anrufen. Drück dabei weiter."
+   },
+   {
+    "titel": "Hinlegen, Arm oder Bein hoch",
+    "text": "Die Person soll sich hinlegen. Halt den verletzten Arm oder das Bein hoch, wenn das geht."
+   },
+   {
+    "titel": "Druckverband anlegen",
+    "text": "Leg eine Wundauflage auf und wickle 2 bis 3 Runden. Leg ein geschlossenes Verbandpäckchen als Polster darauf und wickle fest weiter."
+   },
+   {
+    "titel": "Kein Verband möglich?",
+    "text": "An Kopf und Rumpf, oder wenn der Verband nicht reicht, drückst du mit der Hand weiter, bis Hilfe da ist."
+   },
+   {
+    "titel": "Letzte Stufe: Tourniquet",
+    "text": "Nur bei lebensgefährlicher Blutung an Arm oder Bein, die Drücken nicht stoppt. Leg das fertige Abbindesystem 5 bis 7 cm oberhalb der Wunde an, nie auf ein Gelenk."
+   },
+   {
+    "titel": "Tourniquet: festziehen, Zeit notieren",
+    "text": "Zieh zu, bis die Blutung stoppt, auch wenn es wehtut. Schreib die Uhrzeit auf, lösen dürfen es nur Fachleute."
+   },
+   {
+    "titel": "Warm halten",
+    "text": "Deck die Person zu und beobachte die Atmung."
+   }
+  ],
+  "nicht": [
+   "Gegenstände, die in der Wunde stecken, nicht herausziehen. Polster sie rundum ab, bis Hilfe kommt.",
+   "Ein Druckverband soll nicht abbinden. Werden Finger oder Zehen blau, kalt oder taub, wickle ihn etwas lockerer.",
+   "Nicht mit Gürtel oder Schnur abbinden, wenn du es nicht gelernt hast.",
+   "Ein Tourniquet nicht wieder öffnen."
+  ],
+  "quellen": [
+   {
+    "titel": "Leitlinie 2025: Erste Hilfe (ERC, englisch)",
+    "url": "https://www.erc.edu/media/i2vllpae/gl2025-12-faid-e.pdf"
+   },
+   {
+    "titel": "Starke Blutungen (DRK)",
+    "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/blutungen-und-blutstillung/blutungen/"
+   },
+   {
+    "titel": "Druckverband (DRK)",
+    "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/wundbehandlung/druckverband/"
+   },
+   {
+    "titel": "Handbuch zur Ersten Hilfe (DGUV)",
+    "url": "https://publikationen.dguv.de/widgets/pdf/download/article/826"
+   }
+  ]
+ },
+ {
+  "id": "verbrennung",
+  "name": "Verbrennung und Verbrühung",
+  "kurz": "Kleine Stellen kühlen, große abdecken. Kein Eis.",
+  "notruf": false,
+  "erkennen": [
+   "Rötung und Schmerz, wie bei einem Sonnenbrand.",
+   "Blasen, nässende oder sehr schmerzhafte Haut.",
+   "Weiße, graue oder schwarze Haut. Tut sie kaum weh, ist die Verletzung oft besonders tief."
+  ],
+  "schritte": [
+   {
+    "titel": "Hitze stoppen",
+    "text": "Lösch brennende Kleidung und bring die Person weg von der Hitze. Achte auf deine eigene Sicherheit."
+   },
+   {
+    "titel": "Kleidung und Schmuck ausziehen",
+    "text": "Zieh heiße oder nasse Kleidung vorsichtig aus und nimm Ringe ab. Was an der Haut klebt, bleibt dran."
+   },
+   {
+    "titel": "Erwachsene: kleine Stellen kühlen",
+    "text": "Kühl sofort mit fließendem, kühlem Wasser, laut DRK mindestens 20 Minuten. „Klein“ heißt: höchstens so groß wie die Handfläche der verletzten Person."
+   },
+   {
+    "titel": "Kinder: kürzer und handwarm",
+    "text": "Kühl nur kleine Stellen, mit handwarmem Wasser und höchstens 10 Minuten. Kinder kühlen schnell aus."
+   },
+   {
+    "titel": "Große Flächen nicht kühlen",
+    "text": "Ist die Fläche größer oder die Person bewusstlos, droht Unterkühlung. Deck sie zu und halt sie warm."
+   },
+   {
+    "titel": "Locker abdecken",
+    "text": "Leg einen keimfreien, trockenen Verband oder Frischhaltefolie locker auf. Nicht fest umwickeln."
+   },
+   {
+    "titel": "Wann 112?",
+    "text": "Bei großen oder tiefen Verbrennungen, bei Rauch in der Lunge, Atemnot oder Strom. Auch bei Verbrennungen im Gesicht und bei Babys und Kleinkindern lieber anrufen."
+   },
+   {
+    "titel": "Wann zum Arzt?",
+    "text": "Bei Blasen, an Händen, Füßen, Gelenken oder im Genitalbereich, und wenn du unsicher bist."
+   }
+  ],
+  "nicht": [
+   "Kein Eis, kein Eiswasser und keine Kühlpacks direkt auf die Haut.",
+   "Keine Hausmittel: kein Mehl, Öl, Butter oder Zahnpasta.",
+   "Blasen nicht öffnen.",
+   "Festklebende Kleidung nicht abreißen."
+  ],
+  "quellen": [
+   {
+    "titel": "Verbrennungen und Brandwunden (DRK)",
+    "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/verbrennungen/"
+   },
+   {
+    "titel": "Erste Hilfe bei Verbrennungen (kindergesundheit-info.de)",
+    "url": "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/alltagstipps/sicher-im-alltag/thermische-verletzungen/"
+   },
+   {
+    "titel": "Leitlinie Thermische Verletzungen bei Erwachsenen, 2025 (AWMF)",
+    "url": "https://register.awmf.org/assets/guidelines/044-001l_S2k_Behandlung-thermische-Verletzungen-Erwachsenen_2025-11.pdf"
+   },
+   {
+    "titel": "Erste Hilfe bei Brandverletzungen (Deutsche Gesellschaft für Verbrennungsmedizin)",
+    "url": "https://verbrennungsmedizin.de/leitlinien-erste-hilfe-brandverletzungen"
+   }
+  ]
+ },
+ {
+  "id": "vergiftung",
+  "name": "Vergiftung",
+  "kurz": "Giftnotruf anrufen. Bei Ohnmacht oder Atemnot 112.",
+  "notruf": false,
+  "erkennen": [
+   "Leere Packung, angebrochene Flasche oder Pflanzenreste neben der Person.",
+   "Übelkeit, Erbrechen, Bauchweh, Schwindel, Schläfrigkeit, Verwirrung oder Krämpfe.",
+   "Oft gibt es am Anfang keine Beschwerden. Ruf trotzdem an."
+  ],
+  "schritte": [
+   {
+    "titel": "Lebensgefahr? 112",
+    "text": "Bei Bewusstlosigkeit, Atemnot, Krampfanfall oder starker Benommenheit ruf sofort die 112. Achte bei Gas oder Rauch zuerst auf dich selbst."
+   },
+   {
+    "titel": "Sonst: Giftnotruf anrufen",
+    "text": "Er ist Tag und Nacht erreichbar. Kommst du bei deinem nicht durch, ruf einen anderen an."
+   },
+   {
+    "titel": "Das wollen sie wissen",
+    "text": "Wer (Alter, Gewicht), was, wie viel, wann, wie es der Person geht. Halt Packung, Etikett oder Pflanzenreste bereit."
+   },
+   {
+    "titel": "Reste entfernen",
+    "text": "Wisch Reste aus dem Mund. Ob und was die Person trinken soll, sagt dir der Giftnotruf."
+   },
+   {
+    "titel": "Auge oder Haut betroffen?",
+    "text": "Zieh benetzte Kleidung aus und spül 10 bis 15 Minuten mit lauwarmem Wasser. Beim Auge läuft das Wasser vom inneren Winkel nach außen."
+   },
+   {
+    "titel": "Giftnotruf Berlin",
+    "text": "030 19240. Zuständig für Berlin und Brandenburg."
+   },
+   {
+    "titel": "Giftnotruf Bonn",
+    "text": "0228 19240. Zuständig für Nordrhein-Westfalen."
+   },
+   {
+    "titel": "Giftnotruf Erfurt",
+    "text": "0361 730730. Zuständig für Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt und Thüringen."
+   },
+   {
+    "titel": "Giftnotruf Freiburg",
+    "text": "0761 19240. Zuständig für Baden-Württemberg."
+   },
+   {
+    "titel": "Giftnotruf Göttingen",
+    "text": "0551 19240. Zuständig für Bremen, Hamburg, Niedersachsen und Schleswig-Holstein."
+   },
+   {
+    "titel": "Giftnotruf Mainz",
+    "text": "06131 19240. Zuständig für Hessen, Rheinland-Pfalz und das Saarland."
+   },
+   {
+    "titel": "Giftnotruf München",
+    "text": "089 19240. Zuständig für Bayern."
+   }
+  ],
+  "nicht": [
+   "Kein Erbrechen auslösen.",
+   "Keine Milch geben. Sie kann die Aufnahme mancher Gifte fördern.",
+   "Kein Salzwasser geben. Das kann für Kinder lebensgefährlich sein.",
+   "Bewusstlosen nichts in den Mund geben.",
+   "Nicht abwarten, ob Beschwerden kommen."
+  ],
+  "quellen": [
+   {
+    "titel": "Verzeichnis der Giftinformationszentren (Bundesinstitut für Risikobewertung)",
+    "url": "https://www.bfr.bund.de/cm/343/verzeichnis-der-giftinformationszentren.pdf"
+   },
+   {
+    "titel": "Giftnotrufzentralen (kindergesundheit-info.de)",
+    "url": "https://www.kindergesundheit-info.de/themen/sicher-aufwachsen/notfall-infos/giftinformationszentralen-giftnotruf/"
+   },
+   {
+    "titel": "Risiko Vergiftungsunfälle bei Kindern (Bundesinstitut für Risikobewertung)",
+    "url": "https://www.bfr.bund.de/cm/350/risiko-vergiftungsunfaelle-bei-kindern.pdf"
+   },
+   {
+    "titel": "Notfall- und Beratungsnummern, Stand Mai 2026 (betanet)",
+    "url": "https://www.betanet.de/notfall-und-beratungsnummern.html?pdf=1378"
+   }
+  ]
+ },
+ {
+  "id": "allergie-schock",
+  "name": "Allergischer Schock (Anaphylaxie)",
+  "kurz": "Adrenalin-Pen in den Oberschenkel, dann 112.",
+  "notruf": true,
+  "erkennen": [
+   "Beginn meist wenige Minuten nach Essen, Insektenstich oder Medikament.",
+   "Haut: Quaddeln, Juckreiz, Rötung, Schwellung im Gesicht.",
+   "Atmung: Heiserkeit, Pfeifen, Engegefühl, Atemnot.",
+   "Kreislauf und Bauch: Schwindel, Herzrasen, Ohnmacht, Erbrechen, Bauchkrämpfe.",
+   "Gefährlich: Atemnot, Kreislaufschwäche oder Beschwerden an zwei Stellen zugleich, etwa Haut und Bauch."
+  ],
+  "schritte": [
+   {
+    "titel": "Auslöser stoppen",
+    "text": "Nicht weiteressen, das Medikament nicht weiter nehmen. Bitte andere um Hilfe."
+   },
+   {
+    "titel": "Adrenalin-Pen benutzen",
+    "text": "Hat die Person einen Notfall-Pen: Kappe ab, fest außen auf den Oberschenkel drücken, notfalls durch die Kleidung. Halt ihn so lange, wie es auf dem Pen steht."
+   },
+   {
+    "titel": "112 rufen",
+    "text": "Sag: „allergischer Schock“, und ruf auch an, wenn der Pen schon hilft. Ist kein Pen da, ruf sofort an."
+   },
+   {
+    "titel": "Richtig lagern",
+    "text": "Bei Atemnot hinsetzen. Bei Schwindel oder Schwäche hinlegen und die Beine hochlegen."
+   },
+   {
+    "titel": "Zweiter Pen nach 5 Minuten",
+    "text": "Wird es nach etwa 5 Minuten nicht besser und ist ein zweiter Pen da, benutz ihn."
+   },
+   {
+    "titel": "Weitere Mittel aus dem Notfallset",
+    "text": "Allergiemittel, Kortison oder Asthmaspray kommen erst nach dem Adrenalin. Sie ersetzen es nicht."
+   },
+   {
+    "titel": "Bewusstlos?",
+    "text": "Bei normaler Atmung stabile Seitenlage. Ohne normale Atmung Wiederbelebung."
+   },
+   {
+    "titel": "Ins Krankenhaus",
+    "text": "Die Beschwerden können nach Stunden wiederkommen. Deshalb gehört die Person zur Beobachtung in die Klinik."
+   }
+  ],
+  "nicht": [
+   "Nicht aufstehen oder herumlaufen lassen, auch wenn es besser wird.",
+   "Nicht mit dem Adrenalin warten, bis es schlimmer wird.",
+   "Nicht allein lassen."
+  ],
+  "quellen": [
+   {
+    "titel": "Leitlinie 2025: Erste Hilfe (ERC, englisch)",
+    "url": "https://www.erc.edu/media/i2vllpae/gl2025-12-faid-e.pdf"
+   },
+   {
+    "titel": "Anaphylaxie-Notfallplan 2025 (Deutscher Allergie- und Asthmabund)",
+    "url": "https://www.daab.de/fileadmin/images/Anaphylaxie/Im_Alltag/Anaphylaxie-Notfallplan-04-2025-final1.pdf"
+   },
+   {
+    "titel": "Wie wird eine Anaphylaxie behandelt? (Allergieinformationsdienst)",
+    "url": "https://www.allergieinformationsdienst.de/krankheitsbilder/anaphylaxie/behandlung"
+   },
+   {
+    "titel": "Leitlinie Akuttherapie der Anaphylaxie (AWMF)",
+    "url": "https://register.awmf.org/assets/guidelines/061-025l_S2k_Akuttherapie-Management-Anaphylaxie_2021-10.pdf"
+   }
+  ]
+ },
+ {
+  "id": "krampfanfall",
+  "name": "Krampfanfall",
+  "kurz": "Schützen, Zeit stoppen. Ab 5 Minuten 112.",
+  "notruf": false,
+  "erkennen": [
+   "Die Person stürzt, wird steif und zuckt an Armen und Beinen.",
+   "Sie reagiert nicht, die Augen sind oft offen.",
+   "Meist ist es nach 1 bis 2 Minuten vorbei. Danach ist die Person müde oder verwirrt."
+  ],
+  "schritte": [
+   {
+    "titel": "Auf die Uhr schauen",
+    "text": "Merk dir, wann der Anfall beginnt. Bleib ruhig und bleib da."
+   },
+   {
+    "titel": "Vor Verletzungen schützen",
+    "text": "Räum harte und spitze Dinge weg. Leg etwas Weiches unter den Kopf und lockere enge Kleidung am Hals."
+   },
+   {
+    "titel": "Wann 112?",
+    "text": "Ruf an, wenn der Anfall länger als 5 Minuten dauert, wieder beginnt oder wohl der erste ist. Auch bei Verletzung, Atemproblemen oder wenn die Person nicht zu sich kommt."
+   },
+   {
+    "titel": "Im Zweifel anrufen",
+    "text": "Kennst du die Person nicht oder bist du unsicher, ruf die 112. Das gilt auch, wenn ein Kind krampft."
+   },
+   {
+    "titel": "Danach: Seitenlage",
+    "text": "Ist sie noch nicht wach und atmet normal, bring sie in die stabile Seitenlage. Atmet sie nicht normal, beginn mit der Wiederbelebung."
+   },
+   {
+    "titel": "Dabeibleiben",
+    "text": "Bleib, bis sie wieder ganz klar ist. Sprich ruhig und schütz sie vor Zuschauern."
+   }
+  ],
+  "nicht": [
+   "Nicht festhalten und nicht auf den Boden drücken.",
+   "Nichts zwischen die Zähne schieben.",
+   "Nichts zu trinken und keine Tabletten geben, solange die Person nicht ganz wach ist.",
+   "Ein krampfendes Kind nie schütteln."
+  ],
+  "quellen": [
+   {
+    "titel": "Was tun, wenn jemand einen epileptischen Anfall hat? (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/was-tun-wenn-jemand-einen-epileptischen-anfall-hat.html"
+   },
+   {
+    "titel": "Hirnbedingte Krampfanfälle (DRK)",
+    "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/hirnbedingte-krampfanfaelle/"
+   },
+   {
+    "titel": "Erste Hilfe beim Krampfanfall (Johanniter)",
+    "url": "https://acht.johanniter.de/erste-hilfe/erste-hilfe-tipps-krampfanfaelle/"
+   }
+  ]
+ },
+ {
+  "id": "nasenbluten-hilfe",
+  "name": "Nasenbluten",
+  "kurz": "Kopf nach vorn und Nase 10 Minuten zudrücken.",
+  "notruf": false,
+  "erkennen": [
+   "Blut läuft aus einem oder beiden Nasenlöchern.",
+   "Meist kommt es aus kleinen Adern vorn in der Nase und ist harmlos.",
+   "Läuft Blut trotz vorgebeugtem Kopf in den Rachen, kann die Quelle weiter hinten liegen."
+  ],
+  "schritte": [
+   {
+    "titel": "Aufrecht hinsetzen, Kopf nach vorn",
+    "text": "So läuft das Blut nicht in den Rachen. Spuck Blut im Mund aus."
+   },
+   {
+    "titel": "Nase zudrücken",
+    "text": "Drück die weichen Nasenflügel fest zusammen und atme durch den Mund. Kinder 10 Minuten, Erwachsene 10 bis 15 Minuten ohne Pause."
+   },
+   {
+    "titel": "Nacken kühlen",
+    "text": "Leg ein kaltes Tuch in den Nacken. Wickle Kühlpacks immer in ein Tuch."
+   },
+   {
+    "titel": "Blutet es weiter?",
+    "text": "Hört es nach etwa 20 Minuten nicht auf, bei Kindern nach 10 bis 15 Minuten, brauchst du ärztliche Hilfe. Drück bis dahin weiter."
+   },
+   {
+    "titel": "Wann 112?",
+    "text": "Bei sehr starker Blutung, Atemnot, Schwindel oder Ohnmacht. Auch wenn Blut trotz vorgebeugtem Kopf in den Rachen läuft oder die Nase sichtbar verletzt ist."
+   },
+   {
+    "titel": "Nach einem Schlag auf den Kopf",
+    "text": "Läuft helle, klare Flüssigkeit aus der Nase, ruf sofort die 112."
+   },
+   {
+    "titel": "Danach schonen",
+    "text": "Kommt es öfter vor oder nimmst du Blutverdünner, sprich mit deiner Ärztin oder deinem Arzt."
+   }
+  ],
+  "nicht": [
+   "Den Kopf nicht in den Nacken legen.",
+   "Nicht zwischendurch loslassen, um nachzuschauen.",
+   "Blut nicht schlucken. Davon wird vielen übel."
+  ],
+  "quellen": [
+   {
+    "titel": "Was tun bei Nasenbluten? (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/was-tun-bei-nasenbluten.html"
+   },
+   {
+    "titel": "Nasenbluten: Sofortmaßnahmen (HNO-Ärzte im Netz)",
+    "url": "https://www.hno-aerzte-im-netz.de/krankheiten/nasenbluten/sofortmassnahmen.html"
+   },
+   {
+    "titel": "Nasenbluten: Wann muss man zum Arzt? (HNO-Ärzte im Netz)",
+    "url": "https://www.hno-aerzte-im-netz.de/krankheiten/nasenbluten/wann-muss-man-zum-arzt.html"
+   }
+  ]
+ },
+ {
+  "id": "hitze",
+  "name": "Hitzschlag, Sonnenstich, Hitzeerschöpfung",
+  "kurz": "In den Schatten und kühlen. Bei Verwirrung 112.",
+  "notruf": true,
+  "erkennen": [
+   "Hitzschlag, Lebensgefahr: sehr heißer Körper (etwa 40 °C oder mehr), verwirrt, benommen, Krämpfe oder Ohnmacht.",
+   "Sonnenstich: heißer, roter Kopf, Kopfschmerz, Übelkeit, steifer Nacken. Der Körper ist meist normal warm.",
+   "Hitzeerschöpfung: blass, viel kalter Schweiß, Schwindel, Schwäche, aber klar im Kopf."
+  ],
+  "schritte": [
+   {
+    "titel": "Aus der Hitze",
+    "text": "Bring die Person in den Schatten oder in einen kühlen Raum. Zieh ihr überflüssige Kleidung aus."
+   },
+   {
+    "titel": "112 bei Verdacht auf Hitzschlag",
+    "text": "Ruf sofort an bei Verwirrung, Benommenheit, Krämpfen, Ohnmacht oder sehr heißem Körper. Bei leichter Erschöpfung hilf zuerst selbst und beobachte."
+   },
+   {
+    "titel": "Hitzschlag: sofort stark kühlen",
+    "text": "Kühl den ganzen Körper mit allem, was da ist: kaltes Wasser, nasse Tücher, Ventilator. Am besten wirkt ein kaltes Bad bis zum Hals, nur wenn die Person wach ist und ihr sie sicher haltet."
+   },
+   {
+    "titel": "Sonnenstich: Kopf hoch und kühlen",
+    "text": "Lagere den Oberkörper erhöht. Kühl Kopf und Nacken mit feuchten Tüchern."
+   },
+   {
+    "titel": "Hitzeerschöpfung: hinlegen, trinken",
+    "text": "Lass die Person liegen. Ist sie ganz wach, gib ihr in kleinen Schlucken etwas mit Salz, zum Beispiel Brühe oder ein Elektrolytgetränk."
+   },
+   {
+    "titel": "Bewusstlos?",
+    "text": "Bei normaler Atmung stabile Seitenlage und weiter kühlen. Ohne normale Atmung Wiederbelebung."
+   },
+   {
+    "titel": "Dabeibleiben",
+    "text": "Wird es nicht bald besser oder kommt Verwirrung dazu, ruf die 112."
+   }
+  ],
+  "nicht": [
+   "Verwirrten oder Bewusstlosen nichts zu trinken geben.",
+   "Kein Eis direkt auf die Haut legen.",
+   "Keinen Alkohol geben.",
+   "Nicht allein lassen."
+  ],
+  "quellen": [
+   {
+    "titel": "Leitlinie 2025: Erste Hilfe (ERC, englisch)",
+    "url": "https://www.erc.edu/media/i2vllpae/gl2025-12-faid-e.pdf"
+   },
+   {
+    "titel": "Hitzschlag: was tun? (DRK)",
+    "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/hitzschlag/"
+   },
+   {
+    "titel": "Erste Hilfe bei großer Hitze (Johanniter)",
+    "url": "https://www.johanniter.de/presse/nachricht/erste-hilfe-bei-grosser-hitze-13036/"
+   },
+   {
+    "titel": "Gesundheitsrisiken von Hitze (klima-mensch-gesundheit.de)",
+    "url": "https://www.klima-mensch-gesundheit.de/hitzeschutz/gesundheitsrisiken-von-hitze/"
+   }
+  ]
+ },
+ {
+  "id": "notruf",
+  "name": "Notruf 112: richtig anrufen",
+  "kurz": "Wo, was, wie viele, welche, warten.",
+  "notruf": true,
+  "erkennen": [
+   "Lebensgefahr oder Verdacht darauf: Ohnmacht, Atemnot, Brustschmerz, Zeichen für Schlaganfall, starke Blutung, schwerer Unfall.",
+   "Du bist unsicher? Ruf an. Die Leitstelle entscheidet mit dir."
+  ],
+  "schritte": [
+   {
+    "titel": "Sicher anrufen",
+    "text": "Achte zuerst auf deine eigene Sicherheit. Wähl die 112, sie ist in ganz Europa kostenlos, und stell das Handy auf laut."
+   },
+   {
+    "titel": "Wo ist es passiert?",
+    "text": "Sag das zuerst: Ort, Straße, Hausnummer, Stockwerk. Auf der Autobahn helfen die Kilometer-Schilder und die Fahrtrichtung."
+   },
+   {
+    "titel": "Was ist passiert?",
+    "text": "Beschreib es kurz, zum Beispiel: „Mann zusammengebrochen, reagiert nicht“."
+   },
+   {
+    "titel": "Wie viele Menschen sind betroffen?",
+    "text": "Nenn die Zahl der Verletzten oder Kranken."
+   },
+   {
+    "titel": "Welche Beschwerden oder Verletzungen?",
+    "text": "Sag, was du siehst: bewusstlos, atmet nicht normal, blutet stark."
+   },
+   {
+    "titel": "Warten auf Rückfragen",
+    "text": "Leg nicht auf. Die Leitstelle fragt nach und sagt dir Schritt für Schritt, was du tun kannst."
+   },
+   {
+    "titel": "Einweisen",
+    "text": "Schick jemanden an die Straße, der dem Rettungsdienst den Weg zeigt."
+   },
+   {
+    "titel": "Du kannst nicht sprechen?",
+    "text": "Mit der App „nora“ rufst du Hilfe durch Tippen. Richte sie vorher ein, denn du musst dich anmelden."
+   },
+   {
+    "titel": "Nicht lebensgefährlich?",
+    "text": "Der ärztliche Bereitschaftsdienst hat die 116 117. Die Polizei hat die 110."
+   }
+  ],
+  "nicht": [
+   "Nicht als Erster auflegen.",
+   "Nicht erst Angehörige oder die Praxis anrufen, wenn es um Leben geht.",
+   "Bei Lebensgefahr nicht selbst ins Krankenhaus fahren."
+  ],
+  "quellen": [
+   {
+    "titel": "Notruf 112 (DRK)",
+    "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/notruf-112/"
+   },
+   {
+    "titel": "Erste Hilfe und Notruf (BBK)",
+    "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Gesundheit-und-Hygiene/Erste-Hilfe-und-Notruf/erste-hilfe-und-notruf_node.html"
+   },
+   {
+    "titel": "Notruf richtig absetzen (Johanniter)",
+    "url": "https://www.johanniter.de/presse/nachricht/notruf-richtig-absetzen-so-helfen-sie-leben-zu-retten-16564/"
+   },
+   {
+    "titel": "Was ist nora? (Notruf-App der Bundesländer)",
+    "url": "https://www.nora-notruf.de/de-as/was-ist-nora"
+   }
+  ]
+ }
+]

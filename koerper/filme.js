@@ -1,6 +1,7 @@
 // Zeichnungen der animierten Lektionen Nierensteine, Kalkschulter, Schnupfen, Arthrose. zeit 0…7 (ein Schritt = 1), uhr = laufende Sekunden
 import { rampe, kugel } from './film.js';
 const zufall = s => () => (s = (s * 16807) % 2147483647) / 2147483647, { sin, cos, PI, min, max, sqrt, abs, hypot } = Math, viele = (n, s, f) => { const z = zufall(s); return Array.from({ length: n }, (_, i) => f(z, i)); };
+export { zufall, viele, misch, zack, bahn, stoff, strich, glut, auf, pfeil, brocken, virus, lupe, szene };
 const misch = (a, b, k) => a + (b - a) * k, zack = (zeit, a, b, w = .15) => rampe(zeit, a, a + w) * (1 - rampe(zeit, b - w, b));
 
 // weiche Linie durch Punkte

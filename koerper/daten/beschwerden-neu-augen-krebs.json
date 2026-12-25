@@ -1,0 +1,753 @@
+[
+ {
+  "id": "grauer-star",
+  "name": "Grauer Star",
+  "fachname": "Katarakt",
+  "region": "Auge",
+  "ort": "Linse, hinter der Pupille",
+  "art": "Organ",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Du siehst wie durch Nebel oder einen Schleier. Farben wirken blasser, Lampen und Sonne blenden stark, und Autofahren bei Nacht wird anstrengend. Weh tut es normalerweise nicht.",
+  "was_passiert": "Die Augenlinse ist normalerweise klar. Mit den Jahren kann sie sich langsam eintrüben. Dann kommt weniger Licht an der Netzhaut an, und das Bild wird unscharf.",
+  "ursachen": [
+   {
+    "text": "Das Älterwerden: In etwa 9 von 10 Fällen steckt der natürliche Alterungsprozess der Linse dahinter",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Diabetes",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Verletzungen oder Entzündungen im Auge",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Kortison über lange Zeit",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Rauchen",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Viel UV-Licht",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Für gutes, blendfreies Licht beim Lesen sorgen.",
+   "Am Anfang hilft manchmal eine neue Brille.",
+   "Wenn du nachts stark geblendet wirst, das Auto lieber stehen lassen und das Sehen prüfen lassen.",
+   "In Ruhe überlegen, wann eine Operation passt. Entscheidend ist vor allem, wie sehr dich das schlechte Sehen im Alltag stört."
+  ],
+  "mythos": "„Grauer Star und Grüner Star sind fast dasselbe.“ Nein. Beim Grauen Star wird die Linse trüb, und eine Operation kann das Sehen meist wieder verbessern. Beim Grünen Star leidet der Sehnerv, und verlorenes Sehen kommt nicht zurück.",
+  "behandlung": "Wirksam ist nur eine Operation: Die trübe Linse wird gegen eine Kunstlinse getauscht. Etwa 9 von 10 Menschen sehen danach besser. Später kann sich ein Nachstar bilden, der sich gut mit dem Laser behandeln lässt.",
+  "arzt": [
+   "Augenarzttermin, wenn du langsam unschärfer siehst oder dich Licht stark blendet.",
+   "Sofort in augenärztliche Behandlung bei Lichtblitzen, dunklen Flecken oder einem Schatten im Blickfeld: Die Netzhaut könnte sich ablösen.",
+   "Sofort augenärztlich melden, wenn nach einer Augen-Operation Schmerzen, Rötung oder schlechteres Sehen auftreten.",
+   "112 bei plötzlichem Sehverlust, vor allem zusammen mit Lähmung, Taubheit oder Sprachstörung: Es kann ein Schlaganfall sein."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist nicht belegt.",
+   "Nicht rauchen: Rauchen erhöht vermutlich das Risiko, und nach dem Aufhören könnte es wieder sinken.",
+   "Eine Sonnenbrille mit UV-Filter ist bei viel Sonne sinnvoll. Ob sie einen Grauen Star verhindert, ist nicht sicher.",
+   "Bei Diabetes oder längerer Kortison-Behandlung die Augen regelmäßig ärztlich ansehen lassen, wie es die Praxis empfiehlt."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Grauer Star (Katarakt) (gesund.bund.de)",
+    "url": "https://gesund.bund.de/grauer-star-katarakt"
+   },
+   {
+    "titel": "Grauer Star (Katarakt) (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/grauer-star-katarakt.html"
+   },
+   {
+    "titel": "Operation des Grauen Stars (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/operation-des-grauen-stars.html"
+   },
+   {
+    "titel": "Katarakt (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/augenkrankheiten/katarakt-grauer-star/katarakt-grauer-star"
+   }
+  ]
+ },
+ {
+  "id": "gruener-star",
+  "name": "Grüner Star (schleichende Form)",
+  "fachname": "Primäres Offenwinkelglaukom",
+  "region": "Auge",
+  "ort": "Sehnerv, meist an beiden Augen",
+  "art": "Nerv",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Lange merkst du nichts, auch keinen Schmerz. Erst nach Jahren fehlen Teile am Rand des Blickfelds, und du übersiehst zum Beispiel Stufen oder Dinge neben dir.",
+  "was_passiert": "Der Sehnerv leitet Bilder vom Auge zum Gehirn. Beim Grünen Star gehen nach und nach Nervenfasern verloren. Oft ist der Druck im Auge zu hoch, weil Augenwasser schlecht abfließt. Es gibt die Krankheit aber auch bei normalem Druck.",
+  "ursachen": [
+   {
+    "text": "Erhöhter Augeninnendruck, der wichtigste Risikofaktor",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Höheres Alter",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Grüner Star bei nahen Verwandten",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Starke Kurzsichtigkeit",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Kortison über lange Zeit",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Dunkle Hautfarbe",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Diabetes und Bluthochdruck",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Augentropfen jeden Tag nehmen, auch wenn du nichts spürst. Sie schützen das Sehen, das noch da ist.",
+   "Tropfen nicht eigenmächtig absetzen. Bei Nebenwirkungen in der Praxis nach einer Alternative fragen.",
+   "Kontrolltermine einhalten.",
+   "Bei neuen Medikamenten, vor allem Kortison, sagen, dass du Grünen Star hast.",
+   "Geschwister und Kinder informieren, denn das Risiko ist in Familien erhöht."
+  ],
+  "mythos": "„Ist der Augendruck normal, habe ich keinen Grünen Star.“ Das stimmt nicht. Die Krankheit kommt auch bei normalem Druck vor. Darum gehört der Blick auf den Sehnerv dazu.",
+  "behandlung": "Ziel ist ein niedrigerer Augendruck, meist mit Augentropfen oder einer Laserbehandlung. Reicht das nicht, kommt eine Operation infrage. Das kann den Verlust bremsen oder aufhalten, aber nicht rückgängig machen.",
+  "arzt": [
+   "Zeitnah zum Augenarzt, wenn dir Teile des Blickfelds fehlen oder du oft Dinge am Rand übersiehst.",
+   "Augen prüfen lassen, wenn Eltern oder Geschwister Grünen Star haben.",
+   "Sofort in die Augenklinik oder 112 bei starkem Augenschmerz mit rotem Auge, Übelkeit und schlechtem Sehen: Das kann ein akuter Glaukomanfall sein.",
+   "112 bei plötzlichem Sehverlust."
+  ],
+  "vorbeugen": [
+   "Der Krankheit selbst sicher vorbeugen kannst du nicht. Früh behandelt lässt sich der Sehverlust aber oft aufhalten.",
+   "Früherkennung ohne Beschwerden zahlst du meist selbst, oft etwa 20 bis 40 Euro. Bei einem Verdacht zahlt die Kasse.",
+   "Der Nutzen einer Untersuchung für alle ist nicht belegt. Der IGeL-Monitor bewertet sie als „tendenziell negativ“, weil es Fehlalarme und unnötige Behandlungen geben kann.",
+   "Bei Risiken wie Grünem Star in der Familie, starker Kurzsichtigkeit oder langer Kortison-Behandlung in der Augenarztpraxis fragen, ob und wie oft eine Kontrolle sinnvoll ist."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Glaukom (gesund.bund.de)",
+    "url": "https://gesund.bund.de/glaukom"
+   },
+   {
+    "titel": "Glaukom: Was kann eine Früherkennung leisten? (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/glaukom-was-kann-eine-frueherkennung-leisten.html"
+   },
+   {
+    "titel": "Primäres Offenwinkelglaukom (MSD Manual, Profi-Ausgabe)",
+    "url": "https://www.msdmanuals.com/de/profi/augenkrankheiten/glaukom/prim%C3%A4res-offenwinkelglaukom"
+   },
+   {
+    "titel": "Früherkennung des Glaukoms: Merkblatt (IGeL-Monitor)",
+    "url": "https://igel-monitor.de/fileadmin/user_upload/Merkblatt_Augenspiegelung-Messung-Augeninnendruck-Glaukom.pdf"
+   }
+  ]
+ },
+ {
+  "id": "makuladegeneration",
+  "name": "Makuladegeneration",
+  "fachname": "Altersabhängige Makuladegeneration (AMD)",
+  "region": "Auge",
+  "ort": "Mitte der Netzhaut",
+  "art": "Organ",
+  "haeufigkeit": "häufig",
+  "gefuehl": "In der Mitte des Bildes wird es unscharf oder grau, am Rand siehst du weiter gut. Gerade Linien, etwa Fliesenfugen, können plötzlich wellig aussehen. Lesen und Gesichter erkennen fällt schwer.",
+  "was_passiert": "Die Makula ist die Stelle der Netzhaut, mit der du am schärfsten siehst. Bei der häufigen trockenen Form gehen dort über Jahre Sehzellen verloren. Bei der selteneren feuchten Form wachsen undichte Blutgefäße ein. Dann kann das Sehen in Tagen oder Wochen schlechter werden.",
+  "ursachen": [
+   {
+    "text": "Höheres Alter",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Rauchen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Erbliche Veranlagung, AMD bei nahen Verwandten",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Bluthochdruck und starkes Übergewicht",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Jedes Auge einzeln prüfen: Eines zuhalten und auf ein Karomuster schauen, das Amsler-Gitter. Sind Linien neu verbogen, schnell zum Augenarzt.",
+   "Mit dem Rauchen aufhören.",
+   "Helles Licht, große Schrift und Lupen nutzen. In einer Sehberatung bekommst du passende Hilfsmittel.",
+   "Nahrungsergänzung nur nach Absprache: Bestimmte Vitamine mit Zink können bei fortgeschrittener AMD das Fortschreiten vermutlich bremsen. Beta-Carotin ist für Menschen, die rauchen oder geraucht haben, ungeeignet, weil es das Lungenkrebsrisiko erhöhen kann."
+  ],
+  "mythos": "„Von Makuladegeneration wird man völlig blind.“ Meist nicht. Betroffen ist die Mitte des Sehens. Das Sehen am Rand bleibt in der Regel erhalten, sodass du dich noch orientieren kannst.",
+  "behandlung": "Bei der feuchten Form werden Medikamente (VEGF-Hemmer) nach örtlicher Betäubung ins Auge gespritzt, meist wiederholt. Sie können das Fortschreiten bremsen oder aufhalten. Für die trockene Form gibt es bisher keine Behandlung, die den Schaden rückgängig macht.",
+  "arzt": [
+   "Innerhalb weniger Tage zum Augenarzt, wenn gerade Linien wellig aussehen oder in der Mitte ein Fleck auftaucht. Bei der feuchten Form zählt die Zeit.",
+   "Augenarzttermin, wenn Lesen auch mit Brille immer schwerer fällt.",
+   "112 bei plötzlichem Sehverlust, vor allem zusammen mit Lähmung, Taubheit oder Sprachstörung."
+  ],
+  "vorbeugen": [
+   "Nicht rauchen: Das ist der wichtigste Punkt, den du selbst beeinflussen kannst.",
+   "Grünes Blattgemüse und Fisch sowie ein guter Blutdruck werden empfohlen. Wie stark das schützt, ist nicht sicher.",
+   "Vitaminpräparate beugen nach heutigem Wissen nicht vor, wenn du noch keine AMD hast."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Altersabhängige Makuladegeneration (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/altersabhaengige-makuladegeneration-amd.html"
+   },
+   {
+    "titel": "Altersbedingte Makuladegeneration (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/augenkrankheiten/erkrankungen-der-netzhaut/altersbedingte-makuladegeneration-amd"
+   },
+   {
+    "titel": "Vitamine und Mineralstoffe bei AMD (Cochrane, englisch)",
+    "url": "https://www.cochrane.org/evidence/CD000254_do-antioxidant-vitamin-and-mineral-supplements-slow-down-progression-age-related-macular"
+   }
+  ]
+ },
+ {
+  "id": "brustkrebs",
+  "name": "Brustkrebs",
+  "fachname": "Mammakarzinom",
+  "region": "Brust",
+  "ort": "Brustdrüse, auch Richtung Achselhöhle",
+  "art": "Organ",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Am Anfang spürst du meist nichts. Manchmal fällt ein neuer, fester Knoten auf, der oft nicht wehtut, oder die Haut oder Brustwarze zieht sich ein.",
+  "was_passiert": "Zellen in den Milchgängen oder Drüsenläppchen der Brust verändern sich und teilen sich unkontrolliert. Es entsteht ein Knoten, der in Nachbargewebe wachsen kann. Später können Zellen über Lymphe oder Blut in andere Organe gelangen. Auch Männer können Brustkrebs bekommen, aber selten.",
+  "ursachen": [
+   {
+    "text": "Höheres Alter",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Erbliche Veränderungen, zum Beispiel in den Genen BRCA1 und BRCA2",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Alkohol",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Übergewicht nach den Wechseljahren",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Bestimmte Hormonpräparate gegen Wechseljahresbeschwerden",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Wenig Bewegung",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Auf Veränderungen achten, etwa beim Duschen oder vor dem Spiegel. Du brauchst dafür keinen festen Plan.",
+   "Einen neuen Knoten zeitnah zeigen. Etwa 9 von 10 Knoten sind gutartig.",
+   "Nach einer Diagnose Zeit für Fragen nehmen. Eine Zweitmeinung und ein zertifiziertes Brustzentrum sind gute Anlaufstellen.",
+   "Bewegung während und nach der Behandlung kann guttun. Sprich vorher mit deinem Behandlungsteam."
+  ],
+  "mythos": "„Ein Knoten in der Brust ist immer Krebs.“ Nein, die meisten Knoten sind gutartig. Sicher ist das aber erst nach einer Untersuchung.",
+  "behandlung": "Je nach Tumor wird operiert, oft so, dass die Brust erhalten bleibt. Dazu können Bestrahlung, Anti-Hormon-Therapie, Chemotherapie oder Antikörper kommen.",
+  "arzt": [
+   "Zeitnah in die Frauenarzt- oder Hausarztpraxis bei einem neuen Knoten in Brust oder Achselhöhle. Das gilt auch für Männer.",
+   "Abklären lassen: neu eingezogene Haut oder Brustwarze, Haut wie Orangenschale, eine Rötung, die nicht weggeht.",
+   "Abklären lassen: wässrige oder blutige Flüssigkeit aus der Brustwarze, vor allem auf einer Seite.",
+   "Bei mehreren Fällen von Brust- oder Eierstockkrebs in der Familie nach einer genetischen Beratung fragen."
+  ],
+  "vorbeugen": [
+   "Wenig oder keinen Alkohol trinken, dich viel bewegen und auf ein gesundes Gewicht achten. Das senkt das Risiko, schützt aber nicht sicher.",
+   "Früherkennung ab 30: Einmal im Jahr kannst du Brust und Achselhöhlen ärztlich abtasten lassen. Ob das Leben rettet, ist nicht belegt.",
+   "Mammographie-Screening: Frauen von 50 bis 75 können alle zwei Jahre eine Röntgenuntersuchung der Brust machen lassen. Die Kasse zahlt, die Teilnahme ist freiwillig.",
+   "Neu beschlossen im Oktober 2026: Voraussichtlich ab 1. August 2027 können auch Frauen von 45 bis 49 teilnehmen und selbst einen Termin machen. Einladungen soll es für sie ab Januar 2028 geben.",
+   "Nutzen: Von 1000 Frauen, die 10 Jahre teilnehmen, werden etwa 1 bis 2 vor dem Tod durch Brustkrebs bewahrt.",
+   "Grenzen: Etwa 5 bis 7 von 1000 bekommen in dieser Zeit eine Überdiagnose. Das heißt, es wird ein Krebs behandelt, der nie Probleme gemacht hätte. Häufiger sind Fehlalarme: Von 30 Frauen mit auffälligem Bild haben etwa 24 keinen Krebs.",
+   "Bei hohem erblichem Risiko gibt es eigene Programme in spezialisierten Zentren."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Entscheidungshilfe Mammographie-Screening (G-BA)",
+    "url": "https://www.g-ba.de/downloads/17-98-2232/2024-12-19_G-BA_Entscheidungshilfe_Mammographie_bf.pdf"
+   },
+   {
+    "titel": "Mammographie-Screening: Ausweitung auf 45 bis 49 Jahre (G-BA)",
+    "url": "https://www.g-ba.de/themen/methodenbewertung/erwachsene/krebsfrueherkennung/mammographie-screening-45plus/"
+   },
+   {
+    "titel": "Brustkrebs: Früherkennung (Krebsinformationsdienst, DKFZ)",
+    "url": "https://www.krebsinformationsdienst.de/brustkrebs/frueherkennung"
+   },
+   {
+    "titel": "Symptome bei Brustkrebs (Krebsinformationsdienst, DKFZ)",
+    "url": "https://www.krebsinformationsdienst.de/brustkrebs/symptome"
+   }
+  ]
+ },
+ {
+  "id": "prostatakrebs",
+  "name": "Prostatakrebs",
+  "fachname": "Prostatakarzinom",
+  "region": "Becken/Prostata",
+  "ort": "Vorsteherdrüse, unter der Blase",
+  "art": "Organ",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Im frühen Stadium spürst du meist nichts. Probleme beim Wasserlassen kommen viel öfter von einer gutartig vergrößerten Prostata. Später können Knochenschmerzen oder Blut im Urin auftreten.",
+  "was_passiert": "In der Prostata, einer Drüse unter der Blase, wachsen Zellen unkontrolliert. Viele dieser Tumoren wachsen sehr langsam und machen nie Beschwerden. Andere wachsen schneller und können in Lymphknoten oder Knochen streuen.",
+  "ursachen": [
+   {
+    "text": "Höheres Alter, der wichtigste Risikofaktor",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Prostatakrebs bei Vater oder Bruder",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Herkunft: Männer mit afrikanischen Vorfahren erkranken häufiger",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Starkes Übergewicht",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Beschwerden beim Wasserlassen abklären lassen, auch wenn meist etwas Harmloses dahintersteckt.",
+   "In Ruhe entscheiden, ob du einen PSA-Test möchtest. Beides ist in Ordnung.",
+   "Nach der Diagnose den Befund erklären lassen: Bei niedrigem Risiko ist oft keine sofortige Behandlung nötig.",
+   "Eine Zweitmeinung einholen, wenn du unsicher bist."
+  ],
+  "mythos": "„Prostatakrebs muss immer sofort operiert werden.“ Nein. Bei niedrigem Risiko empfehlen Fachgesellschaften zuerst die aktive Überwachung: regelmäßig kontrollieren und erst behandeln, wenn der Tumor fortschreitet.",
+  "behandlung": "Je nach Risiko wird aktiv überwacht, operiert oder bestrahlt. Bei fortgeschrittenem Krebs kommen Medikamente dazu, zum Beispiel eine Hormontherapie. Operation und Bestrahlung können Potenz und Blasenkontrolle beeinträchtigen.",
+  "arzt": [
+   "Termin bei Blut im Urin oder in der Samenflüssigkeit.",
+   "Termin bei Problemen beim Wasserlassen oder Knochenschmerzen, die nicht weggehen.",
+   "Sofort Hilfe holen, wenn du gar kein Wasser mehr lassen kannst, notfalls 112.",
+   "112, wenn bei bekanntem Prostatakrebs plötzlich die Beine schwach oder taub werden oder du Blase oder Darm nicht mehr kontrollieren kannst."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist nicht bekannt. Hoch dosiertes Vitamin E schützt nicht und kann das Risiko sogar erhöhen.",
+   "Gesetzliche Früherkennung: Männer ab 45 können einmal im Jahr zur Untersuchung gehen. Dabei wird die Prostata mit dem Finger abgetastet. Die Kasse zahlt.",
+   "Die Leitlinie von 2025 empfiehlt das Abtasten zur Früherkennung nicht mehr. Dafür soll Männern ab 45 nach einem Beratungsgespräch der PSA-Test angeboten werden, ein Bluttest.",
+   "Ohne Verdacht zahlst du den PSA-Test bisher selbst, etwa 25 bis 35 Euro. Ob er Kassenleistung wird, prüft der Gemeinsame Bundesausschuss (Stand Dezember 2026: kein Beschluss gefunden).",
+   "Nutzen: Von 1000 Männern werden durch regelmäßige PSA-Tests über etwa 16 Jahre rund 3 vor dem Tod durch Prostatakrebs bewahrt.",
+   "Grenzen: Etwa 35 bis 60 von 1000 bekommen eine Überdiagnose, also die Diagnose eines Tumors, der nie Probleme gemacht hätte. Ein MRT vor einer Gewebeprobe und aktive Überwachung können unnötige Eingriffe vermutlich verringern."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Der PSA-Test zur Früherkennung von Prostatakrebs (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/der-psa-test-zur-frueherkennung-von-prostatakrebs.html"
+   },
+   {
+    "titel": "Leitlinie Prostatakarzinom aktualisiert (Deutsche Krebsgesellschaft)",
+    "url": "https://www.krebsgesellschaft.de/pressemitteilungen/leitlinie-prostatakarzinom-aktualisiert"
+   },
+   {
+    "titel": "Früherkennung von Prostatakrebs: G-BA prüft risikoabhängiges Angebot (G-BA)",
+    "url": "https://www.g-ba.de/presse/pressemitteilungen-meldungen/1290/"
+   },
+   {
+    "titel": "Prostatakrebs: Symptome und Anzeichen (Krebsinformationsdienst, DKFZ)",
+    "url": "https://www.krebsinformationsdienst.de/prostatakrebs/symptome"
+   }
+  ]
+ },
+ {
+  "id": "schwarzer-hautkrebs",
+  "name": "Schwarzer Hautkrebs",
+  "fachname": "Malignes Melanom",
+  "region": "Haut",
+  "ort": "überall möglich, auch an Fußsohlen und unter Nägeln",
+  "art": "Haut",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Meist tut nichts weh. Dir fällt ein neuer dunkler Fleck auf, oder ein Muttermal verändert sich. Seltener juckt oder blutet es.",
+  "was_passiert": "Pigmentzellen geben der Haut ihre Farbe. Beim Melanom wachsen sie unkontrolliert, oft als neuer Fleck und manchmal in einem alten Muttermal. Früh entdeckt sitzt es nur oben in der Haut. Wächst es tiefer, kann es streuen.",
+  "ursachen": [
+   {
+    "text": "UV-Strahlung aus Sonne und Solarium",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Viele Sonnenbrände, besonders in Kindheit und Jugend",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Helle Haut, die leicht verbrennt",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Viele oder auffällige Muttermale",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Schwarzer Hautkrebs bei nahen Verwandten",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "A wie Asymmetrie: Der Fleck ist ungleichmäßig geformt, nicht rund oder oval.",
+   "B wie Begrenzung: Der Rand ist unscharf, zackig oder ausgefranst.",
+   "C wie Colour (Farbe): Der Fleck hat mehrere Farbtöne.",
+   "D wie Durchmesser: Er ist größer als etwa 5 Millimeter. Auch kleinere Flecken können auffällig sein.",
+   "E wie Entwicklung: Er ist neu oder verändert Größe, Form, Farbe oder Höhe. Das ist ein besonders wichtiges Zeichen.",
+   "Achte auch auf das „hässliche Entlein“: ein Fleck, der anders aussieht als alle anderen. Die Regel hilft beim Hinschauen, eine Diagnose ist sie nicht."
+  ],
+  "mythos": "„Schwarzer Hautkrebs entsteht immer aus einem alten Muttermal.“ Nein. Häufig ist es ein ganz neuer Fleck auf vorher unauffälliger Haut.",
+  "behandlung": "Der Fleck wird herausgeschnitten und untersucht, oft mit einem Sicherheitsrand. Früh erkannt sind die Heilungschancen sehr gut. Hat er gestreut, helfen Immuntherapien oder zielgerichtete Medikamente.",
+  "arzt": [
+   "Zeitnah in die Hautarztpraxis, wenn ein Fleck neu ist, sich verändert oder ein ABCDE-Zeichen zeigt.",
+   "Abklären lassen, wenn ein Fleck juckt, blutet oder nässt.",
+   "Auch dunkle Flecken unter dem Nagel oder an der Fußsohle zeigen, wenn sie ohne Verletzung kommen oder bleiben.",
+   "Bekommst du keinen baldigen Termin, hilft die Hausarztpraxis bei der Überweisung."
+  ],
+  "vorbeugen": [
+   "Mittagssonne zwischen 11 und 15 Uhr meiden, vor allem ab UV-Index 3. Schatten suchen, Hut und dichte Kleidung tragen.",
+   "Unbedeckte Haut mit Sonnencreme schützen, mindestens Lichtschutzfaktor 30. Sie ergänzt Schatten und Kleidung, ersetzt sie aber nicht.",
+   "Nicht ins Solarium gehen. Unter 18 ist es in Deutschland verboten.",
+   "Kinder besonders schützen. Babys gehören nicht in die direkte Sonne.",
+   "Gesetzliche Früherkennung: Ab 35 kannst du alle zwei Jahre die ganze Haut ansehen lassen, in einer Hautarztpraxis oder einer dafür geschulten Hausarztpraxis. Die Kasse zahlt.",
+   "Nutzen: Hautkrebs kann früher gefunden und dann oft schonender behandelt werden. Ob dadurch weniger Menschen sterben, ist nicht eindeutig belegt.",
+   "Grenzen: Es gibt Fehlalarme. In einem großen Projekt waren etwa 80 von 100 entfernten verdächtigen Stellen gutartig. Auch Überdiagnosen und kleine Narben sind möglich.",
+   "Seit Oktober 2026 prüft der Gemeinsame Bundesausschuss das Angebot. Künftig könnte es sich stärker nach dem persönlichen Risiko richten. Eine Änderung war im Dezember 2026 noch nicht beschlossen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Schwarzer Hautkrebs (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/schwarzer-hautkrebs.html"
+   },
+   {
+    "titel": "Hautkrebs erkennen (Krebsinformationsdienst, DKFZ)",
+    "url": "https://www.krebsinformationsdienst.de/hautkrebs/symptome"
+   },
+   {
+    "titel": "Wie sinnvoll ist die Hautkrebs-Früherkennung? (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/wie-sinnvoll-ist-die-hautkrebs-frueherkennung.html"
+   },
+   {
+    "titel": "Hautkrebs-Screening: G-BA berät über das aktuelle Angebot (G-BA)",
+    "url": "https://www.g-ba.de/presse/pressemitteilungen-meldungen/1357/"
+   }
+  ]
+ },
+ {
+  "id": "weisser-hautkrebs",
+  "name": "Weißer Hautkrebs",
+  "fachname": "Basalzellkarzinom und Plattenepithelkarzinom",
+  "region": "Haut",
+  "ort": "meist an Sonnenstellen: Gesicht, Ohren, Kopfhaut, Handrücken",
+  "art": "Haut",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Meist tut nichts weh. Du bemerkst ein glänzendes Knötchen, eine raue, schuppige Stelle oder eine kleine Wunde, die nicht heilt. Manchmal juckt oder blutet sie.",
+  "was_passiert": "UV-Strahlung schädigt über Jahre das Erbgut der Hautzellen. Beim Basalzellkarzinom wachsen Zellen langsam in die Umgebung, streuen aber sehr selten. Das Plattenepithelkarzinom kann eher streuen. Es entwickelt sich oft aus einer rauen Vorstufe, der aktinischen Keratose.",
+  "ursachen": [
+   {
+    "text": "UV-Strahlung, vor allem über viele Jahre, etwa bei Arbeit im Freien",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Helle Haut",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Höheres Alter",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Ein geschwächtes Immunsystem, zum Beispiel nach einer Organtransplantation",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Gesicht, Ohren, Kopfhaut und Handrücken ab und zu anschauen. Für schwer sichtbare Stellen jemanden um Hilfe bitten.",
+   "Eine Stelle, die nach etwa vier Wochen nicht heilt, zeigen. Nicht selbst daran kratzen oder ätzen.",
+   "Nach einer Behandlung die Kontrolltermine nutzen, denn neue Stellen sind möglich.",
+   "Hast du viel im Freien gearbeitet, danach fragen, ob eine Berufskrankheit infrage kommt."
+  ],
+  "mythos": "„Weißer Hautkrebs ist harmlos, den kann man lassen.“ Er ist meist gut heilbar, wächst ohne Behandlung aber weiter und kann Gewebe zerstören.",
+  "behandlung": "Meist wird die Stelle unter örtlicher Betäubung herausgeschnitten. Bei oberflächlichen Formen gehen oft auch Creme, Lichttherapie oder Kälte. Wenn eine Operation nicht möglich ist, wird meist bestrahlt.",
+  "arzt": [
+   "Termin in der Hautarztpraxis bei einer Wunde, die nicht heilt oder immer wieder aufgeht.",
+   "Zeigen: ein glänzendes Knötchen, eine raue, schuppige Stelle oder eine neue Verhärtung, die bleibt.",
+   "Schneller abklären lassen, wenn eine Stelle rasch wächst, blutet oder wehtut."
+  ],
+  "vorbeugen": [
+   "UV-Schutz ist der wichtigste Punkt: Mittagssonne meiden, Schatten suchen, Hut und dichte Kleidung tragen.",
+   "Freie Haut mit Sonnencreme schützen, mindestens Lichtschutzfaktor 30. Nase, Ohren, Nacken und Kopfhaut nicht vergessen.",
+   "Nicht ins Solarium gehen.",
+   "Raue Vorstufen behandeln lassen, wenn die Praxis dazu rät.",
+   "Gesetzliche Früherkennung: Ab 35 kannst du alle zwei Jahre die ganze Haut ansehen lassen, in einer Hautarztpraxis oder einer dafür geschulten Hausarztpraxis. Die Kasse zahlt.",
+   "Nutzen: Hautkrebs kann früher gefunden und dann oft schonender behandelt werden. Ob dadurch weniger Menschen sterben, ist nicht eindeutig belegt.",
+   "Grenzen: Es gibt Fehlalarme. In einem großen Projekt waren etwa 80 von 100 entfernten verdächtigen Stellen gutartig. Auch Überdiagnosen und kleine Narben sind möglich.",
+   "Seit Oktober 2026 prüft der Gemeinsame Bundesausschuss das Angebot. Künftig könnte es sich stärker nach dem persönlichen Risiko richten. Eine Änderung war im Dezember 2026 noch nicht beschlossen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Weißer Hautkrebs (gesund.bund.de)",
+    "url": "https://gesund.bund.de/weisser-hautkrebs"
+   },
+   {
+    "titel": "Weißer Hautkrebs (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/weisser-hautkrebs.html"
+   },
+   {
+    "titel": "Hautkrebsscreening und Hautkrebs-Früherkennung (Krebsinformationsdienst, DKFZ)",
+    "url": "https://www.krebsinformationsdienst.de/hautkrebs/frueherkennung"
+   },
+   {
+    "titel": "Hautkrebs-Screening: G-BA berät über das aktuelle Angebot (G-BA)",
+    "url": "https://www.g-ba.de/presse/pressemitteilungen-meldungen/1357/"
+   }
+  ]
+ },
+ {
+  "id": "lungenkrebs",
+  "name": "Lungenkrebs",
+  "fachname": "Bronchialkarzinom",
+  "region": "Brustkorb/Lunge",
+  "ort": "Bronchien und Lungengewebe",
+  "art": "Organ",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Am Anfang spürst du oft nichts. Später können Husten, der nicht weggeht, Luftnot, Brustschmerzen, Gewichtsverlust oder Blut im Auswurf dazukommen.",
+  "was_passiert": "Schadstoffe, vor allem aus Tabakrauch, schädigen über Jahre die Zellen in den Atemwegen. Irgendwann teilen sie sich unkontrolliert. Der Tumor kann Atemwege einengen und in andere Organe streuen.",
+  "ursachen": [
+   {
+    "text": "Rauchen: Es steckt bei Frauen hinter etwa 8 von 10 Fällen, bei Männern hinter bis zu 9 von 10",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Passivrauchen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Radon, ein natürliches radioaktives Gas, das sich in Kellern und Erdgeschossen sammeln kann",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Asbest, Quarzstaub und andere Stoffe am Arbeitsplatz",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Feinstaub und Dieselabgase",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Erbliche Veranlagung",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Mit dem Rauchen aufhören lohnt sich immer, auch nach der Diagnose: Viele vertragen die Behandlung dann besser.",
+   "Hilfe beim Aufhören nutzen, zum Beispiel in der Hausarztpraxis oder in einem Kurs.",
+   "Husten, der mehrere Wochen bleibt oder sich verändert, abklären lassen.",
+   "Nach Hilfe gegen Luftnot, Schmerzen und Sorgen fragen. Das gehört zur Behandlung dazu."
+  ],
+  "mythos": "„Lungenkrebs trifft nur Menschen, die rauchen.“ Rauchen ist die mit Abstand häufigste Ursache. Es erkranken aber auch Menschen, die nie geraucht haben. Eine Schuldfrage hilft niemandem.",
+  "behandlung": "Die Behandlung hängt von Tumorart und Stadium ab. Möglich sind Operation, Bestrahlung, Chemotherapie, Immuntherapie und zielgerichtete Medikamente, oft kombiniert.",
+  "arzt": [
+   "Zeitnah zum Arzt bei Husten, der mehrere Wochen anhält, oder wenn sich ein alter Husten verändert.",
+   "Zeitnah zum Arzt bei Blut im Auswurf, auch bei kleinen Mengen.",
+   "Abklären lassen: ungewollter Gewichtsverlust, Luftnot, Brustschmerzen oder Heiserkeit, die bleiben.",
+   "112 bei starker Atemnot, plötzlichem starkem Brustschmerz oder wenn du viel Blut hustest."
+  ],
+  "vorbeugen": [
+   "Nicht rauchen und Passivrauch meiden. Das ist der beste Schutz.",
+   "In Gebieten mit viel Radon Keller und Erdgeschoss messen lassen, gut lüften und undichte Stellen abdichten.",
+   "Am Arbeitsplatz den vorgeschriebenen Atemschutz nutzen.",
+   "Früherkennung, neu seit April 2026: Wer viel raucht oder geraucht hat, kann einmal im Jahr eine strahlenarme Computertomographie (CT) der Lunge machen lassen. Die Kasse zahlt.",
+   "Alle Bedingungen müssen erfüllt sein: Du bist 50 bis 75 Jahre alt, hast mindestens 25 Jahre geraucht und rauchst noch oder hast vor weniger als 10 Jahren aufgehört. Dazu kommen mindestens 15 Packungsjahre. Ein Packungsjahr heißt: ein Jahr lang 20 Zigaretten am Tag. Zuerst gibt es ein Gespräch, zum Beispiel in der Hausarztpraxis.",
+   "Nutzen: In Studien wurden etwa 6 von 1000 Teilnehmenden in rund 9 Jahren vor dem Tod durch Lungenkrebs bewahrt. Andere Auswertungen kommen auf etwa 3 von 1000.",
+   "Grenzen: Bei etwa 1 bis 15 von 1000 führt ein Fehlalarm zu einem Eingriff, der nicht nötig gewesen wäre. Überdiagnosen und eine geringe Strahlenbelastung kommen dazu. Die Untersuchung ersetzt den Rauchstopp nicht."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Lungenkrebs-Früherkennung für Raucherinnen und Raucher (G-BA)",
+    "url": "https://www.g-ba.de/themen/methodenbewertung/erwachsene/krebsfrueherkennung/lungenkrebs-screening/"
+   },
+   {
+    "titel": "Niedrigdosis-CT zur Früherkennung von Lungenkrebs (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/niedrigdosis-computer-tomografie-zur-frueherkennung-von-lungenkrebs.html"
+   },
+   {
+    "titel": "Lungenkrebs-Screening: Bericht zu Nutzen und Schaden (IQWiG)",
+    "url": "https://www.iqwig.de/download/s23-02_lungenkrebsscreening-mittels-low-dose-ct_rapid-report_v1-1.pdf"
+   },
+   {
+    "titel": "Lungenkrebs: Risikofaktoren und Vorbeugung (Krebsinformationsdienst, DKFZ)",
+    "url": "https://www.krebsinformationsdienst.de/lungenkrebs/risikofaktoren"
+   }
+  ]
+ },
+ {
+  "id": "gebaermutterhalskrebs",
+  "name": "Gebärmutterhalskrebs",
+  "fachname": "Zervixkarzinom",
+  "region": "Becken/Gebärmutter",
+  "ort": "Gebärmutterhals, am oberen Ende der Scheide",
+  "art": "Organ",
+  "haeufigkeit": "selten",
+  "gefuehl": "Vorstufen und frühe Stadien spürst du meist nicht. Später können Blutungen außerhalb der Regel oder nach dem Sex, ungewöhnlicher Ausfluss oder Schmerzen im Becken auftreten.",
+  "was_passiert": "Fast immer steht am Anfang eine lang anhaltende Infektion mit bestimmten HP-Viren (HPV). Meist wird der Körper sie selbst los. Bleiben sie über Jahre, können sich Zellen am Muttermund verändern. Aus solchen Vorstufen kann Krebs werden, muss aber nicht.",
+  "ursachen": [
+   {
+    "text": "Dauerhafte Infektion mit Hochrisiko-HPV, übertragen vor allem beim Sex",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Rauchen: Die Infektion hält dann oft länger an",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Ein geschwächtes Immunsystem",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Die Pille über mehr als fünf Jahre, wenn zugleich eine HPV-Infektion besteht. Nach dem Absetzen sinkt das Risiko wieder",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Andere sexuell übertragbare Infektionen",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Ein auffälliger Abstrich ist noch kein Krebs. Die meisten Befunde sind harmlos oder bilden sich zurück. Wichtig ist nur, den Kontrolltermin wahrzunehmen.",
+   "Mit dem Rauchen aufhören.",
+   "Ungewöhnliche Blutungen nicht aussitzen, auch nicht nach den Wechseljahren.",
+   "Vor einem Eingriff am Muttermund sagen, wenn du noch Kinder möchtest."
+  ],
+  "mythos": "„Wer HPV hat, war untreu.“ Nein. HPV ist sehr verbreitet und kann lange unbemerkt bleiben. Eine Infektion sagt nichts darüber aus, wann oder bei wem du dich angesteckt hast.",
+  "behandlung": "Vorstufen werden beobachtet oder mit einem kleinen Eingriff entfernt (Konisation). Früher Krebs wird meist operiert. Bei fortgeschrittenem Krebs wird oft Bestrahlung mit Chemotherapie kombiniert.",
+  "arzt": [
+   "Zeitnah in die Frauenarztpraxis bei Blutungen nach dem Sex, zwischen den Regeln oder nach den Wechseljahren.",
+   "Abklären lassen: ungewöhnlicher Ausfluss oder Schmerzen im Becken oder beim Sex, die bleiben.",
+   "112 bei sehr starker Blutung, vor allem mit Schwindel oder Schwäche."
+  ],
+  "vorbeugen": [
+   "HPV-Impfung: Empfohlen für alle Mädchen und Jungen von 9 bis 14 Jahren, möglichst vor dem ersten Sex. Nachholen geht bis zum 18. Geburtstag. Sie senkt das Risiko deutlich, schützt aber nicht vor allen HPV-Typen.",
+   "Früherkennung von 20 bis 34: einmal im Jahr ein Zellabstrich vom Muttermund (Pap-Abstrich).",
+   "Früherkennung ab 35: alle drei Jahre Pap-Abstrich und HPV-Test zusammen. Eine obere Altersgrenze gibt es nicht. Die Kasse zahlt und schickt alle fünf Jahre eine Information. Zur jährlichen Untersuchung kannst du weiterhin gehen.",
+   "Auch mit Impfung ist die Früherkennung sinnvoll.",
+   "Nutzen: Vorstufen können gefunden und entfernt werden, bevor Krebs entsteht. Regelmäßige Teilnahme senkt das Risiko deutlich, zu erkranken oder daran zu sterben.",
+   "Grenzen: Viele Frauen haben irgendwann einen auffälligen Befund, hinter dem nichts Ernstes steckt. Manche Vorstufen werden behandelt, obwohl sie von selbst verschwunden wären. Größere Konisationen können bei einer späteren Schwangerschaft das Risiko für eine Frühgeburt etwas erhöhen.",
+   "Kondome senken das Risiko einer Ansteckung, schützen aber nicht vollständig."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Programm zur Früherkennung von Gebärmutterhalskrebs (G-BA)",
+    "url": "https://www.g-ba.de/themen/methodenbewertung/erwachsene/krebsfrueherkennung/gebaermutterhalskrebs-screening/"
+   },
+   {
+    "titel": "Information für Frauen ab 35 zur Früherkennung (G-BA)",
+    "url": "https://www.g-ba.de/downloads/17-98-4866/2025-01-16_G-BA_Versicherteninformation_Gebaermutterhalskrebsscreening_Frauen_ab-35_bf.pdf"
+   },
+   {
+    "titel": "Gebärmutterhalskrebs: Risikofaktoren und Vorbeugung (Krebsinformationsdienst, DKFZ)",
+    "url": "https://www.krebsinformationsdienst.de/gebaermutterhalskrebs/risikofaktoren"
+   },
+   {
+    "titel": "Gebärmutterhalskrebs: Symptome und Anzeichen (Krebsinformationsdienst, DKFZ)",
+    "url": "https://www.krebsinformationsdienst.de/gebaermutterhalskrebs/symptome"
+   }
+  ]
+ },
+ {
+  "id": "nasenbluten",
+  "name": "Nasenbluten",
+  "fachname": "Epistaxis",
+  "region": "Nase",
+  "ort": "meist vorn an der Nasenscheidewand",
+  "art": "Gefäß",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Es läuft warm aus der Nase, meist nur auf einer Seite. Es tut in der Regel nicht weh, und oft sieht es nach mehr Blut aus, als es ist.",
+  "was_passiert": "Vorn in der Nase liegen viele feine Blutgefäße dicht unter der Schleimhaut. Ist sie trocken oder verletzt, reißt leicht eines ein. Seltener blutet es weiter hinten. Dann läuft das Blut eher in den Rachen und ist schwerer zu stoppen.",
+  "ursachen": [
+   {
+    "text": "Nasebohren, starkes Schnäuzen oder ein Stoß",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Trockene Luft, etwa durch Heizung",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Erkältung oder Allergie",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Zu langer Gebrauch abschwellender Nasensprays, auch kortisonhaltige Sprays",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Medikamente, die die Blutgerinnung hemmen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Selten eine Gerinnungsstörung",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Bluthochdruck: Er kann das Stoppen erschweren",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Setz dich aufrecht hin und beuge den Kopf leicht nach vorn.",
+   "Drücke beide Nasenflügel fest zusammen, direkt über den Nasenlöchern. Atme durch den Mund.",
+   "Halte 10 bis 15 Minuten ohne Pause, bei Kindern 10 Minuten. Nicht zwischendurch nachsehen.",
+   "Blut im Mund ausspucken, nicht schlucken, sonst wird dir leicht übel.",
+   "Ein kühler Lappen im Nacken wird oft empfohlen. Wichtiger ist das Zudrücken.",
+   "Danach einige Tage nicht bohren und möglichst nicht schnäuzen."
+  ],
+  "mythos": "„Kopf in den Nacken legen.“ Bitte nicht. Dann läuft das Blut in den Rachen, du kannst dich verschlucken, oder dir wird übel. Richtig ist: Kopf nach vorn.",
+  "behandlung": "Die Blutungsstelle wird unter örtlicher Betäubung verödet. Hilft das nicht, stoppt eine Tamponade in der Nase die Blutung. Operiert wird nur selten.",
+  "arzt": [
+   "112, wenn es trotz festem Zudrücken stark weiterblutet, oder bei Schwindel, Schwäche, Blässe oder Atemnot.",
+   "112 nach einem schweren Sturz oder Schlag auf den Kopf oder wenn klare Flüssigkeit aus der Nase läuft.",
+   "Schnell ärztliche Hilfe, wenn es nach etwa 20 Minuten Zudrücken noch blutet. Außerhalb der Sprechzeiten hilft die 116 117, bei starker Blutung die 112.",
+   "Früher Hilfe holen, wenn du Blutverdünner nimmst oder eine Gerinnungsstörung hast. Medikamente nicht selbst absetzen.",
+   "Termin, wenn die Nase oft blutet, immer auf derselben Seite, oder wenn du auch leicht blaue Flecken bekommst.",
+   "Bei Babys und Kleinkindern unter zwei Jahren immer ärztlich abklären lassen."
+  ],
+  "vorbeugen": [
+   "Die Schleimhaut feucht halten, zum Beispiel mit Nasensalbe oder Kochsalzspray.",
+   "Im Winter für nicht zu trockene Luft sorgen.",
+   "Nicht in der Nase bohren und sanft schnäuzen. Bei Kindern die Fingernägel kurz halten.",
+   "Abschwellendes Nasenspray nur kurz nutzen, höchstens etwa eine Woche.",
+   "Diese Tipps sind übliche Empfehlungen. Wie gut sie wirken, ist wenig untersucht."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Nasenbluten (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/nasenbluten.html"
+   },
+   {
+    "titel": "Was tun bei Nasenbluten? (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/was-tun-bei-nasenbluten.html"
+   },
+   {
+    "titel": "Nasenbluten (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/hals-nasen-und-ohrenerkrankungen/symptome-von-nasen-und-rachenerkrankungen/nasenbluten"
+   }
+  ]
+ }
+]

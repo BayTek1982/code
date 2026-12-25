@@ -88,8 +88,13 @@ details li{margin:0 0 8px;font-size:14px;overflow-wrap:anywhere}details ol{paddi
 .eck{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}
 .eck button{background:var(--feld);border-radius:var(--r);padding:15px 16px;display:grid;gap:4px;align-content:start;min-height:92px}
 .eck button:hover{background:var(--feld2)}
-.eck b{font-size:16px;line-height:1.25;hyphens:auto}.eck span{font-size:14px;color:var(--leise);line-height:1.4}
+.eck b{font-size:16px;line-height:1.25;hyphens:auto;overflow-wrap:anywhere;min-width:0}.eck span{hyphens:auto;overflow-wrap:anywhere;min-width:0;font-size:14px;color:var(--leise);line-height:1.4}
 .eck .gross{grid-column:1/-1;background:linear-gradient(120deg,#8e1f22,#c8463a);color:#fff;min-height:132px;align-content:end}.eck .gross b{font-size:22px;letter-spacing:-.01em}.eck .gross span{color:#ffe1dc}
+a.tel{font-weight:750;white-space:nowrap}
+.eck .k-hilfe{background:#c62c1c;color:#fff}.eck .k-gesund{background:#0b7a55;color:#fff}.eck .k-hilfe span,.eck .k-gesund span{color:#ffffffe6}.eck .k-hilfe:hover{background:#b02617}.eck .k-gesund:hover{background:#096847}.eck .k-hilfe b,.eck .k-gesund b{font-size:19px}
+.knopf.rot{background:#c62c1c;color:#fff}
+.schritte{list-style:none;counter-reset:s;margin:0;padding:0;display:grid;gap:16px}.schritte li{counter-increment:s;position:relative;padding-left:46px;min-height:34px}.schritte li::before{content:counter(s);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--akz);color:var(--akz-t);display:grid;place-items:center;font-weight:800}.schritte b{display:block;font-size:17px;line-height:1.35;padding-top:4px}.schritte p{margin:3px 0 0}
+h2.eng{margin:20px 0 4px;font-size:17px}.arzt p{margin:0}
 dl{margin:14px 0;display:grid;gap:13px}dt{font-size:14px;color:var(--leise);font-weight:650}dd{margin:1px 0 0}
 .schritt{font-size:18px;line-height:1.55;min-height:8.5em}
 .schritt h2{margin:6px 0 8px;font-size:22px}
@@ -105,6 +110,7 @@ input[type=range]{width:100%;accent-color:var(--akz);height:44px;margin:0}
 #blick #gross{display:none}
 @media(max-width:899px){
  #app{grid-template:"b" var(--bh,46%) "t" minmax(0,1fr) "n" auto/minmax(0,1fr)}
+ #app[data-knapp]{--bh:84px}#app[data-knapp=bild]{--bh:34%}#app[data-knapp=''] #film{display:none}
  #app[data-heim]{--bh:58%}#app[data-gross]{--bh:76%}
  #nav{flex-direction:row;border:0;border-top:1px solid var(--linie);padding:4px 6px max(4px,env(safe-area-inset-bottom));gap:0}
  #nav button{flex:1;padding:6px 0;min-height:54px;gap:1px;border-radius:12px;font-size:13px;letter-spacing:-.02em}#nav button:last-child{margin:0}#nav button[aria-current=page]{background:none}

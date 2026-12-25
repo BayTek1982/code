@@ -1,0 +1,270 @@
+[
+ {
+  "id": "vorsorge",
+  "name": "Vorsorge und Früherkennung",
+  "kurz": "Welche Untersuchung die Kasse in welchem Alter zahlt.",
+  "text": "Früherkennung sucht nach Krankheiten, bevor du etwas merkst. Die gesetzlichen Krankenkassen zahlen dafür ein festes Programm, die Teilnahme ist freiwillig. Hier siehst du den Stand von Dezember 2026.",
+  "punkte": [
+   {
+    "titel": "Ab 18: Check-up",
+    "text": "Von 18 bis 34 einmal, ab 35 alle 3 Jahre. Dazu gehören Gespräch, Untersuchung und Blutdruck, ab 35 auch Blut- und Urinwerte. Ab 35 kannst du dich dabei einmalig auf Hepatitis B und C testen lassen."
+   },
+   {
+    "titel": "Ab 20: Gebärmutterhals",
+    "text": "Für Frauen von 20 bis 34 einmal im Jahr ein Abstrich, der Pap-Test. Ab 35 alle 3 Jahre Pap-Test und HPV-Test zusammen. HPV sind Viren, die diesen Krebs auslösen können."
+   },
+   {
+    "titel": "Ab 30: Brust abtasten",
+    "text": "Frauen können ab 30 einmal im Jahr Brust und Achseln ärztlich abtasten lassen."
+   },
+   {
+    "titel": "Ab 35: Haut",
+    "text": "Alle 2 Jahre schaut eine Ärztin oder ein Arzt die ganze Haut an."
+   },
+   {
+    "titel": "Ab 45: Prostata",
+    "text": "Männer können sich ab 45 einmal im Jahr untersuchen lassen. Die Prostata wird dabei abgetastet. Der PSA-Bluttest gehört nicht zum Programm, zur Früherkennung zahlst du ihn meist selbst."
+   },
+   {
+    "titel": "50 bis 75: Mammografie",
+    "text": "Das Röntgen der Brust gibt es für Frauen alle 2 Jahre, die Einladung kommt per Post. Für Frauen von 45 bis 49 ist die Ausweitung beschlossen: Anmelden soll voraussichtlich ab 1. August 2027 gehen."
+   },
+   {
+    "titel": "Ab 50: Darm",
+    "text": "Frauen und Männer haben gleich viel Anspruch: zwei Darmspiegelungen im Abstand von mindestens 10 Jahren oder alle 2 Jahre ein Stuhltest. Der Nutzen ist hier gut belegt."
+   },
+   {
+    "titel": "50 bis 75: Lunge",
+    "text": "Neu seit April 2026: einmal im Jahr ein CT mit wenig Strahlung für Menschen, die mindestens 25 Jahre stark rauchen oder geraucht haben (mindestens 15 Packungsjahre). 1 Packungsjahr heißt: 1 Jahr lang jeden Tag eine Schachtel."
+   },
+   {
+    "titel": "Ab 65: Bauchschlagader",
+    "text": "Männer können einmal per Ultraschall prüfen lassen, ob die große Ader im Bauch erweitert ist."
+   },
+   {
+    "titel": "Familie mit Krebs?",
+    "text": "Hatten enge Verwandte früh Krebs, sprich das an. Dann kann ein anderer Plan sinnvoll sein."
+   }
+  ],
+  "mythos": "„Je mehr Früherkennung, desto besser.“ So einfach ist es nicht. Manche Tests finden auch Krebs, der nie Probleme gemacht hätte, oder schlagen falsch Alarm. Lass dir Nutzen und Nachteile erklären und entscheide dann in Ruhe.",
+  "vorsicht": "Früherkennung ist für Menschen ohne Beschwerden gedacht. Blut im Stuhl, ein Knoten oder ungewolltes Abnehmen gehören gleich in die Praxis, nicht erst zum nächsten Termin. Check-up und Haut-Untersuchung werden bis Ende 2027 überprüft, die Regeln können sich ändern.",
+  "quellen": [
+   {
+    "titel": "Untersuchungen zur Früherkennung von Krebs (Bundesgesundheitsministerium)",
+    "url": "https://www.bundesgesundheitsministerium.de/krebsfrueherkennung"
+   },
+   {
+    "titel": "Früherkennungsuntersuchungen im Überblick (Gemeinsamer Bundesausschuss)",
+    "url": "https://www.g-ba.de/themen/methodenbewertung/frueherkennungsuntersuchungen/"
+   },
+   {
+    "titel": "Mammografie-Screening ab 45 (Gemeinsamer Bundesausschuss)",
+    "url": "https://www.g-ba.de/themen/methodenbewertung/erwachsene/krebsfrueherkennung/mammographie-screening-45plus/"
+   },
+   {
+    "titel": "Vor- und Nachteile von Früherkennung (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/vor-und-nachteile-von-frueherkennungsuntersuchungen.html"
+   }
+  ]
+ },
+ {
+  "id": "impfungen",
+  "name": "Impfungen für Erwachsene",
+  "kurz": "Was die STIKO empfiehlt, Stand Dezember 2026.",
+  "text": "Die Ständige Impfkommission (STIKO) sagt, welche Impfungen für wen sinnvoll sind. Auch Erwachsene brauchen Auffrischungen und ab 60 kommen neue Impfungen dazu. Nimm deinen Impfpass einfach zum nächsten Termin mit.",
+  "punkte": [
+   {
+    "titel": "Alle: Tetanus und Diphtherie",
+    "text": "Alle 10 Jahre auffrischen. Bei der nächsten fälligen Impfung einmal zusammen mit Keuchhusten."
+   },
+   {
+    "titel": "Nach 1970 geboren: Masern",
+    "text": "Bist du nicht oder nur einmal geimpft oder weißt du es nicht, wird einmal gegen Masern, Mumps und Röteln geimpft. Bei Kinderwunsch ist der Röteln-Schutz wichtig, dafür können zwei Impfungen nötig sein."
+   },
+   {
+    "titel": "Ab 60: Grippe",
+    "text": "Jedes Jahr im Herbst, mit einem verstärkten Impfstoff. Jüngere mit chronischer Krankheit und Menschen in Pflege und Medizin sollen sich auch jedes Jahr impfen lassen."
+   },
+   {
+    "titel": "Ab 60: Gürtelrose",
+    "text": "Zwei Impfungen im Abstand von 2 bis 6 Monaten. Mit erhöhtem Risiko, etwa bei geschwächter Abwehr, schon ab 18."
+   },
+   {
+    "titel": "Ab 60: Pneumokokken",
+    "text": "Einmal impfen. Diese Bakterien können schwere Lungenentzündungen auslösen. Mit bestimmten Krankheiten auch früher."
+   },
+   {
+    "titel": "Ab 75: RSV",
+    "text": "Einmal impfen, am besten im Spätsommer oder Herbst. RSV ist ein Virus, das die Atemwege befällt. Mit schwerer Grundkrankheit oder im Pflegeheim schon ab 60."
+   },
+   {
+    "titel": "Ab 75: Corona",
+    "text": "Jedes Jahr im Herbst. Seit Juli 2026 gilt das für Gesunde erst ab 75, vorher ab 60. Mit Grundkrankheit oder in Pflegeeinrichtungen auch früher."
+   },
+   {
+    "titel": "In der Schwangerschaft",
+    "text": "Gegen Grippe ab dem 4. Monat, bei Grundkrankheit schon früher. Gegen Keuchhusten in jeder Schwangerschaft, meist ab der 28. Woche. Das schützt auch das Baby."
+   },
+   {
+    "titel": "Zecken-Gebiet: FSME",
+    "text": "Wohnst du in einem Risikogebiet oder reist dorthin und bist viel im Grünen, ist die Impfung gegen FSME empfohlen. Das ist eine Hirnhautentzündung durch Zecken. Gegen Borreliose hilft sie nicht."
+   },
+   {
+    "titel": "Vor Reisen",
+    "text": "Frag früh in der Praxis nach, am besten einige Wochen vorher."
+   }
+  ],
+  "mythos": "„Impfen ist nur etwas für Kinder.“ Stimmt nicht. Der Schutz gegen Tetanus lässt mit den Jahren nach, und Grippe oder Gürtelrose treffen Ältere oft schwerer.",
+  "vorsicht": "Sag vor der Impfung Bescheid, wenn du schwanger bist, eine schwere Allergie oder eine geschwächte Abwehr hast. Atemnot, Schwellungen im Gesicht oder Kreislaufschwäche kurz danach sind selten, aber ein Notfall: 112.",
+  "quellen": [
+   {
+    "titel": "Empfehlungen der STIKO 2026, Epidemiologisches Bulletin 4/2026 (RKI)",
+    "url": "https://edoc.rki.de/bitstream/handle/176904/13181/EB-4-2026.pdf?sequence=1"
+   },
+   {
+    "titel": "Impfkalender, Stand Juli 2026 (RKI)",
+    "url": "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Informationsmaterialien/verschiedene-Sprachen/Impfkalender/Impfkalender_Deutsch.pdf?__blob=publicationFile&v=9"
+   },
+   {
+    "titel": "Corona-Impfung: Empfehlung, Stand Oktober 2026 (RKI)",
+    "url": "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/COVID-19/FAQ_Liste_STIKO_Empfehlungen.html"
+   },
+   {
+    "titel": "Impfen in der Schwangerschaft (RKI)",
+    "url": "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Informationsmaterialien/Faktenblaetter-zum-Impfen/Schwangerschaft.pdf?__blob=publicationFile&v=10"
+   }
+  ]
+ },
+ {
+  "id": "zahnpflege",
+  "name": "Zahnpflege",
+  "kurz": "Zweimal am Tag putzen, mit Fluorid und Zeit.",
+  "text": "Auf den Zähnen wächst ständig ein Belag aus Bakterien. Aus Zucker machen sie Säure, und die löst den Zahn langsam auf: So entsteht Karies. Mit Putzen, Fluorid und wenig Zucker kannst du viel davon verhindern.",
+  "punkte": [
+   {
+    "titel": "Zweimal am Tag, 2 Minuten",
+    "text": "Putz mindestens zweimal am Tag und mindestens 2 Minuten. Geh immer in derselben Reihenfolge vor, dann vergisst du keine Stelle."
+   },
+   {
+    "titel": "Zahnpasta mit Fluorid",
+    "text": "Fluorid macht den Zahnschmelz härter. Für Erwachsene wird Zahnpasta mit etwa 1.450 ppm Fluorid empfohlen, die Zahl steht auf der Tube."
+   },
+   {
+    "titel": "Hand oder elektrisch?",
+    "text": "Beides geht. Wichtiger ist, dass du gründlich und regelmäßig putzt."
+   },
+   {
+    "titel": "Zwischen den Zähnen",
+    "text": "Dort kommt die Bürste schlecht hin. Zahnseide oder kleine Zwischenraum-Bürsten helfen, mehrmals in der Woche und richtig angewendet. Lass dir die passende Größe zeigen."
+   },
+   {
+    "titel": "Zucker seltener",
+    "text": "Halt süße Snacks und süße Getränke zwischen den Mahlzeiten klein. Zuckerfreier Kaugummi nach dem Essen kann helfen."
+   },
+   {
+    "titel": "Zahnfleisch beobachten",
+    "text": "Blutet es oft, ist es rot oder geschwollen, kann es entzündet sein. Bleibt das unbehandelt, kann sich der Zahn später lockern."
+   },
+   {
+    "titel": "Zweimal im Jahr zur Kontrolle",
+    "text": "Die Kasse zahlt eine Untersuchung pro Halbjahr, einmal im Jahr Zahnstein entfernen und alle 2 Jahre einen Test auf Parodontitis. Das ist eine tiefe Entzündung am Zahnhalt."
+   },
+   {
+    "titel": "Bonusheft führen",
+    "text": "Geh mindestens einmal im Jahr hin und lass es eintragen. Dann zahlt die Kasse mehr zum Zahnersatz: ab 2027 60 % statt 50 % nach 5 Jahren und 65 % nach 10 Jahren, gerechnet auf die übliche Standard-Versorgung."
+   },
+   {
+    "titel": "Professionelle Zahnreinigung",
+    "text": "Sie ist meist keine Kassenleistung, manche Kassen geben etwas dazu. Für Menschen mit gesundem Zahnfleisch ist ihr Nutzen nicht klar belegt. Das tägliche Putzen ersetzt sie nicht."
+   }
+  ],
+  "mythos": "„Nach dem Essen muss man 30 Minuten mit dem Putzen warten.“ Für diese feste Regel fehlt der Beleg. Wichtiger ist, dass du überhaupt zweimal am Tag gründlich putzt. Bei stark angegriffenem Zahnschmelz frag in der Praxis nach.",
+  "vorsicht": "Bald in die Zahnarztpraxis bei Zahnschmerz, lockeren Zähnen oder Eiter. Schwillt Gesicht oder Hals an und kommen Fieber, Atemnot oder Probleme beim Schlucken dazu, ruf die 112.",
+  "quellen": [
+   {
+    "titel": "Kariesprävention bei bleibenden Zähnen (Deutsche Gesellschaft für Zahnerhaltung)",
+    "url": "https://www.dgz-online.de/patienten/patienteninformationen/gesunde-zaehne-erhalten-inhalte/empfehlungen-zur-kariespraevention-bei-bleibenden-zaehnen"
+   },
+   {
+    "titel": "Welche Zahnvorsorge zahlt die Krankenkasse? (Verbraucherzentrale)",
+    "url": "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/krankenversicherung/welche-zahnvorsorge-zahlt-die-krankenkasse-12913"
+   },
+   {
+    "titel": "Geringere Festzuschüsse zum Zahnersatz ab 2027 (Gemeinsamer Bundesausschuss)",
+    "url": "https://www.g-ba.de/presse/pressemitteilungen-meldungen/1369/"
+   },
+   {
+    "titel": "30 Minuten Karenz sind unnötig (Zahnärztliche Mitteilungen)",
+    "url": "https://www.zm-online.de/artikel/2015/25-jahre-tag-der-zahngesundheit/30-minuten-karenz-sind-unnoetig"
+   },
+   {
+    "titel": "Professionelle Zahnreinigung (IGeL-Monitor)",
+    "url": "https://igel-monitor.de/igel-a-z/igel/show/professionelle-zahnreinigung-pzr-der-igel-monitor-informiert.html"
+   }
+  ]
+ },
+ {
+  "id": "sonnenschutz",
+  "name": "Sonnenschutz",
+  "kurz": "Erst Schatten, dann Kleidung, dann Sonnencreme.",
+  "text": "UV-Strahlen der Sonne schädigen die Haut, lange bevor sie rot wird. Die Schäden sammeln sich über die Jahre und können Hautkrebs auslösen. Schutz ist einfach, wenn du die richtige Reihenfolge kennst.",
+  "punkte": [
+   {
+    "titel": "UV-Index anschauen",
+    "text": "Er zeigt, wie stark die UV-Strahlung ist, und steht in vielen Wetter-Apps. Ab 3 brauchst du Schutz, das kann schon im Frühling sein."
+   },
+   {
+    "titel": "1. Schatten",
+    "text": "Bleib mittags zwischen 11 und 15 Uhr möglichst im Schatten."
+   },
+   {
+    "titel": "2. Kleidung",
+    "text": "Trag Hut, Kleidung über Schultern und Armen und eine Sonnenbrille mit der Angabe UV400."
+   },
+   {
+    "titel": "3. Sonnencreme",
+    "text": "Für alles, was frei bleibt: mindestens Lichtschutzfaktor 30. Creme dich etwa 30 Minuten vorher ein."
+   },
+   {
+    "titel": "Genug nehmen",
+    "text": "Ein Erwachsener braucht für den ganzen Körper etwa 4 gehäufte Esslöffel. Mit weniger sinkt der Schutz stark."
+   },
+   {
+    "titel": "Nachcremen",
+    "text": "Alle 2 Stunden und nach dem Baden, Schwitzen oder Abtrocknen. Das erhält den Schutz, verlängert ihn aber nicht."
+   },
+   {
+    "titel": "Babys und Kinder",
+    "text": "Babys gehören im ersten Lebensjahr gar nicht in die direkte Sonne. Kinderhaut ist empfindlich, und Sonnenbrände in der Kindheit erhöhen das spätere Risiko für Hautkrebs."
+   },
+   {
+    "titel": "Kein Solarium",
+    "text": "Auch dort trifft dich UV-Strahlung. Unter 18 ist es in Deutschland verboten."
+   },
+   {
+    "titel": "Muttermale: A B C D E",
+    "text": "A: ungleiche Form. B: unscharfer Rand. C: mehrere Farben. D: größer als etwa 5 mm. E: Es verändert sich. Lass auffällige oder blutende Flecken ärztlich anschauen."
+   }
+  ],
+  "mythos": "„Vorbräunen schützt vor Sonnenbrand.“ Kaum. Auch Bräune ist schon eine Reaktion auf Schäden durch UV-Strahlen.",
+  "vorsicht": "Bei Sonnenbrand sofort aus der Sonne. Zum Arzt bei großen Blasen, Fieber oder starkem Kopfschmerz. Wird jemand verwirrt oder bewusstlos, ruf die 112. Manche Medikamente machen die Haut empfindlicher für Sonne, frag in der Apotheke nach.",
+  "quellen": [
+   {
+    "titel": "Tipps zum UV-Schutz (Bundesamt für Strahlenschutz)",
+    "url": "https://www.bfs.de/DE/themen/opt/uv/schutz/tipps/tipps_node.html"
+   },
+   {
+    "titel": "UV-Schutz durch Sonnencreme (Bundesamt für Strahlenschutz)",
+    "url": "https://www.bfs.de/DE/themen/opt/uv/schutz/sonnencreme/sonnencreme_node.html"
+   },
+   {
+    "titel": "Sonnenschutz: Mehr als „nur“ Sonnencreme (Krebsinformationsdienst)",
+    "url": "https://www.krebsinformationsdienst.de/aktuelles/detail/sonnencreme-richtig-anwenden"
+   },
+   {
+    "titel": "Wie lässt sich schwarzer Hautkrebs erkennen? (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/wie-laesst-sich-schwarzer-hautkrebs-erkennen.html"
+   }
+  ]
+ }
+]

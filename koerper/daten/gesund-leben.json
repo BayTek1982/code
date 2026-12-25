@@ -1,0 +1,566 @@
+[
+ {
+  "id": "ernaehrung",
+  "name": "Gesund essen",
+  "kurz": "Viel Pflanzliches, wenig Fleisch, bunt gemischt",
+  "text": "Die Deutsche Gesellschaft für Ernährung (DGE) hat ihre Empfehlungen 2024 erneuert. Der Kern: überwiegend pflanzlich essen, Tierisches in kleineren Mengen. Du musst nicht jeden Tag alles treffen, es zählt die Mischung über die Woche.",
+  "punkte": [
+   {
+    "titel": "Obst und Gemüse",
+    "text": "Mindestens 5 Portionen am Tag, am besten passend zur Jahreszeit."
+   },
+   {
+    "titel": "Vollkorn",
+    "text": "Bei Brot, Nudeln, Reis und Mehl ist Vollkorn die beste Wahl. Das bringt Ballaststoffe. Das sind Pflanzenfasern, die satt machen und der Verdauung guttun."
+   },
+   {
+    "titel": "Hülsenfrüchte und Nüsse",
+    "text": "Mindestens einmal pro Woche Linsen, Bohnen, Erbsen oder Kichererbsen. Dazu jeden Tag eine kleine Handvoll Nüsse, etwa 25 g."
+   },
+   {
+    "titel": "Milch und Fisch",
+    "text": "Milch und Milchprodukte täglich, im Ernährungskreis sind es 2 Portionen. Fisch ein- bis zweimal pro Woche."
+   },
+   {
+    "titel": "Fleisch und Wurst",
+    "text": "Höchstens 300 g pro Woche zusammen. Früher nannte die DGE 300 bis 600 g, dieser Wert ist überholt."
+   },
+   {
+    "titel": "Süßes und Salziges",
+    "text": "Salz höchstens etwa 6 g am Tag, das ist rund ein Teelöffel. Viel davon steckt schon in fertigen Lebensmitteln. Mit Zucker sparsam sein, vor allem in Getränken."
+   }
+  ],
+  "mythos": "Irrtum: Gesund essen heißt, ganz auf Fleisch zu verzichten. Richtig: Kleine Mengen passen dazu, der größere Teil sollte pflanzlich sein.",
+  "vorsicht": "Die Mengen gelten für gesunde Erwachsene von 18 bis 65 Jahren. Für Kinder, in der Schwangerschaft, im höheren Alter oder bei Krankheiten kann anderes gelten. Frag dann ärztlich oder in einer Ernährungsberatung nach.",
+  "quellen": [
+   {
+    "titel": "DGE: Gut essen und trinken, die DGE-Empfehlungen",
+    "url": "https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/"
+   },
+   {
+    "titel": "DGE: Fragen und Antworten zu den Ernährungsempfehlungen",
+    "url": "https://www.dge.de/gesunde-ernaehrung/faq/lebensmittelbezogene-ernaehrungsempfehlungen-dge/"
+   },
+   {
+    "titel": "DGE: Fragen und Antworten zu Speisesalz",
+    "url": "https://www.dge.de/gesunde-ernaehrung/faq/speisesalz/"
+   }
+  ]
+ },
+ {
+  "id": "ernaehrung-adern",
+  "name": "Essen für Herz und Adern",
+  "kurz": "Was bei Cholesterin hilft und was Essen nicht kann",
+  "text": "LDL-Cholesterin ist ein Blutfett, das sich in die Wände der Adern einlagern kann. Mit passendem Essen lässt es sich oft etwas senken, und das Risiko für Herzinfarkt kann sinken. Kalk, der schon in den Adern sitzt, löst sich durch Essen aber nicht auf.",
+  "punkte": [
+   {
+    "titel": "Fette tauschen",
+    "text": "Gut belegt: Wer Butter, Sahne, fette Wurst und Kokosfett durch Pflanzenöle ersetzt, senkt sein LDL-Cholesterin. Gut geeignet sind zum Beispiel Raps-, Oliven- und Leinöl."
+   },
+   {
+    "titel": "Ballaststoffe",
+    "text": "Lösliche Ballaststoffe senken das LDL-Cholesterin. Sie heißen zum Beispiel Beta-Glucan und Pektin und stecken etwa in Hafer und Äpfeln."
+   },
+   {
+    "titel": "Essen wie am Mittelmeer",
+    "text": "Viel Gemüse, Obst, Hülsenfrüchte, Nüsse und Olivenöl, dazu öfter Fisch. In großen Studien gab es damit weniger schwere Herz-Kreislauf-Ereignisse."
+   },
+   {
+    "titel": "Wie viel Essen bringt",
+    "text": "Im Durchschnitt sinkt das LDL-Cholesterin um etwa 5 bis 15 Prozent. Bei einzelnen Menschen ist es mehr. Das meiste Cholesterin steuert die Leber selbst."
+   },
+   {
+    "titel": "Was Essen nicht kann",
+    "text": "Es ist nicht belegt, dass ein Lebensmittel oder eine Kur verengte Adern wieder frei macht. Eine leichte Rückbildung weicher Ablagerungen wurde vor allem mit starken LDL-senkenden Medikamenten gemessen. Der Kalk blieb dabei meist und wurde eher dichter."
+   },
+   {
+    "titel": "Warum es sich trotzdem lohnt",
+    "text": "Ein niedrigeres LDL-Cholesterin kann bremsen, dass Ablagerungen wachsen. Stabile Ablagerungen reißen seltener auf. Genau dieses Aufreißen löst viele Herzinfarkte aus."
+   },
+   {
+    "titel": "Nicht nur das Essen",
+    "text": "Nicht rauchen, sich bewegen und Blutdruck und Blutzucker im Blick behalten hilft den Adern ebenfalls."
+   }
+  ],
+  "mythos": "Irrtum: Wer hohes Cholesterin hat, muss alles meiden, was Cholesterin enthält. Richtig: Dieses strenge Verbot ist überholt, kleine Mengen sind erlaubt. Wichtiger ist, welche Fette du isst.",
+  "vorsicht": "Bei stark erhöhten Werten, nach einem Herzinfarkt oder bei erblich hohem Cholesterin reicht Essen allein meist nicht. Setze verordnete Medikamente nie ohne Absprache ab. Bei Druck oder Schmerz in der Brust, plötzlicher Atemnot, Lähmung oder Sprachstörung: sofort 112.",
+  "quellen": [
+   {
+    "titel": "Deutsche Herzstiftung: Hohes Cholesterin, was tun?",
+    "url": "https://herzstiftung.de/sites/default/files/pdfs/BR05-hohes-cholesterin-was-tun.pdf"
+   },
+   {
+    "titel": "DGE und Fachgesellschaften: Leitfaden Ernährungstherapie (LEKuP)",
+    "url": "https://www.dge.de/fileadmin/dok/gesunde-ernaehrung/diaetetik/Hauner-H-2019-Leitfaden-Ernaehrungstherapie-in-Klinik-und-Praxis-LEKuP_02.pdf"
+   },
+   {
+    "titel": "Deutsche Herzstiftung: Länger leben durch Mittelmeerküche",
+    "url": "https://herzstiftung.de/system/files/2020-06/SD38-Laenger-leben-durch-2017.pdf"
+   },
+   {
+    "titel": "Studie: Statine und Zusammensetzung von Ablagerungen in Herzkranzgefäßen (PMC)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8374741/"
+   }
+  ]
+ },
+ {
+  "id": "ernaehrung-gelenke",
+  "name": "Essen für die Gelenke",
+  "kurz": "Arthrose, Gicht und Rheuma: was belegt ist",
+  "text": "Arthrose, Gicht und Rheuma sind verschiedene Krankheiten, deshalb hilft auch nicht überall dasselbe Essen. Am klarsten ist der Zusammenhang bei Gicht. Eine Diät, die Gelenke heilt, gibt es nicht.",
+  "punkte": [
+   {
+    "titel": "Arthrose: Gewicht",
+    "text": "Wer Übergewicht hat und etwas abnimmt, entlastet vor allem die Knie. Das kann Schmerzen lindern, am besten zusammen mit Bewegung."
+   },
+   {
+    "titel": "Arthrose: Pillen für den Knorpel",
+    "text": "Für Glucosamin und Chondroitin gibt es keine klaren Belege. Die ärztliche Leitlinie zur Kniearthrose rät von Glucosamin ab."
+   },
+   {
+    "titel": "Gicht: was Anfälle fördert",
+    "text": "Purine sind Stoffe, aus denen der Körper Harnsäure bildet. Ungünstig sind Innereien, Schalentiere, viel Fleisch, Alkohol, vor allem Bier, und mit Fruktose gesüßte Getränke."
+   },
+   {
+    "titel": "Gicht: was in Ordnung ist",
+    "text": "Erbsen, Spinat und anderes purinreiches Gemüse haben in Studien kaum Einfluss auf Anfälle. Milch und Milchprodukte gelten als günstig."
+   },
+   {
+    "titel": "Gicht: die Grenze",
+    "text": "Auch sehr strenges Essen senkt die Harnsäure nur begrenzt, denn der Körper stellt viel davon selbst her. Deshalb brauchen manche Menschen Medikamente."
+   },
+   {
+    "titel": "Entzündliches Rheuma",
+    "text": "Für Essen wie am Mittelmeer gibt es mäßig gute Hinweise auf weniger Beschwerden. Omega-3-Kapseln empfiehlt die Fachgesellschaft bei rheumatoider Arthritis nicht allgemein, weil die Studien sich widersprechen."
+   }
+  ],
+  "mythos": "Irrtum: Mit der richtigen Rheumadiät kann man die Medikamente weglassen. Richtig: Gutes Essen kann die Behandlung ergänzen, aber nicht ersetzen.",
+  "vorsicht": "Nicht radikal fasten, wenn du Gicht hast, denn das kann einen Anfall auslösen. Auch bei Untergewicht oder einer Essstörung passt Fasten nicht. Ein plötzlich heißes, dickes Gelenk mit Fieber muss sofort ärztlich angesehen werden.",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Gichtanfällen vorbeugen",
+    "url": "https://www.gesundheitsinformation.de/was-kann-ich-selbst-tun-um-gichtanfaellen-vorzubeugen.html"
+   },
+   {
+    "titel": "DGE: Essen und Trinken bei Gicht",
+    "url": "https://www.dge.de/presse/meldungen/2023/neue-broschuere-essen-und-trinken-bei-gicht/"
+   },
+   {
+    "titel": "Verbraucherzentrale: Glucosamin und Chondroitin",
+    "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/nahrungsergaenzungsmittel/glucosamin-und-chondroitin-hilfe-bei-gelenkbeschwerden-13573"
+   },
+   {
+    "titel": "Deutsche Gesellschaft für Rheumatologie: Empfehlungen zur Ernährung",
+    "url": "https://www.dgrh.de/lesen/empfehlungen/komplementaere-ansaetze/modifikation-der-ernaehrung/"
+   }
+  ]
+ },
+ {
+  "id": "ernaehrung-nieren",
+  "name": "Nierensteinen vorbeugen",
+  "kurz": "Viel trinken, wenig Salz und Kalzium nicht meiden",
+  "text": "Nierensteine entstehen, wenn sich Stoffe im Urin zusammenballen. Wer schon einen Stein hatte, bekommt leicht wieder einen. Am wichtigsten ist, genug zu trinken.",
+  "punkte": [
+   {
+    "titel": "Genug trinken",
+    "text": "Nach einem Stein gilt als Ziel, mehr als etwa 2 Liter Urin am Tag zu bilden. Dafür musst du meist mehr trinken als andere, gut über den Tag verteilt. Am besten passt Wasser."
+   },
+   {
+    "titel": "Kalzium nicht weglassen",
+    "text": "Kalzium aus dem Essen bindet Oxalat schon im Darm. Oxalat ist ein Pflanzenstoff, aus dem viele Steine bestehen. Wer Kalzium meidet, kann das Risiko sogar erhöhen."
+   },
+   {
+    "titel": "Weniger Salz",
+    "text": "Viel Salz bringt mehr Kalzium in den Urin. Das begünstigt Steine."
+   },
+   {
+    "titel": "Weniger tierisches Eiweiß",
+    "text": "Kleinere Mengen Fleisch, Wurst, Fisch und Eier können das Risiko für manche Steine senken."
+   },
+   {
+    "titel": "Oxalat nur bei Bedarf",
+    "text": "Rhabarber, Spinat, Nüsse, Schokolade und Tee enthalten viel Oxalat. Weniger davon ist nur bei bestimmten Steinen sinnvoll."
+   },
+   {
+    "titel": "Die Steinart kennen",
+    "text": "Fang einen abgegangenen Stein auf, wenn es geht, und lass ihn untersuchen. Dann weiß man, welche Vorbeugung zu dir passt."
+   }
+  ],
+  "mythos": "Irrtum: Wer Kalziumsteine hat, soll auf Milch und Käse verzichten. Richtig: Eine normale Menge Kalzium im Essen schützt eher.",
+  "vorsicht": "Bei Herzschwäche oder kranken Nieren kann viel Trinken schaden. Kläre die Menge dann ärztlich. Starke Schmerzen in der Seite mit Fieber oder Schüttelfrost sind ein Notfall: 112.",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Vorbeugung von Nierensteinen",
+    "url": "https://www.gesundheitsinformation.de/vorbeugung-von-nierensteinen.html"
+   },
+   {
+    "titel": "MSD Manual für Patienten: Steine im Harnweg",
+    "url": "https://msdmanuals.com/de-de/heim/nieren-und-harnwegserkrankungen/steine-im-harnweg/steine-im-harnweg"
+   },
+   {
+    "titel": "NIDDK: Eating, Diet and Nutrition for Kidney Stones",
+    "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/eating-diet-nutrition"
+   }
+  ]
+ },
+ {
+  "id": "ernaehrung-knochen",
+  "name": "Essen für starke Knochen",
+  "kurz": "Kalzium, Vitamin D und Bewegung gehören zusammen",
+  "text": "Knochen werden ein Leben lang umgebaut. Dafür brauchen sie Kalzium als Baustoff und Vitamin D, damit der Körper es aufnehmen kann. Genauso wichtig ist, dass du die Knochen durch Bewegung belastest.",
+  "punkte": [
+   {
+    "titel": "Wie viel Kalzium",
+    "text": "Der Richtwert für Erwachsene liegt bei 1.000 mg am Tag. Das schaffen viele mit normalem Essen."
+   },
+   {
+    "titel": "Wo Kalzium drin ist",
+    "text": "In Milch, Joghurt und Käse, in Brokkoli, Grünkohl und Rucola, in Nüssen und Sesam."
+   },
+   {
+    "titel": "Mineralwasser hilft mit",
+    "text": "Wasser mit mindestens 150 mg Kalzium pro Liter gilt als kalziumreich. Die Zahl steht auf dem Etikett."
+   },
+   {
+    "titel": "Vitamin D aus der Sonne",
+    "text": "Von März bis Oktober reicht vielen: zwei- bis dreimal pro Woche kurz Gesicht, Hände und Arme in die Sonne. Je nach Hauttyp und Jahreszeit sind das etwa 5 bis 25 Minuten. Nie so lange, dass die Haut rot wird."
+   },
+   {
+    "titel": "Bewegung",
+    "text": "Gehen, Kraftübungen und Übungen fürs Gleichgewicht stärken die Knochen oder schützen vor Stürzen."
+   },
+   {
+    "titel": "Nicht rauchen",
+    "text": "Rauchen beschleunigt den Abbau der Knochen. Aufhören senkt das Risiko für Brüche."
+   }
+  ],
+  "mythos": "Irrtum: Kalzium- und Vitamin-D-Pillen schützen jeden vor Knochenbrüchen. Richtig: Den meisten Menschen bringen sie nichts, und Kalziumpillen können Nierensteine begünstigen.",
+  "vorsicht": "Wer kaum in die Sonne kommt, sehr alt oder pflegebedürftig ist oder Osteoporose hat, kann Vitamin D oder Kalzium zusätzlich brauchen. Das bitte ärztlich klären und nicht auf eigene Faust hoch dosieren.",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Die Knochen stärken und Brüchen vorbeugen",
+    "url": "https://www.gesundheitsinformation.de/die-knochen-staerken-und-bruechen-vorbeugen.html"
+   },
+   {
+    "titel": "DGE: Gesunde Ernährung wichtig für starke Knochen (2026)",
+    "url": "https://www.dge.de/presse/meldungen/2026/weltosteoporosetag-gesunde-ernaehrung-wichtig-fuer-starke-knochen/"
+   },
+   {
+    "titel": "BfR: Fragen und Antworten zu Vitamin D (2025)",
+    "url": "https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/FAQ_deutsch/FAQ_Vitamin_D_Aktualisierung2025.pdf"
+   },
+   {
+    "titel": "DGE: Fragen und Antworten zu Vitamin D",
+    "url": "https://www.dge.de/gesunde-ernaehrung/faq/vitamin-d/"
+   }
+  ]
+ },
+ {
+  "id": "trinken",
+  "name": "Genug trinken",
+  "kurz": "Rund 1,5 Liter am Tag, am besten Wasser",
+  "text": "Der Körper verliert ständig Wasser, zum Beispiel über Urin, Schweiß und Atem. Die DGE empfiehlt gesunden Erwachsenen, rund 1,5 Liter am Tag zu trinken. Weiteres Wasser kommt über das Essen dazu.",
+  "punkte": [
+   {
+    "titel": "Was am besten ist",
+    "text": "Leitungswasser, Mineralwasser und ungesüßter Tee."
+   },
+   {
+    "titel": "Kaffee zählt mit",
+    "text": "Ungesüßter Kaffee und schwarzer Tee zählen zur Trinkmenge. Als Durstlöscher sind sie wegen des Koffeins nicht die erste Wahl."
+   },
+   {
+    "titel": "Süße Getränke",
+    "text": "Limo, Eistee und Saft enthalten viel Zucker. Sie sind keine guten Durstlöscher."
+   },
+   {
+    "titel": "Bei Hitze und Sport",
+    "text": "Wer stark schwitzt, braucht deutlich mehr. Bei großer Hitze oder schwerer Arbeit kann es ein Mehrfaches sein."
+   },
+   {
+    "titel": "Im Alter",
+    "text": "Das Durstgefühl lässt im Alter nach. Feste Trinkzeiten oder ein Glas in Sichtweite helfen."
+   }
+  ],
+  "mythos": "Irrtum: Kaffee entzieht dem Körper Wasser und zählt deshalb nicht. Richtig: Er zählt zur Trinkmenge dazu.",
+  "vorsicht": "Bei Herzschwäche oder kranken Nieren kann eine feste Grenze nötig sein. Halte dich dann an die Menge, die du ärztlich genannt bekommst.",
+  "quellen": [
+   {
+    "titel": "DGE: Am besten Wasser trinken",
+    "url": "https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-empfehlungen/am-besten-wasser-trinken/"
+   },
+   {
+    "titel": "DGE: Referenzwerte Wasser",
+    "url": "https://www.dge.de/wissenschaft/referenzwerte/wasser/"
+   },
+   {
+    "titel": "Verbraucherzentrale: Wie viel sollte man am Tag trinken?",
+    "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/gesund-ernaehren/wie-viel-sollte-man-am-tag-trinken-24202"
+   }
+  ]
+ },
+ {
+  "id": "bewegung",
+  "name": "In Bewegung bleiben",
+  "kurz": "150 Minuten pro Woche, und jede Minute zählt",
+  "text": "Bewegung tut fast dem ganzen Körper gut. Wer regelmäßig aktiv ist, hat im Schnitt seltener Herzkrankheiten, Diabetes, manche Krebsarten und Depressionen. Die Weltgesundheitsorganisation (WHO) nennt dafür klare Ziele, aber auch weniger ist besser als nichts.",
+  "punkte": [
+   {
+    "titel": "Ausdauer",
+    "text": "150 bis 300 Minuten pro Woche in mittlerem Tempo, zum Beispiel zügiges Gehen oder Radfahren."
+   },
+   {
+    "titel": "Oder kürzer und kräftiger",
+    "text": "75 bis 150 Minuten pro Woche in hohem Tempo, zum Beispiel Laufen. Beides lässt sich mischen."
+   },
+   {
+    "titel": "Kraft",
+    "text": "An mindestens 2 Tagen pro Woche die großen Muskeln kräftigen."
+   },
+   {
+    "titel": "Gleichgewicht ab 65",
+    "text": "Zusätzlich regelmäßig das Gleichgewicht üben. Das beugt Stürzen vor."
+   },
+   {
+    "titel": "Weniger sitzen",
+    "text": "Langes Sitzen öfter unterbrechen: aufstehen, ein paar Schritte gehen, im Stehen telefonieren."
+   },
+   {
+    "titel": "Klein anfangen",
+    "text": "Fang mit wenigen Minuten an und steigere dich langsam. Treppen, Wege zu Fuß und Gartenarbeit zählen mit."
+   }
+  ],
+  "mythos": "Irrtum: Nur richtiger Sport bringt etwas. Richtig: Jede Bewegung zählt, auch im Alltag.",
+  "vorsicht": "Nach langer Pause, bei Herz- oder Lungenkrankheiten oder in der Schwangerschaft vorher ärztlich fragen. Hör auf bei Druck in der Brust, Atemnot oder Schwindel. Lässt das nicht rasch nach: 112.",
+  "quellen": [
+   {
+    "titel": "WHO: Physical activity",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity%E2%80%AF"
+   },
+   {
+    "titel": "Bundesärztekammer: Info-Flyer Bewegung",
+    "url": "https://www.bundesaerztekammer.de/fileadmin/user_upload/BAEK/Themen/Public_Health/Info-Flyer-Bewegung.pdf"
+   },
+   {
+    "titel": "gesund.bund.de: Healthy through exercise",
+    "url": "https://gesund.bund.de/en/gesund-durch-bewegung"
+   }
+  ]
+ },
+ {
+  "id": "schlaf",
+  "name": "Gut schlafen",
+  "kurz": "Wie viel normal ist und was beim Einschlafen hilft",
+  "text": "Erwachsene schlafen im Schnitt etwa 7 Stunden pro Nacht. Manche brauchen 8, andere sind schon nach 6 erholt. Wichtiger als die Zahl ist, ob du dich am Tag ausgeruht fühlst.",
+  "punkte": [
+   {
+    "titel": "Feste Aufstehzeit",
+    "text": "Steh möglichst jeden Tag zur gleichen Zeit auf, auch nach einer schlechten Nacht."
+   },
+   {
+    "titel": "Erst müde ins Bett",
+    "text": "Geh erst ins Bett, wenn du wirklich schläfrig bist."
+   },
+   {
+    "titel": "Nicht wach liegen bleiben",
+    "text": "Wenn du nicht einschlafen kannst, steh auf und mach etwas Ruhiges. Leg dich erst wieder hin, wenn du müde wirst. Schau nachts nicht ständig auf die Uhr."
+   },
+   {
+    "titel": "Koffein und Alkohol",
+    "text": "Etwa 4 bis 6 Stunden vor dem Schlafen darauf verzichten. Alkohol macht zwar müde, stört aber das Durchschlafen. Wer empfindlich ist, braucht bei Koffein noch mehr Abstand."
+   },
+   {
+    "titel": "Kurzer Mittagsschlaf",
+    "text": "Am besten 20 bis 30 Minuten und nicht am späten Nachmittag."
+   },
+   {
+    "titel": "Wenn es länger nicht klappt",
+    "text": "Bei dauerhaften Schlafstörungen wird zuerst eine kognitive Verhaltenstherapie empfohlen. Dabei änderst du Gewohnheiten und Gedanken, die den Schlaf stören."
+   }
+  ],
+  "mythos": "Irrtum: Jeder braucht 8 Stunden Schlaf. Richtig: Der Bedarf ist verschieden, und kurzes Aufwachen in der Nacht ist normal.",
+  "vorsicht": "Geh zum Arzt oder zur Ärztin, wenn du über mehr als einen Monat an mehr als 3 Nächten pro Woche schlecht schläfst. Auch lautes Schnarchen mit Atempausen oder starke Müdigkeit am Tag sollten untersucht werden.",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Was tun bei Schlafproblemen?",
+    "url": "https://www.gesundheitsinformation.de/was-tun-bei-schlafproblemen.html"
+   },
+   {
+    "titel": "gesundheitsinformation.de: Was ist normaler Schlaf?",
+    "url": "https://www.gesundheitsinformation.de/was-ist-normaler-schlaf.html"
+   },
+   {
+    "titel": "gesund.bund.de: Schlafstörungen",
+    "url": "https://gesund.bund.de/schlafstoerungen"
+   },
+   {
+    "titel": "DGSM: Ein- und Durchschlafstörungen",
+    "url": "https://www.dgsm.de/fileadmin/dgsm/Patientenratgeber/03_DGSM-Ein-und-Durchschlafstoerungen_barrierefrei.pdf"
+   }
+  ]
+ },
+ {
+  "id": "rauchen",
+  "name": "Mit dem Rauchen aufhören",
+  "kurz": "Was sich im Körper bessert und wer dir hilft",
+  "text": "Aufhören lohnt sich in jedem Alter, und der Körper reagiert schnell. Viele brauchen mehrere Anläufe, das ist normal und kein Versagen. Mit Hilfe sind die Chancen besser. Die Zeiten hier sind Durchschnittswerte.",
+  "punkte": [
+   {
+    "titel": "Erste Stunden",
+    "text": "Nach etwa 20 Minuten sinken Puls und Blutdruck. Nach etwa 12 Stunden ist das giftige Kohlenmonoxid im Blut wieder auf normalem Stand."
+   },
+   {
+    "titel": "Erste Monate",
+    "text": "Nach 2 bis 12 Wochen werden Kreislauf und Lunge besser. Nach 1 bis 9 Monaten lassen Husten und Atemnot nach."
+   },
+   {
+    "titel": "Nach Jahren",
+    "text": "Nach 1 Jahr ist das Risiko für verengte Herzkranzgefäße etwa halb so hoch wie bei Menschen, die weiter rauchen. Nach 10 Jahren ist das Risiko für Lungenkrebs etwa halbiert."
+   },
+   {
+    "titel": "Der Entzug",
+    "text": "Unruhe, schlechte Laune und starkes Verlangen sind in den ersten Tagen am stärksten. Meist wird es nach etwa einer Woche leichter."
+   },
+   {
+    "titel": "Nikotinersatz",
+    "text": "Pflaster oder Kaugummi machen es leichter. In Studien hörten damit etwa 17 von 100 Menschen auf, ohne waren es etwa 11 von 100. Es gibt auch Medikamente auf Rezept."
+   },
+   {
+    "titel": "Kostenlose Beratung",
+    "text": "Telefon 0800 8 31 31 31 vom Bundesinstitut für Öffentliche Gesundheit. Dort gibt es auch Rückrufe in der schweren Zeit. Auf rauchfrei-info.de findest du ein Online-Programm."
+   },
+   {
+    "titel": "Am besten beides",
+    "text": "Beratung und Medikamente zusammen haben die besten Erfolgschancen."
+   }
+  ],
+  "mythos": "Irrtum: Nach vielen Jahren lohnt sich das Aufhören nicht mehr. Richtig: Der Körper profitiert in jedem Alter.",
+  "vorsicht": "In der Schwangerschaft, unter 18 Jahren und bei Herzkrankheiten Nikotinersatz und Medikamente nur nach ärztlichem Rat. Viele nehmen nach dem Aufhören einige Kilo zu. Der Nutzen für die Gesundheit überwiegt trotzdem in der Regel.",
+  "quellen": [
+   {
+    "titel": "WHO: Health benefits of smoking cessation",
+    "url": "https://www.who.int/news-room/questions-and-answers/item/tobacco-health-benefits-of-smoking-cessation"
+   },
+   {
+    "titel": "gesundheitsinformation.de: Wie gut hilft Nikotinersatz?",
+    "url": "https://www.gesundheitsinformation.de/wie-gut-hilft-eine-nikotinersatztherapie-bei-der-raucherentwoehnung.html"
+   },
+   {
+    "titel": "BIÖG: Beratung zur Rauchentwöhnung",
+    "url": "https://www.bioeg.de/service/beratungsangebote/rauchentwoehnung/"
+   },
+   {
+    "titel": "rauchfrei-info.de: Gesundheitliche Vorteile",
+    "url": "https://www.rauchfrei-info.de/der-rauchstopp/vorteile/gesundheit/"
+   }
+  ]
+ },
+ {
+  "id": "alkohol",
+  "name": "Alkohol",
+  "kurz": "Am besten keiner, und weniger ist immer besser",
+  "text": "Die DGE hat ihre Position 2024 geändert: Sie empfiehlt, auf Alkohol zu verzichten. Eine Menge ganz ohne Risiko gibt es nicht. Die früheren Werte von 10 g am Tag für Frauen und 20 g für Männer gelten nicht mehr.",
+  "punkte": [
+   {
+    "titel": "Geringes Risiko",
+    "text": "Weniger als 27 g reiner Alkohol pro Woche. Das sind etwa 1 bis 2 kleine Gläser oder Flaschen in der ganzen Woche."
+   },
+   {
+    "titel": "Mittleres Risiko",
+    "text": "27 bis 81 g pro Woche, also mehr als 2 bis etwa 6 Getränke."
+   },
+   {
+    "titel": "Hohes Risiko",
+    "text": "Mehr als 81 g pro Woche. Besonders schädlich ist es, viel auf einmal zu trinken."
+   },
+   {
+    "titel": "Was Alkohol macht",
+    "text": "Er ist an über 200 Krankheiten beteiligt. Dazu gehören mindestens 7 Krebsarten, Leberschäden, hoher Blutdruck und Schäden an Gehirn und Nerven."
+   },
+   {
+    "titel": "Gar kein Alkohol",
+    "text": "Kinder, Jugendliche, Schwangere und Stillende sollen ganz verzichten."
+   },
+   {
+    "titel": "Hilfe finden",
+    "text": "Wenn dir das Weniger schwerfällt, sprich mit der Hausarztpraxis oder einer Suchtberatungsstelle. Beratung geht auch anonym."
+   }
+  ],
+  "mythos": "Irrtum: Ein Glas Rotwein am Tag schützt das Herz. Richtig: Dafür gibt es keinen verlässlichen Beleg. Ältere Studien hatten Fehler, weil unter den Nichttrinkenden viele schon krank waren.",
+  "vorsicht": "Wer täglich viel trinkt, soll nicht plötzlich allein aufhören. Der Entzug kann Krampfanfälle auslösen und gehört in ärztliche Hände. Bei Krampfanfall, Verwirrtheit oder wenn jemand nicht zu wecken ist: 112.",
+  "quellen": [
+   {
+    "titel": "DGE: Positionspapier zu Alkohol",
+    "url": "https://www.dge.de/presse/meldungen/2024/dge-positionspapier-zu-alkohol/"
+   },
+   {
+    "titel": "DGE: Fragen und Antworten zu Alkohol",
+    "url": "https://www.dge.de/gesunde-ernaehrung/faq/alkohol/"
+   },
+   {
+    "titel": "Deutsches Krebsforschungszentrum: 10 Mythen und Fakten über Alkohol (2026)",
+    "url": "https://www.dkfz.de/fileadmin/user_upload/Krebspraevention/Download/pdf/FzA/FzA_2026_Mythen-und-Fakten-%C3%BCber-Alkohol.pdf"
+   },
+   {
+    "titel": "Kenn dein Limit: Alkoholentzug",
+    "url": "https://www.kenn-dein-limit.de/alkoholkonsum/alkoholismus/alkoholentzug/"
+   }
+  ]
+ },
+ {
+  "id": "stress",
+  "name": "Mit Stress umgehen",
+  "kurz": "Anspannung erkennen und wieder zur Ruhe kommen",
+  "text": "Kurzer Stress macht wach und ist normal. Belastend wird er, wenn die Pausen fehlen und die Anspannung bleibt. Dann können Schlaf, Verdauung, Herz und Stimmung leiden.",
+  "punkte": [
+   {
+    "titel": "Zeichen erkennen",
+    "text": "Häufig sind Kopfschmerzen, Verspannungen, Magenprobleme, schlechter Schlaf, Gereiztheit und Rückzug."
+   },
+   {
+    "titel": "Auslöser suchen",
+    "text": "Schreib auf, was dich stresst. Überlege, was du ändern, abgeben oder absagen kannst."
+   },
+   {
+    "titel": "Bewegen",
+    "text": "Schon ein Spaziergang von 30 Minuten kann das Wohlbefinden verbessern. Auch weniger ist besser als nichts."
+   },
+   {
+    "titel": "Muskeln entspannen",
+    "text": "Bei der progressiven Muskelentspannung spannst du Muskeln kurz an und lässt sie wieder locker. Das kannst du zu Hause üben."
+   },
+   {
+    "titel": "Andere Wege",
+    "text": "Autogenes Training, Yoga und Meditation helfen vielen. Probiere aus, was zu dir passt."
+   },
+   {
+    "titel": "Pausen einplanen",
+    "text": "In Ruhe schlägt das Herz langsamer und der Blutdruck sinkt. Plane deshalb jeden Tag kleine Pausen fest ein."
+   },
+   {
+    "titel": "Reden",
+    "text": "Sprich mit Menschen, denen du vertraust. Die Telefonseelsorge ist kostenlos und rund um die Uhr da: 116 123 oder 0800 111 0 111."
+   }
+  ],
+  "mythos": "Irrtum: Alkohol oder Zigaretten bauen Stress ab. Richtig: Auf Dauer schaden sie der Gesundheit zusätzlich.",
+  "vorsicht": "Hol dir ärztliche oder psychotherapeutische Hilfe, wenn Erschöpfung, Angst oder Niedergeschlagenheit länger als 2 Wochen anhalten. Bei einer Panikstörung vor Entspannungsübungen nachfragen. Bei Gedanken, dir etwas anzutun: sofort 112. Brustschmerz nicht einfach auf Stress schieben, auch hier 112.",
+  "quellen": [
+   {
+    "titel": "gesund.bund.de: Entspannungsmethoden",
+    "url": "https://gesund.bund.de/entspannungsmethoden"
+   },
+   {
+    "titel": "AOK: Stressbewältigung",
+    "url": "https://www.aok.de/pk/magazin/wohlbefinden/stress/stressbewaeltigung-tipps-fuer-akuten-und-chronischen-stress/"
+   },
+   {
+    "titel": "gesundheit.gv.at: Progressive Muskelentspannung",
+    "url": "https://www.gesundheit.gv.at/leben/stress/progressive-muskelentspannung"
+   },
+   {
+    "titel": "gesund.bund.de: Anlaufstellen bei psychischen Krisen",
+    "url": "https://gesund.bund.de/wege-im-gesundheitswesen/erwachsenenleben/psychische-gesundheit/anlaufstellen-bei-psychischen-krisen"
+   }
+  ]
+ }
+]

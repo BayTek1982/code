@@ -1,0 +1,732 @@
+[
+ {
+  "id": "schlaganfall",
+  "name": "Schlaganfall",
+  "fachname": "Apoplex / Hirninfarkt oder Hirnblutung",
+  "region": "Kopf",
+  "ort": "Gehirn, Folgen oft auf einer Körperseite",
+  "art": "Gefäß",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Plötzlich hängt ein Mundwinkel, ein Arm oder Bein wird schwach oder taub, oder die Sprache ist verwaschen. Auch plötzliche Sehstörungen, Schwindel mit unsicherem Gang oder sehr starke Kopfschmerzen sind möglich.",
+  "was_passiert": "Ein Teil des Gehirns bekommt plötzlich zu wenig Blut. Meist verstopft ein Blutgerinnsel eine Ader (etwa 85 %, vorübergehende Störungen mitgezählt). Bei etwa 15 % platzt ein Gefäß und es blutet ins Gehirn. Ohne Sauerstoff sterben Nervenzellen schnell ab, deshalb zählt jede Minute.",
+  "ursachen": [
+   {
+    "text": "Bluthochdruck: einer der wichtigsten Risikofaktoren",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Vorhofflimmern: Im Herzen können sich Gerinnsel bilden, die ins Gehirn wandern",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Rauchen, Diabetes und ungünstige Blutfette",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Bewegungsmangel, starkes Übergewicht und viel Alkohol",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Höheres Alter und erbliche Veranlagung",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Mach den FAST-Test. F wie Face (Gesicht): Bitte die Person zu lächeln. Hängt ein Mundwinkel?",
+   "A wie Arms (Arme): Beide Arme nach vorn heben, Handflächen nach oben. Sinkt oder dreht sich ein Arm?",
+   "S wie Speech (Sprache): Einen einfachen Satz nachsprechen lassen. Klingt er verwaschen oder fehlen Wörter?",
+   "T wie Time (Zeit): Ist auch nur ein Punkt auffällig, sofort 112 rufen.",
+   "BE-FAST prüft zwei Dinge mehr. B wie Balance: plötzlich unsicherer Gang oder Schwindel? E wie Eyes (Augen): plötzlich Doppelbilder oder schlechtes Sehen?",
+   "Der Test erkennt nicht jeden Schlaganfall. Ruf bei Verdacht auch dann 112, wenn er unauffällig ist.",
+   "Merk dir, wann die Beschwerden begannen oder wann die Person zuletzt gesund war. Das ist wichtig für die Behandlung.",
+   "Gib nichts zu essen, nichts zu trinken und keine Medikamente. Das Schlucken kann gestört sein.",
+   "Bleib da und beruhige. Ist die Person bewusstlos und atmet normal: stabile Seitenlage. Atmet sie nicht normal: Wiederbelebung beginnen."
+  ],
+  "mythos": "„Ich warte erst mal ab, vielleicht geht es wieder weg.“ Das kostet wertvolle Zeit. Auch wenn die Zeichen nachlassen, gilt: sofort 112.",
+  "behandlung": "Am besten auf einer Schlaganfall-Station (Stroke Unit). Ein Gerinnsel wird je nach Fall mit Medikamenten aufgelöst oder mit einem Katheter entfernt. Danach helfen früh beginnende Reha und Medikamente gegen einen weiteren Schlaganfall.",
+  "arzt": [
+   "Sofort 112, wenn plötzlich ein Mundwinkel hängt, ein Arm oder Bein schwach oder taub ist oder jemand nicht mehr richtig spricht oder versteht.",
+   "Sofort 112 bei plötzlicher Sehstörung, plötzlichem Schwindel mit Gangunsicherheit oder schlagartig sehr starken Kopfschmerzen.",
+   "Auch dann 112, wenn alles nach Minuten wieder verschwindet. Nicht selbst fahren und nicht auf den Hausarzt warten."
+  ],
+  "vorbeugen": [
+   "Blutdruck regelmäßig messen und hohen Blutdruck behandeln lassen.",
+   "Nicht rauchen und wenig oder keinen Alkohol trinken.",
+   "Viel bewegen und ausgewogen essen.",
+   "Vorhofflimmern, Diabetes und hohe Blutfette erkennen und behandeln lassen."
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Der FAST-Test (Stiftung Deutsche Schlaganfall-Hilfe)",
+    "url": "https://www.schlaganfall-hilfe.de/de/verstehen-vermeiden/schlaganfall-erkennen/fast-test"
+   },
+   {
+    "titel": "Schlaganfall (gesund.bund.de)",
+    "url": "https://gesund.bund.de/schlaganfall"
+   },
+   {
+    "titel": "Erste Hilfe bei Schlaganfall (Stiftung Deutsche Schlaganfall-Hilfe)",
+    "url": "https://www.schlaganfall-hilfe.de/de/verstehen-vermeiden/risiken-erkennen-und-vermeiden/tipps-zur-vorsorge/erste-hilfe-bei-schlaganfall"
+   },
+   {
+    "titel": "BE-FAST (DocCheck Flexikon)",
+    "url": "https://flexikon.doccheck.com/de/BE-FAST"
+   }
+  ]
+ },
+ {
+  "id": "tia",
+  "name": "TIA: vorübergehende Durchblutungsstörung im Gehirn",
+  "fachname": "Transitorische ischämische Attacke",
+  "region": "Kopf",
+  "ort": "Gehirn, Folgen oft auf einer Körperseite",
+  "art": "Gefäß",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Wie ein Schlaganfall, der wieder vergeht: plötzlich Schwäche oder Taubheit auf einer Seite, Sprachprobleme, Sehstörung oder unsicherer Gang. Meist ist es nach 2 bis 30 Minuten vorbei, manchmal dauert es länger.",
+  "was_passiert": "Ein Blutgerinnsel verstopft kurz eine Ader im Gehirn und löst sich wieder. Die Zeichen gehen vollständig zurück. Die Ursache ist damit aber nicht weg: In den ersten 24 bis 48 Stunden ist das Risiko für einen richtigen Schlaganfall am höchsten.",
+  "ursachen": [
+   {
+    "text": "Verengte oder verkalkte Adern, zum Beispiel die Halsschlagader",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Vorhofflimmern: Gerinnsel aus dem Herzen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Bluthochdruck, hohe Blutfette, Diabetes und Rauchen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Schlafapnoe (Atemaussetzer im Schlaf) kann das Risiko erhöhen",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Sofort 112 rufen, auch wenn schon alles wieder gut ist. Von außen kann niemand sicher erkennen, ob es eine TIA oder ein Schlaganfall ist.",
+   "Merk dir die Uhrzeit und was genau los war. Das hilft im Krankenhaus.",
+   "Prüfe Gesicht, Arme und Sprache mit dem FAST-Test. Achte auch auf Gleichgewicht und Augen.",
+   "Nichts essen, nichts trinken und keine Medikamente auf eigene Faust nehmen, bis Hilfe da ist.",
+   "Nicht selbst Auto fahren.",
+   "Danach: Verordnete Medikamente regelmäßig nehmen und nicht eigenmächtig absetzen."
+  ],
+  "mythos": "„Es ist vorbei, also war es harmlos.“ Eine TIA ist oft ein Vorbote. Nach Angaben der Deutschen Schlaganfall-Gesellschaft folgt bei etwa 1 von 10 Betroffenen ein großer Schlaganfall. Schnelle Behandlung kann viele davon verhindern.",
+  "behandlung": "Im Krankenhaus werden Gehirn, Herz und Halsadern untersucht. Danach gibt es je nach Ursache Medikamente gegen Gerinnsel, für Blutdruck und Blutfette. Bei stark verengter Halsschlagader kann ein Eingriff sinnvoll sein.",
+  "arzt": [
+   "Sofort 112 bei plötzlicher Lähmung, Taubheit, Sprachstörung, Sehstörung oder Gangunsicherheit, auch wenn es nur Minuten dauert.",
+   "Sofort wieder 112, wenn die Zeichen nach einer TIA erneut auftreten.",
+   "Liegt der Vorfall schon länger zurück und du warst nicht beim Arzt: noch heute abklären lassen."
+  ],
+  "vorbeugen": [
+   "Blutdruck, Blutzucker und Blutfette kontrollieren und behandeln lassen.",
+   "Nicht rauchen.",
+   "Regelmäßig bewegen und ausgewogen essen.",
+   "Vorhofflimmern behandeln lassen."
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Transitorische ischämische Attacke (gesund.bund.de)",
+    "url": "https://gesund.bund.de/transitorische-ischaemische-attacke-tia"
+   },
+   {
+    "titel": "Transitorische ischämische Attacke (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/st%C3%B6rungen-der-hirn-r%C3%BCckenmarks-und-nervenfunktion/schlaganfall/transitorische-isch%C3%A4mische-attacke"
+   },
+   {
+    "titel": "Transitorische ischämische Attacke (MSD Manual, Profi-Ausgabe)",
+    "url": "https://www.msdmanuals.com/de/profi/neurologische-krankheiten/apoplex/transitorische-isch%C3%A4mische-attacke"
+   },
+   {
+    "titel": "Schlaganfallsymptome ernst nehmen (Deutsche Schlaganfall-Gesellschaft)",
+    "url": "https://www.dsg-info.de/auch-in-krisenzeiten-schlaganfallsymptome-ernst-nehmen/"
+   }
+  ]
+ },
+ {
+  "id": "sepsis",
+  "name": "Sepsis (Blutvergiftung)",
+  "fachname": "Sepsis",
+  "region": "Ganzer Körper",
+  "ort": "Ganzer Körper, ausgelöst durch eine Infektion",
+  "art": "Infektion",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Du fühlst dich so krank wie noch nie: starke Schmerzen, Verwirrtheit, schneller Atem, Herzrasen oder kalte, fleckige Haut. Oft beginnt es während einer Infektion, zum Beispiel der Lunge oder der Harnwege.",
+  "was_passiert": "Der Körper wehrt sich gegen eine Infektion. Bei einer Sepsis gerät diese Abwehr außer Kontrolle und schädigt die eigenen Organe. Ohne schnelle Behandlung können Organe wie Lunge, Herz oder Nieren versagen.",
+  "ursachen": [
+   {
+    "text": "Infektionen der Lunge, im Bauch oder der Harnwege: häufigste Ausgangspunkte",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Infizierte Wunden, Katheter und Infektionen nach Operationen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Höheres Risiko: Menschen über 60, Neugeborene und kleine Kinder, Schwangere und Frauen nach der Geburt",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Höheres Risiko: chronische Krankheiten, geschwächte Abwehr oder fehlende Milz",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Frag dich bei jeder Infektion, die schlimmer wird: „Könnte es eine Sepsis sein?“",
+   "Infektion plus mindestens ein Warnzeichen (siehe unten): 112 rufen. Wenn du unsicher bist, berät dich auch die 116 117.",
+   "Sag am Telefon und im Krankenhaus deutlich: „Verdacht auf Sepsis“.",
+   "Warte nicht auf Fieber. Die Körpertemperatur kann auch niedrig sein.",
+   "Lass die Person nicht allein. Verwirrte Menschen merken oft selbst nicht, wie krank sie sind.",
+   "Nach einer Sepsis brauchen viele lange, um wieder zu Kräften zu kommen. Sprich über Nachsorge und Reha."
+  ],
+  "mythos": "„Eine Blutvergiftung erkennt man am roten Strich.“ Der rote Streifen kommt meist von entzündeten Lymphbahnen. Er gehört zum Arzt, ist aber kein sicheres Zeichen für eine Sepsis. Die meisten Sepsis-Fälle erkennst du an anderen Warnzeichen.",
+  "behandlung": "Im Krankenhaus gibt es so schnell wie möglich Antibiotika und Flüssigkeit über die Vene. Der Ausgangsherd wird behandelt, etwa ein Abszess geöffnet. Oft ist die Intensivstation nötig.",
+  "arzt": [
+   "Sofort 112, wenn bei einer Infektion Verwirrtheit, starke Schläfrigkeit oder ein nie gekanntes Krankheitsgefühl dazukommt.",
+   "Sofort 112 bei schnellem, schwerem Atem, Herzrasen oder kalter, feuchter, fleckiger Haut.",
+   "Sofort 112 bei extrem starken Schmerzen zusammen mit einer Infektion.",
+   "Bei Babys und Kindern sofort 112, wenn sie kaum wach werden, schlecht atmen, krampfen oder sich ungewöhnlich kalt anfühlen. Trinkt ein krankes Baby nicht mehr: sofort ärztliche Hilfe.",
+   "Ein roter Streifen, der von einer Wunde wegzieht: noch am selben Tag zum Arzt."
+  ],
+  "vorbeugen": [
+   "Impfungen nach STIKO-Empfehlung prüfen lassen, etwa gegen Grippe, Pneumokokken, COVID-19 und Meningokokken. Eine Impfung gegen Sepsis selbst gibt es nicht.",
+   "Hände waschen und Wunden sauber versorgen.",
+   "Infektionen ernst nehmen und behandeln lassen, wenn sie schlimmer werden.",
+   "Chronische Krankheiten gut behandeln lassen."
+  ],
+  "notfall": true,
+  "quellen": [
+   {
+    "titel": "Sepsis-Symptome erkennen (Deutschland erkennt Sepsis)",
+    "url": "https://www.deutschland-erkennt-sepsis.de/wissen-und-informieren/wissen/sepsis-symptome-erkennen-und-verstehen/"
+   },
+   {
+    "titel": "Sepsis: Was tun im Notfall? (Deutschland erkennt Sepsis)",
+    "url": "https://www.deutschland-erkennt-sepsis.de/was-tun-im-notfall/"
+   },
+   {
+    "titel": "Sepsis oder septischer Schock (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/infektionen/bakteri%C3%A4mie-sepsis-und-septischer-schock/sepsis-oder-septischer-schock"
+   },
+   {
+    "titel": "Lymphangitis (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/infektionen/bakterielle-hautinfektionen/lymphangitis"
+   }
+  ]
+ },
+ {
+  "id": "herzschwaeche",
+  "name": "Herzschwäche",
+  "fachname": "Herzinsuffizienz",
+  "region": "Brust",
+  "ort": "Herz, spürbar auch in Lunge und Beinen",
+  "art": "Organ",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Du kommst schneller aus der Puste, bist rasch erschöpft und hast abends geschwollene Knöchel. Manche bekommen im Liegen schlechter Luft.",
+  "was_passiert": "Das Herz pumpt nicht mehr genug Blut durch den Körper oder füllt sich nicht mehr richtig. Muskeln und Organe bekommen dann weniger Sauerstoff. Blut staut sich zurück, und Wasser sammelt sich in Beinen oder Lunge.",
+  "ursachen": [
+   {
+    "text": "Verengte Herzkranzgefäße und ein früherer Herzinfarkt",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Lange bestehender Bluthochdruck",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Kranke Herzklappen, Herzmuskelentzündung oder Vorhofflimmern",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Diabetes",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Wiege dich jeden Morgen: nach der Toilette, vor dem Frühstück, mit derselben Waage. So fällt eingelagertes Wasser früh auf.",
+   "Melde dich in der Praxis, wenn du über Nacht mehr als 1 kg, in 3 Tagen mehr als 2 kg oder in einer Woche mehr als 2,5 kg zunimmst.",
+   "Bleib in Bewegung, so wie es dir möglich ist. Sprich das Training vorher ab. Gut geeignet ist zum Beispiel eine Herzsportgruppe.",
+   "Geh sparsam mit Salz um. Die passende Trinkmenge klärst du mit deiner Praxis.",
+   "Vorsicht mit Schmerzmitteln wie Ibuprofen, Diclofenac oder Naproxen, auch ohne Rezept. Sie können die Herzschwäche verschlechtern. Frag vorher nach.",
+   "Nimm deine Medikamente regelmäßig, auch wenn es dir gut geht."
+  ],
+  "mythos": "„Mit schwachem Herzen muss man sich schonen.“ Das galt früher. Heute weiß man: Regelmäßige, angepasste Bewegung tut gut. Schonen solltest du dich nur, wenn es plötzlich schlechter wird.",
+  "behandlung": "Meist werden mehrere Medikamente kombiniert, die das Herz entlasten und Wasser ausschwemmen. Dazu wird die Ursache behandelt. Manche brauchen einen Schrittmacher, einen Defibrillator oder einen Eingriff.",
+  "arzt": [
+   "Sofort 112 bei plötzlicher starker Atemnot, besonders in Ruhe, bei rasselndem Atem oder schaumigem Auswurf.",
+   "Sofort 112 bei Brustschmerz, blauen Lippen oder Bewusstlosigkeit.",
+   "Bald in die Praxis bei schneller Gewichtszunahme, dickeren Beinen oder weniger Luft als sonst.",
+   "Zum Arzt, wenn du bei Alltagsdingen wie Treppensteigen neu außer Atem kommst."
+  ],
+  "vorbeugen": [
+   "Blutdruck regelmäßig messen und hohen Blutdruck behandeln lassen.",
+   "Nicht rauchen.",
+   "Regelmäßig bewegen und ausgewogen essen.",
+   "Diabetes, hohe Blutfette und Vorhofflimmern behandeln lassen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Herzschwäche (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/herzschwaeche.html"
+   },
+   {
+    "titel": "Regelmäßige Gewichtskontrolle (Patientenblatt, leitlinien.de)",
+    "url": "https://leitlinien.de/themen/herzinsuffizienz/patientenblaetter/regelmaessige-gewichtskontrolle"
+   },
+   {
+    "titel": "Warum Bewegung? (Patientenblatt, leitlinien.de)",
+    "url": "https://leitlinien.de/themen/herzinsuffizienz/patientenblaetter/warum-bewegung"
+   },
+   {
+    "titel": "Notfall erkennen (Patientenblatt, leitlinien.de)",
+    "url": "https://leitlinien.de/themen/herzinsuffizienz/patientenblaetter/notfall-erkennen"
+   }
+  ]
+ },
+ {
+  "id": "uebergewicht",
+  "name": "Übergewicht und Adipositas",
+  "fachname": "Präadipositas / Adipositas",
+  "region": "Ganzer Körper",
+  "ort": "Ganzer Körper, bedeutsam ist vor allem Fett im Bauchraum",
+  "art": "Sonstiges",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Viele Menschen haben gar keine Beschwerden. Andere kommen schneller außer Atem, schwitzen mehr oder haben Schmerzen in Knien und Rücken. Belastend sind oft auch abwertende Blicke und Sprüche.",
+  "was_passiert": "Der Körper speichert Energie als Fett. Gewicht wird von Genen, Hormonen, Schlaf, Stress und Umgebung mitgesteuert. Nach dem Abnehmen steigt der Hunger und der Körper verbraucht weniger Energie. Darum ist es so schwer, das Gewicht zu halten.",
+  "ursachen": [
+   {
+    "text": "Gene beeinflussen, wie leicht jemand zunimmt",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Umgebung: ständig verfügbares, energiereiches Essen und viel Sitzen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Schlafmangel, Stress, seelische Belastungen und Essstörungen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Manche Medikamente und Hormonkrankheiten",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Schwierige Lebensbedingungen, zum Beispiel wenig Geld",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Der BMI (Gewicht geteilt durch Größe in Metern zum Quadrat) ist nur ein grober Anhaltspunkt. Ab 25 spricht man von Übergewicht, ab 30 von Adipositas.",
+   "Ein BMI zwischen 25 und 30 ist für viele Menschen kein großes Gesundheitsproblem. Wichtiger wird er, wenn Diabetes oder Bluthochdruck dazukommen.",
+   "Du musst kein Idealgewicht erreichen. Schon 5 bis 10 % weniger können Blutdruck, Blutzucker und Blutfette verbessern.",
+   "Such dir eine Ernährungsweise, die dir schmeckt und zu deinem Alltag passt. Kurze strenge Diäten wirken meist nicht dauerhaft.",
+   "Bewege dich so, dass es dir Freude macht. Am besten wirken Ernährung, Bewegung und neue Gewohnheiten zusammen.",
+   "Hol dir Unterstützung, zum Beispiel eine Ernährungsberatung. Hilfe zu nutzen ist kein Versagen."
+  ],
+  "mythos": "„Wer dick ist, hat nur keine Disziplin.“ Das stimmt nicht. Adipositas ist eine chronische Krankheit mit vielen Ursachen. Vorwürfe helfen niemandem.",
+  "behandlung": "Grundlage sind Ernährung, Bewegung und Unterstützung beim Verhalten. Bei Adipositas können zusätzlich Medikamente oder eine Operation infrage kommen. Nach dem Absetzen der Medikamente nehmen viele wieder zu.",
+  "arzt": [
+   "Zum Arzt, wenn du ohne erkennbaren Grund schnell zunimmst.",
+   "Zum Arzt bei starkem Durst und häufigem Wasserlassen, hohem Blutdruck oder Atemaussetzern im Schlaf.",
+   "Hol dir Hilfe, wenn dich dein Gewicht seelisch belastet oder du Essanfälle hast.",
+   "Sofort 112 bei Brustschmerz oder plötzlicher Atemnot."
+  ],
+  "vorbeugen": [
+   "Im Alltag viel bewegen und langes Sitzen unterbrechen.",
+   "Meist Wasser statt gezuckerter Getränke, dazu viel Gemüse, Obst und Vollkorn.",
+   "Auf guten Schlaf achten: Schlafmangel begünstigt eine Gewichtszunahme.",
+   "Vieles liegt nicht allein beim Einzelnen. Auch gesunde Angebote in Kita, Schule und Betrieb sind wichtig."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Starkes Übergewicht (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/starkes-uebergewicht-adipositas.html"
+   },
+   {
+    "titel": "Was sagt der Body-Mass-Index aus? (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/was-sagt-der-body-mass-index-ueber-die-gesundheit-aus.html"
+   },
+   {
+    "titel": "Ursachen von Adipositas (Deutsche Adipositas-Gesellschaft)",
+    "url": "https://adipositas-gesellschaft.de/ueber-adipositas/ursachen-von-adipositas/"
+   },
+   {
+    "titel": "Aktualisierte Leitlinie Adipositas 2024 (Deutsche Adipositas-Gesellschaft)",
+    "url": "https://adipositas-gesellschaft.de/veroeffentlichung-aktualisierte-s3-leitlinie-zur-praevention-und-therapie-der-adipositas/"
+   }
+  ]
+ },
+ {
+  "id": "schlafapnoe",
+  "name": "Schlafapnoe (Schnarchen mit Atemaussetzern)",
+  "fachname": "Obstruktives Schlafapnoe-Syndrom",
+  "region": "Hals",
+  "ort": "Rachen, obere Atemwege",
+  "art": "Sonstiges",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Du wachst trotz langer Nacht müde auf, manchmal mit Kopfweh oder trockenem Mund. Oft bemerken zuerst andere das laute Schnarchen und die Pausen beim Atmen.",
+  "was_passiert": "Im Schlaf erschlaffen die Muskeln im Rachen. Der Atemweg wird so eng, dass die Luft für mehr als 10 Sekunden stockt. Der Körper schlägt Alarm und weckt dich kurz, meist ohne dass du es merkst. Das wiederholt sich viele Male.",
+  "ursachen": [
+   {
+    "text": "Starkes Übergewicht",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Enger Rachen, zum Beispiel durch große Mandeln oder einen kleinen Unterkiefer",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Höheres Alter; bei Männern wird es häufiger festgestellt",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Alkohol und Schlafmittel am Abend entspannen die Rachenmuskeln zusätzlich",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Schlafen in Rückenlage: Die Zunge rutscht nach hinten",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Frag jemanden, der neben dir schläft, nach Atempausen. Das ist ein wichtiger Hinweis für die Praxis.",
+   "Abends keinen Alkohol trinken und nicht rauchen. Schlafmittel nur nach Rücksprache nehmen.",
+   "Versuch, auf der Seite zu schlafen. Es gibt Hilfen, die dich von der Rückenlage abhalten.",
+   "Bei Übergewicht kann Abnehmen die Aussetzer verringern. Ganz weg sind sie dadurch aber selten.",
+   "Bewegung kann helfen, auch wenn sich das Gewicht nicht ändert.",
+   "Fahr nicht Auto, wenn du schläfrig bist. Unbehandelt ist das Unfallrisiko deutlich erhöht."
+  ],
+  "mythos": "„Wer schnarcht, schläft besonders tief.“ Einfaches Schnarchen ist meist harmlos. Mit Atemaussetzern ist der Schlaf aber gestört, und du bist tagsüber müde.",
+  "behandlung": "Eine Messung im Schlaf bringt Klarheit, oft zuerst zu Hause. Am besten wirkt meist eine Atemmaske, die mit leichtem Luftdruck den Rachen offen hält (CPAP). Eine angepasste Zahnschiene kann eine Alternative sein, seltener eine Operation.",
+  "arzt": [
+   "Zum Arzt, wenn andere Atemaussetzer bei dir bemerken.",
+   "Zum Arzt, wenn du tagsüber ungewollt einschläfst oder dich kaum konzentrieren kannst.",
+   "Nicht mehr ans Steuer, wenn dir beim Fahren die Augen zufallen. Lass das zuerst abklären.",
+   "Zur Kinderärztin oder zum Kinderarzt, wenn ein Kind regelmäßig laut schnarcht oder Atempausen hat.",
+   "Sofort 112, wenn jemand nicht aufwacht und nicht normal atmet."
+  ],
+  "vorbeugen": [
+   "Bei starkem Übergewicht kann Abnehmen das Risiko senken.",
+   "Wenig Alkohol, vor allem am Abend.",
+   "Regelmäßig bewegen.",
+   "Einen engen Rachen oder Kiefer kannst du nicht durch Verhalten verhindern."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Obstruktive Schlafapnoe (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/obstruktive-schlafapnoe.html"
+   },
+   {
+    "titel": "Behandlung einer obstruktiven Schlafapnoe (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/behandlung-einer-obstruktiven-schlafapnoe.html"
+   },
+   {
+    "titel": "Schlafapnoe (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/lungen-und-atemwegserkrankungen/schlafapnoe/schlafapnoe"
+   },
+   {
+    "titel": "Müdigkeit und Sekundenschlaf am Steuer (ADAC)",
+    "url": "https://www.adac.de/gesundheit/gesund-unterwegs/strasse/muedigkeit-sekundenschlaf-auto/"
+   }
+  ]
+ },
+ {
+  "id": "demenz",
+  "name": "Demenz und Alzheimer",
+  "fachname": "Demenz / Alzheimer-Krankheit",
+  "region": "Kopf",
+  "ort": "Gehirn",
+  "art": "Nerv",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Neues bleibt nicht mehr hängen, Wörter fehlen und vertraute Wege werden fremd. Viele spüren die Veränderung am Anfang selbst und sind verunsichert oder ziehen sich zurück.",
+  "was_passiert": "Demenz ist ein Oberbegriff: Gedächtnis, Sprache und Orientierung lassen so nach, dass der Alltag schwerfällt. Alzheimer ist die häufigste Form mit bis zu zwei Dritteln der Fälle. Dabei lagern sich Eiweiße im Gehirn ab, und nach und nach sterben Nervenzellen.",
+  "ursachen": [
+   {
+    "text": "Hohes Alter: der wichtigste Risikofaktor",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Durchblutungsstörungen im Gehirn (gefäßbedingte Demenz)",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Bluthochdruck, Diabetes, hohes LDL-Cholesterin und Rauchen erhöhen das Risiko",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Unbehandelte Hör- und Sehschwäche und wenig Kontakte stehen mit Demenz in Zusammenhang",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Direkt vererbte Alzheimer-Formen: weniger als 1 %",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Lass Vergesslichkeit früh abklären. Manchmal steckt etwas Behandelbares dahinter, etwa eine Depression, Vitaminmangel oder eine Nebenwirkung von Medikamenten.",
+   "Bleib aktiv: Bewegung, Musik, Treffen und vertraute Aufgaben tun gut.",
+   "Feste Abläufe, Kalender und Notizzettel geben Halt.",
+   "Für Angehörige: Sprich langsam, in kurzen Sätzen und lass Zeit für die Antwort.",
+   "Für Angehörige: Korrigiere nicht ständig. Geh lieber auf das Gefühl hinter den Worten ein.",
+   "Für Angehörige: Hol dir früh Hilfe, zum Beispiel bei der Deutschen Alzheimer Gesellschaft oder einem Pflegestützpunkt. Wer pflegt, braucht Pausen."
+  ],
+  "mythos": "„Vergesslich im Alter heißt Demenz.“ Nein. Mal einen Namen zu vergessen ist normal. Auffällig ist es, wenn es zunimmt und der Alltag nicht mehr klappt.",
+  "behandlung": "Heilbar ist Alzheimer bisher nicht. Medikamente, Ergotherapie und Bewegung können den Alltag eine Zeit lang erleichtern. Für einen Teil der Menschen im frühen Stadium gibt es neue Antikörper. Sie bremsen höchstens etwas, haben Risiken, und ihr Nutzen ist umstritten.",
+  "arzt": [
+   "Sofort 112, wenn jemand plötzlich verwirrt ist und dazu schlecht spricht, gelähmt, kaum wach oder schwer krank ist. Das ist nicht typisch für eine Demenz.",
+   "Plötzliche Verwirrtheit ohne diese Zeichen: noch am selben Tag ärztlich abklären. Abends und am Wochenende hilft die 116 117.",
+   "Zum Arzt, wenn Vergesslichkeit über Monate zunimmt oder Alltagsdinge nicht mehr gelingen.",
+   "Zum Arzt, wenn sich das Wesen oder die Stimmung deutlich verändert."
+  ],
+  "vorbeugen": [
+   "Einen sicheren Schutz gibt es nicht. Eine Expertengruppe schätzt aber, dass sich bis zu 45 % der Fälle weltweit verhindern oder hinauszögern ließen, wenn 14 Risikofaktoren wegfielen.",
+   "Bluthochdruck, Diabetes und hohes Cholesterin behandeln lassen.",
+   "Bei Hör- oder Sehproblemen Hörgerät oder Brille nutzen.",
+   "Bewegen, nicht rauchen, wenig Alkohol.",
+   "Kopf vor Verletzungen schützen, Kontakte pflegen und Neues lernen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Alzheimer-Demenz (gesund.bund.de)",
+    "url": "https://gesund.bund.de/alzheimer-demenz"
+   },
+   {
+    "titel": "Prävention (Deutsche Alzheimer Gesellschaft)",
+    "url": "https://www.deutsche-alzheimer.de/praevention"
+   },
+   {
+    "titel": "Delir (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/st%C3%B6rungen-der-hirn-r%C3%BCckenmarks-und-nervenfunktion/delirium-und-demenz/delir"
+   },
+   {
+    "titel": "Beschluss zu Donanemab, April 2026 (Gemeinsamer Bundesausschuss)",
+    "url": "https://www.g-ba.de/downloads/39-261-7776/2026-04-16_AM-RL-XII_Donanemab_D-1254.pdf"
+   }
+  ]
+ },
+ {
+  "id": "parkinson",
+  "name": "Parkinson",
+  "fachname": "Idiopathisches Parkinson-Syndrom",
+  "region": "Kopf",
+  "ort": "Gehirn, spürbar in Armen, Beinen und Gesicht",
+  "art": "Nerv",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Bewegungen werden langsamer und kleiner, Muskeln fühlen sich steif an. Oft zittert eine Hand in Ruhe, aber nicht bei allen.",
+  "was_passiert": "Im Gehirn gehen Nervenzellen verloren, die den Botenstoff Dopamin herstellen. Dopamin hilft, Bewegungen flüssig zu steuern. Fehlt es, stockt das Zusammenspiel. Das entwickelt sich langsam über Jahre.",
+  "ursachen": [
+   {
+    "text": "Höheres Alter: der stärkste Risikofaktor",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Warum die Nervenzellen absterben, ist meist nicht geklärt",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Veränderte Gene, bei einem kleineren Teil der Betroffenen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Häufiger beruflicher Umgang mit bestimmten Pestiziden: seit August 2026 in Deutschland als Berufskrankheit gelistet",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Beginn im Magen-Darm-Trakt bei manchen Menschen",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Bleib in Bewegung, von Anfang an. Krafttraining, Tanzen und Tai-Chi sind gut untersucht.",
+   "Physiotherapie hilft bei Gang und Gleichgewicht, Logopädie bei Sprechen und Schlucken.",
+   "Nimm Medikamente pünktlich. Setz sie nie plötzlich selbst ab, das kann gefährlich werden.",
+   "Nimmst du Levodopa: Eiweißreiches Essen kann die Wirkung bremsen. Lass dir den passenden Abstand zum Essen erklären.",
+   "Wenn die Füße beim Gehen „festkleben“, können ein Strich am Boden oder ein Takt helfen.",
+   "Mach die Wohnung sicher: lose Teppiche weg, Griffe im Bad.",
+   "Gegen Verstopfung helfen Ballaststoffe, Trinken und Bewegung."
+  ],
+  "mythos": "„Parkinson heißt immer Zittern.“ Nein. Manche zittern nie. Umgekehrt hat die Mehrzahl der Menschen, die zittern, kein Parkinson.",
+  "behandlung": "Medikamente gleichen den Dopaminmangel aus und lindern die Beschwerden. Heilen können sie nicht. Dazu kommen Bewegungstherapie und in bestimmten Fällen ein Hirnschrittmacher.",
+  "arzt": [
+   "Sofort 112, wenn sich jemand mit Parkinson plötzlich kaum noch bewegen, sprechen oder schlucken kann, besonders mit Fieber oder nach vergessenen Medikamenten.",
+   "Sofort 112 bei Atemnot nach dem Verschlucken.",
+   "Zum Arzt, wenn Bewegungen langsamer werden, ein Arm beim Gehen nicht mitschwingt, die Schrift kleiner wird oder eine Hand in Ruhe zittert.",
+   "Bald zum Arzt bei Stürzen, Sinnestäuschungen oder ungewohnten Impulsen wie Kauf- oder Spielsucht unter Medikamenten."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist nicht bekannt. Menschen, die sich viel bewegen, erkranken seltener. Ob das an der Bewegung liegt, ist nicht sicher.",
+   "Beim Umgang mit Pestiziden Schutzkleidung tragen und Kontakt vermeiden.",
+   "Früh abklären lassen: Verstopfung, schlechteres Riechen und unruhiger Schlaf können Vorzeichen sein, haben aber meist andere Gründe."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Parkinson (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/parkinson.html"
+   },
+   {
+    "titel": "Patientenleitlinie Parkinson 2025 (Deutsche Hirnstiftung, AWMF)",
+    "url": "https://register.awmf.org/assets/guidelines/030-010p_Parkinson_Krankheit_2025-01.pdf"
+   },
+   {
+    "titel": "Früh erkennen, früh handeln (Deutsche Gesellschaft für Neurologie)",
+    "url": "https://dgn.org/presse/pressemitteilungen/parkinson-krankheit-frueh-erkennen-frueh-handeln/"
+   },
+   {
+    "titel": "Parkinson durch Pestizide ist neue Berufskrankheit (DGUV 2026)",
+    "url": "https://www.dguv.de/kompakt/ausgaben/5-2026/parkinson-durch-pestizide-ist-neue-berufskrankheit/index.jsp"
+   }
+  ]
+ },
+ {
+  "id": "epilepsie",
+  "name": "Epilepsie und epileptischer Anfall",
+  "fachname": "Epilepsie",
+  "region": "Kopf",
+  "ort": "Gehirn, Anfälle betreffen Teile oder den ganzen Körper",
+  "art": "Nerv",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Manche sind nur kurz abwesend oder spüren ein Kribbeln oder Zucken in einem Körperteil. Bei einem großen Anfall wird man bewusstlos, stürzt, wird steif und zuckt. Danach ist man oft müde und verwirrt.",
+  "was_passiert": "Im Gehirn senden viele Nervenzellen gleichzeitig zu starke Signale, wie ein kurzes Gewitter. Die meisten Anfälle hören nach 2 bis 3 Minuten von allein auf. Etwa 1 von 100 Menschen hat Epilepsie. Ein einzelner Anfall bedeutet noch nicht, dass man sie hat.",
+  "ursachen": [
+   {
+    "text": "Veranlagung in den Genen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Narben oder Schäden im Gehirn, etwa nach Schlaganfall, Kopfverletzung, Entzündung oder Tumor",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Auslöser für einzelne Anfälle: Schlafmangel und viel Alkohol",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Oft findet sich keine klare Ursache",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Für Helfer: Bleib ruhig und schau auf die Uhr. Die Dauer ist wichtig.",
+   "Für Helfer: Räum gefährliche Dinge weg, leg etwas Weiches unter den Kopf, nimm die Brille ab und lockere enge Kleidung am Hals.",
+   "Für Helfer: Nicht festhalten und nichts in den Mund stecken. Nicht schütteln oder anschreien.",
+   "Für Helfer: Nach dem Anfall die Atmung prüfen und in die stabile Seitenlage bringen. Bleib da, bis die Person wieder ganz wach ist.",
+   "Für Helfer: Atmet die Person nach dem Anfall nicht normal, 112 rufen und mit der Wiederbelebung beginnen.",
+   "Mit Epilepsie: Nimm Medikamente regelmäßig und setz sie nie allein ab.",
+   "Mit Epilepsie: Achte auf genug Schlaf und meide viel Alkohol.",
+   "Autofahren ist nach Anfällen erst einmal nicht erlaubt, bei Epilepsie meist erst nach einem Jahr ohne Anfall. Lass dich dazu ärztlich beraten."
+  ],
+  "mythos": "„Man muss etwas zwischen die Zähne schieben, damit die Zunge nicht verschluckt wird.“ Bitte nicht. Das kann Zähne und Kiefer verletzen und die Atmung behindern.",
+  "behandlung": "Medikamente können Anfällen vorbeugen. Etwa zwei Drittel der Betroffenen werden damit anfallsfrei. Hilft das nicht, kommen bei manchen eine Operation oder andere Verfahren infrage.",
+  "arzt": [
+   "Sofort 112, wenn ein Anfall länger als 5 Minuten dauert.",
+   "Sofort 112, wenn mehrere Anfälle kurz hintereinander kommen oder die Person danach nicht wieder zu sich kommt.",
+   "Sofort 112, wenn es der erste Anfall ist oder du nicht weißt, ob eine Epilepsie bekannt ist.",
+   "Sofort 112 bei Atemproblemen, schwerer Verletzung oder einem Anfall im Wasser.",
+   "Bei bekannter Epilepsie und kurzem, üblichem Anfall ist oft kein Notruf nötig. Zum Arzt, wenn Anfälle häufiger oder anders werden."
+  ],
+  "vorbeugen": [
+   "Nicht jede Epilepsie lässt sich verhindern. Laut WHO wäre das weltweit bei etwa 25 % der Fälle möglich.",
+   "Kopf schützen: Stürze und Unfälle vermeiden, zum Beispiel mit Helm beim Radfahren.",
+   "Einem Schlaganfall vorbeugen: Blutdruck behandeln, nicht rauchen.",
+   "Weiteren Anfällen beugen regelmäßige Medikamente und genug Schlaf vor."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Was tun, wenn jemand einen epileptischen Anfall hat? (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/was-tun-wenn-jemand-einen-epileptischen-anfall-hat.html"
+   },
+   {
+    "titel": "Epilepsie (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/epilepsie.html"
+   },
+   {
+    "titel": "Epilepsie, Faktenblatt (WHO, englisch)",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/epilepsy"
+   },
+   {
+    "titel": "Auto fahren bei Epilepsie (ADAC)",
+    "url": "https://www.adac.de/gesundheit/gesund-unterwegs/strasse/autofahren-bei-epilepsie/"
+   }
+  ]
+ },
+ {
+  "id": "multiple-sklerose",
+  "name": "Multiple Sklerose (MS)",
+  "fachname": "Encephalomyelitis disseminata",
+  "region": "Kopf und Rücken",
+  "ort": "Gehirn, Sehnerven und Rückenmark",
+  "art": "Nerv",
+  "haeufigkeit": "gelegentlich",
+  "gefuehl": "Das ist sehr verschieden. Oft beginnt es mit verschwommenem Sehen auf einem Auge, Kribbeln oder Taubheit, einem schwachen Bein oder unsicherem Gang. Viele fühlen sich sehr erschöpft.",
+  "was_passiert": "Das Abwehrsystem greift aus Versehen die Schutzhülle der Nerven an. Signale kommen dann langsamer oder gar nicht an. Meist treten Beschwerden in Schüben auf und bilden sich ganz oder teilweise zurück. Bei manchen nehmen sie langsam zu.",
+  "ursachen": [
+   {
+    "text": "Fehlgesteuertes Abwehrsystem; warum es dazu kommt, ist nicht vollständig geklärt",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Frühere Infektion mit dem Epstein-Barr-Virus (Pfeiffersches Drüsenfieber): Das Risiko ist danach höher. Die allermeisten Infizierten bekommen aber keine MS",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Rauchen erhöht das Risiko",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Gene: Die Anfälligkeit ist in Familien etwas höher, MS ist aber keine klassische Erbkrankheit",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Vitamin-D-Mangel",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Bleib aktiv. Bewegung kann Kraft, Beweglichkeit und Erschöpfung verbessern. Such dir etwas, das zu dir passt.",
+   "Nicht rauchen. Aufhören lohnt sich auch nach der Diagnose, es kann das Fortschreiten verlangsamen.",
+   "Teil dir Kräfte ein und plane Pausen, bevor du völlig erschöpft bist.",
+   "Wärme kann Beschwerden vorübergehend verstärken. Dann helfen Abkühlen, Schatten und Trinken.",
+   "Schreib neue Beschwerden mit Datum auf. Ein Schub dauert mindestens 24 Stunden.",
+   "Keine Diät heilt MS. Ausgewogen essen ist trotzdem eine gute Grundlage."
+  ],
+  "mythos": "„MS bedeutet Rollstuhl.“ Das stimmt für die meisten nicht: Laut MSD Manual brauchen etwa drei von vier Betroffenen nie einen. MS ist auch nicht ansteckend.",
+  "behandlung": "Ein Schub wird oft kurzzeitig mit Kortison behandelt. Langfristig können Immuntherapien Schübe verringern und das Fortschreiten bremsen. Physio- und Ergotherapie helfen bei einzelnen Beschwerden.",
+  "arzt": [
+   "Sofort 112, wenn Lähmung, Sprachstörung oder Sehverlust plötzlich auftreten. Das kann auch ein Schlaganfall sein.",
+   "In den nächsten Tagen zum Arzt bei neuer Taubheit, Schwäche, Sehstörung oder unsicherem Gang, die länger als 24 Stunden anhält.",
+   "Rasch zum Arzt, wenn du kein Wasser lassen kannst oder Blase und Darm plötzlich nicht mehr kontrollierst.",
+   "Unter Immuntherapie bei Fieber oder Infekt früh in der Praxis melden."
+  ],
+  "vorbeugen": [
+   "Eine sichere Vorbeugung ist nicht bekannt.",
+   "Nicht rauchen senkt das Risiko.",
+   "Ob zusätzliches Vitamin D vor MS schützt, ist nicht geklärt."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Multiple Sklerose (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/st%C3%B6rungen-der-hirn-r%C3%BCckenmarks-und-nervenfunktion/multiple-sklerose-ms-und-verwandte-st%C3%B6rungen/multiple-sklerose-ms"
+   },
+   {
+    "titel": "Mit den Mythen über Multiple Sklerose aufräumen (MSD Manual)",
+    "url": "https://www.msdmanuals.com/de/heim/news/editorial/2017/03/21/16/29/multiple-sclerosis"
+   },
+   {
+    "titel": "Häufige Fragen zu MS (Deutsche Multiple Sklerose Gesellschaft)",
+    "url": "https://www.dmsg.de/multiple-sklerose/haeufige-fragen-faq"
+   },
+   {
+    "titel": "Leben mit Multipler Sklerose (NHS, englisch)",
+    "url": "https://www.nhs.uk/conditions/multiple-sclerosis/living-with/"
+   }
+  ]
+ }
+]

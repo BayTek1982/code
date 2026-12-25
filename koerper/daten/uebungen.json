@@ -1,0 +1,432 @@
+[
+ {
+  "id": "kopf-drehen",
+  "name": "Kopf drehen",
+  "stelle": "nacken",
+  "figur": "sitzen",
+  "wofuer": "Hält den Nacken beweglich und löst Verspannungen.",
+  "schritte": [
+   "Setz dich aufrecht hin und lass die Schultern locker.",
+   "Dreh den Kopf langsam nach links, so weit es angenehm ist.",
+   "Halte etwa 5 Sekunden und atme weiter.",
+   "Dreh zurück zur Mitte und dann nach rechts."
+  ],
+  "wie_oft": "3-mal pro Seite.",
+  "achtung": "Aufhören bei Schwindel, Übelkeit oder Kribbeln, Schwäche oder Schmerz im Arm. Nach einem Unfall erst untersuchen lassen.",
+  "quellen": [
+   {
+    "titel": "Cambridge University Hospitals (NHS): Neck exercises and advice",
+    "url": "https://www.cuh.nhs.uk/patient-information/neck-exercises-and-advice/"
+   },
+   {
+    "titel": "AOK: Nackenschmerzen, wie sie entstehen und was hilft",
+    "url": "https://www.aok.de/pk/magazin/koerper-psyche/muskel-skelett-system/nackenschmerzen-wie-sie-entstehen-und-was-hilft/"
+   }
+  ]
+ },
+ {
+  "id": "pendeln-arm",
+  "name": "Arm pendeln",
+  "stelle": "schulter",
+  "figur": "stehen",
+  "wofuer": "Lockert die Schulter, ohne sie stark zu belasten.",
+  "schritte": [
+   "Stütz dich mit einer Hand auf einen Tisch und beug dich leicht vor.",
+   "Lass den anderen Arm locker hängen.",
+   "Schwing ihn sanft vor und zurück.",
+   "Dann zur Seite und zum Schluss in kleinen Kreisen.",
+   "Wechsle die Seite."
+  ],
+  "wie_oft": "2 Durchgänge mit je 10 Schwüngen, an 5 bis 6 Tagen pro Woche.",
+  "achtung": "Aufhören, wenn der Schmerz deutlich zunimmt. Nach Sturz, Operation oder Verdacht auf einen Sehnenriss erst ärztlich fragen.",
+  "quellen": [
+   {
+    "titel": "AAOS OrthoInfo: Rotator Cuff and Shoulder Conditioning Program",
+    "url": "https://orthoinfo.aaos.org/en/recovery/rotator-cuff-and-shoulder-conditioning-program/"
+   },
+   {
+    "titel": "Cambridge University Hospitals (NHS): Frozen shoulder",
+    "url": "https://www.cuh.nhs.uk/patient-information/frozen-shoulder/"
+   }
+  ]
+ },
+ {
+  "id": "arme-wand-hoch",
+  "name": "Arme an der Wand hochschieben",
+  "stelle": "schulter",
+  "figur": "stehen",
+  "wofuer": "Hält die Schulter beweglich, damit du über Kopf greifen kannst.",
+  "schritte": [
+   "Stell dich mit dem Gesicht zur Wand.",
+   "Leg beide Hände an die Wand.",
+   "Schieb die Arme langsam nach oben, so weit es angenehm ist.",
+   "Gleite langsam wieder nach unten."
+  ],
+  "wie_oft": "5- bis 10-mal.",
+  "achtung": "Aufhören bei stechendem Schmerz. Wenn du den Arm plötzlich nicht mehr heben kannst, ärztlich untersuchen lassen.",
+  "quellen": [
+   {
+    "titel": "Wrightington, Wigan and Leigh (NHS): Shoulder Exercises Level 1",
+    "url": "https://www.wwl.nhs.uk/pdfreader/accessiblePDF/cnv-wwl-68ca8bcea649c6.21821427"
+   },
+   {
+    "titel": "NHS inform: Exercises for shoulder problems",
+    "url": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/arm-shoulder-and-hand-problems-and-conditions/exercises-for-shoulder-problems/"
+   }
+  ]
+ },
+ {
+  "id": "katze-kuh",
+  "name": "Katze und Kuh",
+  "stelle": "ruecken-unten",
+  "figur": "vierfuessler",
+  "wofuer": "Macht die Wirbelsäule beweglich und lockert den Rücken.",
+  "schritte": [
+   "Geh auf Hände und Knie, die Hände unter die Schultern.",
+   "Mach den Rücken langsam rund wie eine Katze.",
+   "Halte kurz und atme ruhig.",
+   "Lass den Rücken dann sanft durchhängen und heb den Blick leicht."
+  ],
+  "wie_oft": "Etwa 5- bis 10-mal im Wechsel.",
+  "achtung": "Aufhören, wenn der Schmerz stärker wird oder ins Bein zieht. Bei Taubheit im Schritt, Lähmung im Bein oder Problemen mit Blase oder Darm: sofort 112.",
+  "quellen": [
+   {
+    "titel": "AOK: 5 effektive Übungen gegen Rückenschmerzen",
+    "url": "https://www.aok.de/pk/magazin/sport/rueckentraining/5-effektive-uebungen-gegen-rueckenschmerzen/"
+   },
+   {
+    "titel": "AOK: Rückendehnübungen im Bett",
+    "url": "https://www.aok.de/pk/magazin/sport/rueckentraining/rueckendehnuebungen-im-bett/"
+   }
+  ]
+ },
+ {
+  "id": "knie-zur-brust",
+  "name": "Knie zur Brust",
+  "stelle": "ruecken-unten",
+  "figur": "liegen",
+  "wofuer": "Dehnt den unteren Rücken und das Gesäß.",
+  "schritte": [
+   "Leg dich auf den Rücken und stell beide Füße auf.",
+   "Zieh ein Knie mit den Händen zur Brust.",
+   "Halte, bis du eine angenehme Dehnung spürst.",
+   "Stell den Fuß ab und wechsle die Seite."
+  ],
+  "wie_oft": "Bis zu 5-mal pro Seite, anfangs etwa 5 Sekunden halten. Später bis 20 Sekunden.",
+  "achtung": "Aufhören, wenn der Schmerz stärker wird oder ins Bein zieht. Bei Taubheit im Schritt, Lähmung im Bein oder Problemen mit Blase oder Darm: sofort 112. Mit künstlicher Hüfte erst nachfragen.",
+  "quellen": [
+   {
+    "titel": "NHS inform: Exercises to help with back pain",
+    "url": "https://www.nhsinform.scot/illnesses-and-conditions/muscle-bone-and-joints/neck-and-back-problems-and-conditions/exercises-for-back-pain/"
+   },
+   {
+    "titel": "AAOS OrthoInfo: Spine Conditioning Program",
+    "url": "https://orthoinfo.aaos.org/en/recovery/spine-conditioning-program/"
+   },
+   {
+    "titel": "Berkshire Healthcare (NHS): Low back pain (2026)",
+    "url": "https://www.berkshirehealthcare.nhs.uk/media/qwqaccdd/bh1165n-low-back-pain-v1-feb-2026.pdf"
+   }
+  ]
+ },
+ {
+  "id": "bruecke",
+  "name": "Brücke",
+  "stelle": "ruecken-unten",
+  "figur": "liegen",
+  "wofuer": "Kräftigt Gesäß, Rücken und Bauch und stützt so den unteren Rücken.",
+  "schritte": [
+   "Leg dich auf den Rücken und stell die Füße hüftbreit auf.",
+   "Spann Bauch und Po an.",
+   "Heb das Becken, bis Oberschenkel und Oberkörper eine Linie bilden.",
+   "Halte etwa 5 Sekunden und atme weiter.",
+   "Senk das Becken langsam ab."
+  ],
+  "wie_oft": "5-mal, dann Pause und noch einmal 5-mal. Langsam steigern.",
+  "achtung": "Aufhören, wenn der Schmerz stärker wird oder ins Bein zieht. Bei Taubheit im Schritt, Lähmung im Bein oder Problemen mit Blase oder Darm: sofort 112.",
+  "quellen": [
+   {
+    "titel": "AOK: Übungen im Bett",
+    "url": "https://www.aok.de/pk/magazin/sport/fitness/uebungen-im-bett-einfache-bewegung-fuer-bettlaegerige/"
+   },
+   {
+    "titel": "AOK: Rückendehnübungen im Bett",
+    "url": "https://www.aok.de/pk/magazin/sport/rueckentraining/rueckendehnuebungen-im-bett/"
+   },
+   {
+    "titel": "AAOS OrthoInfo: Spine Conditioning Program",
+    "url": "https://orthoinfo.aaos.org/en/recovery/spine-conditioning-program/"
+   }
+  ]
+ },
+ {
+  "id": "bein-seitlich-heben",
+  "name": "Bein seitlich heben",
+  "stelle": "huefte",
+  "figur": "liegen",
+  "wofuer": "Kräftigt die seitlichen Hüftmuskeln, die dich beim Gehen stabil halten.",
+  "schritte": [
+   "Leg dich auf die Seite und beug das untere Bein.",
+   "Streck das obere Bein.",
+   "Heb es langsam an, höchstens etwa 45 Grad.",
+   "Halte bis zu 5 Sekunden und senk es langsam ab.",
+   "Wechsle die Seite."
+  ],
+  "wie_oft": "8- bis 10-mal pro Seite, an 2 bis 3 Tagen pro Woche.",
+  "achtung": "Aufhören bei starkem Schmerz in Leiste oder Hüfte. Mit neuer künstlicher Hüfte nur nach Rücksprache.",
+  "quellen": [
+   {
+    "titel": "AAOS OrthoInfo: Hip Conditioning Program",
+    "url": "https://orthoinfo.aaos.org/en/recovery/hip-conditioning-program/"
+   },
+   {
+    "titel": "Royal Orthopaedic Hospital (NHS): Übungen bei Hüftarthrose",
+    "url": "https://roh.nhs.uk/services-information/therapy/exercises-for-osteoarthritis-of-the-hip"
+   }
+  ]
+ },
+ {
+  "id": "muschel",
+  "name": "Muschel",
+  "stelle": "huefte",
+  "figur": "liegen",
+  "wofuer": "Kräftigt Gesäß und Hüfte und hilft, das Becken ruhig zu halten.",
+  "schritte": [
+   "Leg dich auf die Seite und beug beide Knie.",
+   "Lass die Füße aufeinander liegen.",
+   "Spann den Po an und heb das obere Knie.",
+   "Das Becken kippt dabei nicht nach hinten.",
+   "Senk das Knie langsam ab."
+  ],
+  "wie_oft": "10- bis 15-mal pro Seite, täglich möglich.",
+  "achtung": "Aufhören bei stechendem Schmerz in Hüfte oder Leiste. Mit neuer künstlicher Hüfte nur nach Rücksprache.",
+  "quellen": [
+   {
+    "titel": "AAOS OrthoInfo: Hip Conditioning Program",
+    "url": "https://orthoinfo.aaos.org/en/recovery/hip-conditioning-program/"
+   },
+   {
+    "titel": "Royal Orthopaedic Hospital (NHS): Übungen bei Hüftarthrose",
+    "url": "https://roh.nhs.uk/services-information/therapy/exercises-for-osteoarthritis-of-the-hip"
+   }
+  ]
+ },
+ {
+  "id": "bein-heben-liegend",
+  "name": "Gestrecktes Bein heben",
+  "stelle": "knie",
+  "figur": "liegen",
+  "wofuer": "Kräftigt den vorderen Oberschenkel und stützt so das Knie.",
+  "schritte": [
+   "Leg dich auf den Rücken und stell ein Bein auf.",
+   "Streck das andere Bein und spann den Oberschenkel an.",
+   "Heb das gestreckte Bein langsam an, höchstens bis 45 Grad.",
+   "Halte 5 Sekunden, der untere Rücken bleibt am Boden.",
+   "Senk das Bein langsam ab."
+  ],
+  "wie_oft": "10- bis 20-mal pro Seite, an 2 bis 3 Tagen pro Woche.",
+  "achtung": "Aufhören, wenn Knie oder Rücken mehr schmerzen. Ein heißes, stark geschwollenes oder blockiertes Knie zuerst untersuchen lassen.",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Sieben Übungen zur Stabilisierung des Knies",
+    "url": "https://www.gesundheitsinformation.de/sieben-uebungen-zur-stabilisierung-des-knies.html"
+   },
+   {
+    "titel": "AAOS OrthoInfo: Knee Conditioning Program",
+    "url": "https://orthoinfo.aaos.org/en/recovery/knee-conditioning-program/"
+   }
+  ]
+ },
+ {
+  "id": "kleine-kniebeuge",
+  "name": "Kleine Kniebeuge",
+  "stelle": "knie",
+  "figur": "stehen",
+  "wofuer": "Kräftigt Oberschenkel und Po und hilft beim Aufstehen und Treppensteigen.",
+  "schritte": [
+   "Stell dich hüftbreit hin und halt dich an einem festen Stuhl fest.",
+   "Schieb den Po nach hinten, als wolltest du dich setzen.",
+   "Beug die Knie nur ein wenig, die Fersen bleiben am Boden.",
+   "Die Knie zeigen nach vorn und kippen nicht nach innen.",
+   "Drück dich langsam wieder hoch."
+  ],
+  "wie_oft": "Etwa 10-mal. Erst tiefer gehen, wenn es ohne Schmerz klappt.",
+  "achtung": "Aufhören, wenn der Schmerz im Knie zunimmt oder das Knie wegknickt.",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Sieben Übungen zur Stabilisierung des Knies",
+    "url": "https://www.gesundheitsinformation.de/sieben-uebungen-zur-stabilisierung-des-knies.html"
+   },
+   {
+    "titel": "AAOS OrthoInfo: Knee Conditioning Program",
+    "url": "https://orthoinfo.aaos.org/en/recovery/knee-conditioning-program/"
+   },
+   {
+    "titel": "Oxford University Hospitals (NHS): Otago-Programm für Kraft und Gleichgewicht",
+    "url": "https://www.ouh.nhs.uk/media/5xydterh/85619otago.pdf"
+   }
+  ]
+ },
+ {
+  "id": "wadenheben",
+  "name": "Wadenheben",
+  "stelle": "wade",
+  "figur": "stehen",
+  "wofuer": "Kräftigt die Waden und macht das Gehen sicherer.",
+  "schritte": [
+   "Stell dich hüftbreit hin und halt dich an einem festen Stuhl fest.",
+   "Heb langsam beide Fersen, bis du auf den Fußballen stehst.",
+   "Halte kurz.",
+   "Senk die Fersen langsam ab."
+  ],
+  "wie_oft": "10- bis 15-mal, bei Bedarf 2 Durchgänge.",
+  "achtung": "Aufhören bei plötzlichem, stechendem Schmerz in Wade oder Achillessehne. Eine dicke, warme, schmerzende Wade noch am selben Tag ärztlich abklären, es kann eine Thrombose sein. Bei Atemnot: 112.",
+  "quellen": [
+   {
+    "titel": "AAOS OrthoInfo: Foot and Ankle Conditioning Program",
+    "url": "https://orthoinfo.aaos.org/en/recovery/foot-and-ankle-conditioning-program/"
+   },
+   {
+    "titel": "Oxford University Hospitals (NHS): Otago-Programm für Kraft und Gleichgewicht",
+    "url": "https://www.ouh.nhs.uk/media/5xydterh/85619otago.pdf"
+   }
+  ]
+ },
+ {
+  "id": "wade-dehnen",
+  "name": "Wade an der Wand dehnen",
+  "stelle": "wade",
+  "figur": "stehen",
+  "wofuer": "Dehnt Wade und Achillessehne.",
+  "schritte": [
+   "Stell dich vor eine Wand und stütz dich mit den Händen ab.",
+   "Setz ein Bein nach hinten und streck es.",
+   "Drück die hintere Ferse auf den Boden.",
+   "Schieb die Hüfte nach vorn, bis es in der Wade zieht.",
+   "Halte bis zu 30 Sekunden und wechsle dann."
+  ],
+  "wie_oft": "Etwa 3-mal pro Seite, täglich möglich.",
+  "achtung": "Es darf ziehen, aber nicht stechen. Bei plötzlichem Schmerz oder einer geschwollenen, warmen Wade aufhören und ärztlich abklären lassen.",
+  "quellen": [
+   {
+    "titel": "AAOS OrthoInfo: Foot and Ankle Conditioning Program",
+    "url": "https://orthoinfo.aaos.org/en/recovery/foot-and-ankle-conditioning-program/"
+   },
+   {
+    "titel": "United Lincolnshire Hospitals (NHS): Plantar fasciitis Exercises",
+    "url": "https://www.ulh.nhs.uk/patients/patient-information-library/plantar-fasciitis-exercises/"
+   }
+  ]
+ },
+ {
+  "id": "fusssohle-dehnen",
+  "name": "Fußsohle dehnen",
+  "stelle": "fuss",
+  "figur": "sitzen",
+  "wofuer": "Dehnt die Sehnenplatte unter dem Fuß, oft hilfreich bei Fersenschmerz.",
+  "schritte": [
+   "Setz dich hin und leg einen Fuß auf das andere Bein.",
+   "Fass die Zehen mit der Hand.",
+   "Zieh sie sanft in Richtung Schienbein, bis es in der Sohle spannt.",
+   "Halte etwa 10 Sekunden und lass wieder los."
+  ],
+  "wie_oft": "10-mal pro Fuß, 2-mal am Tag.",
+  "achtung": "Aufhören, wenn der Schmerz stechend wird. Bei Taubheit im Fuß, offenen Stellen oder nach einem Unfall erst ärztlich fragen.",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Übungen bei Schmerzen unter dem Fuß",
+    "url": "https://www.gesundheitsinformation.de/welche-uebungen-eignen-sich-bei-schmerzen-unter-dem-fuss.html"
+   },
+   {
+    "titel": "AAOS OrthoInfo: Foot and Ankle Conditioning Program",
+    "url": "https://orthoinfo.aaos.org/en/recovery/foot-and-ankle-conditioning-program/"
+   }
+  ]
+ },
+ {
+  "id": "sehnen-gleiten",
+  "name": "Sehnen gleiten lassen",
+  "stelle": "handgelenk",
+  "figur": "sitzen",
+  "wofuer": "Hält Finger und Handgelenk beweglich, wird oft beim Karpaltunnelsyndrom empfohlen.",
+  "schritte": [
+   "Halt die Hand gerade und streck alle Finger.",
+   "Beug nur die vorderen Fingergelenke zu einem Haken.",
+   "Streck die Finger wieder und mach dann eine lockere Faust.",
+   "Streck sie wieder und beug sie nur in den Grundgelenken, wie ein kleines Dach.",
+   "Halte jede Stellung 1 bis 2 Sekunden."
+  ],
+  "wie_oft": "Etwa 10-mal, 2- bis 3-mal am Tag.",
+  "achtung": "Aufhören, wenn Kribbeln oder Schmerz zunehmen und nicht schnell nachlassen. Bei dauerhafter Taubheit oder Schwäche im Daumen zum Arzt oder zur Ärztin.",
+  "quellen": [
+   {
+    "titel": "Berkshire Healthcare (NHS): Physiotherapy advice for carpal tunnel syndrome",
+    "url": "https://www.berkshirehealthcare.nhs.uk/advice/carpal-tunnel-syndrome"
+   },
+   {
+    "titel": "Plymouth Hospitals (NHS): Carpal Tunnel Syndrome",
+    "url": "https://www.plymouthhospitals.nhs.uk/display-pil/pil-carpal-tunnel-syndrome-cts-6902/"
+   }
+  ]
+ },
+ {
+  "id": "einbeinstand",
+  "name": "Auf einem Bein stehen",
+  "stelle": "gleichgewicht",
+  "figur": "stehen",
+  "wofuer": "Trainiert das Gleichgewicht und hilft, Stürzen vorzubeugen.",
+  "schritte": [
+   "Stell dich neben einen festen Stuhl oder ein Geländer und halt dich fest.",
+   "Verlagere das Gewicht auf ein Bein.",
+   "Heb den anderen Fuß etwas an.",
+   "Halte mindestens 10 Sekunden, wenn es geht.",
+   "Wechsle die Seite."
+  ],
+  "wie_oft": "2-mal pro Bein, mindestens 3-mal pro Woche. Klappt es sicher, halt dich weniger fest.",
+  "achtung": "Übe immer neben einem festen Halt. Aufhören bei Schwindel. Wenn du schon gestürzt bist oder dich sehr unsicher fühlst, übe zuerst mit einer Fachkraft.",
+  "quellen": [
+   {
+    "titel": "BIÖG: Gleichgewicht und Kraft, Übungen zur Sturzprävention",
+    "url": "https://shop.bioeg.de/pdf/60582359.pdf"
+   },
+   {
+    "titel": "AOK: Gleichgewichtsübungen für Balance im Alter",
+    "url": "https://www.aok.de/pk/magazin/sport/fit-im-alter/gleichgewichtsuebungen-fuer-balance-im-alter/"
+   },
+   {
+    "titel": "Oxford University Hospitals (NHS): Otago-Programm für Kraft und Gleichgewicht",
+    "url": "https://www.ouh.nhs.uk/media/5xydterh/85619otago.pdf"
+   }
+  ]
+ },
+ {
+  "id": "tandemstand",
+  "name": "Fuß vor Fuß stehen",
+  "stelle": "gleichgewicht",
+  "figur": "stehen",
+  "wofuer": "Trainiert das Gleichgewicht auf schmaler Standfläche.",
+  "schritte": [
+   "Stell dich neben eine Wand oder einen festen Stuhl.",
+   "Setz einen Fuß genau vor den anderen.",
+   "Die Ferse vorn berührt die Zehen hinten.",
+   "Schau geradeaus und halte mindestens 10 Sekunden.",
+   "Wechsle die Füße."
+  ],
+  "wie_oft": "2-mal pro Seite, mindestens 3-mal pro Woche.",
+  "achtung": "Übe immer neben einem festen Halt. Aufhören bei Schwindel. Wenn du schon gestürzt bist oder dich sehr unsicher fühlst, übe zuerst mit einer Fachkraft.",
+  "quellen": [
+   {
+    "titel": "BIÖG: Gleichgewicht und Kraft, Übungen zur Sturzprävention",
+    "url": "https://shop.bioeg.de/pdf/60582359.pdf"
+   },
+   {
+    "titel": "AOK: Gleichgewichtsübungen für Balance im Alter",
+    "url": "https://www.aok.de/pk/magazin/sport/fit-im-alter/gleichgewichtsuebungen-fuer-balance-im-alter/"
+   },
+   {
+    "titel": "NHS: Balance exercises",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/balance-exercises/"
+   }
+  ]
+ }
+]

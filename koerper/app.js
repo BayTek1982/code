@@ -4,6 +4,8 @@ import { BEREICHE, ZONEN, FOTO, HOEHEN, RUNDGAENGE, LEKTIONEN } from './inhalte.
 import { FRAGEN } from './fragen.js';
 import { male } from './film.js';
 import { FILME } from './filme.js';
+import { FILME2 } from './filme2.js';
+import { zeichneUebung } from './uebungen.js';
 
 const $ = s => document.querySelector(s), root = document.documentElement, tafel = $('#tafel'), app = $('#app');
 const esc = t => String(t ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -20,14 +22,14 @@ dunkelMQ.addEventListener('change', faerbeSeite); new MutationObserver(faerbeSei
 const themaKnoepfe = () => `<div class="chips" role="group" aria-label="Aussehen">${[['dunkel', '☾ Dunkel'], ['hell', '☀ Hell'], ['auto', '◐ Auto']].map(([k, n]) => `<button data-thema="${k}" aria-pressed="${thema === k}">${n}</button>`).join('')}</div>`;
 
 // ---- Daten ----
-let B = [], L = [], T = {}, LQ = [], idB = {}, idL = {};
+let B = [], L = [], T = {}, LQ = [], H = [], G = [], U = [], idB = {}, idL = {};
 const norm = t => String(t || '').toLowerCase().replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss');
 const json = async u => { const a = await fetch(u); if (!a.ok) throw new Error(u + ' ' + a.status); return a.json(); };
-const datenDa = Promise.all(['beschwerden', 'lexikon', 'teile', 'lexikon-quellen'].map(n => json(`daten/${n}.json`))).then(([b, l, t, q]) => {
-  B = b; L = l; T = t; LQ = q; for (const x of B) { idB[x.id] = x; x._n = norm(x.name); x._f = norm([x.fachname, x.ort, ZONEN[x.zone]?.[0]].join(' ')); x._g = norm(x.gefuehl); }
+const datenDa = Promise.all(['beschwerden', 'lexikon', 'teile', 'lexikon-quellen', 'erste-hilfe', 'gesund-leben', 'gesund-vorsorge', 'uebungen'].map(n => json(`daten/${n}.json`))).then(([b, l, t, q, eh, g1, g2, u]) => {
+  B = b; L = l; T = t; LQ = q; H = eh; G = [...g1, ...g2]; U = u; for (const x of [...H, ...G, ...U]) { x._n = norm(x.name); x._f = norm([STELLEN[x.stelle], x.id].join(' ')); x._g = ''; } for (const x of B) { idB[x.id] = x; x._n = norm(x.name); x._f = norm([x.fachname, x.ort, ZONEN[x.zone]?.[0]].join(' ')); x._g = norm(x.gefuehl); }
   for (const x of L) { idL[x.id] = x; x._n = norm(x.name); x._f = norm(x.latein + ' ' + (x.region || '')); x._g = ''; }
 });
-const ANDERS = { ruecken: 'kreuzschmerzen rueckenschmerz', schnupfen: 'erkaeltung', migraene: 'migraene', ischias: 'ischias', hexenschuss: 'kreuzschmerzen', aderverkalkung: 'arteriosklerose', verkalkung: 'arteriosklerose kalk', verkalkte: 'kalk', verkalkter: 'kalk', verkalktes: 'kalk', verstopfte: 'verstopfte arteriosklerose', zucker: 'diabetes', durchblutung: 'schaufenster arterien' };
+const ANDERS = { ruecken: 'kreuzschmerzen rueckenschmerz', schnupfen: 'erkaeltung', migraene: 'migraene', ischias: 'ischias', hexenschuss: 'kreuzschmerzen', aderverkalkung: 'arteriosklerose', verkalkung: 'arteriosklerose kalk', verkalkte: 'kalk', verkalkter: 'kalk', verkalktes: 'kalk', verstopfte: 'verstopfte arteriosklerose', zucker: 'diabetes', durchblutung: 'schaufenster arterien', blutvergiftung: 'sepsis', alzheimer: 'demenz', schnarchen: 'schlafapnoe', abnehmen: 'uebergewicht', reanimation: 'wiederbelebung', herzdruckmassage: 'wiederbelebung', inkontinenz: 'blasenschwaeche', impotenz: 'erektionsstoerung', potenz: 'erektionsstoerung', bewusstlosigkeit: 'bewusstlos ohnmacht', ersticken: 'verschlucken', verschluckt: 'verschlucken', sport: 'bewegung uebungen', diaet: 'ernaehrung', menopause: 'wechseljahre' };
 // Was meistens gemeint ist, steht zuerst
 const ZUERST = [[/^kopf(weh|schm|$)/, ['spannungskopfschmerz', 'migraene']], [/^ruecken/, ['kreuzschmerzen']], [/^bauch/, ['magen-darm-infekt', 'blaehungen', 'reizdarm', 'gastritis', 'blinddarmentzuendung']], [/^schulter/, ['impingement-schulter', 'kalkschulter', 'frozen-shoulder']], [/kalk/, ['kalkschulter', 'arteriosklerose']], [/^(ader|arter|verstopft)/, ['arteriosklerose', 'aderverkalkung']], [/^nacken/, ['nackenschmerzen']], [/^knie/, ['kniearthrose', 'meniskusriss']]];
 function finde(liste, text) {
@@ -121,19 +123,24 @@ function beschwerdenZuTeilen(keys) {
 const zurueck = (ziel, t) => `<button class="zurueck" data-geh="${ziel}">${ico('zurueck')}${esc(t)}</button>`;
 const bListe = l => `<ul class="liste">${l.map(x => `<li><button data-geh="b-${x.id}"><b>${esc(x.name)}</b><span>${x.notfall ? '<i class="not" style="font-style:normal">Notfall · </i>' : ''}${esc(x.ort)}</span>${ico('weiter')}</button></li>`).join('')}</ul>`;
 const lListe = l => `<ul class="liste">${l.map(x => `<li><button data-geh="x-${x.id}"><b>${esc(x.name)}</b><span>${esc(x.art)} · <i lang="la">${esc(x.latein)}</i></span>${ico('weiter')}</button></li>`).join('')}</ul>`;
-const punkte = (l, c) => `<ul class="p" style="--c:var(--${c})">${l.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`;
+// Telefonnummern zum Antippen
+const et = t => esc(t).replace(/(?<![\d,.])(0\d{2,5}(?: \d{1,8}){1,5}|116 1(?:17|23)|112|110)(?!\d|[,.]\d)/g, n => `<a class="tel" href="tel:${n.replace(/ /g, '')}">${n}</a>`);
+const karten = (l, art) => `<div class="eck">${l.map(x => `<button data-geh="${art}-${x.id}"><b>${esc(x.name)}</b><span>${esc(x.kurz || STELLEN[x.stelle])}</span></button>`).join('')}</div>`;
+const punkte = (l, c) => `<ul class="p" style="--c:var(--${c})">${l.map(x => `<li>${et(x)}</li>`).join('')}</ul>`;
 const suchfeld = (t, w = '') => `<div class="such">${ico('suche')}<input type="search" id="such" placeholder="${t}" aria-label="${t}" value="${esc(w)}" autocomplete="off" enterkeyhint="search"></div>`;
 const quellenListe = q => `<ol>${q.map(x => `<li><a href="${esc(/^https:/.test(x.url) ? x.url : '#')}" target="_blank" rel="noopener noreferrer">${esc(x.titel)}</a></li>`).join('')}</ol>`;
 const RAT = '<p class="klein leise">Die App erklärt und stellt keine Diagnose. Sie ersetzt keinen Arztbesuch. Im Notfall 112.</p>';
-let film = null;
+let film = null, takt = null;
 function schreib(html, titel) { tafel.innerHTML = html; tafel.scrollTop = 0; document.title = (titel ? titel + ' · ' : '') + 'Kompass Körper'; }
 const geh = z => { if (location.hash === '#' + z) seite(); else location.hash = z; };
 
 // ---- Seiten ----
 let letzteListe = ['suche', 'Suchen'], mehrZahl = 40;
+const STARTLEK = ['adern', 'bandscheibe', 'schlaganfall', 'bluthochdruck', 'kopfschmerz'];
 const START = () => {
   schreib(`<h1>Wo tut es weh?</h1><p>Tippe am Körper auf eine Stelle oder such nach einer Beschwerde.</p>${suchfeld('Knie, Schnupfen, Kopfweh …')}<div id="treffer"></div>
-  <div id="ruhe"><div class="eck">${LEKTIONEN.map((l, i) => `<button${i ? '' : ' class="gross"'} data-geh="lektion-${l.id}"><b>${l.name}</b><span>${i ? '' : 'Animierte Lektion: '}${i ? l.kurz : 'und ob man sie wieder frei bekommt'}</span></button>`).join('')}</div>
+  <div id="ruhe"><div class="eck"><button class="k-hilfe" data-geh="hilfe"><b>Erste Hilfe</b><span>Schritt für Schritt im Notfall</span></button><button class="k-gesund" data-geh="gesund"><b>Gesund bleiben</b><span>Essen, Bewegung, Übungen, Vorsorge</span></button></div>
+  <h2>Animierte Lektionen</h2><div class="eck">${LEKTIONEN.filter(l => STARTLEK.includes(l.id)).map((l, i) => `<button${i ? '' : ' class="gross"'} data-geh="lektion-${l.id}"><b>${l.name}</b><span>${i ? '' : 'Animierte Lektion: '}${i ? l.kurz : 'und ob man sie wieder frei bekommt'}</span></button>`).join('')}</div><button class="knopf b" data-geh="lernen">Alle ${LEKTIONEN.length} Lektionen</button>
   <h2>Nach Bereich</h2><div class="chips">${Object.entries(BEREICHE).map(([k, n]) => `<button data-geh="bereich-${k}">${n}</button>`).join('')}</div>${RAT}</div>`);
   zeig3d();
 };
@@ -152,17 +159,62 @@ function BESCHWERDE(id) {
   const x = idB[id]; if (!x) return SUCHE(); const teile = x.teil ? T[x.teil] : null;
   schreib(`${zurueck(...letzteListe)}<h1>${esc(x.name)}</h1>${x.fachname && x.fachname !== x.name ? `<p class="fach">${esc(x.fachname)}</p>` : ''}
   ${x.notfall ? '<div class="notruf"><a href="tel:112">112</a><span>Das kann ein Notfall sein. Bei Verdacht sofort anrufen.</span></div>' : ''}
+  ${DAZU[id] ? `<div class="reihe">${DAZU[id].map(z => { const [a] = z.split('-'), q = (a === 'hilfe' ? H : a === 'gesund' ? G : U).find(y => y.id === z.slice(a.length + 1)); return q ? `<button class="knopf b${a === 'hilfe' ? ' rot' : ''}" data-geh="${z}">${a === 'hilfe' ? 'Erste Hilfe' : a === 'uebung' ? 'Übung: ' + esc(q.name) : esc(q.name)}</button>` : ''; }).join('')}</div>` : ''}
   <p class="marken"><span>${esc(x.ort)}</span><span>${esc(x.haeufigkeit)}</span></p>
   <div class="bild3d"><p>${esc(x.gefuehl)}</p></div>
   <h2>Was im Körper passiert</h2><p>${esc(x.was_passiert)}</p>
   <h2>Woher es kommt</h2><ul class="p">${x.ursachen.map(u => `<li${u.sicherheit === 'vermutet' ? ' class="v"' : ''}>${esc(u.text)}${u.sicherheit === 'vermutet' ? ' <em>vermutet</em>' : ''}</li>`).join('')}</ul>
   ${x.selbst_tun?.length ? `<h2>Was du selbst tun kannst</h2>${punkte(x.selbst_tun, 'gruen')}` : ''}
   ${x.vorbeugen?.length ? `<h2>So beugst du vor</h2>${punkte(x.vorbeugen, 'akz')}` : ''}
-  ${x.behandlung ? `<h2>Was der Arzt tun kann</h2><p>${esc(x.behandlung)}</p>` : ''}
+  ${x.behandlung ? `<h2>Was der Arzt tun kann</h2><p>${et(x.behandlung)}</p>` : ''}
   ${x.mythos ? `<div class="mythos"><h2>Oft gehört</h2><p>${esc(x.mythos)}</p></div>` : ''}
   ${x.arzt?.length ? `<div class="arzt"><h2>Wann du zum Arzt solltest</h2>${punkte(x.arzt, 'rot')}</div>` : ''}
   <details><summary>Quellen (${x.quellen.length})</summary>${quellenListe(x.quellen)}<p class="klein leise">Mit KI aus diesen Quellen zusammengestellt und noch nicht ärztlich geprüft.</p></details>${RAT}`, x.name);
   zeig3d(teile ? { teil: x.teil, rot: true, text: x.name } : {});
+}
+const DAZU = { schlaganfall: ['hilfe-schlaganfall-hilfe'], tia: ['hilfe-schlaganfall-hilfe'], herzinfarkt: ['hilfe-herzinfarkt-hilfe'], epilepsie: ['hilfe-krampfanfall'], ohnmacht: ['hilfe-bewusstlos'], nasenbluten: ['hilfe-nasenbluten-hilfe'], hitzschlag: ['hilfe-hitze'], verbrennung: ['hilfe-verbrennung'], 'allergischer-schock': ['hilfe-allergie-schock'],
+  kreuzschmerzen: ['uebung-bruecke', 'uebung-katze-kuh'], nackenschmerzen: ['uebung-kopf-drehen'], kniearthrose: ['uebung-bein-heben-liegend', 'gesund-ernaehrung-gelenke'], 'impingement-schulter': ['uebung-pendeln-arm'], 'achillodynie-mitte': ['uebung-wadenheben'], plantarfasziitis: ['uebung-fusssohle-dehnen'], hueftarthrose: ['uebung-bein-seitlich-heben', 'gesund-ernaehrung-gelenke'], karpaltunnelsyndrom: ['uebung-sehnen-gleiten'],
+  bluthochdruck: ['gesund-ernaehrung-adern', 'gesund-bewegung'], arteriosklerose: ['gesund-ernaehrung-adern', 'gesund-rauchen'], 'hohes-cholesterin': ['gesund-ernaehrung-adern'], nierensteine: ['gesund-ernaehrung-nieren'], gicht: ['gesund-ernaehrung-gelenke'], osteoporose: ['gesund-ernaehrung-knochen'], schlafstoerungen: ['gesund-schlaf'], schlafapnoe: ['gesund-schlaf'], 'diabetes-typ-2': ['gesund-ernaehrung', 'gesund-bewegung'], uebergewicht: ['gesund-ernaehrung', 'gesund-bewegung'], burnout: ['gesund-stress'], copd: ['gesund-rauchen'], lungenkrebs: ['gesund-rauchen'], alkoholabhaengigkeit: ['gesund-alkohol'], 'schwarzer-hautkrebs': ['gesund-sonnenschutz'], 'weisser-hautkrebs': ['gesund-sonnenschutz'], brustkrebs: ['gesund-vorsorge'], prostatakrebs: ['gesund-vorsorge'], darmkrebs: ['gesund-vorsorge'] };
+const STELLEN = { nacken: 'Nacken', schulter: 'Schulter', 'ruecken-unten': 'Unterer Rücken', huefte: 'Hüfte', knie: 'Knie', wade: 'Wade und Achillessehne', fuss: 'Fuß', handgelenk: 'Hand und Handgelenk', gleichgewicht: 'Gleichgewicht' };
+const KIHINWEIS = '<p class="klein leise">Mit KI aus diesen Quellen zusammengestellt und noch nicht ärztlich geprüft.</p>';
+/** Bild auf der Bühne ohne 3D: male(c, w, h, uhr). Gibt eine Steuerung zurück */
+function leinwandSeite(male) {
+  const c = $('#film'), ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches; let uhr = 1.8, vor = 0, laeuft = !ruhig, zeitVon = null; wahlNr++;
+  app.dataset.film = ''; fotoWeg(); $('#leinwand').hidden = $('#schichten').hidden = $('#blick').hidden = $('#geschlecht').hidden = true; c.hidden = false; sag('');
+  const zeichne = () => { const w = c.clientWidth, h = c.clientHeight, d = Math.min(2, devicePixelRatio || 1); if (w < 40 || h < 40) return; if (c.width !== Math.round(w * d) || c.height !== Math.round(h * d)) { c.width = Math.round(w * d); c.height = Math.round(h * d); } c.getContext('2d').setTransform(d, 0, 0, d, 0, 0); male(c, w, h, uhr); };
+  const tick = t => { const dt = vor ? Math.min(.05, (t - vor) / 1000) : 0; vor = t; if (zeitVon) uhr = zeitVon(); else if (laeuft) uhr += dt; zeichne(); film = requestAnimationFrame(tick); }; film = requestAnimationFrame(tick);
+  return { nach: f => { zeitVon = f; }, um: () => (laeuft = !laeuft), get laeuft() { return laeuft; } };
+}
+const schild = (c, w, h, uhr) => { const g = c.getContext('2d'), r = Math.min(w, h) * .24 * (1 + .025 * Math.sin(uhr * 4)); g.clearRect(0, 0, w, h); g.fillStyle = '#c62c1c33'; g.beginPath(); g.arc(w / 2, h / 2, r * 1.25, 0, 7); g.fill(); g.fillStyle = '#c62c1c'; g.beginPath(); g.arc(w / 2, h / 2, r, 0, 7); g.fill(); g.fillStyle = '#fff'; g.font = `800 ${r * .72}px Manrope,system-ui,sans-serif`; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('112', w / 2, h / 2 + r * .04); };
+function HILFE(id) {
+  const x = H.find(y => y.id === id); app.dataset.knapp = x?.id === 'wiederbelebung' ? 'bild' : '';
+  if (!x) { schreib(`${zurueck('koerper', 'Körper')}<h1>Erste Hilfe</h1><div class="notruf"><a href="tel:112">112</a><span>Lebensgefahr? Zuerst anrufen und das Handy auf laut stellen.</span></div>${karten([...H].sort((a, b) => (b.id === 'notruf') - (a.id === 'notruf')), 'hilfe')}<p class="klein leise">Diese Seiten ersetzen keinen Erste-Hilfe-Kurs. Kurse gibt es zum Beispiel beim DRK, bei den Johannitern, Maltesern und beim ASB.</p>`, 'Erste Hilfe'); leinwandSeite(schild); return; }
+  schreib(`${zurueck('hilfe', 'Erste Hilfe')}<h1>${esc(x.name)}</h1><div class="notruf"><a href="tel:112">112</a><span>${x.notruf ? 'Sofort anrufen. Handy auf laut stellen.' : 'Bei Lebensgefahr sofort anrufen.'}</span></div>
+  ${id === 'wiederbelebung' ? '<button class="knopf b" id="takt">Takt zum Drücken abspielen</button>' : ''}
+  <h2>Daran erkennst du es</h2>${punkte(x.erkennen, 'rot')}<h2>So hilfst du</h2><ol class="schritte">${x.schritte.map(p => `<li><b>${esc(p.titel)}</b><p>${et(p.text)}</p></li>`).join('')}</ol>
+  <div class="arzt"><h2>Das bitte nicht</h2>${punkte(x.nicht, 'rot')}</div><details><summary>Quellen (${x.quellen.length})</summary>${quellenListe(x.quellen)}${KIHINWEIS}</details><p class="klein leise">Diese Seite ersetzt keinen Erste-Hilfe-Kurs. Die Leitstelle der 112 sagt dir am Telefon, was du tun sollst.</p>`, x.name);
+  const s = leinwandSeite(id === 'wiederbelebung' ? (c, w, h, u) => zeichneUebung(c, w, h, id, u) : schild), k = $('#takt'); if (k) k.onclick = () => {
+    if (takt) { taktAus(); s.nach(null); k.textContent = 'Takt zum Drücken abspielen'; return; }
+    const A = window.AudioContext || window.webkitAudioContext; if (!A) return; const a = new A(), T0 = a.currentTime + .1, d = 60 / 110; a.resume?.(); let n = 0;
+    const plan = () => { while (T0 + (n + .25) * d < a.currentTime + .4) { const t = T0 + (n + .25) * d, o = a.createOscillator(), g = a.createGain(); o.frequency.value = 880; g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(.5, t + .005); g.gain.exponentialRampToValueAtTime(.0001, t + .09); o.connect(g).connect(a.destination); o.start(t); o.stop(t + .1); n++; } };
+    plan(); takt = { a, i: setInterval(plan, 100) }; s.nach(() => Math.max(0, a.currentTime - T0)); k.textContent = 'Takt anhalten'; };
+}
+function taktAus() { if (takt) { clearInterval(takt.i); takt.a.close(); takt = null; } }
+function GESUND(id) {
+  const x = G.find(y => y.id === id);
+  if (!x) { const e = G.filter(y => /^(ernaehrung|trinken)/.test(y.id)), v = G.filter(y => ['vorsorge', 'impfungen', 'zahnpflege', 'sonnenschutz'].includes(y.id)), r = G.filter(y => !e.includes(y) && !v.includes(y));
+    schreib(`${zurueck('koerper', 'Körper')}<h1>Gesund bleiben</h1><p>Was gut belegt ist, was nicht, und was du leicht umsetzen kannst.</p><h2>Essen und Trinken</h2>${karten(e, 'gesund')}<h2>Übungen für zu Hause</h2><p>${U.length} einfache Übungen ohne Geräte. Du siehst jede Bewegung.</p><button class="knopf" data-geh="uebungen">Zu den Übungen</button><h2>Bewegung, Schlaf und Gewohnheiten</h2>${karten(r, 'gesund')}<h2>Vorsorge und Schutz</h2>${karten(v, 'gesund')}${RAT}`, 'Gesund bleiben'); zeig3d(); return; }
+  schreib(`${zurueck('gesund', 'Gesund bleiben')}<h1>${esc(x.name)}</h1><div class="bild3d"><p>${et(x.text)}</p></div>${x.punkte.map(p => `<h2 class="eng">${esc(p.titel)}</h2><p>${et(p.text)}</p>`).join('')}
+  ${id === 'bewegung' ? '<button class="knopf" data-geh="uebungen">Übungen für zu Hause</button>' : ''}${x.mythos ? `<div class="mythos"><h2>Oft gehört</h2><p>${et(x.mythos)}</p></div>` : ''}${x.vorsicht ? `<div class="arzt"><h2>Gut aufpassen</h2><p>${et(x.vorsicht)}</p></div>` : ''}<details><summary>Quellen (${x.quellen.length})</summary>${quellenListe(x.quellen)}${KIHINWEIS}</details>${RAT}`, x.name);
+  const teil = { 'ernaehrung-adern': 'schlagadern', 'ernaehrung-gelenke': 'gelenke', 'ernaehrung-nieren': 'nieren', 'ernaehrung-knochen': 'knochen', ernaehrung: 'darm', trinken: 'nieren', bewegung: 'muskeln', schlaf: 'hirn', rauchen: 'lunge', alkohol: 'leber', stress: 'hirn', zahnpflege: 'zaehne' }[id]; zeig3d(teil ? { teil, text: '' } : {});
+}
+function UEBUNGEN() {
+  schreib(`${zurueck('gesund', 'Gesund bleiben')}<h1>Übungen für zu Hause</h1><p>Beweg dich langsam und atme weiter. Es darf anstrengend sein, aber nicht stechen.</p>${Object.entries(STELLEN).map(([k, n]) => { const l = U.filter(x => x.stelle === k); return l.length ? `<h2>${n}</h2><ul class="liste">${l.map(x => `<li><button data-geh="uebung-${x.id}"><b>${esc(x.name)}</b><span>${esc(x.wofuer)}</span>${ico('weiter')}</button></li>`).join('')}</ul>` : ''; }).join('')}${RAT}`, 'Übungen'); zeig3d();
+}
+function UEBUNG(id) {
+  const i = U.findIndex(y => y.id === id), x = U[i]; if (!x) return UEBUNGEN(); const n = U[(i + 1) % U.length];
+  schreib(`<div class="oben">${zurueck('uebungen', 'Übungen')}<p class="fach">${STELLEN[x.stelle]}</p></div><h1>${esc(x.name)}</h1><p>${esc(x.wofuer)}</p><button class="knopf b" id="halt"></button><h2>So geht es</h2><ol class="schritte">${x.schritte.map(p => `<li><p>${esc(p)}</p></li>`).join('')}</ol><h2>Wie oft</h2><p>${esc(x.wie_oft)}</p><div class="arzt"><h2>Wann aufhören</h2><p>${et(x.achtung)}</p></div><div class="reihe"><button class="knopf" data-geh="uebung-${n.id}">Nächste: ${esc(n.name)}</button></div><details><summary>Quellen (${x.quellen.length})</summary>${quellenListe(x.quellen)}${KIHINWEIS}</details>${RAT}`, x.name);
+  const s = leinwandSeite((c, w, h, u) => zeichneUebung(c, w, h, id, u)), k = $('#halt'), t = () => { k.innerHTML = ico(s.laeuft ? 'pause' : 'spiel') + (s.laeuft ? 'Bewegung anhalten' : 'Bewegung abspielen'); }; k.onclick = () => { s.um(); t(); }; t();
 }
 const ARTEN = { Knochen: 'Knochen', Muskel: 'Muskeln', Nerv: 'Nerven', Organ: 'Organe', Gelenk: 'Gelenke', Band: 'Bänder', Sehne: 'Sehnen', Arterie: 'Arterien', Vene: 'Venen', Knorpel: 'Knorpel' };
 let lexArt = 'Knochen';
@@ -180,7 +232,7 @@ function EINTRAG(id) {
 }
 function LERNEN() {
   const f = lies('fertig', []), h = k => f.includes(k) ? ' · angesehen' : '';
-  schreib(`<h1>Lernen</h1><h2>Animierte Lektionen</h2><div class="eck">${LEKTIONEN.map((l, i) => `<button${i ? '' : ' class="gross"'} data-geh="lektion-${l.id}"><b>${l.name}</b><span>${l.kurz}${h('l-' + l.id) || (l.id === 'adern' ? h('adern') : '')}</span></button>`).join('')}</div><h2>Rundgänge im 3D-Körper</h2><div class="eck">${RUNDGAENGE.map(r => `<button data-geh="tour-${r.id}"><b>${r.name}</b><span>${r.kurz}${h(r.id)}</span></button>`).join('')}</div><h2>Quiz</h2><p>Zehn Fragen: Was leuchtet da im Körper, und was stimmt wirklich?${lies('rekord', 0) ? ` Dein bestes Ergebnis: ${lies('rekord', 0)} von 10.` : ''}</p><button class="knopf" data-geh="quiz">Quiz starten</button>`, 'Lernen'); zeig3d();
+  schreib(`<h1>Lernen</h1><div class="eck"><button class="k-hilfe" data-geh="hilfe"><b>Erste Hilfe</b><span>${H.length} Notfälle, Schritt für Schritt</span></button><button class="k-gesund" data-geh="gesund"><b>Gesund bleiben</b><span>Mit ${U.length} Übungen zum Mitmachen</span></button></div><h2>Animierte Lektionen</h2><div class="eck">${LEKTIONEN.map((l, i) => `<button${i ? '' : ' class="gross"'} data-geh="lektion-${l.id}"><b>${l.name}</b><span>${l.kurz}${h('l-' + l.id) || (l.id === 'adern' ? h('adern') : '')}</span></button>`).join('')}</div><h2>Rundgänge im 3D-Körper</h2><div class="eck">${RUNDGAENGE.map(r => `<button data-geh="tour-${r.id}"><b>${r.name}</b><span>${r.kurz}${h(r.id)}</span></button>`).join('')}</div><h2>Quiz</h2><p>Zehn Fragen: Was leuchtet da im Körper, und was stimmt wirklich?${lies('rekord', 0) ? ` Dein bestes Ergebnis: ${lies('rekord', 0)} von 10.` : ''}</p><button class="knopf" data-geh="quiz">Quiz starten</button>`, 'Lernen'); zeig3d();
 }
 const fertig = k => { const f = lies('fertig', []); if (!f.includes(k)) merke('fertig', [...f, k]); };
 const leiste = (n, i) => `<div class="punkte">${Array.from({ length: n }, (_, j) => `<button data-schritt="${j}" class="${j <= i ? 'an' : ''}" aria-label="Schritt ${j + 1} von ${n}"></button>`).join('')}</div>`;
@@ -192,7 +244,7 @@ function TOUR(id) {
   schrittGeh = j => { i = j; m(); }; m();
 }
 function LEKTIONSSEITE(id) {
-  const LEKTION = LEKTIONEN.find(l => l.id === id); if (!LEKTION) return LERNEN(); const bild = FILME[id] || male, naechste = LEKTIONEN[LEKTIONEN.indexOf(LEKTION) + 1];
+  const LEKTION = LEKTIONEN.find(l => l.id === id); if (!LEKTION) return LERNEN(); const bild = FILME[id] || FILME2[id] || male, naechste = LEKTIONEN[LEKTIONEN.indexOf(LEKTION) + 1];
   const n = LEKTION.schritte.length, c = $('#film'), ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches; letzteListe = ['lektion-' + id, LEKTION.name];
   let zeit = ruhig ? .9 : 0, uhr = 0, laeuft = !ruhig, tempo = 1, alt = -1, vor = 0; wahlNr++;
   schreib(`<div class="oben">${zurueck('lernen', 'Lernen')}<p class="fach">${LEKTION.name}</p></div><div id="leiste"></div><div class="regler"><button class="rund" id="spiel"></button><input type="range" id="zeit" min="0" max="${n}" step="0.01" aria-label="Stelle in der Lektion"><button class="knopf b" id="tempo" aria-label="Geschwindigkeit">1×</button></div><div class="schritt" id="text" aria-live="polite"></div><div class="reihe" id="gehen"></div><h2>Mehr dazu</h2>${bListe(LEKTION.mehr.map(k => idB[k]).filter(Boolean))}${RAT}`, LEKTION.name);
@@ -206,7 +258,7 @@ function LEKTIONSSEITE(id) {
   const tick = t => { const dt = vor ? Math.min(.05, (t - vor) / 1000) : 0; vor = t; if (!ruhig || laeuft) uhr += dt * tempo; if (laeuft) { zeit = Math.min(n, zeit + dt * tempo / 11); if (zeit >= n) { laeuft = false; knopf(); } texte(); } if (!ruhig || laeuft) zeichne(); film = requestAnimationFrame(tick); };
   knopf(); texte(); zeichne(); film = requestAnimationFrame(tick); window.kkFilm = z => { zeit = z; laeuft = false; knopf(); texte(); zeichne(); };
 }
-function filmAus() { if (film) cancelAnimationFrame(film); film = null; schrittGeh = null; if ('film' in app.dataset) { delete app.dataset.film; $('#leinwand').hidden = $('#schichten').hidden = $('#blick').hidden = $('#geschlecht').hidden = false; $('#film').hidden = true; } }
+function filmAus() { taktAus(); delete app.dataset.knapp; if (film) cancelAnimationFrame(film); film = null; schrittGeh = null; if ('film' in app.dataset) { delete app.dataset.film; $('#leinwand').hidden = $('#schichten').hidden = $('#blick').hidden = $('#geschlecht').hidden = false; $('#film').hidden = true; } }
 const misch = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
 async function QUIZ() {
   const hier = seitenNr; schreib('<h1>Quiz</h1><p>Fragen werden gemischt.</p>', 'Quiz'); await zeig3d({ schicht: 'skeleton' }); if (hier !== seitenNr) return;
@@ -225,7 +277,7 @@ async function QUIZ() {
 function MEHR() {
   schreib(`<h1>Mehr</h1><h2>Aussehen</h2>${themaKnoepfe()}
   <h2>Bitte beachten</h2><p>Diese App erklärt, wie der Körper funktioniert und woher Beschwerden kommen. Sie ist kein Medizinprodukt. Sie stellt keine Diagnose und ersetzt keine ärztliche Untersuchung.</p><p>Bei starken, plötzlichen oder unklaren Beschwerden: Arzt fragen. In Deutschland hilft außerhalb der Sprechzeiten die <a href="tel:116117">116 117</a>, im Notfall die <a href="tel:112">112</a>.</p>
-  <h2>Woher die Texte kommen</h2><p>Die ${B.length} Beschwerden wurden mit KI aus öffentlich zugänglichen Quellen zusammengestellt, etwa gesundheitsinformation.de, gesund.bund.de und medizinischen Leitlinien. Ausgewertet wurden Suchauszüge, nicht immer die ganzen Seiten. Warnzeichen und Angaben zur Häufigkeit beruhen teils auf allgemeinem medizinischem Wissen. <b>Eine ärztliche Prüfung steht noch aus.</b> Die Quellen stehen bei jedem Eintrag.</p>
+  <h2>Woher die Texte kommen</h2><p>Die ${B.length} Beschwerden wurden mit KI aus öffentlich zugänglichen Quellen zusammengestellt, etwa gesundheitsinformation.de, gesund.bund.de und medizinischen Leitlinien. Das gilt auch für Erste Hilfe, Übungen und „Gesund bleiben“. Ausgewertet wurden Suchauszüge, nicht immer die ganzen Seiten. Warnzeichen und Angaben zur Häufigkeit beruhen teils auf allgemeinem medizinischem Wissen. <b>Eine ärztliche Prüfung steht noch aus.</b> Die Quellen stehen bei jedem Eintrag.</p>
   <details><summary>Quellen des Lexikons (${LQ.length})</summary>${quellenListe(LQ)}</details>
   <h2>Bilder und 3D-Körper</h2><p class="klein"><b>Mann und Frau von außen:</b> Fotos mit der KI von Canva erzeugt. Es sind keine echten Personen.</p><p class="klein"><b>Mann:</b> Z-Anatomy, aufbereitet von svitylo-3d-anatomy-data, Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>. Haut: BodyParts3D © The Database Center for Life Science, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, aus open-anatomy-3d. Beides angepasst: ausgewählt, eingefärbt, deutsch benannt, bekleidet.</p><p class="klein"><b>Frau:</b> dasselbe Modell, auf den Körper der Frau angepasst (CC BY-SA 4.0). Weibliche Organe aus open-anatomy-3d (CC BY 4.0) mit Daten aus dem Human Reference Atlas (HuBMAP, CC BY 4.0). Körperform von MakeHuman (CC0). Knochen und Muskeln stammen also von einem Mann, zum Beispiel ist das Becken nicht typisch weiblich geformt.</p><p class="klein">Die angepassten Modelle stehen unter denselben Lizenzen. 3D-Technik: three.js (MIT). Schrift: Manrope (SIL Open Font License).</p>
   <h2>Deine Daten</h2><p>Aussehen, Fortschritt und letzte Suche bleiben nur auf deinem Gerät. Die App hat keine Werbung, keine Cookies und zählt keine Besucher.</p>${/kompassapps/.test(location.hostname) ? '<p>Die Webseite liegt bei GitHub Pages (GitHub Inc., USA). Beim Aufruf verarbeitet GitHub technisch nötige Daten wie deine IP-Adresse. Mehr dazu in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von GitHub</a>.</p>' : ''}<button class="knopf b" id="leeren">Fortschritt löschen</button>`, 'Mehr');
@@ -237,14 +289,15 @@ let seitenNr = 0;
 const NAV = [['koerper', 'Körper'], ['suche', 'Suchen'], ['lernen', 'Lernen'], ['lexikon', 'Lexikon'], ['mehr', 'Mehr']];
 async function seite() {
   const h = decodeURIComponent(location.hash.slice(1)) || 'koerper', nr = ++seitenNr; app.toggleAttribute('data-heim', h === 'koerper'); filmAus(); await datenDa; if (nr !== seitenNr) return;
-  const [a] = h.split('-'), rest = h.slice(a.length + 1), tab = { z: 'koerper', b: 'suche', bereich: 'suche', x: 'lexikon', tour: 'lernen', lektion: 'lernen', quiz: 'lernen' }[a] || a;
+  const [a] = h.split('-'), rest = h.slice(a.length + 1), tab = { z: 'koerper', b: 'suche', bereich: 'suche', x: 'lexikon', tour: 'lernen', lektion: 'lernen', quiz: 'lernen', hilfe: 'lernen', gesund: 'lernen', uebung: 'lernen', uebungen: 'lernen' }[a] || a;
   $('#nav').innerHTML = NAV.map(([k, n]) => `<button data-geh="${k}"${k === tab ? ' aria-current="page"' : ''}>${ico(k)}${n}</button>`).join('');
-  ({ suche: () => SUCHE(), bereich: () => SUCHE(BEREICHE[rest] ? rest : ''), z: () => ZONE(rest), b: () => BESCHWERDE(rest), lexikon: LEXIKON, x: () => EINTRAG(rest), lernen: LERNEN, tour: () => TOUR(rest), lektion: () => LEKTIONSSEITE(rest), quiz: QUIZ, mehr: MEHR }[a] || START)();
+  ({ suche: () => SUCHE(), bereich: () => SUCHE(BEREICHE[rest] ? rest : ''), z: () => ZONE(rest), b: () => BESCHWERDE(rest), lexikon: LEXIKON, x: () => EINTRAG(rest), lernen: LERNEN, tour: () => TOUR(rest), lektion: () => LEKTIONSSEITE(rest), quiz: QUIZ, mehr: MEHR, hilfe: () => HILFE(rest), gesund: () => GESUND(rest), uebungen: UEBUNGEN, uebung: () => UEBUNG(rest) }[a] || START)();
 }
 function suchen(w) {
   const t = $('#treffer'), r = $('#ruhe'); if (!t) return; r.hidden = !!w.trim(); if (!w.trim()) { t.innerHTML = ''; return; }
   const imLex = location.hash === '#lexikon', b = finde(B, w).slice(0, imLex ? 6 : 25), l = finde(L, w).slice(0, imLex ? 40 : 6), tb = b.length ? `<h2>Beschwerden</h2>${bListe(b)}` : '', tl = l.length ? `<h2>Lexikon</h2>${lListe(l)}` : '';
-  t.innerHTML = (imLex ? tl + tb : tb + tl) || `<p>Nichts gefunden zu „${esc(w)}“. Versuch ein kürzeres Wort oder den Körperteil.</p>`;
+  const eh = finde(H, w).slice(0, 4), ge = finde(G, w).slice(0, 4), ue = finde(U, w).slice(0, 4), li = (l, a, n) => l.length ? `<h2>${n}</h2><ul class="liste">${l.map(x => `<li><button data-geh="${a}-${x.id}"><b>${esc(x.name)}</b><span>${esc(x.kurz || STELLEN[x.stelle])}</span>${ico('weiter')}</button></li>`).join('')}</ul>` : '';
+  t.innerHTML = (imLex ? tl + tb : li(eh, 'hilfe', 'Erste Hilfe') + tb + li(ge, 'gesund', 'Gesund bleiben') + li(ue, 'uebung', 'Übungen') + tl) || `<p>Nichts gefunden zu „${esc(w)}“. Versuch ein kürzeres Wort oder den Körperteil.</p>`;
 }
 document.addEventListener('input', e => { if (e.target.id === 'such') { suchen(e.target.value); if (/^#suche/.test(location.hash)) merke('such', e.target.value); } });
 document.addEventListener('click', e => {

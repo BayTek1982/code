@@ -1,0 +1,785 @@
+[
+ {
+  "id": "depression",
+  "name": "Depression",
+  "fachname": "Depressive Störung",
+  "region": "Psyche",
+  "ort": "Stimmung, Antrieb und ganzer Körper",
+  "art": "Sonstiges",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Über mindestens zwei Wochen fühlst du dich niedergeschlagen oder innerlich leer, hast kaum Antrieb und an fast nichts mehr Freude. Oft kommen Müdigkeit, schlechter Schlaf, wenig Appetit, Schuldgefühle oder Probleme beim Konzentrieren dazu.",
+  "was_passiert": "Eine Depression ist eine Krankheit und kein persönliches Versagen. Wie genau sie entsteht, ist noch nicht vollständig erforscht. Fachleute gehen davon aus, dass Veranlagung, Veränderungen im Stoffwechsel des Gehirns und belastende Erlebnisse zusammenwirken. Geschätzt 16 bis 20 von 100 Menschen erkranken irgendwann im Leben daran.",
+  "ursachen": [
+   {
+    "text": "Meist kommen mehrere Dinge zusammen, nicht eine einzelne Ursache",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Familiäre Veranlagung",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Belastende Erlebnisse, zum Beispiel Verlust eines nahen Menschen, Gewalt oder Vernachlässigung",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Andere seelische Erkrankungen, zum Beispiel eine Angststörung",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Veränderte Botenstoffe im Gehirn: Welche Rolle sie genau spielen, ist nicht geklärt",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Sprich mit einem Menschen, dem du vertraust, und hole dir Hilfe in der Hausarztpraxis oder bei einer Psychotherapeutin oder einem Psychotherapeuten. Du darfst jemanden zum Termin mitnehmen.",
+   "Nimm dir kleine Schritte vor: aufstehen, etwas essen, kurz nach draußen. Eine feste Tagesstruktur kann stützen.",
+   "Bewegung kann eine Behandlung sinnvoll ergänzen, sie aber meist nicht ersetzen. Wenn wenig geht, zählt auch wenig.",
+   "Verordnete Medikamente nicht auf eigene Faust absetzen, auch wenn es dir besser geht. Das erhöht das Risiko für einen Rückfall.",
+   "Bei Gedanken, nicht mehr leben zu wollen: Du musst damit nicht allein bleiben. Die TelefonSeelsorge ist rund um die Uhr da, kostenlos und anonym: 0800 1110111, 0800 1110222 oder 116 123.",
+   "Für Angehörige: Zuhören, ernst nehmen und beim Suchen von Hilfe unterstützen. Auch du kannst bei der TelefonSeelsorge anrufen."
+  ],
+  "mythos": "„Man muss sich nur zusammenreißen.“ Das stimmt nicht. Eine Depression ist eine Krankheit, die man nicht mit Willenskraft wegmacht. Sie lässt sich aber behandeln.",
+  "behandlung": "Die wichtigsten Behandlungen sind Psychotherapie und Medikamente gegen Depressionen (Antidepressiva), einzeln oder zusammen. Was passt, hängt davon ab, wie schwer die Depression ist und was du selbst möchtest. Bei etwa der Hälfte der Behandelten bessern sich die Beschwerden nach drei bis sechs Monaten deutlich.",
+  "arzt": [
+   "Sofort 112 bei akuter Gefahr: wenn du oder jemand anderes sich das Leben nehmen will oder du dich nicht mehr sicher fühlst. Du kannst auch direkt in die Notaufnahme einer psychiatrischen Klinik gehen. Bleib nach Möglichkeit nicht allein.",
+   "Bei Gedanken, nicht mehr leben zu wollen: Du musst damit nicht allein bleiben. Die TelefonSeelsorge ist rund um die Uhr da, kostenlos und anonym: 0800 1110111, 0800 1110222 oder 116 123.",
+   "Außerhalb der Sprechzeiten, wenn keine akute Gefahr besteht: ärztlicher Bereitschaftsdienst 116 117.",
+   "Zum Arzt oder in die psychotherapeutische Praxis, wenn Niedergeschlagenheit, Leere oder fehlender Antrieb länger als zwei Wochen anhalten.",
+   "Früher, wenn du deinen Alltag nicht mehr schaffst, kaum noch isst oder schläfst oder wenn eine frühere Depression zurückzukommen scheint."
+  ],
+  "vorbeugen": [
+   "Eine erste Depression lässt sich nicht sicher verhindern. Niemand ist schuld, wenn sie auftritt.",
+   "Rückfällen lässt sich vorbeugen: Eine fortgesetzte Psychotherapie oder länger genommene Medikamente senken das Risiko. In Studien hatten innerhalb von ein bis zwei Jahren etwa 23 von 100 Menschen mit Antidepressivum einen Rückfall, mit Scheinmedikament etwa 50 von 100.",
+   "Eigene Frühwarnzeichen kennen und mit der Therapeutin oder dem Therapeuten einen Krisenplan aufschreiben."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Depression (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/depression.html"
+   },
+   {
+    "titel": "Depression (gesund.bund.de)",
+    "url": "https://gesund.bund.de/depression"
+   },
+   {
+    "titel": "Akute Suizidgefahr: schnelle Hilfe und Notfallkontakte (Stiftung Deutsche Depressionshilfe)",
+    "url": "https://www.deutsche-depressionshilfe.de/akut"
+   },
+   {
+    "titel": "Telefon (TelefonSeelsorge Deutschland)",
+    "url": "https://www.telefonseelsorge.de/telefon/"
+   }
+  ]
+ },
+ {
+  "id": "angststoerung",
+  "name": "Angststörung (anhaltende Sorgen)",
+  "fachname": "Generalisierte Angststörung",
+  "region": "Psyche",
+  "ort": "Gedanken und ganzer Körper",
+  "art": "Sonstiges",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Du machst dir fast ständig Sorgen um ganz verschiedene Dinge und kannst sie kaum abstellen. Dazu kommen oft Unruhe, angespannte Muskeln, Müdigkeit, Reizbarkeit und schlechter Schlaf.",
+  "was_passiert": "Angst ist eigentlich ein nützliches Warnsignal. Bei einer Angststörung springt es zu oft und zu stark an, auch ohne echte Gefahr. Der Körper bleibt angespannt. Deshalb suchen viele zuerst wegen körperlicher Beschwerden Hilfe, und die Angst dahinter wird erst spät erkannt. Etwa 5 von 100 Menschen erhalten diese Diagnose im Laufe ihres Lebens.",
+  "ursachen": [
+   {
+    "text": "Die genaue Entstehung ist nicht vollständig geklärt. Vermutlich wirken körperliche und seelische Einflüsse zusammen",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Erbliche Veranlagung kann das Risiko erhöhen",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Belastende Lebenskrisen können eine Rolle spielen. Manchmal gibt es keinen erkennbaren Auslöser",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Sprich darüber. Angst ist nichts, wofür du dich schämen musst, und sie ist gut behandelbar.",
+   "Entspannung wie Atemübungen, Yoga oder progressive Muskelentspannung (Muskeln nacheinander anspannen und loslassen) kannst du ausprobieren. Wie gut sie bei dieser Angststörung wirkt, ist wenig untersucht.",
+   "Programme und Apps auf Basis der kognitiven Verhaltenstherapie linderten in Studien über zwei bis drei Monate die Beschwerden. Wie es langfristig aussieht, ist noch unklar.",
+   "Selbsthilfegruppen und gute Bücher helfen manchen Menschen. Warte aber nicht zu lange mit professioneller Hilfe, wenn die Angst deinen Alltag bestimmt.",
+   "Wenn du sofort jemanden zum Reden brauchst: TelefonSeelsorge, rund um die Uhr, kostenlos und anonym, 0800 1110111, 0800 1110222 oder 116 123."
+  ],
+  "mythos": "„Wer sich so viele Sorgen macht, ist einfach ein ängstlicher Typ.“ Nicht unbedingt. Wenn Sorgen über Monate kaum zu stoppen sind und den Alltag einschränken, kann das eine Krankheit sein, die man behandeln kann.",
+  "behandlung": "Am besten untersucht ist die kognitive Verhaltenstherapie: Man lernt, sorgenvolle Gedanken zu erkennen und anders mit ihnen umzugehen. Auch bestimmte Antidepressiva können helfen. Sie wirken oft erst nach zwei bis sechs Wochen.",
+  "arzt": [
+   "Sofort 112 bei neuen starken Brustschmerzen, Atemnot oder Bewusstlosigkeit. Das kann auch eine körperliche Ursache haben.",
+   "Sofort 112 bei akuter Suizidgefahr. Bei Gedanken, nicht mehr leben zu wollen, hilft auch die TelefonSeelsorge: 0800 1110111, 0800 1110222 oder 116 123.",
+   "In die Praxis, wenn Sorgen oder Angst über längere Zeit an den meisten Tagen da sind oder du deshalb Dinge meidest.",
+   "In die Praxis, wenn du Alkohol oder Beruhigungsmittel brauchst, um die Angst auszuhalten.",
+   "Körperliche Beschwerden wie Herzrasen oder Zittern abklären lassen. Dahinter kann zum Beispiel auch eine Schilddrüsenüberfunktion stecken."
+  ],
+  "vorbeugen": [
+   "Wie man einer generalisierten Angststörung sicher vorbeugt, ist nicht gut belegt.",
+   "Früh Hilfe zu suchen ist sinnvoll, weil die Störung sonst oft lange unerkannt bleibt."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Generalisierte Angststörung (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/generalisierte-angststoerung.html"
+   },
+   {
+    "titel": "Behandlungsmöglichkeiten bei generalisierter Angststörung (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/behandlungsmoeglichkeiten-bei-generalisierter-angststoerung.html"
+   },
+   {
+    "titel": "Patientenleitlinie Behandlung von Angststörungen (AWMF)",
+    "url": "https://register.awmf.org/assets/guidelines/051-028p_S3_Behandlung-von-Angststoerungen_2022-07.pdf"
+   },
+   {
+    "titel": "Telefon (TelefonSeelsorge Deutschland)",
+    "url": "https://www.telefonseelsorge.de/telefon/"
+   }
+  ]
+ },
+ {
+  "id": "panikstoerung",
+  "name": "Panikattacken und Panikstörung",
+  "fachname": "Panikstörung",
+  "region": "Psyche",
+  "ort": "Ganzer Körper, oft Brust und Atmung",
+  "art": "Sonstiges",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Plötzlich kommt starke Angst, mit Herzrasen, Zittern, Schwitzen, Brustschmerz, Atemnot oder Schwindel. Meist ist der Höhepunkt innerhalb von 10 Minuten erreicht, danach lässt es nach.",
+  "was_passiert": "Der Körper schaltet auf Alarm, obwohl keine Gefahr da ist. Eine Panikattacke fühlt sich bedrohlich an, ist selbst aber nicht gefährlich. Viele Menschen erleben so etwas einzeln. Von einer Panikstörung spricht man, wenn die Attacken wiederkommen und die Angst vor der nächsten das Leben einengt.",
+  "ursachen": [
+   {
+    "text": "Der Auslöser ist oft nicht erkennbar",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Panikattacken treten auch bei anderen Angststörungen und bei Depressionen auf",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Körperliche Krankheiten, Medikamente oder Drogen können ähnliche Beschwerden machen. Das wird vor der Diagnose geprüft",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Stress und Koffein können Attacken verstärken",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Beim ersten Mal oder bei Brustschmerz nicht selbst entscheiden, dass es „nur“ Panik ist. Erst ärztlich klären lassen.",
+   "Kennst du die Attacken schon und sind sie abgeklärt: Sag dir, dass sie vorbeigehen. Atme langsam und gleichmäßig.",
+   "Orte und Situationen möglichst nicht dauerhaft meiden. Vermeiden macht die Angst mit der Zeit oft größer. In einer Therapie übst du das mit Unterstützung.",
+   "Ausdauersport kann die Behandlung ergänzen. Allein wirkt er in Studien schwächer als Medikamente.",
+   "Beobachte, ob dir viel Kaffee oder Stress nicht guttut."
+  ],
+  "mythos": "„Bei einer Panikattacke kann man ersticken oder das Herz bleibt stehen.“ So fühlt es sich oft an, aber eine Panikattacke selbst ist nicht gefährlich. Weil ein Herzinfarkt ähnlich beginnen kann, gehören neue Beschwerden trotzdem abgeklärt.",
+  "behandlung": "Gut belegt ist die kognitive Verhaltenstherapie, bei der man sich den Ängsten Schritt für Schritt stellt. Auch bestimmte Antidepressiva helfen. Beruhigungsmittel aus der Gruppe der Benzodiazepine sehen Leitlinien kritisch, weil sie abhängig machen können.",
+  "arzt": [
+   "Sofort 112 bei starken Schmerzen hinter dem Brustbein, die länger als fünf Minuten anhalten, in Arm, Rücken oder Kiefer ausstrahlen oder mit Atemnot und kaltem Schweiß kommen. Lieber einmal zu viel anrufen.",
+   "Sofort 112 bei Bewusstlosigkeit oder Lähmungen.",
+   "Sofort 112 bei akuter Suizidgefahr. Zum Reden rund um die Uhr: TelefonSeelsorge 0800 1110111, 0800 1110222 oder 116 123.",
+   "In die Praxis nach einer ersten Panikattacke, damit körperliche Ursachen ausgeschlossen werden.",
+   "In die Praxis, wenn Attacken wiederkommen, du Angst vor der nächsten hast oder Orte deshalb meidest."
+  ],
+  "vorbeugen": [
+   "Der ersten Panikattacke lässt sich nicht gezielt vorbeugen. Dazu fehlen gute Belege.",
+   "Eine frühe Behandlung kann helfen, dass du nicht immer mehr Situationen meidest.",
+   "Medikamente nur in ärztlicher Absprache beenden, sonst kommen die Attacken oft zurück."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Panikattacken und Panikstörungen (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/psychische-gesundheitsst%C3%B6rungen/angstst%C3%B6rungen-und-belastungsst%C3%B6rungen/panikattacken-und-panikst%C3%B6rungen"
+   },
+   {
+    "titel": "Patientenleitlinie Behandlung von Angststörungen (AWMF)",
+    "url": "https://register.awmf.org/assets/guidelines/051-028p_S3_Behandlung-von-Angststoerungen_2022-07.pdf"
+   },
+   {
+    "titel": "S3-Leitlinie Behandlung von Angststörungen (AWMF)",
+    "url": "https://register.awmf.org/assets/guidelines/051-028l_S3_Behandlung-von-Angststoerungen_2021-06.pdf"
+   },
+   {
+    "titel": "Anzeichen eines Herzinfarkts (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/anzeichen-eines-herzinfarkts.html"
+   }
+  ]
+ },
+ {
+  "id": "burnout",
+  "name": "Burnout (Stress und Erschöpfung)",
+  "fachname": "Burnout-Syndrom",
+  "region": "Psyche",
+  "ort": "Ganzer Körper und Stimmung",
+  "art": "Sonstiges",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Du bist tief erschöpft und kannst auch nach Pausen kaum abschalten. Die Arbeit oder Aufgabe wird dir innerlich fremd oder gleichgültig, und du schaffst weniger als früher.",
+  "was_passiert": "Burnout ist keine klar festgelegte Krankheit. Es gibt keine einheitliche wissenschaftliche Definition und keinen sicheren Test. Die Weltgesundheitsorganisation (WHO) beschreibt es als Folge von dauerhaftem Stress bei der Arbeit, der nicht gut bewältigt wurde, und zählt es ausdrücklich nicht zu den Krankheiten. Die Beschwerden sind trotzdem echt und verdienen Hilfe.",
+  "ursachen": [
+   {
+    "text": "Lange Überlastung, meist im Beruf, aber auch in der Familie oder bei der Pflege",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Ständiger Zeitdruck, Konflikte und dauernde Über- oder Unterforderung",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Sehr hoher Einsatz, bei dem die eigenen Bedürfnisse zu kurz kommen",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Hinter ähnlichen Beschwerden können auch eine Depression, eine Angststörung, ME/CFS, andere körperliche Krankheiten oder Medikamente stecken",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Lass die Erschöpfung abklären, statt dich selbst auf „Burnout“ festzulegen. Fragebögen aus dem Internet reichen dafür nicht.",
+   "Schau, was sich konkret ändern lässt: Aufgaben abgeben, Arbeitszeiten klären, mit der Führungskraft oder dem Betriebsrat sprechen.",
+   "Kurze, regelmäßige Pausen einplanen. Sie erholen besser als seltene lange.",
+   "Entspannung, Bewegung und genug Schlaf können helfen, Stress abzubauen.",
+   "Wenn du jemanden pflegst: Entlastung holen, zum Beispiel durch einen Pflegedienst."
+  ],
+  "mythos": "„Bei Burnout hilft einfach eine lange Auszeit.“ Nicht immer. Ruhe kann bei reiner Überlastung guttun. Steckt eine Depression dahinter, kann eine Auszeit allein sogar schaden. Dann braucht es eine passende Behandlung.",
+  "behandlung": "Eine feste Standardbehandlung gibt es nicht, weil die Diagnose nicht einheitlich ist. Zuerst werden körperliche Ursachen und eine Depression geprüft. Danach geht es um Entlastung, Änderungen bei der Arbeit oder zu Hause und bei Bedarf um Psychotherapie.",
+  "arzt": [
+   "Sofort 112 bei akuter Suizidgefahr. Bei Gedanken, nicht mehr leben zu wollen: TelefonSeelsorge 0800 1110111, 0800 1110222 oder 116 123, rund um die Uhr, kostenlos und anonym.",
+   "Sofort 112 bei Brustschmerz oder Atemnot. Schiebe das nicht auf den Stress.",
+   "In die Praxis, wenn die Erschöpfung länger als zwei Wochen anhält oder Erholung nichts bringt.",
+   "In die Praxis bei Hoffnungslosigkeit, starken Selbstzweifeln oder wenn dir nichts mehr Freude macht. Das spricht eher für eine Depression.",
+   "In die Praxis bei Fieber, ungewolltem Gewichtsverlust oder anderen neuen körperlichen Beschwerden."
+  ],
+  "vorbeugen": [
+   "Regelmäßige Pausen, echter Feierabend und Mitsprache bei der eigenen Arbeit gelten als günstig. Weil Burnout nicht einheitlich definiert ist, lässt sich der Schutz schwer messen.",
+   "Gute Arbeitsbedingungen sind auch Aufgabe des Arbeitgebers, nicht nur deine eigene.",
+   "Eigene Grenzen früh ansprechen und Hilfe annehmen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Was ist ein Burnout? (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/was-ist-ein-burnout.html"
+   },
+   {
+    "titel": "Burn-out-Syndrom (gesund.bund.de)",
+    "url": "https://gesund.bund.de/burn-out-syndrom"
+   },
+   {
+    "titel": "Burn-out an occupational phenomenon (WHO)",
+    "url": "https://www.who.int/standards/classifications/frequently-asked-questions/burn-out-an-occupational-phenomenon"
+   },
+   {
+    "titel": "Mentale Erholung von der Arbeit: Abschalten lernen (BAuA)",
+    "url": "https://www.baua.de/DE/Angebote/Publikationen/Praxis/A112.pdf?__blob=publicationFile&v=14"
+   }
+  ]
+ },
+ {
+  "id": "alkoholabhaengigkeit",
+  "name": "Alkoholabhängigkeit",
+  "fachname": "Alkoholabhängigkeit / Alkoholgebrauchsstörung",
+  "region": "Psyche",
+  "ort": "Gehirn, Leber und ganzer Körper",
+  "art": "Sonstiges",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Du spürst ein starkes Verlangen nach Alkohol und trinkst oft mehr oder länger, als du wolltest. Ohne Alkohol kommen vielleicht Zittern, Schwitzen oder Unruhe.",
+  "was_passiert": "Alkohol wirkt auf das Belohnungssystem im Gehirn. Mit der Zeit gewöhnt sich der Körper daran und braucht mehr. Fehlt der Alkohol dann, reagiert er mit Entzug. Eine Abhängigkeit ist eine Krankheit, keine Charakterschwäche, und es gibt gute Hilfe.",
+  "ursachen": [
+   {
+    "text": "Regelmäßiges Trinken: Das Gehirn reagiert immer stärker auf Alkoholreize",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Das Umfeld, zum Beispiel Trinkgewohnheiten in Familie und Freundeskreis",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Seelische Belastungen, Einsamkeit und Konflikte können das Trinken und Rückfälle begünstigen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Erbliche Veranlagung",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Der erste Schritt ist ein offenes Gespräch: in der Hausarztpraxis, bei einer Suchtberatungsstelle oder mit einem vertrauten Menschen. Beratungsstellen behandeln alles vertraulich.",
+   "Wichtig: Bei körperlicher Abhängigkeit nicht plötzlich allein aufhören. Ein Entzug ohne ärztliche Begleitung kann Krampfanfälle auslösen und lebensgefährlich werden.",
+   "Sucht- und Drogen-Hotline: 01806 313031, täglich 8 bis 24 Uhr, 20 Cent pro Anruf. Auch Angehörige können anrufen.",
+   "Selbsthilfegruppen helfen vielen, dauerhaft ohne Alkohol zu leben. Beratungsstellen in deiner Nähe findest du im Suchthilfeverzeichnis der Deutschen Hauptstelle für Suchtfragen (dhs.de).",
+   "Ein Rückfall ist kein Scheitern. Er kommt oft vor. Hol dir schnell wieder Unterstützung.",
+   "Für Angehörige: Du bist nicht schuld und kannst die Abhängigkeit nicht allein lösen. Hol dir auch für dich Hilfe."
+  ],
+  "mythos": "„Wer abhängig ist, dem fehlt nur der Wille.“ Falsch. Abhängigkeit verändert Körper und Gehirn. Mit Behandlung und Unterstützung schaffen viele den Weg heraus.",
+  "behandlung": "Am Anfang steht oft ein begleiteter Entzug, bei Bedarf mit Medikamenten und im Krankenhaus. Gute Angebote (qualifizierte Entzugsbehandlung) verbinden ihn mit Gesprächen und Vorbereitung auf die Zeit danach. Danach folgen Entwöhnung (eine längere Therapie), Psychotherapie und Nachsorge.",
+  "arzt": [
+   "Sofort 112 bei Krampfanfall, Verwirrtheit, Halluzinationen (Dinge sehen oder hören, die nicht da sind) oder starkem Fieber beim Entzug.",
+   "Sofort 112, wenn jemand nach viel Alkohol nicht ansprechbar ist oder schlecht atmet. Bei normaler Atmung in die stabile Seitenlage bringen und dabeibleiben.",
+   "Sofort 112 bei blutigem Erbrechen oder schwarzem Stuhl.",
+   "Sofort 112 bei akuter Suizidgefahr. TelefonSeelsorge rund um die Uhr: 0800 1110111, 0800 1110222 oder 116 123.",
+   "In die Praxis, bevor du aufhörst, wenn du täglich trinkst oder morgens zitterst.",
+   "In die Praxis oder Beratung, wenn du heimlich trinkst, die Kontrolle verlierst oder andere sich Sorgen machen."
+  ],
+  "vorbeugen": [
+   "Am besten keinen Alkohol trinken. So lautet die Empfehlung der Deutschen Gesellschaft für Ernährung (DGE) und der Deutschen Hauptstelle für Suchtfragen. Eine sichere Menge gibt es nicht.",
+   "Wer trotzdem trinkt: vor allem große Mengen vermeiden.",
+   "In der Schwangerschaft, in der Stillzeit sowie als Kind oder Jugendlicher gar keinen Alkohol.",
+   "Früh Beratung suchen, wenn Alkohol gegen Stress, Angst oder Schlafprobleme helfen soll."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Alkohol (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/alkohol.html"
+   },
+   {
+    "titel": "Alkoholentzug (Alkohol? Kenn dein Limit., BIÖG)",
+    "url": "https://www.kenn-dein-limit.de/alkoholkonsum/alkoholismus/alkoholentzug/"
+   },
+   {
+    "titel": "Sucht & Drogen Hotline (BIÖG)",
+    "url": "https://www.sucht-und-drogen-hotline.de/"
+   },
+   {
+    "titel": "FAQ Alkohol (DGE)",
+    "url": "https://www.dge.de/gesunde-ernaehrung/faq/alkohol/"
+   }
+  ]
+ },
+ {
+  "id": "wechseljahre",
+  "name": "Wechseljahresbeschwerden",
+  "fachname": "Klimakterisches Syndrom / Peri- und Postmenopause",
+  "region": "Hormone",
+  "ort": "Ganzer Körper",
+  "art": "Sonstiges",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Typisch sind plötzliche Hitzewellen und Schweißausbrüche, oft auch nachts. Dazu können schlechter Schlaf und eine trockene Scheide kommen. Manche merken fast nichts, andere leiden stark.",
+  "was_passiert": "Meist zwischen Mitte 40 und Mitte 50 bilden die Eierstöcke nach und nach weniger Hormone. Die Blutungen werden unregelmäßig und bleiben schließlich aus. Die letzte Blutung heißt Menopause. Sie steht erst fest, wenn ein ganzes Jahr keine Blutung mehr kam. Die Wechseljahre sind keine Krankheit, die Beschwerden können aber behandelt werden.",
+  "ursachen": [
+   {
+    "text": "Natürliche Umstellung der Hormone, vor allem weniger Östrogen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Entfernung der Eierstöcke oder manche Krebsbehandlungen können die Wechseljahre plötzlich auslösen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Rauchen kann den Beginn vorverlegen",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Kleidung in Schichten und ein kühles Schlafzimmer finden viele angenehm. Ob das die Hitzewallungen seltener macht, ist nicht gut belegt.",
+   "Eine kognitive Verhaltenstherapie, die auf die Wechseljahre zugeschnitten ist, kann helfen, besser mit Hitzewallungen und schlechtem Schlaf umzugehen.",
+   "Bei Übergewicht kann Abnehmen Hitzewallungen möglicherweise lindern.",
+   "Bei trockener Scheide: Gleitmittel beim Sex. Reicht das nicht, gibt es ärztlich verordnete Cremes oder Zäpfchen mit Östriol, einem schwachen Östrogen.",
+   "Verhütung nicht zu früh weglassen: Bis ein Jahr ohne Blutung vergangen ist, kann eine Schwangerschaft möglich sein."
+  ],
+  "mythos": "„Hormone sind immer gefährlich“ und „Hormone sind für alle gut“: Beides ist zu einfach. Eine Hormontherapie wirkt am besten gegen Hitzewallungen, hat aber Risiken. Es kommt auf deine Beschwerden, dein Alter und deine Vorerkrankungen an.",
+  "behandlung": "Viele brauchen keine Behandlung. Bei starken Beschwerden kann eine Hormontherapie Hitzewallungen deutlich lindern. Sie kann aber das Risiko für Blutgerinnsel und je nach Art und Dauer auch für Brustkrebs erhöhen. Nutzen und Risiken bespricht man vorher ausführlich. Es gibt auch Medikamente ohne Hormone.",
+  "arzt": [
+   "Sofort 112 bei plötzlicher Atemnot, Brustschmerz, Lähmung oder Sprachstörung, besonders wenn du Hormone nimmst.",
+   "Am selben Tag ärztlich abklären: ein Bein ist geschwollen und schmerzt. Das kann eine Thrombose sein, also ein Blutgerinnsel.",
+   "Jede Blutung nach der Menopause abklären lassen, auch eine leichte. Meist ist die Ursache harmlos, es kann aber Krebs der Gebärmutterschleimhaut dahinterstecken.",
+   "In die Praxis bei sehr starken oder sehr häufigen Blutungen.",
+   "In die Praxis, wenn die Beschwerden schon vor dem 40. Geburtstag beginnen.",
+   "In die Praxis, wenn Schlaf, Stimmung oder Alltag stark leiden."
+  ],
+  "vorbeugen": [
+   "Die Wechseljahre selbst lassen sich nicht verhindern, sie gehören zum Leben.",
+   "Nicht rauchen: Rauchen kann die Wechseljahre früher beginnen lassen.",
+   "Das Risiko für Knochenbrüche steigt nach den Wechseljahren. Bewegung und genug Calcium im Essen sind gut für die Knochen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Wechseljahrsbeschwerden (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/wechseljahrsbeschwerden.html"
+   },
+   {
+    "titel": "Hormontherapie gegen Wechseljahrsbeschwerden (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/hormontherapie-gegen-wechseljahrsbeschwerden.html"
+   },
+   {
+    "titel": "S3-Leitlinie Peri- und Postmenopause, Stand 2026 (AWMF)",
+    "url": "https://register.awmf.org/assets/guidelines/015-062l_S3_KF_Peri-und-Postmenopause-Diagnostik-Interventionen_2026-06.pdf"
+   },
+   {
+    "titel": "Gebärmutterkrebs: Symptome (Krebsinformationsdienst)",
+    "url": "https://www.krebsinformationsdienst.de/gebaermutterkoerperkrebs/symptome"
+   }
+  ]
+ },
+ {
+  "id": "pcos",
+  "name": "PCOS (neuer Name: PMOS)",
+  "fachname": "Polyzystisches Ovarialsyndrom, seit 2026 auch: Polyendokrines metabolisches Ovarialsyndrom",
+  "region": "Hormone",
+  "ort": "Eierstöcke, Haut und Stoffwechsel",
+  "art": "Sonstiges",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Die Periode kommt unregelmäßig, selten oder gar nicht. Manche haben auch Akne, mehr Haare im Gesicht oder am Körper oder dünneres Kopfhaar. Schmerzen stehen meist nicht im Vordergrund.",
+  "was_passiert": "Der Körper bildet mehr männliche Hormone, als für den Zyklus günstig ist, und der Eisprung bleibt oft aus. Bei vielen wirkt außerdem Insulin schlechter, das Hormon für den Blutzucker. An den Eierstöcken sieht man oft viele kleine Eibläschen, keine echten Zysten. Auch deshalb gibt es seit 2026 den neuen Namen PMOS. Etwa jede zehnte Frau im gebärfähigen Alter ist betroffen.",
+  "ursachen": [
+   {
+    "text": "Die genaue Ursache ist nicht geklärt",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Erbliche Veranlagung: PCOS kommt in manchen Familien häufiger vor",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Schlechtere Wirkung von Insulin verstärkt die Beschwerden, auch bei normalem Gewicht möglich",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Starkes Übergewicht kann die Beschwerden verstärken. Es ist aber nicht die einzige Ursache",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Regelmäßige Bewegung, Ausdauer und Kraft, kann Hormone, Stoffwechsel und Stimmung günstig beeinflussen.",
+   "Bei Übergewicht kann schon eine Abnahme von 3 bis 5 % des Gewichts den Zyklus verbessern. Das geht in kleinen Schritten und gern mit Beratung.",
+   "Eine ausgewogene Ernährung reicht. Eine spezielle „PCOS-Diät“ brauchst du nicht.",
+   "Achte auch auf die Seele: Depressionen und Ängste sind bei PCOS häufiger. Sprich es an, wenn es dir nicht gut geht.",
+   "Verhütung nicht vergessen, wenn du nicht schwanger werden willst. Ein Eisprung ist trotz seltener Blutung möglich."
+  ],
+  "mythos": "„Mit PCOS kann man keine Kinder bekommen.“ Das stimmt so nicht. Es kann länger dauern, aber eine Schwangerschaft ist möglich, bei Bedarf mit Medikamenten, die den Eisprung auslösen.",
+  "behandlung": "Behandelt wird nach Beschwerden und Lebensplan. Grundlage sind Bewegung und Ernährung. Hormonelle Verhütungsmittel können den Zyklus regeln und Akne lindern. Bei Kinderwunsch gibt es Medikamente, die den Eisprung auslösen. Der Zuckerstoffwechsel wird regelmäßig geprüft.",
+  "arzt": [
+   "In die gynäkologische Praxis, wenn die Periode sehr unregelmäßig kommt oder länger als drei Monate ausbleibt.",
+   "In die Praxis bei deutlich mehr Körperhaaren, starker Akne oder Haarausfall. Schnell abklären lassen, wenn das plötzlich beginnt oder die Stimme tiefer wird.",
+   "In die Praxis bei unerfülltem Kinderwunsch.",
+   "In die Praxis bei starkem Durst, häufigem Wasserlassen und Müdigkeit. Das können Zeichen für Diabetes sein.",
+   "In der Schwangerschaft früh sagen, dass du PCOS hast, damit der Blutzucker rechtzeitig geprüft wird.",
+   "Sofort 112 bei plötzlichen, sehr starken Unterbauchschmerzen mit Kreislaufproblemen oder Ohnmacht."
+  ],
+  "vorbeugen": [
+   "PCOS selbst lässt sich nach heutigem Wissen nicht sicher verhindern.",
+   "Folgen wie Typ-2-Diabetes lässt sich entgegenwirken: mit Bewegung, ausgewogenem Essen und Kontrollen, je nach Risiko alle ein bis drei Jahre."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Polyzystisches Ovarialsyndrom (gesund.bund.de)",
+    "url": "https://gesund.bund.de/polyzystisches-ovarialsyndrom"
+   },
+   {
+    "titel": "Patientinnen-Leitlinie PMOS (ehemals PCOS), Stand 2026 (AWMF)",
+    "url": "https://register.awmf.org/assets/guidelines/089-004p1_S2k_Diagnostik-Therapie-Polyendokrinen-Metabolischen-Ovarialsyndrom-PMOS-PCOS_2026-06.pdf"
+   },
+   {
+    "titel": "S2k-Leitlinie PCOS, Stand 2025 (AWMF)",
+    "url": "https://register.awmf.org/assets/guidelines/089-004l_S2k_Diagnostik-Therapie-polyzystisches-Ovarsyndrom-PCOS_2025-08.pdf"
+   },
+   {
+    "titel": "Aus PCOS wird PMOS (Deutsche Diabetes Gesellschaft)",
+    "url": "https://www.ddg.info/presse/2026/aus-pcos-wird-pmos-warum-zyklusstoerungen-auch-ein-stoffwechselrisiko-anzeigen-koennen"
+   }
+  ]
+ },
+ {
+  "id": "prostatavergroesserung",
+  "name": "Gutartige Prostatavergrößerung",
+  "fachname": "Benigne Prostatahyperplasie (BPH) / Benignes Prostatasyndrom",
+  "region": "Prostata",
+  "ort": "Unter der Blase, rund um die Harnröhre",
+  "art": "Organ",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Du musst öfter und dringender Wasser lassen, auch nachts. Der Strahl ist schwach, es dauert, bis er kommt, es tröpfelt nach, und die Blase fühlt sich nicht leer an.",
+  "was_passiert": "Die Prostata ist eine Drüse, die die Harnröhre umschließt. Im Alter wächst sie bei vielen Männern. Dann kann sie auf Harnröhre und Blase drücken. Das ist kein Krebs. Zwischen 50 und 59 Jahren haben etwa 20 bis 45 von 100 Männern Beschwerden, über 70 bis zu 70 von 100.",
+  "ursachen": [
+   {
+    "text": "Höheres Alter",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Hormone wie Testosteron und seine Abbauform Dihydrotestosteron. Die genaue Ursache ist nicht bekannt",
+    "sicherheit": "vermutet"
+   },
+   {
+    "text": "Wenig Bewegung wird als Risiko diskutiert. Die Studien sind nicht einheitlich",
+    "sicherheit": "vermutet"
+   }
+  ],
+  "selbst_tun": [
+   "Bei leichten Beschwerden kann Abwarten mit einer Kontrolle etwa einmal im Jahr reichen.",
+   "Abends weniger trinken, aber über den Tag genug. Kaffee und Alkohol am Abend können den Harndrang verstärken.",
+   "Zeit lassen auf der Toilette und nach einer kurzen Pause noch einmal versuchen.",
+   "Vorsicht bei Erkältungsmitteln und manchen Mitteln gegen Allergien: Einige erschweren das Wasserlassen. Frag in der Apotheke nach.",
+   "Pflanzliche Mittel wie Sägepalme: Die meisten sind schlecht untersucht oder zeigten keine Wirkung. Fachleute empfehlen sie nicht generell."
+  ],
+  "mythos": "„Eine vergrößerte Prostata wird irgendwann zu Krebs.“ Eine gutartige Vergrößerung ist kein Krebs und auch keine Vorstufe. Beides kann aber gleichzeitig vorkommen, deshalb lohnt sich die Abklärung.",
+  "behandlung": "Medikamente können die Muskeln an Prostata und Blase entspannen oder die Prostata über Monate verkleinern. Reicht das nicht oder gibt es Komplikationen, kommt ein Eingriff infrage.",
+  "arzt": [
+   "Sofort in die Notaufnahme oder 112, wenn du trotz starkem Drang gar kein Wasser mehr lassen kannst. Das ist ein Notfall, die Blase muss schnell entlastet werden.",
+   "Am selben Tag ärztlich abklären: Fieber oder Schüttelfrost zusammen mit Beschwerden beim Wasserlassen.",
+   "In die Praxis bei Blut im Urin, auch wenn es nicht wehtut.",
+   "In die Praxis bei wiederholten Harnwegsinfekten oder ungewolltem Harnverlust.",
+   "In die Praxis, wenn dich Harndrang, schwacher Strahl oder nächtliches Aufstehen stören."
+  ],
+  "vorbeugen": [
+   "Sicher verhindern lässt sich eine Vergrößerung nicht. Alter und Hormone spielen die größte Rolle.",
+   "Männer, die sich viel bewegen, hatten in mehreren Studien seltener Beschwerden. Andere Studien fanden keinen Zusammenhang. Bewegung lohnt sich ohnehin."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Gutartige Prostatavergrößerung (gesundheitsinformation.de, IQWiG)",
+    "url": "https://www.gesundheitsinformation.de/gutartige-prostatavergroesserung.html"
+   },
+   {
+    "titel": "Gutartige Prostatavergrößerung (gesund.bund.de)",
+    "url": "https://gesund.bund.de/prostatahyperplasie-gutartig"
+   },
+   {
+    "titel": "Benigne Prostatahyperplasie (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/gesundheitsprobleme-von-m%C3%A4nnern/gutartige-erkrankungen-der-prostata/benigne-prostatahyperplasie"
+   },
+   {
+    "titel": "Exercise and Physical Activity as Modifiable Risk Factors for BPH (PubMed)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42479233/"
+   }
+  ]
+ },
+ {
+  "id": "erektionsstoerung",
+  "name": "Erektionsstörung",
+  "fachname": "Erektile Dysfunktion",
+  "region": "Penis",
+  "ort": "Schwellkörper im Penis",
+  "art": "Gefäß",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Der Penis wird über längere Zeit nicht steif genug oder bleibt es nicht lange genug für den Sex. Gelegentlich passiert das fast jedem und ist normal.",
+  "was_passiert": "Für eine Erektion muss viel Blut in die Schwellkörper fließen und dort bleiben. Dafür arbeiten Gefäße, Nerven, Hormone und Psyche zusammen. Oft sind die Blutgefäße verengt. Weil die Arterien im Penis dünner sind als die am Herzen, fällt das dort manchmal Jahre früher auf.",
+  "ursachen": [
+   {
+    "text": "Verengte oder kranke Blutgefäße (Arteriosklerose), Bluthochdruck und hohe Blutfette",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Diabetes",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Rauchen, viel Alkohol und starkes Übergewicht",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Nervenschäden, zum Beispiel nach einer Operation an der Prostata",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Nebenwirkung von Medikamenten, zum Beispiel mancher Mittel gegen Bluthochdruck oder Depressionen",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Stress, Leistungsdruck, Depression oder Konflikte in der Partnerschaft",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Zu wenig Testosteron",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Sprich es ärztlich an. Das Thema ist in der Praxis Alltag, und die meisten Ursachen sind behandelbar.",
+   "Mit dem Rauchen aufzuhören kann die Erektion verbessern.",
+   "Regelmäßiges Ausdauertraining, weniger Alkohol und bei Übergewicht Abnehmen können helfen. Das ist auch gut für Herz und Gefäße.",
+   "Rede mit deiner Partnerin oder deinem Partner darüber. Das kann Druck herausnehmen.",
+   "Medikamente nicht selbst absetzen. Frag nach, ob eines der Auslöser sein kann.",
+   "Keine Potenzmittel aus unsicheren Quellen im Internet. Zusammen mit Nitraten (Herzmittel wie Nitrospray) oder „Poppers“ kann der Blutdruck lebensgefährlich abfallen."
+  ],
+  "mythos": "„Das ist immer nur Kopfsache.“ Nein. Häufig steckt etwas Körperliches dahinter, vor allem an den Blutgefäßen. Körper und Psyche können auch zusammenwirken.",
+  "behandlung": "Zuerst werden Ursachen wie Diabetes, Bluthochdruck oder Gefäßkrankheiten gesucht und behandelt. Oft helfen Tabletten, die die Durchblutung im Penis verbessern (PDE-5-Hemmer). Daneben gibt es Vakuumpumpen, örtliche Mittel und Sexualtherapie oder Psychotherapie.",
+  "arzt": [
+   "Sofort 112 bei Brustschmerz oder Atemnot. Sag unbedingt, wenn du ein Potenzmittel genommen hast, auch wenn es bis zu drei Tage her ist.",
+   "Sofort in die Notaufnahme, wenn eine schmerzhafte Erektion ohne sexuelle Erregung zwei Stunden oder länger anhält. Sonst können bleibende Schäden entstehen.",
+   "In die Praxis, wenn die Beschwerden über Wochen bis Monate anhalten. Lass dabei auch Herz, Blutdruck, Blutzucker und Blutfette prüfen, denn eine Erektionsstörung kann ein früher Hinweis auf Gefäßkrankheiten sein.",
+   "Bald in die Praxis, wenn du beim Gehen oder Treppensteigen Schmerzen in Brust oder Beinen bekommst.",
+   "In die Praxis nach einer Verletzung oder wenn der Penis neu gekrümmt ist oder schmerzt."
+  ],
+  "vorbeugen": [
+   "Alles, was die Gefäße schützt, ist auch hier günstig: nicht rauchen, viel bewegen, wenig oder kein Alkohol, gesundes Gewicht.",
+   "Bluthochdruck, Diabetes und hohe Blutfette früh erkennen und gut behandeln lassen."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Erektionsstörung (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/gesundheitsprobleme-von-m%C3%A4nnern/sexualfunktion-und-sexuelle-funktionsst%C3%B6rungen-bei-m%C3%A4nnern/erektionsst%C3%B6rung-erektile-dysfunktion-ed"
+   },
+   {
+    "titel": "Erektionsstörungen: Ursachen, Diagnose und Behandlung (Urologische Stiftung Gesundheit)",
+    "url": "https://urologische-stiftung-gesundheit.de/ratgeber/erektionsstoerungen/"
+   },
+   {
+    "titel": "Schaden Potenzmittel dem Herzen? (Deutsche Herzstiftung)",
+    "url": "https://herzstiftung.de/herz-sprechstunde/alle-fragen/herzinfarkt-potenzmittel"
+   },
+   {
+    "titel": "Priapismus (Urologische Stiftung Gesundheit)",
+    "url": "https://urologische-stiftung-gesundheit.de/ratgeber/priapismus/"
+   }
+  ]
+ },
+ {
+  "id": "blasenschwaeche",
+  "name": "Blasenschwäche",
+  "fachname": "Harninkontinenz",
+  "region": "Blase",
+  "ort": "Blase, Schließmuskel und Beckenboden",
+  "art": "Organ",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Du verlierst ungewollt Urin. Bei manchen passiert es beim Husten, Niesen oder Heben, bei anderen kommt plötzlich so starker Harndrang, dass die Toilette zu weit weg ist.",
+  "was_passiert": "Es gibt zwei Hauptformen. Bei der Belastungsinkontinenz halten Beckenboden oder Schließmuskel dem Druck im Bauch nicht stand. Bei der überaktiven Blase zieht sich der Blasenmuskel zusammen, obwohl die Blase noch nicht voll ist. Oft kommt beides zusammen. Männer und Frauen jeden Alters können betroffen sein.",
+  "ursachen": [
+   {
+    "text": "Geschwächter Beckenboden, zum Beispiel nach Schwangerschaft und Geburt",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Starkes Übergewicht",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Höheres Alter",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Krankheiten wie Diabetes oder Parkinson und Nervenschäden",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Prostatavergrößerung oder eine Operation an der Prostata",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Harnwegsinfekte und manche Medikamente können vorübergehend Harnverlust auslösen",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Beckenbodentraining, am besten zuerst mit physiotherapeutischer Anleitung. Es braucht meist 6 bis 12 Wochen und mehrere Übungseinheiten pro Woche.",
+   "Blasentraining bei starkem Harndrang: Die Abstände zwischen den Toilettengängen werden langsam länger.",
+   "Nicht ständig „vorsichtshalber“ gehen. Das kann eine überaktive Blase verschlimmern.",
+   "Genug trinken. Sehr konzentrierter Urin reizt die Blase. Vor dem Schlafen weniger trinken.",
+   "Probiere aus, ob weniger Kaffee und Alkohol helfen. Beides kann die Blase reizen.",
+   "Bei Übergewicht kann Abnehmen den Harnverlust verringern. Das zeigen große Studien.",
+   "Ein paar Tage aufschreiben, wann du trinkst, zur Toilette gehst und Urin verlierst. Das hilft bei der Diagnose."
+  ],
+  "mythos": "„Da kann man nichts machen, das gehört zum Alter.“ Doch, man kann oft viel tun. Bei den meisten Formen helfen Training, Medikamente oder andere Behandlungen.",
+  "behandlung": "Am Anfang stehen Beckenbodentraining und Blasentraining. Bei überaktiver Blase können Medikamente die Blase beruhigen. Reicht das nicht, gibt es Hilfsmittel wie Pessare (Stützen für die Scheide) und verschiedene Eingriffe.",
+  "arzt": [
+   "Sofort 112 oder Notaufnahme, wenn Harnverlust plötzlich zusammen mit Taubheit an Genitalien, After oder Innenseite der Oberschenkel oder mit Schwäche in den Beinen auftritt. Dann können Nerven im Rücken eingeklemmt sein.",
+   "Sofort in die Notaufnahme, wenn du trotz starkem Drang gar kein Wasser lassen kannst.",
+   "Am selben Tag ärztlich abklären: Fieber, Schüttelfrost oder Flankenschmerz.",
+   "In die Praxis bei Blut im Urin oder Brennen beim Wasserlassen.",
+   "In die Praxis, wenn du deshalb weniger trinkst, Wege planst oder dich zurückziehst. Du musst dich dafür nicht schämen."
+  ],
+  "vorbeugen": [
+   "Beckenbodentraining in der Schwangerschaft und nach der Geburt kann Harnverlust vorbeugen.",
+   "Ein gesundes Gewicht entlastet den Beckenboden.",
+   "Verstopfung vermeiden, zum Beispiel mit ballaststoffreichem Essen. Starkes Pressen belastet den Beckenboden."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Inkontinenz und Blasenschwäche (gesund.bund.de)",
+    "url": "https://gesund.bund.de/inkontinenz-und-blasenschwaeche"
+   },
+   {
+    "titel": "Harninkontinenz bei Erwachsenen (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/nieren-und-harnwegserkrankungen/beschwerden-beim-wasserlassen/harninkontinenz-bei-erwachsenen"
+   },
+   {
+    "titel": "Wie funktioniert ein Blasentraining? (gesundheitsinformation.de)",
+    "url": "https://www.gesundheitsinformation.de/wie-funktioniert-ein-blasentraining.html"
+   },
+   {
+    "titel": "S2k-Leitlinie Harninkontinenz der Frau (AWMF)",
+    "url": "https://register.awmf.org/assets/guidelines/015-091l_S2k_Harninkontinenz-der-Frau_2022-03.pdf"
+   }
+  ]
+ },
+ {
+  "id": "ohnmacht",
+  "name": "Ohnmacht",
+  "fachname": "Synkope",
+  "region": "Kreislauf",
+  "ort": "Kreislauf und Gehirn",
+  "art": "Gefäß",
+  "haeufigkeit": "häufig",
+  "gefuehl": "Oft kündigt sie sich an: Dir wird schwindelig, übel, warm oder kalt, du schwitzt und wirst blass, dann wird es schwarz vor Augen. Nach kurzer Zeit bist du wieder wach.",
+  "was_passiert": "Das Gehirn bekommt für einen Moment zu wenig Blut. Meist fällt der Blutdruck plötzlich ab, oder das Herz schlägt kurz langsamer. Im Liegen fließt wieder mehr Blut zum Kopf, und man kommt schnell zu sich. Häufig ist das harmlos, manchmal steckt aber das Herz dahinter.",
+  "ursachen": [
+   {
+    "text": "Reaktion des Nervensystems auf Schmerz, Schreck, Blutsehen oder langes Stehen (vasovagale Synkope)",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Schnelles Aufstehen: Das Blut sackt in die Beine",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Starkes Husten oder Pressen auf der Toilette",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Medikamente, die den Blutdruck senken",
+    "sicherheit": "gesichert"
+   },
+   {
+    "text": "Herzkrankheiten, zum Beispiel Rhythmusstörungen oder eine verengte Herzklappe",
+    "sicherheit": "gesichert"
+   }
+  ],
+  "selbst_tun": [
+   "Wenn du die Vorzeichen merkst: sofort hinsetzen oder besser hinlegen, Beine hoch.",
+   "Danach oder wenn Hinlegen nicht geht: Beine überkreuzen und Bein-, Po- und Bauchmuskeln fest anspannen. Das hebt den Blutdruck. In einer Studie mit 223 Menschen, die öfter ohnmächtig wurden, sank das Risiko damit um etwa 40 %.",
+   "Ist jemand ohnmächtig: ansprechen und Atmung prüfen. Atmet die Person normal, flach hinlegen und die Beine hochlagern. Wacht sie nicht gleich auf: 112 rufen, stabile Seitenlage und die Atmung weiter prüfen.",
+   "Atmet die Person nicht normal: 112 rufen und sofort mit der Herzdruckmassage beginnen.",
+   "Danach langsam aufstehen: erst sitzen, dann stehen."
+  ],
+  "mythos": "„Wer ohnmächtig wird, dem gibt man am besten gleich etwas zu trinken.“ Lieber nicht. Wer nicht ganz wach ist, kann sich verschlucken. Erst flach lagern und warten, bis die Person wieder klar ist.",
+  "behandlung": "Man fragt genau nach dem Ablauf, misst den Blutdruck im Liegen und Stehen und schreibt ein EKG (Aufzeichnung der Herzströme). Die Behandlung richtet sich nach der Ursache. Bei der einfachen Kreislauf-Ohnmacht reichen oft Tipps zum Verhalten.",
+  "arzt": [
+   "Sofort 112, wenn die Person nicht gleich wieder zu sich kommt oder nicht normal atmet.",
+   "Sofort 112 bei Brustschmerz, Atemnot oder Herzstolpern vor oder nach der Ohnmacht.",
+   "Sofort 112 bei Lähmung, Sprachstörung, plötzlichen sehr starken Kopfschmerzen oder einem Krampfanfall.",
+   "Sofort 112 bei Ohnmacht während körperlicher Anstrengung. Dahinter kann eine Herzkrankheit stecken.",
+   "Sofort 112 bei Ohnmacht mit starken Bauchschmerzen, starker Blutung oder schwerer Kopfverletzung. Das gilt besonders in der Schwangerschaft.",
+   "Am selben Tag ärztlich abklären: Ohnmacht ohne Vorwarnung, im Liegen, mehrmals in kurzer Zeit, bei bekannter Herzkrankheit oder wenn in der Familie jemand jung plötzlich gestorben ist.",
+   "Auch eine einzelne kurze Ohnmacht sollte ärztlich besprochen werden. Bis zur Klärung nicht Auto fahren."
+  ],
+  "vorbeugen": [
+   "Bekannte Auslöser meiden, zum Beispiel langes Stehen in Hitze. Beim Blutabnehmen vorher Bescheid sagen und hinlegen.",
+   "Langsam aufstehen und vorher die Beine bewegen.",
+   "Genug trinken, besonders bei Hitze. Bei Herz- oder Nierenkrankheiten die Menge ärztlich absprechen.",
+   "Das Überkreuzen und Anspannen der Beine üben, damit es bei den ersten Vorzeichen klappt."
+  ],
+  "notfall": false,
+  "quellen": [
+   {
+    "titel": "Ohnmacht (MSD Manual, Ausgabe für Patienten)",
+    "url": "https://www.msdmanuals.com/de/heim/herz-und-gef%C3%A4%C3%9Fkrankheiten/symptome-von-erkrankungen-des-herzens-und-der-blutgef%C3%A4%C3%9Fe/ohnmacht"
+   },
+   {
+    "titel": "Checkliste plötzliche Ohnmacht (Deutsche Herzstiftung)",
+    "url": "https://herzstiftung.de/system/files/2023-05/synkopen_fragebogen.pdf"
+   },
+   {
+    "titel": "Bewusstlosigkeit überprüfen (DRK)",
+    "url": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/bewusstlosigkeit/"
+   },
+   {
+    "titel": "Mit Training lassen sich vasovagale Synkopen häufig verhindern (Ärzte Zeitung)",
+    "url": "https://www.aerztezeitung.de/Medizin/Mit-Training-lassen-sich-vasovagale-Synkopen-haeufig-verhindern-383887.html"
+   }
+  ]
+ }
+]

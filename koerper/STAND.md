@@ -3,13 +3,17 @@ Zuletzt bearbeitet: 25.12.2026
 
 ## Fertig
 - 3D-Körper Mann und Frau mit 6 Schichten: Haut, Muskeln, Knochen, Organe, Adern, Nerven. Drehen, zoomen, antippen.
-- 399 Beschwerden und Krankheiten mit Ursachen, Selbsthilfe, Vorbeugung, Arzt-Hinweisen, Quellen. Jede außer Haut- und einigen Ganzkörper-Themen zeigt ihre Stelle in 3D.
+- 430 Beschwerden und Krankheiten mit Ursachen, Selbsthilfe, Vorbeugung, Arzt-Hinweisen, Quellen. Jede außer Haut- und einigen Ganzkörper-Themen zeigt ihre Stelle in 3D.
 - Haut-Ansicht: die Canva-Fotos von Mann und Frau (vorn, hinten) mit Schalter „Vorne / Hinten“; wischen dreht um, zwei Finger vergrößern, antippen führt zur Stelle.
 - Frau hat jetzt dieselbe feine Anatomie wie der Mann (Muskeln, Gesicht, Bänder, Nerven). Das alte Frauen-Modell war an Brust, Schulter und Rücken verzerrt und ist ersetzt (Hinweis von Tekin).
-- Lexikon mit 378 Teilen. Suche. 6 Rundgänge. Quiz mit 10 Fragen (16 Wissensfragen im Vorrat).
-- 5 animierte Lektionen mit je 7 Schritten: Adern (`film.js`), Nierensteine, Kalkschulter, Schnupfen, Arthrose im Knie (`filme.js`). Texte in `inhalte.js` (LEKTIONEN).
+- Lexikon mit 378 Teilen. Suche. 6 Rundgänge. Quiz mit 10 Fragen (28 Wissensfragen im Vorrat).
+- 14 animierte Lektionen mit je 7 Schritten: Adern (`film.js`), Nierensteine, Kalkschulter, Schnupfen, Arthrose im Knie (`filme.js`), Bandscheibe, Bluthochdruck, Kopfschmerz, Achillessehne, Diabetes, Schlaganfall, Schlaf, Impfung, Wundheilung (`filme2.js`). Texte in `inhalte.js` (LEKTIONEN).
 - Für die Webseite vorbereitet: Schrift liegt in der App (kein Google), `sw.js` (startet auch ohne Netz, getestet), `werkzeug/webseite-packen.sh <Ziel>` stellt alle Dateien samt CNAME zusammen.
 - Hell, Dunkel, Auto. Getestet in 390, 700, 1100 und 1280 px Breite (Chromium); alle 777 Text-Seiten ohne Fehler.
+
+- NEU 25.12.: Erste Hilfe (14 Anleitungen, `daten/erste-hilfe.json`, Takt 110/min mit Ton bei der Wiederbelebung), Gesund bleiben (15 Themen, `daten/gesund-*.json`), 16 Übungen mit bewegter Figur (`daten/uebungen.json`, `uebungen.js`), 31 weitere Krankheiten samt Bereich Psyche, Frau/Mann, Krebs, Augen.
+- Seiten dazu in `app.js`: HILFE, GESUND, UEBUNGEN, UEBUNG. Verknüpfung Krankheit → Erste Hilfe/Übung/Thema: `DAZU`.
+- Geprüft in 320, 390, 700 und 1280 px: alle neuen Seiten und die 9 neuen Lektionen ohne Fehler. Ton des Takts nicht angehört.
 
 ## Entschieden (mit Grund)
 - Die App beginnt immer mit der Frau, auch wenn zuletzt der Mann gewählt war (Wunsch von Tekin).
@@ -21,9 +25,10 @@ Zuletzt bearbeitet: 25.12.2026
 
 ## Offen / als Nächstes
 1. Webseite ist ONLINE und geprüft: https://mensch.kompassapps.de (Repo `BayTek1982/mensch`, main). Neue Fassung: `CACHE` in `sw.js` hochzählen, `werkzeug/webseite-packen.sh` in den Repo-Ordner, committen, pushen; dauert ein paar Minuten.
-2. Nächste Lektionen vorschlagen (z. B. Rücken, Achillessehne, Kopfschmerz, Bluthochdruck, Magen).
-3. Vor dem App Store: ärztliche Prüfung der Texte; Lizenz CC BY-SA des 3D-Modells (Mann und Frau) und App-Store-Bedingungen klären; Datenschutzseite.
-4. Shorts und Stimme (nur am PC).
+2. Weitere Lektionen vorschlagen (z. B. Magen, Lunge und Rauchen, Allergie, Zyklus). Weitere Übungen.
+3. Erste-Hilfe-Zahlen und die 7 Giftnotruf-Nummern an den Originalseiten prüfen (DRK, GRC, BVL waren hier gesperrt). Mammografie ab 45: laut Suchauszug ab 1.8.2027.
+4. Vor dem App Store: ärztliche Prüfung der Texte; Lizenz CC BY-SA des 3D-Modells (Mann und Frau) und App-Store-Bedingungen klären; Datenschutzseite.
+5. Shorts und Stimme (nur am PC).
 
 ## Bekannte Grenzen
 - Texte mit KI aus Suchauszügen, nicht aus ganzen Quellseiten. Warnzeichen und Häufigkeit teils allgemeines Fachwissen. Nicht ärztlich geprüft.
