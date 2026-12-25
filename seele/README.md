@@ -1,7 +1,7 @@
 # Kompass Seele
 
 Geführtes Erstgespräch zur seelischen Gesundheit: Fragebögen (PHQ-9, GAD-7, AUDIT-C), eigene Orientierungsfragen,
-freies Gespräch mit Claude und Vorab-Einschätzung. **Keine Diagnose, keine Therapie.**
+über 100 Fragen in der ausführlichen Fassung (Belastungen und seelische Grundbedürfnisse, nicht validiert), freies Gespräch mit Claude und Vorab-Einschätzung. **Keine Diagnose, keine Therapie.**
 
 - Eine Datei: `index.html`, ohne Build.
 - Das Gespräch mit Claude läuft nur als Claude-Artefakt (Fähigkeit `sample`). Woanders stellt die App sieben feste Fragen.
