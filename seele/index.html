@@ -212,7 +212,7 @@ const zurueck=()=>h('button',{class:'t',onclick:()=>lauf(-1)},'Zurück');
 const WEB=!window.claude?.use; /* eigene Webseite: ohne Claude, mit festen Fragen */
 const V={
 start(){const alt=lies(loc,K+'-verlauf')||[],los=h('button',{class:'p',disabled:!S.ok,onclick:()=>geh('thema')},'Gespräch beginnen');
- return[h('img',{class:'bild',src:'bild.jpg',width:1600,height:900,alt:'Eine Bank unter einem Baum an einem stillen See im Morgenlicht'}),h('h1',{tabindex:-1},'Ein erstes Gespräch, ganz in Ruhe'),
+ return[h('img',{class:'bild',src:'bild.jpg',width:1600,height:900,alt:'Eleganter Therapieraum mit Lederliege, blauem Sessel und Bücherwand im warmen Licht'}),h('h1',{tabindex:-1},'Ein erstes Gespräch, ganz in Ruhe'),
  h('p',{},'Du beantwortest Fragen zu Stimmung, Angst und Alltag. '+(WEB?'Danach kannst du in eigenen Worten erzählen.':'Danach sprichst du frei mit Claude, ähnlich wie in einer ersten Therapiestunde.')+' Am Ende bekommst du eine Einschätzung und klare nächste Schritte. Du kannst jede Frage überspringen und jederzeit zurückgehen.'),
  h('p',{},h('b',{},'Das ist keine Diagnose und keine Therapie. '),WEB?'Die Auswertung folgt festen Regeln und ersetzt keine Fachperson.':'Hier antwortet eine KI. Sie kann sich irren und ersetzt keine Fachperson.'),
  h('p',{class:'mut kl'},(WEB?'Deine Antworten bleiben auf deinem Gerät. Sie werden nirgendwohin geschickt.':'Deine Antworten bleiben in diesem Browserfenster. Wenn du mit Claude sprichst oder die Auswertung erstellst, werden sie dafür an Claude geschickt.')+' Dauerhaft gespeichert wird hier nur, was du selbst auswählst.'),
