@@ -4,9 +4,8 @@ Zuletzt bearbeitet: 25.12.2026
 ## Fertig
 - 3D-Körper Mann und Frau mit 6 Schichten: Haut, Muskeln, Knochen, Organe, Adern, Nerven. Drehen, zoomen, antippen.
 - 399 Beschwerden und Krankheiten mit Ursachen, Selbsthilfe, Vorbeugung, Arzt-Hinweisen, Quellen. Jede außer Haut- und einigen Ganzkörper-Themen zeigt ihre Stelle in 3D.
-- Haut-Ansicht: Mann und Frau als drehbare 3D-Personen. Die Canva-Fotos (vorn, hinten; keine echten Personen) liegen auf einem 3D-Körper. Antippen über dieselben Punkte wie auf dem Foto. Ohne 3D erscheint das Foto.
+- Haut-Ansicht: die Canva-Fotos von Mann und Frau (vorn, hinten) mit Schalter „Vorne / Hinten“; wischen dreht um, zwei Finger vergrößern, antippen führt zur Stelle.
 - Frau hat jetzt dieselbe feine Anatomie wie der Mann (Muskeln, Gesicht, Bänder, Nerven). Das alte Frauen-Modell war an Brust, Schulter und Rücken verzerrt und ist ersetzt (Hinweis von Tekin).
-- Gesichter: Augenhöhlen geschlossen, Augen scharf nachgemalt (`werkzeug/augen-malen.py`). Brust und Bauch des Mannes nach dem anatomischen Modell geformt (Hinweise von Tekin).
 - Lexikon mit 378 Teilen. Suche. 6 Rundgänge. Quiz mit 10 Fragen (16 Wissensfragen im Vorrat).
 - 5 animierte Lektionen mit je 7 Schritten: Adern (`film.js`), Nierensteine, Kalkschulter, Schnupfen, Arthrose im Knie (`filme.js`). Texte in `inhalte.js` (LEKTIONEN).
 - Für die Webseite vorbereitet: Schrift liegt in der App (kein Google), `sw.js` (startet auch ohne Netz, getestet), `werkzeug/webseite-packen.sh <Ziel>` stellt alle Dateien samt CNAME zusammen.
@@ -15,7 +14,7 @@ Zuletzt bearbeitet: 25.12.2026
 ## Entschieden (mit Grund)
 - Adresse mensch.kompassapps.de. Unter koerper.kompassapps.de (Repo `koerper`) liegt die ältere „Bayazit Körper-Schule“ mit 29 Lektionen. Sie bleibt, nicht überschreiben (Wunsch von Tekin).
 - Erst Webseite, App Store später (Wunsch von Tekin).
-- Außen Canva-Fotos auf 3D-Körper (Wunsch von Tekin: echt aussehen und drehbar), selbst gerechnet, ohne Credits. Innen fertige 3D-Modelle.
+- Außen nur Fotos, KEIN 3D: Tekin fand die 3D-Person erschreckend (25.12.). Nicht wieder einbauen. Reste (`person/`, `werkzeug/person-*`, `augen-malen.py`) sind außer `person-frau.glb` (durchsichtige Hülle der Frau) unbenutzt.
 - Canva sparsam nutzen: 4 Bilder erzeugt, 4-mal Hintergrund entfernt. Verbrauch steht nur in Canva unter Einstellungen, Abrechnung, KI-Nutzung. Neue Bilder nur nach Absprache.
 - Kein Vorlese-Knopf, bis es die Stimme vom PC gibt.
 
@@ -28,7 +27,6 @@ Zuletzt bearbeitet: 25.12.2026
 ## Bekannte Grenzen
 - Texte mit KI aus Suchauszügen, nicht aus ganzen Quellseiten. Warnzeichen und Häufigkeit teils allgemeines Fachwissen. Nicht ärztlich geprüft.
 - Frau: innen das Mann-Modell, auf ihren Körper verformt (Haut auf etwa 1–2 mm genau). Becken deshalb nicht typisch weiblich. Weibliche Organe eigene Modelle.
-- 3D-Person: Seiten (Ohr, Haare, Arm-Außenseite) sind aus Vorder- und Rückfoto ergänzt und beim starken Zoomen etwas verwischt. Kleidung und Körper sind ein Stück.
 - Nicht auf echten Handys getestet. Ein Schicht-Wechsel lädt bis zu 10 MB (Muskeln).
 
 ## Warten auf Tekin

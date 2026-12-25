@@ -1,6 +1,6 @@
 // Kompass Körper: hält Gesehenes bereit, damit die App auch ohne Netz startet
-const CACHE = 'koerper-v1';
-const START = ['./', 'index.html', 'stil.css', 'app.js', 'koerper3d.js', 'inhalte.js', 'fragen.js', 'film.js', 'filme.js', 'lib/three.paket.js', 'schrift/manrope.woff2', 'manifest.webmanifest', 'icons/icon-192.png', 'daten/beschwerden.json', 'daten/lexikon.json', 'daten/teile.json', 'daten/lexikon-quellen.json'];
+const CACHE = 'koerper-v2';
+const START = ['./', 'index.html', 'stil.css', 'app.js', 'koerper3d.js', 'inhalte.js', 'fragen.js', 'film.js', 'filme.js', 'lib/three.paket.js', 'schrift/manrope.woff2', 'manifest.webmanifest', 'icons/icon-192.png', 'bilder/mann-vorn.webp', 'bilder/mann-hinten.webp', 'bilder/frau-vorn.webp', 'bilder/frau-hinten.webp', 'daten/beschwerden.json', 'daten/lexikon.json', 'daten/teile.json', 'daten/lexikon-quellen.json'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(START)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x.startsWith('koerper-') && x !== CACHE).map(x => caches.delete(x)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {

@@ -67,7 +67,7 @@ async function zeig3d(was = {}) {
     if (was.lexikon) {
       const nrs = teileZu(was.lexikon); schichtKnoepfe('');
       if (nrs.length) { sag(was.text); const b = S.grenzen(nrs); await S.zeige(nrs, { winkel: b && (b.min.z + b.max.z) / 2 < -.02 ? Math.PI * .92 : .3, rand: 1.8, mind: .22 }); return true; }
-      sag(''); S.loese(); await S.person(koerper).catch(() => {}); if (nr !== wahlNr) { if (aktSchicht !== 'skin') S.ohnePerson(); return false; } S.ganz(.3); return false;
+      sag(''); S.loese(); aktSchicht = 'skin'; schichtKnoepfe('skin'); zeigFoto(); return false;
     }
     const s = was.schicht || 'skin'; schichtKnoepfe(s); sag(hinweisZu(s)); await S.schicht(s); if (nr === wahlNr && !was.bleib) S.ganz(blickHinten ? Math.PI : .28);
   } catch (e) { if (nr === wahlNr) kaputt(e); }
@@ -77,21 +77,17 @@ const teileZu = id => { const a = []; S?.teile.forEach((x, i) => { if (x[5] === 
 const foto = $('#foto'), bild = $('#foto img'); let zoom = [1, 0, 0], aktSchicht = 'skin';
 const FN = { mann: 'Mann', frau: 'Frau' };
 function zoomen(z, x, y) { z = Math.min(5, Math.max(1, z)); const w = bild.offsetWidth * (z - 1) / 2 + 40 * (z > 1), h = bild.offsetHeight * (z - 1) / 2 + 40 * (z > 1); zoom = [z, Math.max(-w, Math.min(w, x)), Math.max(-h, Math.min(h, y))]; bild.style.transform = `translate(${zoom[1]}px,${zoom[2]}px) scale(${z})`; }
-/** Drehbare Person; solange sie lädt (oder ohne 3D) steht das Foto da */
+/** Haut = Fotos von vorn und hinten (Wunsch: kein 3D von außen) */
 async function zeigPerson(nr) {
-  if (!S?.personDa(koerper)) zeigFoto();
-  await bereit; if (!S || nr !== wahlNr) return vorladen();
-  try { const neu = !foto.hidden; await S.person(koerper); if (nr !== wahlNr) { if (aktSchicht !== 'skin') S.ohnePerson(); return; }
-    fotoWeg(); $('#laden').classList.add('weg'); S.loese(); if (neu) S.ganz(blickHinten ? Math.PI : 0, true); S.ganz(blickHinten ? Math.PI + .35 : .35);
-    if (!lies('gedreht', 0)) { sag('Ziehen dreht, Tippen wählt aus'); setTimeout(() => { if (nr === wahlNr) sag(''); }, 6000); }
-  } catch (e) { console.warn(e); }
-  vorladen();
+  zeigFoto(); if (!lies('gedreht', 0)) sag('Tippe auf eine Stelle'); new Image().src = `bilder/${koerper}-${blickHinten ? 'vorn' : 'hinten'}.webp`;
+  await bereit; if (S && nr === wahlNr) { S.ohnePerson(); S.loese(); } vorladen();
 }
 function zeigFoto() {
-  const seite = blickHinten ? 'hinten' : 'vorn', u = `bilder/${koerper}-${seite}.webp`; foto.hidden = false; $('#leinwand').style.visibility = 'hidden';
+  const seite = blickHinten ? 'hinten' : 'vorn', u = `bilder/${koerper}-${seite}.webp`; foto.hidden = false; seiten(); $('#leinwand').style.visibility = 'hidden';
   if (bild.getAttribute('src') !== u) { bild.src = u; bild.alt = `${FN[koerper]} von ${seite}. Tippe auf eine Stelle.`; zoomen(1, 0, 0); }
 }
 bild.addEventListener('load', () => { if (!foto.hidden) lade(1); });
+const seiten = () => { $('#seiten').innerHTML = [['vorn', 'Vorne'], ['hinten', 'Hinten']].map(([k, n]) => `<button data-seite="${k}" aria-pressed="${(k === 'hinten') === blickHinten}">${n}</button>`).join(''); };
 const fotoWeg = () => { foto.hidden = true; $('#leinwand').style.visibility = ''; };
 function zoneAufFoto(cx, cy) { const r = bild.getBoundingClientRect(); return zoneBei((cx - r.left) / r.width, (cy - r.top) / r.height, blickHinten); }
 function zoneBei(fx, fy, hinten) {
@@ -104,7 +100,7 @@ function zoneBei(fx, fy, hinten) {
   const neu = () => { start = f.size ? { m: mitte(), z: [...zoom] } : null; };
   foto.addEventListener('pointerdown', e => { foto.setPointerCapture(e.pointerId); f.set(e.pointerId, [e.clientX, e.clientY]); ab = f.size === 1 ? [e.clientX, e.clientY, performance.now()] : null; neu(); });
   foto.addEventListener('pointermove', e => { if (!f.has(e.pointerId)) return; f.set(e.pointerId, [e.clientX, e.clientY]); const m = mitte(), s = start, z = s.m[2] && m[2] ? s.z[0] * m[2] / s.m[2] : s.z[0], q = foto.getBoundingClientRect(), k = Math.min(5, Math.max(1, z)) / s.z[0], ox = bild.offsetLeft, oy = bild.offsetTop + bild.offsetHeight / 2, px = s.m[0] - q.left - ox - s.z[1], py = s.m[1] - q.top - oy - s.z[2]; zoomen(z, m[0] - q.left - ox - px * k, m[1] - q.top - oy - py * k); });
-  const auf = e => { const t = ab; f.delete(e.pointerId); neu(); if (e.type !== 'pointerup' || !t || f.size || Math.hypot(e.clientX - t[0], e.clientY - t[1]) > 9 || performance.now() - t[2] > 600) return; ab = null; zurZone(zoneAufFoto(e.clientX, e.clientY), e.clientX, e.clientY); };
+  const auf = e => { const t = ab; f.delete(e.pointerId); neu(); if (e.type === 'pointerup' && t && !f.size && zoom[0] < 1.05 && Math.abs(e.clientX - t[0]) > 45 && Math.abs(e.clientX - t[0]) > 1.5 * Math.abs(e.clientY - t[1])) { blickHinten = !blickHinten; zeigFoto(); return; } /* wischen dreht um */ if (e.type !== 'pointerup' || !t || f.size || Math.hypot(e.clientX - t[0], e.clientY - t[1]) > 9 || performance.now() - t[2] > 600) return; ab = null; zurZone(zoneAufFoto(e.clientX, e.clientY), e.clientX, e.clientY); };
   foto.addEventListener('pointerup', auf); foto.addEventListener('pointercancel', auf);
   foto.addEventListener('wheel', e => { e.preventDefault(); const q = foto.getBoundingClientRect(), n = Math.min(5, Math.max(1, zoom[0] * Math.exp(-e.deltaY * .002))), k = n / zoom[0], ox = bild.offsetLeft, oy = bild.offsetTop + bild.offsetHeight / 2, x = e.clientX - q.left - ox, y = e.clientY - q.top - oy; zoomen(n, x - (x - zoom[1]) * k, y - (y - zoom[2]) * k); }, { passive: false });
 }
@@ -230,7 +226,7 @@ function MEHR() {
   <h2>Bitte beachten</h2><p>Diese App erklärt, wie der Körper funktioniert und woher Beschwerden kommen. Sie ist kein Medizinprodukt. Sie stellt keine Diagnose und ersetzt keine ärztliche Untersuchung.</p><p>Bei starken, plötzlichen oder unklaren Beschwerden: Arzt fragen. In Deutschland hilft außerhalb der Sprechzeiten die <a href="tel:116117">116 117</a>, im Notfall die <a href="tel:112">112</a>.</p>
   <h2>Woher die Texte kommen</h2><p>Die ${B.length} Beschwerden wurden mit KI aus öffentlich zugänglichen Quellen zusammengestellt, etwa gesundheitsinformation.de, gesund.bund.de und medizinischen Leitlinien. Ausgewertet wurden Suchauszüge, nicht immer die ganzen Seiten. Warnzeichen und Angaben zur Häufigkeit beruhen teils auf allgemeinem medizinischem Wissen. <b>Eine ärztliche Prüfung steht noch aus.</b> Die Quellen stehen bei jedem Eintrag.</p>
   <details><summary>Quellen des Lexikons (${LQ.length})</summary>${quellenListe(LQ)}</details>
-  <h2>Bilder und 3D-Körper</h2><p class="klein"><b>Mann und Frau von außen:</b> Fotos mit der KI von Canva erzeugt, auf einen 3D-Körper gelegt. Es sind keine echten Personen.</p><p class="klein"><b>Mann:</b> Z-Anatomy, aufbereitet von svitylo-3d-anatomy-data, Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>. Haut: BodyParts3D © The Database Center for Life Science, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, aus open-anatomy-3d. Beides angepasst: ausgewählt, eingefärbt, deutsch benannt, bekleidet.</p><p class="klein"><b>Frau:</b> dasselbe Modell, auf den Körper der Frau angepasst (CC BY-SA 4.0). Weibliche Organe aus open-anatomy-3d (CC BY 4.0) mit Daten aus dem Human Reference Atlas (HuBMAP, CC BY 4.0). Körperform von MakeHuman (CC0). Knochen und Muskeln stammen also von einem Mann, zum Beispiel ist das Becken nicht typisch weiblich geformt.</p><p class="klein">Die angepassten Modelle stehen unter denselben Lizenzen. 3D-Technik: three.js (MIT). Schrift: Manrope (SIL Open Font License).</p>
+  <h2>Bilder und 3D-Körper</h2><p class="klein"><b>Mann und Frau von außen:</b> Fotos mit der KI von Canva erzeugt. Es sind keine echten Personen.</p><p class="klein"><b>Mann:</b> Z-Anatomy, aufbereitet von svitylo-3d-anatomy-data, Lizenz <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>. Haut: BodyParts3D © The Database Center for Life Science, <a href="https://creativecommons.org/licenses/by/4.0/deed.de" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>, aus open-anatomy-3d. Beides angepasst: ausgewählt, eingefärbt, deutsch benannt, bekleidet.</p><p class="klein"><b>Frau:</b> dasselbe Modell, auf den Körper der Frau angepasst (CC BY-SA 4.0). Weibliche Organe aus open-anatomy-3d (CC BY 4.0) mit Daten aus dem Human Reference Atlas (HuBMAP, CC BY 4.0). Körperform von MakeHuman (CC0). Knochen und Muskeln stammen also von einem Mann, zum Beispiel ist das Becken nicht typisch weiblich geformt.</p><p class="klein">Die angepassten Modelle stehen unter denselben Lizenzen. 3D-Technik: three.js (MIT). Schrift: Manrope (SIL Open Font License).</p>
   <h2>Deine Daten</h2><p>Aussehen, Fortschritt und letzte Suche bleiben nur auf deinem Gerät. Die App hat keine Werbung, keine Cookies und zählt keine Besucher.</p>${/kompassapps/.test(location.hostname) ? '<p>Die Webseite liegt bei GitHub Pages (GitHub Inc., USA). Beim Aufruf verarbeitet GitHub technisch nötige Daten wie deine IP-Adresse. Mehr dazu in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von GitHub</a>.</p>' : ''}<button class="knopf b" id="leeren">Fortschritt löschen</button>`, 'Mehr');
   $('#leeren').onclick = e => { for (const k of ['fertig', 'rekord', 'such']) merke(k, null); e.target.textContent = 'Gelöscht'; }; zeig3d();
 }
@@ -255,6 +251,7 @@ document.addEventListener('click', e => {
   if (d.geh) geh(d.geh); else if (d.schritt) schrittGeh?.(+d.schritt); else if (d.art) { lexArt = d.art; LEXIKON(); }
   else if (d.thema) { thema = d.thema; merke('thema', thema); faerbeSeite(); document.querySelectorAll('[data-thema]').forEach(x => x.setAttribute('aria-pressed', x.dataset.thema === thema)); }
   else if (d.schicht) zeig3d({ schicht: d.schicht }); else if (d.koerper) { if (d.koerper !== koerper) { koerper = d.koerper; merke('koerper', koerper); if (/^#(b|z|x|bereich|tour)-/.test(location.hash) && !/^#tour/.test(location.hash)) seite(); else zeig3d({ schicht: aktSchicht }); } }
+  else if (d.seite) { blickHinten = d.seite === 'hinten'; zeigFoto(); }
   else if (d.blick === 'dreh') { blickHinten = !blickHinten; foto.hidden ? S?.wende() : zeigFoto(); } else if (d.blick === 'ganz') { blickHinten = false; if (foto.hidden) S?.ganz(.28); else { zeigFoto(); zoomen(1, 0, 0); } } else if (d.blick === 'gross') { const an = 'gross' in app.dataset; if (an) delete app.dataset.gross; else app.dataset.gross = ''; }
   else if (d.blick === 'thema') { thema = root.classList.contains('hell') ? 'dunkel' : 'hell'; merke('thema', thema); faerbeSeite(); document.querySelectorAll('[data-thema]').forEach(x => x.setAttribute('aria-pressed', x.dataset.thema === thema)); }
 });
