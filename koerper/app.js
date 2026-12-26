@@ -6,6 +6,7 @@ import { male } from './film.js';
 import { FILME } from './filme.js';
 import { FILME2 } from './filme2.js';
 import { FILME3 } from './filme3.js';
+import { FILME4 } from './filme4.js';
 import { zeichneUebung } from './uebungen.js';
 
 const $ = s => document.querySelector(s), root = document.documentElement, tafel = $('#tafel'), app = $('#app');
@@ -248,7 +249,7 @@ function TOUR(id) {
   schrittGeh = j => { i = j; m(); }; m();
 }
 function LEKTIONSSEITE(id) {
-  const LEKTION = LEKTIONEN.find(l => l.id === id); if (!LEKTION) return LERNEN(); const bild = FILME[id] || FILME2[id] || FILME3[id] || male, naechste = LEKTIONEN[LEKTIONEN.indexOf(LEKTION) + 1];
+  const LEKTION = LEKTIONEN.find(l => l.id === id); if (!LEKTION) return LERNEN(); const bild = FILME[id] || FILME2[id] || FILME3[id] || FILME4[id] || male, naechste = LEKTIONEN[LEKTIONEN.indexOf(LEKTION) + 1];
   const n = LEKTION.schritte.length, c = $('#film'), ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches; letzteListe = ['lektion-' + id, LEKTION.name];
   let zeit = .9, uhr = 0, laeuft = false, neu = true, bis = 0, tempo = 1, alt = -1, vor = 0; const still = () => ruhig || modus() === 'zu'; wahlNr++;
   schreib(`<div class="oben">${zurueck('lernen', 'Lernen')}<p class="fach">${LEKTION.name}</p></div><div id="leiste"></div><div class="regler"><button class="rund" id="spiel"></button><input type="range" id="zeit" min="0" max="${n}" step="0.01" aria-label="Stelle in der Lektion"><button class="knopf b" id="tempo" aria-label="Geschwindigkeit">1×</button></div><div class="schritt" id="text" aria-live="polite"></div><div class="reihe" id="gehen"></div><h2>Mehr dazu</h2>${bListe(LEKTION.mehr.map(k => idB[k]).filter(Boolean))}${RAT}`, LEKTION.name);

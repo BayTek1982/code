@@ -200,5 +200,5 @@ function wunde(c, w, h, zeit, uhr) {
     const pg = rampe(zeit, 6.05, 6.35); if (pg > 0) { g.globalAlpha = pg; const y = misch(-46, -24.5, pg); g.fillStyle = '#e8c49a'; g.beginPath(); g.roundRect(-36, y - 2.4, 72, 5, 2.4); g.fill(); g.fillStyle = '#fbf6ec'; g.beginPath(); g.roundRect(-12, y - .4, 24, 3.4, 1); g.fill(); g.globalAlpha = 1; }
   }, [['Oberhaut', -52, -50, -30, -14, .05, 1], ['Lederhaut', 6, -48, 12, 8, .15, 1], ['Fettschicht', 56, -34, 46, 44, .3, 1], ['Blut spült die Wunde', 40, -48, 6, -14, 1.3, 2], ['Netz aus Fasern', -44, -48, -5, -6, 2.3, 3], ['Kruste', 46, -46, 8, -22, 2.6, 3], ['Abwehrzellen räumen auf', 40, -48, 6, 6, 3.2, 4], ['Neue Adern', -46, -46, -7, 12, 4.35, 5], ['Neues Gewebe', 46, -48, 5, 2, 4.5, 5], ['Narbe', 42, -46, 1, -12, 5.6, 6], ['Sauber und geschützt', 0, -46, null, null, 6.2, 7]]);
 }
-export { Z, text, kreis, zelle, abwehr, knochen, muskel, ring, rund, I };
+export { kopf, HIRN, Z, text, kreis, zelle, abwehr, knochen, muskel, ring, rund, I };
 export const FILME2 = { bandscheibe: ruecken, bluthochdruck: druck, kopfschmerz: kopfweh, achillessehne: achilles, diabetes: zucker, schlaganfall: schlag, schlaf, impfung, wundheilung: wunde };
