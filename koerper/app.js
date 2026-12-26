@@ -291,6 +291,8 @@ function MEHR() {
 
 // ---- Weg durch die App ----
 let seitenNr = 0;
+// Ist die Seite trotzdem vergrößert (Bedienungshilfe, Falt-Handy), passt sich die App in den sichtbaren Teil ein, damit kein Knopf verschwindet
+{ const v = window.visualViewport, passe = () => { const st = app.style, gross = v.scale > 1.02; st.width = gross ? v.width + 'px' : ''; st.height = gross ? v.height + 'px' : ''; st.transformOrigin = '0 0'; st.transform = gross ? `translate(${v.pageLeft}px,${v.pageTop}px)` : ''; }; if (v) { v.addEventListener('resize', passe); v.addEventListener('scroll', passe); passe(); } }
 const NAV = [['koerper', 'Körper'], ['suche', 'Suchen'], ['lernen', 'Lernen'], ['lexikon', 'Lexikon'], ['mehr', 'Mehr']];
 async function seite() {
   const h = decodeURIComponent(location.hash.slice(1)) || 'koerper', nr = ++seitenNr; app.toggleAttribute('data-heim', h === 'koerper'); filmAus(); await datenDa; if (nr !== seitenNr) return;
