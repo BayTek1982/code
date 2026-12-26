@@ -3,8 +3,16 @@
 <head>
 <meta charset="utf-8">
 <title>Kompass IQ</title>
-<meta name="claude:search" content="Deutsche IQ-Test-App mit 30 Aufgaben in 25 Minuten: Matrizen, Zahlenreihen, räumliches Denken, Sprache und Logik. Am Ende gibt es einen geschätzten IQ-Wert mit Auswertung und Erklärungen. Dazu 200 Allgemeinwissen-Fragen mit Antworten zum Lernen und als Quiz. Dunkles Kachel-Design, auch hell.">
+<meta name="claude:search" content="Deutsche IQ-Test-App mit 30 Aufgaben in 25 Minuten: Matrizen, Zahlenreihen, räumliches Denken, Sprache und Logik. Am Ende gibt es einen geschätzten IQ-Wert mit Auswertung und Erklärungen. Dazu 500 Allgemeinwissen-Fragen mit Antworten zum Lernen und als Quiz. Dunkles Kachel-Design, auch hell.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Teste deinen IQ mit 30 Aufgaben und lerne 500 Fragen Allgemeinwissen. Kostenlos und ohne Werbung.">
+<meta name="theme-color" content="#0a0d12">
+<meta property="og:type" content="website"><meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Kompass IQ – IQ-Test und Allgemeinwissen">
+<meta property="og:description" content="30 Aufgaben, 25 Minuten, dein geschätzter IQ. Dazu 500 Wissensfragen.">
+<meta property="og:url" content="https://start.kompassapps.de/iq/"><meta property="og:image" content="https://start.kompassapps.de/iq/vorschau.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" type="image/png" href="icon-192.png"><link rel="apple-touch-icon" href="icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
@@ -29,6 +37,9 @@ h1{font-size:clamp(1.7rem,6vw,2.7rem)}h2{font-size:1.25rem}h3{font-size:1.05rem}
 .modus{display:flex;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:3px}
 .modus button{border:0;background:none;color:var(--mut);height:44px;padding:0 10px;border-radius:9px;font-size:.84rem}
 .modus [aria-pressed=true]{background:var(--card2);color:var(--txt);font-weight:600}
+.kz-zurueck{display:inline-flex;align-items:center;min-height:44px;font:700 13px/1 var(--mono);color:inherit;text-decoration:none;border:1px solid var(--line);border-radius:10px;padding:0 13px;background:var(--card);white-space:nowrap}@media(max-width:460px){.kz-zurueck .kzt{display:none}}
+#kfKnopf{min-width:44px!important;min-height:44px!important;margin-left:0!important}
+footer{max-width:1040px;margin:auto;padding:0 16px 30px;font-size:.88rem;color:var(--mut)}footer a{color:inherit}
 main{max-width:1040px;margin:auto;padding:8px 16px 60px}main.eng{max-width:700px}
 .mut{color:var(--mut)}
 .karte{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
@@ -82,9 +93,10 @@ input[type=search]{width:100%;height:50px;border-radius:14px;border:1px solid va
 </style>
 </head>
 <body>
-<header class="kopf"><a class="name" href="#start">Kompass IQ</a>
+<header class="kopf"><a class="kz-zurueck" id="kz" href="https://start.kompassapps.de" aria-label="Zurück zur Startseite" hidden>‹<span class="kzt"> Zurück</span></a><a class="name" href="#start">Kompass IQ</a>
 <div class="modus" role="group" aria-label="Darstellung"><button data-m="dunkel">☾ Dunkel</button><button data-m="hell">☀ Hell</button><button data-m="auto">◐ Auto</button></div></header>
 <main id="app"></main>
+<footer>Deine Ergebnisse bleiben nur auf diesem Gerät. <a href="https://start.kompassapps.de/datenschutz/">Datenschutz</a></footer>
 <script src="fragen.js"></script>
 <script src="aufgaben.js"></script>
 <script>
@@ -243,6 +255,12 @@ function zeige() {
 }
 function geh(h) { if (location.hash === "#" + h) zeige(); else location.hash = h; }
 addEventListener("hashchange", zeige);
+/* Nur auf der Webseite: Zurück-Knopf, Kompass-Farbschemata und Offline-Speicher */
+if (/(^|\.)kompassapps\.de$|^localhost$/.test(location.hostname)) {
+  $("#kz").hidden = false;
+  const s = document.createElement("script"); s.src = "../kompass-farben.js"; document.body.append(s);
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+}
 zeige();
 }
 </script>
