@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Kompass IQ</title>
+<meta name="claude:search" content="Deutsche IQ-Test-App mit 30 Aufgaben in 25 Minuten: Matrizen, Zahlenreihen, räumliches Denken, Sprache und Logik. Am Ende gibt es einen geschätzten IQ-Wert mit Auswertung und Erklärungen. Dazu 200 Allgemeinwissen-Fragen mit Antworten zum Lernen und als Quiz. Dunkles Kachel-Design, auch hell.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+/* Kompass Dark. Jeder Bereich hat eine Akzentfarbe (--a) */
+:root{color-scheme:light dark;
+ --bg:light-dark(#f4f6f9,#0a0d12);--card:light-dark(#fff,#0f1620);--card2:light-dark(#e9edf3,#0b1118);--line:light-dark(#d3dae3,#1f2b3a);
+ --txt:light-dark(#16202c,#dfe6ef);--mut:light-dark(#566373,#8c98a9);--auf:light-dark(#fff,#0a0d12);
+ --blau:light-dark(#1f6fe0,#4c9aff);--gruen:light-dark(#0a7d54,#1fcf8f);--rot:light-dark(#c93a37,#f0605d);--gold:light-dark(#8f6900,#f5c542);--lila:light-dark(#7a4fd0,#b388ff);--orange:light-dark(#b05a00,#ff9f43);
+ --a:var(--blau);--mono:"JetBrains Mono",ui-monospace,Consolas,monospace}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root[data-wahl=hell]{color-scheme:light}:root[data-wahl=dunkel]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--a);outline-offset:2px}
+h1,h2,h3{font-family:var(--mono);font-weight:800;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:clamp(1.7rem,6vw,2.7rem)}h2{font-size:1.25rem}h3{font-size:1.05rem}p{margin:0}
+.blau{--a:var(--blau)}.gruen{--a:var(--gruen)}.rot{--a:var(--rot)}.gold{--a:var(--gold)}.lila{--a:var(--lila)}.orange{--a:var(--orange)}
+.kopf{display:flex;align-items:center;gap:10px;max-width:1040px;margin:auto;padding:12px 16px}
+.kopf .name{font:800 1rem var(--mono);margin-right:auto;text-decoration:none;color:inherit;display:flex;align-items:center;min-height:44px}
+.modus{display:flex;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:3px}
+.modus button{border:0;background:none;color:var(--mut);height:44px;padding:0 10px;border-radius:9px;font-size:.84rem}
+.modus [aria-pressed=true]{background:var(--card2);color:var(--txt);font-weight:600}
+main{max-width:1040px;margin:auto;padding:8px 16px 60px}main.eng{max-width:700px}
+.mut{color:var(--mut)}
+.karte{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+.knopf{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:14px;border:1px solid var(--line);background:var(--card);font-weight:600;text-decoration:none;color:var(--txt)}
+.knopf.haupt{background:var(--a);border-color:var(--a);color:var(--auf)}
+.knopf:disabled{opacity:.4;cursor:default}
+.reihe{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.zurueck{display:inline-flex;align-items:center;min-height:44px;color:var(--mut);text-decoration:none;margin-bottom:4px}
+/* Startseite */
+.bento{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.kachel{display:flex;flex-direction:column;gap:8px;grid-column:span 2;background:color-mix(in srgb,var(--a) 9%,var(--card));border:1px solid color-mix(in srgb,var(--a) 32%,var(--line));border-radius:20px;padding:18px;text-decoration:none;color:inherit}
+a.kachel:hover{border-color:var(--a)}
+.kachel svg.sym{width:52px;height:52px;color:var(--a);margin-bottom:4px}
+.kachel p{color:var(--mut);font-size:.94rem}.kachel .unten{margin-top:auto;font:700 .84rem var(--mono);color:var(--a)}
+.kachel.gross{grid-column:span 6;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:24px;padding:26px;align-items:center}
+.gross .links{display:flex;flex-direction:column;gap:16px;align-items:flex-start}.gross .bild{max-width:300px;width:100%;justify-self:center}
+.kachel.halb{grid-column:span 3}
+.abschnitt{margin:30px 0 12px}
+.balken{height:8px;border-radius:9px;background:var(--card2);overflow:hidden}.balken i{display:block;height:100%;background:var(--a);border-radius:9px}
+/* Zeichnungen */
+.fig{stroke:var(--txt);stroke-width:3.5;fill:none}.fig.halb{fill:color-mix(in srgb,var(--a) 38%,transparent)}.fig.voll{fill:var(--txt)}.fig.akz{fill:var(--a);stroke:var(--a)}.fig.kante{fill:var(--a);stroke:var(--card);stroke-width:1.5}
+.linie{fill:none;stroke:var(--txt);stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+.feld{fill:var(--card2);stroke:var(--line);stroke-width:2}.luecke{stroke:var(--a);stroke-dasharray:7 6}.frage{font:800 44px var(--mono);fill:var(--a);text-anchor:middle}
+.papier{fill:color-mix(in srgb,var(--a) 20%,var(--card));stroke:var(--txt);stroke-width:2}.falz{fill:none;stroke:var(--mut);stroke-width:1.5;stroke-dasharray:4 4}.loch{fill:var(--txt)}.pfeilchen{fill:none;stroke:var(--a);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+/* Aufgabe */
+.leiste{display:flex;align-items:center;gap:14px;margin-bottom:12px}.leiste .zeit{margin-left:auto;font:800 1.25rem var(--mono);font-variant-numeric:tabular-nums}.zeit.knapp{color:var(--rot)}
+.leiste .zurueck{margin:0}
+.aufgabe h2{font-family:Inter,system-ui,sans-serif;font-weight:600;font-size:1.2rem;line-height:1.4;margin-bottom:16px}
+.aufgabe h3,.aufgabe>p{font-family:inherit;font-weight:600;line-height:1.4;margin-bottom:14px}
+.aufgabe .bild{max-width:300px;margin:0 auto 18px}.aufgabe .bild.klein{max-width:130px}.aufgabe .bild.breit{max-width:440px}.bild svg,.wahl svg{display:block;width:100%;height:auto}
+.zreihe{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:18px}.zreihe span{font:700 1.2rem var(--mono);background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:10px 13px}.zreihe .leer{border:2px dashed var(--a);color:var(--a)}
+.wahl{display:grid;gap:10px}.wahl.bilder{grid-template-columns:repeat(3,minmax(0,1fr))}.wahl.bilder.vier{grid-template-columns:repeat(4,minmax(0,1fr))}.wahl.zahl{grid-template-columns:repeat(5,minmax(0,1fr))}
+.wahl button{min-height:54px;padding:10px 16px;text-align:left;background:var(--card);border:2px solid var(--line);border-radius:14px}
+.wahl.bilder button{padding:6px;max-width:150px;width:100%;justify-self:center}.wahl.zahl button{text-align:center;padding:6px 2px;font:700 1.05rem var(--mono)}
+@media(hover:hover){.wahl button:hover:enabled{border-color:color-mix(in srgb,var(--a) 50%,var(--line))}}.wahl [aria-pressed=true]{border-color:var(--a);background:color-mix(in srgb,var(--a) 14%,var(--card))}.wahl button:disabled{cursor:default}
+.wahl button.ok{border-color:var(--gruen);background:color-mix(in srgb,var(--gruen) 14%,var(--card))}.wahl button.nein{border-color:var(--rot);background:color-mix(in srgb,var(--rot) 14%,var(--card))}
+.erk{margin-top:14px;padding:14px 16px;border-radius:14px;background:var(--card2)}.erk b{color:var(--gruen)}.erk.falsch b{color:var(--rot)}
+.nav{display:flex;gap:10px;margin-top:16px}.nav .knopf{flex:1;padding:0 10px}
+.punkte{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px;margin-top:18px}.punkte button{height:44px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--mut);font:700 .84rem var(--mono)}.punkte .da{background:color-mix(in srgb,var(--blau) 24%,var(--card));color:var(--txt)}.punkte [aria-current]{border:2px solid var(--txt);color:var(--txt)}
+/* Ergebnis */
+.ergebnis{text-align:center;padding:26px 18px}.iq{font:800 clamp(5rem,26vw,8.5rem)/1 var(--mono);color:var(--a)}
+.glocke{margin:14px auto 0;max-width:520px}.glocke svg{width:100%;display:block;overflow:visible}
+.glocke text{font:500 14px Inter,sans-serif;fill:var(--mut);text-anchor:middle}
+.profil{display:grid;gap:14px;margin-top:14px}.profil .z{display:flex;justify-content:space-between;margin-bottom:5px}
+.stapel{display:grid;gap:14px;margin-top:14px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px}summary{cursor:pointer;padding:14px 16px;min-height:50px;font-weight:500}details>div{padding:0 16px 16px}
+.antwort{color:var(--a);font-weight:700}
+.liste{display:grid;gap:8px;margin-top:14px}
+input[type=search]{width:100%;height:50px;border-radius:14px;border:1px solid var(--line);background:var(--card);padding:0 16px;font-size:16px}
+@media(max-width:700px){.kachel{grid-column:span 3;padding:14px}.kachel.gross{grid-template-columns:minmax(0,1fr);padding:20px}.gross .bild{max-width:210px}.kachel.halb,.bento.fuenf .kachel:nth-child(3){grid-column:span 6}.wahl.bilder.vier{grid-template-columns:repeat(2,minmax(0,1fr))}.modus button{padding:0 8px}.kachel h3{font-size:.98rem;overflow-wrap:anywhere;hyphens:auto}}
+</style>
+</head>
+<body>
+<header class="kopf"><a class="name" href="#start">Kompass IQ</a>
+<div class="modus" role="group" aria-label="Darstellung"><button data-m="dunkel">☾ Dunkel</button><button data-m="hell">☀ Hell</button><button data-m="auto">◐ Auto</button></div></header>
+<main id="app"></main>
+<script src="fragen.js"></script>
+<script src="aufgaben.js"></script>
+<script>
+{
+const $ = (s, e = document) => e.querySelector(s), app = $("#app");
+const lade = (k, d) => { try { return JSON.parse(localStorage.getItem("kompass-iq-" + k)) ?? d; } catch { return d; } };
+const merke = (k, v) => { try { localStorage.setItem("kompass-iq-" + k, JSON.stringify(v)); } catch {} };
+const esc = t => String(t).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
+const DAUER = 25 * 60;
+const BEREICHE = {
+  matrizen: {name: "Muster", farbe: "blau", text: "Welche Figur fehlt im Raster?", sym: '<path d="M8 8h14v14H8zM30 8h14v14H30zM8 30h14v14H8z"/><path d="M30 30h14v14H30z" stroke-dasharray="4 4"/>'},
+  zahlen: {name: "Zahlenreihen", farbe: "gold", text: "Wie geht die Reihe weiter?", sym: '<path d="M8 42V32h9v10M21 42V22h9v20M34 42V9h9v33"/>'},
+  raum: {name: "Raumdenken", farbe: "lila", text: "Drehen, spiegeln und falten im Kopf.", sym: '<path d="M26 6l18 10v20L26 46 8 36V16zM8 16l18 10 18-10M26 26v20"/>'},
+  sprache: {name: "Sprache", farbe: "gruen", text: "Wörter vergleichen und verstehen.", sym: '<path d="M8 10h36v25H24l-10 9v-9H8zM16 19h20M16 26h13"/>'},
+  logik: {name: "Logik", farbe: "orange", text: "Schlüsse ziehen, Knobelaufgaben.", sym: '<circle cx="12" cy="26" r="6"/><circle cx="40" cy="12" r="6"/><circle cx="40" cy="40" r="6"/><path d="M18 23l16-8M18 29l16 8"/>'}
+};
+const sym = p => `<svg class="sym" viewBox="0 0 52 52" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">${p}</svg>`;
+let test = lade("test", null), uebung = null, quiz = null, uhr = 0;
+
+/* Darstellung */
+const modus = m => { document.documentElement.dataset.wahl = m; document.querySelectorAll(".modus button").forEach(b => b.setAttribute("aria-pressed", b.dataset.m === m)); };
+modus(lade("modus", "dunkel"));
+$(".modus").onclick = e => { const m = e.target.dataset.m; if (m) { modus(m); merke("modus", m); } };
+
+/* Eine Aufgabe zeichnen. zeig = Lösung zeigen */
+function aufgabe(q, gew, zeig, titel = "h2") {
+  const klasse = q.bildAntwort ? "bilder" + (q.o.length === 4 ? " vier" : "") : q.art === "zahlen" ? "zahl" : "";
+  return `<div class="aufgabe ${BEREICHE[q.art]?.farbe || q.farbe}"><${titel}>${esc(q.f)}</${titel}>` +
+    (q.reihe ? `<div class="zreihe">${q.reihe.map(z => `<span>${z}</span>`).join("")}<span class="leer">?</span></div>` : "") +
+    (q.bild ? `<div class="bild ${q.klein ? "klein" : q.art === "raum" ? "breit" : ""}">${q.bild}</div>` : "") +
+    `<div class="wahl ${klasse}">${q.o.map((o, i) => `<button data-o="${i}" ${zeig ? "disabled" : ""} aria-pressed="${gew === i}" ${q.bildAntwort ? `aria-label="Antwort ${i + 1}${zeig && i === q.r ? ", richtig" : ""}"` : ""} class="${zeig ? (i === q.r ? "ok" : i === gew ? "nein" : "") : ""}">${q.bildAntwort ? o : esc(o)}</button>`).join("")}</div>` +
+    (zeig ? `<div class="erk ${gew === q.r ? "" : "falsch"}" role="status"><b>${gew === q.r ? "Richtig." : gew == null ? "Nicht beantwortet." : "Leider falsch."}</b> ${esc(q.e || "")}</div>` : "") + `</div>`;
+}
+const setze = (html, eng) => { app.className = eng ? "eng" : ""; app.innerHTML = html; };
+
+/* ---------- Startseite ---------- */
+function start() {
+  const v = lade("verlauf", []), best = lade("ueb", {}), w = lade("wissen", {}), letzte = v[v.length - 1];
+  const muster = matrixBild([[0,0,0],[1,1,0],[2,2,0],[1,2,0],[2,0,0],[0,1,0],[2,1,0],[0,2,0],[1,0,0]], zeichneFormen);
+  setze(`<div class="bento">
+  <section class="kachel gross blau"><div class="links"><h1>Teste deinen IQ</h1>
+   <p>30 Aufgaben, höchstens 25 Minuten. Am Ende siehst du deinen geschätzten IQ, deine Stärken und die Lösung zu jeder Aufgabe.</p>
+   <div class="reihe"><button class="knopf haupt" id="los">${test ? `Weiter bei Aufgabe ${test.i + 1}` : "IQ-Test starten"}</button>${test ? '<button class="knopf" id="neu">Neu beginnen</button>' : ""}</div>
+   ${letzte ? `<p>Letztes Ergebnis: <b>${letzte.iq}</b> am ${esc(letzte.am)}${v.length > 1 ? `. Bestes: <b>${Math.max(...v.map(x => x.iq))}</b>` : ""}</p>` : ""}</div>
+   <div class="bild">${muster}</div></section></div>
+  <h2 class="abschnitt">Einzeln üben</h2>
+  <div class="bento fuenf">${Object.entries(BEREICHE).map(([k, b], i) => `<a class="kachel ${b.farbe} ${i > 2 ? "halb" : ""}" href="#ueben-${k}">${sym(b.sym)}<h3>${b.name}</h3><p>${b.text}</p><span class="unten">${best[k] != null ? `Bestwert ${best[k]}/10` : "10 Aufgaben"}</span></a>`).join("")}</div>
+  <h2 class="abschnitt">Allgemeinwissen</h2>
+  <div class="bento"><a class="kachel gold halb" href="#wissen">${sym('<path d="M26 14C20 9 13 9 7 11v30c6-2 13-2 19 3 6-5 13-5 19-3V11c-6-2-13-2-19 3zM26 14v30"/>')}<h3>Fragen und Antworten</h3><p>${WISSEN.reduce((s, k) => s + k.fragen.length, 0)} Fragen in ${WISSEN.length} Themen zum Nachlesen und Lernen.</p><span class="unten">Ansehen</span></a>
+  <a class="kachel gruen halb" href="#quiz-alles">${sym('<circle cx="26" cy="26" r="19"/><path d="M17 27l6 6 12-14"/>')}<h3>Wissensquiz</h3><p>10 zufällige Fragen aus allen Themen.</p><span class="unten">${w.alles != null ? `Bestwert ${w.alles}/10` : "Starten"}</span></a></div>`);
+  $("#los").onclick = () => { if (!test) beginne(); geh("test"); };
+  const n = $("#neu"); if (n) n.onclick = () => { if (n.dataset.sicher) { beginne(); geh("test"); } else { n.dataset.sicher = 1; n.textContent = "Wirklich? Antworten gehen verloren"; } };
+}
+function beginne() { test = {q: neuerTest(), a: Array(30).fill(null), i: 0, rest: DAUER}; merke("test", test); }
+
+/* ---------- IQ-Test ---------- */
+const zeitText = s => Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+function zeigTest() {
+  if (!test) return geh("start");
+  const {q, a, i} = test, offen = a.filter(x => x == null).length;
+  setze(`<div class="leiste"><a class="zurueck" href="#start">Pause</a><span class="mut">Aufgabe ${i + 1} von 30</span><span class="zeit" role="timer">${zeitText(test.rest)}</span></div>
+  <div class="karte">${aufgabe(q[i], a[i], false)}</div>
+  <div class="nav"><button class="knopf" id="vor" ${i ? "" : "disabled"}>Zurück</button>${i < 29 ? `<button class="knopf haupt" id="wei">${a[i] == null ? "Überspringen" : "Weiter"}</button>` : `<button class="knopf haupt" id="aus">Auswerten</button>`}</div>
+  <p class="mut" id="warn" role="status" style="margin-top:10px"></p>
+  <div class="punkte" aria-label="Alle Aufgaben">${a.map((x, n) => `<button data-n="${n}" class="${x == null ? "" : "da"}" ${n === i ? 'aria-current="true"' : ""} aria-label="Aufgabe ${n + 1}${x == null ? ", offen" : ", beantwortet"}">${n + 1}</button>`).join("")}</div>
+  ${i < 29 && !offen ? '<div class="nav"><button class="knopf haupt" id="aus2">Auswerten</button></div>' : ""}`, true);
+  const zu = n => { test.i = n; merke("test", test); zeigTest(); scrollTo(0, 0); };
+  $(".wahl").onclick = e => { const b = e.target.closest("button"); if (!b) return; a[i] = +b.dataset.o; merke("test", test); zeigTest(); $(`[data-o="${a[i]}"]`).focus({preventScroll: true}); };
+  $("#vor").onclick = () => zu(i - 1); if ($("#wei")) $("#wei").onclick = () => zu(i + 1);
+  $(".punkte").onclick = e => { if (e.target.dataset.n) zu(+e.target.dataset.n); };
+  if ($("#aus")) $("#aus").onclick = e => { if (offen && !e.target.dataset.ok) { e.target.dataset.ok = 1; e.target.textContent = "Trotzdem auswerten"; $("#warn").textContent = `Noch ${offen} ${offen === 1 ? "Aufgabe" : "Aufgaben"} offen. Offene Aufgaben zählen als falsch, Raten kostet nichts.`; } else auswerten(); };
+  if ($("#aus2")) $("#aus2").onclick = auswerten;
+  uhr = setInterval(() => { // läuft nur, solange der Test sichtbar ist
+    if (document.hidden) return;
+    test.rest--; const z = $(".zeit"); z.textContent = zeitText(Math.max(0, test.rest)); z.classList.toggle("knapp", test.rest < 120);
+    if (test.rest % 5 === 0) merke("test", test);
+    if (test.rest <= 0) auswerten();
+  }, 1000);
+  $(".zeit").classList.toggle("knapp", test.rest < 120); clearInterval(zeigTest.alt); zeigTest.alt = uhr;
+}
+// Schätzung: angenommen sind im Schnitt 17 von 30 Richtige (= 100) und 5 Aufgaben Streuung (= 15 Punkte)
+const iqAus = n => Math.max(65, Math.min(135, Math.round(100 + (n - 17) * 3)));
+function auswerten() {
+  clearInterval(uhr);
+  const n = test.q.filter((q, i) => q.r === test.a[i]).length, d = new Date();
+  const e = {iq: iqAus(n), n, am: d.toLocaleDateString("de-DE"), dauer: DAUER - Math.max(0, test.rest), q: test.q, a: test.a};
+  merke("ergebnis", e); merke("verlauf", [...lade("verlauf", []), {iq: e.iq, n, am: e.am}].slice(-30));
+  test = null; merke("test", null); auswerten.letztes = e; geh("ergebnis");
+}
+function ergebnis() {
+  const e = auswerten.letztes || lade("ergebnis", null); if (!e) return geh("start");
+  const {iq, n} = e, von = iq - 8, bis = iq + 8;
+  const wort = iq >= 130 ? "weit über dem Durchschnitt" : iq >= 115 ? "über dem Durchschnitt" : iq >= 85 ? "im normalen Bereich" : iq >= 70 ? "unter dem Durchschnitt" : "weit unter dem Durchschnitt";
+  const X = v => 20 + (v - 55) / 90 * 480, Y = v => 130 - 108 * Math.exp(-((v - 100) ** 2) / 450), kurve = (a, b) => { let s = ""; for (let v = a; v <= b; v++) s += `L${X(v).toFixed(1)} ${Y(v).toFixed(1)}`; return s.slice(1); };
+  const v = lade("verlauf", []);
+  setze(`<section class="karte ergebnis blau"><h1 style="font-size:1.4rem">Dein geschätzter IQ</h1><div class="iq">${iq}</div>
+   <p><b>Das liegt ${wort}.</b><br>Wahrscheinlicher Bereich: ${von} bis ${bis}</p>
+   <div class="glocke"><svg viewBox="0 0 520 160" role="img" aria-label="Verteilung der IQ-Werte, dein Wert ${iq} ist markiert"><path d="M${kurve(55, 145)}L500 130L20 130Z" fill="var(--card2)" stroke="var(--mut)" stroke-width="2"/><path d="M${kurve(Math.max(55, von), Math.min(145, bis))}L${X(Math.min(145, bis))} 130L${X(Math.max(55, von))} 130Z" fill="color-mix(in srgb,var(--a) 45%,transparent)"/><path d="M${X(iq)} 130V${Y(iq) - 8}" stroke="var(--a)" stroke-width="4"/><circle cx="${X(iq)}" cy="${Y(iq) - 8}" r="6" fill="var(--a)"/>${[70, 85, 100, 115, 130].map(t => `<text x="${X(t)}" y="152">${t}</text>`).join("")}</svg></div></section>
+  <div class="stapel"><section class="karte"><h2>${n} von 30 richtig in ${zeitText(e.dauer)} Minuten</h2><div class="profil">${Object.entries(BEREICHE).map(([k, b]) => { const l = e.q.map((q, i) => [q, e.a[i]]).filter(x => x[0].art === k), r = l.filter(x => x[0].r === x[1]).length; return `<div class="${b.farbe}"><div class="z"><span>${b.name}</span><b>${r} von ${l.length}</b></div><div class="balken"><i style="width:${r / l.length * 100}%"></i></div></div>`; }).join("")}</div></section>
+  <section class="karte"><h2>So genau ist das Ergebnis</h2><p style="margin-top:8px">Der Wert ist eine grobe Schätzung. Die Umrechnung beruht auf einer Annahme: 17 richtige Aufgaben entsprechen 100. Sie wurde nicht an vielen Menschen geprüft. Ein verlässliches Ergebnis bekommst du nur mit einem geprüften Test bei einer Psychologin, einem Psychologen oder zum Beispiel bei Mensa. Wer öfter übt, wird außerdem besser, ohne dass der IQ steigt.</p></section>
+  ${v.length > 1 ? `<section class="karte"><h2>Deine letzten Tests</h2><div class="profil blau">${v.slice(-6).reverse().map(x => `<div><div class="z"><span>${esc(x.am)}, ${x.n} von 30</span><b>${x.iq}</b></div><div class="balken"><i style="width:${(x.iq - 55) / 90 * 100}%"></i></div></div>`).join("")}</div></section>` : ""}
+  <div class="reihe"><button class="knopf haupt" id="noch">Neuer Test</button><a class="knopf" href="#start">Startseite</a></div></div>
+  <h2 class="abschnitt">Alle Lösungen</h2><div class="liste">${e.q.map((q, i) => `<details data-i="${i}"><summary><b style="color:var(--${q.r === e.a[i] ? "gruen" : "rot"})">${q.r === e.a[i] ? "✓" : "✗"}</b> ${i + 1}. ${BEREICHE[q.art].name}</summary><div></div></details>`).join("")}</div>`, true);
+  $("#noch").onclick = () => { beginne(); geh("test"); };
+  app.querySelectorAll("details").forEach(d => d.ontoggle = () => { const i = +d.dataset.i, z = $("div", d); if (d.open && !z.innerHTML) z.innerHTML = aufgabe(e.q[i], e.a[i], true, "p"); });
+}
+
+/* ---------- Üben und Quiz: 10 Fragen mit sofortiger Lösung ---------- */
+function runde(r, neu) {
+  const {q, a, i} = r;
+  if (i === 10) {
+    const n = q.filter((x, k) => x.r === a[k]).length, b = lade(r.topf, {}), alt = b[r.id];
+    if (!r.fertig) { r.fertig = true; r.alt = alt; if (alt == null || n > alt) { b[r.id] = n; merke(r.topf, b); } }
+    setze(`<section class="karte ergebnis ${r.farbe}"><h1 style="font-size:1.4rem">${r.name}</h1><div class="iq">${n}/10</div><p>${r.alt == null ? "Das ist dein erster Bestwert." : n > r.alt ? `Neuer Bestwert. Vorher: ${r.alt}/10` : `Dein Bestwert: ${r.alt}/10`}</p></section>
+    <div class="nav"><button class="knopf haupt" id="noch">Noch einmal</button><a class="knopf" href="${r.zurueck}">Fertig</a></div>
+    ${n < 10 ? `<h2 class="abschnitt">Noch einmal ansehen</h2><div class="stapel">${q.map((x, k) => x.r === a[k] ? "" : `<div class="karte">${aufgabe(x, a[k], true, "h3")}</div>`).join("")}</div>` : ""}`, true);
+    $("#noch").onclick = neu; return;
+  }
+  const da = a[i] != null;
+  setze(`<div class="leiste"><a class="zurueck" href="${r.zurueck}">Beenden</a><span class="mut">${r.name}</span><span class="zeit">${i + 1}/10</span></div>
+  <div class="${r.farbe}"><div class="balken" style="margin-bottom:14px"><i style="width:${(i + da) * 10}%"></i></div><div class="karte">${aufgabe(q[i], a[i], da)}</div>${da ? `<div class="nav"><button class="knopf haupt" id="wei">${i < 9 ? "Weiter" : "Ergebnis"}</button></div>` : ""}</div>`, true);
+  if (da) { $("#wei").onclick = () => { r.i++; runde(r, neu); scrollTo(0, 0); }; $("#wei").focus({preventScroll: true}); $("#wei").scrollIntoView({block: "nearest"}); }
+  else $(".wahl").onclick = e => { const b = e.target.closest("button"); if (b) { a[i] = +b.dataset.o; runde(r, neu); } };
+}
+function ueben(k) {
+  const b = BEREICHE[k]; if (!b) return geh("start");
+  const neu = () => { uebung = {q: neueUebung(k), a: [], i: 0, id: k, topf: "ueb", name: b.name, farbe: b.farbe, zurueck: "#start"}; runde(uebung, neu); scrollTo(0, 0); }; neu();
+}
+function quizSeite(k) {
+  const t = WISSEN.find(x => x.id === k), pool = t ? t.fragen.map(q => [q, t]) : WISSEN.flatMap(x => x.fragen.map(q => [q, x]));
+  const neu = () => { quiz = {q: misch(pool).slice(0, 10).map(([q, x]) => fertig({art: "wissen", farbe: x.farbe, f: q.f, bild: "", e: q.e}, q.r, q.x)), a: [], i: 0, id: t ? k : "alles", topf: "wissen", name: t ? t.name : "Wissensquiz", farbe: t ? t.farbe : "gruen", zurueck: t ? "#wissen-" + k : "#start"}; runde(quiz, neu); scrollTo(0, 0); }; neu();
+}
+
+/* ---------- Allgemeinwissen lesen ---------- */
+const karteWissen = (q, k, auf) => `<details class="${k.farbe}" ${auf ? "open" : ""}><summary>${esc(q.f)}</summary><div><span class="antwort">${esc(q.r)}</span><p class="mut">${esc(q.e)}</p></div></details>`;
+function wissen() {
+  const b = lade("wissen", {});
+  setze(`<a class="zurueck" href="#start">Zurück</a><h1>Allgemeinwissen</h1><p class="mut" style="margin:8px 0 16px">Tippe auf ein Thema oder suche in allen Fragen und Antworten.</p>
+  <input type="search" id="suche" placeholder="Suchen, z. B. Goethe" aria-label="Fragen durchsuchen"><div id="erg" style="margin-top:16px"></div>`);
+  const zeig = () => { const s = $("#suche").value.trim().toLowerCase(), t = WISSEN.flatMap(k => k.fragen.filter(q => (q.f + q.r + q.e).toLowerCase().includes(s)).map(q => karteWissen(q, k, true)));
+    $("#erg").innerHTML = s.length < 2 ? `<div class="bento">${WISSEN.map(k => `<a class="kachel ${k.farbe}" href="#wissen-${k.id}"><h3>${k.name}</h3><p>${k.fragen.length} Fragen</p><span class="unten">${b[k.id] != null ? `Quiz: ${b[k.id]}/10` : "Ansehen"}</span></a>`).join("")}</div>` : t.length ? `<p class="mut">${t.length} Treffer</p><div class="liste">${t.join("")}</div>` : "<p>Nichts gefunden. Versuche ein anderes Wort.</p>"; };
+  $("#suche").oninput = zeig; zeig();
+}
+function thema(id) {
+  const k = WISSEN.find(x => x.id === id); if (!k) return geh("wissen");
+  setze(`<div class="${k.farbe}"><a class="zurueck" href="#wissen">Alle Themen</a><h1>${k.name}</h1><div class="reihe" style="margin-top:14px"><a class="knopf haupt" href="#quiz-${id}">Quiz starten</a><button class="knopf" id="alle">Alle Antworten zeigen</button></div><div class="liste">${k.fragen.map(q => karteWissen(q, k)).join("")}</div></div>`, true);
+  let auf = false; $("#alle").onclick = e => { auf = !auf; app.querySelectorAll("details").forEach(d => d.open = auf); e.target.textContent = auf ? "Antworten verstecken" : "Alle Antworten zeigen"; };
+}
+
+/* ---------- Seitenwechsel ---------- */
+function zeige() {
+  clearInterval(uhr); if (test) merke("test", test);
+  const h = location.hash.slice(1), [a, b] = h.split("-");
+  a === "test" ? zeigTest() : a === "ergebnis" ? ergebnis() : a === "ueben" ? ueben(b) : a === "quiz" ? quizSeite(b) : a === "wissen" ? (b ? thema(b) : wissen()) : start();
+  scrollTo(0, 0);
+}
+function geh(h) { if (location.hash === "#" + h) zeige(); else location.hash = h; }
+addEventListener("hashchange", zeige);
+zeige();
+}
+</script>
+</body>
+</html>
