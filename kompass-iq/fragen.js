@@ -42,7 +42,15 @@ Wie lautet der erste Satz von Artikel 1 des Grundgesetzes?|Die Würde des Mensch
 Welche Autobahn ist die längste in Deutschland?|A7|A1|A3|A9|Sie ist über 960 km lang und führt von Dänemark bis Österreich.
 In welchem Gebirge liegt der Brocken?|Harz|Schwarzwald|Erzgebirge|Rhön|Er ist 1.141 m hoch.
 Welche Stadt ist für ihren Karneval und den Dom bekannt?|Köln|Hannover|Leipzig|Kiel|Der Dom ist rund 157 m hoch.
-Was geschah am 17. Juni 1953 in der DDR?|Ein Volksaufstand|Der Mauerbau|Die Gründung der DDR|Der Mauerfall|Sowjetische Panzer schlugen ihn nieder.`},
+Was geschah am 17. Juni 1953 in der DDR?|Ein Volksaufstand|Der Mauerbau|Die Gründung der DDR|Der Mauerfall|Sowjetische Panzer schlugen ihn nieder.
+Wie heißt die Landeshauptstadt von Sachsen?|Dresden|Leipzig|Chemnitz|Zwickau|Leipzig hat mehr Einwohner.
+Wie heißt die Landeshauptstadt von Sachsen-Anhalt?|Magdeburg|Halle|Dessau|Wittenberg|Halle und Magdeburg sind etwa gleich groß.
+Wie heißt die Landeshauptstadt von Rheinland-Pfalz?|Mainz|Koblenz|Trier|Ludwigshafen|Dort sitzt auch das ZDF.
+Wie heißt die Landeshauptstadt des Saarlandes?|Saarbrücken|Saarlouis|Homburg|Neunkirchen|Sie liegt nah an Frankreich.
+Wie heißt die Landeshauptstadt von Schleswig-Holstein?|Kiel|Lübeck|Flensburg|Neumünster|Dort findet die Kieler Woche statt.
+Wie heißt die Landeshauptstadt von Nordrhein-Westfalen?|Düsseldorf|Köln|Dortmund|Essen|Köln ist die größte Stadt des Landes.
+Welche Stadt hat nach Berlin die meisten Einwohner?|Hamburg|München|Köln|Frankfurt am Main|Danach folgen München und Köln.
+Welches Tier ist im deutschen Bundeswappen?|Adler|Löwe|Bär|Falke|Der Bär gehört zum Wappen von Berlin.`},
 {id:"geografie",name:"Geografie",farbe:"blau",text:`
 Wie heißt die Hauptstadt von Australien?|Canberra|Sydney|Melbourne|Perth|Canberra wurde als Kompromiss zwischen Sydney und Melbourne gebaut.
 Welcher ist der höchste Berg der Erde über dem Meeresspiegel?|Mount Everest|K2|Kilimandscharo|Mont Blanc|Er ist rund 8.849 m hoch.
@@ -83,7 +91,15 @@ Wie heißt die Wasserstraße zwischen Atlantik und Pazifik in Mittelamerika?|Pan
 Welche Stadt liegt auf zwei Kontinenten?|Istanbul|Athen|Kairo|Moskau|Der Bosporus teilt die Stadt.
 In welchem Land steht das Taj Mahal?|Indien|Pakistan|Iran|Thailand|Es steht in Agra und ist ein Grabmal.
 Welche Insel gehört zu Italien?|Sardinien|Korsika|Kreta|Zypern|Korsika gehört zu Frankreich, Kreta zu Griechenland.
-Zwischen welchen Ländern liegen die Niagarafälle?|USA und Kanada|USA und Mexiko|Brasilien und Argentinien|Sambia und Simbabwe|Zwischen Brasilien und Argentinien liegen die Iguazú-Fälle.`},
+Zwischen welchen Ländern liegen die Niagarafälle?|USA und Kanada|USA und Mexiko|Brasilien und Argentinien|Sambia und Simbabwe|Zwischen Brasilien und Argentinien liegen die Iguazú-Fälle.
+Welcher ist der längste Fluss in Südamerika?|Amazonas|Paraná|Orinoco|Rio Magdalena|Er führt das meiste Wasser aller Flüsse.
+In welches Meer mündet der Nil?|Mittelmeer|Rotes Meer|Atlantik|Indischer Ozean|Bei Kairo beginnt sein breites Delta.
+In welches Meer mündet die Donau?|Schwarzes Meer|Mittelmeer|Ostsee|Adria|Sie entspringt im Schwarzwald.
+In welches Meer mündet der Rhein?|Nordsee|Ostsee|Mittelmeer|Ärmelkanal|Er mündet in den Niederlanden.
+Aus wie vielen Bundesstaaten bestehen die USA?|50|48|52|51|Zuletzt kamen 1959 Alaska und Hawaii dazu.
+Welches Land hat die Form eines sehr langen, schmalen Streifens?|Chile|Peru|Vietnam|Kuba|Es ist über 4.000 km lang.
+Zu welchem Staat gehört Grönland?|Dänemark|Norwegen|Kanada|Island|Es verwaltet sich weitgehend selbst.
+Welches Gebirge ist das höchste der Erde?|Himalaya|Anden|Alpen|Rocky Mountains|Die Anden sind die längste Gebirgskette an Land.`},
 {id:"geschichte",name:"Geschichte",farbe:"orange",text:`
 Wann begann der Zweite Weltkrieg in Europa?|1939|1914|1933|1941|Am 1. September 1939 mit dem deutschen Überfall auf Polen.
 Wie lange dauerte der Erste Weltkrieg?|1914 bis 1918|1912 bis 1916|1916 bis 1920|1939 bis 1945|Er endete mit dem Waffenstillstand am 11. November 1918.
@@ -124,7 +140,15 @@ Wer fand als erster Europäer den Seeweg um Afrika nach Indien?|Vasco da Gama|Fe
 Welche Regierungsform hatte Deutschland von 1919 bis 1933?|Republik|Kaiserreich|Königreich|Kirchenstaat|Sie heißt Weimarer Republik.
 Wie lange bestand die Berliner Mauer ungefähr?|28 Jahre|18 Jahre|40 Jahre|10 Jahre|Von 1961 bis 1989.
 Wann zerfiel die Sowjetunion?|1991|1989|1985|1999|Danach wurden 15 Staaten unabhängig.
-Wie hieß die Handelsvereinigung norddeutscher Städte im Mittelalter?|Hanse|Zunft|Rheinbund|Zollverein|Lübeck galt als ihre „Königin“.`},
+Wie hieß die Handelsvereinigung norddeutscher Städte im Mittelalter?|Hanse|Zunft|Rheinbund|Zollverein|Lübeck galt als ihre „Königin“.
+Wie nennt man die Schriftzeichen der alten Ägypter?|Hieroglyphen|Runen|Keilschrift|Alphabet|Der Stein von Rosette half beim Entziffern.
+Welches Volk nutzte Runen?|Germanen|Römer|Ägypter|Perser|Auch die Wikinger schrieben damit.
+Wer überquerte mit Elefanten die Alpen?|Hannibal|Caesar|Alexander der Große|Attila|Er kam aus Karthago.
+Wer schuf ein Reich von Griechenland bis Indien?|Alexander der Große|Perikles|Xerxes|Philipp II.|Er starb 323 v. Chr. mit 32 Jahren.
+Wer gründete das große Mongolenreich?|Dschingis Khan|Attila|Kublai Khan|Tamerlan|Das war 1206.
+Welche Mauer bauten die Römer in Nordengland?|Hadrianswall|Limes am Rhein|Chinesische Mauer|Klagemauer|Kaiser Hadrian ließ sie ab 122 bauen.
+Was geschah am 11. September 2001?|Anschläge auf New York und Washington|Der Mauerfall|Die Einführung des Euro|Der Beginn der Finanzkrise|Fast 3.000 Menschen starben.
+Welches jüdische Mädchen schrieb im Versteck in Amsterdam ein Tagebuch?|Anne Frank|Sophie Scholl|Edith Stein|Else Lasker-Schüler|Sie starb 1945 in Bergen-Belsen.`},
 {id:"natur",name:"Natur und Tiere",farbe:"gruen",text:`
 Welches ist das größte Tier der Erde?|Blauwal|Afrikanischer Elefant|Walhai|Pottwal|Er wird bis über 30 m lang.
 Welches Landtier läuft auf kurzer Strecke am schnellsten?|Gepard|Löwe|Windhund|Antilope|Er erreicht rund 100 km/h.
@@ -165,7 +189,15 @@ Welcher Pilz ist trotz schöner roter Kappe giftig?|Fliegenpilz|Steinpilz|Pfiffe
 Welches Tier baut Dämme?|Biber|Otter|Dachs|Bisamratte|So staut er das Wasser rund um seinen Bau.
 Woraus schlüpft ein Schmetterling?|Puppe|Ei|Kokon einer Spinne|Knospe|Aus dem Ei schlüpft zuerst die Raupe.
 Welches Tier kann seine Hautfarbe wechseln?|Chamäleon|Krokodil|Schildkröte|Igel|Es zeigt damit vor allem Stimmung und reagiert auf Temperatur.
-Wie viele Höcker hat ein Dromedar?|1|2|3|Keinen|Das Trampeltier hat zwei Höcker. Beide sind Kamele.`},
+Wie viele Höcker hat ein Dromedar?|1|2|3|Keinen|Das Trampeltier hat zwei Höcker. Beide sind Kamele.
+Welches Tier ist das schnellste im Sturzflug?|Wanderfalke|Steinadler|Mauersegler|Uhu|Er erreicht über 300 km/h.
+Wie nennt man eine Gruppe Wölfe?|Rudel|Herde|Schwarm|Rotte|Meist ist es eine Familie.
+Wie nennt man eine Gruppe Fische?|Schwarm|Rudel|Herde|Rotte|Eine Rotte ist eine Gruppe Wildschweine.
+Wie viele Arme hat ein Oktopus?|8|6|10|12|Kalmare haben zusätzlich zwei Fangarme.
+Welcher Fisch wandert zum Laichen flussaufwärts?|Lachs|Hering|Thunfisch|Kabeljau|Er kehrt in seinen Geburtsfluss zurück.
+Aus welcher Pflanze gewinnt man Leinen?|Flachs|Baumwolle|Hanf|Jute|Die Samen heißen Leinsamen.
+Bei welchem Tier trägt das Männchen den Nachwuchs aus?|Seepferdchen|Pinguin|Känguru|Delfin|Das Männchen hat eine Bruttasche.
+Welcher Vogel kann rückwärts fliegen?|Kolibri|Spatz|Schwalbe|Adler|Er schlägt dafür extrem schnell mit den Flügeln.`},
 {id:"koerper",name:"Mensch und Körper",farbe:"rot",text:`
 Welches ist das größte Organ des Menschen?|Haut|Leber|Lunge|Gehirn|Die Leber ist das größte innere Organ.
 Wie viele Knochen hat ein erwachsener Mensch ungefähr?|206|106|306|406|Babys haben mehr, viele wachsen später zusammen.
@@ -206,7 +238,15 @@ Welcher Muskel ist der wichtigste zum Atmen?|Zwerchfell|Bizeps|Bauchmuskel|Brust
 Welches Hormon macht uns abends müde?|Melatonin|Adrenalin|Insulin|Cortisol|Bei Dunkelheit bildet der Körper mehr davon.
 Was sind Antibiotika?|Mittel gegen Bakterien|Mittel gegen Viren|Schmerzmittel|Vitamine|Gegen Grippe und Erkältungsviren helfen sie nicht.
 Was sieht man bei Weitsichtigkeit schlecht?|Nahes|Fernes|Farben|Bewegtes|Kurzsichtige sehen Fernes unscharf.
-Wie lange dauert eine Schwangerschaft ab der letzten Regel ungefähr?|40 Wochen|30 Wochen|36 Wochen|50 Wochen|Das sind rund 280 Tage.`},
+Wie lange dauert eine Schwangerschaft ab der letzten Regel ungefähr?|40 Wochen|30 Wochen|36 Wochen|50 Wochen|Das sind rund 280 Tage.
+Wie heißt die äußerste Hautschicht?|Oberhaut|Lederhaut|Unterhaut|Hornhaut am Auge|Fachwort: Epidermis.
+Wie heißt der Farbstoff, der die Haut bräunt?|Melanin|Hämoglobin|Karotin|Keratin|Er schützt etwas vor UV-Strahlung.
+Wie viele Halswirbel hat ein Mensch?|7|5|12|9|Auch die Giraffe hat sieben.
+Wie heißt der dickere Knochen im Unterschenkel?|Schienbein|Wadenbein|Elle|Speiche|Elle und Speiche liegen im Unterarm.
+Wie heißt die größte Schlagader?|Aorta|Hohlvene|Halsschlagader|Lungenvene|Sie geht vom Herzen ab.
+Welche Gefäße führen Blut vom Herzen weg?|Arterien|Venen|Lymphgefäße|Nerven|Venen führen zum Herzen zurück.
+Wo wird Gallenflüssigkeit gebildet?|In der Leber|In der Gallenblase|Im Magen|In der Niere|Die Gallenblase speichert sie nur.
+Welche Zähne nutzt man vor allem zum Kauen?|Backenzähne|Schneidezähne|Eckzähne|Milchzähne|Schneidezähne beißen ab.`},
 {id:"technik",name:"Wissenschaft und Technik",farbe:"blau",text:`
 Was ist die chemische Formel von Wasser?|H₂O|CO₂|O₂|NaCl|Zwei Wasserstoffatome und ein Sauerstoffatom.
 Welches chemische Zeichen hat Gold?|Au|Ag|Go|Fe|Vom lateinischen „aurum“. Ag ist Silber.
@@ -247,7 +287,15 @@ Welche Form hat das DNA-Molekül?|Doppelhelix|Ring aus Gold|Würfel|Kugel|Sie si
 Welcher Motor zündet ohne Zündkerze?|Dieselmotor|Ottomotor|Wankelmotor|Elektromotor|Der Kraftstoff entzündet sich durch die heiße, verdichtete Luft.
 Welches Gas entsteht hauptsächlich beim Verbrennen von Kohle?|Kohlendioxid|Sauerstoff|Helium|Wasserstoff|Es verstärkt den Treibhauseffekt.
 Mit welcher Skala wurde die Stärke von Erdbeben bekannt?|Richterskala|Beaufortskala|Celsiusskala|Fujitaskala|Die Beaufortskala misst Wind, die Fujitaskala Tornados.
-Wie viel ist die Kreiszahl Pi gerundet?|3,14|2,72|1,62|4,13|Umfang geteilt durch Durchmesser eines Kreises.`},
+Wie viel ist die Kreiszahl Pi gerundet?|3,14|2,72|1,62|4,13|Umfang geteilt durch Durchmesser eines Kreises.
+Welches chemische Zeichen hat Sauerstoff?|O|S|Sa|Ox|S steht für Schwefel.
+Welches chemische Zeichen hat Kohlenstoff?|C|K|Ko|Ca|K steht für Kalium, Ca für Kalzium.
+Welches Gas lässt Ballons nach oben steigen und ist nicht brennbar?|Helium|Wasserstoff|Sauerstoff|Kohlendioxid|Wasserstoff ist noch leichter, aber brennbar.
+Aus welchen Metallen besteht Messing?|Kupfer und Zink|Kupfer und Zinn|Eisen und Nickel|Gold und Silber|Kupfer und Zinn ergeben Bronze.
+Wie heißt der Übergang von fest direkt zu gasförmig?|Sublimation|Kondensation|Schmelzen|Verdunstung|Trockeneis macht das.
+Welcher Stoff rostet?|Eisen|Aluminium|Gold|Kupfer|Rost ist Eisenoxid. Kupfer bekommt eine grüne Patina.
+Welches Gerät vergrößert sehr kleine Dinge?|Mikroskop|Teleskop|Periskop|Stethoskop|Ein Teleskop zeigt ferne Dinge.
+Was speichert ein Akku?|Elektrische Energie in chemischer Form|Licht|Magnetfelder allein|Wärme allein|Beim Laden läuft die chemische Reaktion rückwärts.`},
 {id:"weltall",name:"Weltall",farbe:"lila",text:`
 Wie viele Planeten hat unser Sonnensystem?|8|7|9|10|Pluto gilt seit 2006 als Zwergplanet.
 Welcher ist der größte Planet im Sonnensystem?|Jupiter|Saturn|Neptun|Erde|Er ist im Durchmesser rund 11-mal so groß wie die Erde.
@@ -288,7 +336,15 @@ Wie erzeugt die Sonne ihre Energie?|Durch Kernfusion|Durch Verbrennung von Kohle
 Welcher Stern steht fast genau über dem Nordpol?|Polarstern|Sirius|Beteigeuze|Wega|Mit ihm findet man nachts die Himmelsrichtung Norden.
 Welcher Stern ist am Nachthimmel der hellste?|Sirius|Polarstern|Wega|Rigel|Er steht im Sternbild Großer Hund.
 Woraus besteht der Schweif eines Kometen?|Aus Gas und Staub|Aus Feuer|Aus Metall|Aus Licht allein|Nahe der Sonne taut das Eis des Kometen auf.
-Wo liegt der Asteroidengürtel?|Zwischen Mars und Jupiter|Zwischen Erde und Mond|Zwischen Venus und Erde|Hinter Neptun|Hinter Neptun liegt der Kuipergürtel.`},
+Wo liegt der Asteroidengürtel?|Zwischen Mars und Jupiter|Zwischen Erde und Mond|Zwischen Venus und Erde|Hinter Neptun|Hinter Neptun liegt der Kuipergürtel.
+Welche Planeten haben keinen Mond?|Merkur und Venus|Mars und Erde|Jupiter und Saturn|Uranus und Neptun|Der Mars hat zwei kleine Monde.
+Wie heißen die zwei Monde des Mars?|Phobos und Deimos|Io und Europa|Titan und Rhea|Triton und Charon|Die Namen bedeuten Furcht und Schrecken.
+Wie heißt der größte Mond des Saturn?|Titan|Europa|Ganymed|Triton|Er hat eine dichte Atmosphäre.
+Wie heißt der große Sturm auf dem Jupiter?|Großer Roter Fleck|Großer Wagen|Olympus Mons|Roter Riese|Er ist größer als die Erde.
+Wie heißt der höchste Vulkan im Sonnensystem?|Olympus Mons|Ätna|Mauna Kea|Maat Mons|Er steht auf dem Mars und ist rund 22 km hoch.
+Wie viele Sterne bilden den Großen Wagen?|7|5|9|12|Er gehört zum Sternbild Großer Bär.
+Was ist die ISS?|Internationale Raumstation|Ein Satellit für Fernsehen|Eine Mondbasis|Eine Rakete|Seit November 2000 ist sie dauerhaft bewohnt.
+Welche Mondphase liegt vor, wenn man den Mond nicht sieht?|Neumond|Vollmond|Halbmond|Blutmond|Die beleuchtete Seite zeigt dann von uns weg.`},
 {id:"kultur",name:"Kunst, Musik, Literatur",farbe:"lila",text:`
 Wer malte die Mona Lisa?|Leonardo da Vinci|Michelangelo|Raffael|Vincent van Gogh|Sie hängt im Louvre in Paris.
 Wer schrieb „Faust“?|Johann Wolfgang von Goethe|Friedrich Schiller|Heinrich Heine|Thomas Mann|Der erste Teil erschien 1808.
@@ -329,7 +385,15 @@ Welcher Maler ist für schmelzende Uhren bekannt?|Salvador Dalí|Pablo Picasso|R
 Wer malte „Der Schrei“?|Edvard Munch|Vincent van Gogh|Gustav Klimt|Paul Klee|Munch kam aus Norwegen.
 Wer malte „Der Kuss“ mit viel Gold?|Gustav Klimt|Egon Schiele|Edvard Munch|Auguste Renoir|Das Bild hängt im Belvedere in Wien.
 Wer ist bekannt für viele Bilder von Seerosen?|Claude Monet|Paul Cézanne|Edgar Degas|Henri Matisse|Er malte sie in seinem Garten in Giverny.
-Aus welcher Stadt kamen die Beatles?|Liverpool|London|Manchester|Birmingham|In Hamburg spielten sie Anfang der 1960er in Clubs.`},
+Aus welcher Stadt kamen die Beatles?|Liverpool|London|Manchester|Birmingham|In Hamburg spielten sie Anfang der 1960er in Clubs.
+Wer schrieb „Die Schatzinsel“?|Robert Louis Stevenson|Mark Twain|Daniel Defoe|Jules Verne|Daniel Defoe schrieb „Robinson Crusoe“.
+Wer schrieb „Tom Sawyer“?|Mark Twain|Jack London|Charles Dickens|Ernest Hemingway|Der Junge lebt am Mississippi.
+Wer schrieb „In 80 Tagen um die Welt“?|Jules Verne|H. G. Wells|Alexandre Dumas|Victor Hugo|Hauptfigur ist Phileas Fogg.
+Wer schrieb „Die drei Musketiere“?|Alexandre Dumas|Victor Hugo|Jules Verne|Molière|„Einer für alle, alle für einen!“
+Wer schrieb „Der alte Mann und das Meer“?|Ernest Hemingway|John Steinbeck|Mark Twain|Herman Melville|Herman Melville schrieb „Moby-Dick“.
+Wer schrieb das Märchen „Die kleine Meerjungfrau“?|Hans Christian Andersen|Brüder Grimm|Wilhelm Hauff|Charles Perrault|Er kam aus Dänemark.
+Wer schrieb „Die Physiker“?|Friedrich Dürrenmatt|Max Frisch|Bertolt Brecht|Peter Handke|Dürrenmatt kam aus der Schweiz.
+Wer malte den „Feldhasen“?|Albrecht Dürer|Lucas Cranach|Hans Holbein|Caspar David Friedrich|Dürer lebte in Nürnberg.`},
 {id:"wirtschaft",name:"Politik und Wirtschaft",farbe:"gold",text:`
 Wie viele Mitgliedsstaaten hat die EU seit dem Brexit?|27|25|28|30|Großbritannien trat am 31. Januar 2020 aus.
 Wo sitzt die Europäische Zentralbank?|Frankfurt am Main|Brüssel|Straßburg|Luxemburg|Sie steuert die Geldpolitik für den Euro.
@@ -370,7 +434,15 @@ Welche Pflichtversicherung zahlt bei Arbeitslosigkeit?|Arbeitslosenversicherung|
 Was bedeutet die Abkürzung GmbH?|Gesellschaft mit beschränkter Haftung|Gemeinschaft mit besonderer Haftung|Gesellschaft mit besonderem Handel|Großbetrieb mit Haftung|Das Mindest-Stammkapital beträgt 25.000 €.
 Was ist ein Import?|Einfuhr von Waren|Ausfuhr von Waren|Verkauf im Inland|Steuer auf Waren|Das Gegenteil heißt Export.
 Welche Währung hat Großbritannien?|Pfund Sterling|Euro|Dollar|Krone|Ein Pfund hat 100 Pence.
-Welche Währung hat Japan?|Yen|Yuan|Won|Baht|Der Yuan gehört zu China, der Won zu Korea.`},
+Welche Währung hat Japan?|Yen|Yuan|Won|Baht|Der Yuan gehört zu China, der Won zu Korea.
+Wie viele Euro-Cent-Münzen gibt es?|6|5|7|8|1, 2, 5, 10, 20 und 50 Cent.
+Welcher ist der größte Euro-Schein, der noch neu ausgegeben wird?|200 €|500 €|100 €|1.000 €|500-Euro-Scheine gelten weiter, werden aber nicht mehr neu ausgegeben.
+Was macht das Finanzamt?|Es erhebt Steuern|Es druckt Geld|Es vergibt Kredite|Es prüft Autos|Dort gibt man die Steuererklärung ab.
+Wofür steht SCHUFA im Alltag?|Auskunft über die Kreditwürdigkeit|Eine Krankenkasse|Eine Schule|Ein Finanzamt|Einmal im Jahr gibt es eine kostenlose Datenkopie.
+Wie viele Tage Urlaub gibt das Gesetz bei einer 5-Tage-Woche mindestens?|20|24|30|14|Bei einer 6-Tage-Woche sind es 24.
+Wer regiert ein Bundesland in den meisten Fällen?|Ministerpräsident oder Ministerpräsidentin|Bundeskanzler|Landrat|Bürgermeister jeder Stadt|In den Stadtstaaten heißt das Amt anders.
+Wie lange ist die Amtszeit des US-Präsidenten?|4 Jahre|5 Jahre|6 Jahre|8 Jahre|Man kann höchstens zweimal gewählt werden.
+Wie heißt die Börse in New York an der berühmten Straße?|Wall Street|Fleet Street|Broadway|Fifth Avenue|Dort steht die New York Stock Exchange.`},
 {id:"alltag",name:"Sport und Alltag",farbe:"gruen",text:`
 Wie viele Spieler einer Fußballmannschaft stehen zu Beginn auf dem Feld?|11|10|9|12|Der Torwart ist mitgezählt.
 Wie oft wurde Deutschland bis 2014 Fußball-Weltmeister der Männer?|4-mal|3-mal|2-mal|5-mal|1954, 1974, 1990 und 2014.
@@ -411,7 +483,15 @@ Wie viele Stunden hat eine Woche?|168|144|148|172|7 × 24.
 Wie viele Zentimeter hat ein Zoll ungefähr?|2,54|1,54|3,54|10|Bildschirme misst man in Zoll.
 Wie viele Quadratmeter hat ein Hektar?|10.000|1.000|100|100.000|Das ist ein Quadrat von 100 m Seitenlänge.
 Welche römische Zahl steht für 50?|L|C|D|X|C ist 100, D ist 500, X ist 10.
-In welche Tonne gehört eine leere Batterie?|In keine, zur Sammelstelle|Restmüll|Gelbe Tonne|Biotonne|Geschäfte, die Batterien verkaufen, nehmen sie zurück.`},
+In welche Tonne gehört eine leere Batterie?|In keine, zur Sammelstelle|Restmüll|Gelbe Tonne|Biotonne|Geschäfte, die Batterien verkaufen, nehmen sie zurück.
+Welche Waschtemperatur eignet sich meist für Wolle?|30 °C im Wollprogramm|60 °C|90 °C|75 °C|Bei Hitze verfilzt sie.
+Was hilft gegen Kalk im Wasserkocher?|Zitronensäure oder Essig|Mehl|Öl|Zucker|Danach gut ausspülen.
+Womit löscht man brennendes Fett?|Deckel auflegen|Wasser daraufgießen|Pusten|Mehl daraufwerfen|Wasser führt zu einer gefährlichen Stichflamme.
+Wie viele Buchstaben hat das Alphabet ohne Umlaute und ß?|26|24|28|30|Dazu kommen ä, ö, ü und ß.
+Welche Farbe hat die Papiertonne meistens?|Blau|Gelb|Braun|Schwarz|Je nach Ort kann das anders sein.
+Wie viele Tage hat der Februar in einem normalen Jahr?|28|29|30|31|Alle vier Jahre sind es meist 29.
+Wann werden die Uhren auf Sommerzeit gestellt?|Am letzten Sonntag im März|Am 1. April|Am letzten Sonntag im Oktober|Am 21. Juni|Die Uhr wird eine Stunde vorgestellt.
+Welche Karte ist beim Skat der höchste Trumpf im Farbspiel?|Kreuz-Bube|Kreuz-Ass|Herz-Dame|Pik-Bube|Man nennt ihn „den Alten“.`},
 {id:"hauptstaedte",name:"Länder und Hauptstädte",farbe:"blau",text:`
 Wie heißt die Hauptstadt von Frankreich?|Paris|Lyon|Marseille|Nizza|Dort steht der Eiffelturm.
 Wie heißt die Hauptstadt von Spanien?|Madrid|Barcelona|Sevilla|Valencia|Barcelona ist die Hauptstadt der Region Katalonien.
@@ -432,7 +512,27 @@ Wie heißt die Hauptstadt der USA?|Washington, D.C.|New York|Los Angeles|Chicago
 Wie heißt die Hauptstadt von Argentinien?|Buenos Aires|Santiago|Montevideo|Córdoba|Santiago gehört zu Chile, Montevideo zu Uruguay.
 Wie heißt die Hauptstadt von Ägypten?|Kairo|Alexandria|Luxor|Gizeh|Die Pyramiden stehen gleich nebenan in Gizeh.
 Wie heißt die Hauptstadt von Marokko?|Rabat|Casablanca|Marrakesch|Fès|Casablanca ist die größte Stadt.
-Wie heißt die Hauptstadt von Neuseeland?|Wellington|Auckland|Christchurch|Queenstown|Auckland ist die größte Stadt.`},
+Wie heißt die Hauptstadt von Neuseeland?|Wellington|Auckland|Christchurch|Queenstown|Auckland ist die größte Stadt.
+Wie heißt die Hauptstadt von Italien?|Rom|Mailand|Venedig|Turin|Mitten in der Stadt liegt der Staat Vatikan.
+Wie heißt die Hauptstadt von Österreich?|Wien|Salzburg|Graz|Linz|Dort leben rund 2 Millionen Menschen.
+Wie heißt die Hauptstadt von Belgien?|Brüssel|Antwerpen|Gent|Brügge|Dort haben auch EU und NATO ihren Sitz.
+Wie heißt die Hauptstadt von Tschechien?|Prag|Brünn|Pilsen|Bratislava|Bratislava gehört zur Slowakei.
+Wie heißt die Hauptstadt von Schweden?|Stockholm|Göteborg|Malmö|Uppsala|Sie liegt auf mehreren Inseln.
+Wie heißt die Hauptstadt von Irland?|Dublin|Belfast|Cork|Galway|Belfast ist die Hauptstadt von Nordirland.
+Wie heißt die Hauptstadt von Island?|Reykjavík|Oslo|Akureyri|Nuuk|Nuuk ist die Hauptstadt von Grönland.
+Wie heißt die Hauptstadt von Serbien?|Belgrad|Zagreb|Sarajevo|Niš|Sarajevo gehört zu Bosnien und Herzegowina.
+Wie heißt die Hauptstadt von Albanien?|Tirana|Durrës|Pristina|Skopje|Pristina gehört zum Kosovo.
+Wie heißt die Hauptstadt von Litauen?|Vilnius|Riga|Tallinn|Kaunas|Riga gehört zu Lettland, Tallinn zu Estland.
+Wie heißt die Hauptstadt von Russland?|Moskau|Sankt Petersburg|Nowosibirsk|Kasan|Dort steht der Kreml.
+Wie heißt die Hauptstadt von Mexiko?|Mexiko-Stadt|Cancún|Guadalajara|Acapulco|Sie liegt auf über 2.200 m Höhe.
+Wie heißt die Hauptstadt von Kuba?|Havanna|Santiago de Cuba|Varadero|San Juan|San Juan gehört zu Puerto Rico.
+Wie heißt die Hauptstadt von Peru?|Lima|Cusco|Quito|La Paz|Quito gehört zu Ecuador.
+Wie heißt die Hauptstadt von Indien?|Neu-Delhi|Mumbai|Kalkutta|Bangalore|Mumbai ist das Zentrum der Filmindustrie.
+Wie heißt die Hauptstadt von Thailand?|Bangkok|Phuket|Hanoi|Chiang Mai|Hanoi gehört zu Vietnam.
+Wie heißt die Hauptstadt von Südkorea?|Seoul|Busan|Pjöngjang|Incheon|Pjöngjang gehört zu Nordkorea.
+Wie heißt die Hauptstadt des Iran?|Teheran|Bagdad|Isfahan|Kabul|Bagdad gehört zum Irak, Kabul zu Afghanistan.
+Wie heißt die Hauptstadt von Kenia?|Nairobi|Mombasa|Kampala|Daressalam|Kampala gehört zu Uganda.
+Wie heißt die Hauptstadt von Saudi-Arabien?|Riad|Mekka|Dschidda|Medina|Mekka ist die heiligste Stadt des Islam.`},
 {id:"erfinder",name:"Erfinder und Entdecker",farbe:"orange",text:`
 Wer bekam 1880 ein Patent für eine alltagstaugliche Glühlampe?|Thomas Edison|Nikola Tesla|Alexander Graham Bell|Werner von Siemens|Auch Joseph Swan in England arbeitete daran.
 Wer bekam 1876 das Patent für das Telefon?|Alexander Graham Bell|Thomas Edison|Guglielmo Marconi|Samuel Morse|Philipp Reis hatte schon 1861 ein Telefon vorgeführt.
@@ -453,7 +553,27 @@ Wer stand 1953 zuerst auf dem Mount Everest?|Edmund Hillary und Tenzing Norgay|R
 Welcher Händler aus Venedig reiste im 13. Jahrhundert nach China?|Marco Polo|Amerigo Vespucci|Christoph Kolumbus|Giovanni Caboto|Sein Reisebericht machte ihn berühmt.
 Nach wem ist Amerika benannt?|Amerigo Vespucci|Christoph Kolumbus|Ferdinand Magellan|Hernán Cortés|Er erkannte, dass es ein eigener Kontinent ist.
 Wer erfand die Blindenschrift aus Punkten?|Louis Braille|Samuel Morse|Johannes Gutenberg|Helen Keller|Er erblindete selbst als Kind.
-Wer veröffentlichte 1869 ein Periodensystem der Elemente?|Dmitri Mendelejew|Antoine Lavoisier|Niels Bohr|John Dalton|Er sagte sogar noch unbekannte Elemente voraus.`},
+Wer veröffentlichte 1869 ein Periodensystem der Elemente?|Dmitri Mendelejew|Antoine Lavoisier|Niels Bohr|John Dalton|Er sagte sogar noch unbekannte Elemente voraus.
+Wer entwickelte die Dampfmaschine entscheidend weiter?|James Watt|George Stephenson|Thomas Edison|Robert Fulton|Nach ihm ist die Einheit Watt benannt.
+Wer baute 1829 die Lokomotive „Rocket“?|George und Robert Stephenson|James Watt|Rudolf Diesel|Carl Benz|Sie gewann ein berühmtes Wettrennen bei Rainhill.
+Wer ließ 1783 den ersten bemannten Heißluftballon steigen?|Brüder Montgolfier|Brüder Wright|Otto Lilienthal|Graf Zeppelin|Das war in Frankreich.
+Wer baute die großen starren Luftschiffe in Deutschland?|Graf Ferdinand von Zeppelin|Hugo Junkers|Claude Dornier|Otto Lilienthal|Das erste flog 1900 über dem Bodensee.
+Wer flog 1927 allein nonstop von New York nach Paris?|Charles Lindbergh|Amelia Earhart|Louis Blériot|Howard Hughes|Er brauchte rund 33½ Stunden.
+Wer flog 1932 als erste Frau allein über den Atlantik?|Amelia Earhart|Bertha Benz|Elly Beinhorn|Walentina Tereschkowa|1937 verschwand sie bei einem Weltumrundungsversuch.
+Wer produzierte Autos ab 1913 am Fließband?|Henry Ford|Carl Benz|André Citroën|Ferdinand Porsche|So wurde das Modell T billiger.
+Wer erfand das Morsealphabet mit?|Samuel Morse|Louis Braille|Alexander Bell|Guglielmo Marconi|SOS ist dreimal kurz, dreimal lang, dreimal kurz.
+Wer machte die drahtlose Funktelegrafie praktisch nutzbar?|Guglielmo Marconi|Samuel Morse|Heinrich Hertz|Thomas Edison|1901 funkte er über den Atlantik.
+Wer wies 1886 elektromagnetische Wellen nach?|Heinrich Hertz|Max Planck|Georg Ohm|Alessandro Volta|Nach ihm ist die Einheit der Frequenz benannt.
+Wer erfand die elektrische Batterie um 1800?|Alessandro Volta|Luigi Galvani|André-Marie Ampère|Michael Faraday|Nach ihm ist die Einheit Volt benannt.
+Welche Technik ist eng mit Nikola Tesla verbunden?|Wechselstrom|Dampfmaschine|Dynamit|Fotografie|Er wurde im heutigen Kroatien geboren.
+Wer meldete 1873 mit Jacob Davis die Jeans mit Nieten zum Patent an?|Levi Strauss|Hugo Boss|Karl Lagerfeld|Adi Dassler|Er kam aus Franken.
+Wer gründete Adidas?|Adi Dassler|Rudolf Dassler|Hugo Boss|Phil Knight|Sein Bruder Rudolf gründete Puma.
+Wer erfand die Currywurst der bekannten Berliner Geschichte nach?|Herta Heuwer|Melitta Bentz|Margarete Steiff|Käthe Kruse|Das war 1949.
+Wer erfand den Kaffeefilter aus Papier?|Melitta Bentz|Margarete Steiff|Käthe Kruse|Bertha Benz|Sie meldete ihn 1908 an.
+Wer entdeckte 1938 mit Fritz Straßmann die Kernspaltung?|Otto Hahn|Max Planck|Werner Heisenberg|Robert Bunsen|Lise Meitner lieferte die physikalische Erklärung.
+Wer begründete die Quantentheorie im Jahr 1900?|Max Planck|Albert Einstein|Niels Bohr|Erwin Schrödinger|Nach ihm ist eine Forschungsgesellschaft benannt.
+Welche zwei Forscher beschrieben 1953 die Doppelhelix der DNA?|James Watson und Francis Crick|Pierre und Marie Curie|Koch und Pasteur|Darwin und Wallace|Wichtige Röntgenbilder kamen von Rosalind Franklin.
+Wer erforschte im 18. Jahrhundert mit drei Reisen den Pazifik?|James Cook|Francis Drake|Abel Tasman|Vasco da Gama|1779 starb er auf Hawaii.`},
 {id:"religion",name:"Religion und Feste",farbe:"lila",text:`
 Welche Religion hat weltweit die meisten Anhänger?|Christentum|Islam|Hinduismus|Buddhismus|Der Islam steht an zweiter Stelle.
 Wie heißt das heilige Buch des Islam?|Koran|Bibel|Thora|Veda|Er ist in 114 Suren eingeteilt.
@@ -474,7 +594,27 @@ Wie heißt das jüdische Lichterfest?|Chanukka|Pessach|Purim|Jom Kippur|Es dauer
 Aus welchem Land stammt der Hinduismus?|Indien|China|Japan|Ägypten|Auch der Buddhismus entstand dort.
 Wie heißt das Oberhaupt der katholischen Kirche?|Papst|Patriarch|Imam|Rabbi|Er lebt im Vatikan.
 Wann ist in Deutschland Nikolaustag?|6. Dezember|24. Dezember|11. November|1. Dezember|Der Heilige lebte in Myra in der heutigen Türkei.
-Woran erinnert der Reformationstag am 31. Oktober?|An Luthers Thesen von 1517|An den Mauerfall|An alle Heiligen|An die Ernte|Allerheiligen ist einen Tag später.`},
+Woran erinnert der Reformationstag am 31. Oktober?|An Luthers Thesen von 1517|An den Mauerfall|An alle Heiligen|An die Ernte|Allerheiligen ist einen Tag später.
+Wie heißt das wichtigste Gebet der Christen?|Vaterunser|Rosenkranz|Psalm|Credo|Jesus lehrte es nach der Bibel seine Jünger.
+Wie heißen die fünf Bücher Mose im Judentum?|Thora|Talmud|Koran|Evangelium|Sie werden von Hand auf Rollen geschrieben.
+Wie viele Evangelien stehen in der Bibel?|4|3|5|12|Matthäus, Markus, Lukas und Johannes.
+Wer verriet Jesus nach der Bibel?|Judas|Petrus|Thomas|Paulus|Petrus verleugnete ihn dreimal.
+In welcher Stadt wurde Jesus nach der Bibel geboren?|Bethlehem|Nazareth|Jerusalem|Jericho|In Nazareth wuchs er auf.
+Wer waren nach der Bibel die ersten Menschen?|Adam und Eva|Kain und Abel|Abraham und Sara|Maria und Josef|Kain und Abel waren ihre Söhne.
+Wen besiegte David in der Bibel mit einer Schleuder?|Goliath|Samson|Pharao|Herodes|David wurde später König.
+Wie viele Säulen hat der Islam?|5|4|7|3|Bekenntnis, Gebet, Almosen, Fasten und Pilgerfahrt.
+Wie oft beten Muslime üblicherweise am Tag?|5-mal|3-mal|1-mal|7-mal|Die Zeiten richten sich nach der Sonne.
+Wie heißt der Prophet, dem im Islam der Koran offenbart wurde?|Mohammed|Isa|Ibrahim|Musa|Er wurde um 570 in Mekka geboren.
+Welcher Tag ist im Islam der Tag des Gemeinschaftsgebets?|Freitag|Samstag|Sonntag|Montag|Im Judentum ist der Samstag heilig, im Christentum der Sonntag.
+Welche Stadt ist Juden, Christen und Muslimen heilig?|Jerusalem|Rom|Mekka|Bethlehem|Dort stehen Klagemauer, Grabeskirche und Felsendom.
+Wie heißen Speisen, die Juden nach ihren Regeln essen dürfen?|Koscher|Halal|Vegan|Fair|Im Islam heißt das Erlaubte „halal“.
+Wer war der Begründer des Buddhismus?|Siddhartha Gautama|Konfuzius|Laozi|Dalai Lama|„Buddha“ heißt „der Erwachte“.
+Welches Tier gilt im Hinduismus als heilig?|Kuh|Schwein|Hund|Pferd|Viele Hindus essen kein Rindfleisch.
+Wie heißt das hinduistische Lichterfest?|Diwali|Holi|Vesakh|Chanukka|Holi ist das Fest der Farben.
+Welche Konfession feiert Fronleichnam?|Die katholische|Die evangelische|Die anglikanische allein|Keine|Es liegt 60 Tage nach Ostern, wenn man den Ostersonntag mitzählt.
+Wie viele Kerzen hat ein Adventskranz normalerweise?|4|3|5|24|Jeden Sonntag wird eine mehr angezündet.
+An welchem Tag kommen die Heiligen Drei Könige?|6. Januar|1. Januar|24. Dezember|2. Februar|Sie heißen Caspar, Melchior und Balthasar.
+An welchem Tag ziehen Kinder mit Laternen zu Sankt Martin?|11. November|6. Dezember|31. Oktober|1. November|Martin teilte seinen Mantel mit einem Bettler.`},
 {id:"essen",name:"Essen und Trinken",farbe:"gruen",text:`
 Woraus wird Tofu gemacht?|Sojabohnen|Kichererbsen|Weizen|Reis|Er enthält viel pflanzliches Eiweiß.
 Aus welchem Getreide wird klassische italienische Pasta gemacht?|Hartweizen|Roggen|Hafer|Gerste|Eine Zutat reicht: Hartweizengrieß und Wasser.
@@ -495,7 +635,27 @@ Welche Zutaten erlaubte das bayerische Reinheitsgebot von 1516?|Gerste, Hopfen, 
 Welches Obst hat besonders viel Kalium und ist krumm?|Banane|Apfel|Birne|Kiwi|Botanisch ist sie eine Beere.
 Was ist ein Dürüm?|Dünnes, gerolltes Fladenbrot mit Füllung|Eine Suppe|Ein Milchgetränk|Eine Süßspeise|Das türkische Wort bedeutet „Rolle“.
 Welches Getränk besteht aus Joghurt, Wasser und Salz?|Ayran|Kefir|Raki|Lassi mit Mango|Es ist in der Türkei sehr beliebt.
-Wer darf keinen Honig bekommen?|Babys unter einem Jahr|Menschen über 60|Schulkinder|Sportler|Er kann Bakterien enthalten, die für Babys gefährlich sind.`},
+Wer darf keinen Honig bekommen?|Babys unter einem Jahr|Menschen über 60|Schulkinder|Sportler|Er kann Bakterien enthalten, die für Babys gefährlich sind.
+Aus welchem Land stammt das Croissant in seiner heutigen Form?|Frankreich|Italien|Belgien|Spanien|Vorbild war das Wiener Kipferl.
+Aus welchem Land stammt der Döner Kebab ursprünglich?|Türkei|Griechenland|Libanon|Deutschland|Im Fladenbrot wurde er in Berlin sehr beliebt.
+Aus welchem Land kommt Gulasch?|Ungarn|Österreich|Tschechien|Polen|Typisch ist viel Paprika.
+Aus welchem Land kommen Tacos?|Mexiko|Spanien|Kuba|Peru|Sie werden in Maisfladen gefüllt.
+Welches Land ließ seine Borschtsch-Kochkultur 2022 von der UNESCO schützen?|Ukraine|Ungarn|Finnland|Italien|Rote Bete gibt ihr die Farbe.
+Aus welchem Land kommt Kimchi?|Korea|Japan|China|Vietnam|Es ist scharf eingelegter, vergorener Kohl.
+Welche Zutaten hat ein klassisches Pesto alla genovese?|Basilikum, Pinienkerne, Käse, Öl, Knoblauch|Tomaten und Sahne|Petersilie und Butter|Spinat und Ei|Es kommt aus Genua.
+Welcher Käse gehört in klassisches Tiramisu?|Mascarpone|Mozzarella|Parmesan|Ricotta|Dazu kommen Löffelbiskuits, Kaffee und Kakao.
+Aus welcher Milch wird echter Mozzarella di Bufala gemacht?|Büffelmilch|Kuhmilch|Ziegenmilch|Schafmilch|Normaler Mozzarella ist aus Kuhmilch.
+Welche Wurst isst man in Bayern traditionell vor 12 Uhr?|Weißwurst|Bratwurst|Blutwurst|Mettwurst|Dazu gibt es süßen Senf und Brezn.
+Welches Gemüse war vor 1492 in Europa unbekannt?|Kartoffel|Karotte|Kohl|Zwiebel|Auch Tomate, Mais und Paprika kamen aus Amerika.
+Woraus wird Popcorn gemacht?|Mais|Reis|Weizen|Hirse|Das Wasser im Korn verdampft und sprengt es.
+Woraus wird Wodka meistens hergestellt?|Getreide oder Kartoffeln|Trauben|Zuckerrohr|Agaven|Aus Zuckerrohr macht man Rum.
+Woraus wird Tequila gemacht?|Blaue Agave|Kaktusfeige|Zuckerrohr|Mais|Er kommt aus Mexiko.
+Woraus wird Tahin gemacht?|Sesam|Mandeln|Mohn|Kürbiskernen|Es gehört in Hummus.
+Welches Vitamin steckt besonders viel in Karotten als Vorstufe?|Vitamin A|Vitamin C|Vitamin D|Vitamin K|Die Vorstufe heißt Beta-Carotin.
+Bei welcher Temperatur sollte ein Kühlschrank ungefähr stehen?|7 °C oder kälter|12 °C|15 °C|−5 °C|Gefriergeräte sollten −18 °C haben.
+Was bedeutet „Mindestens haltbar bis“?|Danach ist es oft noch gut, erst prüfen|Danach ist es immer giftig|Vorher darf man es nicht essen|Es ist nur für Händler|Bei „zu verbrauchen bis“ gilt das nicht.
+Welches Lebensmittel stammt immer vom Tier?|Eier|Nudeln|Brot|Margarine|Veganer verzichten darauf.
+Was bedeutet „al dente“?|Bissfest gekocht|Sehr weich gekocht|Scharf gewürzt|Kalt serviert|Wörtlich heißt es „für den Zahn“.`},
 {id:"computer",name:"Computer und Internet",farbe:"rot",text:`
 Wofür steht WWW?|World Wide Web|World Web Wide|Wide World Web|Web World Wide|Es ist nur ein Teil des Internets.
 Was ist ein Browser?|Ein Programm zum Ansehen von Webseiten|Ein Virenschutz|Eine Suchmaschine|Ein Drucker|Beispiele: Chrome, Firefox, Safari und Edge.
@@ -516,7 +676,355 @@ Was macht ein Router?|Er verbindet das Heimnetz mit dem Internet|Er druckt Dokum
 Wofür steht KI?|Künstliche Intelligenz|Kabel-Internet|Kommunikations-Index|Konto-Information|Englisch: AI, artificial intelligence.
 Welches Dateiformat ist ein Bildformat?|JPG|MP3|DOCX|ZIP|MP3 ist Ton, DOCX ein Textdokument, ZIP ein Archiv.
 Mit welcher Tastenkombination kopiert man unter Windows?|Strg + C|Strg + V|Strg + X|Strg + Z|V fügt ein, X schneidet aus, Z macht rückgängig.
-Was war Bitcoin, als er 2009 startete?|Die erste Kryptowährung|Eine Bank|Ein Bezahldienst von Google|Eine Aktie|Der Erfinder nennt sich Satoshi Nakamoto.`}
+Was war Bitcoin, als er 2009 startete?|Die erste Kryptowährung|Eine Bank|Ein Bezahldienst von Google|Eine Aktie|Der Erfinder nennt sich Satoshi Nakamoto.
+Welche Zahlen benutzt das Hexadezimalsystem neben 0 bis 9?|A bis F|A bis Z|X und Y|I, V und X|Es hat 16 Zeichen.
+Wofür steht USB?|Universal Serial Bus|United System Board|Universal Storage Box|Ultra Speed Bit|USB-C kann man beidseitig einstecken.
+Wofür steht PDF?|Portable Document Format|Personal Data File|Print Document File|Public Data Format|Es sieht auf jedem Gerät gleich aus.
+Wofür steht WLAN?|Drahtloses lokales Netzwerk|Weltweites Netzwerk|Kabelnetz|Funkloch|Im Englischen sagt man meist Wi-Fi.
+Wofür steht GPS?|Global Positioning System|General Phone Service|Global Power System|Geo Photo System|Es ist das Satellitensystem der USA.
+Wie heißt das europäische Satelliten-Navigationssystem?|Galileo|GLONASS|BeiDou|GPS|GLONASS gehört Russland, BeiDou China.
+Was macht eine Suchmaschine?|Sie findet Webseiten zu Suchwörtern|Sie repariert den Computer|Sie verschickt E-Mails|Sie druckt Seiten|Beispiele: Google, Bing und DuckDuckGo.
+Wer gründete Google?|Larry Page und Sergey Brin|Bill Gates und Paul Allen|Steve Jobs und Steve Wozniak|Jeff Bezos und Elon Musk|Das war 1998.
+Welche Firma brachte ChatGPT heraus?|OpenAI|Google|Meta|Apple|Es wurde Ende November 2022 veröffentlicht.
+Welcher Computer schlug 1997 Schachweltmeister Kasparow?|Deep Blue|AlphaGo|Watson|HAL 9000|Er wurde von IBM gebaut.
+Nach wem ist der Test benannt, ob eine Maschine wie ein Mensch wirkt?|Alan Turing|Konrad Zuse|Ada Lovelace|Bill Gates|Turing half auch, die Enigma zu entschlüsseln.
+Wer gilt als erste Programmiererin der Welt?|Ada Lovelace|Marie Curie|Grace Hopper|Hedy Lamarr|Sie beschrieb 1843 ein Programm für eine Rechenmaschine.
+Welches Tier ist das Maskottchen von Linux?|Pinguin|Fuchs|Elefant|Schlange|Er heißt Tux.
+Was ist HTML?|Eine Sprache für den Aufbau von Webseiten|Ein Betriebssystem|Ein Virus|Eine Kamera|CSS sorgt für das Aussehen.
+Was ist ein Trojaner am Computer?|Schadsoftware, die sich als nützlich tarnt|Ein Virenschutz|Ein schneller Prozessor|Ein Spielstand|Der Name kommt vom Trojanischen Pferd.
+Was ist Ransomware?|Schadsoftware, die Daten verschlüsselt und Lösegeld fordert|Eine Bildbearbeitung|Ein Backup-Programm|Eine Firewall|Ein Backup hilft dagegen am besten.
+Was ist ein Backup?|Eine Sicherungskopie|Ein Update|Ein Neustart|Ein Ladegerät|Gut sind mehrere Kopien an verschiedenen Orten.
+Was ist eine Cloud?|Speicher und Dienste auf Rechnern im Internet|Ein Wetterprogramm|Eine externe Festplatte zu Hause|Ein Kabel|Beispiele: Google Drive, iCloud und OneDrive.
+Welches Zeichen steht in jeder E-Mail-Adresse?|@|#|&|%|Man nennt es auch Klammeraffe.
+Was bedeutet das „s“ in „https“?|Die Verbindung ist verschlüsselt|Die Seite ist schnell|Die Seite ist staatlich|Die Seite ist kostenlos|Auch Betrugsseiten können es haben.`},
+{id:"film",name:"Film und Fernsehen",farbe:"rot",text:`
+Wer führte Regie bei „Titanic“ und „Avatar“?|James Cameron|Steven Spielberg|Ridley Scott|Peter Jackson|„Titanic“ gewann 1998 elf Oscars.
+Wer führte Regie bei „E. T.“ und „Jurassic Park“?|Steven Spielberg|George Lucas|James Cameron|Tim Burton|Von ihm ist auch „Der weiße Hai“.
+Wer erfand „Star Wars“?|George Lucas|Steven Spielberg|Gene Roddenberry|Stanley Kubrick|Der erste Film kam 1977 ins Kino.
+Wer ist in „Star Wars“ der Vater von Luke Skywalker?|Darth Vader|Obi-Wan Kenobi|Yoda|Han Solo|Das erfährt Luke im zweiten Film von 1980.
+Welcher Schauspieler spielte den Terminator?|Arnold Schwarzenegger|Sylvester Stallone|Bruce Willis|Jean-Claude Van Damme|Er kommt aus der Steiermark in Österreich.
+Welcher Schauspieler spielte Rocky und Rambo?|Sylvester Stallone|Arnold Schwarzenegger|Chuck Norris|Mel Gibson|Das Drehbuch zu „Rocky“ schrieb er selbst.
+Welche Dienstnummer hat James Bond?|007|001|707|700|Die doppelte Null steht für die Lizenz zum Töten.
+Wer spielte als Erster James Bond im Kino?|Sean Connery|Roger Moore|Daniel Craig|Pierce Brosnan|Der Film hieß „James Bond jagt Dr. No“ und kam 1962 heraus.
+Wer spielte James Bond in „Casino Royale“ von 2006?|Daniel Craig|Pierce Brosnan|Timothy Dalton|Roger Moore|Sein letzter Bond-Film war „Keine Zeit zu sterben“.
+Wer spielte Forrest Gump?|Tom Hanks|Tom Cruise|Robin Williams|Kevin Costner|Dafür bekam er einen Oscar.
+Wer spielte Captain Jack Sparrow?|Johnny Depp|Orlando Bloom|Brad Pitt|Leonardo DiCaprio|Die Filmreihe heißt „Fluch der Karibik“.
+Wer spielte Jack in „Titanic“?|Leonardo DiCaprio|Brad Pitt|Matt Damon|Johnny Depp|Kate Winslet spielte Rose.
+Wie heißt der wichtigste Filmpreis der USA?|Oscar|Goldener Bär|Goldene Palme|Bambi|Offiziell heißt er Academy Award.
+Wie heißt der Hauptpreis der Berlinale?|Goldener Bär|Goldene Palme|Goldener Löwe|Oscar|Der Goldene Löwe wird in Venedig vergeben.
+In welcher Stadt wird die Goldene Palme verliehen?|Cannes|Venedig|Berlin|Paris|Das Filmfest findet jedes Jahr in Südfrankreich statt.
+Wie heißt der Clownfisch-Junge, der im Pixar-Film gesucht wird?|Nemo|Marlin|Dorie|Flipper|Marlin ist sein Vater.
+Welcher war der erste vollständig am Computer animierte Kinofilm in Spielfilmlänge?|Toy Story|Shrek|Findet Nemo|Der König der Löwen|Er kam 1995 heraus.
+Wie heißt der kleine Löwe in „Der König der Löwen“?|Simba|Mufasa|Scar|Nala|Mufasa ist sein Vater, Scar sein Onkel.
+Wie heißt die Eiskönigin im Disney-Film?|Elsa|Anna|Arielle|Belle|Anna ist ihre Schwester.
+Welche Farbe haben die Simpsons?|Gelb|Blau|Grün|Rosa|Blau sind die Schlümpfe.
+Wie heißt der Vater bei den Simpsons?|Homer|Bart|Ned|Moe|Er arbeitet im Atomkraftwerk.
+In welcher Stadt spielt die Serie „Friends“?|New York|Los Angeles|Chicago|Boston|Treffpunkt ist das Café Central Perk.
+Welcher Schauspieler wurde mit „Knight Rider“ und „Baywatch“ bekannt?|David Hasselhoff|Don Johnson|Tom Selleck|Pierce Brosnan|Das sprechende Auto heißt K.I.T.T.
+Was stellt Walter White in „Breaking Bad“ her?|Crystal Meth|Falschgeld|Waffen|Medikamente gegen Krebs|Er ist eigentlich Chemielehrer.
+Wie heißt die lange deutsche Krimireihe am Sonntagabend?|Tatort|Derrick|Der Alte|Großstadtrevier|Sie läuft seit 1970.
+Welche Sendung moderierte Thomas Gottschalk lange?|Wetten, dass..?|Tagesschau|Aktenzeichen XY|Die Sendung mit der Maus|Erfunden hat sie Frank Elstner.
+Wer moderiert „Wer wird Millionär?“ seit 1999?|Günther Jauch|Jörg Pilawa|Kai Pflaume|Stefan Raab|Die höchste Gewinnstufe ist eine Million Euro.
+Welche Farbe hat die Maus in der „Sendung mit der Maus“?|Orange|Grau|Blau|Gelb|Der Elefant ist blau, die Ente gelb.
+Um wie viel Uhr läuft die Hauptausgabe der Tagesschau?|20 Uhr|19 Uhr|18 Uhr|22 Uhr|Im ZDF läuft „heute“ um 19 Uhr.
+Wer spielte Winnetou in den bekannten Filmen der 1960er?|Pierre Brice|Lex Barker|Horst Buchholz|Terence Hill|Lex Barker spielte Old Shatterhand.
+Mit wem bildete Bud Spencer ein bekanntes Filmduo?|Terence Hill|Clint Eastwood|Franco Nero|Adriano Celentano|Beide kamen aus Italien.
+Welcher deutsche Film spielt in einem U-Boot im Zweiten Weltkrieg?|Das Boot|Der Untergang|Stalingrad|Die Brücke|Regie führte Wolfgang Petersen.
+Welcher Film mit Daniel Brühl handelt vom Ende der DDR?|Good Bye, Lenin!|Das Leben der Anderen|Sonnenallee|Lola rennt|Er kam 2003 ins Kino.
+Wer spielte in „Moderne Zeiten“ den Tramp und führte Regie?|Charlie Chaplin|Buster Keaton|Stan Laurel|Harold Lloyd|Berühmt sind Melone, Stock und Schnurrbart.
+Welcher Regisseur gilt als „Meister der Spannung“ und drehte „Psycho“?|Alfred Hitchcock|Stanley Kubrick|Orson Welles|Fritz Lang|Er hatte in seinen Filmen oft einen kurzen Auftritt.
+Wer drehte 1927 „Metropolis“?|Fritz Lang|F. W. Murnau|Billy Wilder|Ernst Lubitsch|Es ist ein berühmter deutscher Stummfilm.
+Wie heißt die Schule in Harry Potter?|Hogwarts|Durmstrang|Beauxbatons|Narnia|Die anderen zwei sind fremde Zauberschulen.
+Wie heißt der Hobbit, der den Ring zerstören soll?|Frodo|Bilbo|Sam|Gollum|Bilbo ist sein Verwandter und hatte den Ring vorher.
+In welchem Land wurden die „Herr der Ringe“-Filme gedreht?|Neuseeland|Irland|Kanada|Schottland|Regie führte Peter Jackson.
+Welche koreanische Serie zeigt tödliche Kinderspiele um viel Geld?|Squid Game|Parasite|Oldboy|Train to Busan|Sie startete 2021 bei Netflix.`},
+{id:"musik",name:"Musik",farbe:"lila",text:`
+Wie viele Linien hat ein Notensystem?|5|4|6|8|Dazwischen liegen vier Zwischenräume.
+Wie viele verschiedene Halbtöne hat eine Oktave?|12|8|7|10|Danach beginnt es wieder mit demselben Ton.
+Was bedeutet „forte“ in den Noten?|laut|leise|schnell|langsam|„Piano“ heißt leise.
+Was bedeutet „allegro“?|schnell und munter|langsam|leise|traurig|„Adagio“ heißt langsam.
+Welche Notenlänge dauert doppelt so lang wie eine Viertelnote?|Halbe Note|Achtelnote|Ganze Note|Sechzehntelnote|Eine ganze Note dauert vier Viertel.
+Wie viele Saiten hat eine Geige?|4|5|6|3|Sie heißen G, D, A und E.
+Zu welcher Gruppe gehört das Saxofon?|Holzblasinstrumente|Blechblasinstrumente|Streichinstrumente|Schlaginstrumente|Es ist aus Metall, hat aber ein Rohrblatt aus Schilf.
+Zu welcher Gruppe gehört die Trompete?|Blechblasinstrumente|Holzblasinstrumente|Zupfinstrumente|Tasteninstrumente|Der Ton entsteht durch die Lippen am Mundstück.
+Welches ist das größte Streichinstrument im Orchester?|Kontrabass|Cello|Bratsche|Geige|Man spielt ihn im Stehen oder auf einem hohen Hocker.
+Wie heißt die höchste Frauenstimme?|Sopran|Alt|Tenor|Bass|Alt ist die tiefe Frauenstimme.
+Wie heißt die tiefste Männerstimme?|Bass|Tenor|Bariton|Alt|Bariton liegt zwischen Tenor und Bass.
+Wie viele Musiker spielen in einem Quartett?|4|3|5|6|Drei sind ein Trio, fünf ein Quintett.
+Wer komponierte die „Matthäus-Passion“?|Johann Sebastian Bach|Georg Friedrich Händel|Ludwig van Beethoven|Joseph Haydn|Er war Thomaskantor in Leipzig.
+Wer komponierte „Messias“ mit dem „Halleluja“?|Georg Friedrich Händel|Johann Sebastian Bach|Antonio Vivaldi|Franz Schubert|Er kam aus Halle und lebte lange in London.
+Wer komponierte den „Ring des Nibelungen“?|Richard Wagner|Giuseppe Verdi|Richard Strauss|Johannes Brahms|Seine Werke werden in Bayreuth gespielt.
+Wer komponierte „Aida“ und „La Traviata“?|Giuseppe Verdi|Giacomo Puccini|Gioachino Rossini|Georges Bizet|Puccini schrieb „Tosca“ und „La Bohème“.
+Wer komponierte die Oper „Carmen“?|Georges Bizet|Giuseppe Verdi|Claude Debussy|Maurice Ravel|Sie spielt in Sevilla.
+Wer komponierte „Schwanensee“?|Pjotr Tschaikowski|Igor Strawinsky|Frédéric Chopin|Antonín Dvořák|Auch „Der Nussknacker“ ist von ihm.
+Wer komponierte die „Kleine Nachtmusik“?|Wolfgang Amadeus Mozart|Joseph Haydn|Ludwig van Beethoven|Franz Schubert|Sie entstand 1787.
+Wem wird das Klavierstück „Für Elise“ zugeschrieben?|Ludwig van Beethoven|Wolfgang Amadeus Mozart|Frédéric Chopin|Robert Schumann|Wer Elise war, ist nicht sicher bekannt.
+Aus welchem Land kam der Komponist Chopin?|Polen|Frankreich|Ungarn|Russland|Er lebte später in Paris.
+Wer wird „King of Pop“ genannt?|Michael Jackson|Elvis Presley|Prince|Stevie Wonder|Sein Album „Thriller“ erschien 1982.
+Wer wird „King of Rock ’n’ Roll“ genannt?|Elvis Presley|Chuck Berry|Michael Jackson|Buddy Holly|Sein Haus heißt Graceland und steht in Memphis.
+Wer war der Sänger von Queen?|Freddie Mercury|Brian May|Roger Taylor|David Bowie|Er starb 1991.
+Von welcher Band ist „Bohemian Rhapsody“?|Queen|The Beatles|Pink Floyd|Led Zeppelin|Das Lied erschien 1975.
+Von welcher Band ist „Satisfaction“?|The Rolling Stones|The Beatles|The Who|The Doors|Sänger ist Mick Jagger.
+Welcher Beatle wurde 1980 erschossen?|John Lennon|Paul McCartney|George Harrison|Ringo Starr|Es geschah in New York.
+Wer sang „No Woman, No Cry“?|Bob Marley|Jimmy Cliff|Peter Tosh|Shaggy|Er machte Reggae weltweit bekannt.
+Aus welchem Land kommt der Reggae?|Jamaika|Kuba|Brasilien|Trinidad|Typisch ist die Betonung zwischen den Schlägen.
+Aus welchem Land kommt der Tango?|Argentinien|Spanien|Portugal|Mexiko|Er entstand rund um Buenos Aires und auch in Uruguay.
+In welcher Stadt entstand der Jazz?|New Orleans|New York|Chicago|Nashville|Nashville ist für Country bekannt.
+Welche deutsche Band sang „Wind of Change“?|Scorpions|Rammstein|Die Toten Hosen|Modern Talking|Die Band kommt aus Hannover.
+Welche Sängerin landete mit „99 Luftballons“ einen Welthit?|Nena|Nina Hagen|Kim Wilde|Marianne Rosenberg|Das Lied erschien 1983.
+Wer sang „Männer“, „Bochum“ und „Mensch“?|Herbert Grönemeyer|Udo Lindenberg|Marius Müller-Westernhagen|Peter Maffay|Das Album „Mensch“ erschien 2002.
+Wer sang „Griechischer Wein“ und „Mit 66 Jahren“?|Udo Jürgens|Roland Kaiser|Udo Lindenberg|Roy Black|1966 gewann er für Österreich den Grand Prix.
+Wer gewann 2010 für Deutschland den Eurovision Song Contest?|Lena|Nicole|Helene Fischer|Sarah Connor|Ihr Lied hieß „Satellite“. Nicole gewann 1982.
+Welche deutsche Gruppe gilt als Pionier der elektronischen Musik?|Kraftwerk|Scooter|Alphaville|Boney M.|Bekannt sind „Autobahn“ und „Das Model“.
+Von wem ist „Atemlos durch die Nacht“?|Helene Fischer|Andrea Berg|Beatrice Egli|Vanessa Mai|Geschrieben hat es Kristina Bach.
+Wie heißt das Gerät, das den Takt beim Üben vorgibt?|Metronom|Verstärker|Stimmgabel|Synthesizer|Die Stimmgabel gibt den Kammerton a an.
+Was bedeutet „a cappella“?|Gesang ohne Instrumente|Gesang in der Kirche|Sehr lauter Gesang|Musik nur für Klavier|Der Ausdruck kommt aus dem Italienischen.`},
+{id:"sprache",name:"Sprache und Redewendungen",farbe:"gruen",text:`
+Was bedeutet „jemandem einen Bären aufbinden“?|Jemanden anschwindeln|Jemanden beschenken|Jemanden erschrecken|Jemandem helfen|Man erzählt etwas Unwahres, das der andere glaubt.
+Was bedeutet „ins Fettnäpfchen treten“?|Etwas Peinliches sagen oder tun|Zunehmen|Ausrutschen|Reich werden|Meistens passiert es aus Versehen.
+Was bedeutet „die Katze im Sack kaufen“?|Etwas ungeprüft kaufen|Ein Haustier kaufen|Zu viel bezahlen|Etwas stehlen|Früher wurde so auf Märkten betrogen.
+Was bedeutet „den Nagel auf den Kopf treffen“?|Genau das Richtige sagen|Sich verletzen|Etwas zerstören|Laut werden|Man erkennt den entscheidenden Punkt.
+Was bedeutet „auf dem Holzweg sein“?|Sich irren|Im Wald wandern|Geld sparen|Fast am Ziel sein|Holzwege dienten dem Holztransport und führten nirgendwohin.
+Was bedeutet „zwei Fliegen mit einer Klappe schlagen“?|Mit einer Handlung zwei Ziele erreichen|Sehr schnell sein|Ungeziefer bekämpfen|Zweimal scheitern|Im Englischen sind es zwei Vögel mit einem Stein.
+Was bedeutet „Tomaten auf den Augen haben“?|Etwas Offensichtliches nicht sehen|Müde sein|Eine Allergie haben|Verliebt sein|Man sagt es oft im Scherz.
+Was bedeutet „etwas durch die Blume sagen“?|Etwas vorsichtig andeuten|Etwas laut rufen|Jemandem Blumen schenken|Etwas verschweigen|Kritik klingt so freundlicher.
+Was bedeutet „jemandem das Wasser reichen können“?|Gleich gut sein wie jemand|Jemandem beim Essen helfen|Jemanden retten|Jemanden bedienen|Meist sagt man es verneint.
+Was bedeutet „kalte Füße bekommen“?|Angst bekommen und zurückweichen|Krank werden|Im Schnee laufen|Wütend werden|Man traut sich kurz vorher doch nicht.
+Was bedeutet „die Flinte ins Korn werfen“?|Aufgeben|Jagen gehen|Ernten|Kämpfen|Gemeint ist: zu früh den Mut verlieren.
+Was bedeutet „etwas auf die lange Bank schieben“?|Etwas aufschieben|Etwas verkaufen|Etwas gut lagern|Etwas gemeinsam tun|Fachwort: prokrastinieren.
+Was bedeutet „Schwein haben“?|Glück haben|Schmutzig sein|Viel essen|Einen Bauernhof besitzen|Das Schwein gilt auch als Glücksbringer.
+Was bedeutet „den Löffel abgeben“?|Sterben|Fertig essen|Abwaschen|Teilen|Der Ausdruck ist salopp.
+Was bedeutet „ein Auge zudrücken“?|Nachsichtig sein|Zwinkern|Schlafen|Zielen|Man lässt einen kleinen Fehler durchgehen.
+Was bedeutet „Morgenstund hat Gold im Mund“?|Wer früh anfängt, schafft viel|Zähneputzen ist wichtig|Gold ist morgens billig|Man soll morgens schweigen|Es lobt das frühe Aufstehen.
+Wie geht das Sprichwort weiter: „Wer im Glashaus sitzt, …“?|soll nicht mit Steinen werfen|hat viel Licht|sieht alles|muss Fenster putzen|Wer selbst Fehler hat, soll andere nicht kritisieren.
+Wie geht das Sprichwort weiter: „Der Apfel fällt nicht weit …“?|vom Stamm|vom Baumhaus|ins Gras|vom Korb|Kinder ähneln oft ihren Eltern.
+Wie geht das Sprichwort weiter: „Viele Köche …“?|verderben den Brei|kochen besser|brauchen viel Salz|machen satt|Zu viele Beteiligte können stören.
+Wie geht das Sprichwort weiter: „Hunde, die bellen, …“?|beißen nicht|schlafen nicht|sind hungrig|laufen weg|Wer laut droht, handelt oft nicht.
+Wie nennt man ein Wort mit gleicher oder ähnlicher Bedeutung?|Synonym|Antonym|Homonym|Akronym|Ein Antonym ist das Gegenteil.
+Wie nennt man ein Wort mit gegenteiliger Bedeutung?|Antonym|Synonym|Anagramm|Pseudonym|Beispiel: heiß und kalt.
+Wie nennt man ein Wort, das vorwärts und rückwärts gleich ist?|Palindrom|Anagramm|Synonym|Reim|Beispiele: Otto, Rentner, Lagerregal.
+Wie nennt man einen angenommenen Künstlernamen?|Pseudonym|Synonym|Akronym|Antonym|Erich Kästner schrieb zeitweise als Berthold Bürger.
+Welche Wortart ist „schnell“?|Adjektiv|Verb|Nomen|Präposition|Adjektive beschreiben, wie etwas ist.
+Welche Wortart ist „laufen“?|Verb|Adjektiv|Nomen|Pronomen|Verben beschreiben, was jemand tut.
+Wie viele Fälle hat die deutsche Sprache?|4|3|5|6|Nominativ, Genitiv, Dativ und Akkusativ.
+Nach welchem Fall fragt man mit „Wem?“?|Dativ|Akkusativ|Genitiv|Nominativ|„Wen?“ fragt nach dem Akkusativ.
+Wie lautet eine richtige Mehrzahl von „Atlas“?|Atlanten|Atlassen|Atlaten|Atlantiken|Auch „Atlasse“ ist richtig.
+Wie schreibt man das Wort für einen gleichmäßigen Takt?|Rhythmus|Rythmus|Rhytmus|Rhithmus|Das Wort kommt aus dem Griechischen.
+Wie schreibt man das Wort für „üblich, normal“?|Standard|Standart|Stantard|Schtandard|Eine „Standarte“ ist dagegen eine Fahne.
+Wie schreibt man das Wort für „möglicherweise“?|vielleicht|villeicht|vieleicht|fielleicht|Man kann sich merken: viel und leicht.
+Was bedeutet „simultan“?|gleichzeitig|ähnlich|einfach|nacheinander|Simultandolmetscher übersetzen, während jemand spricht.
+Was bedeutet „redundant“?|mehrfach vorhanden, überflüssig|selten|rednerisch gut|gefährlich|In der Technik ist doppelte Ausführung oft gewollt.
+Was bedeutet „empathisch“?|einfühlsam|begeistert|streng|unsicher|„Emphatisch“ heißt dagegen nachdrücklich.
+Was bedeutet „plausibel“?|einleuchtend|unmöglich|laut|beliebt|Etwas klingt glaubhaft und nachvollziehbar.
+Aus welcher Sprache stammt das Wort „Kindergarten“, das auch im Englischen benutzt wird?|Deutsch|Niederländisch|Englisch|Schwedisch|Friedrich Fröbel prägte es 1840.
+Welche Sprache spricht man in Brasilien?|Portugiesisch|Spanisch|Brasilianisch|Französisch|Brasilien war eine Kolonie Portugals.
+Welche Sprache spricht man in Österreich als Amtssprache?|Deutsch|Österreichisch als eigene Sprache|Ungarisch|Tschechisch|Es gibt eigene Wörter wie „Paradeiser“ für Tomate.
+Welche Sprache hat weltweit die meisten Muttersprachler?|Mandarin-Chinesisch|Englisch|Spanisch|Hindi|Zählt man alle Sprecher, liegt Englisch vorn.`},
+{id:"mathe",name:"Mathe und Zahlen",farbe:"blau",text:`
+Wie viel ist 12 × 12?|144|124|132|156|Man nennt sie auch ein Gros: zwölf Dutzend.
+Wie viel ist 15 % von 200?|30|15|20|45|10 % sind 20, 5 % sind 10.
+Wie viel ist ein Viertel in Prozent?|25 %|20 %|40 %|75 %|1 geteilt durch 4 ist 0,25.
+Wie viel ist die Wurzel aus 81?|9|8|7|27|9 × 9 = 81.
+Wie viel ist 2 hoch 10?|1.024|1.000|512|2.048|Das ist in der Computertechnik wichtig.
+Wie viel ist 7 × 8?|56|54|48|64|Merkhilfe: 5, 6, 7, 8. Also 56 = 7 × 8.
+Wie viel ist 3 + 4 × 2?|11|14|10|24|Punktrechnung kommt vor Strichrechnung.
+Wie viel ist (−3) × (−4)?|12|−12|−7|7|Minus mal minus ergibt plus.
+Wie viel ist eine Zahl hoch 0, wenn sie nicht 0 ist?|1|0|Die Zahl selbst|Nicht möglich|Beispiel: 5⁰ = 1.
+Durch welche Zahl darf man nicht teilen?|0|1|2|Negative Zahlen|Das Ergebnis ist nicht definiert.
+Welche ist die kleinste Primzahl?|2|1|3|0|Sie ist auch die einzige gerade Primzahl.
+Welche dieser Zahlen ist eine Primzahl?|17|15|21|27|Sie ist nur durch 1 und sich selbst teilbar.
+Wie groß ist die Winkelsumme im Dreieck?|180°|90°|360°|270°|Im Viereck sind es 360°.
+Wie viel Grad hat ein rechter Winkel?|90°|45°|180°|60°|Beispiel: die Ecke eines Blattes Papier.
+Wie viel Grad hat ein ganzer Kreis?|360°|180°|100°|400°|Ein Halbkreis hat 180°.
+Wie heißt der Satz a² + b² = c²?|Satz des Pythagoras|Satz des Thales|Höhensatz|Binomische Formel|Er gilt im rechtwinkligen Dreieck.
+Wie heißt die längste Seite im rechtwinkligen Dreieck?|Hypotenuse|Kathete|Diagonale|Radius|Sie liegt gegenüber vom rechten Winkel.
+Wie nennt man ein Dreieck mit drei gleich langen Seiten?|Gleichseitig|Spitzwinklig|Rechtwinklig|Stumpfwinklig|Jeder Winkel hat 60°.
+Wie viele Ecken hat ein Hexagon?|6|5|8|7|Bienenwaben haben diese Form.
+Wie viele Ecken hat ein Pentagon?|5|6|7|8|So heißt auch das US-Verteidigungsministerium.
+Wie berechnet man die Fläche eines Rechtecks?|Länge mal Breite|Länge plus Breite|2 mal Länge plus 2 mal Breite|Länge geteilt durch Breite|Zwei Längen plus zwei Breiten ergeben den Umfang.
+Wie berechnet man die Fläche eines Kreises?|π × r²|2 × π × r|π × d|r² ÷ 2|2 × π × r ist der Umfang.
+Was ist der Durchmesser eines Kreises?|Doppelter Radius|Halber Radius|Der Umfang|Die Fläche|Er geht durch den Mittelpunkt.
+Wie viele Nullen hat eine Million?|6|5|7|9|1.000.000.
+Wie viele Nullen hat eine deutsche Milliarde?|9|6|12|8|Im Englischen heißt sie „billion“.
+Was kommt im Deutschen nach der Milliarde?|Billion|Trillion|Billiarde|Zillion|Sie hat 12 Nullen.
+Wie viel ist ein Dutzend?|12|10|20|6|Eier verkauft man oft als Dutzend oder halbes Dutzend.
+Welche römische Zahl ist IX?|9|11|10|4|I vor X heißt: 10 minus 1.
+Welche römische Zahl ist XIV?|14|16|15|24|X ist 10, IV ist 4.
+Welche römische Zahl steht für 1.000?|M|C|D|L|D ist 500, C ist 100.
+Was ist der Durchschnitt von 4, 6 und 11?|7|6|8|21|Summe 21, geteilt durch 3.
+Was ist der Median von 2, 3 und 10?|3|5|2|10|Er ist der mittlere Wert der sortierten Zahlen.
+Wie wahrscheinlich ist eine Sechs beim Würfeln?|1 zu 6 (ein Sechstel)|1 zu 2 (die Hälfte)|1 zu 12 (ein Zwölftel)|1 zu 3 (ein Drittel)|Das sind rund 16,7 %.
+Wie viele Milliliter hat ein Liter?|1.000|100|10|10.000|Ein Liter ist auch ein Kubikdezimeter.
+Wie viele Gramm hat ein Pfund in Deutschland umgangssprachlich?|500 g|1.000 g|250 g|454 g|Das englische Pfund hat rund 454 g.
+Ein Pullover kostet 50 € und wird um 20 % billiger. Was kostet er?|40 €|30 €|45 €|10 €|20 % von 50 € sind 10 €.
+Ein Auto fährt 100 km in 2 Stunden. Wie schnell ist es im Schnitt?|50 km/h|100 km/h|200 km/h|25 km/h|Strecke geteilt durch Zeit.
+Welche Zahl fehlt: 1, 1, 2, 3, 5, 8, …?|13|11|12|15|Das ist die Fibonacci-Folge.
+Was ergibt die Summe aller Zahlen von 1 bis 10?|55|45|50|100|Fünf Paare mit je 11.
+Welcher Mathematiker fand als Schüler der Legende nach schnell die Summe von 1 bis 100?|Carl Friedrich Gauß|Leonhard Euler|Adam Ries|Gottfried Wilhelm Leibniz|Das Ergebnis ist 5.050.`},
+{id:"bauwerke",name:"Bauwerke und Sehenswürdigkeiten",farbe:"orange",text:`
+In welcher Stadt steht der Eiffelturm?|Paris|Lyon|Brüssel|Marseille|Er wurde für die Weltausstellung 1889 gebaut.
+In welcher Stadt steht das Kolosseum?|Rom|Athen|Neapel|Mailand|Dort kämpften früher Gladiatoren.
+In welcher Stadt steht der Schiefe Turm?|Pisa|Florenz|Bologna|Venedig|Er ist der Glockenturm des Doms.
+In welcher Stadt steht die Freiheitsstatue?|New York|Washington, D.C.|Boston|Philadelphia|Sie war ein Geschenk Frankreichs.
+In welcher Stadt steht die Hagia Sophia?|Istanbul|Athen|Ankara|Jerusalem|Sie war Kirche, Moschee, Museum und ist seit 2020 wieder Moschee.
+In welcher Stadt steht die Sagrada Família?|Barcelona|Madrid|Valencia|Sevilla|Der Architekt war Antoni Gaudí.
+In welcher Stadt steht der Big Ben?|London|Edinburgh|Dublin|Manchester|So heißt eigentlich die große Glocke im Turm.
+In welcher Stadt steht die Alhambra?|Granada|Córdoba|Sevilla|Málaga|Sie ist eine Palastburg aus maurischer Zeit.
+In welcher Stadt steht die Akropolis mit dem Parthenon?|Athen|Rom|Korinth|Olympia|Der Tempel war der Göttin Athene geweiht.
+In welcher Stadt steht das Atomium?|Brüssel|Paris|Amsterdam|Genf|Es zeigt einen stark vergrößerten Eisenkristall.
+In welcher Stadt steht der Burj Khalifa?|Dubai|Abu Dhabi|Doha|Riad|Mit rund 828 m war er bei seiner Eröffnung 2010 das höchste Gebäude der Welt.
+In welcher Stadt steht das Empire State Building?|New York|Chicago|Los Angeles|San Francisco|Es wurde 1931 eröffnet.
+In welcher Stadt steht die Golden Gate Bridge?|San Francisco|New York|Seattle|Los Angeles|Sie wurde 1937 eröffnet.
+In welcher Stadt steht die Oper, die wie Segel aussieht?|Sydney|Melbourne|Oslo|Singapur|Der Entwurf kam vom Dänen Jørn Utzon.
+In welcher Stadt steht die Basilius-Kathedrale?|Moskau|Sankt Petersburg|Kiew|Minsk|Sie steht am Roten Platz.
+In welcher Stadt steht die Karlsbrücke?|Prag|Budapest|Wien|Krakau|Sie führt über die Moldau.
+In welcher Stadt steht das Schloss Schönbrunn?|Wien|Salzburg|Graz|München|Es war die Sommerresidenz der Habsburger.
+In welcher Stadt steht der Stephansdom?|Wien|Passau|Linz|Innsbruck|Die Wiener nennen ihn „Steffl“.
+Welcher König ließ Neuschwanstein bauen?|Ludwig II. von Bayern|Friedrich der Große|Wilhelm II.|August der Starke|Das Schloss steht bei Füssen.
+Welcher König ließ Schloss Sanssouci bauen?|Friedrich der Große|Ludwig II.|August der Starke|Wilhelm I.|„Sans souci“ heißt „ohne Sorge“.
+In welcher Stadt steht der Zwinger?|Dresden|Leipzig|Potsdam|Nürnberg|Er ist ein barockes Bauwerk mit Museen.
+In welcher Stadt steht die Elbphilharmonie?|Hamburg|Dresden|Magdeburg|Bremen|Sie wurde 2017 eröffnet.
+In welcher Stadt steht die Porta Nigra?|Trier|Mainz|Köln|Worms|Sie ist ein römisches Stadttor.
+In welcher Stadt steht der höchste Kirchturm Deutschlands?|Ulm|Köln|Freiburg|Regensburg|Der Turm des Ulmer Münsters ist rund 161,5 m hoch.
+In welcher Stadt steht der Fernsehturm am Alexanderplatz?|Berlin|Stuttgart|Hamburg|Dresden|Mit 368 m ist er das höchste Bauwerk Deutschlands.
+In welcher Stadt steht das Völkerschlachtdenkmal?|Leipzig|Dresden|Jena|Kassel|Es erinnert an die Schlacht von 1813.
+Bei welcher Stadt steht die Walhalla, der Ruhmestempel an der Donau?|Regensburg|Passau|Ulm|Ingolstadt|Sie steht in Donaustauf.
+In welcher Stadt stehen die Bremer Stadtmusikanten als Bronzefigur?|Bremen|Kassel|Hannover|Oldenburg|Esel, Hund, Katze und Hahn stehen am Rathaus.
+In welcher Stadt findet das Oktoberfest statt?|München|Stuttgart|Nürnberg|Augsburg|Ort ist die Theresienwiese.
+Was ist auf Rügen als Naturwahrzeichen bekannt?|Kreidefelsen|Vulkan|Geysir|Gletscher|Caspar David Friedrich malte sie.
+In welchem Land steht Stonehenge?|England|Irland|Schottland|Frankreich|Der Steinkreis ist über 4.000 Jahre alt.
+In welchem Land steht Petra, die Stadt im Fels?|Jordanien|Ägypten|Israel|Syrien|Sie wurde von den Nabatäern gebaut.
+In welchem Land steht die Tempelanlage Angkor Wat?|Kambodscha|Thailand|Vietnam|Indonesien|Sie ist auf der Flagge des Landes.
+In welchem Land steht die Pyramide von Chichén Itzá?|Mexiko|Peru|Guatemala|Kolumbien|Die Maya bauten sie.
+In welchem Land steht die Christusstatue auf dem Corcovado?|Brasilien|Portugal|Argentinien|Spanien|Sie blickt auf Rio de Janeiro.
+Auf welcher Insel stehen die Moai-Steinfiguren?|Osterinsel|Hawaii|Tahiti|Madagaskar|Sie gehört zu Chile.
+Welches Bauwerk ist mehrere Tausend Kilometer lang und sollte China schützen?|Chinesische Mauer|Kaiserkanal|Verbotene Stadt|Terrakotta-Armee|Mit bloßem Auge sieht man sie vom Mond nicht.
+Welches der sieben Weltwunder der Antike steht noch?|Pyramiden von Gizeh|Koloss von Rhodos|Leuchtturm von Alexandria|Hängende Gärten|Sie sind zugleich das älteste davon.
+Wo wohnt und arbeitet der Präsident der USA?|Weißes Haus|Kapitol|Pentagon|Trump Tower|Im Kapitol tagt der Kongress.
+Wie heißt der Londoner Palast der britischen Königsfamilie?|Buckingham-Palast|Schloss Versailles|Windsor-Turm|Kreml|Davor findet die Wachablösung statt.`},
+{id:"wetter",name:"Wetter, Klima, Erde",farbe:"blau",text:`
+Woraus bestehen Wolken?|Wassertröpfchen oder Eiskristallen|Rauch|Reinem Wasserdampf|Staub allein|Wasserdampf selbst ist unsichtbar.
+Was hört man, wenn ein Blitz die Luft schlagartig erhitzt?|Donner|Hagel|Wind|Ein Echo der Wolken|Der Schall kommt später an als das Licht.
+Was sollte man bei Gewitter im Freien nicht tun?|Sich unter einen Baum stellen|Ins Auto gehen|In ein Haus gehen|Sich vom Wasser entfernen|Ein geschlossenes Auto schützt wie ein Käfig aus Metall.
+Wie nennt man gefrorenen Niederschlag als Körner ab etwa 5 mm?|Hagel|Graupel|Schnee|Reif|Er entsteht in Gewitterwolken.
+Wie nennt man eine Wolke direkt am Boden?|Nebel|Tau|Reif|Smog|Die Sicht liegt dann unter 1 km.
+Wie entsteht ein Regenbogen?|Sonnenlicht wird in Regentropfen gebrochen|Durch bunte Wolken|Durch Blitze|Durch Staub im All|Die Sonne steht dabei immer im Rücken.
+Welche Farbe ist beim Hauptregenbogen außen?|Rot|Violett|Grün|Blau|Violett ist innen.
+In welcher Einheit gibt man Regenmengen an?|Liter pro Quadratmeter|Kilogramm|Hektopascal|Grad|Ein Millimeter entspricht einem Liter pro Quadratmeter.
+Wo bilden sich Hurrikane?|Über warmem Meerwasser|Über Wüsten|Über Gebirgen|Am Nordpol|Das Wasser muss etwa 26,5 °C warm sein.
+Wie heißen tropische Wirbelstürme im westlichen Pazifik?|Taifun|Hurrikan|Tornado|Passat|Im Atlantik heißen sie Hurrikan.
+Wie nennt man die windstille Mitte eines Hurrikans?|Auge|Herz|Nabel|Kern|Rundherum weht der stärkste Wind.
+Was misst die Beaufort-Skala?|Windstärke|Regen|Erdbeben|Luftdruck|Stufe 12 heißt Orkan.
+Ab welcher Windgeschwindigkeit spricht man von Orkan?|118 km/h|75 km/h|89 km/h|150 km/h|Das entspricht Windstärke 12.
+Was zeigt ein Hoch auf der Wetterkarte meistens an?|Ruhiges, oft sonniges Wetter|Sturm|Dauerregen|Schneefall|Im Winter kann dabei auch Nebel entstehen.
+Aus welcher Richtung kommt der Westwind?|Aus Westen|Aus Osten|Nach Westen|Aus Norden|Winde werden nach ihrer Herkunft benannt.
+Was ist der Föhn in den Alpen?|Ein warmer, trockener Fallwind|Ein Schneesturm|Ein Nebel|Ein Seewind|Die Luft erwärmt sich beim Absinken.
+Was ist Permafrost?|Dauerhaft gefrorener Boden|Sehr kalter Wind|Eis auf dem Meer|Schneefall im Sommer|Beim Auftauen entweichen Treibhausgase.
+Was ist der Unterschied zwischen Wetter und Klima?|Klima ist der Durchschnitt über viele Jahre|Wetter gilt nur im Winter|Klima ändert sich täglich|Es gibt keinen|Meist betrachtet man 30 Jahre.
+Welches Gas trägt als Treibhausgas des Menschen am meisten zur Erwärmung bei?|Kohlendioxid|Sauerstoff|Stickstoff|Helium|Danach folgt Methan.
+Welches Tier stößt als Nutztier viel Methan aus?|Rind|Huhn|Schwein|Pferd|Es entsteht bei der Verdauung im Pansen.
+Was schützt uns in der Atmosphäre vor UV-Strahlung?|Ozonschicht|Wolken allein|Stickstoff|Magnetfeld|Sie liegt in der Stratosphäre.
+Wie heißt die unterste Schicht der Atmosphäre?|Troposphäre|Stratosphäre|Ionosphäre|Exosphäre|Dort spielt sich fast das ganze Wetter ab.
+Wie heißt geschmolzenes Gestein unter der Erde?|Magma|Lava|Asche|Basalt|An der Oberfläche heißt es Lava.
+Wie heißt der aktive Vulkan auf Sizilien?|Ätna|Vesuv|Stromboli|Teide|Der Vesuv liegt bei Neapel.
+Was löst einen Tsunami meistens aus?|Ein Seebeben|Ein Sturm|Der Mond|Starker Regen|Auch Erdrutsche und Vulkane können ihn auslösen.
+Wie heißt der Punkt an der Oberfläche direkt über einem Erdbebenherd?|Epizentrum|Hypozentrum|Krater|Zenit|Das Hypozentrum liegt in der Tiefe.
+Wie nennt man die Platten, aus denen die Erdkruste besteht?|Tektonische Platten|Kalkplatten|Lavaplatten|Sandplatten|Sie bewegen sich wenige Zentimeter pro Jahr.
+Wie hieß der Urkontinent, der alle Landmassen vereinte?|Pangäa|Atlantis|Gondor|Eurasien|Er zerbrach vor rund 200 Millionen Jahren.
+Wer stellte die Theorie der Kontinentalverschiebung auf?|Alfred Wegener|Charles Darwin|Alexander von Humboldt|Albert Einstein|Er veröffentlichte sie 1912.
+Wie viel Prozent der Erdoberfläche sind ungefähr mit Wasser bedeckt?|71 %|50 %|90 %|30 %|Das meiste davon ist Salzwasser.
+Wie viel Prozent des Wassers auf der Erde ist ungefähr Süßwasser?|3 %|20 %|50 %|10 %|Der größte Teil davon steckt in Eis.
+Woraus besteht der Erdkern hauptsächlich?|Eisen und Nickel|Gold|Granit|Wasser|Der innere Kern ist fest, der äußere flüssig.
+Welches Gestein entsteht aus abgekühlter Lava?|Basalt|Marmor|Sandstein|Kalkstein|Man nennt es vulkanisches Gestein.
+Aus welchem Gestein entsteht Marmor?|Kalkstein|Granit|Basalt|Sandstein|Hitze und Druck wandeln ihn um.
+Welches ist das härteste natürliche Mineral?|Diamant|Quarz|Granat|Topas|Auf der Mohs-Skala hat er Härte 10.
+Wie heißen Tropfsteine, die von der Decke hängen?|Stalaktiten|Stalagmiten|Säulen|Geysire|Stalagmiten wachsen vom Boden nach oben.
+Wann beginnt der astronomische Frühling bei uns?|Um den 20. März|Am 1. Mai|Am 1. Januar|Um den 21. Juni|Tag und Nacht sind dann etwa gleich lang.
+Wann ist bei uns der längste Tag des Jahres?|Um den 21. Juni|Um den 21. März|Um den 1. August|Um den 21. Dezember|Um den 21. Dezember ist der kürzeste Tag.
+Welche Jahreszeit ist in Australien im Dezember?|Sommer|Winter|Frühling|Herbst|Auf der Südhalbkugel ist es umgekehrt wie bei uns.
+Wie heißen die Lichter am Himmel nahe dem Nordpol?|Polarlichter|Wetterleuchten|Sternschnuppen|Halo|Teilchen von der Sonne bringen die Luft zum Leuchten.`},
+{id:"verkehr",name:"Auto, Bahn, Verkehr",farbe:"gold",text:`
+Was bedeutet eine rote Ampel?|Anhalten|Vorsichtig weiterfahren|Schneller fahren|Nur hupen|Mit grünem Pfeilschild darf man nach dem Anhalten rechts abbiegen.
+Welche Regel gilt an Kreuzungen ohne Schilder und Ampeln?|Rechts vor links|Links vor rechts|Der Größere fährt zuerst|Der Schnellere fährt zuerst|Bei abgesenktem Bordstein gilt sie nicht.
+Welche Promillegrenze gilt für Fahranfänger in der Probezeit?|0,0|0,5|0,3|0,8|Sie gilt auch für alle unter 21 Jahren.
+Ab welchem Promillewert ist Autofahren ohne Auffälligkeit eine Ordnungswidrigkeit?|0,5|0,8|1,1|0,2|Ab 1,1 Promille ist es immer eine Straftat.
+Wie lange dauert die normale Probezeit beim Führerschein?|2 Jahre|1 Jahr|3 Jahre|6 Monate|Bei schweren Verstößen wird sie verlängert.
+Mit wie vielen Punkten in Flensburg verliert man den Führerschein?|8|18|5|10|Bis 2014 waren es 18.
+Bis zu welchem Alter und welcher Größe brauchen Kinder im Auto einen Kindersitz?|Bis 12 Jahre oder 150 cm|Bis 6 Jahre oder 120 cm|Bis 10 Jahre oder 130 cm|Bis 14 Jahre oder 160 cm|Es reicht, wenn eines von beiden erreicht ist.
+Welches Profil müssen Autoreifen mindestens haben?|1,6 mm|1,0 mm|3,0 mm|4,0 mm|Empfohlen sind für Winterreifen 4 mm.
+Wie schnell darf man auf der Landstraße mit dem Auto normalerweise fahren?|100 km/h|80 km/h|120 km/h|70 km/h|Andere Schilder gehen vor.
+Wie heißt die Gasse für Rettungsfahrzeuge im Stau?|Rettungsgasse|Notspur|Standspur|Feuerwehrweg|Sie liegt immer zwischen dem linken und dem nächsten Fahrstreifen.
+Wie groß soll der Abstand bei 100 km/h mindestens sein?|50 Meter|20 Meter|100 Meter|10 Meter|Faustregel: halber Tacho in Metern.
+Was macht man bei einem Unfall zuerst?|Unfallstelle absichern|Fotos machen|Weiterfahren|Die Versicherung anrufen|Danach Hilfe rufen und Erste Hilfe leisten.
+Wofür steht ABS?|Antiblockiersystem|Automatisches Bremssignal|Abstandssensor|Allrad-Bremssystem|Beim Bremsen bleibt das Auto lenkbar.
+Wofür steht ESP im Auto?|Elektronisches Stabilitätsprogramm|Elektrische Sitzposition|Energiesparprogramm|Extra-Sicherheitspolster|Es hilft gegen Schleudern.
+Wofür steht TÜV?|Technischer Überwachungsverein|Technische Übersicht Verkehr|Test und Versicherung|Tempo-Überwachung|Die Prüfung selbst heißt Hauptuntersuchung.
+Wie oft muss ein älteres Auto in Deutschland zur Hauptuntersuchung?|Alle 2 Jahre|Jedes Jahr|Alle 3 Jahre|Alle 5 Jahre|Neuwagen müssen zum ersten Mal nach 3 Jahren.
+Welche Aufgabe hat die Kupplung?|Sie trennt Motor und Getriebe|Sie bremst die Räder|Sie kühlt den Motor|Sie lädt die Batterie|So kann man die Gänge wechseln.
+Welches Teil lädt beim Fahren die Autobatterie?|Lichtmaschine|Anlasser|Kühler|Zündkerze|Der Anlasser startet den Motor.
+Welche Aufgabe hat der Katalysator?|Abgase reinigen|Kraftstoff pumpen|Luft filtern|Strom erzeugen|Er wandelt schädliche Gase um.
+Aus welchem Land kommt Toyota?|Japan|Südkorea|China|USA|Aus Südkorea kommen Hyundai und Kia.
+Aus welchem Land kommt Volvo ursprünglich?|Schweden|Norwegen|Dänemark|Finnland|Die Pkw-Sparte gehört seit 2010 zu Geely aus China.
+Aus welchem Land kommt Škoda?|Tschechien|Polen|Slowakei|Ungarn|Die Marke gehört zum VW-Konzern.
+Aus welchem Land kommt Ferrari?|Italien|Spanien|Frankreich|Schweiz|Das Werk steht in Maranello.
+In welcher Stadt ist der Hauptsitz von Volkswagen?|Wolfsburg|Stuttgart|München|Ingolstadt|Ingolstadt ist der Sitz von Audi.
+In welcher Stadt ist der Hauptsitz von BMW?|München|Stuttgart|Nürnberg|Leipzig|Das Hochhaus sieht wie vier Zylinder aus.
+Wie viele Ringe hat das Logo von Audi?|4|3|5|6|Sie stehen für vier Firmen, die sich zusammenschlossen.
+Welches Auto wurde in der DDR als „Trabi“ bekannt?|Trabant|Wartburg|Lada|Barkas|Er wurde in Zwickau gebaut.
+Wo wird das Kennzeichen „M“ ausgegeben?|München|Mainz|Mannheim|Magdeburg|Mainz hat MZ, Mannheim MA, Magdeburg MD.
+Wo wird das Kennzeichen „HH“ ausgegeben?|Hamburg|Hannover|Halle|Heidelberg|Es steht für Hansestadt Hamburg.
+Welches Länderkennzeichen hat die Schweiz?|CH|SZ|SU|SWI|Es steht für „Confoederatio Helvetica“.
+Welches Länderkennzeichen hat die Türkei?|TR|TU|TK|T|T steht für Thailand.
+In welchem Land fährt man links?|Großbritannien|Frankreich|USA|Türkei|Auch in Japan, Indien und Australien.
+Wie heißt der schnelle Zug der Deutschen Bahn?|ICE|TGV|IC Bus|Eurostar|Der TGV fährt in Frankreich.
+Zwischen welchen Städten fuhr 1835 die erste deutsche Eisenbahn mit Dampflok?|Nürnberg und Fürth|Leipzig und Dresden|Berlin und Potsdam|München und Augsburg|Die Lok hieß „Adler“.
+Wie heißt der Zug, der auf einem Magnetfeld schwebt?|Magnetschwebebahn|Zahnradbahn|Seilbahn|Einschienen-Dampfbahn|In Shanghai fährt der Transrapid.
+In welcher Stadt fährt die berühmte Schwebebahn?|Wuppertal|Dortmund|Essen|Bochum|Sie wurde 1901 eröffnet.
+Welcher deutsche Flughafen hat die meisten Fluggäste?|Frankfurt am Main|München|Berlin|Düsseldorf|Sein Kürzel ist FRA.
+Wie nennt man die rechte Seite eines Schiffs in Fahrtrichtung?|Steuerbord|Backbord|Heck|Bug|Links ist Backbord.
+Wie heißt der vordere Teil eines Schiffs?|Bug|Heck|Kiel|Mast|Hinten ist das Heck.
+Wie misst man die Geschwindigkeit von Schiffen?|In Knoten|In Meilen pro Sekunde|In Faden|In Bar|Ein Knoten sind 1,852 km/h.`},
+{id:"sportwelt",name:"Sport weltweit",farbe:"gruen",text:`
+Welches Land gewann die Fußball-WM 2022 der Männer?|Argentinien|Frankreich|Kroatien|Brasilien|Im Finale wurde Frankreich im Elfmeterschießen besiegt.
+Welches Land gewann die Fußball-WM 2018 der Männer?|Frankreich|Kroatien|Belgien|England|Das Finale war in Moskau.
+In welchem Land fand die Fußball-WM 2006 statt?|Deutschland|Italien|Frankreich|Südafrika|Weltmeister wurde Italien.
+Wer schoss 2014 im Finale das Tor für Deutschland?|Mario Götze|Miroslav Klose|Thomas Müller|Toni Kroos|Es fiel in der 113. Minute gegen Argentinien.
+Wie endete 2014 das Halbfinale Brasilien gegen Deutschland?|1:7|0:1|2:3|1:5|Es fand in Belo Horizonte statt.
+Welcher Deutsche hat die meisten WM-Tore geschossen, nämlich 16?|Miroslav Klose|Gerd Müller|Jürgen Klinsmann|Thomas Müller|Gerd Müller kam auf 14.
+Wer war Trainer der deutschen Weltmeister von 1990?|Franz Beckenbauer|Berti Vogts|Jupp Derwall|Helmut Schön|Schon 1974 wurde er als Spieler Weltmeister.
+Wer war Trainer der deutschen Weltmeister von 1954?|Sepp Herberger|Helmut Schön|Franz Beckenbauer|Otto Rehhagel|Das Finale heißt „Wunder von Bern“.
+Welches Land wurde bis 2022 am häufigsten Fußball-Weltmeister der Männer?|Brasilien|Deutschland|Italien|Argentinien|Fünf Titel, der letzte 2002.
+Welches Land gewann die Fußball-EM 2024?|Spanien|England|Deutschland|Frankreich|Das Finale in Berlin endete 2:1 gegen England.
+Welches Land wurde 2004 überraschend Europameister?|Griechenland|Portugal|Tschechien|Dänemark|Trainer war Otto Rehhagel.
+Welcher Verein spielt in der Allianz Arena?|FC Bayern München|VfB Stuttgart|1. FC Nürnberg|FC Augsburg|Das Stadion wurde 2005 eröffnet.
+Welcher Verein ist für die „Gelbe Wand“ bekannt?|Borussia Dortmund|Borussia Mönchengladbach|1. FC Köln|Dynamo Dresden|Gemeint ist die große Stehtribüne im Süden.
+Wie viele Vereine spielen in der 1. Bundesliga?|18|20|16|22|In England und Spanien sind es 20.
+Wann startete die Fußball-Bundesliga?|1963|1954|1949|1974|Der erste Meister war der 1. FC Köln.
+Welcher Verein wurde 2024 ohne Niederlage deutscher Meister?|Bayer Leverkusen|FC Bayern München|Borussia Dortmund|VfB Stuttgart|Trainer war Xabi Alonso.
+Aus welchem Land kommt Lionel Messi?|Argentinien|Spanien|Brasilien|Uruguay|Er spielte lange beim FC Barcelona.
+Aus welchem Land kommt Cristiano Ronaldo?|Portugal|Brasilien|Spanien|Italien|Er wurde auf Madeira geboren.
+Aus welchem Land kam Pelé?|Brasilien|Argentinien|Portugal|Kolumbien|Er wurde dreimal Weltmeister.
+Aus welcher Entfernung wird ein Elfmeter geschossen?|11 Meter|9 Meter|12 Meter|16 Meter|Genau sind es 10,97 m, zwölf Yards.
+Was bedeutet eine Gelb-Rote Karte?|Platzverweis nach zwei Gelben|Verwarnung|Zeitstrafe|Freistoß|Die zweite Gelbe Karte führt zum Platzverweis.
+Welcher Sprinter hält mit 9,58 Sekunden den Weltrekord über 100 m?|Usain Bolt|Carl Lewis|Tyson Gay|Justin Gatlin|Er lief ihn 2009 in Berlin.
+Aus welchem Land kommt Usain Bolt?|Jamaika|USA|Kuba|Bahamas|Er gewann acht olympische Goldmedaillen.
+Welcher Schwimmer gewann 23 olympische Goldmedaillen?|Michael Phelps|Mark Spitz|Ian Thorpe|Ryan Lochte|Allein 2008 in Peking waren es acht.
+Aus wie vielen Disziplinen besteht ein Triathlon?|3|2|5|4|Schwimmen, Radfahren, Laufen.
+Aus wie vielen Disziplinen besteht der Zehnkampf?|10|7|5|12|Er dauert zwei Tage. Der Siebenkampf hat 7.
+Auf welcher Insel findet der bekannteste Ironman statt?|Hawaii|Mallorca|Lanzarote|Kreta|3,86 km schwimmen, 180 km radeln, 42,195 km laufen.
+Wie viele Löcher hat ein normaler Golfplatz?|18|9|12|21|Eins mit einem Schlag heißt „Hole-in-one“.
+Wie viele Kegel stehen beim Bowling?|10|9|12|8|Beim Kegeln sind es neun.
+Wie heißt das Finale der NFL in den USA?|Super Bowl|World Series|Stanley Cup|NBA Finals|Es geht um American Football.
+In welcher Sportart geht es um den Stanley Cup?|Eishockey|Baseball|Basketball|Football|Er wird in der NHL ausgespielt.
+Welcher Deutsche wurde NBA-Meister und spielte für Dallas?|Dirk Nowitzki|Dennis Schröder|Franz Wagner|Detlef Schrempf|Er gewann den Titel 2011.
+Welche Nummer trug Michael Jordan bei den Chicago Bulls meistens?|23|24|32|8|Kurz trug er auch die 45.
+Welcher Deutsche gewann 1985 mit 17 Jahren Wimbledon?|Boris Becker|Michael Stich|Alexander Zverev|Tommy Haas|Er war damals der jüngste Sieger bei den Männern.
+Wie viele Grand-Slam-Turniere gibt es im Tennis pro Jahr?|4|3|5|6|Melbourne, Paris, Wimbledon und New York.
+Welcher Deutsche gewann viermal hintereinander die Formel 1?|Sebastian Vettel|Nico Rosberg|Michael Schumacher|Nick Heidfeld|Von 2010 bis 2013. Schumacher gewann fünfmal hintereinander.
+Aus welchem Land stammt Karate?|Japan|China|Südkorea|Thailand|Taekwondo kommt aus Korea.
+Aus welchem Land stammt Taekwondo?|Südkorea|Japan|China|Vietnam|Es betont Fußtritte.
+Welche Sportart ist Nationalsport in Japan mit sehr schweren Ringern?|Sumo|Judo|Kendo|Aikido|Der Ring heißt Dohyō.
+Bei welcher Sportart springt man von einer Schanze?|Skispringen|Biathlon|Rodeln|Curling|Bekannt ist die Vierschanzentournee.`}
 ].map(k => ({...k, fragen: k.text.trim().split("\n").map(z => {
   const t = z.split("|"); return {f: t[0], r: t[1], x: t.slice(2, 5), e: t[5]};
 })}));

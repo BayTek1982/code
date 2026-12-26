@@ -1,7 +1,7 @@
 {
   "name": "Kompass IQ – IQ-Test und Allgemeinwissen",
   "short_name": "Kompass IQ",
-  "description": "IQ-Test mit Auswertung und 500 Fragen Allgemeinwissen",
+  "description": "IQ-Test mit Auswertung und 1.000 Fragen Allgemeinwissen",
   "lang": "de",
   "start_url": "./",
   "scope": "./",
