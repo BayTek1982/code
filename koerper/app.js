@@ -5,6 +5,7 @@ import { FRAGEN } from './fragen.js';
 import { male } from './film.js';
 import { FILME } from './filme.js';
 import { FILME2 } from './filme2.js';
+import { FILME3 } from './filme3.js';
 import { zeichneUebung } from './uebungen.js';
 
 const $ = s => document.querySelector(s), root = document.documentElement, tafel = $('#tafel'), app = $('#app');
@@ -138,7 +139,7 @@ const geh = z => { if (location.hash === '#' + z) seite(); else location.hash = 
 
 // ---- Seiten ----
 let letzteListe = ['suche', 'Suchen'], mehrZahl = 40;
-const STARTLEK = ['adern', 'bandscheibe', 'schlaganfall', 'bluthochdruck', 'kopfschmerz'];
+const STARTLEK = ['adern', 'herzinfarkt', 'bandscheibe', 'magen', 'lunge', 'kopfschmerz'];
 const bereichKacheln = (art = '') => `<div class="kacheln ${art}">${Object.entries(BEREICHE).map(([k, n]) => `<button data-geh="bereich-${k}"><img src="bilder/bereich/${k}.webp" alt="" width="540" height="450" loading="lazy" decoding="async"><b>${n}</b>${art ? '' : `<span>${B.filter(x => x.bereich === k).length} Themen</span>`}</button>`).join('')}</div>`;
 const START = () => {
   schreib(`<h1>Wo tut es weh?</h1><p>Tippe am Körper auf eine Stelle oder such nach einer Beschwerde.</p>${suchfeld('Knie, Schnupfen, Kopfweh …')}<div id="treffer"></div>
@@ -177,7 +178,7 @@ function BESCHWERDE(id) {
 }
 const DAZU = { schlaganfall: ['hilfe-schlaganfall-hilfe'], tia: ['hilfe-schlaganfall-hilfe'], herzinfarkt: ['hilfe-herzinfarkt-hilfe'], epilepsie: ['hilfe-krampfanfall'], ohnmacht: ['hilfe-bewusstlos'], nasenbluten: ['hilfe-nasenbluten-hilfe'], hitzschlag: ['hilfe-hitze'], verbrennung: ['hilfe-verbrennung'], 'allergischer-schock': ['hilfe-allergie-schock'],
   kreuzschmerzen: ['uebung-bruecke', 'uebung-katze-kuh'], nackenschmerzen: ['uebung-kopf-drehen'], kniearthrose: ['uebung-bein-heben-liegend', 'gesund-ernaehrung-gelenke'], 'impingement-schulter': ['uebung-pendeln-arm'], 'achillodynie-mitte': ['uebung-wadenheben'], plantarfasziitis: ['uebung-fusssohle-dehnen'], hueftarthrose: ['uebung-bein-seitlich-heben', 'gesund-ernaehrung-gelenke'], karpaltunnelsyndrom: ['uebung-sehnen-gleiten'],
-  bluthochdruck: ['gesund-ernaehrung-adern', 'gesund-bewegung'], arteriosklerose: ['gesund-ernaehrung-adern', 'gesund-rauchen'], 'hohes-cholesterin': ['gesund-ernaehrung-adern'], nierensteine: ['gesund-ernaehrung-nieren'], gicht: ['gesund-ernaehrung-gelenke'], osteoporose: ['gesund-ernaehrung-knochen'], schlafstoerungen: ['gesund-schlaf'], schlafapnoe: ['gesund-schlaf'], 'diabetes-typ-2': ['gesund-ernaehrung', 'gesund-bewegung'], uebergewicht: ['gesund-ernaehrung', 'gesund-bewegung'], burnout: ['gesund-stress'], copd: ['gesund-rauchen'], lungenkrebs: ['gesund-rauchen'], alkoholabhaengigkeit: ['gesund-alkohol'], 'schwarzer-hautkrebs': ['gesund-sonnenschutz'], 'weisser-hautkrebs': ['gesund-sonnenschutz'], brustkrebs: ['gesund-vorsorge'], prostatakrebs: ['gesund-vorsorge'], darmkrebs: ['gesund-vorsorge'] };
+  bluthochdruck: ['gesund-ernaehrung-adern', 'gesund-bewegung'], arteriosklerose: ['gesund-ernaehrung-adern', 'gesund-rauchen'], 'hohes-cholesterin': ['gesund-ernaehrung-adern'], nierensteine: ['gesund-ernaehrung-nieren'], gicht: ['gesund-ernaehrung-gelenke'], osteoporose: ['gesund-ernaehrung-knochen'], schlafstoerungen: ['gesund-schlaf'], schlafapnoe: ['gesund-schlaf'], 'diabetes-typ-2': ['gesund-ernaehrung', 'gesund-bewegung'], uebergewicht: ['gesund-ernaehrung', 'gesund-bewegung'], burnout: ['gesund-stress'], 'angina-pectoris': ['hilfe-herzinfarkt-hilfe'], copd: ['gesund-rauchen'], lungenkrebs: ['gesund-rauchen'], alkoholabhaengigkeit: ['gesund-alkohol'], 'schwarzer-hautkrebs': ['gesund-sonnenschutz'], 'weisser-hautkrebs': ['gesund-sonnenschutz'], brustkrebs: ['gesund-vorsorge'], prostatakrebs: ['gesund-vorsorge'], darmkrebs: ['gesund-vorsorge'] };
 const STELLEN = { nacken: 'Nacken', schulter: 'Schulter', 'ruecken-unten': 'Unterer Rücken', huefte: 'Hüfte', knie: 'Knie', wade: 'Wade und Achillessehne', fuss: 'Fuß', handgelenk: 'Hand und Handgelenk', gleichgewicht: 'Gleichgewicht' };
 const KIHINWEIS = '<p class="klein leise">Mit KI aus diesen Quellen zusammengestellt und noch nicht ärztlich geprüft.</p>';
 /** Bild auf der Bühne ohne 3D: male(c, w, h, uhr). Gibt eine Steuerung zurück */
@@ -247,7 +248,7 @@ function TOUR(id) {
   schrittGeh = j => { i = j; m(); }; m();
 }
 function LEKTIONSSEITE(id) {
-  const LEKTION = LEKTIONEN.find(l => l.id === id); if (!LEKTION) return LERNEN(); const bild = FILME[id] || FILME2[id] || male, naechste = LEKTIONEN[LEKTIONEN.indexOf(LEKTION) + 1];
+  const LEKTION = LEKTIONEN.find(l => l.id === id); if (!LEKTION) return LERNEN(); const bild = FILME[id] || FILME2[id] || FILME3[id] || male, naechste = LEKTIONEN[LEKTIONEN.indexOf(LEKTION) + 1];
   const n = LEKTION.schritte.length, c = $('#film'), ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches; letzteListe = ['lektion-' + id, LEKTION.name];
   let zeit = .9, uhr = 0, laeuft = false, neu = true, bis = 0, tempo = 1, alt = -1, vor = 0; const still = () => ruhig || modus() === 'zu'; wahlNr++;
   schreib(`<div class="oben">${zurueck('lernen', 'Lernen')}<p class="fach">${LEKTION.name}</p></div><div id="leiste"></div><div class="regler"><button class="rund" id="spiel"></button><input type="range" id="zeit" min="0" max="${n}" step="0.01" aria-label="Stelle in der Lektion"><button class="knopf b" id="tempo" aria-label="Geschwindigkeit">1×</button></div><div class="schritt" id="text" aria-live="polite"></div><div class="reihe" id="gehen"></div><h2>Mehr dazu</h2>${bListe(LEKTION.mehr.map(k => idB[k]).filter(Boolean))}${RAT}`, LEKTION.name);
