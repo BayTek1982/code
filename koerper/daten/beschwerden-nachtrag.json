@@ -1,0 +1,360 @@
+{
+ "spannungskopfschmerz": {
+  "arzt": [
+   "Plötzlicher, extrem starker Kopfschmerz, Lähmung, Sprachstörung oder Verwirrtheit: sofort 112",
+   "Kopfschmerzen mit Fieber und steifem Nacken: sofort 112",
+   "Kopfschmerzen, die neu sind, sich verändern oder immer häufiger werden"
+  ]
+ },
+ "hirntumor-kopfschmerz": {
+  "arzt": [
+   "Erster Krampfanfall: sofort 112",
+   "Neuer, stetig zunehmender Kopfschmerz, morgens am stärksten",
+   "Plötzliche Lähmung, Seh- oder Sprachstörung: sofort 112",
+   "Unerklärtes Erbrechen oder langsam zunehmende Schwäche: noch am selben Tag zum Arzt"
+  ],
+  "selbst_tun": [
+   "Neue oder veränderte Kopfschmerzen aufschreiben und ärztlich abklären lassen",
+   "Bis zur Klärung nicht Auto fahren, wenn du einen Anfall hattest oder schlecht siehst",
+   "Das Kopfschmerz-Tagebuch und eine Liste deiner Medikamente zum Arzt mitnehmen",
+   "Nach der Diagnose gibt es kostenlose Beratung beim Krebsinformationsdienst"
+  ]
+ },
+ "achillessehnenriss": {
+  "arzt": [
+   "Knall in der Wade und kein Zehenstand möglich: am selben Tag in die Notaufnahme",
+   "Tastbare Delle in der Sehne: am selben Tag in die Notaufnahme",
+   "Später eine dicke, schmerzende Wade: am selben Tag zum Arzt, es kann eine Thrombose (Blutgerinnsel) sein",
+   "Atemnot oder Brustschmerz: sofort 112, es kann eine Lungenembolie sein"
+  ]
+ },
+ "erkaeltung-schnupfen": {
+  "arzt": [
+   "Die Beschwerden werden wieder schlimmer, statt abzuklingen.",
+   "Starke Atemnot oder Druck auf der Brust: sofort 112.",
+   "Leichte Atemnot oder Stiche beim Atmen: am selben Tag zum Arzt.",
+   "Hohes Fieber oder starkes Krankheitsgefühl."
+  ]
+ },
+ "sehnerventzuendung": {
+  "arzt": [
+   "Schlechteres Sehen mit Schmerz bei Augenbewegung: am selben Tag",
+   "Plötzliche Lähmung oder Sprachstörung dazu: sofort 112",
+   "Taubheit oder Gangstörung dazu: am selben Tag in die Klinik",
+   "Plötzliche Sehverschlechterung: sofort in die Augenklinik",
+   "Plötzlich nichts mehr sehen: 112"
+  ],
+  "selbst_tun": [
+   "Rasch augenärztlich oder neurologisch untersuchen lassen",
+   "Nicht Auto fahren, solange du schlecht siehst",
+   "Nicht erschrecken, wenn du bei Hitze oder Anstrengung kurz schlechter siehst. Kühl dich dann ab und ruh dich aus. Bleibt es schlechter, geh sofort zum Arzt"
+  ]
+ },
+ "schwindel": {
+  "arzt": [
+   "Schwindel mit Lähmung, Sprach- oder Sehstörung, starken Kopfschmerzen oder Gangunsicherheit: sofort 112 (Schlaganfall möglich).",
+   "Schwindel mit Brustschmerz, Atemnot oder Herzstolpern: sofort 112.",
+   "Schwindel mit kurzer Ohnmacht: am selben Tag zum Arzt. Wacht die Person nicht gleich auf: 112.",
+   "Neuer Hörverlust oder anhaltender starker Drehschwindel: am selben Tag zum Arzt."
+  ]
+ },
+ "eisenmangel": {
+  "arzt": [
+   "Schwarzer oder blutiger Stuhl: sofort zum Arzt. Mit Schwindel oder Schwäche: 112. Eisentabletten können den Stuhl auch harmlos dunkel färben, frag im Zweifel nach.",
+   "Starke Müdigkeit, Atemnot oder Herzklopfen bei leichter Belastung.",
+   "Eisenmangel bei Männern oder nach den Wechseljahren: Ursache immer abklären.",
+   "Sehr starke Regelblutungen, Schwangerschaft."
+  ]
+ },
+ "migraene": {
+  "arzt": [
+   "Plötzlicher, extrem starker Kopfschmerz, Lähmung, Sprachstörung oder Verwirrtheit: sofort 112",
+   "Erste Aura im Leben oder Aura, die schlagartig beginnt: sofort 112, es kann ein Schlaganfall sein",
+   "Aura, die länger als eine Stunde bleibt oder anders ist als sonst: sofort 112",
+   "Attacken werden häufiger oder die Mittel wirken nicht mehr"
+  ]
+ },
+ "husten": {
+  "arzt": [
+   "Husten dauert länger als 8 Wochen: immer zum Arzt.",
+   "Früher zum Arzt, wenn du rauchst oder geraucht hast und der Husten bleibt, wenn er sich verändert oder wenn er schlimmer wird.",
+   "Blut im Auswurf: sofort zum Arzt. Bei viel Blut 112.",
+   "Atemnot (bei starker Atemnot 112).",
+   "Anhaltendes Fieber oder ungewollter Gewichtsverlust."
+  ],
+  "behandlung": "Akuter Erkältungshusten braucht meist keine Medikamente. Bei langem Husten sucht der Arzt die Ursache, oft mit Atemtest und Röntgenbild. Bei Asthma helfen Sprays, bei Sodbrennen Säurehemmer. Liegt es an einem ACE-Hemmer (Mittel gegen Bluthochdruck), verordnet er ein anderes Mittel."
+ },
+ "akute-bronchitis": {
+  "arzt": [
+   "Husten dauert länger als 8 Wochen: immer zum Arzt.",
+   "Früher zum Arzt, wenn du rauchst oder geraucht hast und der Husten bleibt, wenn er sich verändert oder wenn er schlimmer wird.",
+   "Sehr hohes Fieber oder erneutes Fieber nach einigen fieberfreien Tagen.",
+   "Blut im Auswurf: sofort zum Arzt. Bei viel Blut 112.",
+   "Atemnot oder pfeifende Atemgeräusche (bei starker Atemnot 112).",
+   "Schüttelfrost und Nachtschweiß mit starkem Krankheitsgefühl."
+  ],
+  "behandlung": "Meist heilt sie von selbst aus, und Antibiotika werden in der Regel nicht empfohlen. Bei Verdacht auf eine Lungenentzündung hört der Arzt die Lunge ab oder röntgt. Sind die Bronchien verengt, kann ein Spray helfen."
+ },
+ "krampfadern": {
+  "selbst_tun": [
+   "Viel bewegen, langes Stehen und Sitzen unterbrechen.",
+   "Beine im Sitzen hochlegen.",
+   "Kompressionsstrümpfe können Schmerzen und Schwellung bei manchen etwas lindern. Trag sie erst, wenn ärztlich klar ist, dass deine Beine gut durchblutet sind. Bei stark verengten Schlagadern können sie schaden."
+  ]
+ },
+ "muskelkater": {
+  "behandlung": "Muskelkater heilt von selbst. Bei Verdacht auf eine Zerrung untersucht der Arzt den Muskel, manchmal mit Ultraschall, und verordnet bei Bedarf Physiotherapie."
+ },
+ "seitenstechen": {
+  "behandlung": "Seitenstechen ist meist harmlos und vergeht von selbst. Kommt der Schmerz in Ruhe oder immer wieder, untersucht der Arzt Herz, Lunge und Bauch."
+ },
+ "kaeltekopfschmerz": {
+  "behandlung": "Eine Behandlung ist meist nicht nötig, weil der Schmerz schnell vorbeigeht. Kommt er ohne Kälte oder bleibt er, sucht der Arzt nach einer anderen Ursache und behandelt sie."
+ },
+ "radialtunnelsyndrom": {
+  "behandlung": "Zuerst helfen Schonung, eine Schiene, Physiotherapie und Schmerzmittel, oft bis zu einem Jahr. Bessert es sich nicht, kann der Nerv in einer Operation entlastet werden. Die Erfolgsraten schwanken in Studien stark (67 bis 92 %)."
+ },
+ "fieber": {
+  "behandlung": "Behandelt wird die Ursache. Gegen Bakterien helfen Antibiotika, bei Viren meist Ruhe und Zeit. Fiebersenkende Mittel lindern das Befinden."
+ },
+ "uebelkeit": {
+  "arzt": [
+   "Druck, Enge oder Schmerz in der Brust dazu: sofort 112.",
+   "Erbrechen von Blut oder wie Kaffeesatz: sofort 112.",
+   "Starke Kopfschmerzen mit steifem Nacken, Verwirrtheit oder Benommenheit: 112.",
+   "Starke Bauchschmerzen, die nicht aufhören, oder ein geschwollener, druckempfindlicher Bauch: sofort in die Klinik. Ist der Bauch bretthart: 112.",
+   "Zeichen von Austrocknung: starker Durst, trockener Mund, kaum Urin. Dann am selben Tag zum Arzt."
+  ]
+ },
+ "panikattacke": {
+  "selbst_tun": [
+   "Bei erstmaligen Beschwerden nicht selbst auf „nur Panik“ tippen, sondern abklären lassen.",
+   "Ist die Panik schon abgeklärt: Sag dir, dass die Attacke vorbeigeht.",
+   "Atme langsam und gleichmäßig, das Ausatmen etwas länger als das Einatmen.",
+   "Bleib möglichst, wo du bist, und spür den Boden unter deinen Füßen.",
+   "Meide Orte nicht auf Dauer. Vermeiden macht die Angst oft größer."
+  ]
+ },
+ "darmkrebs": {
+  "selbst_tun": [
+   "Früherkennung nutzen, auch wenn du dich gesund fühlst: Darmspiegelung oder Stuhltest.",
+   "Nicht rauchen, wenig Alkohol und wenig Wurst, viel bewegen.",
+   "Nach der Diagnose: Schreib deine Fragen auf und nimm jemanden zum Gespräch mit.",
+   "Frag nach einem zertifizierten Darmkrebszentrum. Dort haben Ärzte viel Erfahrung.",
+   "Kostenlose Beratung gibt es beim Krebsinformationsdienst."
+  ]
+ },
+ "schwarzer-hautkrebs": {
+  "selbst_tun": [
+   "A wie Asymmetrie: Der Fleck ist ungleichmäßig geformt, nicht rund oder oval.",
+   "B wie Begrenzung: Der Rand ist unscharf, zackig oder ausgefranst.",
+   "C wie Colour (Farbe): Der Fleck hat mehrere Farbtöne.",
+   "D wie Durchmesser: Er ist größer als etwa 5 Millimeter. Auch kleinere Flecken können auffällig sein.",
+   "E wie Entwicklung: Er ist neu oder verändert Größe, Form, Farbe oder Höhe. Das ist ein besonders wichtiges Zeichen.",
+   "Achte auch auf das „hässliche Entlein“: ein Fleck, der anders aussieht als alle anderen. Die Regel hilft beim Hinschauen, eine Diagnose ist sie nicht.",
+   "Fotografiere einen auffälligen Fleck und zeig ihn bald in der Hautarztpraxis. Warte nicht ab.",
+   "Nach der Diagnose: Nimm alle Nachsorgetermine wahr, schütz deine Haut vor Sonne und schau sie selbst regelmäßig an."
+  ]
+ },
+ "magengeschwuer": {
+  "selbst_tun": [
+   "Schmerzmittel wie Ibuprofen oder Diclofenac nicht auf eigene Faust nehmen. Klär mit dem Arzt, ob sie abgesetzt oder ersetzt werden können.",
+   "Nicht rauchen und keinen Alkohol trinken.",
+   "Verordnetes ASS oder Blutverdünner nie allein absetzen, sondern sofort in der Praxis nachfragen.",
+   "Kleine Portionen essen, die du gut verträgst."
+  ]
+ },
+ "colitis-ulcerosa": {
+  "selbst_tun": [
+   "Medikamente auch in ruhigen Phasen nach Plan nehmen.",
+   "Im Schub genug trinken und essen, was du verträgst.",
+   "Schmerzmittel wie Ibuprofen nur nach Rücksprache nehmen, sie können den Darm reizen.",
+   "Vereinbarte Darmspiegelungen wahrnehmen."
+  ]
+ },
+ "morbus-crohn": {
+  "selbst_tun": [
+   "Mit dem Rauchen aufhören: Das senkt die Rückfallgefahr.",
+   "Medikamente nach Plan nehmen, auch wenn es dir gut geht.",
+   "Im Schub leicht essen und genug trinken. Nimmst du ab, frag nach einer Ernährungsberatung.",
+   "Schmerzmittel wie Ibuprofen nur nach Rücksprache nehmen, sie können den Darm reizen."
+  ]
+ },
+ "psoriasis-arthritis": {
+  "selbst_tun": [
+   "Gelenkschonend bewegen, etwa Schwimmen oder Radfahren.",
+   "Früh behandeln lassen und Medikamente nach Plan nehmen, das schützt die Gelenke.",
+   "Heiße, geschwollene Gelenke kühlen, immer mit einem Tuch dazwischen.",
+   "Nicht rauchen und bei Übergewicht abnehmen."
+  ],
+  "arzt": [
+   "Zum Arzt, wenn bei Schuppenflechte Gelenke, Ferse oder ganze Finger schmerzen und anschwellen.",
+   "Ein Gelenk ist plötzlich heiß und rot und du hast Fieber: sofort in die Klinik."
+  ]
+ },
+ "polymyalgia-rheumatica": {
+  "selbst_tun": [
+   "Neue Kopf- oder Sehbeschwerden sofort melden.",
+   "Kortison nie allein absetzen oder verringern.",
+   "Beweglich bleiben. Eine warme Dusche am Morgen kann die Steifheit lösen.",
+   "Auf die Knochen achten: bewegen, genug Calcium essen und Vitamin D nach ärztlichem Rat."
+  ]
+ },
+ "eierstockzyste": {
+  "selbst_tun": [
+   "Vereinbarte Kontrollen wahrnehmen.",
+   "Wärme kann bei leichtem Ziehen helfen.",
+   "Bei Schmerzen eine Weile auf Springen und wilden Sport verzichten.",
+   "Beschwerden und Zyklus aufschreiben und zur Kontrolle mitnehmen."
+  ]
+ },
+ "myome": {
+  "selbst_tun": [
+   "Ohne Beschwerden ist meist nichts nötig.",
+   "Bei Krämpfen kann Wärme helfen.",
+   "Schreib auf, wie stark und wie lange du blutest.",
+   "Lass bei starker Blutung das Eisen im Blut prüfen."
+  ]
+ },
+ "dupuytren": {
+  "selbst_tun": [
+   "Alle paar Monate testen: Lässt sich die Hand noch flach auf den Tisch legen?",
+   "Die Hand im Alltag normal benutzen",
+   "Dicke, gepolsterte Griffe nutzen, wenn der Strang beim Greifen drückt",
+   "Kein Geld für Schienen oder Dehngeräte ausgeben, ohne vorher zu fragen. Ob sie die Krankheit aufhalten, ist nicht gut belegt"
+  ]
+ },
+ "sternoklavikulargelenk": {
+  "selbst_tun": [
+   "Eine Weile nicht schwer heben und nicht über Kopf arbeiten.",
+   "Kühlen, wenn es geschwollen ist, immer mit einem Tuch dazwischen.",
+   "Die Schulter weiter bewegen, so weit es kaum schmerzt."
+  ]
+ },
+ "ellenbogenarthrose": {
+  "selbst_tun": [
+   "Beweglich bleiben: Den Ellenbogen jeden Tag sanft beugen und strecken.",
+   "Schwere Sachen nah am Körper und mit beiden Händen tragen.",
+   "Wärme bei Steifheit, Kälte bei Schwellung."
+  ]
+ },
+ "handgelenksarthrose": {
+  "selbst_tun": [
+   "Weniger tun, was stark schmerzt, und bei Schmerzen kurze Zeit eine Schiene tragen.",
+   "Dicke Griffe und Dosenöffner nutzen.",
+   "Dich nicht auf die abgeknickte Hand stützen.",
+   "Die Hand sanft in warmem Wasser bewegen."
+  ]
+ },
+ "ac-gelenk-arthrose": {
+  "selbst_tun": [
+   "Auslösende Übungen pausieren oder verändern, zum Beispiel Bankdrücken, Stützen und Arbeit über Kopf.",
+   "Nicht auf der schmerzenden Schulter schlafen.",
+   "Nach Belastung kühlen, immer mit einem Tuch dazwischen.",
+   "Die Schulter im schmerzarmen Bereich weiter bewegen."
+  ]
+ },
+ "interkostalneuralgie": {
+  "selbst_tun": [
+   "Brustschmerz nicht selbst als Nervenschmerz deuten, sondern abklären lassen",
+   "Auf Hautbläschen achten",
+   "Ist die Ursache geklärt und harmlos: Wärme, lockere Kleidung und ruhige Bewegung können lindern"
+  ],
+  "arzt": [
+   "Druck auf der Brust, Atemnot, Schweiß oder Ausstrahlung in Arm und Kiefer: 112",
+   "Bläschen in einem Hautstreifen: sofort zum Arzt, am besten innerhalb von drei Tagen. Dann wirken Mittel gegen Gürtelrose am besten",
+   "Schwäche oder Taubheit in den Beinen: sofort 112"
+  ]
+ },
+ "okzipitalisneuralgie": {
+  "selbst_tun": [
+   "Beschwerden ärztlich abklären lassen, weil Migräne und Nackenkopfschmerz ähnlich sein können",
+   "Den Nacken mit Wärme und sanfter Bewegung lockern",
+   "Druck am Hinterkopf meiden, zum Beispiel enge Mützen oder feste Haargummis",
+   "Den Bildschirm auf Augenhöhe stellen und Pausen machen"
+  ]
+ },
+ "anstrengungskopfschmerz": {
+  "selbst_tun": [
+   "Beim ersten Mal nicht abwarten, sondern sofort untersuchen lassen",
+   "Ist er als harmlos abgeklärt: langsam aufwärmen und die Anstrengung langsam steigern",
+   "Genug trinken und nicht in großer Hitze trainieren"
+  ]
+ },
+ "post-zoster-neuralgie": {
+  "selbst_tun": [
+   "Weiche, lockere Kleidung tragen.",
+   "Ausprobieren, ob ein kühler Umschlag guttut. Nie Eis direkt auf die Haut legen.",
+   "Ablenkung, Bewegung und regelmäßiger Schlaf machen den Schmerz oft erträglicher.",
+   "In der Praxis nach der Impfung gegen Gürtelrose fragen. Sie ist auch nach einer Erkrankung möglich, wenn diese abgeklungen ist."
+  ]
+ },
+ "me-cfs": {
+  "selbst_tun": [
+   "Pacing: Kräfte einteilen und unter der eigenen Belastungsgrenze bleiben. Viele Betroffene finden das wichtig, gut untersucht ist es noch nicht.",
+   "Pausen einplanen, bevor du erschöpft bist.",
+   "Ein Tagebuch zeigt dir mit der Zeit, wo deine Grenze liegt.",
+   "Dich nicht gegen die Erschöpfung antrainieren. Nach zu viel Belastung kann es dir tagelang schlechter gehen.",
+   "Hilfe im Alltag annehmen."
+  ]
+ },
+ "blasenentzuendung": {
+  "selbst_tun": [
+   "Genug trinken und die Blase regelmäßig leeren.",
+   "Wärme auf dem Unterbauch kann die Krämpfe lindern.",
+   "Ein rezeptfreies Schmerzmittel kann helfen. Frag in der Apotheke, welches zu dir passt.",
+   "Nach der Toilette von vorn nach hinten wischen. Manchen hilft es auch, nach dem Sex bald Wasser zu lassen."
+  ],
+  "arzt": [
+   "Noch am selben Tag zum Arzt bei Fieber über 38 °C, Flankenschmerz, Übelkeit oder Erbrechen: Zeichen einer Nierenbeckenentzündung.",
+   "Zum Arzt in der Schwangerschaft, bei Männern, Kindern oder Blut im Urin.",
+   "Zum Arzt, wenn es nach zwei bis drei Tagen nicht besser wird oder oft wiederkommt."
+  ]
+ },
+ "osteomalazie": {
+  "selbst_tun": [
+   "Regelmäßig ins Freie gehen, aber keinen Sonnenbrand bekommen.",
+   "Vitamin D nur nach ärztlichem Rat nehmen, zu viel kann schaden.",
+   "Öfter fetten Fisch, Eier und Milchprodukte essen.",
+   "Stolperfallen wegräumen, solange die Muskeln schwach sind."
+  ]
+ },
+ "panaritium": {
+  "selbst_tun": [
+   "Nicht selbst öffnen und noch am selben Tag zum Arzt.",
+   "Bis dahin Ringe abnehmen, die Hand hochhalten und den Finger ruhig halten."
+  ]
+ },
+ "schilddruesenentzuendung": {
+  "selbst_tun": [
+   "Ärztlich abklären lassen und bis dahin schonen",
+   "Ein kühler Umschlag am Hals und weiches Essen können den Schmerz lindern",
+   "Jod nicht auf eigene Faust einnehmen",
+   "Die Blutwerte nach einigen Wochen wieder prüfen lassen. Nach der Entzündung kann die Schilddrüse eine Zeit lang zu wenig arbeiten"
+  ]
+ },
+ "zervikale-myelopathie": {
+  "selbst_tun": [
+   "Früh neurologisch oder orthopädisch untersuchen lassen",
+   "Den Hals nicht ruckartig einrenken lassen",
+   "Stolperfallen wegräumen und Handläufe nutzen",
+   "Neue Schwäche oder Unsicherheit aufschreiben und sofort melden"
+  ]
+ },
+ "uveitis": {
+  "selbst_tun": [
+   "Rasch augenärztlich untersuchen lassen, keine alten Tropfen selbst anwenden",
+   "Eine Sonnenbrille hilft gegen das grelle Licht",
+   "Kontaktlinsen weglassen",
+   "Verordnete Tropfen genau nach Plan nehmen, auch wenn es besser wird"
+  ]
+ },
+ "skleritis": {
+  "selbst_tun": [
+   "Rasch augenärztlich untersuchen lassen",
+   "Kontaktlinsen weglassen, nicht reiben und das Auge vor hellem Licht schützen",
+   "In der Praxis sagen, wenn du Rheuma oder eine Darmkrankheit hast. Beides kann zusammenhängen",
+   "Medikamente nach Plan nehmen und Kontrollen einhalten"
+  ]
+ }
+}

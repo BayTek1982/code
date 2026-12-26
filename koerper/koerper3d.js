@@ -9,7 +9,8 @@ const FEIN = [[/^lung|_lung$/, '#cf8f88'], [/^liver/, '#7d3127'], [/^gallbladder
   [/trachea|bronch|cartilage|larynx/, '#d8cdb8'], [/thyroid_gland/, '#a8483f'], [/^eye|sclera/, '#f1ece4'], [/^teeth/, '#f4efe2'], [/^brain|cerebell|gyrus|gyri|lobule|sulcus/, '#d6a8a0'], [/ovary|uterus|fallop|vagina|breast/, '#d58f88'],
   [/vein|vena|sinus$|venous/, '#3b5f9e'], [/artery|arteries|aort|carotid/, '#b3272c']];
 const HAUT = '#c98f70';
-const NUR_MANN = /testic|prostat|seminal|deferens|^urethra$|scrot|penis|spermat|cremaster/;
+const HERZ_DATEI = /arterial_system|pulmonary_veins/;
+const NUR_MANN = /testic|prostat|seminal|deferens|ejaculat|^urethra$|scrot|penis|spermat|cremaster/;
 // Verformung Mann → Frau: Verschiebung in Zehntel-Millimetern auf einem Gitter (39 × 93 × 24, Abstand 2 cm)
 function verschieb(f, x, y, z, o) {
   const gx = Math.min(37.999, Math.max(0, (x + .38) / .02)), gy = Math.min(91.999, Math.max(0, (y + .06) / .02)), gz = Math.min(22.999, Math.max(0, (z + .18) / .02));
@@ -152,10 +153,10 @@ export function buehne(el, { tippen, fortschritt } = {}) {
         const soll = k.dateien[s].reduce((a, b) => a + b[1], 0); let ist = 0;
         const pal = k.farben.map(([art, h]) => ({ art, f: lin(h) })), cache = {};
         const farbe = (sn, mi) => cache[sn + '_' + mi] ??= (() => { const p = pal[mi], key = k.strukturen[sn][0]; if (s === 'skin') return /hair|brow|lash/.test(key) ? lin('#2f221b') : /nail/.test(key) ? lin('#e6b9a6') : lin(HAUT); if (s === 'muscles') return p.art === 'muscle' ? lin('#a8403a') : p.art === 'tendon' ? lin('#e6dccb') : p.f; if (s === 'skeleton') return p.art === 'bone' ? lin('#e6dcc4') : p.f; if (s === 'nerves') return lin('#ecc95c'); const x = FEIN.find(x => x[0].test(key)); return x ? lin(x[1]) : p.f; })();
-        await Promise.all(k.dateien[s].map(async ([d, b]) => {
+        await Promise.all([...k.dateien[s], ...(s === 'organs' ? k.dateien.vessels.filter(x => HERZ_DATEI.test(x[0])).map(x => [...x, 1]) : [])].map(async ([d, b, nurHerz]) => { // das Herz liegt bei den Adern, gehört aber auch zu den Organen
           const g = await lader.parseAsync(await hole('modelle/mann/' + d, b, n => { ist += n; if (nr === ladeNr) fortschritt?.(Math.min(.97, ist / soll)); }), '');
           g.scene.updateMatrixWorld(true); const ms = []; g.scene.traverse(o => o.isMesh && ms.push(o));
-          for (const o of ms) { if (k.eigen && s === 'skin') { einbauen(k, s, o, () => [0, lin(HAUT)]); continue; } if (d === '../frau-organe.glb') { let key = o.name; for (let p = o; p; p = p.parent) if (p.name in k.eigen) key = p.name; const z = [k.eigen[key], lin('#d58f88')]; einbauen(k, s, o, () => z, true); continue; } if (s === 'skin') { const haar = /haare/.test(o.name) || /haare/.test(o.parent?.name), z = haar ? [1, lin('#2b1f19')] : [0, lin(HAUT)]; einbauen(k, s, o, () => z); continue; } const id = o.geometry.attributes._id; einbauen(k, s, o, i => { const sn = k.netz[id.getX(i)] ?? -1; return sn < 0 ? [-1, [0, 0, 0]] : [sn, farbe(sn, id.getY(i))]; }); }
+          for (const o of ms) { if (k.eigen && s === 'skin') { einbauen(k, s, o, () => [0, lin(HAUT)]); continue; } if (d === '../frau-organe.glb') { let key = o.name; for (let p = o; p; p = p.parent) if (p.name in k.eigen) key = p.name; const z = [k.eigen[key], lin('#d58f88')]; einbauen(k, s, o, () => z, true); continue; } if (s === 'skin') { const haar = /haare/.test(o.name) || /haare/.test(o.parent?.name), z = haar ? [1, lin('#2b1f19')] : [0, lin(HAUT)]; einbauen(k, s, o, () => z); continue; } const id = o.geometry.attributes._id; einbauen(k, s, o, i => { const sn = k.netz[id.getX(i)] ?? -1; return sn < 0 || (nurHerz && k.strukturen[sn][5] !== 'an-herz') ? [-1, [0, 0, 0]] : [sn, farbe(sn, id.getY(i))]; }); }
         }));
       }
       fortschritt?.(1); faerbe();
@@ -213,7 +214,9 @@ export function buehne(el, { tippen, fortschritt } = {}) {
     const q = r.domElement.getBoundingClientRect(); strahl.setFromCamera(new T.Vector2((e.clientX - q.left) / q.width * 2 - 1, 1 - (e.clientY - q.top) / q.height * 2), kamera);
     if (person) { const t = strahl.intersectObject(leute[person].mesh, false)[0]; if (!t) return tippen?.(null); const vorn = t.face.normal.z >= 0, p = vorn ? t.uv : t.uv1; return tippen?.({ person, vorn, u: p.x, v: p.y, x: e.clientX, y: e.clientY }); }
     const triff = f => strahl.intersectObjects(akt.meshes.filter(f).map(m => m.fest), false)[0];
-    const t = triff(m => m.s === schicht || (schicht === 'muscles' && m.s === 'skeleton')) || (schicht !== 'skin' && triff(m => m.s === 'skeleton')) || null; if (!t) return tippen?.(null);
+    // Adern und Nerven sind dünn: erst im Umkreis des Fingers danach suchen, dann erst den Knochen dahinter nehmen
+    let nah = null; if (schicht === 'vessels' || schicht === 'nerves') { const X = e.clientX - q.left, Y = e.clientY - q.top; suche: for (const d of [0, 6, 12, 18]) for (let i = 0; i < (d ? 8 : 1); i++) { strahl.setFromCamera(new T.Vector2((X + d * Math.cos(i * Math.PI / 4)) / q.width * 2 - 1, 1 - (Y + d * Math.sin(i * Math.PI / 4)) / q.height * 2), kamera); nah = triff(m => m.s === schicht); if (nah) break suche; } strahl.setFromCamera(new T.Vector2(X / q.width * 2 - 1, 1 - Y / q.height * 2), kamera); }
+    const t = nah || triff(m => m.s === schicht || (schicht === 'muscles' && m.s === 'skeleton')) || (schicht !== 'skin' && triff(m => m.s === 'skeleton')) || null; if (!t) return tippen?.(null);
     const i = t.object.geometry.attributes.strukt.getX(t.face.a); tippen?.({ nr: i, teil: akt.strukturen[i], schicht: t.object.userData.s, punkt: t.point.toArray() });
   });
   st.addEventListener('change', neu);
@@ -231,7 +234,7 @@ export function buehne(el, { tippen, fortschritt } = {}) {
     if (dreh && !ruhig) { v.subVectors(kamera.position, st.target).applyAxisAngle(T.Object3D.DEFAULT_UP, dreh * dt); kamera.position.addVectors(st.target, v); neu(); }
     st.update(); if (schmutz > 0) { schmutz--; r.render(szene, kamera); }
   });
-  return { person: zeigePerson, personDa: n => !!leute[n]?.mesh, ohnePerson() { if (person) { person = null; sicht(); } }, get hinten() { return Math.cos(Math.atan2(kamera.position.x - st.target.x, kamera.position.z - st.target.z)) < 0; }, koerper: koerperWahl, schicht: zeigeSchicht, zeige, finde, ganz, fliege, haenge, grenzen, loese() { gewaehlt = []; faerbe(); }, dreh(x) { dreh = x; neu(); },
+  return { vonHinten(b) { return (b.min.z + b.max.z) / 2 < (akt?.name === 'frau' ? -.02 : .027); }, person: zeigePerson, personDa: n => !!leute[n]?.mesh, ohnePerson() { if (person) { person = null; sicht(); } }, get hinten() { return Math.cos(Math.atan2(kamera.position.x - st.target.x, kamera.position.z - st.target.z)) < 0; }, koerper: koerperWahl, schicht: zeigeSchicht, zeige, finde, ganz, fliege, haenge, grenzen, loese() { gewaehlt = []; faerbe(); }, dreh(x) { dreh = x; neu(); },
     wende() { const a = kamera.position.distanceTo(st.target), w = Math.atan2(kamera.position.x - st.target.x, kamera.position.z - st.target.z); fliege(st.target.clone(), a, w + Math.PI); },
     punktfarbe(rot) { schmerz = rot; }, get akt() { return akt?.name; }, get schichtName() { return schicht; }, get teile() { return akt?.strukturen || []; }, get wahl() { return gewaehlt; } };
 }

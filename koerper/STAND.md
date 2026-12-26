@@ -6,8 +6,8 @@ Zuletzt bearbeitet: 26.12.2026
 - 430 Beschwerden und Krankheiten mit Ursachen, Selbsthilfe, Vorbeugung, Arzt-Hinweisen, Quellen. Jede außer Haut- und einigen Ganzkörper-Themen zeigt ihre Stelle in 3D.
 - Haut-Ansicht: die Canva-Fotos von Mann und Frau (vorn, hinten) mit Schalter „Vorne / Hinten“; wischen dreht um, zwei Finger vergrößern, antippen führt zur Stelle.
 - Frau hat jetzt dieselbe feine Anatomie wie der Mann (Muskeln, Gesicht, Bänder, Nerven). Das alte Frauen-Modell war an Brust, Schulter und Rücken verzerrt und ist ersetzt (Hinweis von Tekin).
-- Lexikon mit 378 Teilen. Suche. 6 Rundgänge. Quiz mit 10 Fragen (41 Wissensfragen im Vorrat).
-- 26 animierte Lektionen mit je 7 Schritten: Adern (`film.js`), Nierensteine, Kalkschulter, Schnupfen, Arthrose im Knie (`filme.js`), Bandscheibe, Bluthochdruck, Kopfschmerz, Achillessehne, Diabetes, Schlaganfall, Schlaf, Impfung, Wundheilung (`filme2.js`), NEU 26.12.: Magen und Sodbrennen, Lunge und Rauchen, Allergie, Zyklus, Herzinfarkt, Hüfte (`filme3.js`), Leber, Schilddrüse, Asthma, Tennisarm, Blase, Demenz (`filme4.js`, Texte aus Such-Auszügen, nicht ärztlich geprüft). Texte in `inhalte.js` (LEKTIONEN).
+- Lexikon mit 378 Teilen. Suche. 6 Rundgänge. Quiz mit 10 Fragen (47 Wissensfragen im Vorrat).
+- 32 animierte Lektionen mit je 7 Schritten: Adern (`film.js`), Nierensteine, Kalkschulter, Schnupfen, Arthrose im Knie (`filme.js`), Bandscheibe, Bluthochdruck, Kopfschmerz, Achillessehne, Diabetes, Schlaganfall, Schlaf, Impfung, Wundheilung (`filme2.js`), NEU 26.12.: Magen und Sodbrennen, Lunge und Rauchen, Allergie, Zyklus, Herzinfarkt, Hüfte (`filme3.js`), Leber, Schilddrüse, Asthma, Tennisarm, Blase, Demenz (`filme4.js`), Auge, Ohr und Tinnitus, Darm, Karpaltunnel, Osteoporose, Krampfadern (`filme5.js`, Texte aus Such-Auszügen, nicht ärztlich geprüft). Texte in `inhalte.js` (LEKTIONEN).
 - Für die Webseite vorbereitet: Schrift liegt in der App (kein Google), `sw.js` (startet auch ohne Netz, getestet), `werkzeug/webseite-packen.sh <Ziel>` stellt alle Dateien samt CNAME zusammen.
 - Hell, Dunkel, Auto. Getestet in 390, 700, 1100 und 1280 px Breite (Chromium); alle 777 Text-Seiten ohne Fehler.
 
@@ -17,7 +17,13 @@ Zuletzt bearbeitet: 26.12.2026
 
 - NEU 26.12.: Griffleiste zwischen Körper und Text (Handy, Klapp-Handy hochkant): „Körper groß“ / „Nur Text“ / wischen; `data-modus` zu|gross in `app.js` (modusSetzen). Bereiche als Bild-Kacheln wie in Chart Live, Bilder aus dem eigenen 3D-Modell: `bilder/bereich/*.webp`, neu bauen mit `werkzeug/kacheln-*`.
 
+- NEU 26.12. abends: Jedes antippbare 3D-Teil hat eigenen deutschen und lateinischen Namen mit kurzem Text (Seite `#t-<key>`, Funktion TEIL). `daten/teile-texte.json` = 346 kleine Teile mit „Was hilft“; `daten/teile-namen.json` = 928 Teile, die zu einem großen Lexikon-Eintrag gehören (`zu`); `daten/lexikon-hilft.json` = „Was hilft“ für alle 378 Lexikon-Einträge; `daten/beschwerden-nachtrag.json` = Ergänzungen für 44 Beschwerden (überschreibt beim Bauen); `LEKTIONARZT` in `inhalte.js` = Kasten „Was der Arzt tun kann“ unter Lektionen und Rundgängen; `werkzeug/korrektur.json` = berichtigte Zuordnungen im 3D-Modell.
+- Geprüft von unabhängigen KI-Agenten (Namen, Medizin in 2 Runden, Lösung je Thema, App bei Mann und Frau). KEINE ärztliche Prüfung.
+- Nach dem App-Test behoben: `data-niedrig` (Knopfreihe bei niedriger Fläche), eigenes Layout für Handy quer (max-height 480), Hinweis „gibt es nur beim Mann / bei der Frau“, Finger-Umkreis für Adern und Nerven, Herz auch in der Schicht Organe, Rückenteile beim Mann von hinten, Lexikon merkt sich Suchwort und Stelle, Schilder in Lektionen weichen sich aus (`szene` in `filme.js`).
+- Fold 7: Seite ließ sich versehentlich vergrößern, „Frau“ war dann außerhalb. Zoom gesperrt und `visualViewport`-Anpassung in `app.js`.
+
 ## Entschieden (mit Grund)
+- Zu jedem Thema muss eine Lösung stehen, zu jedem Teil deutscher UND lateinischer Name (Wunsch von Tekin). Neue Texte immer von einem getrennten Agenten prüfen lassen.
 - Lektionen starten NIE von selbst (Wunsch von Tekin). „Weiter“ spielt nur den einen Schritt, im Lesemodus gar nichts. Knöpfe immer mit echten Finger-Tipps testen (Playwright `hasTouch`, `tap`), nicht nur mit Maus: ein Doppel-Tipp hatte Lektionen geöffnet.
 - Kompass-Standard (`kompass-farben.js`, `kompass-start.js`, `vorschau.jpg`) kam aus einer anderen Sitzung direkt ins Repo `mensch` und ist hier übernommen. Vor jedem Hochladen dort `git fetch` und fremde Änderungen zusammenführen.
 - Die App beginnt immer mit der Frau, auch wenn zuletzt der Mann gewählt war (Wunsch von Tekin).
@@ -29,7 +35,7 @@ Zuletzt bearbeitet: 26.12.2026
 
 ## Offen / als Nächstes
 1. Webseite ist ONLINE und geprüft: https://mensch.kompassapps.de (Repo `BayTek1982/mensch`, main). Neue Fassung: `CACHE` in `sw.js` hochzählen, `werkzeug/webseite-packen.sh` in den Repo-Ordner, committen, pushen; dauert ein paar Minuten.
-2. Weitere Lektionen vorschlagen (z. B. Auge, Ohr und Tinnitus, Darm, Karpaltunnel, Osteoporose, Krampfadern). Weitere Übungen.
+2. Weitere Lektionen und Übungen nur auf Wunsch.
 3. Erste-Hilfe-Zahlen und die 7 Giftnotruf-Nummern an den Originalseiten prüfen (DRK, GRC, BVL waren hier gesperrt). Mammografie ab 45: laut Suchauszug ab 1.8.2027.
 4. Vor dem App Store: ärztliche Prüfung der Texte; Lizenz CC BY-SA des 3D-Modells (Mann und Frau) und App-Store-Bedingungen klären; Datenschutzseite.
 5. Shorts und Stimme (nur am PC).

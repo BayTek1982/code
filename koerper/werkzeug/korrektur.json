@@ -1,0 +1,16 @@
+{
+ "corpus_callosum": "an-gehirn",
+ "anterior_commissure": "an-gehirn",
+ "hippocampal_commissure": "an-gehirn",
+ "meningeal_branch_of_maxillary_nerve": "ne-drillingsnerv-v",
+ "communicating_branch_of_median_nerve_with_ulnar_nerve": "ne-mittelnerv",
+ "medial_antebrachial_cutaneous_nerve": "ne-innerer-unterarmhautnerv",
+ "anterior_branch_of_medial_antebrachial_cutaneous_nerve": "ne-innerer-unterarmhautnerv",
+ "posterior_branch_of_medial_antebrachial_cutaneous_nerve": "ne-innerer-unterarmhautnerv",
+ "intrarenal_veins_of_left_kidney": "an-niere",
+ "intrarenal_veins_of_right_kidney": "an-niere",
+ "anterior_meniscotibial_ligament_lateral_meniscus": "an-aussenmeniskus",
+ "anterior_meniscotibial_ligament_medial_meniscus": "an-innenmeniskus",
+ "posterior_meniscotibial_ligament_lateral_meniscus": "an-aussenmeniskus",
+ "posterior_meniscotibial_ligament_medial_meniscus": "an-innenmeniskus"
+}

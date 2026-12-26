@@ -28,10 +28,10 @@ svg.i{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 #kopf b{font-size:17px;font-weight:800;letter-spacing:-.01em}
 #kopf>*{pointer-events:auto}
 .wahl{display:flex;background:#0a1219cc;border-radius:999px;padding:3px}
-.wahl button{padding:0 14px;min-height:38px;border-radius:999px;font-size:14px;font-weight:700;color:#b9c8d3}
+.wahl button{padding:0 14px;min-height:44px;border-radius:999px;font-size:14px;font-weight:700;color:#b9c8d3}
 .wahl button[aria-pressed=true]{background:#eaf0f4;color:#0b1118}
 #geschlecht{display:flex;background:#0a1219cc;border-radius:999px;padding:3px}
-#geschlecht button{padding:0 14px;min-height:38px;border-radius:999px;font-size:14px;font-weight:700;color:#b9c8d3}
+#geschlecht button{padding:0 14px;min-height:44px;border-radius:999px;font-size:14px;font-weight:700;color:#b9c8d3}
 #geschlecht button[aria-pressed=true]{background:#eaf0f4;color:#0b1118}
 #schichten{position:absolute;left:12px;top:50%;transform:translateY(-50%);display:grid;gap:4px;background:#0a1219b8;border-radius:16px;padding:5px}
 #schichten button{display:flex;align-items:center;gap:9px;min-height:44px;padding:0 13px 0 10px;border-radius:12px;font-size:14px;font-weight:650;color:#b9c8d3}
@@ -81,7 +81,7 @@ ul.p em{font-style:normal;color:var(--gold);font-size:14px;font-weight:650;white
 .notruf a{flex:none;color:#fff;font-size:30px;font-weight:800;text-decoration:none;line-height:1}
 .mythos{border:1.5px solid var(--linie);border-radius:var(--r);padding:2px 18px 14px;margin-top:26px}.mythos h2{margin-top:14px;color:var(--gold)}.mythos p{margin:0}
 details{margin-top:26px;border-top:1px solid var(--linie);padding-top:8px}summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
-details li{margin:0 0 8px;font-size:14px;overflow-wrap:anywhere}details ol{padding-left:22px;margin:4px 0}a{color:var(--akz)}
+details li a{display:inline-block;padding:5px 0}details li{margin:0 0 8px;font-size:14px;overflow-wrap:anywhere}details ol{padding-left:22px;margin:4px 0}a{color:var(--akz)}
 .knopf{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:0 20px;border-radius:14px;background:var(--akz);color:var(--akz-t);font-weight:750;font-size:16px}
 .knopf.b{background:var(--feld2);color:var(--text)}
 .reihe{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0}
@@ -114,7 +114,7 @@ input[type=range]{width:100%;accent-color:var(--akz);height:44px;margin:0}
 .kacheln img{display:block;width:calc(100% + 16px);height:auto;margin:0 -8px 9px;aspect-ratio:6/5;object-fit:cover;-webkit-mask:linear-gradient(#000 78%,#0000);mask:linear-gradient(#000 78%,#0000)}
 .kacheln b{font-size:16px;line-height:1.25;font-weight:750;hyphens:auto;overflow-wrap:anywhere}.kacheln span{font-size:14px;color:#a9bfce;margin-top:2px}
 .kacheln.klein{grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:8px}.kacheln.klein button{border-radius:16px;padding:0 6px 10px}.kacheln.klein img{width:calc(100% + 12px);margin:0 -6px 6px}.kacheln.klein b{font-size:14px}
-@media(max-width:899px){
+@media(max-width:899px) and (min-height:481px),(max-width:599px){
  #app{grid-template:"b" var(--bh,46%) "g" auto "t" minmax(0,1fr) "n" auto/minmax(0,1fr)}
  #app[data-knapp]{--bh:84px}#app[data-knapp=bild]{--bh:34%}#app[data-knapp=''] #film{display:none}
  #app[data-heim]{--bh:58%}#app[data-modus=gross]:not([data-knapp='']){--bh:76%}#app[data-modus=zu]{--bh:0px}
@@ -135,11 +135,24 @@ input[type=range]{width:100%;accent-color:var(--akz);height:44px;margin:0}
  #app[data-modus=zu] #buehne>*{display:none!important}
  #app[data-modus=gross] #hinweis{display:none}#app[data-modus=gross] #leinwand{top:8px}#app[data-modus=gross] #leinwand,#app[data-modus=gross] #foto{bottom:68px}#app[data-modus=gross] #gross{background:#2bd0bd;color:#04201d}
 }
-@media(min-width:540px) and (max-width:899px){
+@media(min-width:540px) and (max-width:899px) and (min-height:481px){
  #app[data-modus=gross] #leinwand,#app[data-modus=gross] #foto{bottom:20px}
  #app[data-modus=gross] #schichten{inset:auto auto auto 10px;top:calc(50% + 14px);transform:translateY(-50%);grid-template-columns:auto;gap:3px;padding:5px;border-radius:18px}#app[data-modus=gross] #schichten button{font-size:15px;padding:0 14px;justify-content:start}
  #app[data-modus=gross] #seiten{left:auto;right:62px;top:auto;bottom:34px;transform:none;flex-direction:row}
 }
+/* Körper-Fläche niedrig (Klapp-Handy quer, Browserleiste): Knöpfe in eine Reihe, damit „Mann / Frau“ und die Schichten frei bleiben */
+[data-niedrig] #blick{top:68px;transform:none;grid-auto-flow:column;gap:4px}
+[data-niedrig] #seiten{top:68px;transform:none;left:8px;flex-direction:row;padding:2px}[data-niedrig] #seiten button{padding:0 10px}
+[data-niedrig] #hinweis{left:14px;transform:none;max-width:calc(100% - 230px)}[data-niedrig] #foto:not([hidden]):not([data-sagt])~#hinweis{display:none}
+/* Handy quer: Körper links, Text rechts */
+@media(min-width:600px) and (max-height:480px){
+ #nav{padding:4px;gap:0;justify-content:space-between}#nav button{padding:4px 2px;min-height:48px;gap:0}#nav button:last-child{margin:0}
+ #schichten{top:58px;transform:none;gap:0;padding:3px;max-height:calc(100% - 62px);overflow-y:auto}#schichten button{min-height:min(44px,calc((100vh - 74px)/6))}
+ #blick{top:68px;transform:none;gap:4px}#blick button,#blick #kfKnopf{width:44px;height:44px}
+ #seiten{left:auto;right:8px;top:auto;bottom:8px;padding:2px}#seiten button{padding:0 10px}
+ #hinweis{left:auto;right:8px;bottom:62px;transform:none;max-width:calc(100% - 104px)}#foto:not([hidden]):not([data-sagt])~#hinweis{display:none}
+}
+@media(min-width:600px) and (max-width:899px) and (max-height:480px){#app{grid-template-columns:70px minmax(0,1fr) 43%}#tafel{padding:16px 18px 40px}#schichten{left:4px}#schichten button{padding:0 8px;font-size:13px}#schichten button::before{display:none}#kopf b{display:none}#kopf{justify-content:flex-end}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
 /* Kompass-Standard: 🎨 ersetzt den Mond-Knopf */

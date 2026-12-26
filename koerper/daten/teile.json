@@ -549,7 +549,7 @@
 "winkel": 5
 },
 "prostata": {
-"fein": "prostate|urinary_bladder|seminal_gland",
+"fein": "prostate|seminal_gland",
 "grob": "",
 "winkel": 10
 },

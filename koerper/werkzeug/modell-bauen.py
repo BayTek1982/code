@@ -52,6 +52,10 @@ for c in M['chunks']:
     sch=next(strukt[netz[m]][1] for m in r if netz[m]>=0)
     z=Z/c['files']['economy']['path'].split('/',1)[1];z.parent.mkdir(parents=True,exist_ok=True)
     shutil.copy(Q/c['files']['economy']['path'],z);dateien[sch].append([str(z.relative_to(Z)),z.stat().st_size])
+KOR=json.load(open(HIER/'werkzeug/korrektur.json'));EIG={**json.load(open(HIER/'daten/teile-namen.json')),**json.load(open(HIER/'daten/teile-texte.json'))}  # geprüfte Zuordnungen und Namen
+for x in strukt:
+    if x[0] in KOR: x[5]=KOR[x[0]]
+    if x[0] in EIG: x[3],x[4]=EIG[x[0]]['name'],EIG[x[0]]['latein']
 json.dump({'dateien':dateien,'netz':netz,'strukturen':strukt,'farben':[[m['kind'],m['color']] for m in M['materials']]},open(Z/'index.json','w'),ensure_ascii=False,separators=(',',':'))
 shutil.copy(Q/'ATTRIBUTION.md',Z/'QUELLEN.md')
 for a,b in dateien.items(): print(a,len(b),sum(x[1] for x in b)//1024,'KB',sum(s[1]==a for s in strukt))
