@@ -44,7 +44,7 @@ Zuletzt bearbeitet: 26.12.2026
 3. Erste-Hilfe-Zahlen und die 7 Giftnotruf-Nummern an den Originalseiten prüfen (DRK, GRC, BVL waren hier gesperrt). Mammografie ab 45: laut Suchauszug ab 1.8.2027.
    Später neu prüfen (Stand Ende 2026): Hautkrebs-Früherkennung ab 35, U10 (Start Mitte 2027), Impfplan, Kosten der Abnehmspritzen. Quelle für „Gesäß dehnen“ zeigt nur eine ähnliche Übung.
 4. Vor dem App Store: ärztliche Prüfung der Texte; Lizenz CC BY-SA des 3D-Modells (Mann und Frau) und App-Store-Bedingungen klären; Datenschutzseite.
-5. Shorts und Stimme (nur am PC).
+5. Instagram-Konto „Kompass Körper“ (Wunsch von Tekin 26.12.). Erstes Reel „Zahn“: Bild und Musik fertig in `reels/zahn/`, Tekin gefällt es. Es fehlt die Stimme, nur am PC, siehe `reels/zahn/ANLEITUNG.md`. Danach Vorschlag: Adern, Herzinfarkt, Bandscheibe, Nierenstein, Baby. Vor dem Start Impressum klären.
 
 ## Bekannte Grenzen
 - Texte mit KI aus Suchauszügen, nicht aus ganzen Quellseiten. Warnzeichen und Häufigkeit teils allgemeines Fachwissen. Nicht ärztlich geprüft.

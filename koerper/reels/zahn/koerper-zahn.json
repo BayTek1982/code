@@ -1,0 +1,9 @@
+[
+  {"id": "01", "start": 0.3, "text": "Warum bekommt ein Zahn ein Loch?", "gold": ["Loch"]},
+  {"id": "02", "start": 3.4, "text": "Auf den Zähnen leben Bakterien. Sie lieben Zucker.", "gold": ["Zucker"]},
+  {"id": "03", "start": 7.8, "text": "Daraus machen sie Säure. Die greift den Zahn an.", "gold": ["Säure"]},
+  {"id": "04", "start": 11.6, "text": "Mit der Zeit entsteht ein Loch im Zahn.", "gold": ["Loch"]},
+  {"id": "05", "start": 15.6, "text": "Kommt es zum Nerv, tut der Zahn weh.", "gold": ["Nerv"]},
+  {"id": "06", "start": 19.5, "text": "Putz zweimal am Tag mit Fluorid. Und iss Süßes nur selten.", "gold": ["zweimal am Tag"]},
+  {"id": "07", "start": 24.3, "text": "Mehr über deinen Körper findest du bei Kompass Körper.", "gold": ["Kompass Körper"]}
+]
