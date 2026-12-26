@@ -114,6 +114,12 @@ input[type=range]{width:100%;accent-color:var(--akz);height:44px;margin:0}
 .kacheln img{display:block;width:calc(100% + 16px);height:auto;margin:0 -8px 9px;aspect-ratio:6/5;object-fit:cover;-webkit-mask:linear-gradient(#000 78%,#0000);mask:linear-gradient(#000 78%,#0000)}
 .kacheln b{font-size:16px;line-height:1.25;font-weight:750;hyphens:auto;overflow-wrap:anywhere}.kacheln span{font-size:14px;color:#a9bfce;margin-top:2px}
 .kacheln.klein{grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:8px}.kacheln.klein button{border-radius:16px;padding:0 6px 10px}.kacheln.klein img{width:calc(100% + 12px);margin:0 -6px 6px}.kacheln.klein b{font-size:14px}
+.skala{margin:0 0 14px;background:var(--feld);border-radius:var(--r);padding:14px 16px}.skala figcaption{font-weight:750;margin:0 0 10px}.skala figcaption span{color:var(--leise);font-weight:600}
+.balken{display:flex;gap:3px;height:16px}.balken i{border-radius:5px}.balken i:first-child{border-radius:9px 5px 5px 9px}.balken i:last-child{border-radius:5px 9px 9px 5px}
+.skala .niedrig{background:#4a90d9}.skala .normal{background:#2fa36b}.skala .grenze{background:#e0a82e}.skala .hoch{background:#d9503f}
+.skala ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px;font-size:15px}.skala li i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:9px}
+.eck .g-schwanger{background:#8c3f63}.eck .g-kinder{background:#8a5a12}.eck .g-werte{background:#a3303c}.eck .g-medizin{background:#2c5d97}.eck [class^=g-]{color:#fff}.eck [class^=g-] span{color:#ffffffe6}.eck [class^=g-]:hover{filter:brightness(1.1)}.eck .gross.baby{background:linear-gradient(120deg,#7a3152,#c06a6a)}
+.rund:disabled{opacity:.35}
 @media(max-width:899px) and (min-height:481px),(max-width:599px){
  #app{grid-template:"b" var(--bh,46%) "g" auto "t" minmax(0,1fr) "n" auto/minmax(0,1fr)}
  #app[data-knapp]{--bh:84px}#app[data-knapp=bild]{--bh:34%}#app[data-knapp=''] #film{display:none}

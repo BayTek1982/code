@@ -6,8 +6,8 @@ Zuletzt bearbeitet: 26.12.2026
 - 430 Beschwerden und Krankheiten mit Ursachen, Selbsthilfe, Vorbeugung, Arzt-Hinweisen, Quellen. Jede außer Haut- und einigen Ganzkörper-Themen zeigt ihre Stelle in 3D.
 - Haut-Ansicht: die Canva-Fotos von Mann und Frau (vorn, hinten) mit Schalter „Vorne / Hinten“; wischen dreht um, zwei Finger vergrößern, antippen führt zur Stelle.
 - Frau hat jetzt dieselbe feine Anatomie wie der Mann (Muskeln, Gesicht, Bänder, Nerven). Das alte Frauen-Modell war an Brust, Schulter und Rücken verzerrt und ist ersetzt (Hinweis von Tekin).
-- Lexikon mit 378 Teilen. Suche. 6 Rundgänge. Quiz mit 10 Fragen (47 Wissensfragen im Vorrat).
-- 32 animierte Lektionen mit je 7 Schritten: Adern (`film.js`), Nierensteine, Kalkschulter, Schnupfen, Arthrose im Knie (`filme.js`), Bandscheibe, Bluthochdruck, Kopfschmerz, Achillessehne, Diabetes, Schlaganfall, Schlaf, Impfung, Wundheilung (`filme2.js`), NEU 26.12.: Magen und Sodbrennen, Lunge und Rauchen, Allergie, Zyklus, Herzinfarkt, Hüfte (`filme3.js`), Leber, Schilddrüse, Asthma, Tennisarm, Blase, Demenz (`filme4.js`), Auge, Ohr und Tinnitus, Darm, Karpaltunnel, Osteoporose, Krampfadern (`filme5.js`, Texte aus Such-Auszügen, nicht ärztlich geprüft). Texte in `inhalte.js` (LEKTIONEN).
+- Lexikon mit 378 Teilen. Suche. 6 Rundgänge. Quiz mit 10 Fragen (71 Wissensfragen im Vorrat).
+- 44 animierte Lektionen mit je 7 Schritten: Adern (`film.js`), Nierensteine, Kalkschulter, Schnupfen, Arthrose im Knie (`filme.js`), Bandscheibe, Bluthochdruck, Kopfschmerz, Achillessehne, Diabetes, Schlaganfall, Schlaf, Impfung, Wundheilung (`filme2.js`), NEU 26.12.: Magen und Sodbrennen, Lunge und Rauchen, Allergie, Zyklus, Herzinfarkt, Hüfte (`filme3.js`), Leber, Schilddrüse, Asthma, Tennisarm, Blase, Demenz (`filme4.js`), Auge, Ohr und Tinnitus, Darm, Karpaltunnel, Osteoporose, Krampfadern (`filme5.js`), Zähne, Gicht, Gallensteine, Prostata (`filme6.js`), Wechseljahre, Psyche, Schwindel, Thrombose (`filme7.js`), Herzschwäche, Rheuma, Haut, Parkinson (`filme8.js`) (Texte aus Such-Auszügen, nicht ärztlich geprüft). Texte in `inhalte.js` (LEKTIONEN).
 - Für die Webseite vorbereitet: Schrift liegt in der App (kein Google), `sw.js` (startet auch ohne Netz, getestet), `werkzeug/webseite-packen.sh <Ziel>` stellt alle Dateien samt CNAME zusammen.
 - Hell, Dunkel, Auto. Getestet in 390, 700, 1100 und 1280 px Breite (Chromium); alle 777 Text-Seiten ohne Fehler.
 
@@ -21,6 +21,11 @@ Zuletzt bearbeitet: 26.12.2026
 - Geprüft von unabhängigen KI-Agenten (Namen, Medizin in 2 Runden, Lösung je Thema, App bei Mann und Frau). KEINE ärztliche Prüfung.
 - Nach dem App-Test behoben: `data-niedrig` (Knopfreihe bei niedriger Fläche), eigenes Layout für Handy quer (max-height 480), Hinweis „gibt es nur beim Mann / bei der Frau“, Finger-Umkreis für Adern und Nerven, Herz auch in der Schicht Organe, Rückenteile beim Mann von hinten, Lexikon merkt sich Suchwort und Stelle, Schilder in Lektionen weichen sich aus (`szene` in `filme.js`).
 - Fold 7: Seite ließ sich versehentlich vergrößern, „Frau“ war dann außerhalb. Zoom gesperrt und `visualViewport`-Anpassung in `app.js`.
+
+- NEU 26.12. nachts (Fassung v12): vier neue Bereiche mit Kacheln auf Start und Lernen, Funktion THEMEN in `app.js`, Seiten `#schwanger #kinder #werte #medizin` (je `-<id>`): Schwangerschaft 16 Themen, Kinder 19, Blutwerte 30 (mit Farbbalken `skala`), Medikamente 22. Texte in `daten/{schwanger,kinder,werte,medizin}.json`.
+- „Dein Baby wächst“ (`#baby-<woche>`, `baby.js`, `daten/schwanger-wochen.json`): Regler Woche 4 bis 40. Bis Woche 18 Länge Kopf bis Po, ab Woche 20 bis Ferse.
+- 32 Übungen (neu: Nacken, Rücken, Beckenboden, Kraft, Atmen). Quellen der 12 neuen Lektionen: `daten/lektionen-quellen.json`. Suche findet auch Lektionen und die neuen Bereiche.
+- Zwei getrennte Prüf-Agenten: 85 Korrekturen eingebaut. KEINE ärztliche Prüfung, Quellseiten waren gesperrt (nur Such-Auszüge).
 
 ## Entschieden (mit Grund)
 - Zu jedem Thema muss eine Lösung stehen, zu jedem Teil deutscher UND lateinischer Name (Wunsch von Tekin). Neue Texte immer von einem getrennten Agenten prüfen lassen.
@@ -37,6 +42,7 @@ Zuletzt bearbeitet: 26.12.2026
 1. Webseite ist ONLINE und geprüft: https://mensch.kompassapps.de (Repo `BayTek1982/mensch`, main). Neue Fassung: `CACHE` in `sw.js` hochzählen, `werkzeug/webseite-packen.sh` in den Repo-Ordner, committen, pushen; dauert ein paar Minuten.
 2. Weitere Lektionen und Übungen nur auf Wunsch.
 3. Erste-Hilfe-Zahlen und die 7 Giftnotruf-Nummern an den Originalseiten prüfen (DRK, GRC, BVL waren hier gesperrt). Mammografie ab 45: laut Suchauszug ab 1.8.2027.
+   Später neu prüfen (Stand Ende 2026): Hautkrebs-Früherkennung ab 35, U10 (Start Mitte 2027), Impfplan, Kosten der Abnehmspritzen. Quelle für „Gesäß dehnen“ zeigt nur eine ähnliche Übung.
 4. Vor dem App Store: ärztliche Prüfung der Texte; Lizenz CC BY-SA des 3D-Modells (Mann und Frau) und App-Store-Bedingungen klären; Datenschutzseite.
 5. Shorts und Stimme (nur am PC).
 

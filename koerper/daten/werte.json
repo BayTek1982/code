@@ -1,0 +1,2781 @@
+[
+ {
+  "id": "laborzettel",
+  "gruppe": "werte",
+  "name": "Wie du einen Laborzettel liest",
+  "kurz": "Ein Wert allein sagt meist wenig.",
+  "text": "Auf dem Laborzettel stehen Abkürzung, dein Wert, die Einheit und der Normalbereich. Der Normalbereich heißt auch Referenzbereich. Es zählt immer der Bereich auf deinem eigenen Zettel. Die Zahlen in dieser App dienen nur zur Orientierung.",
+  "punkte": [
+   {
+    "titel": "Vier Spalten",
+    "text": "Links steht meist das Kürzel, dann dein Wert. Daneben stehen Einheit und Normalbereich. Vergleiche nie Werte mit verschiedenen Einheiten."
+   },
+   {
+    "titel": "Sternchen, Pfeile, Plus und Minus",
+    "text": "Sie zeigen nur: Der Wert liegt außerhalb des Bereichs. Sie sagen nicht, dass du krank bist."
+   },
+   {
+    "titel": "Woher der Bereich kommt",
+    "text": "Labore messen bei vielen gesunden Menschen. Der Bereich umfasst 95 von 100 Werten. Etwa 5 von 100 Gesunden liegen also knapp daneben."
+   },
+   {
+    "titel": "Jedes Labor ist anders",
+    "text": "Labore nutzen verschiedene Geräte und Methoden. Auch Alter und Geschlecht spielen eine Rolle. Darum können zwei Zettel verschiedene Grenzen nennen."
+   },
+   {
+    "titel": "Der Verlauf zählt",
+    "text": "Oft ist wichtiger, wie sich ein Wert über Monate ändert. Auch das Zusammenspiel mit anderen Werten zählt."
+   },
+   {
+    "titel": "Was nüchtern heißt",
+    "text": "Meist isst du 8 bis 12 Stunden nichts. Wasser ist in der Regel erlaubt. Frag bei Kaffee und Medikamenten vorher in der Praxis."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er vergleicht die Werte mit deinen Beschwerden. Oft misst er einfach nach einiger Zeit noch einmal."
+   }
+  ],
+  "hilft": [
+   "Alte Laborzettel aufheben und zum Termin mitnehmen",
+   "Vorher fragen, ob du nüchtern kommen sollst",
+   "Medikamente wie gewohnt nehmen, wenn die Praxis nichts anderes sagt",
+   "Alle Mittel nennen, auch Vitamine und Biotin",
+   "Am Tag vorher keinen anstrengenden Sport machen",
+   "Nachfragen: Was heißt dieser Wert für mich?"
+  ],
+  "mythos": "Irrtum: Ein Sternchen bedeutet immer eine Krankheit. Richtig: Kleine Abweichungen sind häufig und oft harmlos.",
+  "vorsicht": "Besprich auffällige Werte in der Praxis. Warte nicht auf den Laborzettel, wenn es dir schlecht geht. Bei Atemnot, Druck auf der Brust über 5 Minuten, Lähmung oder Bewusstlosigkeit: ruf 112.",
+  "beschwerden": [],
+  "teil": "",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Laborwerte richtig verstehen",
+    "url": "https://www.gesundheitsinformation.de/laborwerte-richtig-verstehen.html"
+   },
+   {
+    "titel": "Apotheken Umschau: Was heißt nüchtern zur Blutabnahme?",
+    "url": "https://www.apotheken-umschau.de/diagnose/blutabnahme-was-heisst-nuechtern-zum-arzt-827525.html"
+   },
+   {
+    "titel": "LADR: Informationen zur Blutabnahme",
+    "url": "https://www.ladr.de/fileadmin/migrated/_02_pdfs/01_medizin/03_information/ladr-informiert/116392_LADR_Info_382_Praeanalytik_Blutabnahme_Web.pdf"
+   }
+  ],
+  "skala": null,
+  "hoch": "",
+  "niedrig": "",
+  "abk": [
+   "Ref.",
+   "Norm",
+   "*",
+   "+",
+   "-",
+   "↑",
+   "↓"
+  ]
+ },
+ {
+  "id": "haemoglobin",
+  "gruppe": "werte",
+  "name": "Hämoglobin",
+  "kurz": "Der rote Farbstoff, der Sauerstoff trägt.",
+  "text": "Hämoglobin steckt in den roten Blutkörperchen. Es bringt Sauerstoff von der Lunge in den ganzen Körper. Mit diesem Wert erkennt der Arzt eine Blutarmut.",
+  "punkte": [
+   {
+    "titel": "Normalbereich",
+    "text": "Frauen: etwa 11,5 bis 16,0 g/dl, das sind 7,1 bis 9,9 mmol/l. Männer: etwa 13,5 bis 17,8 g/dl, das sind 8,4 bis 11,0 mmol/l."
+   },
+   {
+    "titel": "Andere Grenzen",
+    "text": "In der Schwangerschaft und bei Kindern gelten eigene Bereiche."
+   },
+   {
+    "titel": "Häufigster Grund für niedrige Werte",
+    "text": "Oft fehlt Eisen. Das kommt zum Beispiel durch starke Regelblutung oder unbemerkte Blutungen im Darm."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er prüft Ferritin, Vitamin B12 und den MCV-Wert. Dann sucht er die Ursache. Eisen gibt er gezielt."
+   }
+  ],
+  "hilft": [
+   "Eisenreich essen: Hülsenfrüchte, Vollkorn, Nüsse, ab und zu Fleisch",
+   "Dazu etwas mit Vitamin C, zum Beispiel Paprika oder Orange",
+   "Kaffee und schwarzen Tee nicht direkt zum Essen trinken",
+   "Eisentabletten nur nehmen, wenn ein Mangel gemessen wurde"
+  ],
+  "mythos": "Irrtum: Blutarmut heißt, man hat zu wenig Liter Blut. Richtig: Es fehlt roter Blutfarbstoff.",
+  "vorsicht": "Geh bei Müdigkeit, Blässe oder Luftnot beim Treppensteigen zum Arzt. Schwarzer oder blutiger Stuhl: am selben Tag zum Arzt. Bei Atemnot in Ruhe, Ohnmacht oder starker Blutung: ruf 112.",
+  "beschwerden": [
+   "eisenmangel",
+   "erschoepfung"
+  ],
+  "teil": "knochen",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Hämoglobin",
+    "url": "https://www.gesundheitsinformation.de/haemoglobin.html"
+   },
+   {
+    "titel": "gesundheitsinformation.de: Hämatokrit",
+    "url": "https://www.gesundheitsinformation.de/haematokrit.html"
+   },
+   {
+    "titel": "gesundheitsinformation.de: Laborwerte richtig verstehen",
+    "url": "https://www.gesundheitsinformation.de/laborwerte-richtig-verstehen.html"
+   }
+  ],
+  "skala": {
+   "einheit": "g/dl",
+   "von": 7,
+   "bis": 20,
+   "bereiche": [
+    {
+     "bis": 11.5,
+     "art": "niedrig",
+     "text": "zu niedrig"
+    },
+    {
+     "bis": 16,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 20,
+     "art": "hoch",
+     "text": "erhöht"
+    }
+   ],
+   "fuer": "Frauen"
+  },
+  "skala2": {
+   "einheit": "g/dl",
+   "von": 7,
+   "bis": 20,
+   "bereiche": [
+    {
+     "bis": 13.5,
+     "art": "niedrig",
+     "text": "zu niedrig"
+    },
+    {
+     "bis": 17.8,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 20,
+     "art": "hoch",
+     "text": "erhöht"
+    }
+   ],
+   "fuer": "Männer"
+  },
+  "hoch": "Oft hast du einfach zu wenig getrunken. Auch Rauchen, große Höhe und Lungenkrankheiten können den Wert heben. Selten steckt eine Krankheit im Knochenmark dahinter.",
+  "niedrig": "Das nennt man Blutarmut. Häufig fehlt Eisen, seltener Vitamin B12 oder Folsäure. Auch Blutverlust, Nierenkrankheiten und lange Entzündungen kommen infrage.",
+  "abk": [
+   "Hb",
+   "HGB"
+  ]
+ },
+ {
+  "id": "rote-blutkoerperchen",
+  "gruppe": "werte",
+  "name": "Rote Blutkörperchen und MCV",
+  "kurz": "Wie viele es sind und wie groß sie sind.",
+  "text": "Rote Blutkörperchen heißen auch Erythrozyten. Sie tragen den Sauerstoff. Der MCV-Wert sagt, wie groß sie im Durchschnitt sind. Das hilft bei der Suche nach der Ursache einer Blutarmut.",
+  "punkte": [
+   {
+    "titel": "Normale Anzahl",
+    "text": "Frauen: etwa 4,1 bis 5,1 Millionen pro Mikroliter. Männer: etwa 4,5 bis 5,9 Millionen pro Mikroliter."
+   },
+   {
+    "titel": "Normale Größe",
+    "text": "Der MCV liegt meist bei 80 bis 96 Femtoliter (fl). Das ist eine winzige Einheit für den Rauminhalt."
+   },
+   {
+    "titel": "Zu kleine Zellen",
+    "text": "Ein niedriger MCV passt oft zu Eisenmangel. Seltener ist eine erbliche Blutkrankheit der Grund."
+   },
+   {
+    "titel": "Zu große Zellen",
+    "text": "Ein hoher MCV passt oft zu wenig Vitamin B12 oder Folsäure. Auch viel Alkohol kann der Grund sein."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er schaut Hämoglobin, MCV und Ferritin zusammen an. Danach entscheidet er, was dir fehlt."
+   }
+  ],
+  "hilft": [
+   "Vor der Blutabnahme genug Wasser trinken",
+   "Abwechslungsreich essen, mit Hülsenfrüchten und grünem Gemüse",
+   "Wenig oder keinen Alkohol trinken",
+   "Bei veganem Essen Vitamin B12 ergänzen"
+  ],
+  "mythos": "Irrtum: Mehr rote Blutkörperchen sind immer besser. Richtig: Zu viele machen das Blut zähflüssiger.",
+  "vorsicht": "Lass Abweichungen in Ruhe abklären. Bei starker Müdigkeit, Kribbeln in den Füßen oder Blässe geh bald zum Arzt. Bei Atemnot in Ruhe oder Ohnmacht: ruf 112.",
+  "beschwerden": [
+   "eisenmangel",
+   "polyneuropathie"
+  ],
+  "teil": "knochen",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Erythrozyten",
+    "url": "https://www.gesundheitsinformation.de/erythrozyten.html"
+   },
+   {
+    "titel": "gesundheitsinformation.de: MCV",
+    "url": "https://www.gesundheitsinformation.de/mcv-mittleres-zellvolumen.html"
+   },
+   {
+    "titel": "gesundheitsinformation.de: Laborwerte richtig verstehen",
+    "url": "https://www.gesundheitsinformation.de/laborwerte-richtig-verstehen.html"
+   }
+  ],
+  "skala": {
+   "einheit": "Mio./µl",
+   "von": 3,
+   "bis": 7,
+   "bereiche": [
+    {
+     "bis": 4.1,
+     "art": "niedrig",
+     "text": "zu niedrig"
+    },
+    {
+     "bis": 5.1,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 7,
+     "art": "hoch",
+     "text": "erhöht"
+    }
+   ],
+   "fuer": "Frauen"
+  },
+  "skala2": {
+   "einheit": "Mio./µl",
+   "von": 3,
+   "bis": 7,
+   "bereiche": [
+    {
+     "bis": 4.5,
+     "art": "niedrig",
+     "text": "zu niedrig"
+    },
+    {
+     "bis": 5.9,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 7,
+     "art": "hoch",
+     "text": "erhöht"
+    }
+   ],
+   "fuer": "Männer"
+  },
+  "hoch": "Viele rote Blutkörperchen kommen oft von zu wenig Trinken, Rauchen oder Leben in großer Höhe. Auch Lungen- und Herzkrankheiten sind möglich.",
+  "niedrig": "Wenige rote Blutkörperchen sprechen für eine Blutarmut. Der MCV zeigt dann, ob eher Eisen oder eher Vitamin B12 fehlt.",
+  "abk": [
+   "Ery",
+   "RBC",
+   "MCV"
+  ]
+ },
+ {
+  "id": "weisse-blutkoerperchen",
+  "gruppe": "werte",
+  "name": "Weiße Blutkörperchen",
+  "kurz": "Die Abwehrzellen im Blut.",
+  "text": "Weiße Blutkörperchen heißen auch Leukozyten. Sie bekämpfen Bakterien, Viren und andere Eindringlinge. Ihre Zahl steigt und fällt je nachdem, was der Körper gerade tut.",
+  "punkte": [
+   {
+    "titel": "Normalbereich",
+    "text": "Bei Erwachsenen sind es etwa 4.000 bis 10.000 pro Mikroliter. Auf dem Zettel steht oft 4 bis 10."
+   },
+   {
+    "titel": "Kleines und großes Blutbild",
+    "text": "Das kleine Blutbild zählt alle zusammen. Das große Blutbild teilt sie in Untergruppen auf."
+   },
+   {
+    "titel": "Leichte Schwankungen",
+    "text": "Stress, Sport, Rauchen und Kortison können den Wert heben. Das ist nicht gleich eine Krankheit."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er misst oft nach ein paar Wochen neu. Bei Bedarf macht er ein großes Blutbild oder schickt dich zum Blutspezialisten."
+   }
+  ],
+  "hilft": [
+   "Vor der Blutabnahme keinen harten Sport machen",
+   "Infekte auskurieren und dann neu messen lassen",
+   "Nicht rauchen, denn Rauchen hebt den Wert",
+   "Der Praxis alle Medikamente nennen"
+  ],
+  "mythos": "Irrtum: Viele weiße Blutkörperchen bedeuten Blutkrebs. Richtig: Meist ist es ein Infekt oder eine Entzündung.",
+  "vorsicht": "Fieber bei bekannt sehr niedrigen Werten oder unter Chemotherapie ist dringend: Melde dich sofort in der Praxis oder Klinik. Bei Fieber mit Verwirrtheit, schneller Atmung oder sehr schlechtem Zustand: ruf 112.",
+  "beschwerden": [
+   "fieber",
+   "sepsis"
+  ],
+  "teil": "knochen",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Leukozyten",
+    "url": "https://www.gesundheitsinformation.de/leukozyten-weisse-blutkoerperchen.html"
+   },
+   {
+    "titel": "gesundheitsinformation.de: Lymphozyten",
+    "url": "https://www.gesundheitsinformation.de/lymphozyten.html"
+   },
+   {
+    "titel": "gesundheitsinformation.de: Laborwerte richtig verstehen",
+    "url": "https://www.gesundheitsinformation.de/laborwerte-richtig-verstehen.html"
+   }
+  ],
+  "skala": {
+   "einheit": "Tsd./µl",
+   "von": 0,
+   "bis": 20,
+   "bereiche": [
+    {
+     "bis": 4,
+     "art": "niedrig",
+     "text": "zu niedrig"
+    },
+    {
+     "bis": 10,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 20,
+     "art": "hoch",
+     "text": "erhöht"
+    }
+   ],
+   "fuer": "Erwachsene"
+  },
+  "hoch": "Meist kämpft der Körper gegen eine Infektion oder Entzündung. Auch Rauchen, Stress und Kortison heben den Wert. Sehr hohe Werte müssen rasch abgeklärt werden.",
+  "niedrig": "Das kommt oft kurz nach einem Virusinfekt vor. Auch manche Medikamente senken den Wert. Bei stark niedrigen Werten ist die Abwehr schwach.",
+  "abk": [
+   "Leuko",
+   "WBC"
+  ]
+ },
+ {
+  "id": "blutplaettchen",
+  "gruppe": "werte",
+  "name": "Blutplättchen",
+  "kurz": "Sie verschließen kleine Wunden.",
+  "text": "Blutplättchen heißen auch Thrombozyten. Bei einer Verletzung kleben sie zusammen und stoppen die Blutung. Zu wenige und zu viele sind beide ungünstig.",
+  "punkte": [
+   {
+    "titel": "Normalbereich",
+    "text": "Frauen: etwa 170.000 bis 450.000 pro Mikroliter. Männer: etwa 140.000 bis 390.000. Viele Labore nennen 150.000 bis 400.000."
+   },
+   {
+    "titel": "Falsch niedrig",
+    "text": "Manchmal verklumpen die Plättchen im Röhrchen. Dann zählt das Gerät zu wenige. Eine neue Probe klärt das."
+   },
+   {
+    "titel": "Nach Infekten",
+    "text": "Viren können den Wert für kurze Zeit senken. Nach Entzündungen kann er steigen."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er misst nach und prüft Leber, Milz und Medikamente. Bei klaren Abweichungen hilft ein Blutspezialist."
+   }
+  ],
+  "hilft": [
+   "Auf neue blaue Flecken achten",
+   "Schmerzmittel wie ASS und Ibuprofen bei niedrigen Werten nur nach Rücksprache nehmen",
+   "Wenig Alkohol trinken, er kann den Wert senken",
+   "Vor Operationen und beim Zahnarzt Bescheid sagen"
+  ],
+  "mythos": "Irrtum: Jeder blaue Fleck zeigt zu wenig Plättchen. Richtig: Blaue Flecken sind meist harmlos.",
+  "vorsicht": "Viele kleine rote Punkte auf der Haut, starkes Nasenbluten oder Zahnfleischbluten: am selben Tag zum Arzt. Starke Blutung oder heftigster Kopfschmerz mit Benommenheit: ruf 112.",
+  "beschwerden": [
+   "nasenbluten",
+   "beinvenenthrombose"
+  ],
+  "teil": "knochen",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Thrombozyten",
+    "url": "https://www.gesundheitsinformation.de/thrombozyten.html"
+   },
+   {
+    "titel": "gesundheitsinformation.de: Laborwerte richtig verstehen",
+    "url": "https://www.gesundheitsinformation.de/laborwerte-richtig-verstehen.html"
+   }
+  ],
+  "skala": {
+   "einheit": "Tsd./µl",
+   "von": 0,
+   "bis": 700,
+   "bereiche": [
+    {
+     "bis": 170,
+     "art": "niedrig",
+     "text": "zu niedrig"
+    },
+    {
+     "bis": 450,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 700,
+     "art": "hoch",
+     "text": "erhöht"
+    }
+   ],
+   "fuer": "Frauen"
+  },
+  "skala2": {
+   "einheit": "Tsd./µl",
+   "von": 0,
+   "bis": 700,
+   "bereiche": [
+    {
+     "bis": 140,
+     "art": "niedrig",
+     "text": "zu niedrig"
+    },
+    {
+     "bis": 390,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 700,
+     "art": "hoch",
+     "text": "erhöht"
+    }
+   ],
+   "fuer": "Männer"
+  },
+  "hoch": "Oft steckt eine Entzündung, ein Eisenmangel oder eine Operation dahinter. Selten bildet das Knochenmark zu viele. Dann steigt das Risiko für Blutgerinnsel.",
+  "niedrig": "Mögliche Gründe sind Virusinfekte, Medikamente, Leberkrankheiten oder Alkohol. Bei sehr niedrigen Werten blutet man leichter.",
+  "abk": [
+   "Thrombo",
+   "PLT"
+  ]
+ },
+ {
+  "id": "crp",
+  "gruppe": "werte",
+  "name": "CRP",
+  "kurz": "Zeigt eine Entzündung an.",
+  "text": "CRP ist ein Eiweiß aus der Leber. Es steigt bei Entzündungen innerhalb von Stunden an. Es sagt aber nicht, wo die Entzündung sitzt.",
+  "punkte": [
+   {
+    "titel": "Normalbereich",
+    "text": "Bei Erwachsenen bis etwa 5 mg/l. Das ist das Gleiche wie 0,5 mg/dl. Achte also auf die Einheit."
+   },
+   {
+    "titel": "Leicht erhöht",
+    "text": "Auch Übergewicht, Rauchen und Hormonpräparate können den Wert etwas heben."
+   },
+   {
+    "titel": "Deutlich erhöht",
+    "text": "Stark erhöhte Werte sieht man oft bei bakteriellen Infektionen, nach Operationen oder bei Rheuma-Schüben."
+   },
+   {
+    "titel": "Gut für den Verlauf",
+    "text": "Sinkt der Wert, geht die Entzündung meist zurück. Darum misst man ihn oft mehrmals."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er sucht den Ort der Entzündung. Dabei helfen Untersuchung, Urinprobe, Ultraschall oder Röntgen."
+   }
+  ],
+  "hilft": [
+   "Infekte auskurieren und den Wert dann prüfen lassen",
+   "Nicht rauchen",
+   "Übergewicht langsam abbauen",
+   "Zähne und Zahnfleisch gesund halten"
+  ],
+  "mythos": "Irrtum: Ein normaler CRP-Wert schließt jede Krankheit aus. Richtig: Er kann auch bei Krankheiten normal sein.",
+  "vorsicht": "Fieber mit Schüttelfrost oder starke Schmerzen: am selben Tag zum Arzt oder 116 117. Fieber mit Verwirrtheit, schneller Atmung oder kalter, fleckiger Haut: ruf 112.",
+  "beschwerden": [
+   "fieber",
+   "sepsis",
+   "rheumatoide-arthritis",
+   "lungenentzuendung"
+  ],
+  "teil": "leber",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: C-reaktives Protein (CRP)",
+    "url": "https://www.gesundheitsinformation.de/c-reaktives-protein-crp.html"
+   },
+   {
+    "titel": "gesundheitsinformation.de: Laborwerte richtig verstehen",
+    "url": "https://www.gesundheitsinformation.de/laborwerte-richtig-verstehen.html"
+   }
+  ],
+  "skala": {
+   "einheit": "mg/l",
+   "von": 0,
+   "bis": 50,
+   "bereiche": [
+    {
+     "bis": 5,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 50,
+     "art": "hoch",
+     "text": "erhöht"
+    }
+   ],
+   "fuer": "Erwachsene"
+  },
+  "hoch": "Im Körper läuft eine Entzündung. Häufig ist es eine Infektion. Auch Rheuma, eine Verletzung oder eine Operation heben den Wert.",
+  "niedrig": "",
+  "abk": [
+   "CRP",
+   "hs-CRP"
+  ]
+ },
+ {
+  "id": "nuechternzucker",
+  "gruppe": "werte",
+  "name": "Nüchternzucker",
+  "kurz": "Blutzucker nach etwa 8 Stunden ohne Essen.",
+  "text": "Dieser Wert zeigt, wie viel Zucker morgens im Blut ist. Dafür isst du mindestens 8 Stunden nichts. So findet man Diabetes und seine Vorstufe.",
+  "punkte": [
+   {
+    "titel": "Normal",
+    "text": "Unter 100 mg/dl, das sind 5,6 mmol/l. Einige Quellen nennen erst 110 mg/dl als Grenze. In der Schwangerschaft gelten strengere Grenzen."
+   },
+   {
+    "titel": "Vorstufe",
+    "text": "100 bis 125 mg/dl, also 5,6 bis 6,9 mmol/l. Das nennt man Prädiabetes. Hier kannst du noch viel selbst tun."
+   },
+   {
+    "titel": "Diabetes",
+    "text": "Ab 126 mg/dl, das sind 7,0 mmol/l. Ein einzelner Wert reicht nicht. Der Arzt bestätigt ihn mit einer zweiten Messung."
+   },
+   {
+    "titel": "Zu niedrig",
+    "text": "Unter etwa 70 mg/dl spricht man von Unterzucker. Das betrifft vor allem Menschen mit Insulin oder bestimmten Tabletten."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er misst zusätzlich den Langzeitzucker HbA1c. Manchmal macht er einen Zuckertest mit einem süßen Getränk."
+   }
+  ],
+  "hilft": [
+   "Jeden Tag bewegen, auch ein Spaziergang nach dem Essen zählt",
+   "Übergewicht um einige Kilo verringern",
+   "Wasser statt Limo und Saft trinken",
+   "Vollkorn, Gemüse und Hülsenfrüchte essen",
+   "Vor der Messung mindestens 8 Stunden nichts essen und nur Wasser trinken"
+  ],
+  "mythos": "Irrtum: Diabetes merkt man sofort. Richtig: Typ-2-Diabetes bleibt oft jahrelang unbemerkt.",
+  "vorsicht": "Viel Durst, häufiges Wasserlassen und Gewichtsverlust: am selben Tag zum Arzt. Mit Übelkeit, tiefer Atmung oder Benommenheit: ruf 112. Auch bei Bewusstlosigkeit durch Unterzucker: ruf 112.",
+  "beschwerden": [
+   "diabetes-typ-2",
+   "uebergewicht"
+  ],
+  "teil": "pankreas",
+  "quellen": [
+   {
+    "titel": "gesundheit.gv.at: Diabetes, Diagnose",
+    "url": "https://www.gesundheit.gv.at/krankheiten/stoffwechsel/diabetes/diagnose"
+   },
+   {
+    "titel": "gesundheitsinformation.de: Nüchternblutzucker",
+    "url": "https://www.gesundheitsinformation.de/nuechternblutzucker.html"
+   },
+   {
+    "titel": "diabinfo: Diabetes-Notfall",
+    "url": "https://www.diabinfo.de/leben/behandlung/im-notfall.html"
+   }
+  ],
+  "skala": {
+   "einheit": "mg/dl",
+   "von": 50,
+   "bis": 200,
+   "bereiche": [
+    {
+     "bis": 70,
+     "art": "niedrig",
+     "text": "zu niedrig"
+    },
+    {
+     "bis": 100,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 126,
+     "art": "grenze",
+     "text": "Vorstufe"
+    },
+    {
+     "bis": 200,
+     "art": "hoch",
+     "text": "Diabetes möglich"
+    }
+   ],
+   "fuer": "Erwachsene, nüchtern"
+  },
+  "hoch": "Das kann eine Vorstufe von Diabetes oder Diabetes sein. Auch Stress, ein Infekt oder Kortison heben den Wert.",
+  "niedrig": "Unterzucker kommt vor allem durch Insulin oder bestimmte Diabetes-Tabletten. Auch Alkohol ohne Essen kann ihn auslösen.",
+  "abk": [
+   "GLU",
+   "BZ",
+   "Glukose"
+  ]
+ },
+ {
+  "id": "hba1c",
+  "gruppe": "werte",
+  "name": "HbA1c (Langzeitzucker)",
+  "kurz": "Der Durchschnitt der letzten 2 bis 3 Monate.",
+  "text": "Zucker im Blut klebt sich an den roten Blutfarbstoff. Der HbA1c zeigt, wie viel davon verzuckert ist. So sieht man den mittleren Blutzucker der letzten Wochen.",
+  "punkte": [
+   {
+    "titel": "Normal",
+    "text": "Unter 5,7 Prozent, das sind weniger als 39 mmol/mol. Du musst dafür nicht nüchtern sein."
+   },
+   {
+    "titel": "Vorstufe",
+    "text": "5,7 bis 6,4 Prozent. Das Risiko für Diabetes ist erhöht."
+   },
+   {
+    "titel": "Diabetes",
+    "text": "Ab 6,5 Prozent, das sind 48 mmol/mol. Der Arzt sichert das mit einer weiteren Messung ab."
+   },
+   {
+    "titel": "Wann der Wert täuscht",
+    "text": "Blutarmut, Blutverlust, Nierenschwäche und Schwangerschaft können ihn verfälschen."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Bei Diabetes legt er mit dir ein eigenes Ziel fest. Es hängt von Alter und Gesundheit ab."
+   }
+  ],
+  "hilft": [
+   "Regelmäßig bewegen, am besten Ausdauer und Kraft",
+   "Süße Getränke weglassen",
+   "Schon wenige Kilo weniger helfen bei Übergewicht",
+   "Ausreichend schlafen und nicht rauchen",
+   "Verordnete Medikamente zuverlässig nehmen"
+  ],
+  "mythos": "Irrtum: Ein paar Tage gesund essen vor dem Test verbessert den Wert. Richtig: Er zeigt mehrere Wochen.",
+  "vorsicht": "Lass einen erhöhten Wert in den nächsten Wochen abklären. Starker Durst mit Gewichtsverlust: am selben Tag zum Arzt. Mit Benommenheit oder tiefer, schneller Atmung: ruf 112.",
+  "beschwerden": [
+   "diabetes-typ-2",
+   "polyneuropathie-fuss",
+   "uebergewicht"
+  ],
+  "teil": "pankreas",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: HbA1c",
+    "url": "https://www.gesundheitsinformation.de/hba1c-haemoglobin-a1c-wert.html"
+   },
+   {
+    "titel": "gesundheit.gv.at: Diabetes, Diagnose",
+    "url": "https://www.gesundheit.gv.at/krankheiten/stoffwechsel/diabetes/diagnose"
+   }
+  ],
+  "skala": {
+   "einheit": "%",
+   "von": 4,
+   "bis": 10,
+   "bereiche": [
+    {
+     "bis": 5.7,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 6.5,
+     "art": "grenze",
+     "text": "Vorstufe"
+    },
+    {
+     "bis": 10,
+     "art": "hoch",
+     "text": "Diabetes möglich"
+    }
+   ],
+   "fuer": "Erwachsene"
+  },
+  "hoch": "Der Blutzucker war über Wochen zu hoch. Das spricht für Diabetes oder eine Vorstufe. Bei bekanntem Diabetes passt vielleicht die Behandlung noch nicht.",
+  "niedrig": "Bei Gesunden ist das meist ohne Bedeutung. Bei Blutarmut kann der Wert falsch niedrig sein.",
+  "abk": [
+   "HbA1c",
+   "A1c"
+  ]
+ },
+ {
+  "id": "gesamtcholesterin",
+  "gruppe": "werte",
+  "name": "Gesamtcholesterin",
+  "kurz": "Alle Cholesterin-Arten zusammen.",
+  "text": "Cholesterin ist ein Fett, das der Körper selbst braucht. Das meiste bildet die Leber. Der Gesamtwert allein sagt wenig, denn er mischt LDL und HDL.",
+  "punkte": [
+   {
+    "titel": "Orientierung",
+    "text": "Unter 200 mg/dl, das sind 5,2 mmol/l. Viele gesunde Menschen liegen etwas darüber."
+   },
+   {
+    "titel": "LDL ist wichtiger",
+    "text": "Für das Herzrisiko schaut der Arzt vor allem auf das LDL-Cholesterin."
+   },
+   {
+    "titel": "Dein ganzes Risiko zählt",
+    "text": "Alter, Rauchen, Blutdruck, Diabetes und Herzinfarkte in der Familie gehören dazu."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er berechnet dein Herzrisiko. Danach entscheidet ihr, ob Lebensstil reicht oder Medikamente sinnvoll sind."
+   }
+  ],
+  "hilft": [
+   "Butter, Sahne und fette Wurst durch Pflanzenöle ersetzen",
+   "Haferflocken, Hülsenfrüchte und Nüsse essen",
+   "Regelmäßig bewegen",
+   "Nicht rauchen",
+   "Vorher fragen, ob du nüchtern kommen sollst"
+  ],
+  "mythos": "Irrtum: Ein Ei am Tag treibt das Cholesterin stark hoch. Richtig: Die Art der Fette im Essen wirkt meist stärker.",
+  "vorsicht": "Sehr hohe Werte oder frühe Herzinfarkte in der Familie: Lass dich in der Praxis beraten. Druck auf der Brust über 5 Minuten oder plötzliche Lähmung: ruf 112.",
+  "beschwerden": [
+   "hohes-cholesterin",
+   "arteriosklerose"
+  ],
+  "teil": "schlagadern",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Cholesterin",
+    "url": "https://www.gesundheitsinformation.de/cholesterin.html"
+   },
+   {
+    "titel": "gesundheitsinformation.de: Erhöhte Cholesterinwerte",
+    "url": "https://www.gesundheitsinformation.de/erhoehte-cholesterinwerte.html"
+   },
+   {
+    "titel": "Deutsche Herzstiftung: Blutwerte",
+    "url": "https://herzstiftung.de/system/files/2024-07/handout_blutwerte.pdf"
+   }
+  ],
+  "skala": {
+   "einheit": "mg/dl",
+   "von": 100,
+   "bis": 350,
+   "bereiche": [
+    {
+     "bis": 200,
+     "art": "normal",
+     "text": "günstig"
+    },
+    {
+     "bis": 240,
+     "art": "grenze",
+     "text": "etwas erhöht"
+    },
+    {
+     "bis": 350,
+     "art": "hoch",
+     "text": "erhöht"
+    }
+   ],
+   "fuer": "Erwachsene"
+  },
+  "hoch": "Oft liegt es an Veranlagung, Essen, Übergewicht oder einer trägen Schilddrüse. Manchmal ist nur das günstige HDL hoch.",
+  "niedrig": "Das ist meist harmlos. Selten steckt eine Überfunktion der Schilddrüse oder eine schwere Krankheit dahinter.",
+  "abk": [
+   "CHOL",
+   "Chol ges."
+  ]
+ },
+ {
+  "id": "ldl",
+  "gruppe": "werte",
+  "name": "LDL-Cholesterin",
+  "kurz": "Zu viel davon lagert sich in den Adern ab.",
+  "text": "LDL bringt Cholesterin aus der Leber in den Körper. Ist zu viel da, setzt es sich in den Wänden der Adern fest. Wie niedrig dein Wert sein soll, hängt von deinem Risiko ab.",
+  "punkte": [
+   {
+    "titel": "Ohne weitere Risiken",
+    "text": "Unter etwa 116 mg/dl (3,0 mmol/l) nennt die Herzstiftung als Ziel. Andere Quellen nennen 130 mg/dl als Grenze."
+   },
+   {
+    "titel": "Mit höherem Risiko",
+    "text": "Bei mäßigem Risiko gilt unter 100 mg/dl. Bei hohem Risiko gilt unter 70 mg/dl."
+   },
+   {
+    "titel": "Nach Herzinfarkt",
+    "text": "Bei sehr hohem Risiko nennt die Herzstiftung unter 55 mg/dl (1,4 mmol/l)."
+   },
+   {
+    "titel": "Erblich hohes LDL",
+    "text": "Werte ab etwa 190 mg/dl kommen oft aus der Familie. Dann sollten sich auch Verwandte testen lassen."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er kann Statine oder andere Mittel verordnen. Sie senken das LDL deutlich stärker als Essen allein."
+   }
+  ],
+  "hilft": [
+   "Pflanzenöle statt Butter und Kokosfett",
+   "Täglich Ballaststoffe, zum Beispiel Hafer und Bohnen",
+   "Eine kleine Handvoll Nüsse am Tag",
+   "Regelmäßig bewegen und nicht rauchen",
+   "Verordnete Medikamente nicht selbst absetzen"
+  ],
+  "mythos": "Irrtum: Wer schlank ist, hat kein hohes LDL. Richtig: Oft entscheidet die Veranlagung.",
+  "vorsicht": "Hohes LDL spürt man nicht. Lass es in Ruhe besprechen. Druck auf der Brust über 5 Minuten, Atemnot oder Schlaganfall-Zeichen: ruf 112.",
+  "beschwerden": [
+   "hohes-cholesterin",
+   "arteriosklerose",
+   "herzinfarkt",
+   "angina-pectoris"
+  ],
+  "teil": "kranz",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: LDL-Cholesterin",
+    "url": "https://www.gesundheitsinformation.de/ldl-cholesterin.html"
+   },
+   {
+    "titel": "Deutsche Herzstiftung: Blutwerte",
+    "url": "https://herzstiftung.de/system/files/2024-07/handout_blutwerte.pdf"
+   },
+   {
+    "titel": "gesundheitsinformation.de: Familiäre Hypercholesterinämie",
+    "url": "https://www.gesundheitsinformation.de/familiaere-hypercholesterinaemie-fh.html"
+   }
+  ],
+  "skala": {
+   "einheit": "mg/dl",
+   "von": 30,
+   "bis": 250,
+   "bereiche": [
+    {
+     "bis": 116,
+     "art": "normal",
+     "text": "günstig"
+    },
+    {
+     "bis": 160,
+     "art": "grenze",
+     "text": "etwas erhöht"
+    },
+    {
+     "bis": 250,
+     "art": "hoch",
+     "text": "erhöht"
+    }
+   ],
+   "fuer": "Erwachsene ohne Herzkrankheit"
+  },
+  "hoch": "Das Risiko für Herzinfarkt und Schlaganfall steigt. Gründe sind Veranlagung, Essen, zu wenig Schilddrüsenhormon oder Nierenkrankheiten.",
+  "niedrig": "Niedrige Werte sind meist günstig. Unter Medikamenten sind sie oft gewollt.",
+  "abk": [
+   "LDL",
+   "LDL-C"
+  ]
+ },
+ {
+  "id": "hdl",
+  "gruppe": "werte",
+  "name": "HDL-Cholesterin",
+  "kurz": "Bringt Cholesterin zurück zur Leber.",
+  "text": "HDL sammelt überschüssiges Cholesterin ein. Es gilt deshalb als das günstige Cholesterin. Sehr hohe Werte schützen aber nicht noch mehr.",
+  "punkte": [
+   {
+    "titel": "Orientierung",
+    "text": "Frauen: über 50 mg/dl (1,3 mmol/l). Männer: über 40 mg/dl (1,0 mmol/l)."
+   },
+   {
+    "titel": "Zu viel des Guten",
+    "text": "Die Herzstiftung nennt auch eine obere Grenze von 90 mg/dl."
+   },
+   {
+    "titel": "Kein Ziel für Tabletten",
+    "text": "Medikamente, die nur das HDL heben, haben Herzinfarkte nicht zuverlässig verhindert."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er bewertet HDL zusammen mit LDL, Blutfetten, Blutdruck und Blutzucker."
+   }
+  ],
+  "hilft": [
+   "Ausdauersport, zum Beispiel zügig gehen oder Rad fahren",
+   "Mit dem Rauchen aufhören",
+   "Bauchfett langsam abbauen",
+   "Oliven- und Rapsöl nutzen"
+  ],
+  "mythos": "Irrtum: Hohes HDL gleicht hohes LDL aus. Richtig: Hohes LDL bleibt ein Risiko.",
+  "vorsicht": "Niedriges HDL ist kein Notfall. Sprich beim nächsten Termin über dein Herzrisiko. Druck auf der Brust über 5 Minuten oder Atemnot: ruf 112.",
+  "beschwerden": [
+   "hohes-cholesterin",
+   "arteriosklerose"
+  ],
+  "teil": "schlagadern",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: HDL-Cholesterin",
+    "url": "https://www.gesundheitsinformation.de/hdl-cholesterin.html"
+   },
+   {
+    "titel": "Deutsche Herzstiftung: Blutwerte",
+    "url": "https://herzstiftung.de/system/files/2024-07/handout_blutwerte.pdf"
+   }
+  ],
+  "skala": {
+   "einheit": "mg/dl",
+   "von": 20,
+   "bis": 120,
+   "bereiche": [
+    {
+     "bis": 50,
+     "art": "niedrig",
+     "text": "eher niedrig"
+    },
+    {
+     "bis": 90,
+     "art": "normal",
+     "text": "günstig"
+    },
+    {
+     "bis": 120,
+     "art": "grenze",
+     "text": "sehr hoch"
+    }
+   ],
+   "fuer": "Frauen"
+  },
+  "skala2": {
+   "einheit": "mg/dl",
+   "von": 20,
+   "bis": 120,
+   "bereiche": [
+    {
+     "bis": 40,
+     "art": "niedrig",
+     "text": "eher niedrig"
+    },
+    {
+     "bis": 90,
+     "art": "normal",
+     "text": "günstig"
+    },
+    {
+     "bis": 120,
+     "art": "grenze",
+     "text": "sehr hoch"
+    }
+   ],
+   "fuer": "Männer"
+  },
+  "hoch": "Werte bis etwa 90 mg/dl sind günstig. Sehr hohe Werte bringen keinen sicheren Zusatznutzen.",
+  "niedrig": "Das passt oft zu Rauchen, wenig Bewegung, Übergewicht oder Diabetes. Das Herzrisiko ist dann eher erhöht.",
+  "abk": [
+   "HDL",
+   "HDL-C"
+  ]
+ },
+ {
+  "id": "triglyzeride",
+  "gruppe": "werte",
+  "name": "Triglyzeride (Blutfette)",
+  "kurz": "Energie-Fette aus dem Essen.",
+  "text": "Triglyzeride sind Fette, die der Körper als Vorrat speichert. Nach dem Essen steigen sie stark an. Auch Zucker und Alkohol treiben sie hoch.",
+  "punkte": [
+   {
+    "titel": "Orientierung",
+    "text": "Nüchtern unter 150 mg/dl, das sind 1,7 mmol/l. Die Herzstiftung nennt unter 200 mg/dl."
+   },
+   {
+    "titel": "Nüchtern messen",
+    "text": "Bei hohen Werten misst man noch einmal nüchtern. Trink am Tag davor keinen Alkohol."
+   },
+   {
+    "titel": "Sehr hohe Werte",
+    "text": "Ab etwa 1.000 mg/dl kann sich die Bauchspeicheldrüse entzünden. Das ist ernst."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er sucht nach Diabetes, Leber- und Schilddrüsenproblemen. Bei sehr hohen Werten gibt er Medikamente."
+   }
+  ],
+  "hilft": [
+   "Alkohol für einige Wochen weglassen",
+   "Süßes und süße Getränke stark verringern",
+   "Abnehmen, wenn du Übergewicht hast",
+   "Regelmäßig bewegen",
+   "Öfter fetten Fisch wie Hering oder Lachs essen"
+  ],
+  "mythos": "Irrtum: Nur fettes Essen macht hohe Blutfette. Richtig: Zucker und Alkohol wirken oft stärker.",
+  "vorsicht": "Starke Schmerzen im Oberbauch, die in den Rücken ziehen, mit Erbrechen: ruf 112. Sehr hohe Werte ohne Beschwerden: sprich in den nächsten Tagen mit der Praxis.",
+  "beschwerden": [
+   "hohes-cholesterin",
+   "fettleber",
+   "akute-pankreatitis",
+   "diabetes-typ-2"
+  ],
+  "teil": "pankreas",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Triglyceride",
+    "url": "https://www.gesundheitsinformation.de/triglyceride.html"
+   },
+   {
+    "titel": "Deutsche Herzstiftung: Blutwerte",
+    "url": "https://herzstiftung.de/system/files/2024-07/handout_blutwerte.pdf"
+   },
+   {
+    "titel": "MSD Manual: Dyslipidämie",
+    "url": "https://www.msdmanuals.com/de/heim/hormon-und-stoffwechselerkrankungen/erkrankungen-des-cholesterinstoffwechsels/dyslipid%C3%A4mie"
+   }
+  ],
+  "skala": {
+   "einheit": "mg/dl",
+   "von": 30,
+   "bis": 500,
+   "bereiche": [
+    {
+     "bis": 150,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 200,
+     "art": "grenze",
+     "text": "etwas erhöht"
+    },
+    {
+     "bis": 500,
+     "art": "hoch",
+     "text": "erhöht"
+    }
+   ],
+   "fuer": "Erwachsene, nüchtern"
+  },
+  "hoch": "Häufig sind Alkohol, viel Zucker, Übergewicht oder Diabetes der Grund. Vielleicht hattest du vorher gegessen.",
+  "niedrig": "Das ist meist ohne Bedeutung.",
+  "abk": [
+   "TG",
+   "TRIG"
+  ]
+ },
+ {
+  "id": "gpt",
+  "gruppe": "werte",
+  "name": "GPT (ALT)",
+  "kurz": "Leberwert, der Schäden an Leberzellen zeigt.",
+  "text": "GPT ist ein Enzym, also ein Helfer-Eiweiß. Es steckt vor allem in Leberzellen. Werden diese gereizt, gelangt es ins Blut.",
+  "punkte": [
+   {
+    "titel": "Normalbereich",
+    "text": "Frauen: unter 35 U/l. Männer: unter 50 U/l."
+   },
+   {
+    "titel": "Häufigster Grund",
+    "text": "Oft ist es eine Fettleber. Sie kommt meist durch Übergewicht, seltener durch Alkohol allein."
+   },
+   {
+    "titel": "Medikamente und Kräuter",
+    "text": "Auch Schmerzmittel, Antibiotika und pflanzliche Mittel können die Leber reizen."
+   },
+   {
+    "titel": "Sehr hohe Werte",
+    "text": "Sie sprechen für eine akute Leberentzündung oder Vergiftung. Das muss schnell geklärt werden."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er wiederholt den Wert, testet auf Hepatitis und macht einen Ultraschall."
+   }
+  ],
+  "hilft": [
+   "Alkohol weglassen, bis der Wert geklärt ist",
+   "Bei Übergewicht langsam abnehmen, keine Crash-Diät",
+   "Regelmäßig bewegen",
+   "Alle Mittel aufschreiben, auch pflanzliche",
+   "Keinen harten Sport kurz vor der Blutabnahme"
+  ],
+  "mythos": "Irrtum: Hohe Leberwerte kommen immer vom Alkohol. Richtig: Übergewicht ist in Deutschland häufiger der Grund.",
+  "vorsicht": "Gelbe Augen oder Haut, dunkler Urin, starke Übelkeit: am selben Tag zum Arzt. Mit Verwirrtheit, Bluterbrechen oder nach zu viel Paracetamol: ruf 112.",
+  "beschwerden": [
+   "fettleber",
+   "uebergewicht"
+  ],
+  "teil": "leber",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: ALAT (GPT)",
+    "url": "https://www.gesundheitsinformation.de/alanin-aminotransferase-alat.html"
+   },
+   {
+    "titel": "ADAC: Leber- und Nierenwerte lesen",
+    "url": "https://www.adac.de/gesundheit/gesund-unterwegs/vorsorge/laborbefunde-leber-und-nierenwerte/"
+   },
+   {
+    "titel": "Deutsche Leberstiftung: Häufige Fragen",
+    "url": "https://www.deutsche-leberstiftung.de/service/betroffene-und-angehoerige/haeufige-fragen/"
+   }
+  ],
+  "skala": {
+   "einheit": "U/l",
+   "von": 0,
+   "bis": 150,
+   "bereiche": [
+    {
+     "bis": 35,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 150,
+     "art": "hoch",
+     "text": "erhöht"
+    }
+   ],
+   "fuer": "Frauen"
+  },
+  "skala2": {
+   "einheit": "U/l",
+   "von": 0,
+   "bis": 150,
+   "bereiche": [
+    {
+     "bis": 50,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 150,
+     "art": "hoch",
+     "text": "erhöht"
+    }
+   ],
+   "fuer": "Männer"
+  },
+  "hoch": "Leberzellen sind gereizt oder geschädigt. Häufig ist eine Fettleber der Grund. Auch Alkohol, Medikamente und Hepatitis kommen infrage.",
+  "niedrig": "",
+  "abk": [
+   "GPT",
+   "ALT",
+   "ALAT"
+  ]
+ },
+ {
+  "id": "got",
+  "gruppe": "werte",
+  "name": "GOT (AST)",
+  "kurz": "Kommt aus Leber, Herz und Muskeln.",
+  "text": "GOT ist ein Enzym aus Leber, Herz und Muskeln. Deshalb zeigt es nicht nur Leberprobleme an. Der Arzt schaut es immer mit GPT zusammen an.",
+  "punkte": [
+   {
+    "titel": "Normalbereich",
+    "text": "Frauen: unter 35 U/l. Männer: unter 50 U/l."
+   },
+   {
+    "titel": "Nach dem Sport",
+    "text": "Hartes Training kann den Wert für einige Tage erhöhen. Das kommt dann aus den Muskeln."
+   },
+   {
+    "titel": "GPT oder GOT höher?",
+    "text": "Ist GPT höher, denkt man eher an die Leber. Ist vor allem GOT hoch, kommen auch Muskeln oder Alkohol infrage."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er prüft GPT, Gamma-GT und den Muskelwert CK. So findet er die Quelle."
+   }
+  ],
+  "hilft": [
+   "Vor der Blutabnahme einige Tage keinen harten Sport",
+   "Alkohol meiden",
+   "Medikamente und Nahrungsergänzung nennen",
+   "Übergewicht langsam abbauen"
+  ],
+  "mythos": "Irrtum: Hohes GOT heißt immer Leberschaden. Richtig: Auch Muskelkater kann der Grund sein.",
+  "vorsicht": "Starke Muskelschmerzen oder Muskelschwäche mit dunklem Urin: sofort in die Klinik. Gelbe Haut mit Verwirrtheit: ruf 112. Druck auf der Brust über 5 Minuten: ruf 112.",
+  "beschwerden": [
+   "fettleber",
+   "muskelkater"
+  ],
+  "teil": "leber",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: AST (GOT)",
+    "url": "https://www.gesundheitsinformation.de/aspartat-aminotransferase-ast.html"
+   },
+   {
+    "titel": "ADAC: Leber- und Nierenwerte lesen",
+    "url": "https://www.adac.de/gesundheit/gesund-unterwegs/vorsorge/laborbefunde-leber-und-nierenwerte/"
+   },
+   {
+    "titel": "Deutsche Leberstiftung: Häufige Fragen",
+    "url": "https://www.deutsche-leberstiftung.de/service/betroffene-und-angehoerige/haeufige-fragen/"
+   }
+  ],
+  "skala": {
+   "einheit": "U/l",
+   "von": 0,
+   "bis": 150,
+   "bereiche": [
+    {
+     "bis": 35,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 150,
+     "art": "hoch",
+     "text": "erhöht"
+    }
+   ],
+   "fuer": "Frauen"
+  },
+  "skala2": {
+   "einheit": "U/l",
+   "von": 0,
+   "bis": 150,
+   "bereiche": [
+    {
+     "bis": 50,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 150,
+     "art": "hoch",
+     "text": "erhöht"
+    }
+   ],
+   "fuer": "Männer"
+  },
+  "hoch": "Leber, Muskeln oder Herz geben das Enzym ab. Häufig sind Sport, Alkohol, Fettleber oder Medikamente der Grund.",
+  "niedrig": "",
+  "abk": [
+   "GOT",
+   "AST",
+   "ASAT"
+  ]
+ },
+ {
+  "id": "gamma-gt",
+  "gruppe": "werte",
+  "name": "Gamma-GT",
+  "kurz": "Reagiert auf Galle, Alkohol und Medikamente.",
+  "text": "Gamma-GT ist ein Enzym aus Leber und Gallenwegen. Der Wert reagiert sehr empfindlich. Er steigt darum oft als erster Leberwert.",
+  "punkte": [
+   {
+    "titel": "Normalbereich",
+    "text": "Frauen: unter 40 U/l. Männer: unter 60 U/l. Manche Labore nennen etwas niedrigere Grenzen."
+   },
+   {
+    "titel": "Alkohol",
+    "text": "Regelmäßiges Trinken hebt den Wert oft. Nach einigen Wochen ohne Alkohol sinkt er meist wieder."
+   },
+   {
+    "titel": "Gallenwege",
+    "text": "Staut sich die Galle, zum Beispiel durch Gallensteine, steigt der Wert."
+   },
+   {
+    "titel": "Medikamente",
+    "text": "Auch Schmerzmittel, Cholesterinsenker und Antibiotika können ihn heben."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er vergleicht mit den anderen Leberwerten. Oft folgt ein Ultraschall von Leber und Galle."
+   }
+  ],
+  "hilft": [
+   "Einige Wochen ganz auf Alkohol verzichten",
+   "Bei Übergewicht langsam abnehmen",
+   "Medikamentenliste mitbringen",
+   "Sich täglich bewegen"
+  ],
+  "mythos": "Irrtum: Ein hoher Wert beweist, dass jemand trinkt. Richtig: Es gibt viele andere Gründe.",
+  "vorsicht": "Gelbe Augen, heller Stuhl oder dunkler Urin: am selben Tag zum Arzt. Mit Fieber und starken Schmerzen rechts oben im Bauch: sofort in die Notaufnahme, bei schlechtem Zustand ruf 112.",
+  "beschwerden": [
+   "fettleber",
+   "gallensteine",
+   "alkoholabhaengigkeit"
+  ],
+  "teil": "leber",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Gamma-GT",
+    "url": "https://www.gesundheitsinformation.de/gamma-gt-ggt.html"
+   },
+   {
+    "titel": "gesundheit.gv.at: Gamma-GT",
+    "url": "https://www.gesundheit.gv.at/labor/laborwerte/organe-stoffwechsel/gamma-gt.html"
+   },
+   {
+    "titel": "Deutsche Leberstiftung: Häufige Fragen",
+    "url": "https://www.deutsche-leberstiftung.de/service/betroffene-und-angehoerige/haeufige-fragen/"
+   }
+  ],
+  "skala": {
+   "einheit": "U/l",
+   "von": 0,
+   "bis": 200,
+   "bereiche": [
+    {
+     "bis": 40,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 200,
+     "art": "hoch",
+     "text": "erhöht"
+    }
+   ],
+   "fuer": "Frauen"
+  },
+  "skala2": {
+   "einheit": "U/l",
+   "von": 0,
+   "bis": 200,
+   "bereiche": [
+    {
+     "bis": 60,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 200,
+     "art": "hoch",
+     "text": "erhöht"
+    }
+   ],
+   "fuer": "Männer"
+  },
+  "hoch": "Das spricht für gereizte Leber oder gestaute Galle. Auch Alkohol, Fettleber und Medikamente sind häufige Gründe.",
+  "niedrig": "",
+  "abk": [
+   "GGT",
+   "Gamma-GT",
+   "γ-GT"
+  ]
+ },
+ {
+  "id": "bilirubin",
+  "gruppe": "werte",
+  "name": "Bilirubin",
+  "kurz": "Gelber Farbstoff aus altem Blut.",
+  "text": "Alte rote Blutkörperchen werden abgebaut. Dabei entsteht der gelbe Farbstoff Bilirubin. Die Leber gibt ihn über die Galle ab.",
+  "punkte": [
+   {
+    "titel": "Normalbereich",
+    "text": "Gesamt-Bilirubin unter 1,2 mg/dl, das sind weniger als 21 µmol/l."
+   },
+   {
+    "titel": "Gelbe Haut",
+    "text": "Bei höheren Werten werden zuerst die Augen gelb, dann die Haut. Das nennt man Gelbsucht."
+   },
+   {
+    "titel": "Meulengracht-Krankheit",
+    "text": "Diese erbliche Besonderheit ist harmlos. Der Wert ist leicht erhöht, vor allem beim Fasten oder bei Infekten."
+   },
+   {
+    "titel": "Direkt und indirekt",
+    "text": "Das Labor kann zwei Formen messen. So sieht man, ob eher die Galle oder der Blutabbau der Grund ist."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er prüft andere Leberwerte und macht einen Ultraschall. Einen Gallenstein im Gang kann man meist entfernen."
+   }
+  ],
+  "hilft": [
+   "Vor der Messung nicht lange fasten, wenn es nicht verlangt ist",
+   "Alkohol meiden",
+   "Bei Meulengracht regelmäßig essen und der Praxis davon erzählen",
+   "Auf Farbe von Augen, Urin und Stuhl achten"
+  ],
+  "mythos": "Irrtum: Leicht erhöhtes Bilirubin zeigt immer eine kranke Leber. Richtig: Oft ist es die harmlose Meulengracht-Krankheit.",
+  "vorsicht": "Neu gelbe Augen oder Haut: am selben Tag zum Arzt. Mit Fieber, starken Bauchschmerzen oder Verwirrtheit: ruf 112. Gelbe Haut bei Babys immer rasch ärztlich zeigen.",
+  "beschwerden": [
+   "gallensteine",
+   "gallenblasenentzuendung"
+  ],
+  "teil": "galle",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Bilirubin (gesamt)",
+    "url": "https://www.gesundheitsinformation.de/bilirubin-gesamt.html"
+   },
+   {
+    "titel": "gesundheitsinformation.de: Bilirubin (direkt)",
+    "url": "https://www.gesundheitsinformation.de/bilirubin-direkt.html"
+   },
+   {
+    "titel": "gesundheitsinformation.de: Bilirubin (indirekt)",
+    "url": "https://www.gesundheitsinformation.de/bilirubin-indirekt.html"
+   }
+  ],
+  "skala": {
+   "einheit": "mg/dl",
+   "von": 0,
+   "bis": 5,
+   "bereiche": [
+    {
+     "bis": 1.2,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 5,
+     "art": "hoch",
+     "text": "erhöht"
+    }
+   ],
+   "fuer": "Erwachsene"
+  },
+  "hoch": "Mögliche Gründe sind Meulengracht, eine Leberkrankheit oder gestaute Galle. Auch schneller Abbau roter Blutkörperchen hebt den Wert.",
+  "niedrig": "",
+  "abk": [
+   "BILI",
+   "Bili ges."
+  ]
+ },
+ {
+  "id": "kreatinin",
+  "gruppe": "werte",
+  "name": "Kreatinin",
+  "kurz": "Zeigt, wie gut die Nieren filtern.",
+  "text": "Kreatinin ist ein Abfallstoff aus den Muskeln. Gesunde Nieren filtern es aus dem Blut. Steigt der Wert, filtern die Nieren vielleicht schlechter.",
+  "punkte": [
+   {
+    "titel": "Normalbereich",
+    "text": "Frauen: etwa 0,46 bis 1,00 mg/dl, also bis 88 µmol/l. Männer: etwa 0,57 bis 1,18 mg/dl, also bis 104 µmol/l."
+   },
+   {
+    "titel": "Muskeln zählen mit",
+    "text": "Wer viele Muskeln hat, hat oft höhere Werte. Wer wenige hat, kann trotz schwacher Nieren normale Werte haben."
+   },
+   {
+    "titel": "Er reagiert spät",
+    "text": "Bei leichter Nierenschwäche ist Kreatinin oft noch normal. Darum rechnet das Labor zusätzlich die eGFR aus."
+   },
+   {
+    "titel": "Kurzfristig höher",
+    "text": "Zu wenig Trinken, viel Fleisch und Muskelverletzungen können den Wert heben."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er wiederholt den Test, prüft den Urin auf Eiweiß und passt Medikamente an."
+   }
+  ],
+  "hilft": [
+   "Ausreichend trinken, wenn der Arzt nichts anderes sagt",
+   "Vor der Blutabnahme kein großes Fleischgericht",
+   "Kreatin-Pulver in der Praxis erwähnen",
+   "Blutdruck und Blutzucker gut einstellen",
+   "Ibuprofen und ähnliche Mittel nicht auf eigene Faust länger nehmen"
+  ],
+  "mythos": "Irrtum: Viel trinken wäscht kranke Nieren gesund. Richtig: Es hilft nur, wenn du vorher zu wenig getrunken hast.",
+  "vorsicht": "Kaum noch Urin, geschwollene Beine oder starke Übelkeit: am selben Tag zum Arzt. Mit Atemnot oder Verwirrtheit: ruf 112.",
+  "beschwerden": [
+   "chronische-nierenkrankheit"
+  ],
+  "teil": "nieren",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Kreatinin",
+    "url": "https://www.gesundheitsinformation.de/kreatinin.html"
+   },
+   {
+    "titel": "gesundheit.gv.at: Kreatinin",
+    "url": "https://www.gesundheit.gv.at/labor/laborwerte/niere-harn/kreatinin.html"
+   },
+   {
+    "titel": "ADAC: Leber- und Nierenwerte lesen",
+    "url": "https://www.adac.de/gesundheit/gesund-unterwegs/vorsorge/laborbefunde-leber-und-nierenwerte/"
+   }
+  ],
+  "skala": {
+   "einheit": "mg/dl",
+   "von": 0.2,
+   "bis": 3,
+   "bereiche": [
+    {
+     "bis": 0.46,
+     "art": "niedrig",
+     "text": "niedrig"
+    },
+    {
+     "bis": 1.0,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 3,
+     "art": "hoch",
+     "text": "erhöht"
+    }
+   ],
+   "fuer": "Frauen"
+  },
+  "skala2": {
+   "einheit": "mg/dl",
+   "von": 0.2,
+   "bis": 3,
+   "bereiche": [
+    {
+     "bis": 0.57,
+     "art": "niedrig",
+     "text": "niedrig"
+    },
+    {
+     "bis": 1.18,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 3,
+     "art": "hoch",
+     "text": "erhöht"
+    }
+   ],
+   "fuer": "Männer"
+  },
+  "hoch": "Vielleicht filtern die Nieren schlechter. Auch wenig Trinken, viel Fleisch oder viele Muskeln können der Grund sein.",
+  "niedrig": "Das liegt oft an wenig Muskelmasse. In der Schwangerschaft ist es normal.",
+  "abk": [
+   "Krea",
+   "CREA"
+  ]
+ },
+ {
+  "id": "egfr",
+  "gruppe": "werte",
+  "name": "eGFR (Nierenleistung)",
+  "kurz": "Wie viel Blut die Nieren pro Minute filtern.",
+  "text": "Die eGFR wird aus Kreatinin, Alter und Geschlecht berechnet. Sie schätzt, wie gut die Nieren arbeiten. Anders als bei vielen Werten ist hier hoch gut.",
+  "punkte": [
+   {
+    "titel": "Gut",
+    "text": "90 ml/min oder mehr gilt als normal."
+   },
+   {
+    "titel": "Leicht verringert",
+    "text": "60 bis 89 ist im Alter häufig. Ohne Eiweiß im Urin ist das meist keine Krankheit."
+   },
+   {
+    "titel": "Deutlich verringert",
+    "text": "Bleibt der Wert über 3 Monate unter 60, klärt der Arzt eine Nierenkrankheit ab."
+   },
+   {
+    "titel": "Stark verringert",
+    "text": "15 bis 29 ist eine schwere Einschränkung. Unter 15 spricht man von Nierenversagen."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er prüft Eiweiß im Urin und stellt Blutdruck und Zucker ein. Manche Medikamente schützen die Nieren."
+   }
+  ],
+  "hilft": [
+   "Blutdruck regelmäßig messen",
+   "Bei Diabetes auf gute Zuckerwerte achten",
+   "Weniger Salz essen und nicht rauchen",
+   "Schmerzmittel nur kurz und nach Beratung nehmen",
+   "In der Apotheke sagen, dass die Nieren schwach sind"
+  ],
+  "mythos": "Irrtum: Kranke Nieren tun weh. Richtig: Eine Nierenschwäche merkt man lange gar nicht.",
+  "vorsicht": "Fällt der Wert schnell, melde dich rasch in der Praxis. Kaum Urin oder starke Schwellungen: am selben Tag zum Arzt. Atemnot, Verwirrtheit oder Krampfanfall: ruf 112.",
+  "beschwerden": [
+   "chronische-nierenkrankheit",
+   "bluthochdruck",
+   "diabetes-typ-2"
+  ],
+  "teil": "nieren",
+  "quellen": [
+   {
+    "titel": "gesundheit.gv.at: Chronische Nierenkrankheit",
+    "url": "https://www.gesundheit.gv.at/krankheiten/nieren-harnblase/chronische-nierenkrankheit.html"
+   },
+   {
+    "titel": "gesundheitsinformation.de: Wie verläuft eine chronische Nierenkrankheit?",
+    "url": "https://www.gesundheitsinformation.de/wie-verlaeuft-eine-chronische-nierenkrankheit-niereninsuffizienz.html"
+   },
+   {
+    "titel": "DEGAM-Leitlinie: Nierenkrankheit in der Hausarztpraxis (2020)",
+    "url": "https://register.awmf.org/assets/guideline_bkp/053-048k_S3_Versorgung-von-Patienten-mit-nicht-dialysepflichtiger-Niereninsuffizienz_Erstdiagnose_2020-01.pdf"
+   }
+  ],
+  "skala": {
+   "einheit": "ml/min",
+   "von": 0,
+   "bis": 120,
+   "bereiche": [
+    {
+     "bis": 30,
+     "art": "niedrig",
+     "text": "stark verringert"
+    },
+    {
+     "bis": 60,
+     "art": "grenze",
+     "text": "verringert"
+    },
+    {
+     "bis": 90,
+     "art": "normal",
+     "text": "leicht verringert"
+    },
+    {
+     "bis": 120,
+     "art": "normal",
+     "text": "normal"
+    }
+   ],
+   "fuer": "Erwachsene"
+  },
+  "hoch": "Hohe Werte sind meist gut. Sehr hohe Werte kommen in der Schwangerschaft oder am Anfang von Diabetes vor.",
+  "niedrig": "Die Nieren filtern weniger. Häufige Gründe sind Bluthochdruck, Diabetes und das Alter. Auch Flüssigkeitsmangel kann den Wert kurz senken.",
+  "abk": [
+   "eGFR",
+   "GFR",
+   "CKD-EPI"
+  ]
+ },
+ {
+  "id": "harnsaeure",
+  "gruppe": "werte",
+  "name": "Harnsäure",
+  "kurz": "Zu viel davon kann Gicht auslösen.",
+  "text": "Harnsäure entsteht beim Abbau von Purinen. Das sind Stoffe aus Zellen und aus dem Essen. Die Nieren scheiden sie aus.",
+  "punkte": [
+   {
+    "titel": "Normalbereich",
+    "text": "Frauen: etwa 2,3 bis 6,1 mg/dl, also bis 363 µmol/l. Männer: etwa 3,6 bis 7,0 mg/dl, also bis 416 µmol/l. Manche Quellen nennen bei Männern erst 8,2 als Grenze."
+   },
+   {
+    "titel": "Gicht",
+    "text": "Bei hohen Werten können sich Kristalle in Gelenken bilden. Oft trifft es den großen Zeh."
+   },
+   {
+    "titel": "Hoch heißt nicht krank",
+    "text": "Viele Menschen mit hohem Wert bekommen nie Gicht. Ohne Beschwerden braucht es meist keine Tabletten."
+   },
+   {
+    "titel": "Grenzen der Ernährung",
+    "text": "Selbst strenges Essen senkt den Wert höchstens um etwa 30 Prozent."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Bei wiederholter Gicht gibt er Mittel, die die Harnsäure dauerhaft senken."
+   }
+  ],
+  "hilft": [
+   "Wenig Alkohol, vor allem wenig Bier",
+   "Süße Getränke mit Fruchtzucker meiden",
+   "Fleisch, Innereien und Meeresfrüchte nur in Maßen",
+   "Genug trinken, am besten Wasser",
+   "Langsam abnehmen, nicht streng fasten"
+  ],
+  "mythos": "Irrtum: Hülsenfrüchte sind bei Gicht verboten. Richtig: Linsen und Bohnen gelten heute als unbedenklich.",
+  "vorsicht": "Ein plötzlich heißes, rotes, sehr schmerzendes Gelenk: am selben Tag zum Arzt. Mit Fieber: sofort, notfalls in die Notaufnahme. Starke Flankenschmerzen mit Fieber: sofort in die Notaufnahme.",
+  "beschwerden": [
+   "gicht",
+   "gicht-zeh",
+   "nierensteine"
+  ],
+  "teil": "grosszehe",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Harnsäure",
+    "url": "https://www.gesundheitsinformation.de/harnsaeure.html"
+   },
+   {
+    "titel": "gesundheitsinformation.de: Gichtanfällen vorbeugen",
+    "url": "https://www.gesundheitsinformation.de/was-kann-ich-selbst-tun-um-gichtanfaellen-vorzubeugen.html"
+   },
+   {
+    "titel": "Apotheken Umschau: Ernährung bei Gicht",
+    "url": "https://www.apotheken-umschau.de/krankheiten-symptome/gicht-so-verhindern-sie-schmerzanfaelle-835359.html"
+   }
+  ],
+  "skala": {
+   "einheit": "mg/dl",
+   "von": 1,
+   "bis": 12,
+   "bereiche": [
+    {
+     "bis": 2.3,
+     "art": "niedrig",
+     "text": "niedrig"
+    },
+    {
+     "bis": 6.1,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 12,
+     "art": "hoch",
+     "text": "erhöht"
+    }
+   ],
+   "fuer": "Frauen"
+  },
+  "skala2": {
+   "einheit": "mg/dl",
+   "von": 1,
+   "bis": 12,
+   "bereiche": [
+    {
+     "bis": 3.6,
+     "art": "niedrig",
+     "text": "niedrig"
+    },
+    {
+     "bis": 7,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 12,
+     "art": "hoch",
+     "text": "erhöht"
+    }
+   ],
+   "fuer": "Männer"
+  },
+  "hoch": "Gründe sind Veranlagung, Alkohol, viel Fleisch, süße Getränke oder schwache Nieren. Auch Entwässerungsmittel heben den Wert.",
+  "niedrig": "Das ist meist ohne Bedeutung. Oft liegt es an Medikamenten, die Harnsäure senken.",
+  "abk": [
+   "HS",
+   "URCA",
+   "Urat"
+  ]
+ },
+ {
+  "id": "natrium",
+  "gruppe": "werte",
+  "name": "Natrium",
+  "kurz": "Salz, das den Wasserhaushalt steuert.",
+  "text": "Natrium ist ein Teil von Kochsalz. Es regelt, wie viel Wasser im Körper bleibt. Der Wert zeigt oft eher ein Wasserproblem als ein Salzproblem.",
+  "punkte": [
+   {
+    "titel": "Normalbereich",
+    "text": "135 bis 145 mmol/l bei Erwachsenen."
+   },
+   {
+    "titel": "Zu niedrig",
+    "text": "Meist ist zu viel Wasser im Körper. Das gibt es bei Herz- oder Nierenschwäche und durch manche Medikamente."
+   },
+   {
+    "titel": "Zu hoch",
+    "text": "Meist fehlt Wasser. Das trifft oft ältere Menschen, die wenig trinken."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er prüft Medikamente und Trinkmenge. Der Wert muss langsam ausgeglichen werden, manchmal im Krankenhaus."
+   }
+  ],
+  "hilft": [
+   "Über den Tag verteilt trinken. Bei Herz- oder Nierenschwäche die Trinkmenge mit dem Arzt absprechen",
+   "Sonst bei Hitze und Durchfall mehr trinken und etwas Salziges essen",
+   "Nicht literweise Wasser in kurzer Zeit trinken",
+   "Ältere Menschen ans Trinken erinnern"
+  ],
+  "mythos": "Irrtum: Niedriges Natrium heißt, man soll einfach mehr Salz essen. Richtig: Oft ist zu viel Wasser der Grund.",
+  "vorsicht": "Übelkeit, Kopfschmerzen und neue Gangunsicherheit bei niedrigem Wert: am selben Tag zum Arzt. Verwirrtheit, Krampfanfall oder Bewusstlosigkeit: ruf 112.",
+  "beschwerden": [
+   "herzschwaeche",
+   "durchfall"
+  ],
+  "teil": "nieren",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Natrium",
+    "url": "https://www.gesundheitsinformation.de/natrium.html"
+   },
+   {
+    "titel": "MSD Manual: Hypernatriämie",
+    "url": "https://www.msdmanuals.com/de-de/heim/hormon-und-stoffwechselerkrankungen/elektrolythaushalt/hypernatri%C3%A4mie-hoher-natriumspiegel-im-blut"
+   }
+  ],
+  "skala": {
+   "einheit": "mmol/l",
+   "von": 120,
+   "bis": 160,
+   "bereiche": [
+    {
+     "bis": 135,
+     "art": "niedrig",
+     "text": "zu niedrig"
+    },
+    {
+     "bis": 145,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 160,
+     "art": "hoch",
+     "text": "zu hoch"
+    }
+   ],
+   "fuer": "Erwachsene"
+  },
+  "hoch": "Meist fehlt dem Körper Wasser. Gründe sind wenig Trinken, starkes Schwitzen oder Durchfall.",
+  "niedrig": "Häufig sind Entwässerungsmittel, Herzschwäche, Nierenschwäche oder sehr viel Trinken der Grund.",
+  "abk": [
+   "Na"
+  ]
+ },
+ {
+  "id": "kalium",
+  "gruppe": "werte",
+  "name": "Kalium",
+  "kurz": "Wichtig für Herz und Muskeln.",
+  "text": "Kalium hilft Nerven, Muskeln und Herz bei der Arbeit. Der Körper hält den Wert sehr eng. Deutliche Abweichungen können den Herzschlag stören.",
+  "punkte": [
+   {
+    "titel": "Normalbereich",
+    "text": "Im Serum etwa 3,7 bis 5,1 mmol/l. Im Plasma etwa 3,5 bis 4,6 mmol/l. Das sind zwei Arten der Blutprobe."
+   },
+   {
+    "titel": "Oft falsch hoch",
+    "text": "Platzen Blutzellen bei der Abnahme, steigt der Wert im Röhrchen. Darum wird er oft wiederholt."
+   },
+   {
+    "titel": "Medikamente",
+    "text": "Blutdruckmittel wie ACE-Hemmer und Sartane können ihn heben. Viele Entwässerungsmittel senken ihn."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er wiederholt die Messung und macht ein EKG. Dann passt er Medikamente oder Ernährung an."
+   }
+  ],
+  "hilft": [
+   "Bei normalen Nieren Gemüse, Obst und Hülsenfrüchte essen",
+   "Bei schwachen Nieren keine Kalium-Salze ohne Rat nutzen",
+   "Abführmittel nicht dauerhaft nehmen",
+   "Bei Blutdruckmitteln die Kontrollen wahrnehmen",
+   "Bei der Abnahme die Faust nicht ständig ballen"
+  ],
+  "mythos": "Irrtum: Muskelkrämpfe zeigen immer Kaliummangel. Richtig: Meist haben sie andere Gründe.",
+  "vorsicht": "Deutlich abweichendes Kalium muss am selben Tag geklärt werden. Bei Herzstolpern mit Schwindel, Lähmung, Ohnmacht oder Druck auf der Brust: ruf 112.",
+  "beschwerden": [
+   "chronische-nierenkrankheit",
+   "muskelkraempfe",
+   "vorhofflimmern"
+  ],
+  "teil": "herz",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Kalium",
+    "url": "https://www.gesundheitsinformation.de/kalium.html"
+   },
+   {
+    "titel": "MSD Manual: Hyperkaliämie",
+    "url": "https://www.msdmanuals.com/de/heim/hormon-und-stoffwechselerkrankungen/elektrolythaushalt/hyperkali%C3%A4mie-hoher-kaliumspiegel-im-blut"
+   }
+  ],
+  "skala": {
+   "einheit": "mmol/l",
+   "von": 2.5,
+   "bis": 7,
+   "bereiche": [
+    {
+     "bis": 3.7,
+     "art": "niedrig",
+     "text": "zu niedrig"
+    },
+    {
+     "bis": 5.1,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 7,
+     "art": "hoch",
+     "text": "zu hoch"
+    }
+   ],
+   "fuer": "Erwachsene, Messung im Serum"
+  },
+  "hoch": "Oft scheiden die Nieren zu wenig aus. Auch bestimmte Blutdruckmittel sind ein Grund. Häufig ist der Wert nur durch die Abnahme falsch hoch.",
+  "niedrig": "Meist verliert der Körper Kalium. Das passiert durch Durchfall, Erbrechen, Abführmittel oder Entwässerungsmittel.",
+  "abk": [
+   "K"
+  ]
+ },
+ {
+  "id": "tsh",
+  "gruppe": "werte",
+  "name": "TSH (Schilddrüse)",
+  "kurz": "Der Taktgeber für die Schilddrüse.",
+  "text": "TSH kommt aus der Hirnanhangdrüse. Es treibt die Schilddrüse an. Hier läuft es umgekehrt: Ein hoher Wert spricht für eine träge Schilddrüse.",
+  "punkte": [
+   {
+    "titel": "Normalbereich",
+    "text": "Etwa 0,3 bis 3,5 mU/l. Ab 50 Jahren gilt bis 4,5 als normal."
+   },
+   {
+    "titel": "Hohes TSH",
+    "text": "Der Körper ruft nach mehr Hormon. Die Schilddrüse arbeitet eher zu wenig."
+   },
+   {
+    "titel": "Niedriges TSH",
+    "text": "Es ist schon viel Hormon da. Die Schilddrüse arbeitet eher zu viel, oder die Tabletten sind zu stark."
+   },
+   {
+    "titel": "Biotin stört",
+    "text": "Biotin in Haut- und Haarmitteln kann das Ergebnis stark verfälschen."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er misst nach und bestimmt fT3 und fT4. Bei leicht erhöhtem TSH wartet man oft erst ab."
+   }
+  ],
+  "hilft": [
+   "Biotin-Mittel vor der Abnahme nennen und Pause absprechen",
+   "Möglichst immer zur gleichen Tageszeit messen lassen",
+   "Fragen, ob du deine Tablette vor oder nach der Abnahme nimmst",
+   "Jodsalz nutzen, außer der Arzt rät ab"
+  ],
+  "mythos": "Irrtum: Ein leicht hohes TSH braucht sofort Tabletten. Richtig: Oft wird der Wert von allein wieder normal.",
+  "vorsicht": "Müdigkeit, Frieren oder Gewichtszunahme: Lass den Wert in Ruhe prüfen. Schneller Puls mit Fieber, Unruhe und Verwirrtheit bei Überfunktion: ruf 112. In der Schwangerschaft früh kontrollieren.",
+  "beschwerden": [
+   "schilddruesenunterfunktion",
+   "schilddruesenueberfunktion",
+   "schilddruesenentzuendung"
+  ],
+  "teil": "schilddruese",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: TSH",
+    "url": "https://www.gesundheitsinformation.de/thyreoidea-stimulierendes-hormon-tsh.html"
+   },
+   {
+    "titel": "LADR: Informationen zur Blutabnahme",
+    "url": "https://www.ladr.de/fileadmin/migrated/_02_pdfs/01_medizin/03_information/ladr-informiert/116392_LADR_Info_382_Praeanalytik_Blutabnahme_Web.pdf"
+   },
+   {
+    "titel": "Apotheken Umschau: Schilddrüsenwerte",
+    "url": "https://www.apotheken-umschau.de/diagnose/laborwerte/schilddruesenwert-was-sie-aussagen-799009.html"
+   }
+  ],
+  "skala": {
+   "einheit": "mU/l",
+   "von": 0,
+   "bis": 10,
+   "bereiche": [
+    {
+     "bis": 0.3,
+     "art": "niedrig",
+     "text": "niedrig"
+    },
+    {
+     "bis": 3.5,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 10,
+     "art": "hoch",
+     "text": "erhöht"
+    }
+   ],
+   "fuer": "Erwachsene bis 50 Jahre"
+  },
+  "hoch": "Das spricht für eine Unterfunktion der Schilddrüse. Häufig ist es nur eine kurze Schwankung.",
+  "niedrig": "Das spricht für eine Überfunktion. Es kann auch an einer zu starken Einstellung der Tabletten liegen.",
+  "abk": [
+   "TSH",
+   "TSH basal"
+  ]
+ },
+ {
+  "id": "ferritin",
+  "gruppe": "werte",
+  "name": "Ferritin und Eisen",
+  "kurz": "Zeigt, wie voll der Eisenspeicher ist.",
+  "text": "Ferritin ist der Speicher für Eisen. Sein Wert zeigt Eisenmangel viel besser als der Wert für Eisen selbst. Das Eisen im Blut schwankt nämlich stark über den Tag.",
+  "punkte": [
+   {
+    "titel": "Normalbereich",
+    "text": "Frauen: etwa 9 bis 140 µg/l. Männer: etwa 18 bis 360 µg/l."
+   },
+   {
+    "titel": "Niedrig trotz Normalbereich",
+    "text": "Viele Fachleute sprechen schon unter 30 µg/l von leeren Speichern. Die Grenze ist nicht ganz einheitlich."
+   },
+   {
+    "titel": "Entzündung täuscht",
+    "text": "Bei Entzündungen steigt Ferritin. Dann sieht der Speicher voller aus, als er ist. Darum misst man CRP mit."
+   },
+   {
+    "titel": "Hoher Wert",
+    "text": "Oft sind Entzündung, Fettleber oder Alkohol der Grund. Selten speichert der Körper zu viel Eisen."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er sucht die Ursache, zum Beispiel eine Blutung. Eisen gibt es als Tablette, selten als Infusion."
+   }
+  ],
+  "hilft": [
+   "Hülsenfrüchte, Haferflocken und Nüsse öfter essen",
+   "Vitamin C dazu, zum Beispiel Paprika",
+   "Kaffee und Tee mit Abstand zum Essen trinken",
+   "Eisen nicht auf Verdacht nehmen",
+   "Den Wert nicht während eines Infekts prüfen lassen"
+  ],
+  "mythos": "Irrtum: Wer müde ist, braucht Eisen. Richtig: Müdigkeit hat viele Gründe. Erst messen, dann behandeln.",
+  "vorsicht": "Geh bei Müdigkeit, Haarausfall oder starker Regelblutung zum Arzt. Männer und Frauen nach den Wechseljahren sollten Eisenmangel immer abklären lassen. Schwarzer Stuhl mit Schwäche oder Ohnmacht: ruf 112.",
+  "beschwerden": [
+   "eisenmangel",
+   "erschoepfung",
+   "restless-legs"
+  ],
+  "teil": "leber",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Ferritin",
+    "url": "https://www.gesundheitsinformation.de/ferritin.html"
+   },
+   {
+    "titel": "gesundheitsinformation.de: Eisen",
+    "url": "https://www.gesundheitsinformation.de/eisen.html"
+   },
+   {
+    "titel": "FMH (Schweiz): Leitlinie Eisenmangel",
+    "url": "https://guidelines.fmh.ch/downloads/23084195/download-de.pdf"
+   }
+  ],
+  "skala": {
+   "einheit": "µg/l",
+   "von": 0,
+   "bis": 500,
+   "bereiche": [
+    {
+     "bis": 9,
+     "art": "niedrig",
+     "text": "leer"
+    },
+    {
+     "bis": 30,
+     "art": "grenze",
+     "text": "knapp"
+    },
+    {
+     "bis": 140,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 500,
+     "art": "hoch",
+     "text": "erhöht"
+    }
+   ],
+   "fuer": "Frauen"
+  },
+  "skala2": {
+   "einheit": "µg/l",
+   "von": 0,
+   "bis": 500,
+   "bereiche": [
+    {
+     "bis": 18,
+     "art": "niedrig",
+     "text": "leer"
+    },
+    {
+     "bis": 30,
+     "art": "grenze",
+     "text": "knapp"
+    },
+    {
+     "bis": 360,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 500,
+     "art": "hoch",
+     "text": "erhöht"
+    }
+   ],
+   "fuer": "Männer"
+  },
+  "hoch": "Häufig sind Entzündung, Fettleber oder Alkohol der Grund. Sehr hohe Werte können eine Eisenspeicher-Krankheit zeigen.",
+  "niedrig": "Der Eisenspeicher ist leer. Gründe sind starke Regelblutung, Schwangerschaft, wenig Eisen im Essen oder versteckte Blutungen.",
+  "abk": [
+   "FERR",
+   "Fe"
+  ]
+ },
+ {
+  "id": "vitamin-d-wert",
+  "gruppe": "werte",
+  "name": "Vitamin D",
+  "kurz": "Wichtig für Knochen und Muskeln.",
+  "text": "Vitamin D bildet die Haut mit Hilfe der Sonne. Im Winter sinkt der Wert bei vielen Menschen. Gemessen wird der Speicherwert 25-OH-Vitamin-D.",
+  "punkte": [
+   {
+    "titel": "Gut versorgt",
+    "text": "Ab 50 nmol/l, das sind 20 ng/ml. Teile nmol/l durch 2,5, dann hast du ng/ml."
+   },
+   {
+    "titel": "Knapp",
+    "text": "30 bis unter 50 nmol/l. Das ist nicht gleich ein Mangel."
+   },
+   {
+    "titel": "Mangel",
+    "text": "Unter 30 nmol/l, das sind 12 ng/ml. Auf Dauer können Knochen weich werden."
+   },
+   {
+    "titel": "Zu viel",
+    "text": "Ab etwa 125 nmol/l steigt das Risiko für Schäden. Das passiert nur durch Präparate, nie durch Sonne."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er misst bei Risiko, zum Beispiel bei Osteoporose. Einen Mangel gleicht er gezielt aus."
+   }
+  ],
+  "hilft": [
+   "Von März bis Oktober regelmäßig kurz in die Sonne, ohne Sonnenbrand",
+   "Öfter fetten Fisch essen",
+   "Draußen bewegen, das stärkt die Knochen zusätzlich",
+   "Hoch dosierte Präparate nur nach Blutwert und Beratung"
+  ],
+  "mythos": "Irrtum: Je mehr Vitamin D, desto gesünder. Richtig: Über den guten Bereich hinaus ist kein Nutzen belegt.",
+  "vorsicht": "Knochenschmerzen und Muskelschwäche: Lass den Wert prüfen. Übelkeit, starker Durst und Verwirrtheit bei hoch dosierten Präparaten: am selben Tag zum Arzt. Bei Benommenheit: ruf 112.",
+  "beschwerden": [
+   "vitamin-d-mangel",
+   "osteoporose",
+   "osteomalazie"
+  ],
+  "teil": "knochen",
+  "quellen": [
+   {
+    "titel": "DGE: Fragen und Antworten zu Vitamin D",
+    "url": "https://www.dge.de/wissenschaft/weitere-publikationen/faqs/vitamin-d/"
+   },
+   {
+    "titel": "BfR: Fragen und Antworten zu Vitamin D (2025)",
+    "url": "https://www.bfr.bund.de/assets/01_Ver%C3%B6ffentlichungen/FAQ_deutsch/FAQ_Vitamin_D_Aktualisierung2025.pdf"
+   },
+   {
+    "titel": "RKI: Vitamin-D-Status in Deutschland",
+    "url": "https://edoc.rki.de/handle/176904/2492"
+   }
+  ],
+  "skala": {
+   "einheit": "nmol/l",
+   "von": 0,
+   "bis": 150,
+   "bereiche": [
+    {
+     "bis": 30,
+     "art": "niedrig",
+     "text": "Mangel"
+    },
+    {
+     "bis": 50,
+     "art": "grenze",
+     "text": "knapp"
+    },
+    {
+     "bis": 125,
+     "art": "normal",
+     "text": "gut versorgt"
+    },
+    {
+     "bis": 150,
+     "art": "hoch",
+     "text": "zu hoch"
+    }
+   ],
+   "fuer": "Erwachsene"
+  },
+  "hoch": "Das kommt fast immer von zu starken Präparaten. Dann kann zu viel Kalzium ins Blut gelangen.",
+  "niedrig": "Oft fehlt Sonne. Das trifft häufig ältere Menschen, Pflegebedürftige und Menschen mit bedeckter oder dunkler Haut.",
+  "abk": [
+   "25-OH-D",
+   "25(OH)D",
+   "Vit. D3"
+  ]
+ },
+ {
+  "id": "vitamin-b12",
+  "gruppe": "werte",
+  "name": "Vitamin B12",
+  "kurz": "Wichtig für Blut und Nerven.",
+  "text": "Vitamin B12 braucht der Körper für rote Blutkörperchen und Nerven. Es steckt fast nur in tierischen Lebensmitteln. Die Leber hat einen Vorrat für Jahre.",
+  "punkte": [
+   {
+    "titel": "Normalbereich",
+    "text": "Etwa 200 bis 1.000 pg/ml. Die Grenzen sind je nach Labor verschieden."
+   },
+   {
+    "titel": "Graubereich",
+    "text": "Werte von etwa 200 bis 400 pg/ml schließen einen Mangel nicht aus. Dann misst man zusätzlich Holo-TC, das aktive B12."
+   },
+   {
+    "titel": "Wer gefährdet ist",
+    "text": "Menschen mit veganem Essen, Ältere und Menschen mit Magen- oder Darmkrankheiten."
+   },
+   {
+    "titel": "Medikamente",
+    "text": "Metformin und Magensäure-Blocker können den Wert über Jahre senken."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er gibt B12 als Tablette oder Spritze. Je früher, desto besser erholen sich die Nerven."
+   }
+  ],
+  "hilft": [
+   "Milch, Eier, Käse, Fisch oder Fleisch essen",
+   "Bei veganem Essen immer B12 ergänzen",
+   "Bei Metformin oder Säureblockern nach dem Wert fragen",
+   "Präparate vor der Blutabnahme nennen"
+  ],
+  "mythos": "Irrtum: Algen und Sauerkraut decken den B12-Bedarf. Richtig: Darauf kannst du dich nicht verlassen.",
+  "vorsicht": "Kribbeln, taube Füße, unsicherer Gang oder brennende Zunge: Geh bald zum Arzt. Plötzliche Lähmung oder Sprachstörung ist etwas anderes: ruf 112.",
+  "beschwerden": [
+   "polyneuropathie",
+   "polyneuropathie-fuss",
+   "zungenbrennen",
+   "erschoepfung"
+  ],
+  "teil": "nerven",
+  "quellen": [
+   {
+    "titel": "gesundheit.gv.at: Vitamin B12",
+    "url": "https://www.gesundheit.gv.at/labor/laborwerte/hormone-tumormarker/vitamin-b12.html"
+   },
+   {
+    "titel": "Pharmazeutische Zeitung: Welche Vitamine bestimmt werden",
+    "url": "https://www.pharmazeutische-zeitung.de/welche-vitamine-bestimmt-werden-148759/seite/2/"
+   }
+  ],
+  "skala": {
+   "einheit": "pg/ml",
+   "von": 0,
+   "bis": 1200,
+   "bereiche": [
+    {
+     "bis": 200,
+     "art": "niedrig",
+     "text": "Mangel möglich"
+    },
+    {
+     "bis": 400,
+     "art": "grenze",
+     "text": "Graubereich"
+    },
+    {
+     "bis": 1000,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 1200,
+     "art": "hoch",
+     "text": "erhöht"
+    }
+   ],
+   "fuer": "Erwachsene"
+  },
+  "hoch": "Meist kommt das von B12-Präparaten. Ohne Präparate sollte der Arzt auch Leber und Blut anschauen.",
+  "niedrig": "Dem Körper fehlt B12. Auf Dauer drohen Blutarmut und Nervenschäden.",
+  "abk": [
+   "B12",
+   "Vit. B12",
+   "Holo-TC"
+  ]
+ },
+ {
+  "id": "inr-quick",
+  "gruppe": "werte",
+  "name": "INR und Quick",
+  "kurz": "Wie schnell das Blut gerinnt.",
+  "text": "Beide Werte messen die Blutgerinnung. INR und Quick laufen gegeneinander: Hohe INR heißt niedriger Quick. Beides bedeutet, dass das Blut langsamer gerinnt.",
+  "punkte": [
+   {
+    "titel": "Normal ohne Blutverdünner",
+    "text": "INR etwa 0,85 bis 1,15. Quick etwa 70 bis 130 Prozent."
+   },
+   {
+    "titel": "Mit Phenprocoumon",
+    "text": "Hier soll die INR höher sein. Bei Vorhofflimmern ist das Ziel meist 2 bis 3."
+   },
+   {
+    "titel": "Neuere Blutverdünner",
+    "text": "Bei Apixaban und ähnlichen Mitteln zeigt die INR die Wirkung nicht zuverlässig. Regelmäßige Kontrollen sind dafür nicht nötig."
+   },
+   {
+    "titel": "Leber und Vitamin K",
+    "text": "Die Leber baut Gerinnungsstoffe. Dafür braucht sie Vitamin K. Fehlt eines davon, gerinnt das Blut langsamer."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er passt den Blutverdünner an oder gibt Vitamin K. Bei schwerer Blutung gibt es Gegenmittel."
+   }
+  ],
+  "hilft": [
+   "Bei Phenprocoumon Kontrollen genau einhalten",
+   "Grünes Gemüse gleichmäßig essen, nicht plötzlich viel mehr",
+   "Neue Medikamente und Kräuter immer absprechen",
+   "Ausweis für Blutverdünner dabeihaben",
+   "Wenig Alkohol trinken"
+  ],
+  "mythos": "Irrtum: Mit Blutverdünnern ist Salat verboten. Richtig: Gleichmäßig gegessen ist grünes Gemüse meist kein Problem.",
+  "vorsicht": "Blut im Urin, viele blaue Flecken oder langes Nasenbluten: am selben Tag zum Arzt. Sturz auf den Kopf mit Blutverdünner: sofort in die Notaufnahme. Starke Blutung, schwarzer Stuhl mit Schwäche, Benommenheit nach einem Sturz oder heftigster Kopfschmerz: ruf 112.",
+  "beschwerden": [
+   "vorhofflimmern",
+   "beinvenenthrombose",
+   "lungenembolie",
+   "nasenbluten"
+  ],
+  "teil": "leber",
+  "quellen": [
+   {
+    "titel": "apotheken.de: Quickwert und INR",
+    "url": "https://www.apotheken.de/krankheiten/hintergrundwissen/6104-quickwert-und-inr"
+   },
+   {
+    "titel": "gesundheit.gv.at: INR",
+    "url": "https://www.gesundheit.gv.at/labor/laborwerte/blutgerinnung/international-normalised-ratio"
+   },
+   {
+    "titel": "gesundheitsinformation.de: INR",
+    "url": "https://www.gesundheitsinformation.de/glossar/inr.html"
+   }
+  ],
+  "skala": {
+   "einheit": "INR",
+   "von": 0.5,
+   "bis": 4,
+   "bereiche": [
+    {
+     "bis": 0.85,
+     "art": "niedrig",
+     "text": "schnell"
+    },
+    {
+     "bis": 1.15,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 4,
+     "art": "hoch",
+     "text": "langsam"
+    }
+   ],
+   "fuer": "Erwachsene ohne Blutverdünner"
+  },
+  "skala2": {
+   "einheit": "% (Quick)",
+   "von": 0,
+   "bis": 150,
+   "bereiche": [
+    {
+     "bis": 70,
+     "art": "niedrig",
+     "text": "langsam"
+    },
+    {
+     "bis": 130,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 150,
+     "art": "hoch",
+     "text": "schnell"
+    }
+   ],
+   "fuer": "Erwachsene ohne Blutverdünner"
+  },
+  "hoch": "Hohe INR: Das Blut gerinnt langsamer. Mit Phenprocoumon ist das gewollt. Sonst denkt man an Leber oder Vitamin K.",
+  "niedrig": "Niedrige INR ist ohne Blutverdünner meist egal. Mit Phenprocoumon ist der Schutz dann zu schwach.",
+  "abk": [
+   "INR",
+   "Quick",
+   "TPZ"
+  ]
+ },
+ {
+  "id": "psa",
+  "gruppe": "werte",
+  "name": "PSA (Prostata)",
+  "kurz": "Ein Eiweiß aus der Prostata.",
+  "text": "PSA bildet nur die Prostata, eine Drüse beim Mann. Ein hoher Wert kann viele harmlose Gründe haben. Er kann aber auch auf Prostatakrebs hinweisen.",
+  "punkte": [
+   {
+    "titel": "Orientierung",
+    "text": "Unter 1,5 ng/ml gilt das Risiko als niedrig. Ab 3 ng/ml wird der Wert erst einmal kontrolliert."
+   },
+   {
+    "titel": "Es gibt keine sichere Grenze",
+    "text": "Mit dem Alter steigt der Wert auch ohne Krebs. Quellen nennen verschiedene Grenzen, oft auch 4 ng/ml. Nach einer Behandlung wegen Prostatakrebs gelten ganz andere, viel niedrigere Grenzen."
+   },
+   {
+    "titel": "Harmlose Gründe",
+    "text": "Eine vergrößerte oder entzündete Prostata, Harnwegsinfekte, Radfahren und Samenerguss."
+   },
+   {
+    "titel": "Vor- und Nachteile",
+    "text": "Der Test kann Krebs früh finden. Er kann auch Krebs finden, der nie gestört hätte. Lass dich vorher beraten."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er wiederholt den Test. Dann folgt oft ein MRT und nur bei Bedarf eine Gewebeprobe."
+   }
+  ],
+  "hilft": [
+   "48 Stunden vorher kein Samenerguss und kein Radfahren",
+   "Den Test nicht bei einem Harnwegsinfekt machen",
+   "Medikamente gegen Haarausfall oder große Prostata nennen, sie können den Wert senken",
+   "Vor- und Nachteile vorher in Ruhe besprechen"
+  ],
+  "mythos": "Irrtum: Ein hoher PSA-Wert bedeutet Krebs. Richtig: Bei vielen Männern steckt etwas Harmloses dahinter.",
+  "vorsicht": "Lass erhöhte Werte in der Urologie prüfen. Fieber mit Schmerzen am Damm: am selben Tag zum Arzt. Wenn du gar kein Wasser mehr lassen kannst: sofort in die Notaufnahme.",
+  "beschwerden": [
+   "prostatakrebs",
+   "prostatavergroesserung",
+   "prostatitis"
+  ],
+  "teil": "prostata",
+  "quellen": [
+   {
+    "titel": "Verbraucherzentrale: PSA-Test",
+    "url": "https://www.verbraucherzentrale.de/wissen/gesundheit-pflege/aerzte-und-kliniken/psatest-zur-prostatakrebsfrueherkennung-33867"
+   },
+   {
+    "titel": "AOK: Früherkennung Prostatakrebs",
+    "url": "https://www.aok.de/pp/gg/versorgung/frueherkennung-prostatakrebs/"
+   },
+   {
+    "titel": "Apotheken Umschau: PSA",
+    "url": "https://www.apotheken-umschau.de/diagnose/laborwerte/psa-prostataspezifisches-antigen-736179.html"
+   }
+  ],
+  "skala": {
+   "einheit": "ng/ml",
+   "von": 0,
+   "bis": 10,
+   "bereiche": [
+    {
+     "bis": 1.5,
+     "art": "normal",
+     "text": "niedriges Risiko"
+    },
+    {
+     "bis": 3,
+     "art": "grenze",
+     "text": "beobachten"
+    },
+    {
+     "bis": 10,
+     "art": "hoch",
+     "text": "abklären"
+    }
+   ],
+   "fuer": "Männer ohne Prostatakrebs"
+  },
+  "hoch": "Häufig ist die Prostata nur vergrößert oder entzündet. Auch Prostatakrebs ist möglich. Darum wird der Wert kontrolliert.",
+  "niedrig": "Ohne früheren Prostatakrebs ist das günstig. Manche Prostata-Medikamente senken den Wert künstlich.",
+  "abk": [
+   "PSA",
+   "tPSA"
+  ]
+ },
+ {
+  "id": "notfallwerte",
+  "gruppe": "werte",
+  "name": "D-Dimer und Troponin",
+  "kurz": "Zwei Werte für den Notfall.",
+  "text": "Diese Werte misst man vor allem in der Notaufnahme. Troponin hilft beim Verdacht auf Herzinfarkt. D-Dimer hilft, ein Blutgerinnsel auszuschließen.",
+  "punkte": [
+   {
+    "titel": "Troponin",
+    "text": "Es stammt aus dem Herzmuskel. Bei Troponin T gilt unter 14 ng/l als Orientierung. Ein hoher Wert zeigt eine Schädigung am Herzen."
+   },
+   {
+    "titel": "Troponin wird wiederholt",
+    "text": "Nach 1 bis 3 Stunden misst man oft noch einmal. Steigt der Wert, ist ein Herzinfarkt wahrscheinlicher."
+   },
+   {
+    "titel": "D-Dimer",
+    "text": "Es entsteht, wenn sich Gerinnsel auflösen. Ein normaler Wert macht eine Thrombose bei geringem Verdacht sehr unwahrscheinlich."
+   },
+   {
+    "titel": "D-Dimer ist oft erhöht",
+    "text": "Auch Alter, Infekte, Operationen, Krebs und Schwangerschaft heben den Wert. Er beweist also kein Gerinnsel."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er macht zusätzlich EKG, Ultraschall oder CT. Einen verschlossenen Gefäßast kann er schnell öffnen."
+   }
+  ],
+  "hilft": [
+   "Bei Warnzeichen sofort 112 rufen, nicht erst zum Hausarzt",
+   "Den Test nicht ohne Beschwerden auf Verdacht machen",
+   "Bei langen Reisen Beine bewegen",
+   "Nicht rauchen, Blutdruck und LDL im Blick behalten"
+  ],
+  "mythos": "Irrtum: Ein hoher D-Dimer-Wert heißt immer Thrombose. Richtig: Es gibt viele andere Gründe.",
+  "vorsicht": "Druck auf der Brust über 5 Minuten, plötzliche Atemnot, Bluthusten oder Ohnmacht: ruf 112. Ein Bein ist plötzlich dick, warm und schmerzt: am selben Tag zum Arzt oder 116 117.",
+  "beschwerden": [
+   "herzinfarkt",
+   "beinvenenthrombose",
+   "lungenembolie",
+   "herzmuskelentzuendung"
+  ],
+  "teil": "herz",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Kardiales Troponin T",
+    "url": "https://www.gesundheitsinformation.de/kardiales-troponin-t.html"
+   },
+   {
+    "titel": "Cochrane: D-Dimer-Test zum Ausschluss einer Lungenembolie",
+    "url": "https://cochrane.org/de/CD010864/PVD_ausschluss-einer-lungenembolie-mittels-d-dimer-test-bei-patienten-unfall-und-notfallambulanzen-und"
+   },
+   {
+    "titel": "Apotheken Umschau: D-Dimere",
+    "url": "https://www.apotheken-umschau.de/diagnose/laborwerte/d-dimere-hinweis-auf-thrombose-oder-embolie-740689.html"
+   }
+  ],
+  "skala": null,
+  "hoch": "Troponin: Der Herzmuskel ist geschädigt, zum Beispiel durch Herzinfarkt oder Herzmuskelentzündung. Auch schwache Nieren heben den Wert. D-Dimer: Ein Gerinnsel ist möglich, aber nicht bewiesen.",
+  "niedrig": "Normale Werte sind hier gut. Bei starken Beschwerden wird trotzdem weiter untersucht.",
+  "abk": [
+   "TnT",
+   "TnI",
+   "hs-Tn",
+   "D-Di"
+  ]
+ },
+ {
+  "id": "blutdruck",
+  "gruppe": "werte",
+  "name": "Blutdruck",
+  "kurz": "Zwei Zahlen, die jeder kennen sollte.",
+  "text": "Der obere Wert zeigt den Druck, wenn das Herz pumpt. Der untere zeigt den Druck, wenn es sich füllt. Bluthochdruck spürt man meist nicht.",
+  "punkte": [
+   {
+    "titel": "Normal",
+    "text": "In der Praxis bis 129 zu 84 mmHg. Optimal ist unter 120 zu 80."
+   },
+   {
+    "titel": "Hoch-normal",
+    "text": "130 bis 139 zu 85 bis 89. Jetzt lohnt es sich, selbst etwas zu tun."
+   },
+   {
+    "titel": "Bluthochdruck",
+    "text": "Ab 140 zu 90 in der Praxis. Zu Hause gilt schon ab 135 zu 85 im Durchschnitt. Es reicht, wenn einer der beiden Werte zu hoch ist."
+   },
+   {
+    "titel": "Richtig messen",
+    "text": "Sitz 5 Minuten ruhig. Der Arm liegt auf Herzhöhe. Miss zweimal mit einer Minute Pause und schreib beide Werte auf."
+   },
+   {
+    "titel": "Aufregung in der Praxis",
+    "text": "Viele haben beim Arzt höhere Werte. Darum hilft Messen zu Hause oder über 24 Stunden."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er sucht nach Ursachen und Folgen. Wenn der Lebensstil nicht reicht, gibt er blutdrucksenkende Mittel."
+   }
+  ],
+  "hilft": [
+   "Weniger Salz: selten Fertiggerichte, Wurst und Chips",
+   "Zügig gehen oder Rad fahren, mehrmals pro Woche",
+   "Übergewicht verringern",
+   "Wenig Alkohol und nicht rauchen",
+   "Morgens und abends messen und aufschreiben"
+  ],
+  "mythos": "Irrtum: Wer hohen Blutdruck hat, merkt das. Richtig: Die meisten spüren lange nichts.",
+  "vorsicht": "Schwanger und ab 140 zu 90: am selben Tag in der Praxis anrufen. Ab 160 zu 110 oder mit Kopfschmerz, Sehstörung oder Schmerz im Oberbauch: sofort in die Klinik. Sehr hohe Werte (ab etwa 180 zu 110) ohne Beschwerden: Ruh dich aus, miss neu und melde dich am selben Tag beim Arzt. Mit Druck auf der Brust, Atemnot, Sehstörung, Lähmung, Verwirrtheit oder starkem Kopfschmerz: ruf 112.",
+  "beschwerden": [
+   "bluthochdruck",
+   "niedriger-blutdruck",
+   "schlaganfall",
+   "herzschwaeche"
+  ],
+  "teil": "schlagadern",
+  "quellen": [
+   {
+    "titel": "Deutsche Herzstiftung: Blutdruck messen",
+    "url": "https://herzstiftung.de/ihre-herzgesundheit/gesund-bleiben/bluthochdruck/blutdruck-messen"
+   },
+   {
+    "titel": "ADAC: Blutdruckwerte",
+    "url": "https://www.adac.de/gesundheit/gesund-unterwegs/vorsorge/blutdruckwerte/"
+   },
+   {
+    "titel": "Deutsche Herzstiftung: Plötzlicher Bluthochdruck",
+    "url": "https://herzstiftung.de/ihre-herzgesundheit/gesund-bleiben/bluthochdruck/ploetzlicher-bluthochdruck"
+   },
+   {
+    "titel": "Deutsche Hochdruckliga: Patientenleitfaden Bluthochdruck",
+    "url": "https://www.hochdruckliga.de/fileadmin/downloads/patienten/leitfaden/dhl-patientenleitfaden-2024.pdf"
+   }
+  ],
+  "skala": {
+   "einheit": "mmHg",
+   "von": 80,
+   "bis": 200,
+   "bereiche": [
+    {
+     "bis": 100,
+     "art": "niedrig",
+     "text": "niedrig"
+    },
+    {
+     "bis": 130,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 140,
+     "art": "grenze",
+     "text": "hoch-normal"
+    },
+    {
+     "bis": 200,
+     "art": "hoch",
+     "text": "Bluthochdruck"
+    }
+   ],
+   "fuer": "Oberer Wert, Messung in der Praxis"
+  },
+  "skala2": {
+   "einheit": "mmHg",
+   "von": 40,
+   "bis": 120,
+   "bereiche": [
+    {
+     "bis": 60,
+     "art": "niedrig",
+     "text": "niedrig"
+    },
+    {
+     "bis": 85,
+     "art": "normal",
+     "text": "normal"
+    },
+    {
+     "bis": 90,
+     "art": "grenze",
+     "text": "hoch-normal"
+    },
+    {
+     "bis": 120,
+     "art": "hoch",
+     "text": "Bluthochdruck"
+    }
+   ],
+   "fuer": "Unterer Wert, Messung in der Praxis"
+  },
+  "hoch": "Auf Dauer schadet das Herz, Gehirn, Nieren und Augen. Häufig sind Veranlagung, Salz, Übergewicht und Alter beteiligt.",
+  "niedrig": "Unter etwa 100 zu 60 gilt der Druck als niedrig. Das ist oft harmlos. Bei Schwindel hilft Trinken und langsames Aufstehen.",
+  "abk": [
+   "RR",
+   "NIBP",
+   "sys",
+   "dia"
+  ]
+ },
+ {
+  "id": "urin-teststreifen",
+  "gruppe": "werte",
+  "name": "Urin-Teststreifen",
+  "kurz": "Farbige Felder zeigen Hinweise im Urin.",
+  "text": "Der Streifen wird kurz in frischen Urin getaucht. Die Felder ändern ihre Farbe. Er liefert nur Hinweise, keine fertige Diagnose.",
+  "punkte": [
+   {
+    "titel": "Nitrit",
+    "text": "Ist es positiv, sind wahrscheinlich Bakterien da. Ein negatives Feld schließt eine Blasenentzündung nicht aus."
+   },
+   {
+    "titel": "Leukozyten",
+    "text": "Das sind weiße Blutkörperchen. Sie sprechen für eine Entzündung, meist in Blase oder Niere."
+   },
+   {
+    "titel": "Eiweiß",
+    "text": "Viel Eiweiß kann von den Nieren kommen. Nach Sport oder Fieber ist es manchmal kurz erhöht."
+   },
+   {
+    "titel": "Blut",
+    "text": "Gründe sind Entzündung, Steine oder Regelblutung. Bleibt es, muss der Arzt auch Krebs ausschließen."
+   },
+   {
+    "titel": "Zucker und Ketone",
+    "text": "Zucker im Urin spricht oft für Diabetes. Mit Gliflozinen (Diabetes-Tabletten) ist er normal. Ketone zeigen Fettabbau, zum Beispiel beim Fasten oder bei entgleistem Diabetes."
+   },
+   {
+    "titel": "pH-Wert",
+    "text": "Er zeigt, wie sauer der Urin ist. Normal sind etwa 5 bis 7, je nach Essen. SG zeigt, wie stark der Urin verdünnt ist."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er schaut den Urin unter dem Mikroskop an oder legt eine Kultur an. So findet er die Bakterien."
+   }
+  ],
+  "hilft": [
+   "Mittelstrahl nehmen: ersten Teil ins WC, dann in den Becher",
+   "Vorher den Intimbereich mit Wasser waschen",
+   "Den Urin möglichst frisch abgeben",
+   "Regelblutung und Medikamente nennen"
+  ],
+  "mythos": "Irrtum: Ein saurer Urin zeigt, dass der Körper übersäuert ist. Richtig: Der Wert schwankt normal mit dem Essen.",
+  "vorsicht": "Brennen beim Wasserlassen mit Fieber oder Flankenschmerz: am selben Tag zum Arzt. Sichtbares Blut im Urin immer abklären lassen. Ketone bei Diabetes mit Übelkeit, Erbrechen oder Bauchschmerz: sofort in die Notaufnahme. Mit Benommenheit oder tiefer Atmung: ruf 112. Schwangere sollten jede Blasenentzündung am selben Tag ärztlich zeigen.",
+  "beschwerden": [
+   "blasenentzuendung",
+   "nierenbeckenentzuendung",
+   "nierensteine",
+   "chronische-nierenkrankheit"
+  ],
+  "teil": "blase",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Urintests verstehen",
+    "url": "https://www.gesundheitsinformation.de/urintests-verstehen.html"
+   },
+   {
+    "titel": "gesundheit.gv.at: Harnwerte",
+    "url": "https://www.gesundheit.gv.at/labor/laborwerte/niere-harn/harnwerte.html"
+   },
+   {
+    "titel": "MSD Manual: Urinuntersuchung und Urinkultur",
+    "url": "https://www.msdmanuals.com/de/heim/nieren-und-harnwegserkrankungen/diagnose-von-erkrankungen-der-nieren-und-harnwege/urinuntersuchung-und-urinkultur"
+   }
+  ],
+  "skala": null,
+  "hoch": "Positiv heißt: Das Feld hat etwas gefunden. Am häufigsten ist es eine Blasenentzündung. Ein Plus mehr bedeutet, dass mehr davon da ist.",
+  "niedrig": "Negativ ist hier meist der normale Befund.",
+  "abk": [
+   "NIT",
+   "LEU",
+   "PRO",
+   "BLD",
+   "GLU",
+   "KET",
+   "pH",
+   "SG"
+  ]
+ }
+]

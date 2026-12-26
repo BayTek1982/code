@@ -1,0 +1,975 @@
+[
+ {
+  "id": "schwanger-anzeichen-test",
+  "gruppe": "schwanger",
+  "name": "Bin ich schwanger?",
+  "kurz": "Die Regel bleibt aus: Ein Test bringt meist schnell Klarheit.",
+  "text": "Das deutlichste erste Zeichen ist, dass deine Regel ausbleibt. Andere Zeichen sind unsicher und kommen auch ohne Schwangerschaft vor. Klarheit bringen ein Test und die Untersuchung in der Praxis.",
+  "punkte": [
+   {
+    "titel": "Mögliche Zeichen",
+    "text": "Übelkeit, spannende Brüste, Müdigkeit, häufiges Wasserlassen. Manche Frauen spüren am Anfang gar nichts."
+   },
+   {
+    "titel": "So wirkt der Test",
+    "text": "Er sucht im Urin nach dem Hormon hCG. Das bildet der Körper, wenn sich ein Ei eingenistet hat."
+   },
+   {
+    "titel": "Wann testen?",
+    "text": "Recht zuverlässig ist der Test, wenn die Regel ausgeblieben ist. Das ist etwa 2 Wochen nach dem Eisprung."
+   },
+   {
+    "titel": "Test negativ, Regel fehlt",
+    "text": "Vielleicht war es zu früh. Teste nach einigen Tagen noch einmal oder geh in die Praxis."
+   },
+   {
+    "titel": "Test positiv",
+    "text": "Mach einen Termin in der Frauenarztpraxis. Ein Ultraschall zeigt, ob das Ei in der Gebärmutter sitzt."
+   },
+   {
+    "titel": "So wird gezählt",
+    "text": "Die Wochen zählen ab dem ersten Tag deiner letzten Regel. Die Befruchtung ist etwa 2 Wochen später."
+   }
+  ],
+  "hilft": [
+   "Nimm für den Test am besten den ersten Urin am Morgen.",
+   "Lies die Anleitung und halte die Wartezeit ein.",
+   "Schreib auf, wann deine letzte Regel begann.",
+   "Trink ab jetzt keinen Alkohol und rauche nicht.",
+   "Frag früh nach einer Hebamme, freie Plätze sind oft knapp."
+  ],
+  "mythos": "Irrtum: Wer jeden Morgen Übelkeit hat, ist sicher schwanger. Richtig: Übelkeit hat viele Ursachen. Nur Test und Untersuchung geben Klarheit.",
+  "vorsicht": "Geh mit positivem Test in den nächsten Tagen in die Praxis. Schmerzen im Unterbauch, mit oder ohne Blutung: sofort in die Klinik. Es kann eine Eileiterschwangerschaft sein. Kommt der Schmerz plötzlich und stark, tut die Schulter weh oder wird dir schwindlig, ruf 112. Das gilt auch bei Ohnmacht oder sehr starker Blutung. Bist du ungewollt schwanger oder in Not, hilft das Hilfetelefon Schwangere in Not: 0800 40 40 020, kostenlos und anonym, rund um die Uhr.",
+  "beschwerden": [
+   "eileiterschwangerschaft",
+   "uebelkeit"
+  ],
+  "teil": "gebaermutter",
+  "quellen": [
+   {
+    "titel": "Barmer: Schwangerschaftstest",
+    "url": "https://www.barmer.de/gesundheit-verstehen/familie/schwangerschaft/kinderwunsch/schwangerschaftstest-1057218"
+   },
+   {
+    "titel": "KKH: Schwangerschaftstest",
+    "url": "https://www.kkh.de/blog/frauengesundheit/schwangerschaftstest"
+   },
+   {
+    "titel": "gesund.bund.de: Unterstützung und Hilfe in der Schwangerschaft",
+    "url": "https://gesund.bund.de/wege-im-gesundheitswesen/schwangerschaft-und-geburt/schwangerschaft/unterstuetzung-und-hilfe"
+   }
+  ]
+ },
+ {
+  "id": "schwanger-untersuchungen",
+  "gruppe": "schwanger",
+  "name": "Untersuchungen und Mutterpass",
+  "kurz": "Erst alle 4 Wochen, ab der 32. Woche alle 2 Wochen.",
+  "text": "In der Schwangerschaft hast du feste Termine zur Vorsorge. Die Krankenkasse zahlt sie. Du entscheidest selbst, welche Untersuchungen du möchtest.",
+  "punkte": [
+   {
+    "titel": "Wie oft?",
+    "text": "Am Anfang meist alle 4 Wochen. Ab der 32. Woche alle 2 Wochen."
+   },
+   {
+    "titel": "Wer macht das?",
+    "text": "Ärztin, Arzt oder Hebamme. Bei normalem Verlauf kann die Hebamme fast alles übernehmen. Den Ultraschall macht immer die Praxis."
+   },
+   {
+    "titel": "Was wird geprüft?",
+    "text": "Blutdruck, Gewicht, Urin und Blut. Dazu Größe der Gebärmutter und Herztöne des Babys."
+   },
+   {
+    "titel": "3 Ultraschalle",
+    "text": "Die Kasse zahlt 3 Termine: um die 10., 20. und 30. Woche. Beim zweiten kannst du eine genauere Untersuchung der Organe wählen."
+   },
+   {
+    "titel": "Mutterpass",
+    "text": "Hier stehen alle Ergebnisse. Trag ihn immer bei dir. Im Notfall hilft er sehr."
+   },
+   {
+    "titel": "Zuckertest",
+    "text": "Zwischen der 24. und 28. Woche wird ein Test auf Schwangerschaftsdiabetes angeboten."
+   },
+   {
+    "titel": "Tests zum Erbgut",
+    "text": "Bluttests und andere Tests können nach bestimmten Störungen suchen. Sie sind freiwillig. Lass dich vorher in Ruhe beraten."
+   }
+  ],
+  "hilft": [
+   "Schreib deine Fragen vor dem Termin auf.",
+   "Nimm Mutterpass und Liste deiner Medikamente mit.",
+   "Nimm eine vertraute Person mit, wenn du möchtest.",
+   "Such dir früh eine Hebamme, auch für die Zeit nach der Geburt.",
+   "Frag bei selbst bezahlten Extras nach dem Nutzen."
+  ],
+  "mythos": "Irrtum: Mehr Ultraschall macht die Schwangerschaft sicherer. Richtig: Bei normalem Verlauf reichen die vorgesehenen Termine. Mehr gibt es, wenn es einen Grund dafür gibt.",
+  "vorsicht": "Warte bei Beschwerden nicht auf den nächsten Termin. Bei Blutung, starken Schmerzen, abgehendem Fruchtwasser oder deutlich weniger Kindsbewegungen fahr sofort in die Klinik. Das gilt auch bei starkem Kopfweh, Flimmern vor den Augen oder plötzlich dickem Gesicht. Bei Lebensgefahr ruf 112.",
+  "beschwerden": [],
+  "teil": "gebaermutter",
+  "quellen": [
+   {
+    "titel": "gesund.bund.de: Schwangerschaftsvorsorge",
+    "url": "https://gesund.bund.de/wege-im-gesundheitswesen/schwangerschaft-und-geburt/schwangerschaft/schwangerschaftsvorsorge"
+   },
+   {
+    "titel": "Gemeinsamer Bundesausschuss: Mutterschafts-Richtlinie, Stand August 2026",
+    "url": "https://www.g-ba.de/downloads/62-492-4201/Mu-RL_2026-07-16_iK-2026-08-25.pdf"
+   },
+   {
+    "titel": "gesundheitsinformation.de: Schwangerschaft",
+    "url": "https://www.gesundheitsinformation.de/schwangerschaft.html"
+   }
+  ]
+ },
+ {
+  "id": "schwanger-essen",
+  "gruppe": "schwanger",
+  "name": "Essen: was gut ist und was du meidest",
+  "kurz": "Rohes von Tieren meiden, Gemüse gut waschen.",
+  "text": "Du musst nicht für zwei essen. Wichtig sind gutes, buntes Essen und saubere Küche. Zwei Erreger sind in dieser Zeit besonders wichtig: Listerien und Toxoplasmen.",
+  "punkte": [
+   {
+    "titel": "Listerien",
+    "text": "Das sind Bakterien. Sie können zu einer Fehlgeburt oder schweren Krankheit beim Baby führen. Sie wachsen auch im Kühlschrank."
+   },
+   {
+    "titel": "Toxoplasmen",
+    "text": "Das sind winzige Parasiten. Sie stecken in rohem Fleisch, in Erde und im Kot von Katzen. Gefährlich ist vor allem die erste Ansteckung in der Schwangerschaft."
+   },
+   {
+    "titel": "Das lieber nicht",
+    "text": "Rohes Fleisch, Mett, Tatar, Salami und roher Schinken. Räucherfisch, Graved Lachs und Sushi mit rohem Fisch. Rohmilch und Käse aus Rohmilch. Auch Schimmelkäse, Käse mit rötlicher, schmieriger Rinde wie Limburger und Harzer. Rohe Eier."
+   },
+   {
+    "titel": "Das geht",
+    "text": "Durchgegartes Fleisch, Fisch und Ei. Pasteurisierte Milch und die meisten Produkte daraus. Pasteurisiert heißt: kurz erhitzt. Schneide die Rinde vom Käse ab. Iss Thunfisch nur selten, er kann Quecksilber enthalten."
+   },
+   {
+    "titel": "Fertige Salate",
+    "text": "Geschnittenen Salat aus der Tüte und Salat von der Theke besser meiden. Frisch gewaschen und selbst gemacht ist sicherer."
+   },
+   {
+    "titel": "Koffein und Leber",
+    "text": "Trink Kaffee und schwarzen Tee nur in kleinen Mengen, Energydrinks gar nicht. Leber lieber meiden, vor allem am Anfang."
+   },
+   {
+    "titel": "Katze und Garten",
+    "text": "Du kannst deine Katze behalten. Das Katzenklo macht besser jemand anders. Trag im Garten Handschuhe."
+   }
+  ],
+  "hilft": [
+   "Wasch dir vor dem Kochen und Essen die Hände.",
+   "Wasch Obst, Gemüse und Kräuter gründlich.",
+   "Erhitze Fleisch, Fisch und Reste ganz durch.",
+   "Halte rohes Fleisch getrennt von anderem Essen.",
+   "Iss gekühlte Lebensmittel schnell auf."
+  ],
+  "mythos": "Irrtum: Du musst jetzt für zwei essen. Richtig: Dein Bedarf an Energie steigt nur wenig. Wichtiger ist, was du isst.",
+  "vorsicht": "Hast du Fieber oder grippeartige Beschwerden, geh am selben Tag zum Arzt. Das gilt besonders, wenn du etwas Riskantes gegessen hast. Der Arzt kann dein Blut testen und bei Listerien Antibiotika geben. Auch eine Ansteckung mit Toxoplasmen lässt sich im Blut prüfen und behandeln. Bei steifem Nacken mit Benommenheit oder Krampf ruf 112.",
+  "beschwerden": [
+   "lebensmittelvergiftung"
+  ],
+  "teil": "magen",
+  "quellen": [
+   {
+    "titel": "Bundesinstitut für Risikobewertung: Schutz vor Listerien",
+    "url": "https://www.BFR.bund.de/cm/350/verbrauchertipps-schutz-vor-lebensmittelinfektionen-mit-listerien.pdf"
+   },
+   {
+    "titel": "Bundesinstitut für Risikobewertung: Schutz vor Toxoplasmose",
+    "url": "https://www.bfr.bund.de/cm/350/verbrauchertipps_schutz_vor_toxoplasmose.pdf"
+   },
+   {
+    "titel": "TK: Sicher und gesund essen in der Schwangerschaft",
+    "url": "https://www.tk.de/techniker/gesundheit-foerdern/schwangerschaft-und-geburt/gesundheitswissen/sicher-und-gesund-essen-in-der-schwangerschaft-2131818"
+   }
+  ]
+ },
+ {
+  "id": "schwanger-folsaeure-jod",
+  "gruppe": "schwanger",
+  "name": "Folsäure und Jod",
+  "kurz": "Zwei Nährstoffe, die fast alle Schwangeren zusätzlich brauchen.",
+  "text": "Die meisten Vitamine bekommst du über das Essen. Bei Folsäure und Jod reicht das oft nicht. Darum werden sie in der Schwangerschaft zusätzlich empfohlen.",
+  "punkte": [
+   {
+    "titel": "Folsäure",
+    "text": "Das ist ein B-Vitamin. Es senkt das Risiko für einen offenen Rücken beim Baby. Dabei schließt sich die Wirbelsäule nicht richtig."
+   },
+   {
+    "titel": "Wann Folsäure?",
+    "text": "Am besten schon ab dem Kinderwunsch, mindestens 4 Wochen vorher. Dann bis zum Ende der 12. Woche."
+   },
+   {
+    "titel": "Schon schwanger?",
+    "text": "Dann fang gleich an und frag nach der passenden Menge."
+   },
+   {
+    "titel": "Jod",
+    "text": "Die Schilddrüse braucht Jod für ihre Hormone. Das Baby braucht sie für sein Gehirn. Jod wird für die ganze Schwangerschaft empfohlen."
+   },
+   {
+    "titel": "Schilddrüse krank?",
+    "text": "Sprich vor Jod-Tabletten immer mit der Praxis."
+   },
+   {
+    "titel": "Eisen",
+    "text": "Nimm Eisen nur, wenn ein Mangel gemessen wurde."
+   }
+  ],
+  "hilft": [
+   "Frag in Praxis oder Apotheke nach der passenden Menge.",
+   "Nimm nicht mehrere Mischpräparate gleichzeitig.",
+   "Iss grünes Gemüse, Hülsenfrüchte und Vollkorn.",
+   "Koche mit Jodsalz, aber salze sparsam.",
+   "Isst du vegan, lass dich zu Vitamin B12 beraten."
+  ],
+  "mythos": "Irrtum: Je mehr Vitamine, desto besser für das Baby. Richtig: Zu viel kann schaden, zum Beispiel bei Vitamin A. Nimm nur, was du brauchst.",
+  "vorsicht": "Sprich in der Praxis über Folsäure und Jod, wenn du schwanger werden willst oder es gerade bist. Geh vorher hin, wenn du eine Schilddrüsenkrankheit oder Epilepsie hast oder schon ein Kind mit offenem Rücken. Der Arzt kann Blutwerte prüfen und die Menge anpassen. Setz verordnete Mittel nicht selbst ab. Bei Atemnot oder Schwellung im Gesicht nach einer Tablette ruf 112.",
+  "beschwerden": [
+   "eisenmangel",
+   "schilddruesenunterfunktion",
+   "schilddruesenueberfunktion"
+  ],
+  "teil": "schilddruese",
+  "quellen": [
+   {
+    "titel": "Verbraucherzentrale: Welche Nahrungsergänzungen brauchen Schwangere?",
+    "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/nahrungsergaenzungsmittel/jod-folsaeure-eisen-welche-nahrungsergaenzungen-brauchen-schwangere-13324"
+   },
+   {
+    "titel": "Netzwerk Gesund ins Leben: Ernährung in der Schwangerschaft",
+    "url": "https://www.gesund-ins-leben.de/fileadmin/resources/import/pdf/vortrag_he_schwangerschaft_2020.pdf"
+   },
+   {
+    "titel": "Bundesinstitut für Risikobewertung: Schwangere schützen",
+    "url": "https://www.bfr.bund.de/ueber-uns/risikobewertung-durch-das-bfr/schwangere/"
+   }
+  ]
+ },
+ {
+  "id": "schwanger-alkohol-rauchen",
+  "gruppe": "schwanger",
+  "name": "Kein Alkohol, kein Rauchen",
+  "kurz": "Keine Menge ist nachweislich sicher. Aufhören lohnt sich immer.",
+  "text": "Was du trinkst und rauchst, kommt beim Baby an. Für Alkohol gibt es keine sichere Menge und keine sichere Zeit. Hast du getrunken oder geraucht, bevor du es wusstest, mach dir keine Vorwürfe. Ab jetzt zählt jeder Tag.",
+  "punkte": [
+   {
+    "titel": "Alkohol",
+    "text": "Er geht über den Mutterkuchen direkt zum Baby. Er kann Gehirn und Organe für immer schädigen."
+   },
+   {
+    "titel": "FASD",
+    "text": "So heißen die Schäden durch Alkohol vor der Geburt. Sie bleiben ein Leben lang, sind aber vermeidbar."
+   },
+   {
+    "titel": "Rauchen",
+    "text": "Das Baby bekommt weniger Sauerstoff. Das Risiko für Frühgeburt, wenig Gewicht und plötzlichen Kindstod steigt."
+   },
+   {
+    "titel": "Rauch von anderen",
+    "text": "Auch er schadet. Bitte alle, draußen zu rauchen."
+   },
+   {
+    "titel": "E-Zigarette und Shisha",
+    "text": "Auch sie sind keine sichere Wahl. Nikotin schadet dem Baby ebenfalls."
+   },
+   {
+    "titel": "Cannabis und andere Drogen",
+    "text": "Auch darauf solltest du ganz verzichten. Bei Abhängigkeit hol dir Hilfe und mach keinen Entzug allein."
+   }
+  ],
+  "hilft": [
+   "Sag Freunden und Familie, dass du nichts trinkst.",
+   "Hör ganz mit dem Rauchen auf, auch spät lohnt es sich.",
+   "Nutze die Rauchfrei-Beratung auf rauchfrei-info.de.",
+   "Schau bei „alkoholfrei“ aufs Etikett, oft ist ein kleiner Rest drin.",
+   "Bitte deinen Partner, mitzumachen."
+  ],
+  "mythos": "Irrtum: Ein Glas Sekt schadet nicht. Richtig: Niemand kann eine sichere Menge nennen. Darum gilt: gar kein Alkohol.",
+  "vorsicht": "Sprich in der Praxis offen darüber, wenn dir das Aufhören schwerfällt. Dort gibt es Beratung und Begleitung, ohne Vorwürfe. Trinkst du täglich viel, hör nicht plötzlich allein auf und geh am selben Tag zum Arzt. Bei Krampf oder Verwirrtheit ruf 112.",
+  "beschwerden": [
+   "alkoholabhaengigkeit"
+  ],
+  "teil": "leber",
+  "quellen": [
+   {
+    "titel": "BIÖG: Kein Alkohol in der Schwangerschaft",
+    "url": "https://bioeg.de/fileadmin/user_upload/PDF/pressemitteilungen/2021/21_09_02_Gem_PM_Bundesdrogenbeauftragte_BZgA_Kein-Alkohol-in-der-Schwangerschaft.pdf"
+   },
+   {
+    "titel": "aponet.de: Warum alkoholfrei riskant sein kann",
+    "url": "https://www.aponet.de/artikel/schwangerschaft-warum-alkoholfrei-riskant-sein-kann-33801"
+   },
+   {
+    "titel": "AOK: Rauchen in der Schwangerschaft",
+    "url": "https://www.aok.de/pk/magazin/familie/schwangerschaft/rauchen-in-der-schwangerschaft/"
+   }
+  ]
+ },
+ {
+  "id": "schwanger-medikamente",
+  "gruppe": "schwanger",
+  "name": "Medikamente in der Schwangerschaft",
+  "kurz": "Nichts auf eigene Faust nehmen und nichts selbst absetzen.",
+  "text": "Viele Medikamente sind auch in der Schwangerschaft möglich. Manche schaden aber dem Baby. Frag darum vor jeder Einnahme, auch bei Mitteln ohne Rezept und bei Pflanzlichem.",
+  "punkte": [
+   {
+    "titel": "Embryotox",
+    "text": "Das ist eine unabhängige Stelle der Charité in Berlin. Auf embryotox.de findest du geprüfte Infos zu vielen Mitteln."
+   },
+   {
+    "titel": "Dauermedikamente",
+    "text": "Setz sie nie selbst ab. Eine unbehandelte Krankheit kann dem Baby mehr schaden. Geh rasch in die Praxis und lass den Plan prüfen."
+   },
+   {
+    "titel": "Schmerzen und Fieber",
+    "text": "Paracetamol gilt als Mittel der ersten Wahl. Nimm es nur, wenn nötig, und so kurz wie möglich."
+   },
+   {
+    "titel": "Ibuprofen",
+    "text": "Ab der 20. Woche nur nach Rücksprache mit dem Arzt. Ab der 28. Woche gar nicht mehr. Es kann Herz und Nieren des Babys schaden. Das gilt auch für Gele."
+   },
+   {
+    "titel": "Acetylsalicylsäure",
+    "text": "Nimm sie nicht als Schmerzmittel. Manchmal verordnet der Arzt sie gezielt zur Vorbeugung. Dann nimm sie genau nach Plan."
+   },
+   {
+    "titel": "Pflanzlich heißt nicht harmlos",
+    "text": "Auch Kräuter und Öle können wirken. Frag in der Apotheke nach."
+   }
+  ],
+  "hilft": [
+   "Sag in Praxis und Apotheke immer, dass du schwanger bist.",
+   "Mach eine Liste aller Mittel, die du nimmst.",
+   "Schau auf embryotox.de nach.",
+   "Probier bei leichten Beschwerden erst Ruhe, Wärme oder Trinken.",
+   "Sprich schon beim Kinderwunsch über deine Medikamente."
+  ],
+  "mythos": "Irrtum: In der Schwangerschaft darf man gar keine Medikamente nehmen. Richtig: Manche sind gut geprüft und wichtig. Der Arzt wählt sie mit dir aus.",
+  "vorsicht": "Hast du ein Mittel genommen und dann erst von der Schwangerschaft erfahren, ruf in der Praxis an. Meist gibt es keinen Grund zur Panik. Der Arzt kann das Mittel prüfen, wechseln oder einen genaueren Ultraschall veranlassen. Bei Fieber geh am selben Tag zum Arzt. Bei Atemnot oder Schwellung im Gesicht nach einem Mittel ruf 112.",
+  "beschwerden": [],
+  "teil": "",
+  "quellen": [
+   {
+    "titel": "Bundesgesundheitsministerium: Projekt Embryotox der Charité",
+    "url": "https://www.bundesgesundheitsministerium.de/ministerium/ressortforschung/handlungsfelder/gesundheitsversorgung/update-embryotox"
+   },
+   {
+    "titel": "aponet.de: Schmerzmittel in der Schwangerschaft",
+    "url": "https://www.aponet.de/artikel/schmerzmittel-in-der-schwangerschaft-1-30183"
+   },
+   {
+    "titel": "Apotheken Umschau: Schmerz, lass nach",
+    "url": "https://www.apotheken-umschau.de/print/el/el25-12/schmerz-lass-nach-1435225.html"
+   }
+  ]
+ },
+ {
+  "id": "schwanger-uebelkeit",
+  "gruppe": "schwanger",
+  "name": "Übelkeit und Erbrechen",
+  "kurz": "Unangenehm, aber oft normal. Meist wird es nach der 12. Woche besser.",
+  "text": "Vielen Schwangeren ist in den ersten Monaten übel, nicht nur morgens. Dahinter stecken wohl vor allem Hormone. Meist wird es nach etwa 3 Monaten besser, bei fast allen bis zur Mitte der Schwangerschaft.",
+  "punkte": [
+   {
+    "titel": "Was normal ist",
+    "text": "Dir ist übel, du erbrichst manchmal, kannst aber trinken und etwas essen. Das schadet dem Baby in der Regel nicht."
+   },
+   {
+    "titel": "Häufige Auslöser",
+    "text": "Starke Gerüche, leerer Magen, fettes Essen und Müdigkeit."
+   },
+   {
+    "titel": "Ingwer und Druckpunkt",
+    "text": "Beides hilft manchen Frauen etwas. Die Belege sind nicht sehr stark. Frag bei Ingwer vorher nach."
+   },
+   {
+    "titel": "Starkes Erbrechen",
+    "text": "Manche Frauen behalten nichts bei sich und nehmen ab. Der Fachname ist Hyperemesis. Das muss behandelt werden."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er prüft Urin, Blut und Gewicht. Es gibt geprüfte Mittel gegen Übelkeit. Bei starkem Erbrechen helfen Infusionen in der Klinik."
+   }
+  ],
+  "hilft": [
+   "Iss oft kleine Portionen statt großer Mahlzeiten.",
+   "Knabber vor dem Aufstehen etwas Trockenes, etwa Zwieback.",
+   "Trink in kleinen Schlucken über den Tag verteilt.",
+   "Meide Gerüche, die dir auf den Magen schlagen.",
+   "Lüfte und geh an die frische Luft.",
+   "Ruh dich öfter aus."
+  ],
+  "mythos": "Irrtum: Ohne Übelkeit stimmt etwas nicht. Richtig: Viele gesunde Schwangere haben keine Übelkeit.",
+  "vorsicht": "Geh am selben Tag zum Arzt, wenn du nichts bei dir behältst, kaum noch Wasser lässt, abnimmst oder dir schwindlig wird. Das gilt auch bei Fieber, Bauchschmerzen oder Blut im Erbrochenen. Beginnt die Übelkeit erst nach der 20. Woche neu, lass den Blutdruck prüfen. Bei Bewusstlosigkeit oder Verwirrtheit ruf 112.",
+  "beschwerden": [
+   "uebelkeit"
+  ],
+  "teil": "magen",
+  "quellen": [
+   {
+    "titel": "MSD Manual: Übelkeit und Erbrechen in der Frühschwangerschaft",
+    "url": "https://www.msdmanuals.com/de/heim/gesundheitsprobleme-von-frauen/symptome-während-der-schwangerschaft/übelkeit-und-erbrechen-in-der-frühschwangerschaft"
+   },
+   {
+    "titel": "MSD Manual: Hyperemesis gravidarum",
+    "url": "https://www.msdmanuals.com/de/heim/gesundheitsprobleme-von-frauen/erkrankungen-in-der-frühen-schwangerschaft/hyperemesis-gravidarum"
+   },
+   {
+    "titel": "TK: Übelkeit und Erbrechen in der Schwangerschaft",
+    "url": "https://www.tk.de/techniker/gesundheit-foerdern/schwangerschaft-und-geburt/schwangerschaft-uebelkeit-erbrechen-2009396?tkcm=ab"
+   }
+  ]
+ },
+ {
+  "id": "schwanger-ruecken-wasser",
+  "gruppe": "schwanger",
+  "name": "Rückenschmerzen und Wasser in den Beinen",
+  "kurz": "Bewegung hilft oft. Plötzliche Schwellung ist ein Warnzeichen.",
+  "text": "Der Bauch wächst, der Schwerpunkt wandert nach vorn. Bänder werden weicher. Darum tut vielen der Rücken oder das Becken weh. Auch geschwollene Füße am Abend sind häufig.",
+  "punkte": [
+   {
+    "titel": "Rücken und Becken",
+    "text": "Die Muskeln müssen mehr halten. Schmerzen im Kreuz, am Schambein oder seitlich am Becken sind typisch."
+   },
+   {
+    "titel": "Wasser im Gewebe",
+    "text": "Dein Körper hat jetzt mehr Flüssigkeit und Blut. Es staut sich in den Beinen, vor allem bei Hitze und langem Stehen."
+   },
+   {
+    "titel": "Was meist harmlos ist",
+    "text": "Beide Beine sind gleich dick, und morgens ist es besser."
+   },
+   {
+    "titel": "Was nicht harmlos ist",
+    "text": "Ein Bein ist dicker, schmerzt oder ist rot oder bläulich. Dann kann eine Ader verstopft sein. Das heißt Thrombose."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er prüft Blutdruck, Urin und die Adern. Er kann Krankengymnastik und Kompressionsstrümpfe verordnen. Das sind enge Strümpfe, die den Rückfluss unterstützen."
+   }
+  ],
+  "hilft": [
+   "Beweg dich täglich, zum Beispiel mit Gehen oder Schwimmen.",
+   "Leg die Beine mehrmals am Tag hoch.",
+   "Schlaf auf der Seite mit einem Kissen zwischen den Knien.",
+   "Geh beim Heben in die Knie und halte Lasten nah am Körper.",
+   "Nimm eine warme, nicht heiße Dusche.",
+   "Trag flache, bequeme Schuhe."
+  ],
+  "mythos": "Irrtum: Gegen Wasser in den Beinen soll man weniger trinken oder salzarm essen. Richtig: Trink normal weiter. Entwässern ohne ärztlichen Rat kann schaden.",
+  "vorsicht": "Ein einseitig dickes, schmerzhaftes Bein: am selben Tag zum Arzt. Plötzlich dicke Hände oder ein dickes Gesicht, dazu Kopfweh oder Flimmern: sofort in die Klinik. Rückenschmerz mit Fieber oder Brennen beim Wasserlassen: am selben Tag zum Arzt. Kommen Rückenschmerzen regelmäßig in Wellen, können es Wehen sein: ruf Hebamme oder Klinik an. Bei Atemnot, Brustschmerz oder Taubheit im Schritt mit Lähmung ruf 112.",
+  "beschwerden": [
+   "beckenschmerz-schwangerschaft",
+   "kreuzschmerzen",
+   "isg-schmerz",
+   "beinvenenthrombose"
+  ],
+  "teil": "lws",
+  "quellen": [
+   {
+    "titel": "Apotheken Umschau: Wassereinlagerungen in der Schwangerschaft",
+    "url": "https://www.apotheken-umschau.de/familie/schwangerschaft/beschwerden/wassereinlagerungen-in-der-schwangerschaft-795263.html"
+   },
+   {
+    "titel": "Apotheken Umschau: Geschwollene Füße in der Schwangerschaft",
+    "url": "https://www.apotheken-umschau.de/familie/schwangerschaft/beschwerden/geschwollene-fuesse-in-der-schwangerschaft-796159.html"
+   },
+   {
+    "titel": "Landeszentrum Gesundheit NRW: Bewegung für Schwangere",
+    "url": "https://www.lzg.nrw.de/_media/pdf/ges_foerd/bewegungsfoerderung/faktenblaetter/schwangere_faktenblatt_lzg-nrw.pdf"
+   }
+  ]
+ },
+ {
+  "id": "schwanger-sport-alltag",
+  "gruppe": "schwanger",
+  "name": "Sport und Alltag",
+  "kurz": "Bewegung tut dir und dem Baby meist gut.",
+  "text": "Bei einer normalen Schwangerschaft darfst und sollst du dich bewegen. Als Richtwert gelten etwa 150 Minuten pro Woche, verteilt auf mehrere Tage. Frag vorher nach, wenn du Beschwerden oder eine Krankheit hast.",
+  "punkte": [
+   {
+    "titel": "Gut geeignet",
+    "text": "Zügiges Gehen, Schwimmen, Radfahren, Gymnastik, Yoga für Schwangere und leichtes Krafttraining."
+   },
+   {
+    "titel": "Das richtige Tempo",
+    "text": "Du kannst dabei noch reden. Dann passt die Anstrengung."
+   },
+   {
+    "titel": "Lieber nicht",
+    "text": "Sport mit Sturzgefahr, Stößen gegen den Bauch oder Tauchen mit Flasche."
+   },
+   {
+    "titel": "Beckenboden",
+    "text": "Diese Muskeln tragen Blase und Gebärmutter. Leichtes Training kann ungewolltem Urinverlust vorbeugen."
+   },
+   {
+    "titel": "Im Auto",
+    "text": "Der Gurt gehört unter den Bauch und zwischen die Brüste. Mach auf langen Fahrten Pausen und geh ein paar Schritte."
+   },
+   {
+    "titel": "Arbeit",
+    "text": "Sag früh im Betrieb Bescheid. Dann gilt der Mutterschutz, und dein Platz muss geprüft werden."
+   },
+   {
+    "titel": "Sex",
+    "text": "Bei normalem Verlauf ist er erlaubt und schadet dem Baby nicht."
+   }
+  ],
+  "hilft": [
+   "Fang mit 10 bis 15 Minuten zügigem Gehen am Tag an, wenn du bisher wenig Sport machst.",
+   "Trink beim Sport genug.",
+   "Meide große Hitze.",
+   "Mach Pausen, wenn du müde bist.",
+   "Lieg im letzten Drittel nicht lange flach auf dem Rücken."
+  ],
+  "mythos": "Irrtum: Schwangere sollen sich schonen und viel liegen. Richtig: Bei normalem Verlauf ist Bewegung gut. Strenge Bettruhe hilft selten.",
+  "vorsicht": "Hör auf und ruf in der Praxis an, wenn du blutest oder Fruchtwasser verlierst. Das gilt auch bei Bauchschmerzen, regelmäßigen Wehen oder Schwindel. Nach einem Sturz auf den Bauch oder einem Unfall geh sofort in die Klinik. Bei Brustschmerz, Atemnot in Ruhe oder Bewusstlosigkeit ruf 112. Der Arzt kann klären, was für dich passt.",
+  "beschwerden": [
+   "blasenschwaeche"
+  ],
+  "teil": "beckenboden",
+  "quellen": [
+   {
+    "titel": "Landeszentrum Gesundheit NRW: Bewegung für Schwangere",
+    "url": "https://www.lzg.nrw.de/_media/pdf/ges_foerd/bewegungsfoerderung/faktenblaetter/schwangere_faktenblatt_lzg-nrw.pdf"
+   },
+   {
+    "titel": "AOK: Sport in der Schwangerschaft",
+    "url": "https://www.aok.de/pk/magazin/familie/schwangerschaft/sport-in-der-schwangerschaft-was-ist-erlaubt/"
+   },
+   {
+    "titel": "Apotheken Umschau: Sport in der Schwangerschaft",
+    "url": "https://www.apotheken-umschau.de/familie/schwangerschaft/sport-in-der-schwangerschaft-das-sollten-sie-beachten-1181197.html"
+   }
+  ]
+ },
+ {
+  "id": "schwangerschaftsdiabetes",
+  "gruppe": "schwanger",
+  "name": "Schwangerschaftsdiabetes",
+  "kurz": "Zu viel Zucker im Blut, oft ohne Beschwerden, gut behandelbar.",
+  "text": "In der Schwangerschaft wirkt das Hormon Insulin schwächer. Bei manchen steigt dadurch der Blutzucker zu stark. Meist merkst du davon nichts. Darum gibt es einen Test.",
+  "punkte": [
+   {
+    "titel": "Der Test",
+    "text": "Er wird zwischen der 24. und 28. Woche angeboten. Du trinkst Zuckerwasser, danach wird Blut abgenommen."
+   },
+   {
+    "titel": "Wenn der Wert hoch ist",
+    "text": "Dann folgt ein zweiter, genauerer Test. Dafür kommst du nüchtern."
+   },
+   {
+    "titel": "Wer eher betroffen ist",
+    "text": "Frauen mit starkem Übergewicht, Diabetes in der Familie oder Schwangerschaftsdiabetes in einer früheren Schwangerschaft."
+   },
+   {
+    "titel": "Folgen ohne Behandlung",
+    "text": "Das Baby kann sehr groß werden. Das macht die Geburt schwerer. Auch Präeklampsie ist etwas häufiger."
+   },
+   {
+    "titel": "Behandlung",
+    "text": "Meist reichen anderes Essen und mehr Bewegung. Nur wenige Frauen brauchen Insulin. Du lernst, deinen Zucker selbst zu messen."
+   },
+   {
+    "titel": "Nach der Geburt",
+    "text": "Meist sind die Werte wieder normal. Dein Risiko für Typ-2-Diabetes bleibt aber höher. Lass deinen Zucker nach der Geburt und später erneut prüfen."
+   }
+  ],
+  "hilft": [
+   "Trink Wasser statt Saft und Limo.",
+   "Iss Vollkorn, Gemüse und Hülsenfrüchte.",
+   "Verteile das Essen auf mehrere kleine Mahlzeiten.",
+   "Geh nach dem Essen eine Runde spazieren.",
+   "Schreib deine Messwerte auf.",
+   "Mach keine strenge Diät."
+  ],
+  "mythos": "Irrtum: Schuld ist, wer zu viel Süßes isst. Richtig: Hormone und Veranlagung spielen eine große Rolle. Du bist nicht schuld.",
+  "vorsicht": "Geh zum Test, auch wenn es dir gut geht. Hast du schon die Diagnose, ruf in der Praxis an, wenn deine Werte mehrmals zu hoch oder zu niedrig sind. Starker Durst, viel Wasserlassen und Schwäche: am selben Tag zum Arzt. Bei Bewusstlosigkeit ruf 112.",
+  "beschwerden": [
+   "diabetes-typ-2"
+  ],
+  "teil": "pankreas",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Schwangerschaftsdiabetes",
+    "url": "https://www.gesundheitsinformation.de/schwangerschaftsdiabetes.html"
+   },
+   {
+    "titel": "gesundheitsinformation.de: Wie wird Schwangerschaftsdiabetes festgestellt?",
+    "url": "https://www.gesundheitsinformation.de/wie-wird-schwangerschaftsdiabetes-festgestellt.html"
+   },
+   {
+    "titel": "Gemeinsamer Bundesausschuss: Mutterschafts-Richtlinie, Stand August 2026",
+    "url": "https://www.g-ba.de/downloads/62-492-4201/Mu-RL_2026-07-16_iK-2026-08-25.pdf"
+   }
+  ]
+ },
+ {
+  "id": "schwanger-praeeklampsie",
+  "gruppe": "schwanger",
+  "name": "Bluthochdruck und Präeklampsie",
+  "kurz": "Hoher Blutdruck nach der 20. Woche kann gefährlich werden. Kenn die Warnzeichen.",
+  "text": "Bei einer Präeklampsie steigt der Blutdruck, und Organe wie die Nieren leiden. Oft findet man Eiweiß im Urin. Früher sagte man Schwangerschaftsvergiftung. Mit Gift hat es nichts zu tun.",
+  "punkte": [
+   {
+    "titel": "Wann sie auftritt",
+    "text": "Meist nach der 20. Woche. Sie kann auch noch in den Tagen und Wochen nach der Geburt kommen."
+   },
+   {
+    "titel": "Zu hoher Wert",
+    "text": "Ab 140 zu 90 gilt der Blutdruck als zu hoch. Ein Teil der Frauen spürt davon nichts."
+   },
+   {
+    "titel": "Warnzeichen",
+    "text": "Starke Kopfschmerzen, Flimmern vor den Augen, Schmerzen im rechten Oberbauch, plötzlich dicke Hände oder dickes Gesicht. Auch neue Übelkeit gehört dazu."
+   },
+   {
+    "titel": "Wer eher betroffen ist",
+    "text": "Frauen in der ersten Schwangerschaft, mit Zwillingen, mit Bluthochdruck, Diabetes oder Nierenkrankheit. Auch wer es schon einmal hatte."
+   },
+   {
+    "titel": "Vorbeugen",
+    "text": "Bei hohem Risiko kann der Arzt früh ein Mittel verordnen. Das muss vor der 16. Woche beginnen. Nimm es nie ohne ärztlichen Rat."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er kontrolliert Blutdruck, Urin, Blut und das Baby. In der Klinik gibt es Mittel gegen hohen Druck und Krämpfe. Erst die Geburt beendet die Krankheit. Darum wird sie manchmal früher eingeleitet."
+   }
+  ],
+  "hilft": [
+   "Geh zu allen Vorsorgeterminen.",
+   "Sprich dein Risiko schon am Anfang an.",
+   "Miss den Blutdruck zu Hause, wenn dir das geraten wurde.",
+   "Schreib die Werte in dein Heft.",
+   "Achte auch nach der Geburt auf die Warnzeichen."
+  ],
+  "mythos": "Irrtum: Man spürt immer, wenn der Blutdruck zu hoch ist. Richtig: Oft merkt man nichts. Darum ist das Messen so wichtig.",
+  "vorsicht": "Bei einem der Warnzeichen fahr sofort in die Klinik, auch nachts. Ab 160 zu 110 gilt das auch ohne Beschwerden. Bei Krampfanfall, Atemnot, Verwirrtheit oder Schlaganfall-Zeichen ruf 112. Bei Werten ab 140 zu 90 ohne Beschwerden ruf am selben Tag in der Praxis an.",
+  "beschwerden": [
+   "bluthochdruck"
+  ],
+  "teil": "nieren",
+  "quellen": [
+   {
+    "titel": "Barmer: Präeklampsie",
+    "url": "https://www.barmer.de/gesundheit-verstehen/familie/schwangerschaft/gesunde-schwangerschaft/praeeklampsie-1056458"
+   },
+   {
+    "titel": "MSD Manual: Präeklampsie und Eklampsie",
+    "url": "https://www.msdmanuals.com/de/heim/gesundheitsprobleme-von-frauen/schwangerschaftskomplikationen/präeklampsie-und-eklampsie"
+   },
+   {
+    "titel": "Apotheken Umschau: Präeklampsie, Symptome erkennen",
+    "url": "https://www.apotheken-umschau.de/familie/schwangerschaft/beschwerden/praeeklampsie-eklampsie-und-hellp-syndrom-790359.html"
+   }
+  ]
+ },
+ {
+  "id": "schwanger-blutung-warnzeichen",
+  "gruppe": "schwanger",
+  "name": "Blutung und andere Warnzeichen",
+  "kurz": "Jede Blutung abklären. Diese Zeichen solltest du kennen.",
+  "text": "Blutungen am Anfang sind nicht selten und oft harmlos. Trotzdem gehört jede Blutung abgeklärt. Je später in der Schwangerschaft, desto eiliger ist es.",
+  "punkte": [
+   {
+    "titel": "Frühe Blutung",
+    "text": "Leichte Blutungen kommen durch die Einnistung oder nach Sex vor. Es kann aber auch eine Fehlgeburt oder Eileiterschwangerschaft dahinterstecken."
+   },
+   {
+    "titel": "Späte Blutung",
+    "text": "Manchmal liegt der Mutterkuchen vor dem Ausgang oder löst sich zu früh. Das ist ein Notfall."
+   },
+   {
+    "titel": "Harter Bauch und Schmerz",
+    "text": "Ist der Bauch dauerhaft hart und tut stark weh, fahr sofort in die Klinik. Das gilt auch ohne Blutung."
+   },
+   {
+    "titel": "Weniger Kindsbewegungen",
+    "text": "Die meisten spüren das Baby zwischen der 16. und 24. Woche zum ersten Mal. Wird es später deutlich ruhiger als sonst, lass es sofort prüfen."
+   },
+   {
+    "titel": "Flüssigkeit geht ab",
+    "text": "Es kann Fruchtwasser sein. Fahr sofort in die Klinik. Vor der 37. Woche ist das besonders eilig."
+   },
+   {
+    "titel": "Was die Klinik tun kann",
+    "text": "Sie macht Ultraschall, hört die Herztöne und prüft dein Blut. Je nach Ursache helfen Überwachung, Medikamente oder eine Operation. Bei Rhesus-negativem Blut bekommst du oft eine Schutzspritze."
+   }
+  ],
+  "hilft": [
+   "Leg eine Binde ein, keinen Tampon. So siehst du, wie stark es blutet.",
+   "Nimm den Mutterpass mit.",
+   "Fahr nicht selbst, wenn dir schwindlig ist.",
+   "Schreib auf, wann es begann.",
+   "Ruf lieber einmal zu oft an."
+  ],
+  "mythos": "Irrtum: Eine Blutung heißt immer, dass das Baby verloren ist. Richtig: Viele Schwangerschaften gehen nach einer leichten Blutung gut weiter. Abklären musst du sie trotzdem.",
+  "vorsicht": "Leichte Blutung ohne Schmerzen in den ersten Wochen: am selben Tag in der Praxis anrufen. Blutung mit Schmerzen oder in der zweiten Hälfte: sofort in die Klinik. Sehr starke Blutung, Ohnmacht oder Kreislaufschwäche: ruf 112. Auch bei Fieber oder Brennen beim Wasserlassen geh am selben Tag zum Arzt.",
+  "beschwerden": [
+   "eileiterschwangerschaft",
+   "blasenentzuendung"
+  ],
+  "teil": "gebaermutter",
+  "quellen": [
+   {
+    "titel": "apotheken.de: Blutungen in der Schwangerschaft",
+    "url": "https://apotheken.de/krankheiten/5624-blutungen-in-der-schwangerschaft"
+   },
+   {
+    "titel": "MSD Manual: Vaginale Blutungen in der Spätschwangerschaft",
+    "url": "https://www.msdmanuals.com/de/heim/gesundheitsprobleme-von-frauen/symptome-w%C3%A4hrend-der-schwangerschaft/vaginale-blutungen-in-der-sp%C3%A4tschwangerschaft"
+   },
+   {
+    "titel": "apotheken.de: Kindsbewegungen beachten",
+    "url": "https://www.apotheken.de/gesundheit/eltern-und-kind/schwangerschaft/13863-kindsbewegungen-beachten"
+   }
+  ]
+ },
+ {
+  "id": "schwanger-impfungen",
+  "gruppe": "schwanger",
+  "name": "Impfungen in der Schwangerschaft",
+  "kurz": "Keuchhusten und Grippe werden allen Schwangeren empfohlen.",
+  "text": "Manche Impfungen schützen dich und auch dein Baby in den ersten Monaten. Hier steht der Stand der STIKO von Dezember 2026. Die STIKO ist die Ständige Impfkommission in Deutschland.",
+  "punkte": [
+   {
+    "titel": "Keuchhusten",
+    "text": "In jeder Schwangerschaft einmal, ab der 28. Woche. Droht eine Frühgeburt, geht es früher. Dein Schutz geht auf das Baby über."
+   },
+   {
+    "titel": "Grippe",
+    "text": "In der Grippezeit für alle Schwangeren ab dem zweiten Drittel. Bei einer Grundkrankheit schon früher."
+   },
+   {
+    "titel": "Corona",
+    "text": "Seit Juli 2026 nicht mehr für gesunde Schwangere empfohlen. Bei Grundkrankheit oder Problemen in der Schwangerschaft weiter ab dem zweiten Drittel."
+   },
+   {
+    "titel": "RSV",
+    "text": "RSV ist ein Virus, das Babys schwer krank machen kann. Für Schwangere ist ein Impfstoff zugelassen. Die STIKO empfiehlt ihn aber nicht allgemein. Sie empfiehlt einen Schutz direkt für das Baby."
+   },
+   {
+    "titel": "Lebendimpfungen",
+    "text": "Masern, Mumps, Röteln und Windpocken werden in der Schwangerschaft nicht geimpft. Hol sie am besten vorher nach. Danach solltest du 4 Wochen nicht schwanger werden."
+   },
+   {
+    "titel": "Aus Versehen geimpft?",
+    "text": "Auch dann ist meist nichts passiert. Sprich mit der Praxis darüber."
+   }
+  ],
+  "hilft": [
+   "Zeig beim ersten Termin deinen Impfpass.",
+   "Prüf schon beim Kinderwunsch Masern, Röteln und Windpocken.",
+   "Bitte auch Partner und Großeltern, ihren Keuchhusten-Schutz zu prüfen.",
+   "Frag schon vor der Geburt nach dem RSV-Schutz für dein Baby."
+  ],
+  "mythos": "Irrtum: Impfen ist in der Schwangerschaft verboten. Richtig: Totimpfstoffe sind möglich. Zwei werden ausdrücklich empfohlen.",
+  "vorsicht": "Hattest du Kontakt zu Masern, Röteln, Windpocken oder Ringelröteln, ruf am selben Tag in der Praxis an. Geh nicht ohne Anruf hin. Der Arzt kann deinen Schutz im Blut prüfen und manchmal Antikörper geben. Bei Atemnot oder Schwellung im Gesicht nach einer Impfung ruf 112.",
+  "beschwerden": [
+   "keuchhusten",
+   "grippe"
+  ],
+  "teil": "",
+  "quellen": [
+   {
+    "titel": "RKI: Faktenblatt Impfungen in der Schwangerschaft",
+    "url": "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Informationsmaterialien/Faktenblaetter-zum-Impfen/Schwangerschaft.pdf?__blob=publicationFile&amp=&v=9"
+   },
+   {
+    "titel": "RKI: Schwangerschaft, Stillen und Impfungen",
+    "url": "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Impfthemen-A-Z/S/Schwangerschaft-Stillen.html"
+   },
+   {
+    "titel": "RKI: COVID-19-Impfempfehlung, Stand 15.10.2026",
+    "url": "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/COVID-19/FAQ_Liste_STIKO_Empfehlungen.html"
+   },
+   {
+    "titel": "RKI: RSV-Impfempfehlung, Stand 21.12.2026",
+    "url": "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/RSV-Prophylaxe/Empfehlung/FAQ_Liste_Empfehlung.html"
+   }
+  ]
+ },
+ {
+  "id": "geburt-beginnt",
+  "gruppe": "schwanger",
+  "name": "Die Geburt beginnt",
+  "kurz": "Regelmäßige Wehen oder ein Blasensprung: Jetzt geht es los.",
+  "text": "Nur wenige Babys kommen genau am errechneten Tag. Normal ist die Zeit zwischen der 37. und der 42. Woche. Meist hast du nach den ersten Zeichen noch genug Zeit.",
+  "punkte": [
+   {
+    "titel": "Übungswehen",
+    "text": "Der Bauch wird kurz hart. Die Abstände sind unregelmäßig. In der Wärme oder in Ruhe lässt es nach."
+   },
+   {
+    "titel": "Echte Wehen",
+    "text": "Sie kommen regelmäßig, werden stärker und dauern länger. Wärme stoppt sie nicht."
+   },
+   {
+    "titel": "Schleimpfropf",
+    "text": "Zäher, manchmal leicht blutiger Schleim geht ab. Die Geburt kann bald beginnen oder erst in einigen Tagen."
+   },
+   {
+    "titel": "Blasensprung",
+    "text": "Fruchtwasser läuft in einem Schwall oder tropft. Schau auf die Farbe und die Uhrzeit."
+   },
+   {
+    "titel": "Wann losfahren?",
+    "text": "Oft gilt: Wehen etwa alle 5 Minuten über rund 1 Stunde. Beim zweiten Kind oder langem Weg früher. Halte dich an die Absprache mit deiner Klinik."
+   },
+   {
+    "titel": "Gegen die Schmerzen",
+    "text": "Bewegung, Wärme, Wasser und Massage helfen vielen. Die Klinik hat auch Schmerzmittel und die PDA. Das ist eine Betäubung nahe am Rückenmark."
+   }
+  ],
+  "hilft": [
+   "Pack die Tasche etwa ab der 36. Woche.",
+   "Leg Mutterpass und wichtige Nummern bereit.",
+   "Schreib die Abstände der Wehen auf.",
+   "Atme ruhig und lang aus.",
+   "Iss und trink eine Kleinigkeit.",
+   "Klär vorher, wer dich fährt."
+  ],
+  "mythos": "Irrtum: Die Geburt beginnt immer mit einem Blasensprung. Richtig: Meist kommen erst die Wehen.",
+  "vorsicht": "Ruf bei Unsicherheit Hebamme, Arzt oder Kreißsaal an. Bei Blasensprung fahr in die Klinik. Sitzt der Kopf des Babys noch nicht fest im Becken, lass dich liegend bringen. Sofort in die Klinik bei grünem oder blutigem Fruchtwasser, Wehen vor der 37. Woche, Fieber oder weniger Kindsbewegungen. Ruf 112 bei starker Blutung, Krampf, wenn das Baby schon kommt oder wenn du etwas wie eine Schnur in der Scheide spürst. Bei der Schnur leg dich sofort hin und lagere das Becken hoch, bis Hilfe da ist.",
+  "beschwerden": [],
+  "teil": "gebaermutter",
+  "quellen": [
+   {
+    "titel": "AOK: Anzeichen für die Geburt",
+    "url": "https://www.aok.de/pk/magazin/familie/geburt/anzeichen-fuer-die-geburt-so-erkennen-sie-dass-es-los-geht-client-bw/"
+   },
+   {
+    "titel": "MSD Manual: Geburtswehen",
+    "url": "https://www.msdmanuals.com/de/heim/gesundheitsprobleme-von-frauen/wehen-und-entbindung/geburtswehen"
+   }
+  ]
+ },
+ {
+  "id": "wochenbett",
+  "gruppe": "schwanger",
+  "name": "Das Wochenbett",
+  "kurz": "Die ersten 6 bis 8 Wochen gehören dir, dem Baby und der Erholung.",
+  "text": "Nach der Geburt bildet sich dein Körper zurück. Wunden heilen, und die Hormone stellen sich um. Du brauchst jetzt Ruhe und Hilfe.",
+  "punkte": [
+   {
+    "titel": "Hebamme",
+    "text": "Sie kommt in den ersten 12 Wochen zu dir nach Hause. Die Kasse zahlt das. Bei Fragen zum Stillen oder zur Flasche geht es auch länger."
+   },
+   {
+    "titel": "Wochenfluss",
+    "text": "Aus der Gebärmutter fließt Blut und Wundsekret. Erst ist es rot, dann bräunlich, später gelblich und hell. Das dauert etwa 4 bis 6 Wochen."
+   },
+   {
+    "titel": "Nachwehen",
+    "text": "Die Gebärmutter zieht sich zusammen. Das tut manchmal weh, besonders beim Stillen."
+   },
+   {
+    "titel": "Brust",
+    "text": "Eine harte, heiße, rote Stelle kann ein Milchstau sein. Kommt Fieber dazu, kann sich die Brust entzündet haben."
+   },
+   {
+    "titel": "Rückbildung",
+    "text": "Kurse beginnen meist etwa 6 Wochen nach der Geburt. Nach einem Kaiserschnitt frag, wann du starten kannst."
+   },
+   {
+    "titel": "Kontrolle beim Arzt",
+    "text": "Etwa 6 bis 8 Wochen nach der Geburt prüft die Praxis, ob alles gut heilt. Frag dort auch nach Verhütung."
+   }
+  ],
+  "hilft": [
+   "Schlaf, wenn das Baby schläft.",
+   "Nimm Hilfe beim Kochen und Putzen an.",
+   "Begrenze den Besuch.",
+   "Wechsle Binden oft und nimm keine Tampons.",
+   "Trink genug und iss regelmäßig.",
+   "Heb vorerst nichts Schweres."
+  ],
+  "mythos": "Irrtum: Solange du stillst, kannst du nicht schwanger werden. Richtig: Das ist möglich, auch bevor die erste Regel kommt.",
+  "vorsicht": "Am selben Tag zum Arzt oder in die Klinik: Fieber ab 38 Grad, übel riechender oder plötzlich fehlender Wochenfluss, starke Bauchschmerzen, eine rote heiße Brust mit Fieber oder ein dickes schmerzendes Bein. Der Arzt sucht die Ursache und kann zum Beispiel Antibiotika geben. Starke Kopfschmerzen oder Flimmern: sofort in die Klinik. Ruf 112 bei Atemnot, Ohnmacht oder wenn du in kurzer Zeit eine große Binde nach der anderen durchblutest.",
+  "beschwerden": [
+   "beinvenenthrombose",
+   "blasenschwaeche"
+  ],
+  "teil": "beckenboden",
+  "quellen": [
+   {
+    "titel": "gesund.bund.de: Wochenbett",
+    "url": "https://gesund.bund.de/wege-im-gesundheitswesen/nach-der-geburt/wochenbett"
+   },
+   {
+    "titel": "Uniklinikum Hamburg-Eppendorf: Empfehlungen für das Wochenbett",
+    "url": "https://www.uke.de/dateien/kliniken/geburtshilfe-und-pr%C3%A4natalmedizin/dokumente/dokumente-pflege-hebammen/2025.04.28.wochenbett-empfehlungen_a5.pdf"
+   },
+   {
+    "titel": "AOK: Was ist das Wochenbett?",
+    "url": "https://www.aok.de/pk/magazin/familie/geburt/was-ist-das-wochenbett-client-bw/"
+   }
+  ]
+ },
+ {
+  "id": "stimmungstief-nach-geburt",
+  "gruppe": "schwanger",
+  "name": "Stimmungstief nach der Geburt",
+  "kurz": "Ein paar Tage Tränen sind normal. Hält es an, gibt es gute Hilfe.",
+  "text": "Viele Mütter weinen in den ersten Tagen viel und sind gereizt. Das heißt Babyblues und geht von allein vorbei. Dauert das Tief länger als 2 Wochen, kann es eine Wochenbettdepression sein. Das ist eine Krankheit und kein Versagen.",
+  "punkte": [
+   {
+    "titel": "Babyblues",
+    "text": "Er beginnt meist in den ersten Tagen. Mehr als die Hälfte der Mütter kennt ihn. Nach wenigen Tagen wird es besser."
+   },
+   {
+    "titel": "Wochenbettdepression",
+    "text": "Du bist traurig, leer, erschöpft oder ängstlich. Vielleicht fühlst du wenig für dein Baby. Sie kann im ganzen ersten Jahr beginnen."
+   },
+   {
+    "titel": "Psychose",
+    "text": "Das ist sehr selten. Betroffene sind verwirrt, sehen oder hören Dinge oder haben Wahnideen. Das ist ein Notfall."
+   },
+   {
+    "titel": "Auch Väter",
+    "text": "Auch Partner können nach der Geburt eine Depression bekommen."
+   },
+   {
+    "titel": "Was hilft",
+    "text": "Gespräche, Entlastung und Psychotherapie. Bei stärkerer Depression helfen auch Medikamente. Manche passen zum Stillen."
+   },
+   {
+    "titel": "Aussicht",
+    "text": "Mit Hilfe wird es bei den meisten wieder gut."
+   }
+  ],
+  "hilft": [
+   "Sprich offen mit einer vertrauten Person.",
+   "Sag deiner Hebamme, wie es dir geht.",
+   "Gib Aufgaben ab und nimm Hilfe an.",
+   "Schlaf, sooft es geht.",
+   "Geh jeden Tag kurz raus.",
+   "Such Hilfe bei „Schatten und Licht“, einer Selbsthilfe für betroffene Eltern."
+  ],
+  "mythos": "Irrtum: Eine gute Mutter ist immer glücklich. Richtig: Eine Depression kann jede treffen. Sie sagt nichts über deine Liebe zum Kind.",
+  "vorsicht": "Geh zum Arzt, wenn das Tief länger als 2 Wochen dauert oder du deinen Alltag nicht schaffst. Rat gibt das Info-Telefon Depression: 0800 33 44 533. Die TelefonSeelsorge ist Tag und Nacht da: 0800 111 0 111. Denkst du daran, dir oder dem Baby etwas anzutun, oder bist du verwirrt, ruf 112 und bleib nicht allein.",
+  "beschwerden": [
+   "depression",
+   "angststoerung"
+  ],
+  "teil": "hirn",
+  "quellen": [
+   {
+    "titel": "gesund.bund.de: Wochenbettdepression",
+    "url": "https://gesund.bund.de/wochenbettdepression"
+   },
+   {
+    "titel": "TK: Wochenbettdepression",
+    "url": "https://www.tk.de/techniker/gesundheit-foerdern/praevention-und-frueherkennung/frauengesundheit/wochenbettdepression-2126648"
+   },
+   {
+    "titel": "Familienportal des Bundes: Krisentelefone und Anlaufstellen",
+    "url": "https://familienportal.de/familienportal/lebenslagen/krise-und-konflikt/krisetelefone-anlaufstellen/krisentelefone-und-anlaufstellen-in-notlagen-124544"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1630 @@
+[
+ {
+  "id": "umgang-mit-medikamenten",
+  "gruppe": "medizin",
+  "name": "Medikamente richtig nutzen",
+  "kurz": "Plan führen, nachfragen, Reste richtig wegwerfen.",
+  "text": "Medikamente helfen, wenn man sie richtig nimmt. Viele Probleme entstehen durch Verwechslung oder durch Mittel, die sich nicht vertragen. Ein Plan und die Apotheke helfen dir dabei.",
+  "beispiele": [],
+  "wofuer": "Damit deine Medikamente wirken und dir nicht schaden.",
+  "wirkt": "Ein Wirkstoff geht meist über den Darm ins Blut. Von dort kommt er in den ganzen Körper. Leber und Nieren bauen ihn wieder ab. Darum können sich mehrere Mittel gegenseitig stören.",
+  "neben": [
+   "Jedes wirksame Mittel kann Nebenwirkungen haben",
+   "Hautausschlag, Übelkeit und Schwindel kommen bei vielen Mitteln vor",
+   "Im Alter wirken viele Mittel stärker und länger"
+  ],
+  "nicht_mit": [
+   "Alkohol verstärkt viele Mittel",
+   "Johanniskraut schwächt viele Mittel ab, zum Beispiel Pille und Blutverdünner",
+   "Grapefruit verändert die Wirkung mancher Mittel",
+   "Bei schwachen Nieren oder kranker Leber vorher Arzt oder Apotheke fragen"
+  ],
+  "schwanger": "Frag vor jedem Mittel Arzt oder Apotheke und setze Verordnetes nicht aus Angst selbst ab, bei Embryotox findest du geprüfte Informationen.",
+  "punkte": [
+   {
+    "titel": "Medikationsplan",
+    "text": "Nimmst du mindestens drei verordnete Mittel über längere Zeit? Dann hast du Anspruch auf einen Plan. Er enthält auch rezeptfreie Mittel."
+   },
+   {
+    "titel": "Apotheke fragen",
+    "text": "Die Apotheke prüft, ob sich deine Mittel vertragen. Nimm dafür den Plan oder alle Packungen mit."
+   },
+   {
+    "titel": "Reste entsorgen",
+    "text": "Nie in Toilette oder Spüle. In vielen Orten dürfen Reste in den Restmüll, gut verpackt und sicher vor Kindern. Dein Ort sagt dir, was gilt."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er prüft einmal im Jahr alle Mittel. Manches kann er verringern oder streichen."
+   }
+  ],
+  "hilft": [
+   "Eine Liste aller Mittel im Geldbeutel oder Handy haben",
+   "Mittel mit Wasser nehmen, nicht mit Saft oder Milch",
+   "Trocken und kühl lagern, nicht im Bad",
+   "Haltbarkeit prüfen und Kinder fernhalten",
+   "Vor dem Teilen von Tabletten in der Apotheke fragen",
+   "Medikamente nie an andere weitergeben"
+  ],
+  "mythos": "Irrtum: Pflanzliche Mittel sind immer harmlos. Richtig: Auch sie haben Nebenwirkungen und stören andere Mittel.",
+  "vorsicht": "Setze verordnete Mittel nie allein ab. Bei neuen Beschwerden ruf in der Praxis an. Bei Atemnot, geschwollenem Gesicht oder Bewusstlosigkeit: ruf 112. Bei zu viel genommen: Giftnotruf oder 112.",
+  "beschwerden": [
+   "allergischer-schock"
+  ],
+  "teil": "",
+  "quellen": [
+   {
+    "titel": "Bundesgesundheitsministerium: Medikationsplan",
+    "url": "https://www.bundesgesundheitsministerium.de/medikationsplan"
+   },
+   {
+    "titel": "Umweltbundesamt: Medikamentenreste entsorgen",
+    "url": "https://www.umweltbundesamt.de/umweltbewusste-entsorgung-von-medikamentenresten"
+   },
+   {
+    "titel": "gesundheitsinformation.de: Medikamente über lange Zeit anwenden",
+    "url": "https://www.gesundheitsinformation.de/medikamente-ueber-lange-zeit-anwenden.html"
+   }
+  ]
+ },
+ {
+  "id": "ibuprofen-und-aehnliche",
+  "gruppe": "medizin",
+  "name": "Ibuprofen und ähnliche",
+  "kurz": "Gegen Schmerz, Fieber und Entzündung.",
+  "text": "Diese Mittel heißen auch NSAR oder Entzündungshemmer. Sie sind sehr verbreitet, viele gibt es ohne Rezept. Für kurze Zeit sind sie für die meisten gut verträglich.",
+  "beispiele": [
+   "Ibuprofen",
+   "Diclofenac",
+   "Naproxen",
+   "Etoricoxib"
+  ],
+  "wofuer": "Bei Kopfschmerzen, Regelschmerzen, Zahnschmerzen, Gelenkschmerzen und Fieber.",
+  "wirkt": "Der Körper bildet bei Entzündungen Botenstoffe. Diese machen Schmerz, Fieber und Schwellung. Das Mittel bremst ihre Bildung. Leider schützen dieselben Stoffe auch den Magen und die Nieren.",
+  "neben": [
+   "Magenschmerzen, Sodbrennen, Übelkeit",
+   "Magengeschwür und Magenblutung",
+   "Schlechtere Nierenleistung",
+   "Höherer Blutdruck und Wasser in den Beinen",
+   "Bei hohen Mengen etwas höheres Risiko für Herzinfarkt und Schlaganfall"
+  ],
+  "nicht_mit": [
+   "Magengeschwür jetzt oder früher",
+   "Schwere Herz-, Nieren- oder Leberschwäche",
+   "Blutverdünner, ASS, Kortison-Tabletten oder manche Antidepressiva: Blutungsgefahr",
+   "Blutdruck- und Entwässerungsmittel: Gefahr für die Nieren",
+   "Asthma-Anfall nach Schmerzmitteln in der Vergangenheit",
+   "Flüssigkeitsmangel, zum Beispiel bei Durchfall"
+  ],
+  "schwanger": "Ab der 28. Woche sind sie verboten, ab der 20. Woche nur nach ärztlichem Rat und davor nur kurz nach Rücksprache.",
+  "punkte": [
+   {
+    "titel": "Kurz halten",
+    "text": "Ohne ärztlichen Rat nur wenige Tage nehmen. Was auf dem Beipackzettel steht, ist die Grenze."
+   },
+   {
+    "titel": "Nicht doppelt nehmen",
+    "text": "Nimm nie zwei Mittel dieser Gruppe zusammen. Achte auch auf Grippemittel mit mehreren Wirkstoffen."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er sucht die Ursache der Schmerzen. Braucht es das Mittel länger, gibt er bei Risiko einen Magenschutz dazu."
+   }
+  ],
+  "hilft": [
+   "Zum Essen und mit Wasser nehmen",
+   "Wärme, Kälte und Bewegung zusätzlich nutzen",
+   "Bei Rücken- und Muskelschmerz auch ein Gel für die Haut überlegen",
+   "In der Apotheke andere Medikamente nennen",
+   "Schmerztage aufschreiben"
+  ],
+  "mythos": "Irrtum: Rezeptfrei heißt harmlos. Richtig: Auch rezeptfreie Schmerzmittel können Magen und Nieren schaden.",
+  "vorsicht": "Hält der Schmerz länger als ein paar Tage an, geh zum Arzt. Schwarzer Stuhl oder starke Bauchschmerzen: am selben Tag zum Arzt. Schwarzer Stuhl mit Schwindel, Bluterbrechen, Atemnot oder geschwollenes Gesicht: ruf 112.",
+  "beschwerden": [
+   "medikamenten-kopfschmerz",
+   "magengeschwuer",
+   "chronische-nierenkrankheit"
+  ],
+  "teil": "magen",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Rezeptfreie Schmerzmittel sicher anwenden",
+    "url": "https://www.gesundheitsinformation.de/rezeptfreie-schmerzmittel-sicher-anwenden.html"
+   },
+   {
+    "titel": "BfArM: Mustertext Gebrauchsinformation Ibuprofen",
+    "url": "https://www.bfarm.de/SharedDocs/Downloads/DE/Arzneimittel/Zulassung/amInformationen/Mustertexte/palde_8000198_ibuprofen_div_otc.pdf?__blob=publicationFile"
+   },
+   {
+    "titel": "PTAheute: Keine NSAR in der zweiten Schwangerschaftshälfte",
+    "url": "https://www.ptaheute.de/aktuelles/2021/01/25/keine-nsar-in-der-zweiten-schwangerschaftshaelfte"
+   }
+  ]
+ },
+ {
+  "id": "paracetamol",
+  "gruppe": "medizin",
+  "name": "Paracetamol",
+  "kurz": "Gegen Schmerz und Fieber, schont den Magen.",
+  "text": "Paracetamol lindert leichte bis mittlere Schmerzen und senkt Fieber. Es schont den Magen besser als Ibuprofen. Zu viel davon ist aber sehr gefährlich für die Leber.",
+  "beispiele": [
+   "Paracetamol"
+  ],
+  "wofuer": "Bei Fieber, Kopfschmerzen und leichten Schmerzen.",
+  "wirkt": "Es wirkt vor allem im Gehirn und Rückenmark. Dort dämpft es Schmerz und Fieber. Gegen Entzündungen hilft es kaum. Die Leber baut es ab.",
+  "neben": [
+   "Bei richtiger Anwendung selten Nebenwirkungen",
+   "Selten Hautausschlag oder erhöhte Leberwerte",
+   "Bei zu viel: schwerer Leberschaden bis zum Leberversagen"
+  ],
+  "nicht_mit": [
+   "Schwere Leberkrankheit",
+   "Viel Alkohol",
+   "Sehr wenig Essen oder starkes Untergewicht",
+   "Andere Mittel mit Paracetamol, zum Beispiel Grippemittel",
+   "Bei Phenprocoumon längere Einnahme absprechen"
+  ],
+  "schwanger": "Es gilt als Mittel der ersten Wahl, trotzdem so kurz wie möglich und nach Rücksprache.",
+  "punkte": [
+   {
+    "titel": "Versteckt in Kombi-Mitteln",
+    "text": "Viele Erkältungsmittel enthalten Paracetamol. Lies die Packung, damit du es nicht doppelt nimmst."
+   },
+   {
+    "titel": "Überdosis merkt man spät",
+    "text": "Am Anfang fühlt man sich oft noch gut. Der Leberschaden kommt erst nach Stunden bis Tagen."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Bei zu viel gibt es ein Gegenmittel. Es hilft am besten in den ersten Stunden."
+   }
+  ],
+  "hilft": [
+   "Die Menge genau nach Beipackzettel nehmen",
+   "Bei Kindern nach Gewicht, Apotheke fragen",
+   "Keinen Alkohol dazu trinken",
+   "Bei Fieber viel trinken und ausruhen"
+  ],
+  "mythos": "Irrtum: Wenn es nicht hilft, kann man einfach mehr nehmen. Richtig: Mehr hilft nicht besser und kann die Leber zerstören.",
+  "vorsicht": "Fieber über 3 Tage oder starke Schmerzen: zum Arzt. Zu viel genommen: Ruf sofort 112 oder den Giftnotruf, auch wenn du dich gut fühlst. Bei Suizidgedanken in akuter Gefahr: ruf 112.",
+  "beschwerden": [
+   "fieber",
+   "spannungskopfschmerz",
+   "medikamenten-kopfschmerz"
+  ],
+  "teil": "leber",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Rezeptfreie Schmerzmittel sicher anwenden",
+    "url": "https://www.gesundheitsinformation.de/rezeptfreie-schmerzmittel-sicher-anwenden.html"
+   },
+   {
+    "titel": "MSD Manual: Vergiftung mit Paracetamol",
+    "url": "https://www.msdmanuals.com/de/heim/verletzungen-und-vergiftung/vergiftung/vergiftung-mit-paracetamol"
+   },
+   {
+    "titel": "Stiftung Warentest: Paracetamol in der Schwangerschaft",
+    "url": "https://www.test.de/Testen-Sie-Ihr-Wissen-Schadet-Paracetamol-in-der-Schwangerschaft-6281716-6281719/"
+   }
+  ]
+ },
+ {
+  "id": "ass",
+  "gruppe": "medizin",
+  "name": "Acetylsalicylsäure (ASS)",
+  "kurz": "Gegen Schmerz und gegen Verklumpen des Blutes.",
+  "text": "ASS gibt es in zwei Einsätzen. In größerer Menge lindert es Schmerzen. In kleiner Menge schützt es Menschen mit Herz- und Gefäßkrankheiten vor Gerinnseln.",
+  "beispiele": [
+   "Acetylsalicylsäure"
+  ],
+  "wofuer": "Zum Schutz nach Herzinfarkt oder Schlaganfall und bei Schmerzen und Fieber.",
+  "wirkt": "ASS hindert die Blutplättchen am Verkleben. So bilden sich weniger Gerinnsel in den Adern. Diese Wirkung hält mehrere Tage an. Außerdem bremst es Botenstoffe für Schmerz und Fieber.",
+  "neben": [
+   "Magenschmerzen und Sodbrennen",
+   "Magenblutung",
+   "Blaue Flecken, längeres Bluten",
+   "Selten Asthma-Anfall"
+  ],
+  "nicht_mit": [
+   "Kinder und Jugendliche mit Fieber: seltenes, lebensgefährliches Reye-Syndrom",
+   "Magengeschwür",
+   "Blutverdünner nur, wenn der Arzt es so will",
+   "Ibuprofen kann den Herzschutz stören und den Magen belasten",
+   "Neigung zu Blutungen"
+  ],
+  "schwanger": "In kleiner Menge nur auf ärztlichen Rat, zum Beispiel gegen Schwangerschaftsvergiftung, als Schmerzmittel ab der 20. Woche nur auf ärztlichen Rat und ab der 28. Woche gar nicht.",
+  "punkte": [
+   {
+    "titel": "Nicht für Gesunde",
+    "text": "Ohne Herzkrankheit ist der Nutzen klein. Das Blutungsrisiko ist aber da. Nimm es nicht auf eigene Faust zur Vorbeugung."
+   },
+   {
+    "titel": "Nie selbst absetzen",
+    "text": "Nach Herzinfarkt oder Stent kann das plötzliche Weglassen einen neuen Infarkt auslösen."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er wägt Nutzen und Blutungsrisiko ab. Bei empfindlichem Magen gibt er einen Magenschutz dazu."
+   }
+  ],
+  "hilft": [
+   "Vor Operationen und beim Zahnarzt Bescheid sagen",
+   "Mit Wasser und nicht auf leeren Magen nehmen",
+   "Andere Schmerzmittel nur nach Rückfrage dazu",
+   "Nicht rauchen und sich bewegen, das schützt das Herz zusätzlich"
+  ],
+  "mythos": "Irrtum: ASS täglich ist für jeden ab 50 gut. Richtig: Bei Gesunden kann es mehr schaden als nützen.",
+  "vorsicht": "Schwarzer Stuhl: am selben Tag zum Arzt. Schwarzer Stuhl mit Schwindel, Bluterbrechen, starke Blutung oder Atemnot: ruf 112. Druck auf der Brust über 5 Minuten: ruf 112. Nimm ASS dann nicht auf eigene Faust. Auch bei Schlaganfall-Zeichen: ruf 112 und nimm kein ASS.",
+  "beschwerden": [
+   "herzinfarkt",
+   "schlaganfall",
+   "schaufensterkrankheit",
+   "magengeschwuer"
+  ],
+  "teil": "schlagadern",
+  "quellen": [
+   {
+    "titel": "DEGAM: Patienteninformation ASS (2020)",
+    "url": "https://register.awmf.org/assets/guideline_bkp/053-024pi2A4_S3_ASS-Hausaerztliche_Risikoberat_kardiovask_Praevention_2020-12-abgelaufen.pdf"
+   },
+   {
+    "titel": "Embryotox: Acetylsalicylsäure",
+    "url": "https://www.embryotox.de/arzneimittel/details/ansicht/medikament/acetylsalicylsaeure"
+   },
+   {
+    "titel": "Stiftung Warentest: Acetylsalicylsäure nie einfach absetzen",
+    "url": "https://www.test.de/Azetylsalizylsaeure-Nie-einfach-absetzen-4281647-0/"
+   }
+  ]
+ },
+ {
+  "id": "metamizol",
+  "gruppe": "medizin",
+  "name": "Metamizol",
+  "kurz": "Starkes Mittel gegen Schmerz und Fieber, nur auf Rezept.",
+  "text": "Metamizol hilft bei starken Schmerzen und Koliken. Es reizt den Magen weniger als Ibuprofen. Sehr selten schadet es der Blutbildung, deshalb musst du die Warnzeichen kennen.",
+  "beispiele": [
+   "Metamizol"
+  ],
+  "wofuer": "Bei starken Schmerzen, Koliken und hohem Fieber, wenn andere Mittel nicht reichen.",
+  "wirkt": "Es dämpft Schmerzsignale im Nervensystem. Außerdem entspannt es verkrampfte Muskeln, zum Beispiel an Galle und Harnleiter. Es senkt auch Fieber.",
+  "neben": [
+   "Blutdruckabfall, vor allem bei schneller Gabe in die Vene",
+   "Hautausschlag",
+   "Rötlicher Urin, das ist harmlos",
+   "Sehr selten: starker Mangel an weißen Blutkörperchen (Agranulozytose)",
+   "Selten Leberschäden"
+  ],
+  "nicht_mit": [
+   "Früher schon einmal starker Mangel an weißen Blutkörperchen",
+   "Krankheiten des Knochenmarks",
+   "Methotrexat und manche Mittel, die das Blutbild belasten",
+   "Allergie auf dieses Mittel oder Asthma-Anfall nach Schmerzmitteln",
+   "Sehr niedriger Blutdruck"
+  ],
+  "schwanger": "In den letzten drei Monaten ist es verboten, vorher nur ausnahmsweise nach ärztlichem Rat, in der Stillzeit soll man es meiden.",
+  "punkte": [
+   {
+    "titel": "Die Warnzeichen",
+    "text": "Fieber, Schüttelfrost, Halsschmerzen oder wunde Stellen an Mund, Nase, Genitalien oder After."
+   },
+   {
+    "titel": "Auch später möglich",
+    "text": "Die Störung kann jederzeit auftreten, auch kurz nach dem Ende der Behandlung."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Bei Verdacht macht er sofort ein Blutbild. In der Klinik kann man die schwere Störung behandeln."
+   }
+  ],
+  "hilft": [
+   "Nur so lange nehmen wie verordnet",
+   "Warnzeichen auf einen Zettel schreiben",
+   "Reste nicht für später aufheben oder weitergeben",
+   "Langsam aufstehen, falls dir schwindlig wird"
+  ],
+  "mythos": "Irrtum: Metamizol ist pflanzlich oder besonders harmlos. Richtig: Es ist ein starkes Mittel mit seltenen, ernsten Risiken.",
+  "vorsicht": "Bei Fieber, Halsschmerzen oder wundem Mund: Mittel nicht weiter nehmen und sofort zum Arzt, nachts in die Notaufnahme. Bei Atemnot, geschwollenem Gesicht oder Kreislaufkollaps: ruf 112.",
+  "beschwerden": [
+   "nierensteine",
+   "gallensteine"
+  ],
+  "teil": "nerven",
+  "quellen": [
+   {
+    "titel": "BfArM: Rote-Hand-Brief zu Metamizol (2024)",
+    "url": "https://www.bfarm.de/SharedDocs/Risikoinformationen/Pharmakovigilanz/EN/RHB/2024/rhb-metamizol.pdf"
+   },
+   {
+    "titel": "AkdÄ: Drug Safety Mail zu Metamizol",
+    "url": "https://www.akdae.de/arzneimittelsicherheit/drug-safety-mail/newsdetail/drug-safety-mail-2024-50"
+   },
+   {
+    "titel": "EMA: Metamizol in Schwangerschaft und Stillzeit",
+    "url": "https://www.ema.europa.eu/de/documents/referral/metamizole-article-31-referral-ema-recommends-aligning-doses-metamizole-medicines-and-their-use-during-pregnancy-and-breastfeeding_de.pdf"
+   }
+  ]
+ },
+ {
+  "id": "blutdrucksenker",
+  "gruppe": "medizin",
+  "name": "Blutdrucksenker",
+  "kurz": "Vier wichtige Gruppen, oft kombiniert.",
+  "text": "Blutdrucksenker schützen Herz, Gehirn und Nieren. Oft nimmt man zwei Wirkstoffe in einer Tablette. Du spürst die Wirkung meist nicht, sie schützt dich trotzdem.",
+  "beispiele": [
+   "Ramipril",
+   "Candesartan",
+   "Metoprolol",
+   "Bisoprolol",
+   "Amlodipin",
+   "Hydrochlorothiazid",
+   "Torasemid"
+  ],
+  "wofuer": "Bei Bluthochdruck, manche auch bei Herzschwäche oder nach Herzinfarkt.",
+  "wirkt": "ACE-Hemmer und Sartane blockieren ein Hormon, das die Adern eng macht. Betablocker bremsen Stresshormone, das Herz schlägt ruhiger. Calciumblocker entspannen die Muskeln in den Adern. Entwässerungsmittel lassen die Nieren mehr Salz und Wasser ausscheiden.",
+  "neben": [
+   "Schwindel, vor allem am Anfang",
+   "ACE-Hemmer: trockener Reizhusten, selten Schwellung im Gesicht",
+   "Betablocker: müde, langsamer Puls, kalte Hände, Potenzprobleme",
+   "Calciumblocker: dicke Knöchel, rotes Gesicht",
+   "Entwässerungsmittel: mehr Harndrang, Kalium oder Natrium zu niedrig. Hydrochlorothiazid über Jahre: mehr heller Hautkrebs, darum Sonnenschutz nutzen und die Haut kontrollieren lassen"
+  ],
+  "nicht_mit": [
+   "Ibuprofen und ähnliche Mittel belasten zusammen mit ihnen die Nieren",
+   "ACE-Hemmer und Sartane nicht mit Kalium-Präparaten ohne Rat",
+   "Manche Betablocker bei Asthma",
+   "Bei Durchfall, Erbrechen oder großer Hitze die Praxis fragen, ob du pausieren sollst",
+   "Potenzmittel nur nach Rücksprache"
+  ],
+  "schwanger": "ACE-Hemmer und Sartane können dem Kind schaden, sprich schon bei Kinderwunsch mit dem Arzt über eine Umstellung und ruf sofort in der Praxis an, wenn du schwanger bist.",
+  "punkte": [
+   {
+    "titel": "Husten durch ACE-Hemmer",
+    "text": "Bis zu etwa 1 von 10 Menschen bekommt Reizhusten. Dann kann der Arzt auf ein Sartan wechseln."
+   },
+   {
+    "titel": "Betablocker nie plötzlich stoppen",
+    "text": "Sonst können Puls und Blutdruck stark ansteigen. Der Arzt verringert sie langsam."
+   },
+   {
+    "titel": "Blutwerte prüfen",
+    "text": "Nieren und Kalium werden am Anfang und dann regelmäßig kontrolliert."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er probiert Gruppen und Kombinationen aus. Meist findet sich eine, die du gut verträgst."
+   }
+  ],
+  "hilft": [
+   "Jeden Tag zur gleichen Zeit nehmen",
+   "Blutdruck zu Hause messen und aufschreiben",
+   "Langsam aufstehen",
+   "Weniger Salz essen und dich bewegen, dann brauchst du vielleicht weniger"
+  ],
+  "mythos": "Irrtum: Wenn der Blutdruck gut ist, kann ich die Tabletten weglassen. Richtig: Er ist gut, weil du sie nimmst.",
+  "vorsicht": "Schwindel oder sehr niedrige Werte: Ruf in der Praxis an, aber setze nichts selbst ab. Geschwollene Lippen, Zunge oder Atemnot: ruf 112. Auch bei Ohnmacht mit Verletzung: ruf 112.",
+  "beschwerden": [
+   "bluthochdruck",
+   "herzschwaeche",
+   "vorhofflimmern"
+  ],
+  "teil": "schlagadern",
+  "quellen": [
+   {
+    "titel": "leitlinien.de: Medikamente bei Bluthochdruck",
+    "url": "https://leitlinien.de/themen/hypertonie/patientenblaetter/hypertonie-medikamente"
+   },
+   {
+    "titel": "MSD Manual: Blutdrucksenkende Medikamente",
+    "url": "https://www.msdmanuals.com/de/heim/multimedia/table/blutdrucksenkende-medikamente"
+   },
+   {
+    "titel": "Embryotox: Ramipril",
+    "url": "https://www.embryotox.de/arzneimittel/details/ansicht/medikament/ramipril"
+   }
+  ]
+ },
+ {
+  "id": "statine",
+  "gruppe": "medizin",
+  "name": "Statine",
+  "kurz": "Senken LDL-Cholesterin und schützen das Herz.",
+  "text": "Statine gehören zu den am besten untersuchten Mitteln. Sie senken das LDL-Cholesterin deutlich. Am meisten nützen sie nach einem Herzinfarkt oder bei hohem Risiko.",
+  "beispiele": [
+   "Atorvastatin",
+   "Simvastatin",
+   "Rosuvastatin",
+   "Pravastatin"
+  ],
+  "wofuer": "Zum Schutz vor Herzinfarkt und Schlaganfall.",
+  "wirkt": "Die Leber stellt selbst Cholesterin her. Statine bremsen diese Herstellung. Die Leber holt sich dann mehr LDL aus dem Blut. So lagert sich weniger in den Adern ab.",
+  "neben": [
+   "Muskelschmerzen, meist aber nicht durch das Statin selbst",
+   "Magen-Darm-Beschwerden",
+   "Leicht erhöhte Leberwerte",
+   "Etwas höheres Risiko für Diabetes bei Menschen mit Vorstufe",
+   "Sehr selten: schwerer Muskelabbau"
+  ],
+  "nicht_mit": [
+   "Grapefruit bei Atorvastatin und Simvastatin",
+   "Manche Antibiotika und Pilzmittel",
+   "Akute Leberkrankheit",
+   "Neue Mittel immer mit der Apotheke prüfen"
+  ],
+  "schwanger": "In Schwangerschaft und Stillzeit pausiert man sie meist, sprich schon bei Kinderwunsch mit dem Arzt.",
+  "punkte": [
+   {
+    "titel": "Muskelschmerzen",
+    "text": "In Studien klagten auch viele mit Scheinmittel darüber. Nur etwa 1 von 100 hat sie wirklich durch das Statin."
+   },
+   {
+    "titel": "Nicht selbst absetzen",
+    "text": "Sonst fällt der Schutz weg. Ein anderes Statin oder eine andere Menge hilft oft."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er misst bei Muskelschmerzen den Wert CK. Bei Bedarf wechselt er oder kombiniert mit einem anderen Mittel."
+   }
+  ],
+  "hilft": [
+   "Pflanzenöle, Hafer und Nüsse essen",
+   "Regelmäßig bewegen",
+   "Nicht rauchen",
+   "Blutfette nach einigen Wochen prüfen lassen"
+  ],
+  "mythos": "Irrtum: Statine schaden mehr, als sie nützen. Richtig: Bei hohem Risiko überwiegt der Nutzen klar.",
+  "vorsicht": "Neue starke Muskelschmerzen: am selben Tag zum Arzt. Mit dunklem Urin oder Muskelschwäche: sofort in die Klinik. Gelbe Haut: ebenso. Druck auf der Brust über 5 Minuten oder Lähmung: ruf 112.",
+  "beschwerden": [
+   "hohes-cholesterin",
+   "arteriosklerose",
+   "herzinfarkt"
+  ],
+  "teil": "leber",
+  "quellen": [
+   {
+    "titel": "Deutsche Herzstiftung: Irrtümer über Statine",
+    "url": "https://herzstiftung.de/ihre-herzgesundheit/gesund-bleiben/cholesterin/statine-irrtuemer"
+   },
+   {
+    "titel": "gesundheitsinformation.de: Wann sind Statine sinnvoll?",
+    "url": "https://www.gesundheitsinformation.de/wann-sind-statine-sinnvoll.html"
+   },
+   {
+    "titel": "Apotheken Umschau: Statine",
+    "url": "https://www.apotheken-umschau.de/medikamente/statine-wirkung-nebenwirkungen-was-stimmt-1115191.html"
+   },
+   {
+    "titel": "Embryotox: Rosuvastatin",
+    "url": "https://www.embryotox.de/arzneimittel/details/ansicht/medikament/rosuvastatin"
+   }
+  ]
+ },
+ {
+  "id": "blutverduenner",
+  "gruppe": "medizin",
+  "name": "Blutverdünner",
+  "kurz": "Verhindern gefährliche Blutgerinnsel.",
+  "text": "Das Blut wird nicht dünner, es gerinnt nur langsamer. So bilden sich weniger Gerinnsel. Der Schutz ist wichtig, aber Blutungen sind leichter möglich.",
+  "beispiele": [
+   "Apixaban",
+   "Rivaroxaban",
+   "Edoxaban",
+   "Dabigatran",
+   "Phenprocoumon",
+   "Heparin"
+  ],
+  "wofuer": "Bei Vorhofflimmern, Thrombose, Lungenembolie und manchen künstlichen Herzklappen.",
+  "wirkt": "Damit Blut gerinnt, arbeiten viele Eiweiße zusammen. Apixaban und ähnliche Mittel blockieren direkt eines davon. Phenprocoumon bremst Vitamin K, das die Leber für diese Eiweiße braucht. Bei Phenprocoumon misst man die INR.",
+  "neben": [
+   "Nasenbluten, Zahnfleischbluten, blaue Flecken",
+   "Stärkere Regelblutung",
+   "Blut in Urin oder Stuhl",
+   "Schwere Blutung bei etwa 1 von 100 Menschen, im Alter häufiger"
+  ],
+  "nicht_mit": [
+   "ASS, Ibuprofen und ähnliche nur nach ärztlichem Rat",
+   "Johanniskraut. Künstliche Herzklappe aus Metall: Apixaban und ähnliche sind verboten, hier nimmt man Phenprocoumon",
+   "Manche Antibiotika, Pilzmittel und Mittel gegen Epilepsie",
+   "Phenprocoumon: viel Alkohol und stark wechselnde Mengen grünes Gemüse",
+   "Bei schwachen Nieren muss der Arzt die Menge anpassen"
+  ],
+  "schwanger": "Phenprocoumon kann dem Kind schwer schaden und Apixaban und ähnliche sind nicht empfohlen, darum stellt der Arzt meist auf Heparin um.",
+  "punkte": [
+   {
+    "titel": "Nie auslassen",
+    "text": "Schon wenige vergessene Tage können einen Schlaganfall möglich machen. Frag die Apotheke, was bei einer vergessenen Tablette gilt."
+   },
+   {
+    "titel": "Vor Eingriffen Bescheid sagen",
+    "text": "Sag es vor Operation, Spritze und Zahnbehandlung. Nur der Arzt entscheidet über eine Pause."
+   },
+   {
+    "titel": "Kopf gestoßen",
+    "text": "Nach einem Sturz auf den Kopf sofort in die Notaufnahme, auch wenn es dir gut geht. Eine Blutung kann sich erst später zeigen."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er prüft Nieren und Blutungsrisiko regelmäßig. Bei schweren Blutungen gibt es für viele Mittel Gegenmittel."
+   }
+  ],
+  "hilft": [
+   "Ausweis immer dabeihaben",
+   "Handy-Wecker für die Einnahme stellen",
+   "Weiche Zahnbürste und Elektrorasierer nutzen",
+   "Stolperfallen in der Wohnung beseitigen"
+  ],
+  "mythos": "Irrtum: Mit Blutverdünner verblutet man bei jeder kleinen Wunde. Richtig: Kleine Wunden hören mit etwas längerem Druck auf zu bluten.",
+  "vorsicht": "Blut im Urin oder langes Nasenbluten: am selben Tag zum Arzt. Starke Blutung, Bluterbrechen, schwarzer Stuhl mit Schwäche, Sturz auf den Kopf mit Benommenheit oder Lähmung: ruf 112.",
+  "beschwerden": [
+   "vorhofflimmern",
+   "beinvenenthrombose",
+   "lungenembolie",
+   "schlaganfall"
+  ],
+  "teil": "beinvenen",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Schlaganfällen vorbeugen bei Vorhofflimmern",
+    "url": "https://www.gesundheitsinformation.de/schlaganfaellen-vorbeugen-bei-vorhofflimmern.html"
+   },
+   {
+    "titel": "gesundheitsinformation.de: Lungenembolie: Gerinnungshemmer",
+    "url": "https://www.gesundheitsinformation.de/lungenembolie-behandlung-mit-gerinnungshemmern.html"
+   },
+   {
+    "titel": "Deutsche Herzstiftung: Patientenleitlinie Vorhofflimmern",
+    "url": "https://herzstiftung.de/system/files/2026-10/SD11-Patientenleitlinie-Vorhofflimmern.pdf"
+   },
+   {
+    "titel": "Embryotox: Phenprocoumon",
+    "url": "https://www.embryotox.de/arzneimittel/details/ansicht/medikament/phenprocoumon"
+   }
+  ]
+ },
+ {
+  "id": "metformin-diabetesmittel",
+  "gruppe": "medizin",
+  "name": "Metformin und Diabetes-Tabletten",
+  "kurz": "Senken den Blutzucker bei Typ-2-Diabetes.",
+  "text": "Reichen Essen und Bewegung nicht, kommen Tabletten dazu. Meist beginnt man mit Metformin. Bei Herz- oder Nierenkrankheit gibt es weitere Mittel mit Zusatzschutz.",
+  "beispiele": [
+   "Metformin",
+   "Empagliflozin",
+   "Dapagliflozin",
+   "Sitagliptin",
+   "Glimepirid"
+  ],
+  "wofuer": "Bei Typ-2-Diabetes, Gliflozine auch bei Herzschwäche und Nierenkrankheit.",
+  "wirkt": "Metformin bremst die Zuckerbildung in der Leber. Die Zellen nehmen Zucker besser auf. Gliflozine lassen Zucker mit dem Urin hinaus. Glimepirid treibt die Bauchspeicheldrüse an, mehr Insulin zu bilden.",
+  "neben": [
+   "Metformin: Durchfall, Übelkeit, Bauchweh, meist nur am Anfang",
+   "Metformin über Jahre: weniger Vitamin B12",
+   "Gliflozine: Pilz im Genitalbereich, häufiger Wasserlassen",
+   "Glimepirid: Unterzucker und Gewichtszunahme",
+   "Sehr selten: gefährliche Übersäuerung des Blutes, bei Gliflozinen auch mit fast normalem Zucker"
+  ],
+  "nicht_mit": [
+   "Metformin nicht bei stark geschwächten Nieren",
+   "Viel Alkohol",
+   "Vor manchen Röntgen-Kontrastmitteln nachfragen",
+   "Bei Fieber, Durchfall, Fasten oder vor Operationen die Praxis fragen, was du pausierst"
+  ],
+  "schwanger": "Meist stellt der Arzt auf Insulin um, setze Metformin aber nicht selbst ab, sondern melde dich sofort in der Praxis.",
+  "punkte": [
+   {
+    "titel": "Bauchweh am Anfang",
+    "text": "Es hilft, Metformin zum Essen zu nehmen. Der Arzt steigert langsam."
+   },
+   {
+    "titel": "Kein Unterzucker durch Metformin allein",
+    "text": "Vorsicht gilt aber zusammen mit Insulin oder Glimepirid."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er prüft HbA1c, Nieren und Vitamin B12. Er wählt Mittel, die auch Herz und Nieren schützen."
+   }
+  ],
+  "hilft": [
+   "Nach dem Essen spazieren gehen",
+   "Süße Getränke weglassen",
+   "Zum Essen einnehmen, wenn der Beipackzettel es sagt",
+   "Bei Gliflozinen genug trinken und auf Intimpflege achten",
+   "Traubenzucker dabeihaben, wenn du Glimepirid nimmst"
+  ],
+  "mythos": "Irrtum: Tabletten ersetzen Bewegung und gutes Essen. Richtig: Erst zusammen wirken sie am besten.",
+  "vorsicht": "Anhaltender Durchfall oder Erbrechen: am selben Tag in der Praxis melden. Übelkeit oder Bauchschmerzen mit Gliflozinen: sofort ärztlich prüfen lassen, auch bei normalem Zucker. Starke Übelkeit, tiefe schnelle Atmung, Benommenheit oder Bewusstlosigkeit: ruf 112.",
+  "beschwerden": [
+   "diabetes-typ-2",
+   "polyneuropathie-fuss"
+  ],
+  "teil": "pankreas",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Welche Medikamente helfen bei Typ-2-Diabetes?",
+    "url": "https://www.gesundheitsinformation.de/welche-medikamente-helfen-bei-typ-2-diabetes.html"
+   },
+   {
+    "titel": "diabinfo: Medikamente bei Typ-2-Diabetes",
+    "url": "https://www.diabinfo.de/leben/typ-2-diabetes/behandlung/medikamente.html"
+   },
+   {
+    "titel": "MSD Manual: Nebenwirkungen von Diabetes-Tabletten",
+    "url": "https://www.msdmanuals.com/de/heim/multimedia/table/h%C3%A4ufige-nebenwirkungen-einiger-oral-verabreichter-antidiabetika"
+   },
+   {
+    "titel": "Embryotox: Diabetes mellitus",
+    "url": "https://www.embryotox.de/erkrankungen/details/ansicht/erkrankung/diabetes-mellitus"
+   }
+  ]
+ },
+ {
+  "id": "insulin",
+  "gruppe": "medizin",
+  "name": "Insulin",
+  "kurz": "Bringt Zucker aus dem Blut in die Zellen.",
+  "text": "Insulin ist ein Hormon aus der Bauchspeicheldrüse. Bei Typ-1-Diabetes fehlt es fast ganz. Bei Typ-2-Diabetes braucht man es manchmal zusätzlich.",
+  "beispiele": [
+   "Humaninsulin",
+   "Insulin lispro",
+   "Insulin aspart",
+   "Insulin glargin",
+   "Insulin degludec"
+  ],
+  "wofuer": "Bei Typ-1-Diabetes immer, bei Typ-2-Diabetes, wenn andere Mittel nicht reichen.",
+  "wirkt": "Insulin ist wie ein Schlüssel. Es öffnet die Zellen, damit Zucker hineinkann. Dann sinkt der Blutzucker. Schnelles Insulin wirkt zum Essen, langsames über den ganzen Tag.",
+  "neben": [
+   "Unterzucker: Zittern, Schwitzen, Herzklopfen, Heißhunger",
+   "Gewichtszunahme",
+   "Harte Stellen unter der Haut, wenn man immer an dieselbe Stelle spritzt",
+   "Selten Hautreaktionen"
+  ],
+  "nicht_mit": [
+   "Alkohol kann noch Stunden später Unterzucker auslösen",
+   "Betablocker können Warnzeichen verdecken",
+   "Kortison hebt den Blutzucker",
+   "Viel Sport senkt ihn, sprich die Anpassung ab"
+  ],
+  "schwanger": "Insulin gilt als bevorzugtes Mittel, weil es kaum zum Kind gelangt, der Bedarf ändert sich aber laufend.",
+  "punkte": [
+   {
+    "titel": "Unterzucker sofort behandeln",
+    "text": "Nimm Traubenzucker, Saft oder normale Limo. Keine Light-Getränke. Nach etwa 15 Minuten neu messen."
+   },
+   {
+    "titel": "Bewusstlos: nichts einflößen",
+    "text": "Ruf 112 und leg die Person in die stabile Seitenlage. Geschulte können Glukagon geben."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er passt die Mengen mit dir an. In Schulungen lernst du Spritzen, Messen und Essen einzuschätzen."
+   }
+  ],
+  "hilft": [
+   "Traubenzucker immer dabeihaben",
+   "Spritzstelle jedes Mal wechseln",
+   "Insulin vor Hitze und Frost schützen",
+   "Familie und Kollegen die Warnzeichen erklären",
+   "Vor dem Autofahren messen"
+  ],
+  "mythos": "Irrtum: Insulin macht abhängig oder ist das Ende der Behandlung. Richtig: Es ersetzt nur, was dem Körper fehlt.",
+  "vorsicht": "Lass Insulin nie einfach weg. Häufiger Unterzucker: bald zum Arzt. Bewusstlosigkeit, Krampf oder Erbrechen mit sehr hohem Zucker und tiefer Atmung: ruf 112.",
+  "beschwerden": [
+   "diabetes-typ-2"
+  ],
+  "teil": "pankreas",
+  "quellen": [
+   {
+    "titel": "diabinfo: Diabetes-Notfall",
+    "url": "https://www.diabinfo.de/leben/behandlung/im-notfall.html"
+   },
+   {
+    "titel": "gesundheitsinformation.de: Über- und Unterzuckerung bei Typ-1-Diabetes",
+    "url": "https://www.gesundheitsinformation.de/ueber-und-unterzuckerung-bei-typ-1-diabetes.html"
+   },
+   {
+    "titel": "Embryotox: Humaninsulin",
+    "url": "https://www.embryotox.de/arzneimittel/details/ansicht/medikament/insulin-human"
+   }
+  ]
+ },
+ {
+  "id": "magensaeure-blocker",
+  "gruppe": "medizin",
+  "name": "Magensäure-Blocker",
+  "kurz": "Gegen Sodbrennen und zum Schutz des Magens.",
+  "text": "Diese Mittel heißen auch Protonenpumpenhemmer oder PPI. Sie helfen gut bei Sodbrennen und Magengeschwür. Viele Menschen nehmen sie aber länger als nötig.",
+  "beispiele": [
+   "Omeprazol",
+   "Pantoprazol",
+   "Esomeprazol"
+  ],
+  "wofuer": "Bei Sodbrennen, Magengeschwür und als Magenschutz bei manchen Schmerzmitteln.",
+  "wirkt": "In der Magenwand sitzen kleine Pumpen, die Säure machen. Das Mittel schaltet diese Pumpen ab. So kann die Schleimhaut heilen. Die volle Wirkung kommt erst nach einigen Tagen.",
+  "neben": [
+   "Durchfall, Übelkeit, Bauchweh, Kopfschmerzen",
+   "Nach langer Zeit: weniger Vitamin B12 oder Magnesium",
+   "Vielleicht etwas mehr Knochenbrüche und Darminfekte, das ist nicht sicher belegt"
+  ],
+  "nicht_mit": [
+   "Clopidogrel: Omeprazol kann es abschwächen",
+   "Manche Mittel gegen Pilze und HIV",
+   "Methotrexat in hoher Menge",
+   "Schilddrüsenhormon: Werte prüfen lassen"
+  ],
+  "schwanger": "Wenn Hausmittel nicht reichen, gilt Omeprazol nach Rücksprache als am besten untersucht.",
+  "punkte": [
+   {
+    "titel": "Säure-Schub beim Absetzen",
+    "text": "Nach längerer Einnahme bildet der Magen kurz mehr Säure. Darum verringert man langsam. Sprich den Plan ab."
+   },
+   {
+    "titel": "Wann es länger sinnvoll ist",
+    "text": "Zum Beispiel als Schutz mit Blutverdünner oder dauerhaften Schmerzmitteln. Frag nach, bevor du es weglässt."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er prüft, ob du es noch brauchst. Bei langen Beschwerden macht er eine Magenspiegelung."
+   }
+  ],
+  "hilft": [
+   "Abends früh und leicht essen",
+   "Kopfende des Bettes höher stellen",
+   "Übergewicht verringern",
+   "Alkohol, Rauchen und eigene Auslöser meiden",
+   "Rezeptfrei höchstens zwei Wochen, dann zum Arzt"
+  ],
+  "mythos": "Irrtum: Magenschutz kann man bedenkenlos jahrelang nehmen. Richtig: Man sollte regelmäßig prüfen, ob er noch nötig ist.",
+  "vorsicht": "Schluckprobleme, Gewichtsverlust oder Blutarmut: bald zum Arzt. Schwarzer Stuhl: am selben Tag. Bluterbrechen oder Druck auf der Brust über 5 Minuten: ruf 112.",
+  "beschwerden": [
+   "sodbrennen",
+   "gastritis",
+   "magengeschwuer",
+   "reizmagen"
+  ],
+  "teil": "magen",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Wie wird Reflux behandelt?",
+    "url": "https://www.gesundheitsinformation.de/wie-wird-reflux-behandelt.html"
+   },
+   {
+    "titel": "MSD Manual: Medikamente gegen überschüssige Magensäure",
+    "url": "https://www.msdmanuals.com/de/heim/verdauungsst%C3%B6rungen/gastritis-und-peptisches-geschw%C3%BCr/medikamente-zur-behandlung-von-%C3%BCbersch%C3%BCssiger-magens%C3%A4ure"
+   },
+   {
+    "titel": "Apotheken Umschau: Magensäureblocker",
+    "url": "https://www.apotheken-umschau.de/medikamente/basiswissen/magensaeureblocker-wirkung-und-nebenwirkungen-718281.html"
+   },
+   {
+    "titel": "Embryotox: Omeprazol",
+    "url": "https://www.embryotox.de/arzneimittel/details/ansicht/medikament/omeprazol"
+   }
+  ]
+ },
+ {
+  "id": "antibiotika",
+  "gruppe": "medizin",
+  "name": "Antibiotika",
+  "kurz": "Wirken gegen Bakterien, nicht gegen Viren.",
+  "text": "Antibiotika retten bei schweren Infektionen Leben. Gegen Erkältung und Grippe helfen sie nicht. Unnötiger Gebrauch macht Bakterien widerstandsfähig.",
+  "beispiele": [
+   "Amoxicillin",
+   "Penicillin V",
+   "Cefuroxim",
+   "Doxycyclin",
+   "Azithromycin",
+   "Ciprofloxacin"
+  ],
+  "wofuer": "Bei bakteriellen Infektionen, zum Beispiel mancher Lungen- oder Nierenbeckenentzündung.",
+  "wirkt": "Manche zerstören die Hülle der Bakterien. Andere stoppen ihr Wachstum. Menschliche Zellen sind anders gebaut und bleiben meist verschont. Gute Darmbakterien trifft es aber auch.",
+  "neben": [
+   "Durchfall, Übelkeit, Bauchweh",
+   "Pilzinfektion in der Scheide oder im Mund",
+   "Hautausschlag, selten schwere Allergie",
+   "Selten schwere Darmentzündung, auch noch Wochen danach",
+   "Fluorchinolone wie Ciprofloxacin: selten Schäden an Sehnen und Nerven"
+  ],
+  "nicht_mit": [
+   "Frühere Allergie auf das Mittel",
+   "Milch und Kalzium zusammen mit manchen Mitteln, zum Beispiel Doxycyclin",
+   "Blutverdünner: INR kann sich ändern",
+   "Ciprofloxacin nicht mit Kortison ohne Rat: Sehnen können reißen",
+   "Doxycyclin: starke Sonne meiden"
+  ],
+  "schwanger": "Penicilline und Cephalosporine sind am besten untersucht und dürfen nach ärztlicher Verordnung genommen werden, sag bei jedem Antibiotikum, dass du schwanger bist.",
+  "punkte": [
+   {
+    "titel": "Wie lange nehmen",
+    "text": "Nimm es genau so lange, wie der Arzt sagt. Hör nicht selbst früher auf, außer bei Warnzeichen wie Allergie oder Sehnenschmerz. Heb nichts für später auf."
+   },
+   {
+    "titel": "Resistenz",
+    "text": "Bakterien können lernen, zu überleben. Dann wirkt das Mittel nicht mehr. Darum nur nehmen, wenn es nötig ist."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er prüft, ob Bakterien wahrscheinlich sind. Bei Bedarf testet er im Labor, welches Mittel wirkt."
+   }
+  ],
+  "hilft": [
+   "Mit einem Glas Wasser nehmen",
+   "Gleiche Abstände einhalten",
+   "Nachfragen, ob du Milch meiden sollst",
+   "Allergien immer nennen",
+   "Hände waschen und impfen lassen, das spart Antibiotika"
+  ],
+  "mythos": "Irrtum: Grüner Schleim braucht immer ein Antibiotikum. Richtig: Auch Viren machen gelben oder grünen Schleim.",
+  "vorsicht": "Hautausschlag, starker oder blutiger Durchfall: am selben Tag in der Praxis melden. Atemnot, geschwollenes Gesicht oder Kreislaufkollaps: ruf 112. Wird es trotz Mittel schlimmer: rasch zum Arzt. Schmerzende Sehne, starke Muskelschmerzen oder Kribbeln unter Ciprofloxacin: nicht weiter nehmen und sofort den Arzt anrufen.",
+  "beschwerden": [
+   "blasenentzuendung",
+   "lungenentzuendung",
+   "mandelentzuendung",
+   "durchfall"
+  ],
+  "teil": "",
+  "quellen": [
+   {
+    "titel": "MSD Manual: Übersicht über Antibiotika",
+    "url": "https://www.msdmanuals.com/de-de/heim/infektionen/antibiotika/%C3%BCbersicht-%C3%BCber-antibiotika"
+   },
+   {
+    "titel": "TK: Mit Antibiotika richtig umgehen",
+    "url": "https://www.tk.de/techniker/gesundheit-und-medizin/behandlungen-und-medizin/arzneimittel-medizinische-hintergruende/mit-antibiotika-richtig-umgehen-2021402"
+   },
+   {
+    "titel": "RKI: Clostridioides difficile",
+    "url": "https://www.rki.de/DE/Aktuelles/Publikationen/RKI-Ratgeber/Ratgeber/Ratgeber_Clostridium.html"
+   },
+   {
+    "titel": "Embryotox: Bakterielle Infektionen",
+    "url": "https://www.embryotox.de/erkrankungen/details/ansicht/erkrankung/infektionen-bakterielle"
+   }
+  ]
+ },
+ {
+  "id": "kortison",
+  "gruppe": "medizin",
+  "name": "Kortison",
+  "kurz": "Bremst starke Entzündungen.",
+  "text": "Kortison ähnelt einem Hormon, das dein Körper selbst bildet. Es wirkt schnell gegen Entzündung und Allergie. Ob es Nebenwirkungen macht, hängt stark von Form, Menge und Dauer ab.",
+  "beispiele": [
+   "Prednisolon",
+   "Methylprednisolon",
+   "Hydrocortison",
+   "Dexamethason",
+   "Budesonid"
+  ],
+  "wofuer": "Bei Rheuma, Asthma, Allergien, Hautkrankheiten und Schüben anderer Entzündungen.",
+  "wirkt": "Es bremst Abwehrzellen und ihre Botenstoffe. Schwellung, Rötung und Schmerz gehen zurück. Salbe und Spray wirken vor allem dort, wo man sie aufträgt. Tabletten wirken im ganzen Körper.",
+  "neben": [
+   "Tabletten kurz: Schlafprobleme, Hunger, Unruhe, höherer Blutzucker",
+   "Tabletten lange: dünne Knochen, mehr Infekte, Gewichtszunahme, hoher Blutdruck",
+   "Creme lange: dünne Haut",
+   "Spray: Heiserkeit oder Pilz im Mund"
+  ],
+  "nicht_mit": [
+   "Ibuprofen und ähnliche: Gefahr für den Magen",
+   "Diabetes: Blutzucker öfter messen",
+   "Lebendimpfungen bei längerer Einnahme von Tabletten",
+   "Unbehandelte Infektionen",
+   "Grüner Star: Augenarzt informieren"
+  ],
+  "schwanger": "Sprays und Cremes sind meist weiter möglich, Tabletten nur nach genauer Absprache mit dem Arzt, setze sie aber nie selbst ab.",
+  "punkte": [
+   {
+    "titel": "Nie plötzlich absetzen",
+    "text": "Nach längerer Einnahme bildet der Körper zu wenig eigenes Kortison. Plötzliches Weglassen kann lebensgefährlich sein. Der Arzt verringert langsam."
+   },
+   {
+    "titel": "Am besten morgens",
+    "text": "Morgens passt es zum eigenen Rhythmus des Körpers. Frag aber, was für dich gilt."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er sucht die kleinste wirksame Menge. Er schützt die Knochen und prüft Zucker und Blutdruck."
+   }
+  ],
+  "hilft": [
+   "Creme dünn und nur so lange wie besprochen nutzen",
+   "Nach dem Inhalieren den Mund ausspülen",
+   "Bei langer Einnahme Krafttraining und kalziumreiches Essen",
+   "Notfallausweis bei Dauereinnahme tragen"
+  ],
+  "mythos": "Irrtum: Kortison ist immer gefährlich. Richtig: Richtig genutzt überwiegt der Nutzen oft klar, besonders bei Creme und Spray.",
+  "vorsicht": "Fieber oder starker Durst unter Tabletten: am selben Tag zum Arzt. Schwarzer Stuhl: ebenso. Starke Schwäche, Erbrechen und Kreislaufkollaps nach dem Weglassen: ruf 112.",
+  "beschwerden": [
+   "asthma",
+   "rheumatoide-arthritis",
+   "neurodermitis",
+   "osteoporose"
+  ],
+  "teil": "",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Kortison richtig anwenden",
+    "url": "https://www.gesundheitsinformation.de/kortison-richtig-anwenden-und-nebenwirkungen-vermeiden.html"
+   },
+   {
+    "titel": "Deutsche Rheuma-Liga: Therapieregeln bei Kortison",
+    "url": "https://www.rheuma-liga.de/rheuma/therapie/medikamententherapie/therapieregeln-bei-kortison-praeparaten"
+   },
+   {
+    "titel": "MSD Manual: Kortikosteroide, Einsatz und Nebenwirkungen",
+    "url": "https://www.msdmanuals.com/de/heim/multimedia/table/kortikosteroide-einsatz-und-nebenwirkungen"
+   }
+  ]
+ },
+ {
+  "id": "asthmaspray",
+  "gruppe": "medizin",
+  "name": "Asthmaspray",
+  "kurz": "Ein Spray hilft sofort, ein anderes beugt vor.",
+  "text": "Es gibt zwei Arten von Asthmaspray. Das Bedarfsspray öffnet schnell die Atemwege. Das Dauerspray mit Kortison beruhigt die Entzündung und verhindert Anfälle. Manche Sprays enthalten beides.",
+  "beispiele": [
+   "Salbutamol",
+   "Formoterol",
+   "Salmeterol",
+   "Budesonid",
+   "Beclometason"
+  ],
+  "wofuer": "Bei Asthma, manche auch bei COPD.",
+  "wirkt": "Bei Asthma sind die Atemwege entzündet und verkrampft. Bedarfssprays entspannen die Muskeln in den Bronchien. Das geht in wenigen Minuten. Kortison zum Einatmen lässt die Schwellung über Tage abklingen.",
+  "neben": [
+   "Bedarfsspray: Zittern, Herzklopfen, Unruhe",
+   "Kortisonspray: Heiserkeit, Pilz im Mund",
+   "Selten Kopfschmerzen und Muskelkrämpfe"
+  ],
+  "nicht_mit": [
+   "Manche Betablocker können die Atemwege verengen, auch als Augentropfen",
+   "ASS und Ibuprofen lösen bei einigen Menschen Anfälle aus",
+   "Lang wirkende Mittel bei Asthma nie ohne Kortison",
+   "Bei Herzrhythmus-Störungen den Arzt informieren"
+  ],
+  "schwanger": "Setze dein Spray nicht ab, denn ein schlecht behandeltes Asthma ist für das Kind gefährlicher.",
+  "punkte": [
+   {
+    "titel": "Richtig inhalieren",
+    "text": "Viele machen Fehler beim Einatmen. Lass es dir in Praxis oder Apotheke zeigen. Ein Vorsatzrohr hilft."
+   },
+   {
+    "titel": "Zu oft Bedarfsspray",
+    "text": "Brauchst du es mehr als zweimal pro Woche, ist das Asthma nicht gut eingestellt."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er prüft die Lunge und passt den Plan an. Bei schwerem Asthma gibt es besondere Spritzen."
+   }
+  ],
+  "hilft": [
+   "Dauerspray auch an guten Tagen nehmen",
+   "Danach Mund ausspülen oder etwas essen",
+   "Bedarfsspray immer dabeihaben",
+   "Notfallplan aufschreiben lassen",
+   "Nicht rauchen und Auslöser meiden"
+  ],
+  "mythos": "Irrtum: Das Kortisonspray braucht man nur im Anfall. Richtig: Als Dauerspray wirkt es nur, wenn man es regelmäßig nimmt. Kombisprays nimmst du so, wie es in deinem Plan steht.",
+  "vorsicht": "Mehr Beschwerden als sonst: am selben Tag zum Arzt. Im Anfall: aufrecht hinsetzen und Bedarfsspray wie im Notfallplan nutzen. Wird es nicht rasch besser, kannst du kaum sprechen oder werden Lippen blau: ruf 112.",
+  "beschwerden": [
+   "asthma",
+   "copd"
+  ],
+  "teil": "bronchien",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Medikamente für Menschen mit Asthma",
+    "url": "https://www.gesundheitsinformation.de/medikamente-fuer-menschen-mit-asthma.html"
+   },
+   {
+    "titel": "Lungeninformationsdienst: Asthma-Therapie",
+    "url": "https://www.lungeninformationsdienst.de/krankheiten/asthma/therapien"
+   },
+   {
+    "titel": "TK: Asthma-Medikamente in der Schwangerschaft",
+    "url": "https://www.tk.de/techniker/krankheit-und-behandlungen/erkrankungen/behandlungen-und-medizin/asthma-bronchiale/asthma-medikamente-in-der-schwangerschaft-2013312"
+   }
+  ]
+ },
+ {
+  "id": "schilddruesenhormon",
+  "gruppe": "medizin",
+  "name": "Schilddrüsenhormon",
+  "kurz": "Ersetzt, was die Schilddrüse nicht mehr macht.",
+  "text": "Bei einer Unterfunktion bildet die Schilddrüse zu wenig Hormon. Die Tablette ersetzt es. Richtig eingestellt hat sie kaum Nebenwirkungen.",
+  "beispiele": [
+   "Levothyroxin"
+  ],
+  "wofuer": "Bei Unterfunktion der Schilddrüse und nach einer Schilddrüsen-Operation.",
+  "wirkt": "Das Hormon ist das gleiche wie im Körper. Es steuert, wie schnell der Stoffwechsel läuft. Es wirkt auf Herz, Wärme, Verdauung und Stimmung. Bis sich der Wert einpendelt, vergehen mehrere Wochen.",
+  "neben": [
+   "Bei passender Menge meist keine",
+   "Zu viel: Herzklopfen, Schwitzen, Zittern, Schlafprobleme, Gewichtsverlust",
+   "Zu viel über lange Zeit: dünnere Knochen und Vorhofflimmern",
+   "Zu wenig: müde, frieren, Verstopfung"
+  ],
+  "nicht_mit": [
+   "Kaffee und Milch direkt dazu",
+   "Eisen, Kalzium und Magnesium: mit einigen Stunden Abstand",
+   "Magensäure-Blocker: Werte prüfen lassen",
+   "Herzkrankheit: Arzt steigert langsam",
+   "Biotin stört die Blutwerte"
+  ],
+  "schwanger": "Nimm es unbedingt weiter und lass den TSH-Wert früh prüfen, denn der Bedarf steigt meist.",
+  "punkte": [
+   {
+    "titel": "Nüchtern nehmen",
+    "text": "Meist morgens mit Wasser, 30 bis 60 Minuten vor dem Frühstück. Wichtig ist, dass du es jeden Tag gleich machst."
+   },
+   {
+    "titel": "Nicht selbst verändern",
+    "text": "Mehr zu nehmen hilft nicht gegen Müdigkeit und kann dem Herzen schaden."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er misst TSH nach einigen Wochen und passt an. Bei nur leicht erhöhtem TSH prüft er, ob du es wirklich brauchst."
+   }
+  ],
+  "hilft": [
+   "Tablette neben das Bett legen",
+   "Bis zum Frühstück nur Wasser trinken",
+   "Packungen nicht ohne Rückfrage wechseln",
+   "Kontrolltermine einhalten"
+  ],
+  "mythos": "Irrtum: Schilddrüsenhormon ist ein Mittel zum Abnehmen. Richtig: Dafür ist es gefährlich und nicht erlaubt.",
+  "vorsicht": "Herzklopfen, Unruhe oder starke Gewichtsänderung: bald zum Arzt. Druck auf der Brust über 5 Minuten, Atemnot oder Ohnmacht: ruf 112.",
+  "beschwerden": [
+   "schilddruesenunterfunktion",
+   "schilddruesenentzuendung"
+  ],
+  "teil": "schilddruese",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Schilddrüsenhormone richtig einnehmen",
+    "url": "https://www.gesundheitsinformation.de/schilddruesenhormone-richtig-einnehmen.html"
+   },
+   {
+    "titel": "Embryotox: Levothyroxin",
+    "url": "https://www.embryotox.de/arzneimittel/details/ansicht/medikament/thyroxin"
+   },
+   {
+    "titel": "Verbraucherzentrale: Tabletten und Essen",
+    "url": "https://www.verbraucherzentrale.de/wissen/lebensmittel/gesund-ernaehren/tabletten-tropfen-co-vertragen-die-sich-mit-dem-essen-48717"
+   }
+  ]
+ },
+ {
+  "id": "antidepressiva",
+  "gruppe": "medizin",
+  "name": "Antidepressiva",
+  "kurz": "Helfen bei Depression, Angst und Zwang.",
+  "text": "Antidepressiva können bei mittlerer und schwerer Depression helfen. Die Wirkung braucht Geduld. Oft ist die Kombination mit Psychotherapie am besten.",
+  "beispiele": [
+   "Sertralin",
+   "Citalopram",
+   "Escitalopram",
+   "Venlafaxin",
+   "Mirtazapin",
+   "Amitriptylin"
+  ],
+  "wofuer": "Bei Depression, Angststörung und Zwang, manche auch bei Nervenschmerzen.",
+  "wirkt": "Nervenzellen reden über Botenstoffe wie Serotonin miteinander. Die Mittel sorgen dafür, dass mehr davon da ist. Das Gehirn passt sich langsam an. Darum dauert es meist 2 bis 4 Wochen.",
+  "neben": [
+   "Am Anfang Übelkeit, Unruhe, Kopfschmerzen",
+   "Mundtrockenheit und Schwitzen",
+   "Weniger Lust auf Sex",
+   "Müdigkeit und Gewichtszunahme, vor allem bei Mirtazapin",
+   "Am Anfang selten mehr Suizidgedanken, vor allem unter 25 Jahren"
+  ],
+  "nicht_mit": [
+   "Johanniskraut: gefährlich viel Serotonin",
+   "Bestimmte Mittel wie Tramadol, Triptane und Linezolid nur nach Rückfrage",
+   "Blutverdünner und Ibuprofen: mehr Blutungen möglich",
+   "Alkohol",
+   "Manche Herzrhythmus-Störungen. MAO-Hemmer (ältere Mittel gegen Depression): lebensgefährlich"
+  ],
+  "schwanger": "Setze es nicht selbst ab, denn gut untersuchte Mittel wie Sertralin können oft weiter genommen werden.",
+  "punkte": [
+   {
+    "titel": "Die ersten Wochen",
+    "text": "Nebenwirkungen kommen oft vor der Besserung. Meist lassen sie nach. Halte engen Kontakt zur Praxis."
+   },
+   {
+    "titel": "Langsam aufhören",
+    "text": "Nach der Besserung nimmt man sie meist noch 6 bis 12 Monate. Dann verringert der Arzt über Wochen."
+   },
+   {
+    "titel": "Beschwerden beim Absetzen",
+    "text": "Schwindel, Schlafprobleme und Reizbarkeit sind möglich. Süchtig im engen Sinn machen sie nicht."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er kann die Menge anpassen oder das Mittel wechseln. Er hilft auch beim Platz für Psychotherapie."
+   }
+  ],
+  "hilft": [
+   "Jeden Tag zur gleichen Zeit nehmen",
+   "Einer vertrauten Person davon erzählen",
+   "Bewegung und Tageslicht einplanen",
+   "Stimmung kurz im Kalender notieren"
+  ],
+  "mythos": "Irrtum: Antidepressiva verändern die Persönlichkeit. Richtig: Sie sollen dir helfen, wieder du selbst zu sein.",
+  "vorsicht": "Starke Unruhe oder dunkle Gedanken am Anfang: am selben Tag in der Praxis melden. Hohes Fieber mit Zittern und Verwirrtheit: ruf 112. Suizidgedanken in akuter Gefahr: ruf 112. Reden hilft auch: Telefonseelsorge 0800 1110111, kostenlos, rund um die Uhr.",
+  "beschwerden": [
+   "depression",
+   "angststoerung",
+   "panikstoerung",
+   "burnout"
+  ],
+  "teil": "hirn",
+  "quellen": [
+   {
+    "titel": "Stiftung Deutsche Depressionshilfe: Medikamente",
+    "url": "https://www.deutsche-depressionshilfe.de/depression-infos-und-hilfe/behandlung/medikamentoese-behandlung"
+   },
+   {
+    "titel": "MSD Manual: Medikamente bei Depressionen",
+    "url": "https://www.msdmanuals.com/de/heim/psychische-gesundheitsst%C3%B6rungen/affektive-st%C3%B6rungen/medikamente-zur-behandlung-von-depressionen"
+   },
+   {
+    "titel": "Embryotox: Sertralin",
+    "url": "https://www.embryotox.de/arzneimittel/details/ansicht/medikament/sertralin"
+   }
+  ]
+ },
+ {
+  "id": "schlafmittel",
+  "gruppe": "medizin",
+  "name": "Schlafmittel",
+  "kurz": "Nur für kurze Zeit gedacht.",
+  "text": "Schlafmittel können in einer schweren Zeit helfen. Die Ursache lösen sie nicht. Stärkere Mittel können schon nach wenigen Wochen abhängig machen.",
+  "beispiele": [
+   "Zolpidem",
+   "Zopiclon",
+   "Lormetazepam",
+   "Diphenhydramin",
+   "Doxylamin",
+   "Melatonin"
+  ],
+  "wofuer": "Bei starken Schlafproblemen für kurze Zeit.",
+  "wirkt": "Die meisten starken Schlafmittel verstärken einen Bremsstoff im Gehirn. Du wirst müde und die Muskeln entspannen. Rezeptfreie Mittel blockieren oft Histamin, das wach hält. Der Schlaf ist damit aber nicht ganz natürlich.",
+  "neben": [
+   "Müde und benommen am nächsten Tag",
+   "Schwindel und Stürze, vor allem im Alter",
+   "Gedächtnislücken, selten Schlafwandeln",
+   "Abhängigkeit und Gewöhnung",
+   "Nach dem Absetzen vorübergehend schlechterer Schlaf"
+  ],
+  "nicht_mit": [
+   "Alkohol: lebensgefährlich",
+   "Opioide und andere Beruhigungsmittel: Atmung kann aussetzen",
+   "Schlafapnoe und schwere Lungenkrankheit",
+   "Muskelschwäche (Myasthenie)",
+   "Frühere Sucht",
+   "Rezeptfreie Mittel: Vorsicht bei grünem Star und großer Prostata"
+  ],
+  "schwanger": "Nur kurz und nach ärztlichem Rat, vor allem kurz vor der Geburt können sie dem Baby schaden.",
+  "punkte": [
+   {
+    "titel": "Was besser hilft",
+    "text": "Am besten wirkt eine Verhaltenstherapie für den Schlaf. Es gibt sie auch als App auf Rezept."
+   },
+   {
+    "titel": "Nie plötzlich stoppen",
+    "text": "Nach längerer Einnahme drohen Unruhe und sogar Krampfanfälle. Der Arzt verringert in kleinen Schritten."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er sucht nach Gründen wie Schmerz, Depression oder Atemaussetzern. Er hilft auch beim Aufhören."
+   }
+  ],
+  "hilft": [
+   "Jeden Tag zur gleichen Zeit aufstehen",
+   "Nur ins Bett gehen, wenn du müde bist",
+   "Ab Mittag kein Kaffee",
+   "Handy und Uhr weglegen",
+   "Nach der Einnahme nicht mehr Auto fahren, auch am nächsten Morgen nicht, wenn du müde bist oder weniger als 8 Stunden vergangen sind"
+  ],
+  "mythos": "Irrtum: Rezeptfreie Schlafmittel sind harmlos. Richtig: Auch sie machen benommen und können vor allem Älteren schaden.",
+  "vorsicht": "Schläfst du über 4 Wochen schlecht, geh zum Arzt. Ist jemand nach Schlafmitteln nicht weckbar oder atmet langsam: ruf 112. Bei Suizidgedanken in akuter Gefahr: ruf 112.",
+  "beschwerden": [
+   "schlafstoerungen",
+   "schlafapnoe",
+   "restless-legs"
+  ],
+  "teil": "hirn",
+  "quellen": [
+   {
+    "titel": "TK: Schlaf- und Beruhigungsmittel absetzen",
+    "url": "https://www.tk.de/techniker/krankheit-und-behandlungen/erkrankungen/behandlungen-und-medizin/sucht/medikamentenabhaengigkeit-absetzen-schlaf-und-beruhigungsmittel-2018072"
+   },
+   {
+    "titel": "AOK: Schlafmittel, was du wissen solltest",
+    "url": "https://www.aok.de/pk/magazin/wohlbefinden/schlaf/schlafmittel-bei-schlafstoerungen-was-sie-wissen-sollten/"
+   },
+   {
+    "titel": "Embryotox: Zolpidem",
+    "url": "https://www.embryotox.de/arzneimittel/details/ansicht/medikament/zolpidem"
+   }
+  ]
+ },
+ {
+  "id": "heuschnupfenmittel",
+  "gruppe": "medizin",
+  "name": "Heuschnupfenmittel",
+  "kurz": "Tabletten, Nasenspray und Augentropfen.",
+  "text": "Bei Heuschnupfen hält der Körper Pollen für gefährlich. Tabletten und Sprays lindern Niesen, Jucken und laufende Nase. Kortison-Nasenspray wirkt meist am besten.",
+  "beispiele": [
+   "Cetirizin",
+   "Loratadin",
+   "Desloratadin",
+   "Azelastin",
+   "Mometason",
+   "Fluticason"
+  ],
+  "wofuer": "Bei Heuschnupfen, Hausstauballergie und manche auch bei Nesselsucht.",
+  "wirkt": "Bei einer Allergie schütten Zellen Histamin aus. Das macht Jucken und Niesen. Antihistaminika blockieren diesen Stoff. Kortison-Nasenspray dämpft die ganze Entzündung in der Nase.",
+  "neben": [
+   "Tabletten: Müdigkeit, Kopfschmerzen, trockener Mund",
+   "Kortison-Nasenspray: Nasenbluten, trockene Nase",
+   "Azelastin-Spray: bitterer Geschmack"
+  ],
+  "nicht_mit": [
+   "Alkohol und Beruhigungsmittel verstärken Müdigkeit",
+   "Ältere Mittel wie Dimetinden: vor dem Autofahren vorsichtig sein",
+   "Schwache Nieren: vorher fragen",
+   "Tabletten einige Tage vor einem Allergietest weglassen, aber nur nach Absprache"
+  ],
+  "schwanger": "Loratadin und Cetirizin sind gut untersucht, frag trotzdem vorher Arzt oder Apotheke.",
+  "punkte": [
+   {
+    "titel": "Spray braucht Zeit",
+    "text": "Kortison-Nasenspray wirkt voll erst nach einigen Tagen. Beginne früh und nimm es täglich in der Pollenzeit."
+   },
+   {
+    "titel": "Müdigkeit testen",
+    "text": "Neuere Mittel machen weniger müde. Probiere sie zuerst abends aus."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Ein Allergietest zeigt den Auslöser. Eine Behandlung über etwa 3 Jahre kann die Allergie dauerhaft abschwächen."
+   }
+  ],
+  "hilft": [
+   "Pollenflug-Vorhersage nutzen",
+   "Abends Haare waschen und Kleidung nicht im Schlafzimmer lassen",
+   "Nase mit Salzwasser spülen",
+   "Spray leicht nach außen sprühen, nicht auf die Nasenscheidewand"
+  ],
+  "mythos": "Irrtum: Kortison-Nasenspray schadet dem ganzen Körper. Richtig: Es wirkt vor allem in der Nase, sehr wenig kommt ins Blut.",
+  "vorsicht": "Pfeifen beim Atmen oder Husten nachts: bald zum Arzt, es kann Asthma sein. Atemnot, geschwollene Zunge oder Kreislaufkollaps: ruf 112.",
+  "beschwerden": [
+   "heuschnupfen",
+   "hausstauballergie",
+   "nesselsucht",
+   "asthma"
+  ],
+  "teil": "nase",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Welche Medikamente können Heuschnupfen lindern?",
+    "url": "https://www.gesundheitsinformation.de/welche-medikamente-koennen-heuschnupfen-lindern.html"
+   },
+   {
+    "titel": "gesundheitsinformation.de: Was kann allergischen Schnupfen lindern?",
+    "url": "https://www.gesundheitsinformation.de/was-kann-allergischen-schnupfen-lindern.html"
+   },
+   {
+    "titel": "Embryotox: Allergie",
+    "url": "https://www.embryotox.de/erkrankungen/details/ansicht/erkrankung/allergie"
+   }
+  ]
+ },
+ {
+  "id": "abschwellendes-nasenspray",
+  "gruppe": "medizin",
+  "name": "Abschwellendes Nasenspray",
+  "kurz": "Macht die Nase schnell frei, aber nur kurz nutzen.",
+  "text": "Diese Sprays öffnen eine verstopfte Nase in Minuten. Nach etwa einer Woche gewöhnt sich die Schleimhaut daran. Dann schwillt sie ohne Spray erst recht zu.",
+  "beispiele": [
+   "Xylometazolin",
+   "Oxymetazolin"
+  ],
+  "wofuer": "Bei verstopfter Nase durch Erkältung oder Nebenhöhlenentzündung.",
+  "wirkt": "Die Nasenschleimhaut hat viele kleine Blutgefäße. Bei Schnupfen sind sie weit und geschwollen. Das Spray zieht sie eng zusammen. So wird Platz für die Luft.",
+  "neben": [
+   "Brennen und trockene Nase",
+   "Nasenbluten",
+   "Nase schwillt nach dem Ende stärker zu",
+   "Bei zu langem Gebrauch: Gewöhnung und geschädigte Schleimhaut",
+   "Selten Herzklopfen und höherer Blutdruck"
+  ],
+  "nicht_mit": [
+   "Trockene, verkrustete Nase",
+   "Schwere Herzkrankheit oder sehr hoher Blutdruck: vorher fragen",
+   "Bestimmte Mittel gegen Depression (MAO-Hemmer)",
+   "Grüner Star",
+   "Kinder nur mit passendem Kinderspray"
+  ],
+  "schwanger": "Nach Embryotox ist es kurz und wie im Beipackzettel möglich, Salzwasserspray ist die sanftere Wahl.",
+  "punkte": [
+   {
+    "titel": "Höchstens eine Woche",
+    "text": "Nutze es nur 5 bis 7 Tage. Mach danach eine lange Pause."
+   },
+   {
+    "titel": "Wenn du nicht loskommst",
+    "text": "Erst ein Nasenloch entwöhnen, dann das andere. Salzwasserspray hilft in dieser Zeit."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er sucht nach Allergie, Polypen oder krummer Nasenscheidewand. Kortison-Nasenspray kann die Entwöhnung erleichtern."
+   }
+  ],
+  "hilft": [
+   "Meersalzspray oder Nasenspülung nutzen",
+   "Viel trinken und Luft nicht zu trocken halten",
+   "Mit leicht erhöhtem Kopf schlafen",
+   "Öffnungsdatum auf die Flasche schreiben",
+   "Spray nicht mit anderen teilen"
+  ],
+  "mythos": "Irrtum: Dauer-Schnupfen braucht mehr Spray. Richtig: Oft ist das Spray selbst der Grund.",
+  "vorsicht": "Verstopfte Nase über 2 Wochen: zum Arzt. Fieber, starke Gesichtsschmerzen oder geschwollenes Auge: am selben Tag. Hat ein kleines Kind Spray geschluckt und wird schläfrig: ruf 112.",
+  "beschwerden": [
+   "erkaeltung-schnupfen",
+   "nasennebenhoehlenentzuendung",
+   "nasenbluten"
+  ],
+  "teil": "nase",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Welche Medikamente können Heuschnupfen lindern?",
+    "url": "https://www.gesundheitsinformation.de/welche-medikamente-koennen-heuschnupfen-lindern.html"
+   },
+   {
+    "titel": "Embryotox: Xylometazolin",
+    "url": "https://www.embryotox.de/arzneimittel/details/ansicht/medikament/xylometazolin"
+   },
+   {
+    "titel": "aponet.de: Nasenspray, wie man sich von der Sucht befreit",
+    "url": "https://www.aponet.de/artikel/nasenspray-wie-man-sich-von-der-sucht-befreit-20620"
+   }
+  ]
+ },
+ {
+  "id": "antibabypille",
+  "gruppe": "medizin",
+  "name": "Antibabypille",
+  "kurz": "Verhütet sicher, wenn man sie richtig nimmt.",
+  "text": "Die Pille enthält weibliche Hormone. Es gibt Kombi-Pillen mit zwei Hormonen und Pillen mit nur einem Hormon. Richtig genommen verhütet sie sehr sicher.",
+  "beispiele": [
+   "Ethinylestradiol mit Levonorgestrel",
+   "Ethinylestradiol mit Dienogest",
+   "Desogestrel",
+   "Drospirenon"
+  ],
+  "wofuer": "Zur Verhütung, manchmal auch bei starken Regelschmerzen oder Endometriose.",
+  "wirkt": "Die Hormone verhindern meist den Eisprung. Der Schleim am Muttermund wird dicker. So kommen Samenzellen schlechter durch. Die Schleimhaut in der Gebärmutter baut sich weniger auf.",
+  "neben": [
+   "Zwischenblutungen, Brustspannen, Übelkeit",
+   "Stimmungsschwankungen, weniger Lust",
+   "Kopfschmerzen",
+   "Selten Blutgerinnsel in Bein, Lunge oder Gehirn, vor allem bei der Kombi-Pille"
+  ],
+  "nicht_mit": [
+   "Kombi-Pille nicht bei früherer Thrombose oder Gerinnungsstörung",
+   "Nicht bei Migräne mit Aura, also mit Sehstörungen",
+   "Ab 35 und Raucherin: keine Kombi-Pille",
+   "Hoher Blutdruck, Brustkrebs jetzt oder früher und schwere Leberkrankheit",
+   "Johanniskraut, manche Epilepsie- und Tuberkulosemittel schwächen sie ab",
+   "Tirzepatid kann sie abschwächen"
+  ],
+  "schwanger": "Bist du schwanger, hör mit der Pille auf und geh zum Frauenarzt, ein versehentliches Weiternehmen am Anfang ist meist kein Grund zur Sorge. In den ersten Monaten der Stillzeit ist die Kombi-Pille nicht geeignet.",
+  "punkte": [
+   {
+    "titel": "Erbrechen und Durchfall",
+    "text": "Passiert das in den ersten 3 bis 4 Stunden, wirkt die Pille vielleicht nicht. Lies im Beipackzettel, was dann gilt."
+   },
+   {
+    "titel": "Antibiotika",
+    "text": "Die meisten stören die Pille nach heutigem Wissen nicht. Ausnahmen sind einige Mittel gegen Tuberkulose."
+   },
+   {
+    "titel": "Pille ist nicht gleich Pille",
+    "text": "Kombi-Pillen mit Levonorgestrel haben ein eher niedriges Thrombose-Risiko. Frag nach deinem Risiko."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er fragt nach Thrombosen in der Familie und misst den Blutdruck. Er kennt auch Verhütung ohne Hormone."
+   }
+  ],
+  "hilft": [
+   "Zur gleichen Zeit nehmen, Handy-Wecker stellen",
+   "Nicht rauchen",
+   "Vor Operationen und langem Liegen Bescheid sagen",
+   "Kondome schützen zusätzlich vor Infektionen",
+   "Warnzeichen einer Thrombose kennen"
+  ],
+  "mythos": "Irrtum: Die Pille braucht regelmäßige Pausen zur Erholung. Richtig: Pausen bringen nichts und erhöhen danach wieder das Thrombose-Risiko.",
+  "vorsicht": "Ein Bein ist plötzlich dick, warm und schmerzt: am selben Tag zum Arzt. Atemnot, Druck auf der Brust, Lähmung, Sehausfall oder heftigster Kopfschmerz: ruf 112.",
+  "beschwerden": [
+   "beinvenenthrombose",
+   "lungenembolie",
+   "regelschmerzen",
+   "endometriose"
+  ],
+  "teil": "gebaermutter",
+  "quellen": [
+   {
+    "titel": "familienplanung.de: Die Pille",
+    "url": "https://www.familienplanung.de/verhuetung/verhuetungsmethoden/pille/"
+   },
+   {
+    "titel": "TK: Wann ist die Pille nicht geeignet?",
+    "url": "https://www.tk.de/techniker/krankheit-und-behandlungen/erkrankungen/behandlungen-und-medizin/arzneimittel-medizinische-hintergruende/pille/wann-ist-pille-nicht-geeignet-2066580"
+   },
+   {
+    "titel": "Embryotox: Orale Kontrazeptiva",
+    "url": "https://www.embryotox.de/arzneimittel/details/ansicht/medikament/kontrazeptiva-orale"
+   }
+  ]
+ },
+ {
+  "id": "abnehmspritzen",
+  "gruppe": "medizin",
+  "name": "Abnehmspritzen",
+  "kurz": "Machen satt, sind aber nicht für jeden.",
+  "text": "Diese Mittel kommen aus der Diabetes-Behandlung. Sie senken Hunger und Gewicht deutlich. Nach dem Absetzen nehmen viele wieder zu.",
+  "beispiele": [
+   "Semaglutid",
+   "Tirzepatid",
+   "Liraglutid"
+  ],
+  "wofuer": "Bei starkem Übergewicht oder bei Typ-2-Diabetes, nur auf Rezept.",
+  "wirkt": "Nach dem Essen bildet der Darm ein Sättigungshormon. Die Mittel ahmen es nach. Der Magen leert sich langsamer und du bist früher satt. Auch das Gehirn meldet weniger Hunger.",
+  "neben": [
+   "Sehr oft Übelkeit, Durchfall, Verstopfung, Erbrechen",
+   "Müdigkeit und Kopfschmerzen",
+   "Gallensteine",
+   "Verlust von Muskeln",
+   "Selten Entzündung der Bauchspeicheldrüse",
+   "Sehr selten plötzlicher Sehverlust durch Schaden am Sehnerv"
+  ],
+  "nicht_mit": [
+   "Frühere Entzündung der Bauchspeicheldrüse: gut abwägen",
+   "Insulin oder Glimepirid: Gefahr von Unterzucker",
+   "Pille: Tirzepatid kann sie abschwächen, frag nach zusätzlicher Verhütung",
+   "Schwere Magenentleerungs-Störung",
+   "Essstörung"
+  ],
+  "schwanger": "Nicht in der Schwangerschaft und Stillzeit, Semaglutid muss schon mindestens 2 Monate vor einer geplanten Schwangerschaft enden, bei anderen Mitteln frag nach der Frist.",
+  "punkte": [
+   {
+    "titel": "Vor einer Narkose Bescheid sagen",
+    "text": "Der Magen kann noch voll sein, auch wenn du nüchtern bist. Das Team muss das wissen."
+   },
+   {
+    "titel": "Nie aus dem Internet ohne Arzt",
+    "text": "Es gibt gefährliche Fälschungen. Kauf nur mit echtem Rezept in der Apotheke."
+   },
+   {
+    "titel": "Kosten",
+    "text": "Zum reinen Abnehmen zahlt die gesetzliche Kasse in der Regel nicht. Bei Diabetes ist das anders."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er steigert langsam und prüft den Nutzen. Er plant auch, wie es nach dem Absetzen weitergeht."
+   }
+  ],
+  "hilft": [
+   "Kleine Portionen und langsam essen",
+   "Genug Eiweiß essen und Krafttraining machen",
+   "Viel trinken, besonders bei Durchfall",
+   "Fettiges und Alkohol meiden, das mildert Übelkeit"
+  ],
+  "mythos": "Irrtum: Mit der Spritze braucht man nichts mehr zu ändern. Richtig: Ohne Bewegung und gutes Essen kommt das Gewicht oft zurück.",
+  "vorsicht": "Kannst du nichts bei dir behalten: am selben Tag zum Arzt. Starke Bauchschmerzen bis in den Rücken mit Erbrechen: ruf 112. Plötzlich schlechtes Sehen: sofort in eine Augenklinik.",
+  "beschwerden": [
+   "uebergewicht",
+   "diabetes-typ-2",
+   "akute-pankreatitis",
+   "gallensteine"
+  ],
+  "teil": "magen",
+  "quellen": [
+   {
+    "titel": "EMA: Produktinformation Semaglutid zur Gewichtsabnahme",
+    "url": "https://www.ema.europa.eu/de/documents/product-information/wegovy-epar-product-information_de.pdf"
+   },
+   {
+    "titel": "AkdÄ: Semaglutid zur Gewichtsabnahme (2023)",
+    "url": "https://www.akdae.de/arzneimitteltherapie/arzneiverordnung-in-der-praxis/ausgaben-archiv/ausgaben-ab-2015/ausgabe/artikel/2023/2023-3/semaglutid-wegovyr-neue-indikation-1"
+   },
+   {
+    "titel": "Pharmazeutische Zeitung: Nebenwirkungen nicht vergessen",
+    "url": "https://www.pharmazeutische-zeitung.de/die-nebenwirkungen-nicht-vergessen-149250/"
+   }
+  ]
+ },
+ {
+  "id": "opioide",
+  "gruppe": "medizin",
+  "name": "Opioide",
+  "kurz": "Sehr starke Schmerzmittel mit Suchtgefahr.",
+  "text": "Opioide helfen bei starken Schmerzen, etwa nach Operationen oder bei Krebs. Bei langem Rücken- oder Gelenkschmerz nützen sie oft wenig. Sie brauchen immer enge ärztliche Begleitung.",
+  "beispiele": [
+   "Tramadol",
+   "Tilidin mit Naloxon",
+   "Morphin",
+   "Oxycodon",
+   "Hydromorphon",
+   "Fentanyl"
+  ],
+  "wofuer": "Bei starken akuten Schmerzen und bei Krebsschmerzen.",
+  "wirkt": "Der Körper hat eigene Schmerzbremsen im Gehirn und Rückenmark. Opioide docken an diese Stellen an. Der Schmerz kommt schwächer an. Sie dämpfen aber auch Atmung, Darm und Wachheit.",
+  "neben": [
+   "Verstopfung, sie bleibt meist die ganze Zeit",
+   "Übelkeit, vor allem am Anfang",
+   "Müdigkeit, Schwindel, Stürze",
+   "Mundtrockenheit, Schwitzen, Juckreiz",
+   "Gewöhnung und Abhängigkeit",
+   "Bei zu viel: Atmung wird langsam oder setzt aus"
+  ],
+  "nicht_mit": [
+   "Alkohol: lebensgefährlich",
+   "Schlaf- und Beruhigungsmittel: Atmung kann aussetzen",
+   "Antidepressiva zusammen mit Tramadol: gefährlich viel Serotonin",
+   "Schwere Lungenkrankheit oder Schlafapnoe",
+   "Epilepsie: Tramadol kann Krampfanfälle fördern"
+  ],
+  "schwanger": "Nur wenn es unbedingt nötig ist und unter ärztlicher Aufsicht, denn das Neugeborene kann Entzug oder Atemprobleme bekommen.",
+  "punkte": [
+   {
+    "titel": "Nie plötzlich stoppen",
+    "text": "Sonst drohen Entzugszeichen wie Unruhe, Schwitzen und Durchfall. Der Arzt verringert langsam."
+   },
+   {
+    "titel": "Autofahren",
+    "text": "Am Anfang und bei jeder Änderung nicht fahren. Frag, ab wann es wieder geht."
+   },
+   {
+    "titel": "Schmerzpflaster",
+    "text": "Kein Wärmekissen, keine Sauna: Es gibt sonst zu viel ab. Bei Fieber ruf sofort in der Praxis an. Gebrauchte Pflaster zusammenkleben und sicher vor Kindern entsorgen."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er gibt ein Mittel gegen Verstopfung dazu. Er prüft oft, ob das Opioid noch nützt, und verbindet es mit Bewegung und Schmerztherapie."
+   }
+  ],
+  "hilft": [
+   "Verstopfung vorbeugen: trinken, bewegen, Abführmittel wie verordnet",
+   "Sicher und verschlossen aufbewahren",
+   "Reste sofort richtig entsorgen",
+   "Feste Zeiten einhalten, nicht selbst steigern",
+   "Ein gemeinsames Ziel festlegen, zum Beispiel wieder spazieren gehen"
+  ],
+  "mythos": "Irrtum: Wer Opioide gegen Krebsschmerz nimmt, wird süchtig. Richtig: Bei guter Begleitung ist das selten.",
+  "vorsicht": "Brauchst du immer mehr oder denkst ständig daran, sprich offen mit dem Arzt. Ist jemand kaum weckbar, atmet sehr langsam oder hat blaue Lippen: ruf sofort 112 und nimm ein Schmerzpflaster ab. Klebt ein Pflaster an einem Kind oder hat es eins verschluckt: sofort 112.",
+  "beschwerden": [
+   "chronischer-schmerz",
+   "verstopfung"
+  ],
+  "teil": "nerven",
+  "quellen": [
+   {
+    "titel": "AWMF: Patientenleitlinie zu Opioiden (LONTS, 2020)",
+    "url": "https://register.awmf.org/assets/guidelines/145-003p1_S3_LONTS_2020-10.pdf"
+   },
+   {
+    "titel": "BfArM: Opioide zusammen mit Benzodiazepinen",
+    "url": "https://www.bfarm.de/SharedDocs/Risikoinformationen/Pharmakovigilanz/EN/RI/2018/RI-benzodiazepin-opium.html"
+   },
+   {
+    "titel": "Apotheken Umschau: Opiate und Opioide",
+    "url": "https://www.apotheken-umschau.de/medikamente/wirkstoffe/opiate-und-opioide-einsatz-nebenwirkungen-und-suchtgefahr-1445465.html"
+   },
+   {
+    "titel": "Embryotox: Tramadol",
+    "url": "https://www.embryotox.de/arzneimittel/details/ansicht/medikament/tramadol"
+   }
+  ]
+ }
+]

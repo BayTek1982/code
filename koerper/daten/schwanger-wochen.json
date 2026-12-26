@@ -1,0 +1,209 @@
+[
+ {
+  "quellen": [
+   {
+    "titel": "Baby Your Baby, Utah: Tabelle zu Länge und Gewicht (englisch)",
+    "url": "https://babyyourbaby.org/pregnancy/during-pregnancy/fetal-chart/"
+   },
+   {
+    "titel": "AllCalcs: Durchschnittswerte je Woche bis Woche 40 (englisch)",
+    "url": "https://allcalcs.tools/calculators/fetal-weight-calculator/"
+   },
+   {
+    "titel": "Pregnancy Food Guide: Länge und Gewicht je Woche (englisch)",
+    "url": "https://pregnancyfoodguide.com/baby-growth-chart-week-by-week-length-height"
+   },
+   {
+    "titel": "BC Women's Hospital: Scheitel-Steiß-Länge nach Robinson (englisch)",
+    "url": "https://www.bcwomens.ca/Pregnancy-Prenatal-Care-Site/Documents/10.2023%20FHA%20MFM%20Robinson%20CRL%20Chart.pdf"
+   },
+   {
+    "titel": "MSD Manual: Schwangerschaft, Woche für Woche",
+    "url": "https://www.msdmanuals.com/de/heim/multimedia/table/schwangerschaft-woche-f%C3%BCr-woche"
+   },
+   {
+    "titel": "Mayo Clinic: Entwicklung im ersten Drittel (englisch)",
+    "url": "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/prenatal-care/art-20045302"
+   },
+   {
+    "titel": "Mayo Clinic: Entwicklung im zweiten Drittel (englisch)",
+    "url": "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/fetal-development/art-20046151"
+   },
+   {
+    "titel": "Mayo Clinic: Entwicklung im letzten Drittel (englisch)",
+    "url": "https://www.mayoclinic.org/healthy-lifestyle/pregnancy-week-by-week/in-depth/fetal-development/art-20045997?reDate=22052016"
+   }
+  ]
+ },
+ {
+  "woche": 4,
+  "laenge": 0.1,
+  "mass": "sitz",
+  "gewicht": null,
+  "vergleich": "so groß wie ein Mohnkorn",
+  "baby": "Das befruchtete Ei hat sich gerade in der Gebärmutter eingenistet. Mutterkuchen und Fruchtblase beginnen sich zu bilden.",
+  "mutter": "Meist spürst du noch nichts. Bald bleibt die Regel aus."
+ },
+ {
+  "woche": 6,
+  "laenge": 0.5,
+  "mass": "sitz",
+  "gewicht": null,
+  "vergleich": "so groß wie eine Linse",
+  "baby": "Ein ganz einfaches Herz beginnt zu schlagen. Kleine Knospen für Arme und Beine entstehen.",
+  "mutter": "Dir kann übel sein, und deine Brüste spannen vielleicht."
+ },
+ {
+  "woche": 8,
+  "laenge": 1.6,
+  "mass": "sitz",
+  "gewicht": 1,
+  "vergleich": "so groß wie eine Himbeere",
+  "baby": "Die Finger beginnen sich zu formen. Nase, Oberlippe und Ohren deuten sich an.",
+  "mutter": "Du bist vielleicht sehr müde und musst oft auf die Toilette."
+ },
+ {
+  "woche": 10,
+  "laenge": 3.1,
+  "mass": "sitz",
+  "gewicht": 4,
+  "vergleich": "so groß wie eine Erdbeere",
+  "baby": "Finger und Zehen haben keine Schwimmhäute mehr. Die Ellbogen lassen sich beugen.",
+  "mutter": "Die Übelkeit kann jetzt stark sein. Man sieht noch keinen Bauch."
+ },
+ {
+  "woche": 12,
+  "laenge": 5.4,
+  "mass": "sitz",
+  "gewicht": 14,
+  "vergleich": "so groß wie eine Pflaume",
+  "baby": "Das Gesicht sieht schon menschlich aus. Die Fingernägel beginnen zu wachsen.",
+  "mutter": "Bei vielen lässt die Übelkeit langsam nach."
+ },
+ {
+  "woche": 14,
+  "laenge": 8.7,
+  "mass": "sitz",
+  "gewicht": 43,
+  "vergleich": "so groß wie eine Zitrone",
+  "baby": "Der Hals wird länger und der Kopf richtet sich auf. Das Baby bewegt Arme und Beine.",
+  "mutter": "Viele haben wieder mehr Kraft und Appetit."
+ },
+ {
+  "woche": 16,
+  "laenge": 11.6,
+  "mass": "sitz",
+  "gewicht": 100,
+  "vergleich": "so groß wie eine Avocado",
+  "baby": "Die Augen bewegen sich hinter geschlossenen Lidern. Die Bewegungen werden gezielter.",
+  "mutter": "Der Bauch wölbt sich langsam. Manche spüren schon ein leichtes Flattern."
+ },
+ {
+  "woche": 18,
+  "laenge": 14.2,
+  "mass": "sitz",
+  "gewicht": 190,
+  "vergleich": "so groß wie eine Paprika",
+  "baby": "Die Ohren stehen vom Kopf ab. Vielleicht hört das Baby schon erste Geräusche.",
+  "mutter": "Viele spüren jetzt die ersten zarten Bewegungen."
+ },
+ {
+  "woche": 20,
+  "laenge": 25.6,
+  "mass": "ganz",
+  "gewicht": 300,
+  "vergleich": "so lang wie eine große Banane",
+  "baby": "Das Baby schläft und wacht im Wechsel. Eine weiße Schicht schützt seine Haut.",
+  "mutter": "Die Hälfte ist geschafft. Um diese Zeit ist der zweite Ultraschall."
+ },
+ {
+  "woche": 22,
+  "laenge": 27.8,
+  "mass": "ganz",
+  "gewicht": 430,
+  "vergleich": "so lang wie eine große Möhre",
+  "baby": "Augenbrauen und Haare sind zu sehen. Feiner Flaum bedeckt den Körper.",
+  "mutter": "Du spürst oft deutliche Stupser. Die Beine können schwer sein."
+ },
+ {
+  "woche": 24,
+  "laenge": 30,
+  "mass": "ganz",
+  "gewicht": 600,
+  "vergleich": "so lang wie ein Schullineal",
+  "baby": "Die Haut ist noch dünn und faltig. An den Fingern bilden sich feine Rillen.",
+  "mutter": "Zwischen der 24. und 28. Woche gibt es den Zuckertest."
+ },
+ {
+  "woche": 26,
+  "laenge": 35.6,
+  "mass": "ganz",
+  "gewicht": 760,
+  "vergleich": "so schwer wie ein kleiner Blumenkohl",
+  "baby": "In der Lunge entstehen die ersten Lungenbläschen. Das Baby reagiert auf laute Geräusche.",
+  "mutter": "Der Rücken kann ziehen. Leichtes Bewegen tut oft gut."
+ },
+ {
+  "woche": 28,
+  "laenge": 37.6,
+  "mass": "ganz",
+  "gewicht": 1000,
+  "vergleich": "so schwer wie eine Packung Milch",
+  "baby": "Die Augen können sich schon ein wenig öffnen. Das Gehirn steuert erste Atembewegungen.",
+  "mutter": "Ab jetzt wird die Impfung gegen Keuchhusten empfohlen."
+ },
+ {
+  "woche": 30,
+  "laenge": 39.9,
+  "mass": "ganz",
+  "gewicht": 1320,
+  "vergleich": "so schwer wie ein kleiner Kohlkopf",
+  "baby": "Die Augen sind immer öfter offen. Unter der Haut sammelt sich Fett.",
+  "mutter": "Du kommst schneller außer Atem. Um diese Zeit ist der dritte Ultraschall."
+ },
+ {
+  "woche": 32,
+  "laenge": 42.4,
+  "mass": "ganz",
+  "gewicht": 1700,
+  "vergleich": "so schwer wie eine große Ananas",
+  "baby": "Die Zehennägel sind zu sehen. Der feine Flaum fällt langsam aus.",
+  "mutter": "Die Vorsorge ist ab jetzt alle 2 Wochen. Der Bauch kann öfter kurz hart werden."
+ },
+ {
+  "woche": 34,
+  "laenge": 45,
+  "mass": "ganz",
+  "gewicht": 2150,
+  "vergleich": "so schwer wie eine Honigmelone",
+  "baby": "Die Pupillen reagieren auf Licht. Die Fingernägel reichen bis zu den Fingerspitzen.",
+  "mutter": "Sodbrennen und schlechter Schlaf sind jetzt häufig."
+ },
+ {
+  "woche": 36,
+  "laenge": 47.4,
+  "mass": "ganz",
+  "gewicht": 2620,
+  "vergleich": "so schwer wie zweieinhalb Packungen Mehl",
+  "baby": "Es wird eng, und das Baby hat wenig Platz. Viele Babys liegen nun mit dem Kopf nach unten.",
+  "mutter": "Du spürst eher ein Drücken als Tritte. Bewegen muss es sich weiter wie gewohnt. Wird es deutlich ruhiger, fahr sofort in die Klinik."
+ },
+ {
+  "woche": 38,
+  "laenge": 49.8,
+  "mass": "ganz",
+  "gewicht": 3080,
+  "vergleich": "so schwer wie drei Packungen Zucker",
+  "baby": "Lunge und Gehirn reifen weiter. Das Baby nimmt noch an Gewicht zu.",
+  "mutter": "Der Druck nach unten wird stärker. Der Schleimpfropf kann abgehen."
+ },
+ {
+  "woche": 40,
+  "laenge": 51.2,
+  "mass": "ganz",
+  "gewicht": 3460,
+  "vergleich": "so schwer wie ein kleiner Kürbis",
+  "baby": "Das Baby ist bereit für die Geburt. Größe und Gewicht sind bei jedem Kind anders.",
+  "mutter": "Die Wehen können jederzeit beginnen. Viele Babys kommen ein paar Tage früher oder später."
+ }
+]

@@ -1,0 +1,1186 @@
+[
+ {
+  "id": "kind-fieber",
+  "gruppe": "kinder",
+  "name": "Fieber beim Kind",
+  "kurz": "Das Alter entscheidet: Unter 3 Monaten ab 38 Grad sofort zum Arzt.",
+  "text": "Fieber ist keine Krankheit. Es zeigt, dass der Körper gegen Erreger kämpft. Wichtiger als die Zahl ist, wie es deinem Kind geht. Nur bei ganz jungen Babys zählt schon die Zahl allein.",
+  "punkte": [
+   {
+    "titel": "Unter 3 Monaten",
+    "text": "Fieber beginnt hier bei 38 Grad. Geh dann sofort zum Arzt, auch nachts und auch wenn das Baby munter wirkt."
+   },
+   {
+    "titel": "Ab 3 Monaten",
+    "text": "Von Fieber spricht man meist ab 38,5 Grad. Ist dein Baby jünger als 6 Monate, geh bei Fieber noch am selben Tag zum Arzt."
+   },
+   {
+    "titel": "Unter 2 Jahren",
+    "text": "Geh zum Arzt, wenn das Fieber länger als 1 Tag dauert."
+   },
+   {
+    "titel": "Ab 2 Jahren",
+    "text": "Geh zum Arzt, wenn das Fieber länger als 3 Tage dauert."
+   },
+   {
+    "titel": "Richtig messen",
+    "text": "Bei Babys und kleinen Kindern ist das Messen im Po am genauesten."
+   },
+   {
+    "titel": "Fieber senken?",
+    "text": "Das ist nur nötig, wenn dein Kind leidet oder nicht trinkt. Welches Mittel und wie viel passt, hängt vom Gewicht ab. Frag in Praxis oder Apotheke."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er sucht die Ursache, zum Beispiel in Ohren, Hals, Lunge oder Urin. Antibiotika helfen nur gegen Bakterien."
+   }
+  ],
+  "hilft": [
+   "Biete oft etwas zu trinken an.",
+   "Zieh dein Kind leicht an.",
+   "Lass es ruhen, aber zwing es nicht ins Bett.",
+   "Mach Wadenwickel nur bei warmen Beinen und mit lauwarmem Wasser.",
+   "Schau auch nachts nach deinem Kind."
+  ],
+  "mythos": "Irrtum: Hohes Fieber schadet immer dem Gehirn. Richtig: Fieber bei einem Infekt schadet dem Gehirn in der Regel nicht.",
+  "vorsicht": "Unter 3 Monaten ab 38 Grad: sofort zum Arzt. Am selben Tag zum Arzt, wenn dein Kind kaum trinkt, sehr schlapp ist, schrill schreit, einen Ausschlag hat oder du dir Sorgen machst. Nachts und am Wochenende hilft 116 117. Ruf 112 bei Atemnot, steifem Nacken mit Benommenheit, bei einem ersten Krampf, wenn es kaum zu wecken ist oder Flecken beim Drücken nicht verblassen. Bei Babys fehlt der steife Nacken oft. Ruf dann auch 112, wenn die weiche Stelle am Kopf vorgewölbt ist. Gib nie Acetylsalicylsäure ohne ärztlichen Rat.",
+  "beschwerden": [
+   "fieber"
+  ],
+  "teil": "",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Fieber bei Kindern (Faltblatt)",
+    "url": "https://www.gesundheitsinformation.de/pdf/fieber-bei-kindern/gi-faltblatt-fieber-2022.pdf"
+   },
+   {
+    "titel": "BIÖG, kindergesundheit-info.de: Fieber bei Babys und Kindern",
+    "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/fieber/"
+   },
+   {
+    "titel": "gesund.bund.de: Fieber bei Kindern",
+    "url": "https://gesund.bund.de/fieber-bei-kindern"
+   }
+  ]
+ },
+ {
+  "id": "kind-fieberkrampf",
+  "gruppe": "kinder",
+  "name": "Fieberkrampf",
+  "kurz": "Sieht schlimm aus, endet meist nach wenigen Minuten von allein.",
+  "text": "Manche Kinder krampfen bei Fieber. Meist sind sie zwischen 6 Monaten und 5 Jahren alt. Das Kind ist nicht ansprechbar, verdreht die Augen und zuckt. Für Eltern ist das furchtbar, für das Kind meist harmlos.",
+  "punkte": [
+   {
+    "titel": "Dauer",
+    "text": "Meist dauert er nur Sekunden bis wenige Minuten. Danach ist das Kind müde."
+   },
+   {
+    "titel": "Schau auf die Uhr",
+    "text": "So weißt du, wie lange es wirklich dauert."
+   },
+   {
+    "titel": "Das nicht tun",
+    "text": "Nicht festhalten, nicht schütteln, nichts in den Mund stecken. Kein kaltes Wasser."
+   },
+   {
+    "titel": "Nach dem Krampf",
+    "text": "Leg dein Kind auf die Seite. Prüf, ob es normal atmet. Bleib bei ihm."
+   },
+   {
+    "titel": "Kommt er wieder?",
+    "text": "Bei etwa einem Drittel der Kinder kommt er noch einmal. Mit der Zeit verliert sich das."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er sucht den Grund für das Fieber und schließt eine Hirnhautentzündung aus. Manchmal gibt er dir ein Notfallmittel mit."
+   }
+  ],
+  "hilft": [
+   "Leg dein Kind auf den Boden, weg von harten Kanten.",
+   "Lockere enge Kleidung am Hals.",
+   "Schau auf die Uhr.",
+   "Filme kurz, wenn jemand zweites da ist. Das hilft dem Arzt.",
+   "Bleib nach dem Krampf bei deinem Kind."
+  ],
+  "mythos": "Irrtum: Wer Fieber früh senkt, verhindert den Krampf. Richtig: Das ist nicht belegt. Senke Fieber, wenn dein Kind leidet.",
+  "vorsicht": "Ruf beim ersten Fieberkrampf immer 112. Ruf auch 112, wenn er 5 Minuten oder länger dauert, sich wiederholt, das Kind blau wird, schlecht atmet oder danach nicht wach wird. Kennst du das schon und ist er schnell vorbei, geh am selben Tag zum Arzt.",
+  "beschwerden": [
+   "fieber",
+   "epilepsie",
+   "hirnhautentzuendung"
+  ],
+  "teil": "hirn",
+  "quellen": [
+   {
+    "titel": "Deutsche Gesellschaft für Kinder- und Jugendmedizin: Mein Kind hat einen Fieberkrampf",
+    "url": "https://www.krankenhaus-halle-saale.de/fileadmin/Media/Downloads/Klinik_fuer_Kinder-_und_Jugendmedizin/broschuere_DGKJ_mein_kind_hat_einen_fieberkrampf.pdf"
+   },
+   {
+    "titel": "gesundheitsinformation.de: Fieber bei Kindern (Faltblatt)",
+    "url": "https://www.gesundheitsinformation.de/pdf/fieber-bei-kindern/gi-faltblatt-fieber-2022.pdf"
+   },
+   {
+    "titel": "gesund.bund.de: Fieber bei Kindern",
+    "url": "https://gesund.bund.de/fieber-bei-kindern"
+   }
+  ]
+ },
+ {
+  "id": "kind-zahnen",
+  "gruppe": "kinder",
+  "name": "Zahnen",
+  "kurz": "Sabbern und Quengeln sind normal. Hohes Fieber kommt nicht vom Zahnen.",
+  "text": "Der erste Zahn kommt meist um den 6. Monat. Manche Babys sind früher dran, andere erst nach dem ersten Geburtstag. Beides kann normal sein.",
+  "punkte": [
+   {
+    "titel": "Typische Zeichen",
+    "text": "Dein Baby sabbert, kaut auf allem und schläft schlechter. Das Zahnfleisch ist rot und geschwollen."
+   },
+   {
+    "titel": "Kein Fieber",
+    "text": "Zahnen macht kein richtiges Fieber und keinen starken Durchfall. Dann steckt fast immer ein Infekt dahinter."
+   },
+   {
+    "titel": "Zahngel",
+    "text": "Manche Gele enthalten Betäubungsmittel wie Lidocain. Das kann bei falscher Anwendung schaden. Nimm es nur nach Rat aus Praxis oder Apotheke."
+   },
+   {
+    "titel": "Zähne putzen",
+    "text": "Putz ab dem ersten Zahn. Frag bei der U-Untersuchung nach Fluorid. Das macht den Zahn härter."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er prüft Mund und Ohren und findet andere Ursachen. Bei starken Schmerzen nennt er ein passendes Mittel."
+   }
+  ],
+  "hilft": [
+   "Gib einen Beißring aus dem Kühlschrank, nie aus dem Gefrierfach.",
+   "Massier das Zahnfleisch mit sauberem Finger.",
+   "Lass dein Baby auf einem kühlen, feuchten Tuch kauen.",
+   "Tupf den Speichel ab und creme das Kinn ein.",
+   "Tröste und trag dein Baby."
+  ],
+  "mythos": "Irrtum: Bernsteinketten lindern das Zahnen. Richtig: Das ist nicht belegt. Ketten können ein Kind strangulieren, und Perlen können in die Atemwege geraten.",
+  "vorsicht": "Unter 3 Monaten ab 38 Grad: sofort zum Arzt. Ist dein Baby älter und hat Fieber, Durchfall, trinkt schlecht oder schreit untröstlich, geh am selben Tag zum Arzt. Ruf 112, wenn dein Kind etwas verschluckt hat und keine Luft bekommt.",
+  "beschwerden": [],
+  "teil": "zaehne",
+  "quellen": [
+   {
+    "titel": "MSD Manual: Zahnen",
+    "url": "https://www.msdmanuals.com/de/heim/gesundheitsprobleme-von-kindern/versorgung-von-neugeborenen-und-säuglingen/zahnen"
+   },
+   {
+    "titel": "AOK: Zahnen beim Baby",
+    "url": "https://www.aok.de/pk/magazin/familie/baby-kleinkind/zahnen-beim-baby-was-hilft/"
+   },
+   {
+    "titel": "Apotheken Umschau: Schmerzen beim Zahnen lindern",
+    "url": "https://www.apotheken-umschau.de/Gesundheit/Das-lindert-die-Schmerzen-beim-Zahnen-74271.html"
+   }
+  ]
+ },
+ {
+  "id": "kind-bauchweh-koliken",
+  "gruppe": "kinder",
+  "name": "Bauchweh und viel Schreien",
+  "kurz": "Viel Schreien in den ersten 3 Monaten ist häufig. Schüttle dein Baby nie.",
+  "text": "Viele junge Babys schreien am Abend lange und sind schwer zu beruhigen. Früher sagte man Dreimonatskoliken. Heute weiß man: Der Darm ist nur selten schuld. Meist wird es nach 3 bis 4 Monaten besser.",
+  "punkte": [
+   {
+    "titel": "Warum es schreit",
+    "text": "Das Baby muss erst lernen, sich zu beruhigen. Oft ist es müde und hat zu viele Reize."
+   },
+   {
+    "titel": "Schüttle nie",
+    "text": "Schütteln kann das Gehirn schwer verletzen und töten. Leg dein Baby sicher ins Bett und geh kurz aus dem Zimmer, wenn du nicht mehr kannst."
+   },
+   {
+    "titel": "Schreiambulanz",
+    "text": "Das ist eine Beratung für Eltern von Babys, die viel schreien. Kinderarzt und Hebamme kennen Adressen."
+   },
+   {
+    "titel": "Bauchweh bei älteren Kindern",
+    "text": "Oft steckt ein Infekt, Verstopfung oder Stress dahinter. Kleine Kinder zeigen auf den Bauch, auch wenn Hals oder Ohr weh tun."
+   },
+   {
+    "titel": "An den Blinddarm denken",
+    "text": "Typisch sind Schmerzen, die nach rechts unten wandern. Bei kleinen Kindern tut oft der ganze Bauch weh."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er tastet den Bauch ab, prüft Urin und macht manchmal Ultraschall. So findet er heraus, ob etwas Ernstes dahintersteckt."
+   }
+  ],
+  "hilft": [
+   "Trag dein Baby nah am Körper.",
+   "Mach das Licht dunkel und sorg für Ruhe.",
+   "Halte feste Zeiten für Schlaf und Essen ein.",
+   "Wechsle dich mit einer anderen Person ab.",
+   "Leg älteren Kindern bei leichtem Bauchweh ein warmes, nicht heißes Kissen auf.",
+   "Biete älteren Kindern Wasser und leichtes Essen an. Junge Babys brauchen nur Milch."
+  ],
+  "mythos": "Irrtum: Wer das Baby tröstet, verwöhnt es. Richtig: Babys brauchen Trost. Verwöhnen geht in dem Alter nicht.",
+  "vorsicht": "Am selben Tag zum Arzt: Das Schreien klingt plötzlich anders, dein Baby trinkt schlecht, erbricht oder hat Fieber. Unter 3 Monaten ab 38 Grad geh sofort, auch nachts. Sofort in die Klinik bei grünem Erbrechen, Blut im Stuhl, hartem Bauch, starken Schmerzen über Stunden oder plötzlichem Schmerz am Hoden. Hast du dein Baby geschüttelt, oder ist es schlaff, blass oder bewusstlos, ruf 112. Sag, was passiert ist. Das kann sein Leben retten.",
+  "beschwerden": [
+   "blinddarmentzuendung",
+   "verstopfung",
+   "hodentorsion"
+  ],
+  "teil": "darm",
+  "quellen": [
+   {
+    "titel": "Apotheken Umschau: Wenn Babys ständig schreien",
+    "url": "https://www.apotheken-umschau.de/krankheiten-symptome/kinderkrankheiten/regulationsstoerung-wenn-babys-staendig-schreien-789577.html"
+   },
+   {
+    "titel": "KKH: Schreibabys",
+    "url": "https://www.kkh.de/leistungen/familie-kind/saeuglinge/schreibabys"
+   },
+   {
+    "titel": "Apotheken Umschau: Blinddarmentzündung beim Kind",
+    "url": "https://www.apotheken-umschau.de/krankheiten-symptome/kinderkrankheiten/blinddarmentzuendung-was-sind-anzeichen-790501.html"
+   },
+   {
+    "titel": "BIÖG, kindergesundheit-info.de: Arztbesuch zwingend",
+    "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/"
+   }
+  ]
+ },
+ {
+  "id": "kind-durchfall",
+  "gruppe": "kinder",
+  "name": "Durchfall und Austrocknen",
+  "kurz": "Trinken ist jetzt das Wichtigste. Je jünger das Kind, desto eiliger.",
+  "text": "Meist sind Viren schuld, und nach einigen Tagen ist es vorbei. Gefährlich ist der Verlust von Wasser und Salzen. Babys trocknen viel schneller aus als große Kinder.",
+  "punkte": [
+   {
+    "titel": "Zeichen für zu wenig Wasser",
+    "text": "Weniger nasse Windeln, dunkler Urin, trockener Mund, keine Tränen, müde und schlapp."
+   },
+   {
+    "titel": "Schwere Zeichen",
+    "text": "Eingesunkene Augen oder eine eingesunkene weiche Stelle am Kopf. Das Kind ist kaum wach zu halten. Das ist ein Notfall."
+   },
+   {
+    "titel": "Lösung aus der Apotheke",
+    "text": "Am besten ersetzt eine fertige Elektrolytlösung Wasser und Salze. Rühr sie genau nach Anleitung an."
+   },
+   {
+    "titel": "Stillen und Flasche",
+    "text": "Still weiter und biete öfter an. Auch Flaschenmilch geht normal weiter. Verdünne sie nicht."
+   },
+   {
+    "titel": "Essen",
+    "text": "Dein Kind darf bald wieder normal essen, was es mag und verträgt."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er prüft, wie viel Wasser fehlt. Reicht Trinken nicht, gibt es in der Klinik Flüssigkeit über Sonde oder Infusion."
+   }
+  ],
+  "hilft": [
+   "Gib alle paar Minuten einen kleinen Schluck oder Löffel.",
+   "Wasch dir nach jeder Windel die Hände.",
+   "Creme den Po gut ein.",
+   "Gib keine Cola und keinen puren Saft.",
+   "Gib keine Durchfallmittel ohne ärztlichen Rat.",
+   "Lass dein Kind zu Hause, bis es 2 Tage gesund ist."
+  ],
+  "mythos": "Irrtum: Cola und Salzstangen sind das beste Mittel. Richtig: Cola hat zu viel Zucker und kann den Durchfall verstärken. Besser ist die Lösung aus der Apotheke.",
+  "vorsicht": "Junge Babys mit Durchfall: am selben Tag zum Arzt. Das gilt auch für Kinder unter 2 Jahren, wenn sie zugleich erbrechen oder Fieber haben. Am selben Tag auch, wenn dein Kind nicht trinkt, Blut im Stuhl hat, starke Bauchschmerzen hat oder kaum Wasser lässt. Sofort in die Klinik, wenn die Augen oder die weiche Stelle am Kopf eingesunken sind. Ruf 112, wenn es schlaff ist, kaum reagiert oder schwer zu wecken ist.",
+  "beschwerden": [
+   "durchfall",
+   "rotavirus",
+   "magen-darm-infekt"
+  ],
+  "teil": "darm",
+  "quellen": [
+   {
+    "titel": "BIÖG, kindergesundheit-info.de: Durchfall bei Babys und Kleinkindern",
+    "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/durchfall/"
+   },
+   {
+    "titel": "Apotheken Umschau: Magen-Darm-Erkrankung bei Kindern",
+    "url": "https://www.apotheken-umschau.de/krankheiten-symptome/kinderkrankheiten/magen-darm-erkrankung-bei-kindern-791771.html"
+   },
+   {
+    "titel": "BIÖG, kindergesundheit-info.de: Arztbesuch zwingend",
+    "url": "https://www.kindergesundheit-info.de/themen/krankes-kind/krankheitszeichen/arztbesuch-zwingend/"
+   }
+  ]
+ },
+ {
+  "id": "kind-husten-pseudokrupp",
+  "gruppe": "kinder",
+  "name": "Husten und Pseudokrupp",
+  "kurz": "Bellender Husten in der Nacht: ruhig bleiben, kühle Luft.",
+  "text": "Husten gehört bei Kindern oft zu einer Erkältung. Er kann 2 bis 3 Wochen dauern. Beim Pseudokrupp schwillt der Kehlkopf durch Viren an. Dann klingt der Husten wie Bellen, und das Einatmen pfeift.",
+  "punkte": [
+   {
+    "titel": "Normaler Husten",
+    "text": "Das Kind spielt, trinkt und atmet ruhig. Dann reicht meist Abwarten."
+   },
+   {
+    "titel": "Pseudokrupp",
+    "text": "Er trifft vor allem Kinder von 6 Monaten bis etwa 5 Jahren. Meist beginnt er plötzlich in der Nacht."
+   },
+   {
+    "titel": "Verlauf",
+    "text": "Meist ist er leicht und nach etwa 2 Tagen vorbei. Er kann in der nächsten Nacht wiederkommen."
+   },
+   {
+    "titel": "Hustensaft",
+    "text": "Er bringt meist wenig und hilft nicht gegen Pseudokrupp. Gib ihn kleinen Kindern nicht ohne Rat."
+   },
+   {
+    "titel": "Kehldeckel-Entzündung",
+    "text": "Sie ist durch die Impfung sehr selten. Das Kind hat hohes Fieber, sabbert und kann nicht schlucken. Das ist ein Notfall."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Kortison als Saft oder Zäpfchen lässt den Kehlkopf abschwellen. In der Klinik kann man Medikamente zum Einatmen geben."
+   }
+  ],
+  "hilft": [
+   "Bleib ruhig und nimm dein Kind auf den Arm.",
+   "Halte es aufrecht.",
+   "Geh ans offene Fenster oder kurz an die kühle Luft, warm eingepackt.",
+   "Biete kleine Schlucke Wasser an.",
+   "Rauch nie in der Wohnung."
+  ],
+  "mythos": "Irrtum: Heißer Dampf hilft bei Pseudokrupp. Richtig: Das ist nicht belegt, und dein Kind kann sich verbrühen. Besser ist kühle Luft.",
+  "vorsicht": "Beim ersten Anfall geh am selben Tag zum Arzt, nachts über 116 117. Ruf 112 bei starker Atemnot: Pfeifen auch in Ruhe, eingezogene Haut zwischen den Rippen, blaue Lippen oder wenn das Kind nicht sprechen oder trinken kann. Auch bei starkem Sabbern mit Fieber ruf 112 und schau nicht selbst in den Hals. Hustet ein Baby unter 6 Monaten, geh am selben Tag zum Arzt. Setzt der Atem aus, ruf 112. Hustet dein Kind plötzlich beim Essen oder Spielen, kann etwas in den Atemwegen stecken. Dann geh sofort in die Klinik, bei Atemnot ruf 112. Bei Husten über 3 Wochen oder mit Fieber geh in die Praxis.",
+  "beschwerden": [
+   "husten",
+   "epiglottitis",
+   "keuchhusten",
+   "kehlkopfentzuendung"
+  ],
+  "teil": "kehlkopf",
+  "quellen": [
+   {
+    "titel": "gesund.bund.de: Pseudokrupp",
+    "url": "https://gesund.bund.de/pseudokrupp"
+   },
+   {
+    "titel": "Apotheken Umschau: Pseudokrupp-Anfall, was tun?",
+    "url": "https://www.apotheken-umschau.de/krankheiten-symptome/kinderkrankheiten/pseudokrupp-anfall-was-tun-789617.html"
+   }
+  ]
+ },
+ {
+  "id": "kind-rsv-bronchiolitis",
+  "gruppe": "kinder",
+  "name": "RSV und Bronchiolitis",
+  "kurz": "Oft nur ein Schnupfen, bei jungen Babys manchmal ernst.",
+  "text": "RSV ist ein Virus für Schnupfen und Husten. Fast jedes Kind steckt sich in den ersten Jahren an. Bei Babys kann es bis in die kleinsten Atemwege gehen. Das heißt Bronchiolitis.",
+  "punkte": [
+   {
+    "titel": "So beginnt es",
+    "text": "Erst Schnupfen, Husten und leichtes Fieber. Nach einigen Tagen kann das Atmen schwerer werden."
+   },
+   {
+    "titel": "Wer gefährdet ist",
+    "text": "Vor allem Babys unter 6 Monaten, Frühgeborene und Kinder mit Herz- oder Lungenkrankheit."
+   },
+   {
+    "titel": "Warnzeichen",
+    "text": "Sehr schnelles Atmen, Einziehen zwischen den Rippen, Stöhnen, Nasenflügeln oder Trinken nur in kleinen Mengen."
+   },
+   {
+    "titel": "Atempausen",
+    "text": "Bei ganz jungen Babys kann das Atmen kurz aussetzen. Das ist ein Notfall."
+   },
+   {
+    "titel": "Schutz für alle Babys",
+    "text": "Die STIKO empfiehlt Antikörper als Spritze. Sie schützen im ersten Winter. Stand September 2026 gibt es zwei Mittel."
+   },
+   {
+    "titel": "Wann die Spritze?",
+    "text": "Geboren von April bis September: im Herbst. Geboren von Oktober bis März: bald nach der Geburt."
+   },
+   {
+    "titel": "Was die Klinik tun kann",
+    "text": "Sie gibt Sauerstoff und Flüssigkeit und überwacht die Atmung. Antibiotika helfen nicht gegen das Virus."
+   }
+  ],
+  "hilft": [
+   "Biete öfter kleine Mengen Milch an.",
+   "Mach die Nase mit Kochsalztropfen frei.",
+   "Halte dein Baby aufrecht auf dem Arm.",
+   "Wasch dir oft die Hände.",
+   "Halte Erkältete vom Baby fern.",
+   "Sorg für rauchfreie Luft."
+  ],
+  "mythos": "Irrtum: RSV ist nur ein Schnupfen. Richtig: Bei älteren Kindern meist ja. Junge Babys können damit in die Klinik kommen.",
+  "vorsicht": "Am selben Tag zum Arzt, wenn dein Baby schneller atmet, nur noch etwa die Hälfte trinkt oder deutlich weniger nasse Windeln hat. Unter 3 Monaten mit 38 Grad sofort. Ruf 112 bei Atempausen, blauen Lippen, starker Atemnot oder wenn dein Baby schlaff ist.",
+  "beschwerden": [
+   "husten",
+   "akute-bronchitis"
+  ],
+  "teil": "bronchien",
+  "quellen": [
+   {
+    "titel": "RKI: STIKO-Beschluss zum RSV-Schutz für Babys, September 2026",
+    "url": "https://edoc.rki.de/handle/176904/13913"
+   },
+   {
+    "titel": "Bundesgesundheitsministerium: RSV-Prophylaxe für Neugeborene und Säuglinge",
+    "url": "https://www.bundesgesundheitsministerium.de/themen/praevention/impfungen/schutz-vor-rsv-infektionen/rsv-prophylaxe-neugeborene-und-saeuglinge"
+   },
+   {
+    "titel": "MSD Manual: Bronchiolitis",
+    "url": "https://www.msdmanuals.com/de-de/heim/gesundheitsprobleme-von-kindern/atemwegserkrankungen-bei-s%C3%A4uglingen-und-kindern/bronchiolitis"
+   }
+  ]
+ },
+ {
+  "id": "kind-mittelohr",
+  "gruppe": "kinder",
+  "name": "Mittelohrentzündung",
+  "kurz": "Tut sehr weh, heilt aber meist in 2 bis 3 Tagen von allein.",
+  "text": "Hinter dem Trommelfell sammelt sich bei einer Erkältung Flüssigkeit und entzündet sich. Kleine Kinder trifft es oft. Ihre Verbindung zwischen Nase und Ohr ist noch kurz und eng.",
+  "punkte": [
+   {
+    "titel": "Zeichen",
+    "text": "Plötzliche Ohrenschmerzen, oft nachts, dazu Fieber. Babys greifen ans Ohr, schreien und trinken schlecht."
+   },
+   {
+    "titel": "Wenn das Ohr läuft",
+    "text": "Dann ist das Trommelfell gerissen. Der Schmerz lässt oft nach. Meist heilt das Loch von selbst."
+   },
+   {
+    "titel": "Antibiotika",
+    "text": "Oft kann man erst 1 bis 2 Tage abwarten. Eher nötig sind sie bei Kindern unter 2 Jahren mit beiden Ohren, bei laufendem Ohr oder schwerem Verlauf."
+   },
+   {
+    "titel": "Gegen Schmerzen",
+    "text": "Schmerzmittel für Kinder sind das Wichtigste. Praxis oder Apotheke nennen das passende Mittel und die Menge nach Gewicht."
+   },
+   {
+    "titel": "Schlechter hören",
+    "text": "Danach kann noch Wochen Flüssigkeit im Ohr bleiben. Meist geht das von selbst weg. Lass es sonst prüfen."
+   }
+  ],
+  "hilft": [
+   "Halte dein Kind mit dem Kopf etwas höher.",
+   "Tröste es und lass es ruhen.",
+   "Gib Schmerzmittel wie besprochen.",
+   "Biete viel zu trinken an.",
+   "Tropf nichts ins Ohr ohne ärztlichen Rat.",
+   "Rauch nicht in der Nähe deines Kindes."
+  ],
+  "mythos": "Irrtum: Ohne Antibiotikum wird es nicht gut. Richtig: Die meisten Kinder werden auch ohne gesund.",
+  "vorsicht": "Am selben Tag zum Arzt bei Babys, starken Schmerzen, hohem Fieber oder laufendem Ohr. Geh auch hin, wenn es nach 2 Tagen nicht besser ist. Der Arzt schaut ins Ohr und entscheidet über Antibiotika. Sofort in die Klinik bei Schwellung oder Rötung hinter dem Ohr, abstehendem Ohr oder schiefem Gesicht. Bei steifem Nacken mit Benommenheit ruf 112.",
+  "beschwerden": [
+   "mittelohrentzuendung",
+   "trommelfellriss",
+   "mastoiditis"
+  ],
+  "teil": "ohr",
+  "quellen": [
+   {
+    "titel": "gesundheitsinformation.de: Mittelohrentzündung",
+    "url": "https://www.gesundheitsinformation.de/mittelohrentzuendung.html"
+   },
+   {
+    "titel": "TK: Hilft Antibiotika Kindern bei Mittelohrentzündung?",
+    "url": "https://www.tk.de/techniker/krankheit-und-behandlungen/erkrankungen/behandlungen-und-medizin/atemwegs-und-hno-erkrankungen/hilft-antibiotika-kindern-bei-mittelohrentzuendung-2022766"
+   }
+  ]
+ },
+ {
+  "id": "kind-windpocken",
+  "gruppe": "kinder",
+  "name": "Windpocken",
+  "kurz": "Juckende Bläschen, sehr ansteckend, durch Impfung vermeidbar.",
+  "text": "Windpocken sind eine Krankheit durch Viren. Es kommen rote Flecken, dann Bläschen, dann Krusten. Alles ist oft gleichzeitig zu sehen, auch auf der Kopfhaut.",
+  "punkte": [
+   {
+    "titel": "So lange ansteckend",
+    "text": "Etwa 2 Tage vor dem Ausschlag bis alle Bläschen verkrustet sind. Erst dann darf dein Kind wieder in die Kita."
+   },
+   {
+    "titel": "Verlauf",
+    "text": "Bei gesunden Kindern meist mild. Nach etwa 1 bis 2 Wochen ist es vorbei."
+   },
+   {
+    "titel": "Mögliche Probleme",
+    "text": "Aufgekratzte Bläschen können eitern. Selten sind Lunge oder Gehirn betroffen."
+   },
+   {
+    "titel": "Keine Acetylsalicylsäure",
+    "text": "Sie kann bei Kindern das seltene, lebensgefährliche Reye-Syndrom auslösen. Dabei werden Leber und Gehirn krank."
+   },
+   {
+    "titel": "Ibuprofen",
+    "text": "Bei Windpocken lieber meiden. Es könnte schwere Hautentzündungen begünstigen. Ganz sicher ist das nicht. Frag nach einer Alternative."
+   },
+   {
+    "titel": "Impfung",
+    "text": "Zwei Impfungen werden empfohlen: mit 11 und mit 15 Monaten."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er gibt Mittel gegen Juckreiz und bei hohem Risiko ein Mittel gegen das Virus."
+   }
+  ],
+  "hilft": [
+   "Schneide die Fingernägel kurz.",
+   "Zieh leichte, weiche Kleidung an.",
+   "Nutze eine kühlende Lotion aus der Apotheke.",
+   "Tupf die Haut nach dem Duschen nur ab.",
+   "Bleib mit deinem Kind zu Hause."
+  ],
+  "mythos": "Irrtum: Ansteckung auf einer Windpocken-Party ist besser als Impfen. Richtig: Die Krankheit kann schwer verlaufen. Die Impfung ist sicherer.",
+  "vorsicht": "Ruf vor dem Besuch in der Praxis an, damit sich niemand ansteckt. Am selben Tag bei Babys, geschwächter Abwehr, eitrigen Stellen, hohem Fieber oder starkem Husten. Auch Schwangere ohne Schutz rufen nach Kontakt am selben Tag an. Ruf 112 bei Atemnot, Krampf, starker Benommenheit oder wenn dein Kind nicht wach zu halten ist.",
+  "beschwerden": [
+   "windpocken",
+   "guertelrose"
+  ],
+  "teil": "",
+  "quellen": [
+   {
+    "titel": "MSD Manual: Windpocken",
+    "url": "https://www.msdmanuals.com/de/heim/infektionen/herpesvirusinfektionen/windpocken"
+   },
+   {
+    "titel": "ADAC: Windpocken",
+    "url": "https://www.adac.de/gesundheit/krankheiten/windpocken-symptome-impfung/"
+   },
+   {
+    "titel": "RKI: Empfehlungen der STIKO 2026, Epidemiologisches Bulletin 4/2026",
+    "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/04_26.pdf?__blob=publicationFile&v=3"
+   }
+  ]
+ },
+ {
+  "id": "kind-masern",
+  "gruppe": "kinder",
+  "name": "Masern",
+  "kurz": "Sehr ansteckend und nicht harmlos. Zwei Impfungen schützen gut.",
+  "text": "Masern beginnen wie eine starke Erkältung. Nach einigen Tagen kommt der Ausschlag. Sie können Lunge und Gehirn angreifen. Ein Mittel direkt gegen das Virus gibt es nicht.",
+  "punkte": [
+   {
+    "titel": "Zuerst",
+    "text": "Hohes Fieber, Husten, Schnupfen und rote, lichtscheue Augen. Im Mund sind manchmal kleine weiße Flecken."
+   },
+   {
+    "titel": "Dann der Ausschlag",
+    "text": "Er beginnt meist hinter den Ohren und im Gesicht. Dann breitet er sich über den Körper aus."
+   },
+   {
+    "titel": "So lange ansteckend",
+    "text": "Von etwa 4 Tagen vor bis 4 Tage nach Beginn des Ausschlags."
+   },
+   {
+    "titel": "Komplikationen",
+    "text": "Häufig sind Ohren und Lunge betroffen. Selten entzündet sich das Gehirn. Sehr selten kommt eine tödliche Hirnkrankheit erst Jahre später."
+   },
+   {
+    "titel": "Impfung",
+    "text": "Empfohlen mit 11 und mit 15 Monaten. Für Kita und Schule ist der Masernschutz Pflicht."
+   },
+   {
+    "titel": "Nach einem Kontakt",
+    "text": "Eine Impfung kann noch schützen, am besten in den ersten 3 Tagen. Ganz junge Babys, Schwangere ohne Schutz und Geschwächte können Antikörper bekommen. Sie sollen noch am selben Tag anrufen."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er sichert die Diagnose mit einem Test, lindert Beschwerden und behandelt Folgen wie eine Lungenentzündung."
+   }
+  ],
+  "hilft": [
+   "Lass dein Kind im Bett ruhen.",
+   "Dunkle das Zimmer ab, wenn Licht stört.",
+   "Gib viel zu trinken.",
+   "Lass keinen Besuch zu.",
+   "Prüf den Impfpass der ganzen Familie."
+  ],
+  "mythos": "Irrtum: Masern sind eine harmlose Kinderkrankheit. Richtig: Sie können bleibende Schäden machen und in seltenen Fällen töten.",
+  "vorsicht": "Ruf bei Verdacht am selben Tag in der Praxis an und geh nicht einfach hin. So schützt du andere. Lass schnell prüfen, wenn das Fieber nach Besserung wieder steigt oder das Atmen schwerer wird. Ruf 112 bei Atemnot, Krampf, steifem Nacken mit Benommenheit oder wenn dein Kind kaum zu wecken ist.",
+  "beschwerden": [
+   "masern"
+  ],
+  "teil": "",
+  "quellen": [
+   {
+    "titel": "gesund.bund.de: Masern",
+    "url": "https://gesund.bund.de/masern"
+   },
+   {
+    "titel": "ADAC: Masern",
+    "url": "https://www.adac.de/gesundheit/krankheiten/masern/"
+   },
+   {
+    "titel": "Landesuntersuchungsanstalt Sachsen: Merkblatt Masern",
+    "url": "https://www.gesunde.sachsen.de/download/LUA-HM-Merkblatt-Masern.pdf"
+   },
+   {
+    "titel": "RKI: Empfehlungen der STIKO 2026, Epidemiologisches Bulletin 4/2026",
+    "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/04_26.pdf?__blob=publicationFile&v=3"
+   }
+  ]
+ },
+ {
+  "id": "kind-scharlach",
+  "gruppe": "kinder",
+  "name": "Scharlach",
+  "kurz": "Halsweh, Fieber und feiner Ausschlag durch Bakterien.",
+  "text": "Scharlach kommt von Bakterien, den Streptokokken. Er trifft oft Kinder zwischen Kita und Grundschule. Man kann ihn mehrmals bekommen. Eine Impfung gibt es nicht.",
+  "punkte": [
+   {
+    "titel": "Zeichen",
+    "text": "Plötzlich Fieber, starke Halsschmerzen und Schluckweh. Manche Kinder erbrechen."
+   },
+   {
+    "titel": "Ausschlag",
+    "text": "Feine rote Punkte, die sich rau anfühlen wie Sandpapier. Um den Mund bleibt die Haut oft blass."
+   },
+   {
+    "titel": "Himbeerzunge",
+    "text": "Die Zunge ist erst weiß belegt, dann glänzend rot."
+   },
+   {
+    "titel": "Haut schält sich",
+    "text": "Nach etwa 1 bis 3 Wochen können sich Hände und Füße schälen. Das ist harmlos."
+   },
+   {
+    "titel": "Behandlung",
+    "text": "Oft gibt der Arzt ein Antibiotikum. Es verkürzt vor allem die Zeit der Ansteckung. Gib es so lange, wie verordnet."
+   },
+   {
+    "titel": "Wieder in die Kita",
+    "text": "Mit Antibiotikum frühestens nach 24 Stunden, und nur wenn die Beschwerden weg sind. Ohne Antibiotikum frühestens 24 Stunden nach den letzten Beschwerden."
+   }
+  ],
+  "hilft": [
+   "Gib kühle Getränke und weiches Essen.",
+   "Lass dein Kind ruhen.",
+   "Trinkt nicht aus demselben Glas.",
+   "Wascht euch oft die Hände.",
+   "Sag der Kita Bescheid."
+  ],
+  "mythos": "Irrtum: Scharlach bekommt man nur einmal. Richtig: Es gibt mehrere Arten der Bakterien. Darum kann er wiederkommen.",
+  "vorsicht": "Geh bei Verdacht am selben oder nächsten Tag zum Arzt. Er schaut in den Hals und macht manchmal einen Abstrich. Am selben Tag zurück, wenn dein Kind kaum trinkt oder das Fieber nach 2 Tagen Antibiotikum bleibt. Geh auch hin, wenn später Gelenke schmerzen oder der Urin dunkel ist. Ruf 112 bei Atemnot, Benommenheit oder wenn es deinem Kind sehr schnell schlechter geht. Das gilt auch, wenn es den Mund kaum öffnen oder den Speichel nicht schlucken kann.",
+  "beschwerden": [
+   "scharlach",
+   "mandelentzuendung",
+   "halsschmerzen"
+  ],
+  "teil": "rachen",
+  "quellen": [
+   {
+    "titel": "RKI-Ratgeber: Streptococcus pyogenes und Scharlach",
+    "url": "https://www.rki.de/DE/Aktuelles/Publikationen/RKI-Ratgeber/Ratgeber/Ratgeber_Streptococcus_pyogenes.html"
+   },
+   {
+    "titel": "gesundheitsinformation.de: Scharlach",
+    "url": "https://www.gesundheitsinformation.de/scharlach.html"
+   },
+   {
+    "titel": "BIÖG, infektionsschutz.de: Scharlach",
+    "url": "https://www.infektionsschutz.de/infektionen/erregersteckbriefe/scharlach/"
+   }
+  ]
+ },
+ {
+  "id": "kind-hand-fuss-mund",
+  "gruppe": "kinder",
+  "name": "Hand-Fuß-Mund-Krankheit",
+  "kurz": "Bläschen an Mund, Händen und Füßen, meist nach 1 Woche vorbei.",
+  "text": "Diese Krankheit kommt von Viren und ist in Kitas häufig. Meist verläuft sie mild. Eine Impfung gibt es in Deutschland nicht. Mit der Maul- und Klauenseuche hat sie nichts zu tun.",
+  "punkte": [
+   {
+    "titel": "Zeichen",
+    "text": "Erst Fieber, wenig Appetit und Halsweh. Dann schmerzende Bläschen im Mund und Flecken an Händen und Füßen. Auch der Po kann betroffen sein."
+   },
+   {
+    "titel": "Dauer",
+    "text": "Meist 5 bis 7 Tage. Manchmal lösen sich Wochen später Finger- oder Zehennägel. Sie wachsen nach."
+   },
+   {
+    "titel": "Ansteckung",
+    "text": "In der ersten Woche am höchsten, vor allem durch die Bläschen. Im Stuhl bleiben die Viren noch Wochen."
+   },
+   {
+    "titel": "Wieder in die Kita",
+    "text": "Wenn dein Kind fieberfrei und fit ist und die Bläschen eingetrocknet sind. Frag nach den Regeln deiner Kita."
+   },
+   {
+    "titel": "Größte Gefahr",
+    "text": "Das Trinken tut weh. Darum kann ein Kind austrocknen."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er bestätigt die Diagnose und nennt ein Mittel gegen die Schmerzen. Ein Mittel gegen das Virus gibt es nicht."
+   }
+  ],
+  "hilft": [
+   "Biete kühle Getränke in kleinen Schlucken an.",
+   "Gib weiches, mildes Essen.",
+   "Meide saure Säfte und Salziges.",
+   "Wasch dir nach jeder Windel die Hände.",
+   "Stich die Bläschen nicht auf."
+  ],
+  "mythos": "Irrtum: Wer sie einmal hatte, bekommt sie nie wieder. Richtig: Es gibt mehrere Viren. Man kann sie noch einmal bekommen.",
+  "vorsicht": "Geh am selben Tag zum Arzt, wenn dein Kind unter 6 Monate alt ist, nicht trinkt, kaum Wasser lässt oder das Fieber über 3 Tage dauert. Als Schwangere kurz vor der Geburt sprich nach Kontakt mit der Praxis. Ruf 112 bei steifem Nacken mit Benommenheit, Krampf, Atemnot oder wenn dein Kind kaum zu wecken ist. Gib keine Acetylsalicylsäure.",
+  "beschwerden": [
+   "hand-fuss-mund-krankheit"
+  ],
+  "teil": "hand",
+  "quellen": [
+   {
+    "titel": "RKI-Ratgeber: Hand-Fuß-Mund-Krankheit",
+    "url": "https://www.rki.de/DE/Aktuelles/Publikationen/RKI-Ratgeber/Ratgeber/Ratgeber_HFMK.html"
+   },
+   {
+    "titel": "BIÖG, infektionsschutz.de: Hand-Fuß-Mund-Krankheit",
+    "url": "https://www.infektionsschutz.de/download/4104-Erregersteckbrief_Hand-Fuss-Mund.pdf"
+   }
+  ]
+ },
+ {
+  "id": "kind-laeuse",
+  "gruppe": "kinder",
+  "name": "Kopfläuse",
+  "kurz": "Lästig, aber harmlos. Zweimal behandeln ist wichtig.",
+  "text": "Kopfläuse sind kleine Insekten. Sie leben im Haar und saugen Blut. Mit fehlender Sauberkeit haben sie nichts zu tun. Sie wandern bei engem Kontakt von Kopf zu Kopf.",
+  "punkte": [
+   {
+    "titel": "Zeichen",
+    "text": "Juckreiz am Kopf, kleine rote Stellen und Nissen. Das sind die Eier. Sie kleben fest am Haar, Schuppen nicht."
+   },
+   {
+    "titel": "So findest du sie",
+    "text": "Mach das Haar nass, gib Spülung hinein und kämm es mit einem Läusekamm. Streich den Kamm an hellem Papier ab."
+   },
+   {
+    "titel": "Mittel aus der Apotheke",
+    "text": "Mittel mit Dimeticon ersticken die Läuse. Sie können leicht brennen. Halte Feuer, Kerzen und Föhn fern."
+   },
+   {
+    "titel": "Die zweite Runde",
+    "text": "Wiederhole das Mittel nach 8 bis 10 Tagen. Dann sind auch die später geschlüpften Läuse dran."
+   },
+   {
+    "titel": "Kita und Schule",
+    "text": "Du musst den Befall melden. Nach der ersten richtigen Behandlung darf dein Kind meist wieder hin."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Er sichert die Diagnose. Für Kinder unter 12 Jahren kann er ein Mittel auf Rezept verordnen."
+   }
+  ],
+  "hilft": [
+   "Untersuch die ganze Familie am selben Tag.",
+   "Kämm das Haar 2 Wochen lang alle paar Tage nass aus.",
+   "Wasch Bettwäsche, Mütze und Schlafanzug bei 60 Grad.",
+   "Reinige Kämme und Bürsten in heißem Seifenwasser.",
+   "Sag Freunden und Kita Bescheid."
+  ],
+  "mythos": "Irrtum: Haustiere bringen Läuse ins Haus. Richtig: Kopfläuse leben nur auf Menschen.",
+  "vorsicht": "Geh in die Praxis bei Babys, in der Schwangerschaft, bei Allergien oder wenn 2 Behandlungen nicht helfen. Geh auch hin, wenn die Kopfhaut eitert oder die Knoten am Hals dick werden. Bekommt dein Kind nach dem Mittel Atemnot oder ein geschwollenes Gesicht, ruf 112. Hat es davon getrunken, ruf den Giftnotruf an.",
+  "beschwerden": [],
+  "teil": "",
+  "quellen": [
+   {
+    "titel": "Apotheken Umschau: Lausbefall",
+    "url": "https://www.apotheken-umschau.de/krankheiten-symptome/lausbefall-735073.html"
+   },
+   {
+    "titel": "Ärzte Zeitung: Bei Kopflausbefall stets Mehrfachbehandlung",
+    "url": "https://www.aerztezeitung.de/Medizin/Bei-Kopflausbefall-stets-Mehrfachbehandlung-217398.html"
+   },
+   {
+    "titel": "Stiftung Warentest: Läusemittel im Test",
+    "url": "https://www.test.de/Laeusemittel-im-Test-5369579-5369590/"
+   }
+  ]
+ },
+ {
+  "id": "kind-windelausschlag",
+  "gruppe": "kinder",
+  "name": "Wunder Po",
+  "kurz": "Luft, Trockenheit und häufiges Wickeln helfen meist schnell.",
+  "text": "Urin, Stuhl und Reibung reizen die Haut unter der Windel. Sie wird rot und wund. Fast jedes Baby hat das einmal.",
+  "punkte": [
+   {
+    "titel": "Zeichen",
+    "text": "Rote, glänzende oder schuppige Haut. Das Baby weint beim Wickeln."
+   },
+   {
+    "titel": "Häufige Gründe",
+    "text": "Lange nasse Windel, Durchfall, neue Lebensmittel, Feuchttücher oder eine neue Windelmarke."
+   },
+   {
+    "titel": "Windelsoor",
+    "text": "Das ist ein Befall mit Hefepilzen. Typisch sind kleine rote Pünktchen am Rand. Oft sind auch die Hautfalten betroffen."
+   },
+   {
+    "titel": "Creme",
+    "text": "Eine dünne Schicht Wundschutzcreme mit Zink schützt die Haut."
+   },
+   {
+    "titel": "Kein Puder",
+    "text": "Baby kann es einatmen. Außerdem klumpt es und reibt."
+   },
+   {
+    "titel": "Was der Arzt tun kann",
+    "text": "Bei Pilz gibt er eine Pilzcreme. Bei Bakterien hilft manchmal ein Antibiotikum."
+   }
+  ],
+  "hilft": [
+   "Wechsle die Windel oft und sofort nach dem Stuhlgang.",
+   "Lass dein Baby mehrmals am Tag ohne Windel strampeln.",
+   "Reinige mit lauwarmem Wasser und weichem Tuch.",
+   "Tupf die Haut trocken und reib nicht.",
+   "Leg die Windel locker an."
+  ],
+  "mythos": "Irrtum: Viel Creme hilft viel. Richtig: Eine dicke Schicht hält Feuchtigkeit fest. Dünn auftragen reicht.",
+  "vorsicht": "Geh zum Arzt, wenn es nach 3 bis 4 Tagen nicht besser ist, wenn du Pünktchen am Rand siehst oder der Ausschlag sich ausbreitet. Am selben Tag bei Blasen, Eiter, offenen Stellen oder Fieber. Unter 3 Monaten mit 38 Grad sofort. Ist dein Baby schlaff und kaum zu wecken, ruf 112.",
+  "beschwerden": [],
+  "teil": "",
+  "quellen": [
+   {
+    "titel": "DAK: Windeldermatitis",
+    "url": "https://www.dak.de/dak/gesundheit/erkrankungen/kindergesundheit/windeldermatitis-ausschlag-im-windelbereich_143158"
+   },
+   {
+    "titel": "Barmer: Windeldermatitis",
+    "url": "https://www.barmer.de/gesundheit-verstehen/wissen/krankheiten-a-z/windeldermatitis-1475934"
+   },
+   {
+    "titel": "Apotheken Umschau: Alarm in der Windel",
+    "url": "https://www.apotheken-umschau.de/print/el/el25-09/alarm-in-der-windel-1393379.html"
+   }
+  ]
+ },
+ {
+  "id": "kind-babyschlaf",
+  "gruppe": "kinder",
+  "name": "Sicherer Babyschlaf",
+  "kurz": "Rückenlage, Schlafsack, rauchfrei und das Bett bei den Eltern.",
+  "text": "Sehr selten stirbt ein scheinbar gesundes Baby im Schlaf. Das heißt plötzlicher Kindstod. Mit ein paar einfachen Regeln sinkt das Risiko deutlich. Sie gelten im ganzen ersten Jahr.",
+  "punkte": [
+   {
+    "titel": "Auf den Rücken",
+    "text": "Leg dein Baby zu jedem Schlaf auf den Rücken. Die Seitenlage ist zu wackelig."
+   },
+   {
+    "titel": "Eigenes Bett, euer Zimmer",
+    "text": "Am besten steht das Babybett im ersten Jahr neben eurem Bett."
+   },
+   {
+    "titel": "Schlafsack statt Decke",
+    "text": "Er passt gut am Hals, der Kopf kann nicht hineinrutschen. Kissen, Fell, Nestchen und Kuscheltiere bleiben draußen."
+   },
+   {
+    "titel": "Nicht zu warm",
+    "text": "Gut sind etwa 16 bis 18 Grad im Zimmer. Zieh im Bett keine Mütze an. Fühl zwischen den Schulterblättern: warm, nicht schwitzig."
+   },
+   {
+    "titel": "Rauchfrei",
+    "text": "Rauch erhöht das Risiko stark, schon in der Schwangerschaft."
+   },
+   {
+    "titel": "Stillen und Schnuller",
+    "text": "Beides kann das Risiko etwas senken. Kein Muss, wenn es nicht klappt."
+   },
+   {
+    "titel": "Nie aufs Sofa",
+    "text": "Schlaf mit deinem Baby nie auf Sofa oder Sessel ein. Auch im großen Bett kann es riskant sein. Das gilt vor allem nach Alkohol, nach müde machenden Mitteln oder wenn jemand raucht."
+   }
+  ],
+  "hilft": [
+   "Nimm eine feste, flache Matratze.",
+   "Prüf, ob der Schlafsack zur Größe passt.",
+   "Leg dein Baby wach und unter Aufsicht oft auf den Bauch.",
+   "Erklär die Regeln auch Oma, Opa und Babysitter.",
+   "Lern Wiederbelebung in einem Kurs für Babys."
+  ],
+  "mythos": "Irrtum: Auf dem Rücken erstickt ein Baby leichter an Spucke. Richtig: Gesunde Babys schützen ihre Atemwege auch auf dem Rücken. Diese Lage ist am sichersten.",
+  "vorsicht": "Atmet dein Baby nicht oder ist es blau und schlaff, ruf 112 und beginne mit der Wiederbelebung. Hatte es eine Atempause, war es kurz blass, blau oder schlaff und ist wieder normal, lass es sofort in der Klinik prüfen. Bei Fieber unter 3 Monaten geh sofort zum Arzt. Der Arzt kann bei der U-Untersuchung auch dein Risiko besprechen, zum Beispiel nach einer Frühgeburt.",
+  "beschwerden": [],
+  "teil": "",
+  "quellen": [
+   {
+    "titel": "BIÖG, kindergesundheit-info.de: Sicher schlafen",
+    "url": "https://www.kindergesundheit-info.de/themen/schlafen/0-12-monate/schlafumgebung/sicher-schlafen/"
+   },
+   {
+    "titel": "BIÖG: Schlafempfehlungen für das 1. Lebensjahr",
+    "url": "https://www.kindergesundheit-info.de/fileadmin/user_upload/kindergesundheit-info.de/Download/Schlafen/Schlafempfehlungen-Baby_BIOEG_kindergesundheit-info.pdf"
+   },
+   {
+    "titel": "Landesamt für Gesundheit Bayern: Sicherer Babyschlaf",
+    "url": "https://www.lgl.bayern.de/gesundheit/praevention/kindergesundheit/sicherer_babyschlaf/"
+   }
+  ]
+ },
+ {
+  "id": "kind-u-untersuchungen",
+  "gruppe": "kinder",
+  "name": "U-Untersuchungen",
+  "kurz": "10 Termine von der Geburt bis 5 Jahre, später die J1.",
+  "text": "Bei den U-Untersuchungen schaut der Kinderarzt, ob dein Kind gesund wächst. Die Kasse zahlt sie. In manchen Bundesländern sind sie Pflicht. Hier siehst du den Stand von Dezember 2026.",
+  "punkte": [
+   {
+    "titel": "U1 und U2",
+    "text": "U1 gleich nach der Geburt. U2 am 3. bis 10. Lebenstag. Dabei geht es auch um seltene angeborene Krankheiten und das Hören."
+   },
+   {
+    "titel": "U3 bis U5",
+    "text": "U3 in der 4. bis 5. Woche mit Ultraschall der Hüfte. U4 im 3. bis 4. Monat. U5 im 6. bis 7. Monat."
+   },
+   {
+    "titel": "U6 bis U7a",
+    "text": "U6 im 10. bis 12. Monat. U7 im 21. bis 24. Monat. U7a im 34. bis 36. Monat."
+   },
+   {
+    "titel": "U8 und U9",
+    "text": "U8 im 46. bis 48. Monat. U9 im 60. bis 64. Monat, also mit etwa 5 Jahren."
+   },
+   {
+    "titel": "Neu: U10",
+    "text": "Sie ist für Kinder von 9 bis 10 Jahren. Beschlossen wurde sie im August 2026. Als Leistung für alle startet sie voraussichtlich Mitte 2027."
+   },
+   {
+    "titel": "J1",
+    "text": "Für Jugendliche von 12 bis 14 Jahren. Es geht um Körper, Seele, Impfungen und Fragen, auch ohne Eltern."
+   },
+   {
+    "titel": "Gelbes Heft",
+    "text": "Hier steht jede Untersuchung. Bring es immer mit, dazu den Impfpass."
+   }
+  ],
+  "hilft": [
+   "Mach die Termine früh aus.",
+   "Schreib auf, was dir auffällt.",
+   "Nimm Windeln und ein Lieblingsspielzeug mit.",
+   "Frag auch nach Schlaf, Essen und Medien.",
+   "Nutze den Termin zum Impfen."
+  ],
+  "mythos": "Irrtum: Mein Kind ist gesund, also brauche ich die U nicht. Richtig: Manche Probleme an Augen, Ohren oder Hüfte sieht man zu Hause nicht. Früh erkannt hilft man leichter.",
+  "vorsicht": "Warte nicht auf den nächsten Termin, wenn dir etwas Sorgen macht. Geh in die Praxis, wenn dein Kind nicht hört, schielt, nicht zunimmt oder etwas verlernt. Der Arzt kann genauer testen und Hilfe wie Frühförderung einleiten. Ist dein Kind akut krank, geh am selben Tag. Bei Atemnot oder Bewusstlosigkeit ruf 112.",
+  "beschwerden": [],
+  "teil": "",
+  "quellen": [
+   {
+    "titel": "Bundesgesundheitsministerium: Gesundheitsuntersuchungen für Kinder und Jugendliche",
+    "url": "https://www.bundesgesundheitsministerium.de/themen/praevention/kindergesundheit/frueherkennungsuntersuchung-bei-kindern"
+   },
+   {
+    "titel": "gesund.bund.de: Gesundheitsuntersuchungen für Kinder und Jugendliche",
+    "url": "https://gesund.bund.de/gesundheitsuntersuchungen-kinder-jugendliche"
+   },
+   {
+    "titel": "Gemeinsamer Bundesausschuss: Neue U10 beschlossen, August 2026",
+    "url": "https://www.g-ba.de/presse/pressemitteilungen-meldungen/1350/"
+   },
+   {
+    "titel": "zm online: Neue Früherkennung für Kinder startet Mitte 2027",
+    "url": "https://www.zm-online.de/news/detail/neues-aerztliches-frueherkennungsangebot-fuer-kinder-startet-mitte-2027"
+   }
+  ]
+ },
+ {
+  "id": "kind-impfkalender",
+  "gruppe": "kinder",
+  "name": "Impfkalender im Überblick",
+  "kurz": "Welche Impfung wann empfohlen wird. Stand Dezember 2026.",
+  "text": "Die STIKO ist die Ständige Impfkommission. Sie empfiehlt, was wann sinnvoll ist. Die Grundlage hier ist der Impfkalender 2026 mit den Änderungen bis Dezember 2026. Die Kasse zahlt diese Impfungen.",
+  "punkte": [
+   {
+    "titel": "Die ersten Wochen",
+    "text": "Gegen RSV gibt es Antikörper als Spritze, vor oder in der ersten RSV-Zeit von Oktober bis März. Ab 6 Wochen kommt die Schluckimpfung gegen Rotaviren. Sie schützt vor schwerem Durchfall und muss bis zur 12. Woche begonnen sein."
+   },
+   {
+    "titel": "2, 4 und 11 Monate",
+    "text": "6-fach-Impfung gegen Tetanus, Diphtherie, Keuchhusten, Polio, Hib und Hepatitis B. Dazu Pneumokokken. Frühgeborene bekommen mit 3 Monaten eine Dosis mehr."
+   },
+   {
+    "titel": "2, 4 und 12 Monate",
+    "text": "Meningokokken B. Diese Bakterien können Hirnhaut und Blut angreifen."
+   },
+   {
+    "titel": "11 und 15 Monate",
+    "text": "Masern, Mumps, Röteln und Windpocken."
+   },
+   {
+    "titel": "5 bis 6 und 9 bis 16 Jahre",
+    "text": "Auffrischung gegen Tetanus, Diphtherie und Keuchhusten. Beim zweiten Mal auch Polio."
+   },
+   {
+    "titel": "9 bis 14 Jahre: HPV",
+    "text": "2 Impfungen für Mädchen und Jungen. Sie schützen vor Viren, die Krebs auslösen können."
+   },
+   {
+    "titel": "12 bis 14 Jahre",
+    "text": "Neu: Meningokokken A, C, W und Y. Die frühere Impfung nur gegen C mit 12 Monaten entfällt. Nachholen geht bis vor dem 25. Geburtstag."
+   }
+  ],
+  "hilft": [
+   "Bring den Impfpass zu jedem Termin mit.",
+   "Hol fehlende Impfungen nach, es ist fast nie zu spät.",
+   "Halte dein Kind beim Impfen im Arm.",
+   "Still oder tröste dein Baby dabei.",
+   "Frag bei Grundkrankheiten nach Extra-Impfungen, etwa gegen Grippe."
+  ],
+  "mythos": "Irrtum: Viele Impfungen überfordern die Abwehr. Richtig: Kinder treffen jeden Tag auf viele Erreger. Die Impfungen sind dagegen nur ein kleiner Teil.",
+  "vorsicht": "Leichtes Fieber, Müdigkeit und eine rote Stelle nach der Impfung sind normal und nach 1 bis 3 Tagen vorbei. Geh am selben Tag zum Arzt, wenn dein Kind stundenlang schrill schreit, hohes Fieber hat oder du dir Sorgen machst. Unter 3 Monaten ab 38 Grad geh sofort zum Arzt, auch nach einer Impfung. Bei Atemnot, Schwellung im Gesicht oder Krampf ruf 112. Der Arzt macht mit dir auch einen Plan zum Nachholen.",
+  "beschwerden": [
+   "rotavirus",
+   "keuchhusten",
+   "masern",
+   "windpocken"
+  ],
+  "teil": "",
+  "quellen": [
+   {
+    "titel": "RKI: Impfkalender 2026",
+    "url": "https://www.rki.de/DE/Themen/Infektionskrankheiten/Impfen/Impfkalender/impfkalender-node.html"
+   },
+   {
+    "titel": "RKI: Empfehlungen der STIKO 2026, Epidemiologisches Bulletin 4/2026",
+    "url": "https://www.rki.de/DE/Aktuelles/Publikationen/Epidemiologisches-Bulletin/2026/04_26.pdf?__blob=publicationFile&v=3"
+   },
+   {
+    "titel": "RKI: STIKO-Beschluss zum RSV-Schutz für Babys, September 2026",
+    "url": "https://edoc.rki.de/handle/176904/13913"
+   },
+   {
+    "titel": "RKI: Wer soll sich gegen Grippe impfen lassen? Stand 10.9.2026",
+    "url": "https://www.rki.de/SharedDocs/FAQs/DE/Impfen/Influenza/FAQ_Liste_Indikationsgruppen.html"
+   }
+  ]
+ },
+ {
+  "id": "kind-ausschlag-glastest",
+  "gruppe": "kinder",
+  "name": "Ausschlag, der nicht verblasst",
+  "kurz": "Drück ein Glas auf die Flecken. Bleiben sie sichtbar, ruf 112.",
+  "text": "Die meisten Ausschläge bei Kindern sind harmlos. Blutungen in der Haut verblassen aber beim Drücken nicht. Mit Fieber kann das eine Blutvergiftung durch Meningokokken sein. Dann zählt jede Minute.",
+  "punkte": [
+   {
+    "titel": "Der Glastest",
+    "text": "Drück ein durchsichtiges Glas fest auf die Flecken. Schau durch das Glas."
+   },
+   {
+    "titel": "Der Fleck verschwindet",
+    "text": "Das ist bei den meisten harmlosen Ausschlägen so. Beobachte trotzdem weiter und teste noch einmal."
+   },
+   {
+    "titel": "Der Fleck bleibt",
+    "text": "Dann ist es vielleicht eine Blutung in der Haut. Hat dein Kind Fieber oder ist es krank, ruf sofort 112."
+   },
+   {
+    "titel": "So sieht es aus",
+    "text": "Kleine rote oder lila Punkte, wie Flohstiche. Sie können schnell zu Flecken wie blaue Flecken werden."
+   },
+   {
+    "titel": "Dunkle Haut",
+    "text": "Dort sind die Punkte schwer zu sehen. Schau an Handflächen, Fußsohlen, Bauch und Augenlidern nach."
+   },
+   {
+    "titel": "Andere Warnzeichen",
+    "text": "Kalte Hände und Füße, starke Schmerzen in den Beinen, schnelles Atmen, steifer Nacken, Benommenheit. Babys haben oft keinen steifen Nacken. Achte bei ihnen auf schrilles Schreien, schlechtes Trinken, Schlaffheit oder eine vorgewölbte weiche Stelle am Kopf. Der Ausschlag kommt oft spät oder gar nicht."
+   },
+   {
+    "titel": "Was die Klinik tun kann",
+    "text": "Sie gibt sofort Antibiotika und Flüssigkeit in die Vene. Kontaktpersonen bekommen oft vorbeugend ein Mittel."
+   }
+  ],
+  "hilft": [
+   "Mach den Glastest bei jedem neuen Ausschlag mit Fieber.",
+   "Wiederhole ihn nach kurzer Zeit.",
+   "Vertrau deinem Gefühl, wenn dein Kind anders krank ist als sonst.",
+   "Lass dein Kind nicht allein, bis Hilfe da ist.",
+   "Prüf den Impfschutz gegen Meningokokken."
+  ],
+  "mythos": "Irrtum: Ohne Ausschlag ist es keine schwere Infektion. Richtig: Der Ausschlag kann fehlen. Achte darauf, wie es deinem Kind geht.",
+  "vorsicht": "Ruf 112, wenn Flecken unter dem Glas sichtbar bleiben und dein Kind Fieber hat oder krank wirkt. Ruf auch ohne Flecken 112 bei Benommenheit, steifem Nacken mit Fieber, Krampf oder Atemnot. Das gilt auch, wenn ein Baby mit Fieber schlaff ist oder die weiche Stelle am Kopf vorgewölbt ist. Bleiben Punkte sichtbar, aber dein Kind ist fit und fieberfrei, geh noch am selben Tag zum Arzt. Mit jedem anderen Ausschlag und Fieber geh ebenfalls am selben Tag hin.",
+  "beschwerden": [
+   "sepsis",
+   "hirnhautentzuendung"
+  ],
+  "teil": "",
+  "quellen": [
+   {
+    "titel": "DocCheck Flexikon: Meningokokken-Sepsis",
+    "url": "https://flexikon.doccheck.com/de/Meningokokken-Sepsis"
+   },
+   {
+    "titel": "Meningitis Now: Glastest (englisch)",
+    "url": "https://www.meningitisnow.org/meningitis-explained/signs-and-symptoms/glass-test/"
+   },
+   {
+    "titel": "ADAC: Meningokokken",
+    "url": "https://www.adac.de/gesundheit/impfungen/meningokokken/"
+   }
+  ]
+ },
+ {
+  "id": "kind-gefahren-zuhause",
+  "gruppe": "kinder",
+  "name": "Honig, Arznei und Gift: das ist für Kinder gefährlich",
+  "kurz": "Kein Honig im ersten Jahr, keine Acetylsalicylsäure, Gift wegschließen.",
+  "text": "Manches ist für Erwachsene harmlos und für Kinder gefährlich. Mit ein paar Regeln verhinderst du die meisten Unfälle. Für den Notfall gibt es in dieser App die Seite Erste Hilfe.",
+  "punkte": [
+   {
+    "titel": "Kein Honig unter 1 Jahr",
+    "text": "Honig kann Keime enthalten, die im Babydarm ein starkes Nervengift bilden. Das ist sehr selten, aber gefährlich. Gib ihn auch nicht auf den Schnuller oder in den Tee."
+   },
+   {
+    "titel": "Keine Acetylsalicylsäure",
+    "text": "Gib sie Kindern mit Fieber nie ohne den Arzt. Sie kann das seltene, lebensgefährliche Reye-Syndrom auslösen."
+   },
+   {
+    "titel": "Medikamente und Putzmittel",
+    "text": "Schließ alles weg, am besten hoch und hinter Schloss. Füll nichts in Trinkflaschen um. Auch Nikotin und Waschmittel-Kapseln sind giftig."
+   },
+   {
+    "titel": "Knopfzellen und Magnete",
+    "text": "Eine verschluckte kleine Batterie kann in kurzer Zeit die Speiseröhre verätzen. Auch Magnete sind gefährlich. Das ist immer ein Notfall."
+   },
+   {
+    "titel": "Kleine harte Dinge",
+    "text": "Ganze Nüsse und kleine Teile können in die Atemwege geraten. Gib sie kleinen Kindern nicht."
+   },
+   {
+    "titel": "Was die Klinik tun kann",
+    "text": "Sie überwacht dein Kind, gibt manchmal ein Gegenmittel oder holt Batterie und Magnet heraus."
+   }
+  ],
+  "hilft": [
+   "Speicher die Nummer deines Giftnotrufs im Handy.",
+   "Nimm Verpackung oder Pflanze mit in die Klinik.",
+   "Frag den Giftnotruf, ob dein Kind etwas trinken soll.",
+   "Lass es nicht erbrechen.",
+   "Gib keine Milch und kein Salzwasser.",
+   "Lies Mengen für Kindermittel immer nach Gewicht ab."
+  ],
+  "mythos": "Irrtum: Nach Gift soll das Kind schnell erbrechen. Richtig: Das kann mehr schaden, zum Beispiel durch Verätzen oder Schaum in der Lunge.",
+  "vorsicht": "Vergiftung und dein Kind ist wach: Ruf sofort den Giftnotruf deiner Region an. Die Nummern findest du auf der Seite Erste Hilfe unter Vergiftung. Ruf 112, wenn es benommen ist, krampft, schlecht atmet oder eine Batterie oder Magnete verschluckt hat. Trinkt ein Baby nach Honig schlecht, ist schlaff oder hat plötzlich Verstopfung, geh sofort in die Klinik.",
+  "beschwerden": [],
+  "teil": "speiseroehre",
+  "quellen": [
+   {
+    "titel": "Bundesinstitut für Risikobewertung: Botulismus durch Lebensmittel",
+    "url": "https://www.bfr.bund.de/cm/350/hinweise_fuer_verbraucher_zum_botulismus_durch_lebensmittel.pdf"
+   },
+   {
+    "titel": "Bundesinstitut für Risikobewertung: Fragen und Antworten zu Knopfzellen",
+    "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/gefaehrliche-veraetzungen-im-hals-fragen-und-antworten-zu-knopfzellen/"
+   },
+   {
+    "titel": "gesund.bund.de: Erste Hilfe bei Vergiftungen",
+    "url": "https://gesund.bund.de/erste-hilfe-bei-vergiftungen"
+   },
+   {
+    "titel": "MSD Manual: Windpocken",
+    "url": "https://www.msdmanuals.com/de/heim/infektionen/herpesvirusinfektionen/windpocken"
+   }
+  ]
+ }
+]

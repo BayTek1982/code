@@ -428,5 +428,409 @@
     "url": "https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/balance-exercises/"
    }
   ]
+ },
+ {
+  "id": "nacken-seite",
+  "name": "Kopf zur Seite neigen",
+  "stelle": "nacken",
+  "figur": "sitzen",
+  "wofuer": "Dehnt die Seite vom Nacken, zum Beispiel nach langem Sitzen.",
+  "schritte": [
+   "Setz dich gerade hin und lass die Schultern locker hängen.",
+   "Neig den Kopf langsam zur rechten Schulter. Der Blick bleibt nach vorn.",
+   "Halte, bis du links ein leichtes Ziehen spürst.",
+   "Komm langsam zur Mitte zurück.",
+   "Mach dasselbe zur linken Seite."
+  ],
+  "wie_oft": "Je Seite etwa 15 Sekunden halten, 2- bis 3-mal.",
+  "achtung": "Aufhören, wenn dir schwindelig wird oder ein Arm kribbelt. Nach einem Unfall erst untersuchen lassen. Bei Lähmung, Sprachstörung oder plötzlichem stärkstem Kopfschmerz: sofort 112.",
+  "quellen": [
+   {
+    "titel": "Gesundheitsportal Österreich: Nackenschmerzen, Übungen",
+    "url": "https://www.gesundheit.gv.at/krankheiten/koerper/schmerzen/nackenschmerzen-uebungen.html"
+   },
+   {
+    "titel": "DAK: Übungen für Hals und Nacken",
+    "url": "https://www.dak.de/arbeitgeber-portal/mitarbeitergesundheit/bgm-angebote-zum-mitmachen/fitnesspause-uebungen-fuer-hals-und-nacken_52944"
+   }
+  ]
+ },
+ {
+  "id": "kinn-zurueck",
+  "name": "Kinn zurückziehen",
+  "stelle": "nacken",
+  "figur": "sitzen",
+  "wofuer": "Gut gegen den vorgestreckten Kopf am Bildschirm.",
+  "schritte": [
+   "Setz dich gerade hin und schau nach vorn.",
+   "Zieh das Kinn gerade nach hinten, als würdest du ein Doppelkinn machen.",
+   "Der Kopf kippt dabei nicht nach oben oder unten.",
+   "Halte kurz und atme weiter.",
+   "Lass wieder locker."
+  ],
+  "wie_oft": "Etwa 5 Sekunden halten, 5- bis 10-mal.",
+  "achtung": "Aufhören, wenn dir schwindelig wird oder ein Arm kribbelt. Nach einem Unfall erst untersuchen lassen. Bei Lähmung, Sprachstörung oder plötzlichem stärkstem Kopfschmerz: sofort 112.",
+  "quellen": [
+   {
+    "titel": "Gesundheitsportal Österreich: Nackenschmerzen, Übungen",
+    "url": "https://www.gesundheit.gv.at/krankheiten/koerper/schmerzen/nackenschmerzen-uebungen.html"
+   },
+   {
+    "titel": "Universität Hamburg: Schulter und Nacken entspannen",
+    "url": "https://www.kus.uni-hamburg.de/themen/gesundheit-familie-soziales-gleichstellung/gesundheit/gesundheitsaktionen/uebungsanleitungen/schulter-nackenentspannung.pdf"
+   }
+  ]
+ },
+ {
+  "id": "schultern-kreisen",
+  "name": "Schultern kreisen",
+  "stelle": "nacken",
+  "figur": "sitzen",
+  "wofuer": "Lockert Schultern und Nacken.",
+  "schritte": [
+   "Setz oder stell dich gerade hin. Die Arme hängen locker.",
+   "Zieh beide Schultern langsam nach oben.",
+   "Führ sie nach hinten und wieder nach unten.",
+   "Mach große, ruhige Kreise.",
+   "Danach kreise in die andere Richtung."
+  ],
+  "wie_oft": "10- bis 15-mal nach hinten, dann nach vorn.",
+  "achtung": "Aufhören, wenn dir schwindelig wird oder ein Arm kribbelt. Nach einem Unfall erst untersuchen lassen. Bei Lähmung, Sprachstörung oder plötzlichem stärkstem Kopfschmerz: sofort 112.",
+  "quellen": [
+   {
+    "titel": "Universität Hamburg: Schulter und Nacken entspannen",
+    "url": "https://www.kus.uni-hamburg.de/themen/gesundheit-familie-soziales-gleichstellung/gesundheit/gesundheitsaktionen/uebungsanleitungen/schulter-nackenentspannung.pdf"
+   },
+   {
+    "titel": "DAK: Übungen für Hals und Nacken",
+    "url": "https://www.dak.de/arbeitgeber-portal/mitarbeitergesundheit/bgm-angebote-zum-mitmachen/fitnesspause-uebungen-fuer-hals-und-nacken_52944"
+   }
+  ]
+ },
+ {
+  "id": "schulterblaetter",
+  "name": "Schulterblätter zusammenziehen",
+  "stelle": "schulter",
+  "figur": "stehen",
+  "wofuer": "Kräftigt den oberen Rücken und richtet dich auf.",
+  "schritte": [
+   "Stell dich gerade hin und streck die Arme locker nach vorn.",
+   "Zieh die Ellenbogen nah am Körper nach hinten.",
+   "Drück dabei die Schulterblätter sanft zusammen.",
+   "Halte etwa 5 Sekunden. Die Schultern bleiben unten.",
+   "Lass die Arme langsam wieder nach vorn."
+  ],
+  "wie_oft": "10-mal, dann Pause und noch einmal.",
+  "achtung": "Aufhören bei stechendem Schmerz in der Schulter. Kannst du den Arm nach einem Sturz nicht mehr heben, geh am selben Tag zum Arzt.",
+  "quellen": [
+   {
+    "titel": "TK: Rückentraining, Ganzkörperübungen",
+    "url": "https://www.tk.de/techniker/gesundheit-foerdern/sport-und-bewegung/rueckentraining/rueckentraining-ganzkoerperuebungen-2009156"
+   }
+  ]
+ },
+ {
+  "id": "vierfuessler",
+  "name": "Arm und Bein strecken",
+  "stelle": "ruecken-unten",
+  "figur": "vierfuessler",
+  "wofuer": "Kräftigt den ganzen Rücken und übt das Gleichgewicht.",
+  "schritte": [
+   "Geh auf Hände und Knie. Die Hände sind unter den Schultern.",
+   "Spann den Bauch an und halte den Rücken gerade.",
+   "Streck einen Arm nach vorn und das Bein der anderen Seite nach hinten.",
+   "Halte kurz. Das Becken kippt nicht zur Seite.",
+   "Komm zurück und wechsle die Seite."
+  ],
+  "wie_oft": "8- bis 12-mal je Seite.",
+  "achtung": "Aufhören, wenn der Schmerz stärker wird oder ins Bein zieht. Bei Taubheit im Schritt, Lähmung im Bein oder Problemen mit Blase oder Darm: sofort 112.",
+  "quellen": [
+   {
+    "titel": "TK: Rückentraining, Ganzkörperübungen",
+    "url": "https://www.tk.de/techniker/gesundheit-foerdern/sport-und-bewegung/rueckentraining/rueckentraining-ganzkoerperuebungen-2009156"
+   },
+   {
+    "titel": "TU Braunschweig: Trainingsplan Rücken",
+    "url": "https://www.tu-braunschweig.de/fileadmin/Redaktionsgruppen/Einrichtungen/Sportzentrum/BGF/Trainingsplan/BGF_TRAININGSPLAN_RUECKEN_3.pdf"
+   },
+   {
+    "titel": "AAOS OrthoInfo: Spine Conditioning Program",
+    "url": "https://orthoinfo.aaos.org/en/recovery/spine-conditioning-program/"
+   }
+  ]
+ },
+ {
+  "id": "seitstuetz-knie",
+  "name": "Seitstütz auf den Knien",
+  "stelle": "ruecken-unten",
+  "figur": "liegen",
+  "wofuer": "Kräftigt die Seite vom Rumpf. Das stützt die Wirbelsäule.",
+  "schritte": [
+   "Leg dich auf die Seite und winkle die Knie an.",
+   "Stütz dich auf den Unterarm. Der Ellenbogen ist unter der Schulter.",
+   "Heb die Hüfte, bis Schulter, Hüfte und Knie eine Linie bilden.",
+   "Halte und atme ruhig weiter.",
+   "Senk die Hüfte langsam ab und wechsle die Seite."
+  ],
+  "wie_oft": "10 bis 20 Sekunden je Seite, 2- bis 3-mal.",
+  "achtung": "Aufhören, wenn der Schmerz stärker wird oder ins Bein zieht. Bei Taubheit im Schritt, Lähmung im Bein oder Problemen mit Blase oder Darm: sofort 112.",
+  "quellen": [
+   {
+    "titel": "DAK: Übungen gegen Rückenschmerzen für zu Hause",
+    "url": "https://www.dak.de/dak/gesundheit/erkrankungen/rueckengesundheit/uebungen-rueckenschmerzen_13418"
+   },
+   {
+    "titel": "AAOS OrthoInfo: Spine Conditioning Program",
+    "url": "https://orthoinfo.aaos.org/en/recovery/spine-conditioning-program/"
+   }
+  ]
+ },
+ {
+  "id": "kaefer",
+  "name": "Der Käfer",
+  "stelle": "ruecken-unten",
+  "figur": "liegen",
+  "wofuer": "Kräftigt den Bauch und schont dabei den Rücken.",
+  "schritte": [
+   "Leg dich auf den Rücken. Heb die Beine, die Knie sind gebeugt.",
+   "Streck beide Arme zur Decke.",
+   "Drück den unteren Rücken sanft an den Boden.",
+   "Senk einen Arm nach hinten und streck das Bein der anderen Seite.",
+   "Komm zurück und wechsle. Der Rücken bleibt immer am Boden."
+  ],
+  "wie_oft": "6- bis 10-mal je Seite.",
+  "achtung": "Aufhören, wenn der Schmerz stärker wird oder ins Bein zieht. Bei Taubheit im Schritt, Lähmung im Bein oder Problemen mit Blase oder Darm: sofort 112.",
+  "quellen": [
+   {
+    "titel": "DAK: Übungen gegen Rückenschmerzen für zu Hause",
+    "url": "https://www.dak.de/dak/gesundheit/erkrankungen/rueckengesundheit/uebungen-rueckenschmerzen_13418"
+   }
+  ]
+ },
+ {
+  "id": "kindhaltung",
+  "name": "Päckchen: Rücken lang machen",
+  "stelle": "ruecken-unten",
+  "figur": "vierfuessler",
+  "wofuer": "Entspannt und dehnt den unteren Rücken.",
+  "schritte": [
+   "Geh auf Hände und Knie.",
+   "Schieb den Po langsam nach hinten zu den Fersen.",
+   "Lass die Arme lang nach vorn und den Kopf locker sinken.",
+   "Atme ruhig in den Rücken.",
+   "Komm langsam wieder hoch."
+  ],
+  "wie_oft": "20 bis 30 Sekunden bleiben, 2- bis 3-mal.",
+  "achtung": "Bei Knieschmerz leg ein Kissen unter den Po oder lass die Übung weg. Aufhören, wenn der Schmerz stärker wird oder ins Bein zieht. Bei Taubheit im Schritt, Lähmung im Bein oder Problemen mit Blase oder Darm: sofort 112.",
+  "quellen": [
+   {
+    "titel": "DAK: Übungen gegen Rückenschmerzen für zu Hause",
+    "url": "https://www.dak.de/dak/gesundheit/erkrankungen/rueckengesundheit/uebungen-rueckenschmerzen_13418"
+   },
+   {
+    "titel": "TK: Rückentraining, Ganzkörperübungen",
+    "url": "https://www.tk.de/techniker/gesundheit-foerdern/sport-und-bewegung/rueckentraining/rueckentraining-ganzkoerperuebungen-2009156"
+   }
+  ]
+ },
+ {
+  "id": "beckenboden-sitzen",
+  "name": "Beckenboden im Sitzen",
+  "stelle": "beckenboden",
+  "figur": "sitzen",
+  "wofuer": "Hilft gegen Blasenschwäche, bei Frauen und Männern.",
+  "schritte": [
+   "Geh vorher auf die Toilette. Setz dich gerade auf einen Stuhl.",
+   "Spann die Muskeln an, mit denen du Urin und Luft anhältst.",
+   "Zieh sie sanft nach innen und oben.",
+   "Bauch, Po und Beine bleiben locker. Atme weiter.",
+   "Lass ganz los und mach eine Pause, etwa so lang wie die Spannung."
+  ],
+  "wie_oft": "5 bis 10 Sekunden halten, etwa 10-mal. Mehrmals am Tag. Es dauert oft Wochen bis Monate, bis man etwas merkt.",
+  "achtung": "Presse nie nach unten und halte die Luft nicht an. Tut es weh oder spürst du nach einigen Wochen keine Besserung, lass es dir in einer Praxis für Physiotherapie zeigen. Frisch nach Geburt oder Operation erst fragen.",
+  "quellen": [
+   {
+    "titel": "aponet.de: Beckenboden stärken, Übungen für den Alltag",
+    "url": "https://www.aponet.de/artikel/beckenboden-staerken-fuenf-einfache-uebungen-fuer-den-alltag-33695"
+   },
+   {
+    "titel": "apotheken.de: Beckenbodentraining",
+    "url": "https://www.apotheken.de/krankheiten/krankheiten-und-therapie/nieren-und-harnwege/12525-beckenbodentraining-das-a-und-o-bei-senkungs-und-inkontinenzbeschwerden"
+   },
+   {
+    "titel": "Apotheken Umschau: Übungen für einen starken Beckenboden",
+    "url": "https://www.apotheken-umschau.de/krankheiten-symptome/nieren-und-harnwegserkrankungen/fuenf-uebungen-fuer-einen-starken-beckenboden-828011.html"
+   }
+  ]
+ },
+ {
+  "id": "beckenboden-liegen",
+  "name": "Beckenboden im Liegen",
+  "stelle": "beckenboden",
+  "figur": "liegen",
+  "wofuer": "Guter Anfang, wenn es im Sitzen noch zu schwer ist.",
+  "schritte": [
+   "Leg dich auf den Rücken und stell die Füße auf.",
+   "Atme ruhig ein. Der Beckenboden ist locker.",
+   "Beim Ausatmen zieh ihn sanft nach innen und oben.",
+   "Halte ein paar Sekunden und atme weiter.",
+   "Lass beim Einatmen wieder ganz los."
+  ],
+  "wie_oft": "5- bis 10-mal, dann eine Pause. Später länger halten.",
+  "achtung": "Presse nie nach unten und halte die Luft nicht an. Tut es weh oder spürst du nach einigen Wochen keine Besserung, lass es dir in einer Praxis für Physiotherapie zeigen. Frisch nach Geburt oder Operation erst fragen.",
+  "quellen": [
+   {
+    "titel": "aponet.de: Beckenboden stärken, Übungen für den Alltag",
+    "url": "https://www.aponet.de/artikel/beckenboden-staerken-fuenf-einfache-uebungen-fuer-den-alltag-33695"
+   },
+   {
+    "titel": "Apotheken Umschau: Übungen für einen starken Beckenboden",
+    "url": "https://www.apotheken-umschau.de/krankheiten-symptome/nieren-und-harnwegserkrankungen/fuenf-uebungen-fuer-einen-starken-beckenboden-828011.html"
+   }
+  ]
+ },
+ {
+  "id": "hueftbeuger-dehnen",
+  "name": "Hüftbeuger dehnen",
+  "stelle": "huefte",
+  "figur": "stehen",
+  "wofuer": "Dehnt die Vorderseite der Hüfte. Gut nach langem Sitzen.",
+  "schritte": [
+   "Knie dich hin und stell einen Fuß nach vorn auf.",
+   "Leg ein Kissen unter das hintere Knie.",
+   "Spann Bauch und Po an und halte den Oberkörper gerade.",
+   "Schieb die Hüfte langsam nach vorn, bis es vorn leicht zieht.",
+   "Halte, dann wechsle die Seite."
+  ],
+  "wie_oft": "15 bis 30 Sekunden je Seite, 2-mal.",
+  "achtung": "Halt dich fest, wenn du wackelst. Aufhören bei stechendem Schmerz in Leiste oder Knie. Mit künstlicher Hüfte vorher fragen, welche Bewegungen erlaubt sind.",
+  "quellen": [
+   {
+    "titel": "Utopia: Hüftbeuger dehnen",
+    "url": "https://utopia.de/ratgeber/hueftbeuger-dehnen-3-gesunde-uebungen/"
+   }
+  ]
+ },
+ {
+  "id": "gesaess-dehnen",
+  "name": "Gesäß dehnen",
+  "stelle": "huefte",
+  "figur": "liegen",
+  "wofuer": "Dehnt das Gesäß. Das tut vielen gut, wenn es dort zieht.",
+  "schritte": [
+   "Leg dich auf den Rücken und stell die Füße auf.",
+   "Leg einen Knöchel auf das andere Knie.",
+   "Fass den Oberschenkel vom unteren Bein.",
+   "Zieh ihn sanft zu dir, bis es im Gesäß leicht zieht.",
+   "Halte, dann wechsle die Seite."
+  ],
+  "wie_oft": "20 bis 30 Sekunden je Seite, 2-mal.",
+  "achtung": "Mit künstlicher Hüfte nur nach Rücksprache. Aufhören, wenn der Schmerz stärker wird oder ins Bein zieht. Bei Taubheit im Schritt, Lähmung im Bein oder Problemen mit Blase oder Darm: sofort 112.",
+  "quellen": [
+   {
+    "titel": "AAOS OrthoInfo: Hip Conditioning Program (ähnliche Dehnung)",
+    "url": "https://orthoinfo.aaos.org/en/recovery/hip-conditioning-program/"
+   },
+   {
+    "titel": "AAOS OrthoInfo: Spine Conditioning Program (ähnliche Dehnung)",
+    "url": "https://orthoinfo.aaos.org/en/recovery/spine-conditioning-program/"
+   }
+  ]
+ },
+ {
+  "id": "bein-strecken",
+  "name": "Bein im Sitzen strecken",
+  "stelle": "knie",
+  "figur": "sitzen",
+  "wofuer": "Kräftigt den vorderen Oberschenkel und stützt das Knie.",
+  "schritte": [
+   "Setz dich gerade auf einen Stuhl, der nicht wegrutscht.",
+   "Streck ein Bein langsam nach vorn, bis es fast gerade ist.",
+   "Zieh die Zehen zu dir und spann den Oberschenkel an.",
+   "Halte etwa 5 Sekunden.",
+   "Senk das Bein langsam ab und wechsle."
+  ],
+  "wie_oft": "10-mal je Bein, 2 Runden.",
+  "achtung": "Aufhören, wenn das Knie sticht, blockiert oder dick wird. Ist es rot, heiß und du hast Fieber: sofort zum Arzt.",
+  "quellen": [
+   {
+    "titel": "BZgA: Gleichgewicht und Kraft, das Übungsprogramm",
+    "url": "https://shop.bzga.de/pdf/60582359.pdf"
+   },
+   {
+    "titel": "Worcestershire NHS: Übungen für die Beine (englisch)",
+    "url": "https://www.worcsacute.nhs.uk/documents/documents/patient-information-leaflets-a-z/lower-limb-strengthening-exercises/?layout=file"
+   }
+  ]
+ },
+ {
+  "id": "aufstehen",
+  "name": "Vom Stuhl aufstehen",
+  "stelle": "ganz",
+  "figur": "stehen",
+  "wofuer": "Kräftigt Beine und Gesäß. Hilft, im Alter selbstständig zu bleiben.",
+  "schritte": [
+   "Setz dich auf die vordere Hälfte vom Stuhl. Die Füße stehen hüftbreit.",
+   "Streck die Arme nach vorn und beug den Oberkörper leicht vor.",
+   "Steh langsam auf, wenn es geht ohne Hände.",
+   "Streck dich oben ganz.",
+   "Setz dich langsam wieder hin. Nicht fallen lassen."
+  ],
+  "wie_oft": "5- bis 10-mal, dann Pause und noch einmal.",
+  "achtung": "Der Stuhl muss an der Wand stehen. Üb neben einer Wand oder einem festen Tisch. Aufhören bei Schwindel oder stechendem Schmerz. Bei Druck auf der Brust oder Atemnot, die nicht aufhört: sofort 112.",
+  "quellen": [
+   {
+    "titel": "Aktion Das sichere Haus: Stürze vermeiden",
+    "url": "https://das-sichere-haus.de/fileadmin/user_data/Vortraege/DSH-Vortrag_Stuerze_2025.pdf"
+   },
+   {
+    "titel": "NHS: Strength exercises",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/"
+   }
+  ]
+ },
+ {
+  "id": "wandliegestuetz",
+  "name": "Liegestütz an der Wand",
+  "stelle": "ganz",
+  "figur": "stehen",
+  "wofuer": "Kräftigt Arme, Brust und Schultern ganz ohne Geräte.",
+  "schritte": [
+   "Stell dich eine Armlänge vor eine Wand.",
+   "Leg die Hände in Schulterhöhe an die Wand.",
+   "Beug die Arme langsam. Der Körper bleibt gerade wie ein Brett.",
+   "Geh so nah an die Wand, wie es gut geht.",
+   "Drück dich wieder weg."
+  ],
+  "wie_oft": "5- bis 10-mal, 2 bis 3 Runden.",
+  "achtung": "Trag feste Schuhe und steh auf einem Boden, der nicht rutscht. Aufhören bei Schwindel oder stechendem Schmerz. Bei Druck auf der Brust oder Atemnot, die nicht aufhört: sofort 112.",
+  "quellen": [
+   {
+    "titel": "NHS: Strength exercises",
+    "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/"
+   }
+  ]
+ },
+ {
+  "id": "bauchatmung",
+  "name": "Ruhig in den Bauch atmen",
+  "stelle": "atmen",
+  "figur": "liegen",
+  "wofuer": "Beruhigt bei Stress und hilft beim Einschlafen.",
+  "schritte": [
+   "Leg dich hin oder setz dich bequem.",
+   "Leg eine Hand auf den Bauch.",
+   "Atme durch die Nase ein. Der Bauch hebt sich.",
+   "Atme langsam und länger wieder aus. Der Bauch senkt sich.",
+   "Mach weiter, ohne zu pressen."
+  ],
+  "wie_oft": "2 bis 5 Minuten, so oft es dir guttut.",
+  "achtung": "Wird dir schwindelig, atme normal weiter. Atemnot, die nicht aufhört, oder Druck auf der Brust ist ein Notfall: 112.",
+  "quellen": [
+   {
+    "titel": "mobilesport.ch: Bauchatmung",
+    "url": "https://assets01.sdd1.ch/assets/lbwp-cdn/mobilesport/files/1677808899/mobilesport-yoga--regeneration-r2-bauchatmung.pdf"
+   }
+  ]
  }
 ]

@@ -1,0 +1,214 @@
+{
+ "zaehne": [
+  {
+   "titel": "Karies (gesundheitsinformation.de)",
+   "url": "https://www.gesundheitsinformation.de/karies.html"
+  },
+  {
+   "titel": "Zahnfleischentzündung und Parodontitis (gesundheitsinformation.de)",
+   "url": "https://www.gesundheitsinformation.de/zahnfleischentzuendung-und-parodontitis.html"
+  },
+  {
+   "titel": "Karies (MSD Manual)",
+   "url": "https://www.msdmanuals.com/de/heim/mund-und-zahnerkrankungen/zahnerkrankungen/karies"
+  }
+ ],
+ "gicht": [
+  {
+   "titel": "Gicht (gesundheitsinformation.de)",
+   "url": "https://www.gesundheitsinformation.de/gicht.html"
+  },
+  {
+   "titel": "Gicht (Deutsche Rheuma-Liga)",
+   "url": "https://www.rheuma-liga.de/rheuma/krankheitsbilder/gicht"
+  },
+  {
+   "titel": "Gicht (MSD Manual)",
+   "url": "https://www.msdmanuals.com/de/heim/knochen-gelenk-und-muskelerkrankungen/gicht-und-arthritis-mit-kalziumphosphat-kristallablagerung/gicht"
+  }
+ ],
+ "gallensteine": [
+  {
+   "titel": "Gallensteine (gesundheitsinformation.de)",
+   "url": "https://www.gesundheitsinformation.de/gallensteine.html"
+  },
+  {
+   "titel": "Wie können Gallensteine behandelt werden? (gesundheitsinformation.de)",
+   "url": "https://www.gesundheitsinformation.de/wie-koennen-gallensteine-behandelt-werden.html"
+  },
+  {
+   "titel": "Gallensteine Therapie (gesundheit.gv.at)",
+   "url": "https://www.gesundheit.gv.at/krankheiten/verdauung/gallenblase/gallensteine-therapie.html"
+  }
+ ],
+ "prostata": [
+  {
+   "titel": "Gutartige Prostatavergrößerung (gesundheitsinformation.de)",
+   "url": "https://www.gesundheitsinformation.de/gutartige-prostatavergroesserung.html"
+  },
+  {
+   "titel": "Gutartige Prostatavergrößerung (Die Techniker)",
+   "url": "https://www.tk.de/techniker/krankheit-und-behandlungen/erkrankungen/behandlungen-und-medizin/krebserkrankungen-oder-tumoren/gutartige-prostatavergroesserung-2018020"
+  },
+  {
+   "titel": "Benigne Prostatahyperplasie (MSD Manual)",
+   "url": "https://www.msdmanuals.com/de/heim/gesundheitsprobleme-von-m%C3%A4nnern/gutartige-erkrankungen-der-prostata/benigne-prostatahyperplasie"
+  },
+  {
+   "titel": "Leitlinie Prostatakarzinom aktualisiert (Deutsche Krebsgesellschaft)",
+   "url": "https://www.krebsgesellschaft.de/pressemitteilungen/leitlinie-prostatakarzinom-aktualisiert"
+  }
+ ],
+ "wechseljahre": [
+  {
+   "titel": "Wechseljahrsbeschwerden (gesundheitsinformation.de)",
+   "url": "https://www.gesundheitsinformation.de/wechseljahrsbeschwerden.html"
+  },
+  {
+   "titel": "Hormontherapie gegen Wechseljahrsbeschwerden (gesundheitsinformation.de)",
+   "url": "https://www.gesundheitsinformation.de/hormontherapie-gegen-wechseljahrsbeschwerden.html"
+  },
+  {
+   "titel": "S3-Leitlinie Peri- und Postmenopause (AWMF)",
+   "url": "https://register.awmf.org/assets/guidelines/015-062l_S3_KF_Peri-und-Postmenopause-Diagnostik-Interventionen_2026-06.pdf"
+  },
+  {
+   "titel": "Gebärmutterkrebs: Symptome (Krebsinformationsdienst)",
+   "url": "https://www.krebsinformationsdienst.de/gebaermutterkoerperkrebs/symptome"
+  }
+ ],
+ "psyche": [
+  {
+   "titel": "Stress (gesund.bund.de)",
+   "url": "https://gesund.bund.de/stress"
+  },
+  {
+   "titel": "Was ist ein Burnout? (gesundheitsinformation.de)",
+   "url": "https://www.gesundheitsinformation.de/was-ist-ein-burnout.html"
+  },
+  {
+   "titel": "Wie wird eine Depression behandelt? (gesundheitsinformation.de)",
+   "url": "https://www.gesundheitsinformation.de/wie-wird-eine-depression-behandelt.html"
+  },
+  {
+   "titel": "Psychische Probleme: Wo gibt es Hilfe? (gesundheitsinformation.de)",
+   "url": "https://www.gesundheitsinformation.de/wege-zur-psychotherapie-wo-gibt-es-hilfe.html"
+  },
+  {
+   "titel": "TelefonSeelsorge Deutschland",
+   "url": "https://www.telefonseelsorge.de/"
+  }
+ ],
+ "schwindel": [
+  {
+   "titel": "Was tun bei gutartigem Lagerungsschwindel? (gesundheitsinformation.de)",
+   "url": "https://www.gesundheitsinformation.de/was-tun-bei-gutartigem-lagerungsschwindel.html"
+  },
+  {
+   "titel": "Gutartiger Lagerungsschwindel (MSD Manual)",
+   "url": "https://www.msdmanuals.com/de/heim/hals-nasen-und-ohrenerkrankungen/erkrankungen-des-innenohrs/gutartiger-lagerungsschwindel"
+  },
+  {
+   "titel": "Benommenheit und Schwindel (MSD Manual)",
+   "url": "https://www.msdmanuals.com/de/heim/hals-nasen-und-ohrenerkrankungen/symptome-von-ohrenerkrankungen/benommenheit-und-schwindel-vertigo"
+  }
+ ],
+ "thrombose": [
+  {
+   "titel": "Tiefe Venenthrombose (gesundheitsinformation.de)",
+   "url": "https://www.gesundheitsinformation.de/tiefe-venenthrombose-tvt.html"
+  },
+  {
+   "titel": "Lungenembolie (gesundheitsinformation.de)",
+   "url": "https://www.gesundheitsinformation.de/lungenembolie.html"
+  },
+  {
+   "titel": "S2k-Leitlinie Venenthrombose und Lungenembolie (AWMF)",
+   "url": "https://register.awmf.org/assets/guidelines/065-002l_S2k_Venenthrombose-Lungenembolie_2023-09.pdf"
+  },
+  {
+   "titel": "Thrombose: Das Risiko im Ferienflieger (test.de)",
+   "url": "https://www.test.de/Thrombose-Das-Risiko-im-Ferienflieger-4543314-4543319/"
+  }
+ ],
+ "herzschwaeche": [
+  {
+   "titel": "Herzschwäche (gesundheitsinformation.de)",
+   "url": "https://www.gesundheitsinformation.de/herzschwaeche.html"
+  },
+  {
+   "titel": "Vorhofflimmern (gesundheitsinformation.de)",
+   "url": "https://www.gesundheitsinformation.de/vorhofflimmern.html"
+  },
+  {
+   "titel": "Was ist chronische Herzschwäche? (Deutsche Herzstiftung)",
+   "url": "https://herzstiftung.de/herz-sprechstunde/aktuelle-stellungnahmen/chronische-herzschwaeche"
+  },
+  {
+   "titel": "Regelmäßige Gewichtskontrolle (Patientenblatt, leitlinien.de)",
+   "url": "https://leitlinien.de/themen/herzinsuffizienz/patientenblaetter/regelmaessige-gewichtskontrolle"
+  },
+  {
+   "titel": "Herzstolpern (Deutsche Herzstiftung, idw)",
+   "url": "https://idw-online.de/de/news720167"
+  }
+ ],
+ "rheuma": [
+  {
+   "titel": "Rheumatoide Arthritis (gesundheitsinformation.de)",
+   "url": "https://www.gesundheitsinformation.de/rheumatoide-arthritis.html"
+  },
+  {
+   "titel": "Medikamente zur Vorbeugung von Gelenkschäden (gesundheitsinformation.de)",
+   "url": "https://www.gesundheitsinformation.de/medikamente-zur-vorbeugung-von-gelenkschaeden.html"
+  },
+  {
+   "titel": "Rheumatoide Arthritis (Deutsche Rheuma-Liga)",
+   "url": "https://www.rheuma-liga.de/rheuma/krankheitsbilder/rheumatoide-arthritis"
+  },
+  {
+   "titel": "Rauchen (Deutsche Rheuma-Liga)",
+   "url": "https://www.rheuma-liga.de/hilfebereich/rauchen"
+  }
+ ],
+ "haut": [
+  {
+   "titel": "Überprüfung von Hautkrebs-Screening hat begonnen (KBV, Oktober 2026)",
+   "url": "https://www.kbv.de/praxis/tools-und-services/praxisnachrichten/2026/10-29/ueberpruefung-von-hautkrebsscreening-und-gesundheitsuntersuchung-hat-begonnen"
+  },
+  {
+   "titel": "Hautpflege bei Neurodermitis (gesundheitsinformation.de)",
+   "url": "https://www.gesundheitsinformation.de/hautpflege-bei-neurodermitis.html"
+  },
+  {
+   "titel": "UV-Schutz (gesund.bund.de)",
+   "url": "https://gesund.bund.de/uv-schutz-hautkrebspraevention"
+  },
+  {
+   "titel": "UV-Strahlen: erhöhtes Krebsrisiko (Krebsinformationsdienst)",
+   "url": "https://www.krebsinformationsdienst.de/krebs-vorbeugen/krebsrisiko-uv-strahlung"
+  },
+  {
+   "titel": "Hautkrebs: Vorsorge und Anzeichen (AOK)",
+   "url": "https://www.aok.de/pk/magazin/koerper-psyche/krebs/hautkrebs-vorsorge-anzeichen-behandlung/"
+  }
+ ],
+ "parkinson": [
+  {
+   "titel": "Parkinson (gesundheitsinformation.de)",
+   "url": "https://www.gesundheitsinformation.de/parkinson.html"
+  },
+  {
+   "titel": "Die Parkinson-Krankheit (Deutsche Parkinson Gesellschaft)",
+   "url": "https://www.parkinson-gesellschaft.de/fuer-betroffene/die-parkinson-krankheit"
+  },
+  {
+   "titel": "Parkinson-Krankheit (MSD Manual)",
+   "url": "https://www.msdmanuals.com/de/heim/störungen-der-hirn-rückenmarks-und-nervenfunktion/bewegungsstörungen/parkinson-krankheit-pk"
+  },
+  {
+   "titel": "Akinetische Krise und Entzugssyndrome (Leitlinie der DGN)",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11447035"
+  }
+ ]
+}
