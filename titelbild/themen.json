@@ -1,0 +1,7 @@
+[
+  { "datei": "diabetes",      "zeile1": "ZUCKER", "zeile2": "IM BLUT!",  "etikett": "Diabetes",      "farbe": "gelb" },
+  { "datei": "herzinfarkt",   "zeile1": "HERZ",   "zeile2": "IN NOT",    "etikett": "Herzinfarkt",   "farbe": "rot" },
+  { "datei": "schilddruese",  "zeile1": "IMMER",  "zeile2": "MÜDE?",     "etikett": "Schilddrüse",   "farbe": "gelb" },
+  { "datei": "bluthochdruck", "zeile1": "UNBEMERKT!", "zeile2": "",      "etikett": "Bluthochdruck", "farbe": "gelb", "etikettOben": true },
+  { "datei": "bandscheibe",   "zeile1": "AUA, RÜCKEN!", "zeile2": "",    "etikett": "Bandscheibe",   "farbe": "gelb", "etikettOben": true }
+]

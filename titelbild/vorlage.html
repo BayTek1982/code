@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Kompass Körper – Titelbild</title>
+<style>
+  @font-face {
+    font-family: "Titel";
+    src: url("schriften/open-sans-latin-800-normal.woff2") format("woff2");
+    font-weight: 800;
+  }
+  @font-face {
+    font-family: "Etikett";
+    src: url("schriften/sora-latin-600-normal.woff2") format("woff2");
+    font-weight: 600;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { background: #000; }
+  #bild {
+    position: relative;
+    width: 1080px;
+    height: 1440px;
+    overflow: hidden;
+    background: radial-gradient(circle at 50% 62%, #b5352c 0%, #5e1414 45%, #1a0606 100%);
+  }
+  #motiv {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+    object-fit: cover;
+    display: none;
+  }
+  /* dunkler Verlauf, damit die Schrift auf jedem Motiv lesbar bleibt */
+  #schleier {
+    position: absolute; inset: 0;
+    background:
+      linear-gradient(to bottom, rgba(0,0,0,.55) 0%, rgba(0,0,0,0) 42%),
+      linear-gradient(to top, rgba(0,0,0,.45) 0%, rgba(0,0,0,0) 22%);
+  }
+  #kopf {
+    position: absolute; left: 0; right: 0; top: 44px;
+    display: flex; flex-direction: column; align-items: center;
+  }
+  .zeile {
+    font-family: "Titel", sans-serif;
+    font-weight: 800;
+    font-size: 250px;
+    line-height: 1.02;
+    letter-spacing: -0.045em;
+    white-space: nowrap;
+    text-transform: uppercase;
+    color: #fff;
+    -webkit-text-stroke: 16px #0b0b0b;
+    paint-order: stroke fill;
+    text-shadow: 0 10px 0 rgba(0,0,0,.55), 0 14px 28px rgba(0,0,0,.6);
+  }
+  .zeile.farbe { color: var(--akzent); }
+  .etikett {
+    font-family: "Etikett", sans-serif;
+    font-weight: 600;
+    font-size: 56px;
+    line-height: 1;
+    color: #fff;
+    background: #111;
+    border: 4px solid var(--akzent);
+    border-radius: 999px;
+    padding: 24px 46px 28px;
+    white-space: nowrap;
+    box-shadow: 0 8px 24px rgba(0,0,0,.5);
+  }
+  #etikett-unten {
+    position: absolute; left: 50%; bottom: 60px;
+    transform: translateX(-50%);
+  }
+  #etikett-oben { margin: 0 0 26px; }
+  .aus { display: none !important; }
+</style>
+</head>
+<body>
+<div id="bild">
+  <img id="motiv" alt="">
+  <div id="schleier"></div>
+  <div id="kopf">
+    <div id="etikett-oben" class="etikett aus"></div>
+    <div id="z1" class="zeile"></div>
+    <div id="z2" class="zeile farbe"></div>
+  </div>
+  <div id="etikett-unten" class="etikett aus"></div>
+</div>
+<script>
+  // Farben wie auf den bisherigen Kompass-Körper-Bildern
+  const FARBEN = { gelb: "#F7D648", rot: "#F0766A", weiss: "#FFFFFF" };
+
+  // Einstellungen kommen aus der Adresse, z. B. ?zeile1=IMMER&zeile2=MÜDE?&etikett=Schilddrüse
+  const p = new URLSearchParams(location.search);
+  const daten = {
+    zeile1: p.get("zeile1") ?? "ZUCKER",
+    zeile2: p.get("zeile2") ?? "IM BLUT!",
+    etikett: p.get("etikett") ?? "Diabetes",
+    etikettOben: p.get("etikettOben") === "1",
+    farbe: p.get("farbe") ?? "gelb",
+    motiv: p.get("motiv") ?? "",
+    breite: Number(p.get("breite") ?? 1080),
+    hoehe: Number(p.get("hoehe") ?? 1440),
+  };
+
+  const bild = document.getElementById("bild");
+  bild.style.width = daten.breite + "px";
+  bild.style.height = daten.hoehe + "px";
+  bild.style.setProperty("--akzent", FARBEN[daten.farbe] ?? daten.farbe);
+
+  const z1 = document.getElementById("z1");
+  const z2 = document.getElementById("z2");
+  z1.textContent = daten.zeile1;
+  z2.textContent = daten.zeile2;
+  if (!daten.zeile1) z1.classList.add("aus");
+  if (!daten.zeile2) z2.classList.add("aus");
+  // Steht nur eine Zeile da, bekommt sie die Akzentfarbe
+  if (daten.zeile1 && !daten.zeile2) z1.classList.add("farbe");
+
+  const etikett = document.getElementById(daten.etikettOben ? "etikett-oben" : "etikett-unten");
+  if (daten.etikett) {
+    etikett.textContent = daten.etikett;
+    etikett.classList.remove("aus");
+  }
+
+  // Jede Zeile so groß wie möglich, aber nie breiter als das Bild
+  function einpassen(el) {
+    if (el.classList.contains("aus")) return;
+    const platz = daten.breite - 90;
+    let groesse = Math.round(daten.breite * 0.235);
+    el.style.fontSize = groesse + "px";
+    while (el.scrollWidth > platz && groesse > 60) {
+      groesse -= 4;
+      el.style.fontSize = groesse + "px";
+    }
+    el.style.webkitTextStroke = Math.max(8, Math.round(groesse * 0.065)) + "px #0b0b0b";
+  }
+
+  async function fertig() {
+    await document.fonts.ready;
+    einpassen(z1);
+    einpassen(z2);
+    if (daten.motiv) {
+      const img = document.getElementById("motiv");
+      img.src = daten.motiv;
+      img.style.display = "block";
+      await img.decode().catch(() => {});
+    }
+    document.body.dataset.fertig = "1";
+  }
+  fertig();
+</script>
+</body>
+</html>
