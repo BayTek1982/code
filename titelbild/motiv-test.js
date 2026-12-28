@@ -22,13 +22,22 @@ const MOTIVE = {
     "Photorealistic vertical 9:16 macro thumbnail picture. View into the inside of a large round blood vessel like a red tunnel, with many smooth disc-shaped red blood cells flowing toward the viewer, and between them a huge pile of glittering white sugar cubes that nearly block the vessel. The sugar cubes in the lower middle are large, sharp and the star of the picture. The upper third is calm and darker with little detail for a headline. Strong saturated crimson red with bright white sugar and a slight golden light from the back, extremely sharp detail. Clean and medical, no text, no letters, no logo.",
   "test-schilddruese":
     "Photorealistic vertical 9:16 thumbnail photo. A fictional woman in her thirties with long auburn hair, plain grey round-neck t-shirt, facing the camera, exhausted with heavy half-closed eyes and dark circles, dry skin, not crying. On the front of her lower neck, just below the larynx, the human thyroid gland glows bright turquoise and pink through the skin, X-ray style: two smooth rounded lobes left and right of the windpipe joined by a narrow bridge in the middle, a real anatomical gland, not an insect, no butterfly. The top of her hair starts one third below the upper edge, the neck is at about 70 percent of the picture height; the top third is empty plain background for a headline. Background: strong pink to dark violet gradient, dramatic rim light, very sharp eyes, natural skin. No text, no letters, no logo.",
+  "test-bandscheibe-pro":
+    "Photorealistic vertical 9:16 thumbnail photo. A fictional man in his forties seen from behind, standing slightly bent, wearing a plain fitted grey t-shirt and plain dark long trousers. His LEFT hand with five natural fingers is pressed on the left side of his waist and does not cover the spine; his right arm hangs down relaxed. His head is turned to the right so his pained face is visible in profile. X-ray style overlay seen through the t-shirt: the complete spine from neck to tailbone glows pale blue-white and is fully visible. Exactly one disc in the lower back glows bright red. From this red disc ONE single bright glowing orange nerve line starts and runs without interruption through the right buttock and down the back of the right leg to below the knee, clearly visible on top of the dark trousers, with a few fine side branches. No leg bones, no hip bone, no pelvis bone visible: in the leg only the orange nerve glows. Figure visible from head to mid-calf, both knees in the picture, the head starts one third below the upper edge; the top third is empty plain background for a headline. Background: strong saturated lime green glow behind the man fading to dark green at the edges, dramatic rim light, vivid colors, very sharp. No blood, no text, no letters, no logo.",
+};
+
+// Motive, die mit einem anderen Modell als MODELL erzeugt werden.
+// Nano Banana Pro: Diese Adresse kennt nur den Namen mit "-preview";
+// "gemini-3-pro-image" ergibt hier Status 404.
+const ANDERES_MODELL = {
+  "test-bandscheibe-pro": "gemini-3-pro-image-preview",
 };
 
 function motivErzeugen(name) {
-  const ziel = path.join(__dirname, "motive", `${name}.png`);
-  if (fs.existsSync(ziel)) return "gibt es schon, übersprungen";
+  const ziel = path.join(__dirname, "motive", name);
+  if (fs.existsSync(`${ziel}.png`) || fs.existsSync(`${ziel}.jpg`)) return "gibt es schon, übersprungen";
   const anfrage = JSON.stringify({
-    model: MODELL,
+    model: ANDERES_MODELL[name] || MODELL,
     prompt: MOTIVE[name],
     n: 1,
     size: GROESSE,
@@ -36,7 +45,7 @@ function motivErzeugen(name) {
   });
   const antwort = execFileSync(
     "curl",
-    ["-sS", "-m", "180", "-H", "Content-Type: application/json",
+    ["-sS", "-m", "400", "-H", "Content-Type: application/json",
      "-H", `Authorization: Bearer ${process.env.GEMINI_API_KEY || "proxy-injected"}`,
      "-d", "@-", "-w", "\n%{http_code}", ADRESSE],
     { input: anfrage, maxBuffer: 64 * 1024 * 1024 }
@@ -53,7 +62,10 @@ function motivErzeugen(name) {
     fehler.zugang = status === "401" || status === "403";
     throw fehler;
   }
-  fs.writeFileSync(ziel, Buffer.from(bild, "base64"));
+  // Nano Banana Pro liefert JPEG, das ältere Modell PNG.
+  const bytes = Buffer.from(bild, "base64");
+  const endung = bytes[0] === 0xff && bytes[1] === 0xd8 ? "jpg" : "png";
+  fs.writeFileSync(`${ziel}.${endung}`, bytes);
   return "erzeugt";
 }
 
