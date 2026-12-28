@@ -1,7 +1,7 @@
 [
-  { "datei": "diabetes",      "zeile1": "ZUCKER", "zeile2": "IM BLUT!",  "etikett": "Diabetes",      "farbe": "gelb" },
-  { "datei": "herzinfarkt",   "zeile1": "HERZ",   "zeile2": "IN NOT",    "etikett": "Herzinfarkt",   "farbe": "rot" },
-  { "datei": "schilddruese",  "zeile1": "IMMER",  "zeile2": "MÜDE?",     "etikett": "Schilddrüse",   "farbe": "gelb" },
-  { "datei": "bluthochdruck", "zeile1": "UNBEMERKT!", "zeile2": "",      "etikett": "Bluthochdruck", "farbe": "gelb", "etikettOben": true },
-  { "datei": "bandscheibe",   "zeile1": "AUA, RÜCKEN!", "zeile2": "",    "etikett": "Bandscheibe",   "farbe": "gelb", "etikettOben": true }
+  {"datei": "diabetes", "zeile1": "ZUCKER", "zeile2": "IM BLUT!", "etikett": "Diabetes", "farbe": "gelb", "motiv": "a pile of white sugar cubes floating among red blood cells inside a blood vessel, deep red tones"},
+  {"datei": "herzinfarkt", "zeile1": "HERZ", "zeile2": "IN NOT", "etikett": "Herzinfarkt", "farbe": "rot", "motiv": "a detailed anatomical human heart with visible coronary arteries, glowing red, on a black background"},
+  {"datei": "schilddruese", "zeile1": "IMMER", "zeile2": "MÜDE?", "etikett": "Schilddrüse", "farbe": "gelb", "motiv": "a tired young woman with long auburn hair and dark circles under her eyes, seen from the waist up, grey t-shirt, a glowing translucent blue-violet butterfly-shaped thyroid hologram on the front of her neck, dark purple background with blue rim light"},
+  {"datei": "bluthochdruck", "zeile1": "UNBEMERKT!", "zeile2": "", "etikett": "Bluthochdruck", "farbe": "gelb", "etikettOben": true, "motiv": "a friendly smiling man around 60 with grey hair and a blue polo shirt, a glowing red heart and arteries visible through his chest like an x-ray overlay, blue background"},
+  {"datei": "bandscheibe", "zeile1": "AUA, RÜCKEN!", "zeile2": "", "etikett": "Bandscheibe", "farbe": "gelb", "etikettOben": true, "motiv": "a man in a grey t-shirt seen from behind holding his lower back in pain, his spine glowing blue like an x-ray overlay with a red glowing spot at the lumbar disc, green background"}
 ]
