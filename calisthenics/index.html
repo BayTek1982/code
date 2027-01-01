@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kompass Calisthenics</title>
+<meta name="claude:search" content="Calisthenics-Trainings-App auf Deutsch: Training mit dem eigenen Körpergewicht, angepasst an Altersgruppe (16 bis 60+), Intensität und Geräte. Führt mit Timer durch Aufwärmen, Sätze und Pausen, zeigt jede Übung als bewegte Figur, mit Wochenplan, Übungsliste und Fortschritt. Dunkles Kompass-Design mit Orange. Auch: Workout-App, Fitness-Timer, Bodyweight-Trainer.">
+<meta name="description" content="Calisthenics-Training passend zu Alter, Intensität und Geräten, mit Timer und bewegten Übungen.">
+<meta name="theme-color" content="#0a0d12">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+/* Kompass Dark – Calisthenics. Akzentfarbe: Orange */
+:root{color-scheme:dark;--bg:#0a0d12;--card:#0f1620;--card2:#0b1118;--line:#1b2532;--txt:#dfe6ef;--mut:#8b97a8;--acc:#ff9f43;--auf:#1a0f02;--grn:#1fcf8f;--gold:#f5c542;--red:#f0605d;
+ --mono:"JetBrains Mono",ui-monospace,Consolas,monospace;--sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+:root.hell{color-scheme:light;--bg:#f4f6f9;--card:#fff;--card2:#eef1f5;--line:#d6dce4;--txt:#16202c;--mut:#566375;--acc:#b45309;--auf:#fff;--grn:#0b7a52;--gold:#8a6500;--red:#c2322f}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html,body{height:100%}
+body{font:16px/1.5 var(--sans);background:var(--bg);color:var(--txt);overflow-x:clip;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+h1,h2,h3{font-family:var(--mono);line-height:1.2}
+h2{font-size:1.05rem;margin:28px 0 10px}
+small{color:var(--mut);font-size:.84rem}
+.kopf{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:calc(env(safe-area-inset-top) + 8px) 16px 8px}
+.kopf>div{max-width:1040px;margin:auto;display:flex;align-items:center;gap:10px}
+.kopf h1{flex:1;font-size:.95rem;font-weight:800}
+.kopf button{min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-size:.84rem}
+main{max-width:1040px;margin:auto;padding:16px 16px calc(env(safe-area-inset-bottom) + 96px)}
+.tabs{position:fixed;z-index:6;left:0;right:0;bottom:0;background:var(--card2);border-top:1px solid var(--line);padding:6px 10px calc(env(safe-area-inset-bottom) + 6px);display:flex;justify-content:center;gap:6px}
+.tabs button{flex:1;max-width:200px;min-height:48px;border-radius:12px;color:var(--mut);font-weight:600;font-size:.9rem}
+.tabs button[aria-current=page]{color:var(--acc);background:var(--card)}
+.feld{font-size:.84rem;color:var(--mut);margin:0 0 6px}
+.reihe{display:flex;gap:6px;overflow-x:auto;padding:3px;margin:-3px -3px 11px;scrollbar-width:none}
+.reihe button{flex:1 0 auto;min-height:46px;padding:0 13px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-weight:600;font-size:.92rem}
+.reihe button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--auf)}
+.zwei{display:grid;gap:0 24px}
+@media(min-width:760px){.zwei{grid-template-columns:1fr}}@media(min-width:1000px){.zwei{grid-template-columns:2fr 1fr}.zwei .reihe button{padding:0 9px}}
+.held{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;margin-top:4px}
+.held .bild{background:var(--card2);display:grid;place-items:center;padding:10px}
+.held .bild svg{width:100%;max-width:420px;max-height:260px}
+.held .tx{padding:16px;display:flex;flex-direction:column;gap:12px;justify-content:center}
+.held h2{font-size:1.5rem;margin:0}
+@media(min-width:760px){.held{display:grid;grid-template-columns:1fr 1fr}}
+.los{min-height:54px;border-radius:14px;background:var(--acc);color:var(--auf);font-weight:700;font-size:1.05rem;padding:0 20px}
+.neben{min-height:48px;border-radius:14px;border:1px solid var(--line);background:var(--card);font-weight:600;padding:0 16px}
+.werte{display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));gap:12px;padding:14px 0;border-block:1px solid var(--line);margin-top:16px}
+.werte b{display:block;font:800 1.3rem/1.2 var(--mono)}
+.woche{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
+.woche button,.woche div{min-height:78px;border-radius:12px;border:1px solid var(--line);background:var(--card2);display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:8px 2px;font-size:.84rem;color:var(--mut)}
+.woche .an{background:var(--card);color:var(--txt)}.woche .heute{border-color:var(--acc)}
+.woche b{font:800 1rem var(--mono)}.woche .ok{background:var(--grn);border-color:var(--grn);color:var(--bg)}
+.liste{border-top:1px solid var(--line)}
+.zeile{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:10px 4px;border-bottom:1px solid var(--line);min-height:64px}
+.zeile>span{flex:1}.zeile b{display:block;font-weight:600}.zeile small{display:block}
+.zeile svg{width:84px;height:59px;flex:none;background:var(--card);border-radius:10px}
+.zeile i{font:700 .92rem var(--mono);color:var(--acc);white-space:nowrap}
+.gitter{display:grid;gap:0 28px}@media(min-width:760px){.gitter{grid-template-columns:1fr 1fr}}
+.hin{color:var(--mut);font-size:.9rem;margin-top:12px;max-width:70ch}
+input[type=search],textarea{width:100%;min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--card);padding:10px 14px;margin-bottom:10px;font-size:16px}
+/* Figur */
+.fig{display:block}.fig .k{stroke:var(--txt);stroke-width:7;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.fig .f{stroke:var(--mut);opacity:.65}.fig .t{stroke:var(--acc);stroke-width:10}.fig .kopf2{fill:var(--txt)}
+.fig .g{stroke:color-mix(in srgb,var(--mut) 55%,var(--card));stroke-width:2.5;fill:color-mix(in srgb,var(--mut) 30%,var(--card))}.fig .s{stroke:var(--mut);stroke-width:5;stroke-linecap:round;fill:none}
+/* Ebenen */
+.ebene{position:fixed;inset:0;z-index:20;background:var(--bg);overflow-y:auto;overscroll-behavior:contain;padding:calc(env(safe-area-inset-top) + 10px) 16px calc(env(safe-area-inset-bottom) + 20px)}
+.ebene>.in{max-width:720px;margin:auto}
+.leiste{display:flex;align-items:center;gap:10px;margin-bottom:10px}.leiste span{flex:1;font:700 .9rem var(--mono)}
+.gross{background:var(--card);border-radius:20px;padding:8px}.gross svg{width:100%;max-height:38vh}
+.ebene h2{font-size:1.5rem;margin:16px 0 4px}
+.ebene h3{font-size:.95rem;margin:20px 0 6px}
+.ebene ul{padding-left:20px}.ebene li{margin:5px 0}
+.stufen{display:flex;gap:4px;margin:10px 0}.stufen i{flex:1;height:7px;border-radius:4px;background:var(--line)}.stufen i.an{background:var(--acc)}
+.knoepfe{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}.knoepfe>*{flex:1 1 130px}
+.unten{position:sticky;bottom:calc(-20px - env(safe-area-inset-bottom));margin-bottom:calc(-20px - env(safe-area-inset-bottom));background:var(--bg);padding:10px 0 calc(20px + env(safe-area-inset-bottom))}.unten .los{width:100%}
+.uebz{padding:4px 0 12px;border-bottom:1px solid var(--line)}.uebz .zeile{border:0}
+.uebz .knoepfe{margin:0}.uebz .knoepfe button{min-height:44px;font-size:.88rem}
+#spiel{display:flex;flex-direction:column}#spiel>.in{width:100%;flex:1;display:flex;flex-direction:column}
+.balken{height:6px;border-radius:4px;background:var(--line);overflow:hidden;margin-bottom:10px}.balken i{display:block;height:100%;background:var(--acc)}
+.uhr{font:800 clamp(4rem,22vw,6.5rem)/1.05 var(--mono);text-align:center;font-variant-numeric:tabular-nums}
+.mitte{text-align:center}.mitte h2{margin-top:10px}
+.zaehl{display:flex;align-items:center;justify-content:center;gap:18px}.zaehl button{width:64px;height:64px;border-radius:20px;border:1px solid var(--line);background:var(--card);font-size:1.8rem}
+.fuss{margin-top:auto;padding-top:14px}
+.saeulen{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;height:170px;align-items:end}
+.saeulen div{height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;font-size:.82rem;color:var(--mut)}
+.saeulen b{color:var(--txt);font-family:var(--mono)}.saeulen i{width:100%;background:var(--acc);border-radius:6px 6px 0 0;min-height:3px}
+.leer{background:var(--card);border-radius:16px;padding:20px}
+#meld{position:fixed;z-index:40;left:16px;right:16px;bottom:calc(env(safe-area-inset-bottom) + 84px);margin:auto;max-width:460px;background:var(--txt);color:var(--bg);border-radius:14px;padding:12px 16px;display:flex;gap:12px;align-items:center}
+#meld span{flex:1}#meld button{font-weight:700;min-height:44px;padding:0 8px;text-decoration:underline}
+</style>
+</head>
+<body>
+<header class="kopf"><div><h1>Kompass Calisthenics</h1><button id="ton"></button><button id="thema"></button></div></header>
+<main id="haupt"></main>
+<nav class="tabs" aria-label="Bereiche"><button data-tab="training">Training</button><button data-tab="uebungen">Übungen</button><button data-tab="fortschritt">Fortschritt</button></nav>
+<div class="ebene" id="blatt" role="dialog" aria-modal="true" aria-label="Details" hidden></div>
+<div class="ebene" id="spiel" role="dialog" aria-modal="true" aria-label="Laufendes Training" hidden></div>
+<div id="meld" role="status" hidden></div>
+<script src="daten.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
