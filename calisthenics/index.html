@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Kompass Calisthenics</title>
-<meta name="claude:search" content="Calisthenics-Trainings-App auf Deutsch: Training mit dem eigenen Körpergewicht, angepasst an Altersgruppe (16 bis 60+), Intensität und Geräte. Führt mit Timer durch Aufwärmen, Sätze und Pausen, zeigt jede Übung als bewegte Figur, mit Wochenplan, Übungsliste und Fortschritt. Dunkles Kompass-Design mit Orange. Auch: Workout-App, Fitness-Timer, Bodyweight-Trainer.">
+<meta name="claude:search" content="Calisthenics-Trainings-App auf Deutsch: Training mit dem eigenen Körpergewicht, angepasst an Altersgruppe (16 bis 60+), Intensität und Geräte. Führt mit Timer durch Aufwärmen, Sätze und Pausen, zeigt jede Übung als bewegte Figur, mit Wochenplan, Übungsliste und Fortschritt. Fünf Arten: Klassisch, Military mit Fitness-Test, Ausdauer, Statics, Streetlifting. Dunkles Kompass-Design mit Orange. Auch: Workout-App, Fitness-Timer, Bodyweight-Trainer.">
 <meta name="description" content="Calisthenics-Training passend zu Alter, Intensität und Geräten, mit Timer und bewegten Übungen.">
 <meta name="theme-color" content="#0a0d12">
 <link rel="manifest" href="manifest.webmanifest">
@@ -58,7 +58,7 @@ main{max-width:1040px;margin:auto;padding:16px 16px calc(env(safe-area-inset-bot
 .zeile{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:10px 4px;border-bottom:1px solid var(--line);min-height:64px}
 .zeile>span{flex:1}.zeile b{display:block;font-weight:600}.zeile small{display:block}
 .zeile svg{width:84px;height:59px;flex:none;background:var(--card);border-radius:10px}
-.zeile i{font:700 .92rem var(--mono);color:var(--acc);white-space:nowrap}
+.zeile i{text-align:right;font:700 .92rem var(--mono);color:var(--acc);white-space:nowrap}
 .gitter{display:grid;gap:0 28px}@media(min-width:760px){.gitter{grid-template-columns:1fr 1fr}}
 .hin{color:var(--mut);font-size:.9rem;margin-top:12px;max-width:70ch}
 input[type=search],textarea{width:100%;min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--card);padding:10px 14px;margin-bottom:10px;font-size:16px}
@@ -84,7 +84,8 @@ input[type=search],textarea{width:100%;min-height:48px;border-radius:12px;border
 .uhr{font:800 clamp(4rem,22vw,6.5rem)/1.05 var(--mono);text-align:center;font-variant-numeric:tabular-nums}
 .mitte{text-align:center}.mitte h2{margin-top:10px}
 .zaehl{display:flex;align-items:center;justify-content:center;gap:18px}.zaehl button{width:64px;height:64px;border-radius:20px;border:1px solid var(--line);background:var(--card);font-size:1.8rem}
-.fuss{margin-top:auto;padding-top:14px}
+.fuss{margin-top:auto;position:sticky;bottom:calc(-20px - env(safe-area-inset-bottom));background:var(--bg);padding:4px 0 calc(20px + env(safe-area-inset-bottom));margin-bottom:calc(-20px - env(safe-area-inset-bottom))}
+.uhr.klein{font-size:clamp(2.6rem,14vw,4.5rem)}
 .saeulen{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;height:170px;align-items:end}
 .saeulen div{height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;font-size:.82rem;color:var(--mut)}
 .saeulen b{color:var(--txt);font-family:var(--mono)}.saeulen i{width:100%;background:var(--acc);border-radius:6px 6px 0 0;min-height:3px}

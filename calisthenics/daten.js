@@ -97,7 +97,34 @@ hocke:["Tiefe Hocke halten",30,40,"s",0,"Hüfte, Sprunggelenke",["So tief, wie d
 hueftbeuger:["Hüftbeuger dehnen",30,45,"s",1,"Vordere Hüfte",["Ein Knie am Boden, weich unterlegt","Becken nach vorn schieben, Po anspannen","Oberkörper aufrecht"],"Hohlkreuz",P(88,97,90,104,90,116,124,{f2:[50,123]}),P(95,99,91,108,92,116,124,{f2:[54,123]}),[]],
 brust:["Brust dehnen an der Wand",30,45,"s",1,"Brust, vordere Schulter",["Hand hinter dir an Wand oder Türrahmen","Oberkörper sanft wegdrehen","Schulter bleibt tief"],"Zu stark ziehen",P(98,75,90,74,54,100,124,{A:-1}),P(101,75,88,74,54,100,124,{A:-1}),[["wand",69]]],
 kind:["Kindhaltung",30,60,"s",0,"Rücken, Schultern",["Po Richtung Fersen, Arme lang nach vorn","Stirn ablegen","Tief in den Rücken atmen"],"Knie schmerzen: Kissen unterlegen",P(66,104,-20,133,123,48,122),P(64,105,-20,131,123,48,122),[]],
-beinrueck:["Beinrückseite dehnen",30,45,"s",0,"Beinrückseite",["Sitzen, Beine lang nach vorn","Aus der Hüfte vorbeugen","Knie dürfen leicht gebeugt sein"],"Ruckartig wippen",P(72,118,68,112,104,121,121),P(72,118,46,122,108,121,121),[]]
+beinrueck:["Beinrückseite dehnen",30,45,"s",0,"Beinrückseite",["Sitzen, Beine lang nach vorn","Aus der Hüfte vorbeugen","Knie dürfen leicht gebeugt sein"],"Ruckartig wippen",P(72,118,68,112,104,121,121),P(72,118,46,122,108,121,121),[]],
+// Military
+strecken:["Beugen und Strecken",5,10,"w",0,"Ganzer Körper",["Arme lang nach oben strecken","In die halbe Hocke, Hände zwischen die Beine führen","Rücken lang lassen, nicht nach unten federn"],"Ruckartig wippen",P(100,75,90,104,8,102,124),P(84,94,22,104,112,102,124),[]],
+hoch:["Strecksprung",5,10,"w",0,"Beine, Schnellkraft",["Leicht in die Knie, Arme nach hinten","Kleiner Sprung, Arme nach oben","Leise auf dem ganzen Fuß landen"],"Mit steifen Knien landen",P(88,86,50,88,76,102,124),P(100,66,90,104,2,100,115),[]],
+rower:["Rower",5,10,"w",0,"Bauch, Hüftbeuger",["Lang auf dem Rücken, Arme über dem Kopf","Aufsetzen und dabei die Knie anziehen, Arme nach vorn","Langsam zurücklegen"],"Mit Schwung hochreißen",P(88,119,2,157,112,39,120,{L:1}),P(86,117,98,54,92,60,123,{L:1}),[]],
+situp:["Sit-up",8,15,"w",0,"Bauch",["Knie gebeugt, Füße am Boden","Wirbel für Wirbel aufrollen","Arme vor der Brust, nicht am Kopf ziehen"],"Am Nacken ziehen",P(90,120,2,112,106,58,123,{L:1}),P(90,118,98,70,98,58,123,{L:1}),[]],
+burpee:["Burpee",5,10,"w",0,"Ganzer Körper, Ausdauer",["Hände auf den Boden, Füße nach hinten in den Liegestütz","Füße wieder zu den Händen","Aufstehen und strecken, Sprung nur, wenn es passt"],"Hüfte hängt im Liegestütz durch",P(44,75,90,48,8,42,124),R(42,122,20,122,124),[]],
+klimmhang:["Klimmhang",5,20,"s",0,"Rücken, Bizeps, Griff",["Mit Hocker nach oben, Kinn über die Stange","Oben halten, ohne das Kinn aufzulegen","Langsam ablassen"],"Schultern an die Ohren ziehen",P(97,62,90,104,22,80,94),P(97,63,90,104,22,80,95),STANGE],
+sprint:["Sprint 11 × 10 m",60,60,"z",0,"Schnelligkeit",["Zwei Linien mit 10 m Abstand markieren","11-mal hin und her laufen, an jeder Linie wenden","Rutschfester Boden, feste Schuhe"],"Beim Wenden ausrutschen",P(94,75,68,122,62,118,104,{f2:[62,112],h2:[88,66]}),P(94,75,68,88,66,62,112,{f2:[118,104],h2:[122,62]}),[]],
+lauf:["1000-m-Lauf",390,390,"z",0,"Ausdauer",["2,5 Runden auf einem Sportplatz","Gleichmäßig beginnen, am Ende schneller","Danach 5 Minuten locker auslaufen"],"Zu schnell loslaufen",P(97,75,80,120,60,114,112,{f2:[74,112],h2:[88,66]}),P(97,75,80,88,66,74,112,{f2:[114,112],h2:[120,60]}),[]],
+// Statics
+flknie:["Front Lever, Knie angezogen",8,15,"s",0,"Rücken, Rumpf",["Arme gestreckt, Schultern nach unten und hinten","Rücken waagerecht, Knie zur Brust","Ruhig atmen, langsam absenken"],"Arme beugen",P(81,54,-2,104,22,80,38,{L:1}),P(81,53,0,104,22,80,37,{L:1}),STANGE],
+fladv:["Front Lever, Hüfte geöffnet",6,12,"s",0,"Rücken, Rumpf",["Rücken gerade und waagerecht","Oberschenkel senkrecht, Knie gebeugt","Die Stange Richtung Hüfte drücken"],"Runder Rücken",P(81,54,-2,104,22,54,38,{L:1}),P(81,53,0,104,22,54,37,{L:1}),STANGE],
+flbein:["Front Lever, ein Bein gestreckt",5,10,"s",1,"Rücken, Rumpf",["Ein Bein angezogen, das andere lang","Hüfte bleibt auf Höhe der Schultern","Seiten gleich lang halten"],"Hüfte sinkt ab",P(81,54,-2,104,22,32,56,{L:1,f2:[80,38]}),P(81,53,0,104,22,32,54,{L:1,f2:[80,37]}),STANGE],
+flgraet:["Front Lever, Beine gegrätscht",4,8,"s",0,"Rücken, Rumpf",["Beine gestreckt und weit geöffnet","Po und Bauch fest anspannen","Abbrechen, sobald die Hüfte sinkt"],"Zu lange halten",P(81,54,-2,104,22,35,46,{f2:[36,68]}),P(81,53,0,104,22,35,44,{f2:[36,66]}),STANGE],
+flvoll:["Front Lever",3,8,"s",0,"Rücken, Rumpf",["Der ganze Körper ist waagerecht","Arme gestreckt, Schulterblätter nach unten","Lieber kurz und sauber"],"Hohlkreuz",P(81,54,-2,104,22,31,56),P(81,53,0,104,22,31,54),STANGE],
+stuetzhoch:["Hoher Stütz",20,40,"s",0,"Schultern, Rumpf",["Arme gestreckt, Hände unter den Schultern","Boden wegdrücken, oberer Rücken leicht rund","Körper bleibt gerade"],"Hüfte hängt durch",R(40,122,20,121,124),R(40,122,21,121,124),[]],
+lehn:["Planche-Vorlage halten",10,20,"s",0,"Schultern, Rumpf",["Aus dem hohen Stütz die Schultern vor die Hände schieben","Arme bleiben gestreckt","Nur so weit, wie die Handgelenke es erlauben"],"Ellbogen beugen",R(40,122,19,114,124),R(42,122,17,108,124),[]],
+frosch:["Froschstand",10,20,"s",0,"Schultern, Gleichgewicht",["Hände schulterbreit, Knie außen an die Oberarme","Langsam nach vorn lehnen, bis die Füße abheben","Kissen vor den Kopf legen"],"Mit Schwung nach vorn kippen",P(90,86,-12,118,124,80,112),P(91,85,-14,118,124,80,110),[]],
+pltuck:["Planche, Knie angezogen",5,12,"s",0,"Schultern, Rumpf",["Arme gestreckt, Schultern weit vor den Händen","Knie zur Brust, Füße vom Boden","Oberen Rücken rund nach oben drücken"],"Arme beugen",P(84,88,-5,106,124,82,111),P(84,87,-4,106,124,82,109),[]],
+pladv:["Planche, Hüfte geöffnet",4,10,"s",0,"Schultern, Rumpf",["Rücken gerade, Oberschenkel senkrecht","Schultern bleiben vor den Händen","Kurz halten, sauber absetzen"],"Hüfte sinkt ab",P(83,91,0,106,124,56,106),P(83,90,0,106,124,56,105),[]],
+plgraet:["Planche, Beine gegrätscht",3,8,"s",0,"Schultern, Rumpf",["Beine gestreckt und weit geöffnet","Hüfte auf Höhe der Schultern","Nur mit warmen Handgelenken"],"Zu oft pro Woche üben",P(83,91,0,106,124,36,83,{f2:[36,104]}),P(83,90,0,106,124,36,81,{f2:[36,102]}),[]],
+plvoll:["Planche",2,6,"s",0,"Schultern, Rumpf",["Der ganze Körper ist waagerecht","Arme gestreckt, Po angespannt","Lange Pausen zwischen den Sätzen"],"Hohlkreuz",P(83,91,0,106,124,33,92),P(83,90,0,106,124,33,89),[]],
+pikehalt:["Pike halten, Füße erhöht",15,30,"s",0,"Schultern",["Füße auf eine feste Bank, Hüfte über die Schultern","Arme gestreckt, Boden wegdrücken","Kopf locker zwischen den Armen"],"Schultern sinken ein",P(104,62,-63,124,124,62,87),P(104,61,-63,124,124,62,87),[["kiste",34,90,36]]],
+hsfrei:["Freier Handstand",5,20,"s",0,"Schultern, Gleichgewicht",["Nur, wenn du an der Wand 40 Sekunden sicher stehst","Mit den Fingern das Gleichgewicht steuern","Seitlich abrollen lernen, Platz schaffen"],"Hohlkreuz",P(118,57,-90,117,124,117,8),P(118,57,-88,117,124,120,8),[]],
+// Streetlifting
+klimmkg:["Klimmzug mit Gewicht",3,8,"w",0,"Rücken, Arme",["Gewicht fest am Dip-Gürtel, es darf nicht pendeln","Aus dem aktiven Hang ziehen, Kinn über die Stange","2 Sekunden ablassen, zum Absteigen einen Hocker nutzen"],"Zu schnell zu viel Gewicht",P(97,89,92,104,22,80,118,{kg:1}),P(96,62,92,104,22,78,94,{kg:1}),STANGE],
+dipkg:["Dips mit Gewicht",3,8,"w",0,"Trizeps, Brust, Schultern",["Gewicht fest am Dip-Gürtel","Senken, bis der Oberarm waagerecht ist, nicht tiefer","Oben die Arme ganz strecken"],"Schultern rollen nach vorn",P(99,74,89,104,70,84,112,{kg:1}),P(92,94,78,104,70,76,120,{kg:1}),BARREN]
 };
 
 /* Übungsleitern: von leicht nach schwer */
@@ -114,8 +141,14 @@ const LEITER = {
  hang:["Bauch an der Stange",["knieheben","beinheben"]],
  waden:["Waden",["waden","einwaden"]],
  balance:["Gleichgewicht",["tandem","einbein","waage"]],
- puls:["Puls",["marsch","berg","sprung"]]
+ puls:["Puls",["marsch","berg","sprung"]],
+ lever:["Front Lever",["schulterzug","flknie","fladv","flbein","flgraet","flvoll"]],
+ planche:["Planche",["stuetzhoch","lehn","frosch","pltuck","pladv","plgraet","plvoll"]],
+ stand:["Handstand",["hund","pikehalt","handstand","hsfrei"]]
 };
+/* Höchste Startstufe bei Skills: weiter geht es nur über „Schwerer“ oder „Zu leicht“ */
+const DECKEL = {lever: 1, planche: 2, stand: 2};
+const GRUPPEN = [["Military und Fitness-Test", ["strecken","hoch","rower","situp","burpee","klimmhang","sprint","lauf"]], ["Streetlifting", ["klimmkg","dipkg"]]];
 const BEWEGLICH = ["arme","huefte","gelenk","vierfuss","hocke","hueftbeuger","brust","kind","beinrueck"];
 
 /* Werte je [leicht, mittel, stark]: Startstufe 0–6, Sätze, Pause in s, Trainingstage */
@@ -131,7 +164,18 @@ const ALTER = [
 ];
 const STAERKE = [["Leicht","3–4 Wiederholungen übrig lassen",3],["Mittel","2 Wiederholungen übrig lassen",2],["Stark","1 Wiederholung übrig lassen",1]];
 
-/* z = Zug-Leiter passend zum Gerät, d = Dips, falls Barren vorhanden. Mit Zahl: erst ab diesem Alter */
+const ARTEN = {
+ basis:{n:"Klassisch",t:"Feste Sätze und Wiederholungen: die beste Grundlage für alles andere."},
+ military:{n:"Military",t:"Kurze Drills im festen Takt, Übung auf Übung. Alle 6 bis 8 Wochen zeigt der Fitness-Test, ob du besser wirst."},
+ ausdauer:{n:"Ausdauer",t:"Lange Zirkel mit leichteren Übungen und kurzen Pausen. Werde lieber langsamer als unsauber."},
+ statics:{n:"Statics",t:"Haltefiguren wie Front Lever, Planche und Handstand. Sehnen brauchen Monate: Bei Ziehen in Ellbogen oder Handgelenk eine Stufe zurück."},
+ street:{n:"Streetlifting",t:"Klimmzüge und Dips mit Zusatzgewicht. Starte leicht, steigere in kleinen Schritten und teste kein Maximalgewicht allein."}
+};
+/* Reihenfolge der Trainings nach Tagen pro Woche */
+const FOLGE = {military:["da","db","da","db","ea"], ausdauer:["ea","eb","ea","eb","ea"], statics:["sa","sb","sa","sb"], street:["ga","gb","ga"]};
+
+/* l bei Drills: "x|y" = ab 50 Jahren y, "L:" = aus einer Leiter, "K" = Klimmhang, falls Stange da ist.
+   z = Zug-Leiter passend zum Gerät, d = Dips, falls Barren vorhanden. Mit Zahl: erst ab diesem Alter */
 const TRAINING = {
  a:{n:"Ganzkörper A",k:"A",t:"Drücken, Ziehen, Beine, Rumpf",l:["druck","z","beine","rumpf","balance:50"]},
  b:{n:"Ganzkörper B",k:"B",t:"Schultern, Ziehen, Hüfte, seitlicher Rumpf",l:["schulter","z","huefte","d","seite","balance:50"]},
@@ -139,5 +183,14 @@ const TRAINING = {
  u:{n:"Beine und Rumpf",k:"U",t:"Beine, Po, Waden, Bauch",l:["beine","huefte","waden","rumpf","balance:40"]},
  s:{n:"Skills",k:"S",t:"Handstand, L-Sit, Körperspannung",l:["schulter","rumpf","h","balance"]},
  q:{n:"Kurzes Zirkeltraining",k:"Z",t:"Im Kreis, wenn die Zeit knapp ist",zirkel:1,l:["puls","druck","beine","z","rumpf"]},
- m:{n:"Beweglichkeit",k:"M",t:"Ruhiger Tag: dehnen und lockern",mob:1,l:[]}
+ m:{n:"Beweglichkeit",k:"M",t:"Ruhiger Tag: dehnen und lockern",mob:1,l:[]},
+ da:{art:"military",n:"Drill 1",k:"D1",t:"Ganzer Körper im Takt",drill:1,l:["strecken","ausfall","hoch|waden","rower|kaefer","beuge","L:druck","superman"]},
+ db:{art:"military",n:"Drill 2",k:"D2",t:"Härter: Burpees, Rumpf, Klimmhang",drill:1,l:["burpee|strecken","situp|becken","L:druck","K","ausfall","berg|marsch","L:seite"]},
+ dt:{art:"military",n:"Fitness-Test",k:"T",t:"Sprint, Klimmhang, 1000 m mit Stoppuhr",test:1,l:["sprint","klimmhang","lauf"]},
+ ea:{art:"ausdauer",n:"Ausdauer Ganzkörper",k:"E1",t:"Puls, Drücken, Beine, Ziehen, Hüfte, Rumpf",amrap:1,l:["puls","druck","beine","z","huefte","rumpf"]},
+ eb:{art:"ausdauer",n:"Ausdauer Oberkörper",k:"E2",t:"Drücken, Ziehen, Schultern, Rumpf",amrap:1,l:["druck","z","schulter","puls","rumpf","seite"]},
+ sa:{art:"statics",n:"Front Lever",k:"F",t:"Zughalten, Ziehen, Körperspannung",halt:1,l:["f","z","h","rumpf"]},
+ sb:{art:"statics",n:"Planche und Handstand",k:"P",t:"Stützhalten, Handstand, Drücken",halt:1,l:["planche","stand","druck","rumpf"]},
+ ga:{art:"street",n:"Schwere Klimmzüge",k:"K",t:"Klimmzüge schwer, Dips leichter, Beine, Bauch",l:["klimmkg","dipkg*","beine","hang"]},
+ gb:{art:"street",n:"Schwere Dips",k:"D",t:"Dips schwer, Klimmzüge leichter, Hüfte, Rumpf",l:["dipkg","klimmkg*","huefte","rumpf"]}
 };
